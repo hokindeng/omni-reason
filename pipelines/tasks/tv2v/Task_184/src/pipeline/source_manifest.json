@@ -1,0 +1,68 @@
+{
+  "schema_version": "task184-source-manifest/2",
+  "raw_prefix": "s3://__OMNI_TV2V_BUCKET__/raw/taxonomy/Task_184_slam_loop_closure_detection_data-pipeline/",
+  "received_at_utc": "2026-08-03T00:00:00+00:00",
+  "received_hashes_are_upstream_published": false,
+  "objects": [
+    {
+      "dataset": "TUM RGB-D SLAM Benchmark",
+      "filename": "rgbd_dataset_freiburg1_desk.tgz",
+      "raw_key": "archives/rgbd_dataset_freiburg1_desk.tgz",
+      "bytes": 344011403,
+      "sha256": "e983d6830916e66dc4a46a71368046b149b283de87769690e7aa4e0b9483530c",
+      "archive_members": 1215,
+      "official_url": "https://cvg.cit.tum.de/rgbd/dataset/freiburg1/rgbd_dataset_freiburg1_desk.tgz",
+      "materialized_by_pipeline_1_1_0": true
+    },
+    {
+      "dataset": "TUM RGB-D SLAM Benchmark",
+      "filename": "rgbd_dataset_freiburg1_room.tgz",
+      "raw_key": "archives/rgbd_dataset_freiburg1_room.tgz",
+      "bytes": 782381450,
+      "sha256": "5ace47a1d2e53696bc939a84999293a04a7226958e848a609666691fd3cc38da",
+      "archive_members": 2729,
+      "official_url": "https://cvg.cit.tum.de/rgbd/dataset/freiburg1/rgbd_dataset_freiburg1_room.tgz",
+      "materialized_by_pipeline_1_1_0": true
+    },
+    {
+      "dataset": "TUM RGB-D SLAM Benchmark",
+      "filename": "rgbd_dataset_freiburg2_large_with_loop.tgz",
+      "raw_key": "archives/rgbd_dataset_freiburg2_large_with_loop.tgz",
+      "bytes": 2854319051,
+      "sha256": "03e3dbd0ca859440d0547918a5cb2ab95af002ef505833e6de393a5edb84aa1d",
+      "archive_members": 10367,
+      "official_url": "https://cvg.cit.tum.de/rgbd/dataset/freiburg2/rgbd_dataset_freiburg2_large_with_loop.tgz",
+      "materialized_by_pipeline_1_1_0": true
+    },
+    {
+      "dataset": "TUM RGB-D SLAM Benchmark",
+      "filename": "rgbd_dataset_freiburg3_long_office_household.tgz",
+      "raw_key": "archives/rgbd_dataset_freiburg3_long_office_household.tgz",
+      "bytes": 1483556251,
+      "sha256": "c7cd8e1afb87c80e5744a356214819b110fa09b4744fa4ba0cc2382f9ba59e9c",
+      "archive_members": 5101,
+      "official_url": "https://cvg.cit.tum.de/rgbd/dataset/freiburg3/rgbd_dataset_freiburg3_long_office_household.tgz",
+      "materialized_by_pipeline_1_1_0": true
+    },
+    {
+      "dataset": "TUM RGB-D SLAM Benchmark",
+      "filename": "rgbd_dataset_freiburg3_nostructure_notexture_near_withloop.tgz",
+      "raw_key": "archives/rgbd_dataset_freiburg3_nostructure_notexture_near_withloop.tgz",
+      "bytes": 484772347,
+      "sha256": "2f4c9b38a25897297652cc7dc1f0f735e443336883e6fd61ea1a1c8679c84064",
+      "archive_members": 2234,
+      "official_url": "https://cvg.cit.tum.de/rgbd/dataset/freiburg3/rgbd_dataset_freiburg3_nostructure_notexture_near_withloop.tgz",
+      "materialized_by_pipeline_1_1_0": true
+    },
+    {
+      "dataset": "TUM RGB-D SLAM Benchmark",
+      "filename": "rgbd_dataset_freiburg3_nostructure_texture_near_withloop.tgz",
+      "raw_key": "archives/rgbd_dataset_freiburg3_nostructure_texture_near_withloop.tgz",
+      "bytes": 781054296,
+      "sha256": "a06ea57c70e8ea1b2c1b6eb2e5e97066d39c8eba3a78d1f0d544418e0206ef3a",
+      "archive_members": 3337,
+      "official_url": "https://cvg.cit.tum.de/rgbd/dataset/freiburg3/rgbd_dataset_freiburg3_nostructure_texture_near_withloop.tgz",
+      "materialized_by_pipeline_1_1_0": true
+    }
+  ]
+}

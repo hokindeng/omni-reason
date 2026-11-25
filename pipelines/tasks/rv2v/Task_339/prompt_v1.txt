@@ -1,0 +1,5 @@
+Use the Reference video only as a guide to the normal relative timing of this robot task: {task_description}
+
+The Input has this local timing defect: {anomaly_description}
+
+Normalize the task's action phases to the Reference rhythm while preserving the Input robot, camera, scene, objects, action order, and successful result. Keep Input and Target equal in frame count, FPS, resolution, and total duration. Do not copy Reference appearance, reverse or skip actions, add new motion, or create visible jumps or interpolation artifacts. Return only the normalized Target video.

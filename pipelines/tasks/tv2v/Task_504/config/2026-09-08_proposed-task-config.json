@@ -1,0 +1,81 @@
+{
+  "status": "PROPOSED_NOT_FROZEN",
+  "task": {
+    "id": "Task_504",
+    "name": "accident_driver_attention_prediction",
+    "modality": "v2v"
+  },
+  "workflow_release": "engineering-workflow/3.6.1",
+  "metadata_schema_version": "1.2",
+  "source": {
+    "dataset": "DADA-2000",
+    "repository_commit": "fa043ff71914ca629ef089639edb5dacdb64e7a7",
+    "raw_prefix": "s3://__OMNI_TV2V_BUCKET__/raw/taxonomy/Task_504_accident_driver_attention_prediction_data-pipeline/",
+    "observed_clip_count": 1962,
+    "observed_rgb_count": 649358,
+    "declared_fps": 30,
+    "observed_probe_dimensions": [
+      1584,
+      660
+    ],
+    "index_eligible_clips": 1949,
+    "quarantined_annotation_mismatch_clips": 13
+  },
+  "attention": {
+    "authority": "publisher_provided_frame_aligned_attention_maps",
+    "upstream_gaussian_filter_size_px": 50,
+    "gaussian_sigma_px": null,
+    "aggregation_rule": null,
+    "normalization_rule": null,
+    "source_native_map_equivalence_verified": false,
+    "temporal_smoothing": false,
+    "apply_additional_gaussian": false,
+    "upstream_gaussian_parameters_status": "paper_filter_size_50_px; sigma/border/aggregation_not_fully_specified",
+    "source_native_pairing_probe_frames": 1200
+  },
+  "overlay": {
+    "colormap_version": "transparent-yellow-red-v1-proposed",
+    "alpha_max": 0.55,
+    "low_attention_alpha": 0,
+    "high_attention_rgb": [
+      255,
+      0,
+      0
+    ],
+    "preserve_geometry": true,
+    "preserve_timing": true
+  },
+  "window": {
+    "pre_abnormal_seconds_proposed": 3,
+    "positive_end": "abnormal_end",
+    "impact_is_distinct_from_abnormal_onset": true,
+    "index_convention_verified": false,
+    "normal_fraction_proposed": 0.1,
+    "no_collision_implies_normal": false,
+    "normal_gap_before_hazard_precontext_frames": 30,
+    "formal_requires_complete_pre_abnormal_context": true
+  },
+  "split": {
+    "group_by": "original_recording",
+    "rule": "pending source correlation audit",
+    "official_lists_accepted": false
+  },
+  "review": {
+    "gate_b_samples": 8,
+    "gate_c_samples": 8,
+    "human_evaluator_login": "human-reviewer"
+  },
+  "formal_generation_enabled": false,
+  "development_source_selection": {
+    "uri": "s3://__OMNI_TV2V_BUCKET__/raw/taxonomy/Task_504_accident_driver_attention_prediction_data-pipeline/selections/091eb2225ca7dbadb4168842296148c12b842d185bf7f01c1f3771bcfeea0404/selection.json",
+    "version_id": "7IGLrKyrPCcnnqy3u1T.PYCUVxcWS.58",
+    "sha256": "091eb2225ca7dbadb4168842296148c12b842d185bf7f01c1f3771bcfeea0404"
+  },
+  "development_runtime": {
+    "python": "3.12.13",
+    "platform": "Linux x86_64",
+    "dependency_lock_sha256": "b474871adc8d48f444cdc4f6030984ea8a6a1b5f37bf3473ac25e42924dd2953",
+    "ffmpeg_sha256": "d2e52fa5f57d2efb62e7f37c42fe8c284b6e31bf09ae523dd1144471b7198377",
+    "ffprobe_sha256": "a07b5c801eb55eeca0920ca942a272df0f6e058d88b028013997ef06f2aabfbe"
+  }
+}

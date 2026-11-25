@@ -1,0 +1,507 @@
+{
+  "schema": "omni-model-installation-acceptance/1",
+  "date": "2026-11-17",
+  "version": "1.0.0",
+  "status": "PASS",
+  "source_identity": "Runtime member SHA-256 values below; enclosing Git commit identifies the complete source.",
+  "runtime_sha256": {
+    "model/omni_reason/__init__.py": "12d4c5147cda03d4388099ed7abc5aa2e8d4e5907e8340096711c94ebe8a5a67",
+    "model/omni_reason/_vendor/LICENSE-LTX": "7c8ef302fa1444a3a5650c2dfa09c6927a52b233202431023abb32519f354397",
+    "model/omni_reason/_vendor/__init__.py": "38033f8b9cb6986fa6afcc2ddafc15274c6730c8e6234e07d65fbc05e9a5d30d",
+    "model/omni_reason/_vendor/ltx/__init__.py": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+    "model/omni_reason/_vendor/ltx/guidance/__init__.py": "26b75ccf203715ecf202ab1e9e8c16f38993e04f6e9fce96f05179326b7ff8c6",
+    "model/omni_reason/_vendor/ltx/guidance/perturbations.py": "a78a5b105e8fbbf4bcd793572997f70d134adae55745f3ef1db4e0763168a820",
+    "model/omni_reason/_vendor/ltx/loader/__init__.py": "b498af3628cc314c65d2c8290f96527ba953e7dcb59a480adaaeea7310fd5ccd",
+    "model/omni_reason/_vendor/ltx/loader/fuse_loras.py": "bd67bfff55960b84af938652ea8ffbb471fc2a6c0d6365c1a929c461a895e744",
+    "model/omni_reason/_vendor/ltx/loader/helpers.py": "cdcc85e070361c4753ef87f62170512e6acb17979526631e852f819f8d7e46ac",
+    "model/omni_reason/_vendor/ltx/loader/module_ops.py": "70f4a23a285fd174ddeec90580d0f73322f51ea72c54a40a57a1c99911196db8",
+    "model/omni_reason/_vendor/ltx/loader/primitives.py": "a3dd61df1931fe36f06df0242b1dec13676fd8fcbb90ec9f9f73327941728d0b",
+    "model/omni_reason/_vendor/ltx/loader/registry.py": "6f3ebbba9703d63c335826a46e6729c03a6aee1f54c1ee0b2084c18fc0336c1d",
+    "model/omni_reason/_vendor/ltx/loader/sd_ops.py": "8e5cf6f877d644b8b108a0e658cc77dc1714f26be31c0a36bf27bdbe3daca0d8",
+    "model/omni_reason/_vendor/ltx/loader/sft_loader.py": "8ac0cefdffaabb645a844c84ed4cd31bb6919e7cfe4405d5cfcf6b758616fc08",
+    "model/omni_reason/_vendor/ltx/loader/single_gpu_model_builder.py": "8015e63c7b978bbd715a6bf3c95998b246411a74e824710606bead0c3b265999",
+    "model/omni_reason/_vendor/ltx/model/__init__.py": "87e3d394821383eae774208bab37354e8f8953e05aaad5b6c1de1cf13c67d164",
+    "model/omni_reason/_vendor/ltx/model/common/__init__.py": "cb8fba39829d678da0acb0d343f03e9ffed44c4269109115c467b3115da48559",
+    "model/omni_reason/_vendor/ltx/model/common/normalization.py": "e0cc7179f1e00d8a517c8c8a61ee0f2f8dd6476fe21c69175b9fd57bc35e840b",
+    "model/omni_reason/_vendor/ltx/model/model_protocol.py": "a5f9129faf7cfb4c31f69be088f35eeca049d5a6f700e1e65e4c46ef6392a791",
+    "model/omni_reason/_vendor/ltx/model/transformer/__init__.py": "895a36fd217fd0b0d3dd9320f6b6e5abb0b4f4b1eee02b500545062e733b952b",
+    "model/omni_reason/_vendor/ltx/model/transformer/adaln.py": "e6fd025f97047300491feb02c23b1fc326a2d05474ccc25293dcd12b6120815d",
+    "model/omni_reason/_vendor/ltx/model/transformer/attention.py": "0d139f459f622db6622e6376ce5b72263117af2aca3942a1a9c31db5a48b9922",
+    "model/omni_reason/_vendor/ltx/model/transformer/feed_forward.py": "54bd6a8713f9a780e2ba03457aea1ad96cd7d9286462ed7f300a3cb9476530f3",
+    "model/omni_reason/_vendor/ltx/model/transformer/gelu_approx.py": "411cda521697663f14142fa7b3108cdc43bcc9392f5c8995e5b154a880cab8d8",
+    "model/omni_reason/_vendor/ltx/model/transformer/modality.py": "fd415df7c03fa9fd6b96d95af2e2ffc110bb3b287a7d8cfb0623da874d14ab6c",
+    "model/omni_reason/_vendor/ltx/model/transformer/model.py": "9c69f6141bcd98e127f91ee0cbe2f50eed612daf550587bb3617609edfc61fbb",
+    "model/omni_reason/_vendor/ltx/model/transformer/model_configurator.py": "842b651d4c5e474f95cf470293d4f772baf90b6a7f83cb2d9503271c9e8d3632",
+    "model/omni_reason/_vendor/ltx/model/transformer/ops.py": "1c1748890caefbbbae354bb2fdbfdbf82b4d21b9a43adb354cabafd78c968bad",
+    "model/omni_reason/_vendor/ltx/model/transformer/rope.py": "438e2a8890d8c6764c4c43ea9489f027a3391451a2097be83a5a62e24f849a32",
+    "model/omni_reason/_vendor/ltx/model/transformer/text_projection.py": "989cd23bfd6491328625a5850f8212afda855418570f1059b20377415b8b2e7a",
+    "model/omni_reason/_vendor/ltx/model/transformer/timestep_embedding.py": "3a75ff5ef6231bed408f10279a4fb3f0b76c7b027ebaf0aae8c0255fb5338b97",
+    "model/omni_reason/_vendor/ltx/model/transformer/transformer.py": "dd6cf34a582761d24c87c23d13f3625d70931118aa4d2f6c9f8f9b2204bda5eb",
+    "model/omni_reason/_vendor/ltx/model/transformer/transformer_args.py": "4a88583961e13179c245a709b00ca1a60d898a11ec7dedbc03ddd72c6bcbdfab",
+    "model/omni_reason/_vendor/ltx/model/video_vae/__init__.py": "b9d90684101146a136141e02d6202cad2366a1328099e12b23fa11f4d5c8bca9",
+    "model/omni_reason/_vendor/ltx/model/video_vae/convolution.py": "6e56e2955fe417676e42e684d6e5a17795108d7db106b1859e0b5b3eb1efafbf",
+    "model/omni_reason/_vendor/ltx/model/video_vae/enums.py": "9e9f9fc83f0f76ab1022576a52c65b5ba8dc99f5ad872e7de372333479d3bedd",
+    "model/omni_reason/_vendor/ltx/model/video_vae/memory_efficient_decode.py": "3903a1c5624dcc60b60369aa33b1b055385658dcf6124ffe9dfd26945d18de34",
+    "model/omni_reason/_vendor/ltx/model/video_vae/model_configurator.py": "a94dbba2e33110d035dbcd426e13668f5fc5a4ebdd5b0555c0ed1ce6df0b3aea",
+    "model/omni_reason/_vendor/ltx/model/video_vae/ops.py": "c1e0dbd37bf9131d2f2589d4d712e4224de067fb0b9d370424c2449dded6e02d",
+    "model/omni_reason/_vendor/ltx/model/video_vae/resnet.py": "df20565bf0e5538f03fd887dc1ff240053dea41d723b4a480adfcd586fc6aab4",
+    "model/omni_reason/_vendor/ltx/model/video_vae/sampling.py": "1dea756da9269d1552c0659c63cb88d960d957e7b54605f762113497aea0a614",
+    "model/omni_reason/_vendor/ltx/model/video_vae/tiling.py": "90b88001bab7fce32b57e54280c9e93ea6dbcc5c3ffb9eda431ce74c975b78a5",
+    "model/omni_reason/_vendor/ltx/model/video_vae/video_vae.py": "a7b0991a743b6dedd1a8f744293ea139f006bc1f3248f5a30bd4948bbab60735",
+    "model/omni_reason/_vendor/ltx/text_encoders/__init__.py": "c2d22b6df4c2298cdd872ded0636c4c710e7b52a638eac7df4bee330c085cc16",
+    "model/omni_reason/_vendor/ltx/text_encoders/gemma/__init__.py": "c4074c45bfd1d35b7a31a424eb9d776cbf449fbb82a3f00444ab5694282a930b",
+    "model/omni_reason/_vendor/ltx/text_encoders/gemma/config.py": "1f9d1af98f4822085692a3027aa9dce420b9cb3cba2eb9b3547db8a0e66a4df5",
+    "model/omni_reason/_vendor/ltx/text_encoders/gemma/embeddings_connector.py": "a40021ce42a0a16216fa9c83f1741eaa8b49b2dd86fb6361bc1c06c8ef7b6d89",
+    "model/omni_reason/_vendor/ltx/text_encoders/gemma/embeddings_processor.py": "04b1273f97d022c6406f117e2c8997cf1dfd8d61cc59aaf81ea980759ef98545",
+    "model/omni_reason/_vendor/ltx/text_encoders/gemma/encoders/__init__.py": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+    "model/omni_reason/_vendor/ltx/text_encoders/gemma/encoders/base_encoder.py": "653bb5c3825fb0a44e49e30c2716b1ab500d613fbc516d2a15ac03643a4428e4",
+    "model/omni_reason/_vendor/ltx/text_encoders/gemma/encoders/encoder_configurator.py": "25f4a63f7e1a45b309d4f62d60376a29f71b1e29ba8bfaf4326cd7695667ad76",
+    "model/omni_reason/_vendor/ltx/text_encoders/gemma/feature_extractor.py": "76c1a5975b31f3d2a47a29149ef7978024f213b6da0b09f2d94564895d3834d6",
+    "model/omni_reason/_vendor/ltx/text_encoders/gemma/tokenizer.py": "f9066522ea512b1b01e85a92352e48fed5e5071bf730812285833a3b896a4be7",
+    "model/omni_reason/_vendor/ltx/tiling.py": "2acd4b57523d3bd06c83aea3ebbf6b01fc5a0892db3e2825952bfb2df8a33af8",
+    "model/omni_reason/_vendor/ltx/types.py": "cacbd57e9324553cd8b6384dced060f707e9dfa2f0e7c1701ce50c9cf75cdd62",
+    "model/omni_reason/_vendor/ltx/utils.py": "d4acb090aa380165e47739ec5c9dc89d58e9ab2b20e7db06c45c1c7554ab4810",
+    "model/omni_reason/_vendor/reason/__init__.py": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+    "model/omni_reason/_vendor/reason/data/__init__.py": "02432aeadeb9f2e90dd798504551e607b7580ae9d4bb3fb7f45ed96d917844c8",
+    "model/omni_reason/_vendor/reason/data/encode.py": "315efd1de281a9d234721b0f435ecd138de02286412c53dd7c9ab88bd390f61a",
+    "model/omni_reason/_vendor/reason/data/media.py": "eb609b1a467f84a0c77952d2be737d5159315b80ffa01fa26980b4f99109c9c4",
+    "model/omni_reason/_vendor/reason/data/packing.py": "f25d074c736c886dc9962fdd1c95e92de7118e25ff5ad1fd91bc7d7540b4c58e",
+    "model/omni_reason/_vendor/reason/inference/__init__.py": "c52b54c01fe0f644db6f2a22b762e13c4a08c30b70d2e25fabb3ddd1415dfb08",
+    "model/omni_reason/_vendor/reason/inference/pipeline.py": "4e820fe986654e12f5397f942ac935253b43d942c724cff11f3c317529ed41b6",
+    "model/omni_reason/_vendor/reason/inference/sample.py": "e7bf4a91672c421350f917eded98576df61f4a89054f62ac51fe432162d9430e",
+    "model/omni_reason/_vendor/reason/model/__init__.py": "087ff19c782c01a6c65f2be028df5f94ce16dc98e1f7e26e4ce2e43b78db290a",
+    "model/omni_reason/_vendor/reason/model/diffusion.py": "d0d3fbba4f790fa5cbb93f26c848d832b44bf63c8be6b0804cded3321c38eead",
+    "model/omni_reason/_vendor/reason/model/model.py": "40242e6672c663d1dce38429c00f3198536f929a216796a8d77dfa8659df8a77",
+    "model/omni_reason/_vendor/reason/model/structural_embedding.py": "44a38fa59d73e744a92b7692458e1b0d834123971251c1db0f82fc8bd9182be7",
+    "model/omni_reason/_vendor/reason/model/text_connector.py": "20b2e79c2a29492c28308e3a1d9df496fb7350f26c9debdaae15a6cdfa67de96",
+    "model/omni_reason/_vendor/reason/model/text_pad.py": "a3d4c00d89af875234b72dc0c7713742d86cc5e765b08715dbc717a35db53be6",
+    "model/omni_reason/_vendor/reason/model/text_refine.py": "428aefcb8762cd4550cfc909250d74fef539e064b1b4d2315ae0dcf85148539c",
+    "model/omni_reason/_vendor/reason/model/transformer/__init__.py": "fd73f868122e4c8c558620b46bb61f8b4c6066196fee69ea0ea0aed58e4248de",
+    "model/omni_reason/_vendor/reason/model/transformer/adaln.py": "1124423b29569335aefe2362562fdc29dade6522c723855131009ed2ccb10331",
+    "model/omni_reason/_vendor/reason/model/transformer/attention.py": "5b66c1a6e022e3f2c5a9d5deb2197c99bbe0a4158d206ea0d2be8ef2be0b2954",
+    "model/omni_reason/_vendor/reason/model/transformer/patchify.py": "9eb84852e55f091df54b344bad7b4cabdaf663cdbf88dbedf05758aed9eab135",
+    "model/omni_reason/_vendor/reason/model/transformer/rope.py": "78083dbf43351a760a3b0935aff4da11b27f11e5fc800816f5b064f001843fc9",
+    "model/omni_reason/_vendor/reason/model/transformer/timestep.py": "bae4af36cd120700660d2f372dd7240fe3668b5622eee8b35643e6bf0e85e434",
+    "model/omni_reason/_vendor/reason/model/transformer/transformer.py": "2749731c60cfa763d6ed74e0a6f7d2b5eebc024cc3080e6b14d1eea75c11c08d",
+    "model/omni_reason/_vendor/reason/model/vae/__init__.py": "9788058db91d95c42d1fb63c9a29cf663a0547334c4775c593d0c600c14908d7",
+    "model/omni_reason/_vendor/reason/model/vae/video_vae.py": "0a2243dcfc14c134cae16cca318dbdc1960390e37d8ab8a2e8eba95a2296c08f",
+    "model/omni_reason/assets.py": "db458344f3925a78af27bc44204dd889a6d99623cd3703e1ebf10e86cb320f03",
+    "model/omni_reason/cli.py": "3f13a1cf3447ea66580b506aef8cbe137e2ae435b2a08d210c3e157960ef18fb",
+    "model/omni_reason/components.py": "bcb916156feeafe4fbf13321416e55667c60db2197381a8ab33eeb9855450cb1",
+    "model/omni_reason/diagnostics.py": "08f93aa44de883c75ce4b11533fde0b1a424193f748bdabb237f733e69b32609",
+    "model/omni_reason/neuron/__init__.py": "1fe2f713f6c9b9e840f859767a75b7975115289991ec3e850d74d7f1b25868f6",
+    "model/omni_reason/neuron/cfg_parallel.py": "eb71f2f9fe29f717d283ed02b56cf961fc85ca79569592d6cfa11bdbf28d5197",
+    "model/omni_reason/neuron/compute.py": "7d7675cbe7fdc529decc7ff71f28cd6e45cec8d25494d1a80a9b0029d7e5ed77",
+    "model/omni_reason/neuron/conditioning.py": "6e4edb618736756faf761aa0d54787178e47b3afc9484829648c268cf8118853",
+    "model/omni_reason/neuron/engine.py": "879959892a15e9b73af42acddfeed0e1817f2dab7b1533fff08bc336571a0c20",
+    "model/omni_reason/neuron/interface.py": "bfbabce2aaa8a0281a5c197549c8bf46064b9529eab79196ac59a05e098fd463",
+    "model/omni_reason/neuron/progress.py": "f9a99c687810948a1e73a4eb61fee362a641b9c3c1c0528eab9f2ed4174df993",
+    "model/omni_reason/neuron/resident.py": "d896e26548956828ed8fbe4dac165c4032262adff4b5583223798039c6ca2157",
+    "model/omni_reason/neuron/runner.py": "e0e6d45fab5c971a742aabfcc597f692ee568d502c0cdeceac8586f56907eda0",
+    "model/omni_reason/neuron/sequence_parallel.py": "3fe278576c579b2c59a0d412616a533524bd92cad44ba1565121e3a2fc11255f",
+    "model/omni_reason/neuron/topology.py": "fbb93a0b3f0edccc4ff870108fbd4bb8eb908da1a1cdff7bf6a8fe645d6868c9",
+    "model/omni_reason/notices.py": "c08db92cc5573797dd9dd84f5d582e60b35cf0481150c8830977ec46c9e4957c",
+    "model/omni_reason/optimization.py": "2086e5e99c4bf7871415020b8967cacb580b8889373b8f441b794dae09504b72",
+    "model/omni_reason/pipeline.py": "b58c8af2a5e1bbc0b6b7fa9756cd08dd109a86c3733d6cc34704acc02d36e969",
+    "model/omni_reason/resources/assets.json": "61442f555f99e821a5252185a59fe88afd9378dbfbed976db5ff16c179fd8c96",
+    "model/omni_reason/resources/examples.json": "ec98bf9136b08931a9e162c2fa2eb12e80f912808a51fd6aac16237aeac5b827",
+    "model/omni_reason/resources/licenses.json": "9809a4671f1a758df817d053ac3ae3b12a099e0bcc38f071d711a81c130bca96",
+    "model/omni_reason/resources/licenses/GEMMA-PROHIBITED-USE.txt": "466eff6466de42669c2aed017b74ec0b39a8a3ca7542673d01eeb7cce85d9d06",
+    "model/omni_reason/resources/licenses/LICENSE-APACHE-2.0.txt": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+    "model/omni_reason/resources/licenses/LICENSE-GEMMA.txt": "3749ff895a011493a5b820d1fc196d7239d64ecea522225e8139ad1c10ad06cc",
+    "model/omni_reason/resources/licenses/LICENSE-LTX.txt": "7c8ef302fa1444a3a5650c2dfa09c6927a52b233202431023abb32519f354397",
+    "model/omni_reason/resources/licenses/NOTICE.txt": "09914e1e667e913ed9525374d9fa7d222fae2a52f2c149a4420756da903c137b",
+    "model/omni_reason/resources/weights.json": "f4cfcd7c77dd169f7c3e8cfef3fa0e66bd71a81253795af1d72461e687ad61cd",
+    "model/omni_reason/settings.py": "99e29304437b7f18e33c92164f2dafbddbd96ef5e4d18f251a9ed7a6e68435a9",
+    "training/Dockerfile": "69028b4ea5accad180091c4259ebfa7b4677b9413f27d0bd89f0a08c17919e75",
+    "training/Dockerfile.dockerignore": "46710582b15a07b662ffcea706d5f5658393e4875817959aca41edfffc3257c7",
+    "training/configs/trainium.yaml": "d72b7da7f933456431b902d478cdfc66a5ac3f9603445d7651bbc5450c2a5581",
+    "training/neuron.sh": "b8d460fbd9a8ef090521f57f778f552b22c6b2c8f37b829be068ad318c8e35ff",
+    "training/omni_reason_training/__init__.py": "f905382591eedfe15b2c7459cb89b3627b32c6311efd627df8a357dd4c811251",
+    "training/omni_reason_training/cli.py": "a87d28cdb503ae926d26ff5fcc6ca959377c9c4abae5b6f1ec4d9779a056ec34",
+    "training/omni_reason_training/core/__init__.py": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+    "training/omni_reason_training/core/checkpoint.py": "3480eac44b871260f66562a778a19cbf5ce38452620b1922ce665c8e8978a7bd",
+    "training/omni_reason_training/core/grad_clip.py": "244ee735e655ca7ab5a858c2c8ead043dd10ce28bd37ba42890c90d9f008cbdb",
+    "training/omni_reason_training/core/sigma_samplers.py": "9b8fc363c0a91ce1bcfe0a3607f5a06934553c0da7f3fb1307d28484164db677",
+    "training/omni_reason_training/core/task_losses.py": "f997d0033aeeae195f52db8b73aae535066ba3cde004841c4e54e7875c7db49e",
+    "training/omni_reason_training/core/train.py": "4925d773735e8c86c66bc37ab2841233169e7e802fc549ec18e8b18178e3f079",
+    "training/omni_reason_training/data/__init__.py": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+    "training/omni_reason_training/data/dataset.py": "2febd325357dc129fdfa76c5c1f2eb515cc40f01edde1e1f84f2aef30073dbcd",
+    "training/omni_reason_training/data/even_sampling.py": "df586ec61ba7c9bf6df7e1954031eea3b7ac071b398921527678723859e6e56d",
+    "training/omni_reason_training/encoding.py": "0270d8a20074330541f46d8b9c3420541c2a31c750a90959ec58da9fefbe5321",
+    "training/omni_reason_training/engine/__init__.py": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+    "training/omni_reason_training/engine/allocation.py": "8c8b9477527fb09b5f4af4cbdcf759d89075ff31173ba9ccac3a9500f9af8d0f",
+    "training/omni_reason_training/engine/checkpoint.py": "97ced738cd190603706fd31a04473b338fa7eb406df92157da0d45b7099d4a38",
+    "training/omni_reason_training/engine/common.py": "16085dfdf8f01ba56be93d762ce996f6c21f682de2901c5a084976eee9d287ee",
+    "training/omni_reason_training/engine/conditioning.py": "a4e1e9cfce45f6c4f715a189c65f8624acc83259c39f67afa288a570f6740c85",
+    "training/omni_reason_training/engine/config.py": "fe2e1475f3528eabf37e2c636067f750e26f371aaa3e85702d243f7e8d967327",
+    "training/omni_reason_training/engine/control.py": "cfe3cd27a8d7535662c7038f773d9cd71963a9d0639ccc3bdba0e081401b1215",
+    "training/omni_reason_training/engine/controller.py": "88a42bf1ff0144263b71711295974abb5da5dc83b8222102b1fea21055500a5b",
+    "training/omni_reason_training/engine/diagnostics.py": "5a8b9d6f6bb0bddfd34aa1efaf0c68486a664a334eb6b276a295f736c8f868e2",
+    "training/omni_reason_training/engine/entry.py": "4180feefd46cbbf7f040b5bbe6e6f4fd291f9a46ff187bc7ba97a3779bc21c06",
+    "training/omni_reason_training/engine/phase.py": "8fd14ce9547cfb6fbaa441bb6cd413ef5b623dc3f1a8ad3560564a6c0edaa9a3",
+    "training/omni_reason_training/engine/recovery.py": "59bef065650383d94517e587e94525dae76b421876bc1e1667b714e2077dcb3d",
+    "training/omni_reason_training/engine/runtime.py": "4eeb6c0b8a6faba6bd0d513846e76b238f1d32463ae7fa3c9732c3198b4545db",
+    "training/omni_reason_training/engine/update_diagnostics.py": "a4a01861e3e363b023a7169971d2da056f85375d133df8d7a80bad30c23ade50",
+    "training/omni_reason_training/exporting.py": "14ef567c1fda30b042dc209af76194b2c8ae82f71c5f448a1fb83e3736d6f7eb",
+    "training/omni_reason_training/launcher.py": "4825f3f54892eccbf22fff21b2c436bfa778e6660f12aa84410b41ee956892d4",
+    "training/omni_reason_training/parallel/__init__.py": "ed4f769ae69007956e461e3748ff5dc51c19a05608c81365811739ca33fcabf3",
+    "training/omni_reason_training/parallel/direct_pack.py": "2e7101f4cc4f0db8c13a3bd970e6419714781ea7921f73ce38a0f76c354d94c5",
+    "training/omni_reason_training/parallel/fsdp.py": "0e20109a22bf45b7b0bc3cd14b092258502f66f5e4fe86a0ddde3d6703e2fd5c",
+    "training/omni_reason_training/parallel/mesh.py": "68009dfd61e07ac2d439b78816b2e502b905b591565ebd58a8cbe942e882927d",
+    "training/omni_reason_training/parallel/neuron_cat_patch.py": "d53ffd50705c5f089c585dc02b81688e6522864d517a88bd2bf4697c3a0d75c7",
+    "training/omni_reason_training/parallel/replica_sync.py": "fc99714807bf4b16c375dc91b3d089951c7a4e64f7f0951a0511c9924adc80ae",
+    "training/omni_reason_training/parallel/selective_pack.py": "0472b91f2447e52c9ffe52cde050f1a7cca8045220667b334307d17dc8051585",
+    "training/omni_reason_training/parallel/sp.py": "dba2f7a5ad1f15873468e9901fe22b8c12245bee7c4dab92ee0344aa3600a3a4",
+    "training/omni_reason_training/parallel/tp.py": "d1ba0f10cce215c0b8d6fa85a05a8053fa342d1205f6cb8eb08e1fcfbac34c3c",
+    "training/omni_reason_training/refiner.py": "66fc5f6a4b252d5f480170076108823e019aa845937521d355766c5491d8de16",
+    "training/omni_reason_training/settings.py": "e0ac2e368be5137ebb1025dd0fd5051879329527c5f92d2614feab628467dbc3",
+    "training/omni_reason_training/weights.py": "64d745576c11d3a5d0c2f934774ff222da60cd8a1f2b472299e780338bba7c78",
+    "training/omni_reason_training/worker.py": "d8239d6a28b992885b461cf5384e33c92ed1b40ed358fccfe92ed058acc85862",
+    "training/pyproject.toml": "3cb8d11048a12dd4cf99528b01f3c96b6cf598d5fa8e9289f4ed37ffc9307dce",
+    "training/run.py": "38b7dfcaa750fd92277e550a2727bdbc2e41a595f3092b85aef1ffd9f6b6fba0",
+    "training/tests/test_export.py": "564a85d524dbc15e4c7d35f38e1b7ca17452aaa317a89af33ebcfe3a4e56f3c1",
+    "training/tests/test_recovery.py": "96d61cb43f5eb3a1debecb9ca3269bf70b658a635588fb5f1538d6b9030726ae",
+    "training/tests/test_weights.py": "3f6325b8b4b30ef93b3593530694a80ffce8c05d822a902dd1346799ff4c15f9"
+  },
+  "model_asset_manifest_sha256": "61442f555f99e821a5252185a59fe88afd9378dbfbed976db5ff16c179fd8c96",
+  "weights_and_examples_unchanged": true,
+  "cuda_computation_unchanged": true,
+  "environment": {
+    "trainium": "Trainium2, LNC2, four logical ranks per chip; fixed Dockerfile.neuron",
+    "single_chip_host": "trn2.3xlarge, 96 GiB HBM, 124 GiB usable host memory",
+    "multi_chip_host": "trn2.48xlarge, 16 physical chips; explicit isolated layouts",
+    "cuda": {
+      "host": "g7e.4xlarge",
+      "accelerator": "NVIDIA RTX PRO 6000 Blackwell Server, 96 GB",
+      "torch": "2.11.0+cu130"
+    }
+  },
+  "installed_contract_tests": {
+    "cuda": 44,
+    "neuron": 44
+  },
+  "trainium": {
+    "chip_counts": [
+      1,
+      2,
+      4,
+      8,
+      16
+    ],
+    "engine_generations": 25,
+    "single_chip_cli_generation": true,
+    "cases": [
+      "robot-25",
+      "colorization-49",
+      "robot-97"
+    ],
+    "all_rank_agreement": true,
+    "historical_same_layout_latents_exact": true,
+    "repeated_robot25_raw_pixels_exact": true,
+    "rows": [
+      {
+        "chips": 1,
+        "case": "robot-25",
+        "sampling_seconds": 16.748514236999995,
+        "processing_seconds": 30.933073430000036,
+        "latent_sha256": "aba95247a7d36c20b2e3d7d43f696053c3e1b15e9b9cbd1580911e50930ad0d4",
+        "raw_pixel_sha256": "3baaeadfd25846f1d945643b87421576385280ff34158b9e13a44f2112328fea",
+        "rank_count": 4
+      },
+      {
+        "chips": 1,
+        "case": "robot-25",
+        "sampling_seconds": 12.059372139000061,
+        "processing_seconds": 18.718549651999865,
+        "latent_sha256": "aba95247a7d36c20b2e3d7d43f696053c3e1b15e9b9cbd1580911e50930ad0d4",
+        "raw_pixel_sha256": "3baaeadfd25846f1d945643b87421576385280ff34158b9e13a44f2112328fea",
+        "rank_count": 4
+      },
+      {
+        "chips": 1,
+        "case": "colorization-49",
+        "sampling_seconds": 87.43026163400009,
+        "processing_seconds": 110.71705517700002,
+        "latent_sha256": "2a79d98c6d40b2cdb578f8b31c4f2efd165c2957be8a7e224d90208c881dfe34",
+        "raw_pixel_sha256": "4f62aa888bc71928b7239b74ba0a5f5363f4ea5cc8dc329bd686bfcf9ec78b94",
+        "rank_count": 4
+      },
+      {
+        "chips": 1,
+        "case": "robot-97",
+        "sampling_seconds": 111.84787610099988,
+        "processing_seconds": 150.96689849099994,
+        "latent_sha256": "0bbc5d48dc9586e2e6194a9828c12c1a7af0007715aadb7f36fce85885aa38e0",
+        "raw_pixel_sha256": "7cfa5a579a6d8c425099c0229701c46ee3870fac0811d20231caf6313625492a",
+        "rank_count": 4
+      },
+      {
+        "chips": 1,
+        "case": "robot-25",
+        "sampling_seconds": 12.055131243999995,
+        "processing_seconds": 18.71789020799997,
+        "latent_sha256": "aba95247a7d36c20b2e3d7d43f696053c3e1b15e9b9cbd1580911e50930ad0d4",
+        "raw_pixel_sha256": "3baaeadfd25846f1d945643b87421576385280ff34158b9e13a44f2112328fea",
+        "rank_count": 4
+      },
+      {
+        "chips": 2,
+        "case": "robot-25",
+        "sampling_seconds": 41.44267453300006,
+        "processing_seconds": 63.95542294800009,
+        "latent_sha256": "aba95247a7d36c20b2e3d7d43f696053c3e1b15e9b9cbd1580911e50930ad0d4",
+        "raw_pixel_sha256": "3baaeadfd25846f1d945643b87421576385280ff34158b9e13a44f2112328fea",
+        "rank_count": 8
+      },
+      {
+        "chips": 2,
+        "case": "robot-25",
+        "sampling_seconds": 7.247629055000061,
+        "processing_seconds": 16.91484896199995,
+        "latent_sha256": "aba95247a7d36c20b2e3d7d43f696053c3e1b15e9b9cbd1580911e50930ad0d4",
+        "raw_pixel_sha256": "3baaeadfd25846f1d945643b87421576385280ff34158b9e13a44f2112328fea",
+        "rank_count": 8
+      },
+      {
+        "chips": 2,
+        "case": "colorization-49",
+        "sampling_seconds": 53.07061588599993,
+        "processing_seconds": 88.07780296299995,
+        "latent_sha256": "2a79d98c6d40b2cdb578f8b31c4f2efd165c2957be8a7e224d90208c881dfe34",
+        "raw_pixel_sha256": "4f62aa888bc71928b7239b74ba0a5f5363f4ea5cc8dc329bd686bfcf9ec78b94",
+        "rank_count": 8
+      },
+      {
+        "chips": 2,
+        "case": "robot-97",
+        "sampling_seconds": 66.34124283799997,
+        "processing_seconds": 121.20729390700001,
+        "latent_sha256": "0bbc5d48dc9586e2e6194a9828c12c1a7af0007715aadb7f36fce85885aa38e0",
+        "raw_pixel_sha256": "7cfa5a579a6d8c425099c0229701c46ee3870fac0811d20231caf6313625492a",
+        "rank_count": 8
+      },
+      {
+        "chips": 2,
+        "case": "robot-25",
+        "sampling_seconds": 7.252040555000008,
+        "processing_seconds": 19.215227770999945,
+        "latent_sha256": "aba95247a7d36c20b2e3d7d43f696053c3e1b15e9b9cbd1580911e50930ad0d4",
+        "raw_pixel_sha256": "3baaeadfd25846f1d945643b87421576385280ff34158b9e13a44f2112328fea",
+        "rank_count": 8
+      },
+      {
+        "chips": 4,
+        "case": "robot-25",
+        "sampling_seconds": 22.80010220700001,
+        "processing_seconds": 49.93507716699992,
+        "latent_sha256": "aba95247a7d36c20b2e3d7d43f696053c3e1b15e9b9cbd1580911e50930ad0d4",
+        "raw_pixel_sha256": "3baaeadfd25846f1d945643b87421576385280ff34158b9e13a44f2112328fea",
+        "rank_count": 16
+      },
+      {
+        "chips": 4,
+        "case": "robot-25",
+        "sampling_seconds": 6.092489959999966,
+        "processing_seconds": 14.410769708000089,
+        "latent_sha256": "aba95247a7d36c20b2e3d7d43f696053c3e1b15e9b9cbd1580911e50930ad0d4",
+        "raw_pixel_sha256": "3baaeadfd25846f1d945643b87421576385280ff34158b9e13a44f2112328fea",
+        "rank_count": 16
+      },
+      {
+        "chips": 4,
+        "case": "colorization-49",
+        "sampling_seconds": 33.781527611,
+        "processing_seconds": 71.04789680599993,
+        "latent_sha256": "6c82db069073657574a12cf49a34ca495bf161f3382da37c4737cd1984022f57",
+        "raw_pixel_sha256": "82cc2bda040ea1b51f8c93096d2f77c17f9aebfd291cd2d1f77d621912b60bfe",
+        "rank_count": 16
+      },
+      {
+        "chips": 4,
+        "case": "robot-97",
+        "sampling_seconds": 41.24474760099997,
+        "processing_seconds": 92.2616176439999,
+        "latent_sha256": "dc133710fffe6e81633b838d6339f94b9451fbd00e3741d2a807d652ee07e7b7",
+        "raw_pixel_sha256": "730550bff8423dd1e5b3551f9013134da58fc6cabc80590bd6340d54f0f518f5",
+        "rank_count": 16
+      },
+      {
+        "chips": 4,
+        "case": "robot-25",
+        "sampling_seconds": 5.835514699999976,
+        "processing_seconds": 14.11087157299994,
+        "latent_sha256": "aba95247a7d36c20b2e3d7d43f696053c3e1b15e9b9cbd1580911e50930ad0d4",
+        "raw_pixel_sha256": "3baaeadfd25846f1d945643b87421576385280ff34158b9e13a44f2112328fea",
+        "rank_count": 16
+      },
+      {
+        "chips": 8,
+        "case": "robot-25",
+        "sampling_seconds": 18.894096151000213,
+        "processing_seconds": 40.03484795300005,
+        "latent_sha256": "ab49b0bfb9cc3dbf5b56876f38ba1798d919ffb3a6272ab6fff633065ef0daab",
+        "raw_pixel_sha256": "34b0f4dae86b1012bc3df2232db6a9ee4e7643929c3f8cb571f92293bd3c894c",
+        "rank_count": 32
+      },
+      {
+        "chips": 8,
+        "case": "robot-25",
+        "sampling_seconds": 3.649782899999991,
+        "processing_seconds": 12.813425794000068,
+        "latent_sha256": "ab49b0bfb9cc3dbf5b56876f38ba1798d919ffb3a6272ab6fff633065ef0daab",
+        "raw_pixel_sha256": "34b0f4dae86b1012bc3df2232db6a9ee4e7643929c3f8cb571f92293bd3c894c",
+        "rank_count": 32
+      },
+      {
+        "chips": 8,
+        "case": "colorization-49",
+        "sampling_seconds": 24.268889626999908,
+        "processing_seconds": 61.5500003730001,
+        "latent_sha256": "056265d8388f6a8ea4f7cf7ce0decb8167db1e87914032348a835f306ee366ae",
+        "raw_pixel_sha256": "4bb20fe49191fb49499710fe96bb142957efad265050f835b291b639ee251eff",
+        "rank_count": 32
+      },
+      {
+        "chips": 8,
+        "case": "robot-97",
+        "sampling_seconds": 27.58518730300011,
+        "processing_seconds": 77.65618756499998,
+        "latent_sha256": "fefd8ab16cb4d9019262977451dd6c57f4f99d94e08cc01793564ca64204ae08",
+        "raw_pixel_sha256": "79b9d99a78c1e78d9ede460c0b7682177210dec94e3632789c71e6189ed4bea8",
+        "rank_count": 32
+      },
+      {
+        "chips": 8,
+        "case": "robot-25",
+        "sampling_seconds": 3.6538027829999464,
+        "processing_seconds": 12.910742310999922,
+        "latent_sha256": "ab49b0bfb9cc3dbf5b56876f38ba1798d919ffb3a6272ab6fff633065ef0daab",
+        "raw_pixel_sha256": "34b0f4dae86b1012bc3df2232db6a9ee4e7643929c3f8cb571f92293bd3c894c",
+        "rank_count": 32
+      },
+      {
+        "chips": 16,
+        "case": "robot-25",
+        "sampling_seconds": 20.083063448000075,
+        "processing_seconds": 45.34456470500004,
+        "latent_sha256": "1b23bdacbd1f9cdc8d895e81df668d5fb663b32820b0e39f2cb5027b83a44b78",
+        "raw_pixel_sha256": "f6b898750b361973c24353a250ea62cdc85c34d98e87704c7230ad813db2b003",
+        "rank_count": 64
+      },
+      {
+        "chips": 16,
+        "case": "robot-25",
+        "sampling_seconds": 3.389389316000006,
+        "processing_seconds": 12.514392094999948,
+        "latent_sha256": "1b23bdacbd1f9cdc8d895e81df668d5fb663b32820b0e39f2cb5027b83a44b78",
+        "raw_pixel_sha256": "f6b898750b361973c24353a250ea62cdc85c34d98e87704c7230ad813db2b003",
+        "rank_count": 64
+      },
+      {
+        "chips": 16,
+        "case": "colorization-49",
+        "sampling_seconds": 21.6491315400001,
+        "processing_seconds": 59.15469163600005,
+        "latent_sha256": "601ae0898fc8571b822855c49714d38bb28ece426635dfd5aad8ec48a50644d1",
+        "raw_pixel_sha256": "4417d2071c220c9788e0d80061a2ff2daa2368a7be95356be88cdf3c76ba37cf",
+        "rank_count": 64
+      },
+      {
+        "chips": 16,
+        "case": "robot-97",
+        "sampling_seconds": 22.085191718000033,
+        "processing_seconds": 69.16344279700002,
+        "latent_sha256": "9c31712f89615a23f8ef7ee710bf973b8a67b9977c16ce87e5ec85069b60bf37",
+        "raw_pixel_sha256": "b27cf6771b65f338551504e08bb9bb21ec491a3768a9cd0daa66bdbbe8989fbe",
+        "rank_count": 64
+      },
+      {
+        "chips": 16,
+        "case": "robot-25",
+        "sampling_seconds": 3.4044578839998394,
+        "processing_seconds": 15.115150674999995,
+        "latent_sha256": "1b23bdacbd1f9cdc8d895e81df668d5fb663b32820b0e39f2cb5027b83a44b78",
+        "raw_pixel_sha256": "f6b898750b361973c24353a250ea62cdc85c34d98e87704c7230ad813db2b003",
+        "rank_count": 64
+      }
+    ],
+    "timing_scope": "Acceptance invocations include initial shape compilation; processing includes CPU encode/decode and saving. Use E.2 for formal warm statistics."
+  },
+  "cuda": {
+    "installed_cli_outputs": [
+      {
+        "case": "robot-25",
+        "video_sha256": "d4be481b4da3a58a365f029ab6dd3c63bafef80ed9870c611307e032423bec17",
+        "probe": {
+          "width": 448,
+          "height": 256,
+          "r_frame_rate": "24/1",
+          "nb_read_frames": "25"
+        }
+      },
+      {
+        "case": "colorization-49",
+        "video_sha256": "b2f224d96a25f6838763fb13e4b0f72998be059cdb7b4c6b9c916aa0ef9c37a4",
+        "probe": {
+          "width": 448,
+          "height": 256,
+          "r_frame_rate": "24/1",
+          "nb_read_frames": "49"
+        }
+      },
+      {
+        "case": "robot-97",
+        "video_sha256": "4ed9697f46832c1029cb9e8c95332e102a3f8e6414221ab14f2d10f3c6ba0ca2",
+        "probe": {
+          "width": 448,
+          "height": 256,
+          "r_frame_rate": "24/1",
+          "nb_read_frames": "97"
+        }
+      }
+    ],
+    "standard_public_measurement_entry": {
+      "status": "PASS",
+      "benchmark_entry": "paper/experiments/hardware-scaling/run.py cuda",
+      "all_six_latents_match_frozen_standard_cuda": true,
+      "warm_sampling_seconds": {
+        "robot-25": 9.334426354000016,
+        "colorization-49": 26.772875637000084,
+        "robot-97": 38.39336459200001
+      },
+      "new_task_success_evaluation": false
+    },
+    "default_and_optional_computation_preserved": [
+      {
+        "path": "model/omni_reason/pipeline.py",
+        "sha256": "b58c8af2a5e1bbc0b6b7fa9756cd08dd109a86c3733d6cc34704acc02d36e969",
+        "matches_prior_release": true
+      },
+      {
+        "path": "model/omni_reason/optimization.py",
+        "sha256": "2086e5e99c4bf7871415020b8967cacb580b8889373b8f441b794dae09504b72",
+        "matches_prior_release": true
+      },
+      {
+        "path": "model/omni_reason/settings.py",
+        "sha256": "99e29304437b7f18e33c92164f2dafbddbd96ef5e4d18f251a9ed7a6e68435a9",
+        "matches_prior_release": true
+      }
+    ],
+    "pixel_comparison_scope": "New CLI media were decoded and inspected; lossy MP4 bytes are not a raw decoder tensor comparison. Existing default/optional-mode fidelity evidence remains in 2026-11-16-model-compute.json."
+  },
+  "public_measurement_entry": {
+    "passed": true,
+    "historical_layout_latents_exact": true,
+    "public_entry": true,
+    "rows_by_chips": {
+      "1": 6,
+      "16": 6
+    }
+  },
+  "scientific_records": "paper/experiments/hardware-scaling",
+  "paper_statistics_replaced": false,
+  "task_success_evaluation_rerun": false,
+  "production_deployed": false
+}

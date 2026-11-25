@@ -1,0 +1,2 @@
+# Python 3.10+ standard library only.
+# System dependencies: FFmpeg and FFprobe with libx264 support.

@@ -1,0 +1,2729 @@
+{
+  "date": "2026-11-03",
+  "source": {
+    "file": "2026-11-02-base-and-data-scale-integration/2026-11-02-integrated-results.json",
+    "sha256": "97aba64e5818e37e9cd87c05aa262d637682a2aa67edabec01d5b8cf9c70b9cf"
+  },
+  "rows": [
+    {
+      "task_key": "tv2v:Task_1",
+      "set": "Main",
+      "modality": "tv2v",
+      "family": "P",
+      "sub_capability": "P1",
+      "title": "Medical structure and lesion highlighting"
+    },
+    {
+      "task_key": "tv2v:Task_6",
+      "set": "Main",
+      "modality": "tv2v",
+      "family": "P",
+      "sub_capability": "P1",
+      "title": "Driving-scene semantic segmentation"
+    },
+    {
+      "task_key": "tv2v:Task_115",
+      "set": "Main",
+      "modality": "tv2v",
+      "family": "P",
+      "sub_capability": "P1",
+      "title": "Aligned semantic segmentation"
+    },
+    {
+      "task_key": "tv2v:Task_157",
+      "set": "Main",
+      "modality": "tv2v",
+      "family": "P",
+      "sub_capability": "P1",
+      "title": "Hand and interaction-object segmentation"
+    },
+    {
+      "task_key": "tv2v:Task_163",
+      "set": "Main",
+      "modality": "tv2v",
+      "family": "P",
+      "sub_capability": "P1",
+      "title": "Fine-boundary video matting"
+    },
+    {
+      "task_key": "tv2v:Task_244",
+      "set": "Additional",
+      "modality": "tv2v",
+      "family": "P",
+      "sub_capability": "P1",
+      "title": "Manipulated-face highlighting"
+    },
+    {
+      "task_key": "tv2v:Task_264",
+      "set": "Main",
+      "modality": "tv2v",
+      "family": "P",
+      "sub_capability": "P1",
+      "title": "Visible-robot segmentation"
+    },
+    {
+      "task_key": "tv2v:Task_350",
+      "set": "Additional",
+      "modality": "tv2v",
+      "family": "P",
+      "sub_capability": "P1",
+      "title": "Traffic-facility annotation"
+    },
+    {
+      "task_key": "tv2v:Task_395",
+      "set": "Main",
+      "modality": "tv2v",
+      "family": "P",
+      "sub_capability": "P1",
+      "title": "Persistent moving-foreground masks"
+    },
+    {
+      "task_key": "tv2v:Task_471",
+      "set": "Main",
+      "modality": "tv2v",
+      "family": "P",
+      "sub_capability": "P1",
+      "title": "Moving cable and hose segmentation"
+    },
+    {
+      "task_key": "rv2v:Task_616",
+      "set": "Additional",
+      "modality": "rv2v",
+      "family": "P",
+      "sub_capability": "P1",
+      "title": "Echocardiography state visualization"
+    },
+    {
+      "task_key": "tv2v:Task_619",
+      "set": "Additional",
+      "modality": "tv2v",
+      "family": "P",
+      "sub_capability": "P1",
+      "title": "CAD primitive recoloring"
+    },
+    {
+      "task_key": "tv2v:Task_647",
+      "set": "Main",
+      "modality": "tv2v",
+      "family": "P",
+      "sub_capability": "P1",
+      "title": "Road-pothole segmentation"
+    },
+    {
+      "task_key": "tv2v:Task_239",
+      "set": "Main",
+      "modality": "tv2v",
+      "family": "P",
+      "sub_capability": "P2",
+      "title": "Document layout and counting"
+    },
+    {
+      "task_key": "tv2v:Task_246",
+      "set": "Additional",
+      "modality": "tv2v",
+      "family": "P",
+      "sub_capability": "P2",
+      "title": "Surface-material identification"
+    },
+    {
+      "task_key": "tv2v:Task_331",
+      "set": "Main",
+      "modality": "tv2v",
+      "family": "P",
+      "sub_capability": "P2",
+      "title": "Tool and target highlighting"
+    },
+    {
+      "task_key": "rv2v:Task_383",
+      "set": "Additional",
+      "modality": "rv2v",
+      "family": "P",
+      "sub_capability": "P2",
+      "title": "Instruction-to-action matching"
+    },
+    {
+      "task_key": "tv2v:Task_461",
+      "set": "Additional",
+      "modality": "tv2v",
+      "family": "P",
+      "sub_capability": "P2",
+      "title": "Video question answering"
+    },
+    {
+      "task_key": "rv2v:Task_527",
+      "set": "Additional",
+      "modality": "rv2v",
+      "family": "P",
+      "sub_capability": "P2",
+      "title": "Field-guide bird localization"
+    },
+    {
+      "task_key": "tv2v:Task_552",
+      "set": "Additional",
+      "modality": "tv2v",
+      "family": "P",
+      "sub_capability": "P2",
+      "title": "Street-view city identification"
+    },
+    {
+      "task_key": "tv2v:Task_566",
+      "set": "Additional",
+      "modality": "tv2v",
+      "family": "P",
+      "sub_capability": "P2",
+      "title": "Description selection"
+    },
+    {
+      "task_key": "tv2v:Task_146",
+      "set": "Additional",
+      "modality": "tv2v",
+      "family": "P",
+      "sub_capability": "P3",
+      "title": "Action-interval timeline"
+    },
+    {
+      "task_key": "tv2v:Task_282",
+      "set": "Additional",
+      "modality": "tv2v",
+      "family": "P",
+      "sub_capability": "P3",
+      "title": "Action-onset title insertion"
+    },
+    {
+      "task_key": "tv2v:Task_308",
+      "set": "Main",
+      "modality": "tv2v",
+      "family": "P",
+      "sub_capability": "P3",
+      "title": "Repetitive-action counting"
+    },
+    {
+      "task_key": "tv2v:Task_338",
+      "set": "Additional",
+      "modality": "tv2v",
+      "family": "P",
+      "sub_capability": "P3",
+      "title": "Industrial-smoke classification"
+    },
+    {
+      "task_key": "tv2v:Task_345",
+      "set": "Additional",
+      "modality": "tv2v",
+      "family": "P",
+      "sub_capability": "P3",
+      "title": "Language-based temporal localization"
+    },
+    {
+      "task_key": "tv2v:Task_353",
+      "set": "Main",
+      "modality": "tv2v",
+      "family": "P",
+      "sub_capability": "P3",
+      "title": "Chain-reaction trigger ordering"
+    },
+    {
+      "task_key": "tv2v:Task_360",
+      "set": "Additional",
+      "modality": "tv2v",
+      "family": "P",
+      "sub_capability": "P3",
+      "title": "Building lifecycle annotation"
+    },
+    {
+      "task_key": "tv2v:Task_365",
+      "set": "Additional",
+      "modality": "tv2v",
+      "family": "P",
+      "sub_capability": "P3",
+      "title": "Fine-grained human-object action labels"
+    },
+    {
+      "task_key": "rv2v:Task_375",
+      "set": "Main",
+      "modality": "rv2v",
+      "family": "P",
+      "sub_capability": "P3",
+      "title": "Robot subgoal progress"
+    },
+    {
+      "task_key": "tv2v:Task_380",
+      "set": "Main",
+      "modality": "tv2v",
+      "family": "P",
+      "sub_capability": "P3",
+      "title": "Two-mouse interaction analysis"
+    },
+    {
+      "task_key": "rv2v:Task_389",
+      "set": "Additional",
+      "modality": "rv2v",
+      "family": "P",
+      "sub_capability": "P3",
+      "title": "Focal-person action snapshots"
+    },
+    {
+      "task_key": "tv2v:Task_399",
+      "set": "Additional",
+      "modality": "tv2v",
+      "family": "P",
+      "sub_capability": "P3",
+      "title": "Shot-transition annotation"
+    },
+    {
+      "task_key": "rv2v:Task_410",
+      "set": "Additional",
+      "modality": "rv2v",
+      "family": "P",
+      "sub_capability": "P3",
+      "title": "Yeast-cell state transitions"
+    },
+    {
+      "task_key": "rv2v:Task_439",
+      "set": "Additional",
+      "modality": "rv2v",
+      "family": "P",
+      "sub_capability": "P3",
+      "title": "Pouring-container fill levels"
+    },
+    {
+      "task_key": "tv2v:Task_490",
+      "set": "Additional",
+      "modality": "tv2v",
+      "family": "P",
+      "sub_capability": "P3",
+      "title": "Procedure step timeline"
+    },
+    {
+      "task_key": "tv2v:Task_545",
+      "set": "Additional",
+      "modality": "tv2v",
+      "family": "P",
+      "sub_capability": "P3",
+      "title": "Volleyball action localization"
+    },
+    {
+      "task_key": "tv2v:Task_633",
+      "set": "Additional",
+      "modality": "tv2v",
+      "family": "P",
+      "sub_capability": "P3",
+      "title": "Mouse-event markers"
+    },
+    {
+      "task_key": "tv2v:Task_669",
+      "set": "Additional",
+      "modality": "tv2v",
+      "family": "P",
+      "sub_capability": "P3",
+      "title": "Thermal human-action labels"
+    },
+    {
+      "task_key": "tv2v:Task_133",
+      "set": "Main",
+      "modality": "tv2v",
+      "family": "P",
+      "sub_capability": "P4",
+      "title": "Viewer-attention heatmaps"
+    },
+    {
+      "task_key": "tv2v:Task_431",
+      "set": "Main",
+      "modality": "tv2v",
+      "family": "P",
+      "sub_capability": "P4",
+      "title": "Egocentric gaze and scanpaths"
+    },
+    {
+      "task_key": "tv2v:Task_504",
+      "set": "Main",
+      "modality": "tv2v",
+      "family": "P",
+      "sub_capability": "P4",
+      "title": "Risk-aware driving attention"
+    },
+    {
+      "task_key": "tv2v:Task_10",
+      "set": "Main",
+      "modality": "tv2v",
+      "family": "M",
+      "sub_capability": "M1",
+      "title": "Player identity and direction tracking"
+    },
+    {
+      "task_key": "tv2v:Task_14",
+      "set": "Main",
+      "modality": "tv2v",
+      "family": "M",
+      "sub_capability": "M1",
+      "title": "Tennis-ball tracking"
+    },
+    {
+      "task_key": "tv2v:Task_150",
+      "set": "Main",
+      "modality": "tv2v",
+      "family": "M",
+      "sub_capability": "M1",
+      "title": "Language-referred object tracking"
+    },
+    {
+      "task_key": "tv2v:Task_181",
+      "set": "Main",
+      "modality": "tv2v",
+      "family": "M",
+      "sub_capability": "M1",
+      "title": "Deduplicated instance counting"
+    },
+    {
+      "task_key": "tv2v:Task_248",
+      "set": "Main",
+      "modality": "tv2v",
+      "family": "M",
+      "sub_capability": "M1",
+      "title": "Category-conditioned multi-object tracking"
+    },
+    {
+      "task_key": "tv2v:Task_291",
+      "set": "Main",
+      "modality": "tv2v",
+      "family": "M",
+      "sub_capability": "M1",
+      "title": "Face tracking boxes"
+    },
+    {
+      "task_key": "tv2v:Task_307",
+      "set": "Main",
+      "modality": "tv2v",
+      "family": "M",
+      "sub_capability": "M1",
+      "title": "Occlusion-aware query-point tracking"
+    },
+    {
+      "task_key": "rv2v:Task_322",
+      "set": "Main",
+      "modality": "rv2v",
+      "family": "M",
+      "sub_capability": "M1",
+      "title": "Reference-specified surface-point tracking"
+    },
+    {
+      "task_key": "tv2v:Task_348",
+      "set": "Additional",
+      "modality": "tv2v",
+      "family": "M",
+      "sub_capability": "M1",
+      "title": "Pedestrian motion projection"
+    },
+    {
+      "task_key": "rv2v:Task_364",
+      "set": "Additional",
+      "modality": "rv2v",
+      "family": "M",
+      "sub_capability": "M1",
+      "title": "Vehicle selection propagation"
+    },
+    {
+      "task_key": "tv2v:Task_367",
+      "set": "Additional",
+      "modality": "tv2v",
+      "family": "M",
+      "sub_capability": "M1",
+      "title": "Multi-person short trajectories"
+    },
+    {
+      "task_key": "tv2v:Task_370",
+      "set": "Additional",
+      "modality": "tv2v",
+      "family": "M",
+      "sub_capability": "M1",
+      "title": "Pedestrian size-band timeline"
+    },
+    {
+      "task_key": "tv2v:Task_411",
+      "set": "Additional",
+      "modality": "tv2v",
+      "family": "M",
+      "sub_capability": "M1",
+      "title": "Road-scene text tracking"
+    },
+    {
+      "task_key": "rv2v:Task_492",
+      "set": "Additional",
+      "modality": "rv2v",
+      "family": "M",
+      "sub_capability": "M1",
+      "title": "Multi-subject reference-point tracking"
+    },
+    {
+      "task_key": "rv2v:Task_530",
+      "set": "Main",
+      "modality": "rv2v",
+      "family": "M",
+      "sub_capability": "M1",
+      "title": "Cell and descendant tracking"
+    },
+    {
+      "task_key": "tv2v:Task_557",
+      "set": "Main",
+      "modality": "tv2v",
+      "family": "M",
+      "sub_capability": "M1",
+      "title": "Camouflaged-animal tracking"
+    },
+    {
+      "task_key": "tv2v:Task_639",
+      "set": "Main",
+      "modality": "tv2v",
+      "family": "M",
+      "sub_capability": "M1",
+      "title": "Visibility-aware surface-point tracks"
+    },
+    {
+      "task_key": "tv2v:Task_20",
+      "set": "Main",
+      "modality": "tv2v",
+      "family": "M",
+      "sub_capability": "M2",
+      "title": "Crowd distribution and flow"
+    },
+    {
+      "task_key": "tv2v:Task_108",
+      "set": "Additional",
+      "modality": "tv2v",
+      "family": "M",
+      "sub_capability": "M2",
+      "title": "Future pedestrian reprojection"
+    },
+    {
+      "task_key": "tv2v:Task_120",
+      "set": "Additional",
+      "modality": "tv2v",
+      "family": "M",
+      "sub_capability": "M2",
+      "title": "Forward optical-flow visualization"
+    },
+    {
+      "task_key": "tv2v:Task_221",
+      "set": "Additional",
+      "modality": "tv2v",
+      "family": "M",
+      "sub_capability": "M2",
+      "title": "Rigid-body motion annotation"
+    },
+    {
+      "task_key": "tv2v:Task_252",
+      "set": "Main",
+      "modality": "tv2v",
+      "family": "M",
+      "sub_capability": "M2",
+      "title": "Vehicle motion-state cues"
+    },
+    {
+      "task_key": "tv2v:Task_255",
+      "set": "Main",
+      "modality": "tv2v",
+      "family": "M",
+      "sub_capability": "M2",
+      "title": "Vehicle 3D motion annotation"
+    },
+    {
+      "task_key": "tv2v:Task_351",
+      "set": "Additional",
+      "modality": "tv2v",
+      "family": "M",
+      "sub_capability": "M2",
+      "title": "Relative object velocity"
+    },
+    {
+      "task_key": "tv2v:Task_374",
+      "set": "Main",
+      "modality": "tv2v",
+      "family": "M",
+      "sub_capability": "M2",
+      "title": "Adjacent-frame visibility maps"
+    },
+    {
+      "task_key": "tv2v:Task_533",
+      "set": "Additional",
+      "modality": "tv2v",
+      "family": "M",
+      "sub_capability": "M2",
+      "title": "Cyclone tracks and intensity"
+    },
+    {
+      "task_key": "tv2v:Task_574",
+      "set": "Additional",
+      "modality": "tv2v",
+      "family": "M",
+      "sub_capability": "M2",
+      "title": "Camera-compensated surface motion"
+    },
+    {
+      "task_key": "tv2v:Task_629",
+      "set": "Additional",
+      "modality": "tv2v",
+      "family": "M",
+      "sub_capability": "M2",
+      "title": "Ego-compensated traffic motion"
+    },
+    {
+      "task_key": "tv2v:Task_660",
+      "set": "Additional",
+      "modality": "tv2v",
+      "family": "M",
+      "sub_capability": "M2",
+      "title": "Causal human motion silhouettes"
+    },
+    {
+      "task_key": "tv2v:Task_297",
+      "set": "Main",
+      "modality": "tv2v",
+      "family": "M",
+      "sub_capability": "M3",
+      "title": "Pick-and-place phase cues"
+    },
+    {
+      "task_key": "tv2v:Task_309",
+      "set": "Main",
+      "modality": "tv2v",
+      "family": "M",
+      "sub_capability": "M3",
+      "title": "Interpersonal relation timelines"
+    },
+    {
+      "task_key": "tv2v:Task_313",
+      "set": "Additional",
+      "modality": "tv2v",
+      "family": "M",
+      "sub_capability": "M3",
+      "title": "Robot contact topology"
+    },
+    {
+      "task_key": "tv2v:Task_314",
+      "set": "Main",
+      "modality": "tv2v",
+      "family": "M",
+      "sub_capability": "M3",
+      "title": "Object possession and bin occupancy"
+    },
+    {
+      "task_key": "tv2v:Task_316",
+      "set": "Main",
+      "modality": "tv2v",
+      "family": "M",
+      "sub_capability": "M3",
+      "title": "Hand-object pose and contact"
+    },
+    {
+      "task_key": "rv2v:Task_328",
+      "set": "Additional",
+      "modality": "rv2v",
+      "family": "M",
+      "sub_capability": "M3",
+      "title": "Robot grasp-state panels"
+    },
+    {
+      "task_key": "tv2v:Task_352",
+      "set": "Main",
+      "modality": "tv2v",
+      "family": "M",
+      "sub_capability": "M3",
+      "title": "Support loss and falling onset"
+    },
+    {
+      "task_key": "rv2v:Task_384",
+      "set": "Additional",
+      "modality": "rv2v",
+      "family": "M",
+      "sub_capability": "M3",
+      "title": "Stable-contact event timeline"
+    },
+    {
+      "task_key": "tv2v:Task_423",
+      "set": "Main",
+      "modality": "tv2v",
+      "family": "M",
+      "sub_capability": "M3",
+      "title": "Foot-ground support visualization"
+    },
+    {
+      "task_key": "tv2v:Task_505",
+      "set": "Main",
+      "modality": "tv2v",
+      "family": "M",
+      "sub_capability": "M3",
+      "title": "Collision-event highlighting"
+    },
+    {
+      "task_key": "tv2v:Task_144",
+      "set": "Main",
+      "modality": "tv2v",
+      "family": "M",
+      "sub_capability": "M4",
+      "title": "Fixed-color instance segmentation"
+    },
+    {
+      "task_key": "tv2v:Task_156",
+      "set": "Main",
+      "modality": "tv2v",
+      "family": "M",
+      "sub_capability": "M4",
+      "title": "Description-based object segmentation"
+    },
+    {
+      "task_key": "tv2v:Task_182",
+      "set": "Main",
+      "modality": "tv2v",
+      "family": "M",
+      "sub_capability": "M4",
+      "title": "First-mask instance propagation"
+    },
+    {
+      "task_key": "tv2v:Task_271",
+      "set": "Main",
+      "modality": "tv2v",
+      "family": "M",
+      "sub_capability": "M4",
+      "title": "Point-prompted temporal segmentation"
+    },
+    {
+      "task_key": "rv2v:Task_300",
+      "set": "Additional",
+      "modality": "rv2v",
+      "family": "M",
+      "sub_capability": "M4",
+      "title": "Reference-entity masks and labels"
+    },
+    {
+      "task_key": "tv2v:Task_336",
+      "set": "Main",
+      "modality": "tv2v",
+      "family": "M",
+      "sub_capability": "M4",
+      "title": "First-mask binary segmentation"
+    },
+    {
+      "task_key": "tv2v:Task_491",
+      "set": "Additional",
+      "modality": "tv2v",
+      "family": "M",
+      "sub_capability": "M4",
+      "title": "Identity-consistent visible-instance segmentation"
+    },
+    {
+      "task_key": "tv2v:Task_556",
+      "set": "Additional",
+      "modality": "tv2v",
+      "family": "M",
+      "sub_capability": "M4",
+      "title": "Wildlife identity masks"
+    },
+    {
+      "task_key": "rv2v:Task_575",
+      "set": "Additional",
+      "modality": "rv2v",
+      "family": "M",
+      "sub_capability": "M4",
+      "title": "Reference-label panoptic segmentation"
+    },
+    {
+      "task_key": "rv2v:Task_579",
+      "set": "Main",
+      "modality": "rv2v",
+      "family": "M",
+      "sub_capability": "M4",
+      "title": "Reference-region propagation"
+    },
+    {
+      "task_key": "tv2v:Task_668",
+      "set": "Additional",
+      "modality": "tv2v",
+      "family": "M",
+      "sub_capability": "M4",
+      "title": "Fixed-palette foreground masks"
+    },
+    {
+      "task_key": "tv2v:Task_715",
+      "set": "Additional",
+      "modality": "tv2v",
+      "family": "M",
+      "sub_capability": "M4",
+      "title": "Deformation-aware identity segmentation"
+    },
+    {
+      "task_key": "tv2v:Task_47",
+      "set": "Main",
+      "modality": "tv2v",
+      "family": "G",
+      "sub_capability": "G1",
+      "title": "Temporally aligned pseudocolor depth"
+    },
+    {
+      "task_key": "tv2v:Task_254",
+      "set": "Main",
+      "modality": "tv2v",
+      "family": "G",
+      "sub_capability": "G1",
+      "title": "Dense-depth pseudocolor mapping"
+    },
+    {
+      "task_key": "tv2v:Task_317",
+      "set": "Main",
+      "modality": "tv2v",
+      "family": "G",
+      "sub_capability": "G1",
+      "title": "Continuous relative-depth appearance"
+    },
+    {
+      "task_key": "tv2v:Task_372",
+      "set": "Main",
+      "modality": "tv2v",
+      "family": "G",
+      "sub_capability": "G1",
+      "title": "Front-view depth visualization"
+    },
+    {
+      "task_key": "rv2v:Task_394",
+      "set": "Main",
+      "modality": "rv2v",
+      "family": "G",
+      "sub_capability": "G1",
+      "title": "Stereo disparity visualization"
+    },
+    {
+      "task_key": "tv2v:Task_396",
+      "set": "Additional",
+      "modality": "tv2v",
+      "family": "G",
+      "sub_capability": "G1",
+      "title": "Four-view RGB to LiDAR range"
+    },
+    {
+      "task_key": "tv2v:Task_403",
+      "set": "Additional",
+      "modality": "tv2v",
+      "family": "G",
+      "sub_capability": "G1",
+      "title": "Fixed-scale depth video"
+    },
+    {
+      "task_key": "rv2v:Task_415",
+      "set": "Additional",
+      "modality": "rv2v",
+      "family": "G",
+      "sub_capability": "G1",
+      "title": "Event-assisted depth visualization"
+    },
+    {
+      "task_key": "tv2v:Task_502",
+      "set": "Main",
+      "modality": "tv2v",
+      "family": "G",
+      "sub_capability": "G1",
+      "title": "Relative-distance heatmaps"
+    },
+    {
+      "task_key": "tv2v:Task_521",
+      "set": "Additional",
+      "modality": "tv2v",
+      "family": "G",
+      "sub_capability": "G1",
+      "title": "RGB to fixed-palette depth"
+    },
+    {
+      "task_key": "tv2v:Task_538",
+      "set": "Additional",
+      "modality": "tv2v",
+      "family": "G",
+      "sub_capability": "G1",
+      "title": "Dense stereo depth"
+    },
+    {
+      "task_key": "tv2v:Task_577",
+      "set": "Main",
+      "modality": "tv2v",
+      "family": "G",
+      "sub_capability": "G1",
+      "title": "Relative-depth pseudo-labels"
+    },
+    {
+      "task_key": "tv2v:Task_580",
+      "set": "Main",
+      "modality": "tv2v",
+      "family": "G",
+      "sub_capability": "G1",
+      "title": "Grayscale relative-depth appearance"
+    },
+    {
+      "task_key": "tv2v:Task_630",
+      "set": "Main",
+      "modality": "tv2v",
+      "family": "G",
+      "sub_capability": "G1",
+      "title": "Sparse driving depth and motion"
+    },
+    {
+      "task_key": "tv2v:Task_742",
+      "set": "Additional",
+      "modality": "tv2v",
+      "family": "G",
+      "sub_capability": "G1",
+      "title": "Optical-axis depth representation"
+    },
+    {
+      "task_key": "tv2v:Task_34",
+      "set": "Main",
+      "modality": "tv2v",
+      "family": "G",
+      "sub_capability": "G2",
+      "title": "Human motion to skeleton animation"
+    },
+    {
+      "task_key": "tv2v:Task_171",
+      "set": "Main",
+      "modality": "tv2v",
+      "family": "G",
+      "sub_capability": "G2",
+      "title": "Human skeleton overlay"
+    },
+    {
+      "task_key": "tv2v:Task_366",
+      "set": "Additional",
+      "modality": "tv2v",
+      "family": "G",
+      "sub_capability": "G2",
+      "title": "Left/right finger skeletons"
+    },
+    {
+      "task_key": "tv2v:Task_549",
+      "set": "Main",
+      "modality": "tv2v",
+      "family": "G",
+      "sub_capability": "G2",
+      "title": "Skeletons and occlusion states"
+    },
+    {
+      "task_key": "tv2v:Task_578",
+      "set": "Main",
+      "modality": "tv2v",
+      "family": "G",
+      "sub_capability": "G2",
+      "title": "Full-body pose with occluded joints"
+    },
+    {
+      "task_key": "tv2v:Task_670",
+      "set": "Main",
+      "modality": "tv2v",
+      "family": "G",
+      "sub_capability": "G2",
+      "title": "Animated surface to 3D skeleton"
+    },
+    {
+      "task_key": "tv2v:Task_743",
+      "set": "Additional",
+      "modality": "tv2v",
+      "family": "G",
+      "sub_capability": "G2",
+      "title": "Basketball player pose tracking"
+    },
+    {
+      "task_key": "tv2v:Task_100",
+      "set": "Additional",
+      "modality": "tv2v",
+      "family": "G",
+      "sub_capability": "G3",
+      "title": "Camera-motion 2D trajectory"
+    },
+    {
+      "task_key": "tv2v:Task_184",
+      "set": "Main",
+      "modality": "tv2v",
+      "family": "G",
+      "sub_capability": "G3",
+      "title": "Video loop-closure detection"
+    },
+    {
+      "task_key": "tv2v:Task_243",
+      "set": "Additional",
+      "modality": "tv2v",
+      "family": "G",
+      "sub_capability": "G3",
+      "title": "Causal indoor floor-plan mapping"
+    },
+    {
+      "task_key": "rv2v:Task_256",
+      "set": "Main",
+      "modality": "rv2v",
+      "family": "G",
+      "sub_capability": "G3",
+      "title": "Lane centerlines and connectivity"
+    },
+    {
+      "task_key": "tv2v:Task_305",
+      "set": "Additional",
+      "modality": "tv2v",
+      "family": "G",
+      "sub_capability": "G3",
+      "title": "Egomotion minimap"
+    },
+    {
+      "task_key": "tv2v:Task_347",
+      "set": "Main",
+      "modality": "tv2v",
+      "family": "G",
+      "sub_capability": "G3",
+      "title": "Causal road semantic mapping"
+    },
+    {
+      "task_key": "tv2v:Task_433",
+      "set": "Additional",
+      "modality": "tv2v",
+      "family": "G",
+      "sub_capability": "G3",
+      "title": "Soccer top-down motion reprojection"
+    },
+    {
+      "task_key": "tv2v:Task_468",
+      "set": "Additional",
+      "modality": "tv2v",
+      "family": "G",
+      "sub_capability": "G3",
+      "title": "Soccer-field line reconstruction"
+    },
+    {
+      "task_key": "rv2v:Task_469",
+      "set": "Additional",
+      "modality": "rv2v",
+      "family": "G",
+      "sub_capability": "G3",
+      "title": "Reference-initialized soccer minimaps"
+    },
+    {
+      "task_key": "rv2v:Task_589",
+      "set": "Additional",
+      "modality": "rv2v",
+      "family": "G",
+      "sub_capability": "G3",
+      "title": "Top-down ankle trajectories"
+    },
+    {
+      "task_key": "tv2v:Task_618",
+      "set": "Additional",
+      "modality": "tv2v",
+      "family": "G",
+      "sub_capability": "G3",
+      "title": "Product dimensions and 3D boxes"
+    },
+    {
+      "task_key": "tv2v:Task_654",
+      "set": "Additional",
+      "modality": "tv2v",
+      "family": "G",
+      "sub_capability": "G3",
+      "title": "Geographic anchoring on a globe"
+    },
+    {
+      "task_key": "rv2v:Task_672",
+      "set": "Additional",
+      "modality": "rv2v",
+      "family": "G",
+      "sub_capability": "G3",
+      "title": "Map-anchored semantic bird's-eye view"
+    },
+    {
+      "task_key": "tv2v:Task_145",
+      "set": "Additional",
+      "modality": "tv2v",
+      "family": "G",
+      "sub_capability": "G4",
+      "title": "Oriented 3D-box projection"
+    },
+    {
+      "task_key": "tv2v:Task_263",
+      "set": "Main",
+      "modality": "tv2v",
+      "family": "G",
+      "sub_capability": "G4",
+      "title": "Single-object 3D grounding"
+    },
+    {
+      "task_key": "tv2v:Task_315",
+      "set": "Main",
+      "modality": "tv2v",
+      "family": "G",
+      "sub_capability": "G4",
+      "title": "Interaction-object mesh poses"
+    },
+    {
+      "task_key": "tv2v:Task_414",
+      "set": "Main",
+      "modality": "tv2v",
+      "family": "G",
+      "sub_capability": "G4",
+      "title": "Event-camera object pose overlays"
+    },
+    {
+      "task_key": "tv2v:Task_507",
+      "set": "Main",
+      "modality": "tv2v",
+      "family": "G",
+      "sub_capability": "G4",
+      "title": "Monocular human-mesh recovery"
+    },
+    {
+      "task_key": "tv2v:Task_13",
+      "set": "Main",
+      "modality": "tv2v",
+      "family": "V",
+      "sub_capability": "V1",
+      "title": "Consistent 360-degree turntable"
+    },
+    {
+      "task_key": "tv2v:Task_16",
+      "set": "Main",
+      "modality": "tv2v",
+      "family": "V",
+      "sub_capability": "V1",
+      "title": "Sparse indoor-view completion"
+    },
+    {
+      "task_key": "rv2v:Task_290",
+      "set": "Additional",
+      "modality": "rv2v",
+      "family": "V",
+      "sub_capability": "V1",
+      "title": "Reference-camera novel view"
+    },
+    {
+      "task_key": "tv2v:Task_334",
+      "set": "Main",
+      "modality": "tv2v",
+      "family": "V",
+      "sub_capability": "V1",
+      "title": "Storyboard-driven camera redesign"
+    },
+    {
+      "task_key": "tv2v:Task_450",
+      "set": "Additional",
+      "modality": "tv2v",
+      "family": "V",
+      "sub_capability": "V1",
+      "title": "Underside and inverted-view continuation"
+    },
+    {
+      "task_key": "tv2v:Task_531",
+      "set": "Main",
+      "modality": "tv2v",
+      "family": "V",
+      "sub_capability": "V1",
+      "title": "Nearby hand-object viewpoints"
+    },
+    {
+      "task_key": "rv2v:Task_563",
+      "set": "Additional",
+      "modality": "rv2v",
+      "family": "V",
+      "sub_capability": "V1",
+      "title": "Reference camera-motion transfer"
+    },
+    {
+      "task_key": "rv2v:Task_24",
+      "set": "Main",
+      "modality": "rv2v",
+      "family": "V",
+      "sub_capability": "V2",
+      "title": "Robot external-to-head view"
+    },
+    {
+      "task_key": "tv2v:Task_62",
+      "set": "Main",
+      "modality": "tv2v",
+      "family": "V",
+      "sub_capability": "V2",
+      "title": "Synchronized right-eye synthesis"
+    },
+    {
+      "task_key": "tv2v:Task_250",
+      "set": "Additional",
+      "modality": "tv2v",
+      "family": "V",
+      "sub_capability": "V2",
+      "title": "External-to-hand-camera assembly"
+    },
+    {
+      "task_key": "rv2v:Task_251",
+      "set": "Main",
+      "modality": "rv2v",
+      "family": "V",
+      "sub_capability": "V2",
+      "title": "Reference-anchored wrist view"
+    },
+    {
+      "task_key": "tv2v:Task_251",
+      "set": "Additional",
+      "modality": "tv2v",
+      "family": "V",
+      "sub_capability": "V2",
+      "title": "External-to-wrist view"
+    },
+    {
+      "task_key": "tv2v:Task_373",
+      "set": "Main",
+      "modality": "tv2v",
+      "family": "V",
+      "sub_capability": "V2",
+      "title": "Pinhole-to-fisheye conversion"
+    },
+    {
+      "task_key": "rv2v:Task_413",
+      "set": "Main",
+      "modality": "rv2v",
+      "family": "V",
+      "sub_capability": "V2",
+      "title": "Reference-anchored hand-eye view"
+    },
+    {
+      "task_key": "tv2v:Task_421",
+      "set": "Main",
+      "modality": "tv2v",
+      "family": "V",
+      "sub_capability": "V2",
+      "title": "Top-down to specified wrist view"
+    },
+    {
+      "task_key": "rv2v:Task_422",
+      "set": "Main",
+      "modality": "rv2v",
+      "family": "V",
+      "sub_capability": "V2",
+      "title": "Cross-wrist view translation"
+    },
+    {
+      "task_key": "tv2v:Task_435",
+      "set": "Additional",
+      "modality": "tv2v",
+      "family": "V",
+      "sub_capability": "V2",
+      "title": "Missing surround-camera view"
+    },
+    {
+      "task_key": "rv2v:Task_494",
+      "set": "Main",
+      "modality": "rv2v",
+      "family": "V",
+      "sub_capability": "V2",
+      "title": "Reference-specified robot camera"
+    },
+    {
+      "task_key": "tv2v:Task_584",
+      "set": "Additional",
+      "modality": "tv2v",
+      "family": "V",
+      "sub_capability": "V2",
+      "title": "Frontal-to-right sign-language view"
+    },
+    {
+      "task_key": "rv2v:Task_590",
+      "set": "Additional",
+      "modality": "rv2v",
+      "family": "V",
+      "sub_capability": "V2",
+      "title": "Reference-guided grasp viewpoint"
+    },
+    {
+      "task_key": "tv2v:Task_9",
+      "set": "Main",
+      "modality": "tv2v",
+      "family": "R",
+      "sub_capability": "R1",
+      "title": "Denoising and motion deblurring"
+    },
+    {
+      "task_key": "tv2v:Task_130",
+      "set": "Main",
+      "modality": "tv2v",
+      "family": "R",
+      "sub_capability": "R1",
+      "title": "Video motion deblurring"
+    },
+    {
+      "task_key": "tv2v:Task_162",
+      "set": "Additional",
+      "modality": "tv2v",
+      "family": "R",
+      "sub_capability": "R1",
+      "title": "Compression-artifact removal"
+    },
+    {
+      "task_key": "tv2v:Task_164",
+      "set": "Main",
+      "modality": "tv2v",
+      "family": "R",
+      "sub_capability": "R1",
+      "title": "Video demoireing"
+    },
+    {
+      "task_key": "tv2v:Task_196",
+      "set": "Additional",
+      "modality": "tv2v",
+      "family": "R",
+      "sub_capability": "R1",
+      "title": "Progressive video reconstruction"
+    },
+    {
+      "task_key": "tv2v:Task_198",
+      "set": "Main",
+      "modality": "tv2v",
+      "family": "R",
+      "sub_capability": "R1",
+      "title": "Driving-video super-resolution"
+    },
+    {
+      "task_key": "tv2v:Task_199",
+      "set": "Main",
+      "modality": "tv2v",
+      "family": "R",
+      "sub_capability": "R1",
+      "title": "H.264 artifact removal"
+    },
+    {
+      "task_key": "tv2v:Task_266",
+      "set": "Main",
+      "modality": "tv2v",
+      "family": "R",
+      "sub_capability": "R1",
+      "title": "Head-switching noise repair"
+    },
+    {
+      "task_key": "rv2v:Task_301",
+      "set": "Additional",
+      "modality": "rv2v",
+      "family": "R",
+      "sub_capability": "R1",
+      "title": "Reference-guided ultra-wide super-resolution"
+    },
+    {
+      "task_key": "tv2v:Task_342",
+      "set": "Main",
+      "modality": "tv2v",
+      "family": "R",
+      "sub_capability": "R1",
+      "title": "Atmospheric-turbulence restoration"
+    },
+    {
+      "task_key": "tv2v:Task_357",
+      "set": "Main",
+      "modality": "tv2v",
+      "family": "R",
+      "sub_capability": "R1",
+      "title": "Corrupted-bitstream video repair"
+    },
+    {
+      "task_key": "tv2v:Task_378",
+      "set": "Main",
+      "modality": "tv2v",
+      "family": "R",
+      "sub_capability": "R1",
+      "title": "Bounded H.264 degradation removal"
+    },
+    {
+      "task_key": "tv2v:Task_484",
+      "set": "Main",
+      "modality": "tv2v",
+      "family": "R",
+      "sub_capability": "R1",
+      "title": "Undersampled cardiac MRI restoration"
+    },
+    {
+      "task_key": "tv2v:Task_536",
+      "set": "Additional",
+      "modality": "tv2v",
+      "family": "R",
+      "sub_capability": "R1",
+      "title": "Full-aperture ultrasound restoration"
+    },
+    {
+      "task_key": "tv2v:Task_540",
+      "set": "Additional",
+      "modality": "tv2v",
+      "family": "R",
+      "sub_capability": "R1",
+      "title": "Composite-video signal repair"
+    },
+    {
+      "task_key": "tv2v:Task_541",
+      "set": "Additional",
+      "modality": "tv2v",
+      "family": "R",
+      "sub_capability": "R1",
+      "title": "Analog-tape scan-line repair"
+    },
+    {
+      "task_key": "tv2v:Task_657",
+      "set": "Additional",
+      "modality": "tv2v",
+      "family": "R",
+      "sub_capability": "R1",
+      "title": "Delayed-frame ghost removal"
+    },
+    {
+      "task_key": "tv2v:Task_712",
+      "set": "Additional",
+      "modality": "tv2v",
+      "family": "R",
+      "sub_capability": "R1",
+      "title": "Sensor denoising"
+    },
+    {
+      "task_key": "tv2v:Task_738",
+      "set": "Additional",
+      "modality": "tv2v",
+      "family": "R",
+      "sub_capability": "R1",
+      "title": "Compression and text-edge repair"
+    },
+    {
+      "task_key": "tv2v:Task_70",
+      "set": "Main",
+      "modality": "tv2v",
+      "family": "R",
+      "sub_capability": "R2",
+      "title": "Intent-preserving stabilization"
+    },
+    {
+      "task_key": "tv2v:Task_117",
+      "set": "Main",
+      "modality": "tv2v",
+      "family": "R",
+      "sub_capability": "R2",
+      "title": "Fisheye rectification"
+    },
+    {
+      "task_key": "tv2v:Task_119",
+      "set": "Additional",
+      "modality": "tv2v",
+      "family": "R",
+      "sub_capability": "R2",
+      "title": "Rolling-shutter correction"
+    },
+    {
+      "task_key": "tv2v:Task_544",
+      "set": "Additional",
+      "modality": "tv2v",
+      "family": "R",
+      "sub_capability": "R2",
+      "title": "Uncropped stabilization"
+    },
+    {
+      "task_key": "tv2v:Task_558",
+      "set": "Additional",
+      "modality": "tv2v",
+      "family": "R",
+      "sub_capability": "R2",
+      "title": "Document rectification and stabilization"
+    },
+    {
+      "task_key": "tv2v:Task_656",
+      "set": "Main",
+      "modality": "tv2v",
+      "family": "R",
+      "sub_capability": "R2",
+      "title": "Chromatic-aberration correction"
+    },
+    {
+      "task_key": "tv2v:Task_658",
+      "set": "Additional",
+      "modality": "tv2v",
+      "family": "R",
+      "sub_capability": "R2",
+      "title": "Focus-breathing compensation"
+    },
+    {
+      "task_key": "tv2v:Task_64",
+      "set": "Main",
+      "modality": "tv2v",
+      "family": "R",
+      "sub_capability": "R3",
+      "title": "Temporally missing-object completion"
+    },
+    {
+      "task_key": "tv2v:Task_91",
+      "set": "Main",
+      "modality": "tv2v",
+      "family": "R",
+      "sub_capability": "R3",
+      "title": "Frozen-frame motion repair"
+    },
+    {
+      "task_key": "tv2v:Task_134",
+      "set": "Additional",
+      "modality": "tv2v",
+      "family": "R",
+      "sub_capability": "R3",
+      "title": "Fourfold frame interpolation"
+    },
+    {
+      "task_key": "tv2v:Task_238",
+      "set": "Main",
+      "modality": "tv2v",
+      "family": "R",
+      "sub_capability": "R3",
+      "title": "Stroke-level drawing interpolation"
+    },
+    {
+      "task_key": "tv2v:Task_278",
+      "set": "Main",
+      "modality": "tv2v",
+      "family": "R",
+      "sub_capability": "R3",
+      "title": "Control-conditioned game motion repair"
+    },
+    {
+      "task_key": "tv2v:Task_296",
+      "set": "Main",
+      "modality": "tv2v",
+      "family": "R",
+      "sub_capability": "R3",
+      "title": "Anchor-constrained dance restoration"
+    },
+    {
+      "task_key": "rv2v:Task_303",
+      "set": "Main",
+      "modality": "rv2v",
+      "family": "R",
+      "sub_capability": "R3",
+      "title": "Cross-view operation-gap restoration"
+    },
+    {
+      "task_key": "tv2v:Task_510",
+      "set": "Additional",
+      "modality": "tv2v",
+      "family": "R",
+      "sub_capability": "R3",
+      "title": "Foreign-frame intrusion repair"
+    },
+    {
+      "task_key": "tv2v:Task_663",
+      "set": "Main",
+      "modality": "tv2v",
+      "family": "R",
+      "sub_capability": "R3",
+      "title": "Robot-operation frame completion"
+    },
+    {
+      "task_key": "tv2v:Task_105",
+      "set": "Main",
+      "modality": "tv2v",
+      "family": "R",
+      "sub_capability": "R4",
+      "title": "Foreground color harmonization"
+    },
+    {
+      "task_key": "tv2v:Task_135",
+      "set": "Main",
+      "modality": "tv2v",
+      "family": "R",
+      "sub_capability": "R4",
+      "title": "Low-light enhancement"
+    },
+    {
+      "task_key": "tv2v:Task_197",
+      "set": "Main",
+      "modality": "tv2v",
+      "family": "R",
+      "sub_capability": "R4",
+      "title": "Temporal white-balance correction"
+    },
+    {
+      "task_key": "tv2v:Task_335",
+      "set": "Main",
+      "modality": "tv2v",
+      "family": "R",
+      "sub_capability": "R4",
+      "title": "Natural short-exposure appearance"
+    },
+    {
+      "task_key": "tv2v:Task_441",
+      "set": "Additional",
+      "modality": "tv2v",
+      "family": "R",
+      "sub_capability": "R4",
+      "title": "Brightness deflickering"
+    },
+    {
+      "task_key": "rv2v:Task_592",
+      "set": "Additional",
+      "modality": "rv2v",
+      "family": "R",
+      "sub_capability": "R4",
+      "title": "Reference-guided colorization"
+    },
+    {
+      "task_key": "tv2v:Task_615",
+      "set": "Main",
+      "modality": "tv2v",
+      "family": "R",
+      "sub_capability": "R4",
+      "title": "Gamma and transfer-function correction"
+    },
+    {
+      "task_key": "rv2v:Task_698",
+      "set": "Main",
+      "modality": "rv2v",
+      "family": "R",
+      "sub_capability": "R4",
+      "title": "First-frame-guided colorization"
+    },
+    {
+      "task_key": "tv2v:Task_121",
+      "set": "Main",
+      "modality": "tv2v",
+      "family": "R",
+      "sub_capability": "R5",
+      "title": "Indoor video dehazing"
+    },
+    {
+      "task_key": "tv2v:Task_132",
+      "set": "Main",
+      "modality": "tv2v",
+      "family": "R",
+      "sub_capability": "R5",
+      "title": "Outdoor video dehazing"
+    },
+    {
+      "task_key": "tv2v:Task_318",
+      "set": "Main",
+      "modality": "tv2v",
+      "family": "R",
+      "sub_capability": "R5",
+      "title": "Time-varying lens-flare removal"
+    },
+    {
+      "task_key": "tv2v:Task_379",
+      "set": "Additional",
+      "modality": "tv2v",
+      "family": "R",
+      "sub_capability": "R5",
+      "title": "SAR-guided cloud removal"
+    },
+    {
+      "task_key": "tv2v:Task_405",
+      "set": "Additional",
+      "modality": "tv2v",
+      "family": "R",
+      "sub_capability": "R5",
+      "title": "Temporally consistent deraining"
+    },
+    {
+      "task_key": "tv2v:Task_424",
+      "set": "Main",
+      "modality": "tv2v",
+      "family": "R",
+      "sub_capability": "R5",
+      "title": "Snow and haze removal"
+    },
+    {
+      "task_key": "tv2v:Task_535",
+      "set": "Main",
+      "modality": "tv2v",
+      "family": "R",
+      "sub_capability": "R5",
+      "title": "Surgical-smoke removal"
+    },
+    {
+      "task_key": "tv2v:Task_15",
+      "set": "Additional",
+      "modality": "tv2v",
+      "family": "E",
+      "sub_capability": "E1",
+      "title": "Green-screen background replacement"
+    },
+    {
+      "task_key": "tv2v:Task_23",
+      "set": "Main",
+      "modality": "tv2v",
+      "family": "E",
+      "sub_capability": "E1",
+      "title": "Temporally consistent outpainting"
+    },
+    {
+      "task_key": "tv2v:Task_151",
+      "set": "Main",
+      "modality": "tv2v",
+      "family": "E",
+      "sub_capability": "E1",
+      "title": "Instruction-guided entity insertion"
+    },
+    {
+      "task_key": "tv2v:Task_152",
+      "set": "Main",
+      "modality": "tv2v",
+      "family": "E",
+      "sub_capability": "E1",
+      "title": "Object removal and completion"
+    },
+    {
+      "task_key": "tv2v:Task_153",
+      "set": "Main",
+      "modality": "tv2v",
+      "family": "E",
+      "sub_capability": "E1",
+      "title": "Semantic object replacement"
+    },
+    {
+      "task_key": "tv2v:Task_195",
+      "set": "Main",
+      "modality": "tv2v",
+      "family": "E",
+      "sub_capability": "E1",
+      "title": "Guide-box dynamic cropping"
+    },
+    {
+      "task_key": "tv2v:Task_276",
+      "set": "Main",
+      "modality": "tv2v",
+      "family": "E",
+      "sub_capability": "E1",
+      "title": "Visible-text replacement"
+    },
+    {
+      "task_key": "rv2v:Task_320",
+      "set": "Main",
+      "modality": "rv2v",
+      "family": "E",
+      "sub_capability": "E1",
+      "title": "Human-to-robot hand replacement"
+    },
+    {
+      "task_key": "tv2v:Task_325",
+      "set": "Main",
+      "modality": "tv2v",
+      "family": "E",
+      "sub_capability": "E1",
+      "title": "Local clothing and object edits"
+    },
+    {
+      "task_key": "tv2v:Task_349",
+      "set": "Additional",
+      "modality": "tv2v",
+      "family": "E",
+      "sub_capability": "E1",
+      "title": "Subject and style editing"
+    },
+    {
+      "task_key": "tv2v:Task_359",
+      "set": "Additional",
+      "modality": "tv2v",
+      "family": "E",
+      "sub_capability": "E1",
+      "title": "Selective semantic-region editing"
+    },
+    {
+      "task_key": "tv2v:Task_402",
+      "set": "Main",
+      "modality": "tv2v",
+      "family": "E",
+      "sub_capability": "E1",
+      "title": "Compositional video editing"
+    },
+    {
+      "task_key": "tv2v:Task_428",
+      "set": "Main",
+      "modality": "tv2v",
+      "family": "E",
+      "sub_capability": "E1",
+      "title": "Game-background theme replacement"
+    },
+    {
+      "task_key": "tv2v:Task_447",
+      "set": "Additional",
+      "modality": "tv2v",
+      "family": "E",
+      "sub_capability": "E1",
+      "title": "Targeted dynamic visual effects"
+    },
+    {
+      "task_key": "tv2v:Task_458",
+      "set": "Additional",
+      "modality": "tv2v",
+      "family": "E",
+      "sub_capability": "E1",
+      "title": "Foreground-preserving background control"
+    },
+    {
+      "task_key": "rv2v:Task_588",
+      "set": "Additional",
+      "modality": "rv2v",
+      "family": "E",
+      "sub_capability": "E1",
+      "title": "Ground-anchored arrow compositing"
+    },
+    {
+      "task_key": "tv2v:Task_641",
+      "set": "Additional",
+      "modality": "tv2v",
+      "family": "E",
+      "sub_capability": "E1",
+      "title": "Surface color and text edits"
+    },
+    {
+      "task_key": "rv2v:Task_7",
+      "set": "Additional",
+      "modality": "rv2v",
+      "family": "E",
+      "sub_capability": "E2",
+      "title": "Reference-guided style transfer"
+    },
+    {
+      "task_key": "tv2v:Task_84",
+      "set": "Additional",
+      "modality": "tv2v",
+      "family": "E",
+      "sub_capability": "E2",
+      "title": "Discrete directional relighting"
+    },
+    {
+      "task_key": "tv2v:Task_154",
+      "set": "Main",
+      "modality": "tv2v",
+      "family": "E",
+      "sub_capability": "E2",
+      "title": "Text-guided artistic style"
+    },
+    {
+      "task_key": "tv2v:Task_354",
+      "set": "Main",
+      "modality": "tv2v",
+      "family": "E",
+      "sub_capability": "E2",
+      "title": "Content-preserving appearance conversion"
+    },
+    {
+      "task_key": "tv2v:Task_381",
+      "set": "Main",
+      "modality": "tv2v",
+      "family": "E",
+      "sub_capability": "E2",
+      "title": "Person-preserving background blur"
+    },
+    {
+      "task_key": "tv2v:Task_444",
+      "set": "Additional",
+      "modality": "tv2v",
+      "family": "E",
+      "sub_capability": "E2",
+      "title": "Directional scene relighting"
+    },
+    {
+      "task_key": "tv2v:Task_445",
+      "set": "Additional",
+      "modality": "tv2v",
+      "family": "E",
+      "sub_capability": "E2",
+      "title": "Weather and time-of-day conversion"
+    },
+    {
+      "task_key": "tv2v:Task_446",
+      "set": "Main",
+      "modality": "tv2v",
+      "family": "E",
+      "sub_capability": "E2",
+      "title": "Seasonal and weather appearance"
+    },
+    {
+      "task_key": "rv2v:Task_479",
+      "set": "Main",
+      "modality": "rv2v",
+      "family": "E",
+      "sub_capability": "E2",
+      "title": "Staged makeup transfer"
+    },
+    {
+      "task_key": "tv2v:Task_548",
+      "set": "Additional",
+      "modality": "tv2v",
+      "family": "E",
+      "sub_capability": "E2",
+      "title": "Whole-frame grayscale conversion"
+    },
+    {
+      "task_key": "tv2v:Task_570",
+      "set": "Additional",
+      "modality": "tv2v",
+      "family": "E",
+      "sub_capability": "E2",
+      "title": "Motion-aware exposure blur"
+    },
+    {
+      "task_key": "tv2v:Task_585",
+      "set": "Main",
+      "modality": "tv2v",
+      "family": "E",
+      "sub_capability": "E2",
+      "title": "Clear-to-heavy-rain translation"
+    },
+    {
+      "task_key": "tv2v:Task_17",
+      "set": "Main",
+      "modality": "tv2v",
+      "family": "D",
+      "sub_capability": "D1",
+      "title": "Multi-ball trajectory continuation"
+    },
+    {
+      "task_key": "tv2v:Task_40",
+      "set": "Additional",
+      "modality": "tv2v",
+      "family": "D",
+      "sub_capability": "D1",
+      "title": "Time-lapse process continuation"
+    },
+    {
+      "task_key": "tv2v:Task_60",
+      "set": "Additional",
+      "modality": "tv2v",
+      "family": "D",
+      "sub_capability": "D1",
+      "title": "Cup-manipulation continuation"
+    },
+    {
+      "task_key": "tv2v:Task_234",
+      "set": "Main",
+      "modality": "tv2v",
+      "family": "D",
+      "sub_capability": "D1",
+      "title": "Action-conditioned physical continuation"
+    },
+    {
+      "task_key": "tv2v:Task_332",
+      "set": "Main",
+      "modality": "tv2v",
+      "family": "D",
+      "sub_capability": "D1",
+      "title": "Physical future prediction"
+    },
+    {
+      "task_key": "tv2v:Task_408",
+      "set": "Main",
+      "modality": "tv2v",
+      "family": "D",
+      "sub_capability": "D1",
+      "title": "Density-conditioned immersion dynamics"
+    },
+    {
+      "task_key": "tv2v:Task_409",
+      "set": "Main",
+      "modality": "tv2v",
+      "family": "D",
+      "sub_capability": "D1",
+      "title": "Communicating-vessel dynamics"
+    },
+    {
+      "task_key": "tv2v:Task_495",
+      "set": "Main",
+      "modality": "tv2v",
+      "family": "D",
+      "sub_capability": "D1",
+      "title": "Synthetic-room camera continuation"
+    },
+    {
+      "task_key": "tv2v:Task_496",
+      "set": "Main",
+      "modality": "tv2v",
+      "family": "D",
+      "sub_capability": "D1",
+      "title": "Immediate body-motion continuation"
+    },
+    {
+      "task_key": "tv2v:Task_498",
+      "set": "Additional",
+      "modality": "tv2v",
+      "family": "D",
+      "sub_capability": "D1",
+      "title": "Specified vault continuation"
+    },
+    {
+      "task_key": "tv2v:Task_501",
+      "set": "Additional",
+      "modality": "tv2v",
+      "family": "D",
+      "sub_capability": "D1",
+      "title": "Short driving continuation"
+    },
+    {
+      "task_key": "tv2v:Task_649",
+      "set": "Additional",
+      "modality": "tv2v",
+      "family": "D",
+      "sub_capability": "D1",
+      "title": "Action-guided three-second continuation"
+    },
+    {
+      "task_key": "tv2v:Task_697",
+      "set": "Additional",
+      "modality": "tv2v",
+      "family": "D",
+      "sub_capability": "D1",
+      "title": "Accident and failure continuation"
+    },
+    {
+      "task_key": "tv2v:Task_131",
+      "set": "Main",
+      "modality": "tv2v",
+      "family": "D",
+      "sub_capability": "D2",
+      "title": "Robot tabletop manipulation"
+    },
+    {
+      "task_key": "tv2v:Task_275",
+      "set": "Main",
+      "modality": "tv2v",
+      "family": "D",
+      "sub_capability": "D2",
+      "title": "Constrained hand-object continuation"
+    },
+    {
+      "task_key": "tv2v:Task_279",
+      "set": "Additional",
+      "modality": "tv2v",
+      "family": "D",
+      "sub_capability": "D2",
+      "title": "Three-view robot continuation"
+    },
+    {
+      "task_key": "tv2v:Task_293",
+      "set": "Additional",
+      "modality": "tv2v",
+      "family": "D",
+      "sub_capability": "D2",
+      "title": "Planned laundry-action prediction"
+    },
+    {
+      "task_key": "tv2v:Task_298",
+      "set": "Main",
+      "modality": "tv2v",
+      "family": "D",
+      "sub_capability": "D2",
+      "title": "Direction-constrained pick and place"
+    },
+    {
+      "task_key": "rv2v:Task_391",
+      "set": "Main",
+      "modality": "rv2v",
+      "family": "D",
+      "sub_capability": "D2",
+      "title": "Reference-assisted object grasping"
+    },
+    {
+      "task_key": "rv2v:Task_453",
+      "set": "Main",
+      "modality": "rv2v",
+      "family": "D",
+      "sub_capability": "D2",
+      "title": "Goal-conditioned planar pushing"
+    },
+    {
+      "task_key": "tv2v:Task_454",
+      "set": "Main",
+      "modality": "tv2v",
+      "family": "D",
+      "sub_capability": "D2",
+      "title": "Instructed robot tabletop actions"
+    },
+    {
+      "task_key": "rv2v:Task_455",
+      "set": "Additional",
+      "modality": "rv2v",
+      "family": "D",
+      "sub_capability": "D2",
+      "title": "Goal-guided robot block manipulation"
+    },
+    {
+      "task_key": "rv2v:Task_470",
+      "set": "Main",
+      "modality": "rv2v",
+      "family": "D",
+      "sub_capability": "D2",
+      "title": "Goal-guided two-room navigation"
+    },
+    {
+      "task_key": "rv2v:Task_681",
+      "set": "Additional",
+      "modality": "rv2v",
+      "family": "D",
+      "sub_capability": "D2",
+      "title": "Goal-state robot manipulation"
+    },
+    {
+      "task_key": "tv2v:Task_696",
+      "set": "Additional",
+      "modality": "tv2v",
+      "family": "D",
+      "sub_capability": "D2",
+      "title": "Egocentric kitchen-step continuation"
+    },
+    {
+      "task_key": "tv2v:Task_37",
+      "set": "Additional",
+      "modality": "tv2v",
+      "family": "D",
+      "sub_capability": "D3",
+      "title": "Future-window seedling growth"
+    },
+    {
+      "task_key": "tv2v:Task_74",
+      "set": "Additional",
+      "modality": "tv2v",
+      "family": "D",
+      "sub_capability": "D3",
+      "title": "Cloud time-lapse continuation"
+    },
+    {
+      "task_key": "tv2v:Task_83",
+      "set": "Additional",
+      "modality": "tv2v",
+      "family": "D",
+      "sub_capability": "D3",
+      "title": "Wildfire smoke-plume evolution"
+    },
+    {
+      "task_key": "tv2v:Task_242",
+      "set": "Main",
+      "modality": "tv2v",
+      "family": "D",
+      "sub_capability": "D3",
+      "title": "VIL radar nowcasting"
+    },
+    {
+      "task_key": "tv2v:Task_419",
+      "set": "Main",
+      "modality": "tv2v",
+      "family": "D",
+      "sub_capability": "D3",
+      "title": "Radar reflectivity nowcasting"
+    },
+    {
+      "task_key": "rv2v:Task_488",
+      "set": "Additional",
+      "modality": "rv2v",
+      "family": "D",
+      "sub_capability": "D3",
+      "title": "Urban traffic-state forecasting"
+    },
+    {
+      "task_key": "tv2v:Task_534",
+      "set": "Additional",
+      "modality": "tv2v",
+      "family": "D",
+      "sub_capability": "D3",
+      "title": "Global shallow-water forecasting"
+    },
+    {
+      "task_key": "tv2v:Task_598",
+      "set": "Additional",
+      "modality": "tv2v",
+      "family": "D",
+      "sub_capability": "D3",
+      "title": "Adsorbate-catalyst relaxation"
+    },
+    {
+      "task_key": "tv2v:Task_102",
+      "set": "Additional",
+      "modality": "tv2v",
+      "family": "D",
+      "sub_capability": "D4",
+      "title": "Near-surface anticipation"
+    },
+    {
+      "task_key": "tv2v:Task_249",
+      "set": "Additional",
+      "modality": "tv2v",
+      "family": "D",
+      "sub_capability": "D4",
+      "title": "Next egocentric interaction"
+    },
+    {
+      "task_key": "tv2v:Task_438",
+      "set": "Additional",
+      "modality": "tv2v",
+      "family": "D",
+      "sub_capability": "D4",
+      "title": "Vehicle and pedestrian collision risk"
+    },
+    {
+      "task_key": "tv2v:Task_486",
+      "set": "Additional",
+      "modality": "tv2v",
+      "family": "D",
+      "sub_capability": "D4",
+      "title": "Next phone-tap prediction"
+    },
+    {
+      "task_key": "rv2v:Task_631",
+      "set": "Additional",
+      "modality": "rv2v",
+      "family": "D",
+      "sub_capability": "D4",
+      "title": "Map-conditioned traffic anticipation"
+    },
+    {
+      "task_key": "tv2v:Task_695",
+      "set": "Additional",
+      "modality": "tv2v",
+      "family": "D",
+      "sub_capability": "D4",
+      "title": "Gaze-guided interaction anticipation"
+    },
+    {
+      "task_key": "tv2v:Task_19",
+      "set": "Additional",
+      "modality": "tv2v",
+      "family": "Q",
+      "sub_capability": "Q1",
+      "title": "Accident-prehistory reconstruction"
+    },
+    {
+      "task_key": "tv2v:Task_31",
+      "set": "Main",
+      "modality": "tv2v",
+      "family": "Q",
+      "sub_capability": "Q1",
+      "title": "Pre-collision reconstruction"
+    },
+    {
+      "task_key": "tv2v:Task_33",
+      "set": "Additional",
+      "modality": "tv2v",
+      "family": "Q",
+      "sub_capability": "Q1",
+      "title": "Stable action-sequence reordering"
+    },
+    {
+      "task_key": "tv2v:S-269",
+      "set": "Main",
+      "modality": "tv2v",
+      "family": "Q",
+      "sub_capability": "Q1",
+      "title": "Robot action-order rearrangement"
+    },
+    {
+      "task_key": "tv2v:Task_406",
+      "set": "Main",
+      "modality": "tv2v",
+      "family": "Q",
+      "sub_capability": "Q1",
+      "title": "Punched-paper unfolding"
+    },
+    {
+      "task_key": "tv2v:Task_565",
+      "set": "Additional",
+      "modality": "tv2v",
+      "family": "Q",
+      "sub_capability": "Q1",
+      "title": "Reversed stroke-order drawing"
+    },
+    {
+      "task_key": "tv2v:Task_673",
+      "set": "Main",
+      "modality": "tv2v",
+      "family": "Q",
+      "sub_capability": "Q1",
+      "title": "Robot-video order recovery"
+    },
+    {
+      "task_key": "tv2v:Task_674",
+      "set": "Main",
+      "modality": "tv2v",
+      "family": "Q",
+      "sub_capability": "Q1",
+      "title": "Shuffled-video order recovery"
+    },
+    {
+      "task_key": "tv2v:Task_240",
+      "set": "Additional",
+      "modality": "tv2v",
+      "family": "Q",
+      "sub_capability": "Q2",
+      "title": "Chart difference demonstration"
+    },
+    {
+      "task_key": "rv2v:Task_241",
+      "set": "Additional",
+      "modality": "rv2v",
+      "family": "Q",
+      "sub_capability": "Q2",
+      "title": "Demonstration-guided algorithm execution"
+    },
+    {
+      "task_key": "tv2v:Task_306",
+      "set": "Main",
+      "modality": "tv2v",
+      "family": "Q",
+      "sub_capability": "Q2",
+      "title": "Reflected laser-path reasoning"
+    },
+    {
+      "task_key": "tv2v:Task_311",
+      "set": "Additional",
+      "modality": "tv2v",
+      "family": "Q",
+      "sub_capability": "Q2",
+      "title": "Event question-answer banner"
+    },
+    {
+      "task_key": "tv2v:Task_407",
+      "set": "Main",
+      "modality": "tv2v",
+      "family": "Q",
+      "sub_capability": "Q2",
+      "title": "Circuit connectivity reasoning"
+    },
+    {
+      "task_key": "rv2v:Task_452",
+      "set": "Main",
+      "modality": "rv2v",
+      "family": "Q",
+      "sub_capability": "Q2",
+      "title": "Analogical chess tactics"
+    },
+    {
+      "task_key": "tv2v:Task_457",
+      "set": "Main",
+      "modality": "tv2v",
+      "family": "Q",
+      "sub_capability": "Q2",
+      "title": "Counterfactual collision reasoning"
+    },
+    {
+      "task_key": "tv2v:Task_506",
+      "set": "Additional",
+      "modality": "tv2v",
+      "family": "Q",
+      "sub_capability": "Q2",
+      "title": "Traffic-accident analysis banner"
+    },
+    {
+      "task_key": "tv2v:Task_595",
+      "set": "Additional",
+      "modality": "tv2v",
+      "family": "Q",
+      "sub_capability": "Q2",
+      "title": "Quantity-constrained math animation"
+    },
+    {
+      "task_key": "tv2v:Task_617",
+      "set": "Main",
+      "modality": "tv2v",
+      "family": "Q",
+      "sub_capability": "Q2",
+      "title": "Analog-clock time offsets"
+    },
+    {
+      "task_key": "tv2v:Task_245",
+      "set": "Additional",
+      "modality": "tv2v",
+      "family": "Q",
+      "sub_capability": "Q3",
+      "title": "Velocity-to-vorticity visualization"
+    },
+    {
+      "task_key": "tv2v:Task_247",
+      "set": "Additional",
+      "modality": "tv2v",
+      "family": "Q",
+      "sub_capability": "Q3",
+      "title": "Current-to-voltage-drop prediction"
+    },
+    {
+      "task_key": "tv2v:Task_327",
+      "set": "Main",
+      "modality": "tv2v",
+      "family": "Q",
+      "sub_capability": "Q3",
+      "title": "Diffuse-reflectance extraction"
+    },
+    {
+      "task_key": "tv2v:Task_329",
+      "set": "Additional",
+      "modality": "tv2v",
+      "family": "Q",
+      "sub_capability": "Q3",
+      "title": "Kinematic and friction annotations"
+    },
+    {
+      "task_key": "tv2v:Task_440",
+      "set": "Main",
+      "modality": "tv2v",
+      "family": "Q",
+      "sub_capability": "Q3",
+      "title": "Strain and force visualization"
+    },
+    {
+      "task_key": "tv2v:Task_644",
+      "set": "Additional",
+      "modality": "tv2v",
+      "family": "Q",
+      "sub_capability": "Q3",
+      "title": "Diffuse-albedo recovery"
+    },
+    {
+      "task_key": "tv2v:Task_289",
+      "set": "Additional",
+      "modality": "tv2v",
+      "family": "Q",
+      "sub_capability": "Q4",
+      "title": "Assembly-action correctness"
+    },
+    {
+      "task_key": "rv2v:Task_337",
+      "set": "Additional",
+      "modality": "rv2v",
+      "family": "Q",
+      "sub_capability": "Q4",
+      "title": "Robot demonstration assessment"
+    },
+    {
+      "task_key": "rv2v:Task_341",
+      "set": "Additional",
+      "modality": "rv2v",
+      "family": "Q",
+      "sub_capability": "Q4",
+      "title": "Robot telemetry deviations"
+    },
+    {
+      "task_key": "tv2v:Task_398",
+      "set": "Additional",
+      "modality": "tv2v",
+      "family": "Q",
+      "sub_capability": "Q4",
+      "title": "Perceptual-quality annotation"
+    },
+    {
+      "task_key": "tv2v:Task_487",
+      "set": "Additional",
+      "modality": "tv2v",
+      "family": "Q",
+      "sub_capability": "Q4",
+      "title": "Exercise-error intervals"
+    },
+    {
+      "task_key": "tv2v:Task_48",
+      "set": "Main",
+      "modality": "tv2v",
+      "family": "Q",
+      "sub_capability": "Q5",
+      "title": "Phase-specific motion correction"
+    },
+    {
+      "task_key": "tv2v:Task_194",
+      "set": "Main",
+      "modality": "tv2v",
+      "family": "Q",
+      "sub_capability": "Q5",
+      "title": "Single-object tracking-box correction"
+    },
+    {
+      "task_key": "tv2v:Task_285",
+      "set": "Main",
+      "modality": "tv2v",
+      "family": "Q",
+      "sub_capability": "Q5",
+      "title": "Temporal object-mask correction"
+    },
+    {
+      "task_key": "rv2v:Task_339",
+      "set": "Main",
+      "modality": "rv2v",
+      "family": "Q",
+      "sub_capability": "Q5",
+      "title": "Reference-rhythm temporal repair"
+    },
+    {
+      "task_key": "tv2v:Task_474",
+      "set": "Additional",
+      "modality": "tv2v",
+      "family": "Q",
+      "sub_capability": "Q5",
+      "title": "Stereo temporal synchronization"
+    },
+    {
+      "task_key": "tv2v:Task_662",
+      "set": "Main",
+      "modality": "tv2v",
+      "family": "Q",
+      "sub_capability": "Q5",
+      "title": "Contact-response onset alignment"
+    },
+    {
+      "task_key": "tv2v:Task_36",
+      "set": "Main",
+      "modality": "tv2v",
+      "family": "X",
+      "sub_capability": "X1",
+      "title": "Visible-to-thermal translation"
+    },
+    {
+      "task_key": "rv2v:Task_88",
+      "set": "Additional",
+      "modality": "rv2v",
+      "family": "X",
+      "sub_capability": "X1",
+      "title": "Radar-guided sky evolution"
+    },
+    {
+      "task_key": "tv2v:Task_222",
+      "set": "Additional",
+      "modality": "tv2v",
+      "family": "X",
+      "sub_capability": "X1",
+      "title": "Visual-to-GelSight translation"
+    },
+    {
+      "task_key": "rv2v:Task_277",
+      "set": "Main",
+      "modality": "rv2v",
+      "family": "X",
+      "sub_capability": "X1",
+      "title": "Event-guided RGB continuation"
+    },
+    {
+      "task_key": "tv2v:Task_376",
+      "set": "Main",
+      "modality": "tv2v",
+      "family": "X",
+      "sub_capability": "X1",
+      "title": "Geopotential-to-temperature mapping"
+    },
+    {
+      "task_key": "tv2v:Task_418",
+      "set": "Main",
+      "modality": "tv2v",
+      "family": "X",
+      "sub_capability": "X1",
+      "title": "Visible-to-infrared weather translation"
+    },
+    {
+      "task_key": "tv2v:Task_420",
+      "set": "Main",
+      "modality": "tv2v",
+      "family": "X",
+      "sub_capability": "X1",
+      "title": "RGB-to-event representation"
+    },
+    {
+      "task_key": "tv2v:Task_425",
+      "set": "Main",
+      "modality": "tv2v",
+      "family": "X",
+      "sub_capability": "X1",
+      "title": "Thermal-to-RGB translation"
+    },
+    {
+      "task_key": "tv2v:Task_434",
+      "set": "Additional",
+      "modality": "tv2v",
+      "family": "X",
+      "sub_capability": "X1",
+      "title": "Infrared-to-radar VIL estimation"
+    },
+    {
+      "task_key": "tv2v:Task_465",
+      "set": "Additional",
+      "modality": "tv2v",
+      "family": "X",
+      "sub_capability": "X1",
+      "title": "Missing microscopy-channel continuation"
+    },
+    {
+      "task_key": "tv2v:Task_475",
+      "set": "Additional",
+      "modality": "tv2v",
+      "family": "X",
+      "sub_capability": "X1",
+      "title": "RGB-to-top-down radar intensity"
+    },
+    {
+      "task_key": "tv2v:Task_477",
+      "set": "Additional",
+      "modality": "tv2v",
+      "family": "X",
+      "sub_capability": "X1",
+      "title": "Infrared-to-lightning density"
+    },
+    {
+      "task_key": "tv2v:Task_493",
+      "set": "Main",
+      "modality": "tv2v",
+      "family": "X",
+      "sub_capability": "X1",
+      "title": "Solar magnetic-to-EUV translation"
+    },
+    {
+      "task_key": "tv2v:Task_612",
+      "set": "Additional",
+      "modality": "tv2v",
+      "family": "X",
+      "sub_capability": "X1",
+      "title": "MR-to-CT translation"
+    },
+    {
+      "task_key": "tv2v:Task_627",
+      "set": "Additional",
+      "modality": "tv2v",
+      "family": "X",
+      "sub_capability": "X1",
+      "title": "Eye-in-hand RGB to tactile markers"
+    },
+    {
+      "task_key": "tv2v:Task_22",
+      "set": "Additional",
+      "modality": "tv2v",
+      "family": "X",
+      "sub_capability": "X2",
+      "title": "Subtitle-to-sign-language performance"
+    },
+    {
+      "task_key": "tv2v:Task_89",
+      "set": "Additional",
+      "modality": "tv2v",
+      "family": "X",
+      "sub_capability": "X2",
+      "title": "Piano-roll transcription"
+    },
+    {
+      "task_key": "tv2v:Task_412",
+      "set": "Additional",
+      "modality": "tv2v",
+      "family": "X",
+      "sub_capability": "X2",
+      "title": "Six-word lip-reading subtitles"
+    },
+    {
+      "task_key": "tv2v:Task_464",
+      "set": "Additional",
+      "modality": "tv2v",
+      "family": "X",
+      "sub_capability": "X2",
+      "title": "Air-writing recognition"
+    },
+    {
+      "task_key": "tv2v:Task_586",
+      "set": "Additional",
+      "modality": "tv2v",
+      "family": "X",
+      "sub_capability": "X2",
+      "title": "Sign-language prefix completion"
+    },
+    {
+      "task_key": "rv2v:Task_283",
+      "set": "Main",
+      "modality": "rv2v",
+      "family": "X",
+      "sub_capability": "X3",
+      "title": "Robot skeleton overlay"
+    },
+    {
+      "task_key": "rv2v:Task_284",
+      "set": "Main",
+      "modality": "rv2v",
+      "family": "X",
+      "sub_capability": "X3",
+      "title": "End-effector coordinate overlay"
+    },
+    {
+      "task_key": "tv2v:Task_355",
+      "set": "Main",
+      "modality": "tv2v",
+      "family": "X",
+      "sub_capability": "X3",
+      "title": "Specified subtitle rendering"
+    },
+    {
+      "task_key": "rv2v:Task_356",
+      "set": "Additional",
+      "modality": "rv2v",
+      "family": "X",
+      "sub_capability": "X3",
+      "title": "Human-object relation tuples"
+    },
+    {
+      "task_key": "tv2v:Task_377",
+      "set": "Additional",
+      "modality": "tv2v",
+      "family": "X",
+      "sub_capability": "X3",
+      "title": "Dual-gripper state panels"
+    },
+    {
+      "task_key": "tv2v:Task_397",
+      "set": "Additional",
+      "modality": "tv2v",
+      "family": "X",
+      "sub_capability": "X3",
+      "title": "Face-video PPG-style waveform"
+    },
+    {
+      "task_key": "tv2v:Task_417",
+      "set": "Additional",
+      "modality": "tv2v",
+      "family": "X",
+      "sub_capability": "X3",
+      "title": "Gripper-opening readouts"
+    },
+    {
+      "task_key": "tv2v:Task_499",
+      "set": "Additional",
+      "modality": "tv2v",
+      "family": "X",
+      "sub_capability": "X3",
+      "title": "Endoscopy information panels"
+    },
+    {
+      "task_key": "tv2v:Task_614",
+      "set": "Additional",
+      "modality": "tv2v",
+      "family": "X",
+      "sub_capability": "X3",
+      "title": "Foot ground-reaction forces"
+    },
+    {
+      "task_key": "tv2v:Task_628",
+      "set": "Additional",
+      "modality": "tv2v",
+      "family": "X",
+      "sub_capability": "X3",
+      "title": "Traffic-object 3D boxes"
+    },
+    {
+      "task_key": "tv2v:Task_744",
+      "set": "Additional",
+      "modality": "tv2v",
+      "family": "X",
+      "sub_capability": "X3",
+      "title": "Ultrasound cardiac-wall annotation"
+    },
+    {
+      "task_key": "rv2v:Task_261",
+      "set": "Main",
+      "modality": "rv2v",
+      "family": "X",
+      "sub_capability": "X4",
+      "title": "Robot-motion-conditioned RGB reconstruction"
+    },
+    {
+      "task_key": "rv2v:Task_497",
+      "set": "Additional",
+      "modality": "rv2v",
+      "family": "X",
+      "sub_capability": "X4",
+      "title": "Skeleton-driven character animation"
+    },
+    {
+      "task_key": "rv2v:Task_537",
+      "set": "Additional",
+      "modality": "rv2v",
+      "family": "X",
+      "sub_capability": "X4",
+      "title": "Segmentation/depth-conditioned RGB"
+    }
+  ]
+}

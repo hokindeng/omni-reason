@@ -1,0 +1,16 @@
+TASK_ID = "Task_298"
+TASK_NAME = "droid_language_conditioned_robot_task_completion"
+PIPELINE_VERSION = "0.3.3"
+DATASET_NAME = "DROID 1.0.1 720p subset"
+REGION = "us-east-2"
+RAW_BUCKET = "__OMNI_TV2V_BUCKET__"
+RAW_PREFIX = "raw/taxonomy/Task_12_object_motion_future_frame_prediction/DROID_720p_subset/"
+RAW_URI = f"s3://{RAW_BUCKET}/{RAW_PREFIX}"
+MANIFEST_KEY = f"{RAW_PREFIX}_subset_manifest.json"
+MANIFEST_SOURCE_PREFIX = "robotics/droid_raw/1.0.1/"
+CAMERA_ROLES = ("ext1", "ext2")
+MIN_INPUT_SECONDS = 1.0
+MIN_TARGET_SECONDS = 2.0
+SUSTAINED_MOTION_SAMPLES = 3
+TRANSLATION_THRESHOLD_METERS = 0.01
+ROTATION_THRESHOLD_RADIANS = 0.0523598776

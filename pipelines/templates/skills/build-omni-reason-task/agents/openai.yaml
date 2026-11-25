@@ -1,0 +1,4 @@
+interface:
+  display_name: "Build Omni-Reason Task"
+  short_description: "Create local video tasks with checks and previews"
+  default_prompt: "Use $build-omni-reason-task to build and inspect a small local video task with the Omni-Reason toolkit."

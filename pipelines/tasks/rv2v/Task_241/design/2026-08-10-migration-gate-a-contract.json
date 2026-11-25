@@ -1,0 +1,112 @@
+{
+  "schema_version": "task241-rv2v-migration-gate-a/1",
+  "task_id": 241,
+  "workflow": "engineering-workflow/3.5.0",
+  "modality": "RV2V",
+  "stage": "migration-gate-a",
+  "source": {
+    "dataset": "CLRS30_v1.0.0",
+    "split": "train",
+    "dm_clrs_version": "2.0.3",
+    "archive_sha256": "7743b2f14459c34eb25f1eb6a70047924634bfd00f2ddf5872456b75f73c93b3"
+  },
+  "sample_contract": {
+    "input_video.mp4": "Current-record initial state and observed official hint states 0..k, encoded as a 48-frame dynamic trace prefix.",
+    "target_video.mp4": "Declared boundary state k, unseen official hint states k+1..length-1, and official output, encoded as a 48-frame continuation.",
+    "prompt.txt": "Algorithm-specific continuation instruction grounded only in Input-visible state and the declared Reference role.",
+    "metadata.json": "Canonical RV2V Metadata 1.0 plus source, split, cut, frame-map, renderer, prompt, and Reference identities.",
+    "reference/algorithm_demo.mp4": "Complete same-algorithm trace from a reserved, different training record.",
+    "reference/probe_legend.png": "Reviewed algorithm-specific legend for probe, state, phase, mask, pointer, color, and output meanings."
+  },
+  "reference_policy": {
+    "anchors_per_algorithm": 8,
+    "algorithm_count": 30,
+    "anchor_split": "train",
+    "anchors_are_targets": false,
+    "selection": "Deterministic compatible anchor chosen from the same algorithm and renderer contract.",
+    "identity_checks": [
+      "anchor source identity differs from target source identity",
+      "anchor input-tensor fingerprint differs from target input-tensor fingerprint",
+      "anchor visible-state fingerprint is neither exact nor near duplicate of target",
+      "target-to-target and cyclic references are prohibited",
+      "future validation and test records may reference only the frozen training anchor bank"
+    ],
+    "required_ablation": "Compare correct same-algorithm Reference against a deterministically shuffled wrong-algorithm Reference; a Reference-insensitive result fails Gate A."
+  },
+  "semantic_split": {
+    "unit": "official CLRS hint index",
+    "minimum_trajectory_length": 4,
+    "cut_ratios_percent": [35, 50, 65],
+    "ratio_assignment": "Deterministic from canonical candidate identity.",
+    "prefix_state_count": "clamp(round_half_up(length * ratio), 2, length - 2)",
+    "boundary_index": "k = prefix_state_count - 1",
+    "input_tensor_access": "source inputs and hints 0..k only",
+    "target_tensor_access": "boundary hint k, hints k+1..length-1, and official outputs",
+    "future_information_in_input": false
+  },
+  "frame_contract": {
+    "input_frame_count": 48,
+    "input_segments": [
+      {"name": "clean_opening", "frames": 6, "content": "source inputs before algorithm-state overlays"},
+      {"name": "observed_prefix", "frames": 42, "content": "declared monotone schedule over hints 0..k"}
+    ],
+    "target_frame_count": 48,
+    "target_segments": [
+      {"name": "boundary_hold", "frames": 6, "content": "declared repeat of hint k"},
+      {"name": "unseen_suffix", "frames": 30, "content": "declared monotone schedule over hints k+1..length-1"},
+      {"name": "output_hold", "frames": 12, "content": "official output reveal"}
+    ],
+    "reference_demo_frame_count": 96,
+    "mapping_requirement": "Metadata records every output frame's source semantic index and any compressed source-index range; silent skips are prohibited."
+  },
+  "prompt_contract": {
+    "required_sections": [
+      "algorithm_goal",
+      "visible_inputs",
+      "state_invariant",
+      "transition_and_tie_breaking",
+      "termination_and_output_rule",
+      "current_visible_boundary",
+      "reference_role"
+    ],
+    "allowed_instance_facts": [
+      "facts visible in input_video.mp4",
+      "current phase and prefix endpoint",
+      "source index or target key already visible in Input"
+    ],
+    "prohibited_instance_facts": [
+      "future hints",
+      "remaining-step count",
+      "official output values",
+      "final parent, pointer, ordering, bounds, or answer"
+    ],
+    "semantics_inventory": "design/2026-08-10-algorithm-semantics.json"
+  },
+  "candidate_census": {
+    "source_records": 30000,
+    "ineligible_length_lt_4": 178,
+    "eligible_length_ge_4": 29822,
+    "planned_training_anchors": 240,
+    "pre_compatibility_target_upper_bound": 29582,
+    "census": "design/2026-08-10-trajectory-eligibility-census.json"
+  },
+  "gate_a_exit_checks": [
+    "Owner reviews all 30 algorithm semantics",
+    "deterministic anchor assignment proves reference isolation and target exclusion",
+    "tensor-access tests prove no future hint or output enters Input",
+    "pilot covers all 30 algorithms and all 3 cut ratios",
+    "pilot covers trajectory length 4 and observed maximum length 188",
+    "pilot covers phase boundaries and both renderer families",
+    "pilot includes deliberate wrong-Reference negatives",
+    "all pilot samples validate as RV2V Metadata 1.0 with non-empty identity-bound Reference inventories"
+  ],
+  "external_effects_authorized": {
+    "retained_generation": false,
+    "commit": false,
+    "push": false,
+    "pull_request": false,
+    "s3_publication": false,
+    "owner_attestation": false,
+    "human_evaluator_request": false
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "task_id": 592,
+  "slug": "reference_guided_ucf101_video_colorization",
+  "modality": "rv2v",
+  "dataset": "UCF101",
+  "owner": "human-reviewer",
+  "human_evaluator_login": "human-reviewer",
+  "scope": "validation-ready",
+  "sources": [
+    {
+      "bucket": "tv2v-data",
+      "key": "raw/taxonomy/Task_197_temporal_auto_white_balance_pumping_correction/archives/UCF101.rar",
+      "version_id": "efC9805bH7.YXAUURC3crKhbCqJK4dKp",
+      "bytes": 6932971618,
+      "sha256": "ca8dfadb4c891cb11316f94d52b6b0ac2a11994e67a0cae227180cd160bd8e55",
+      "etag": "2313959bb3636674bb328296d86ceac4-827"
+    }
+  ],
+  "prompt": "Colorize the grayscale video using the reference image, maintaining consistent colors for the people, objects, and background as they move.",
+  "candidate_manifest": {
+    "path": "manifests/candidates.jsonl.gz",
+    "sha256": "240a53015348ea18ee8c8ea794e907789e6129687e6a31376849a33a52235920",
+    "count": 12344
+  },
+  "validation_ordinals": [
+    64,
+    936,
+    5544,
+    7733,
+    7898,
+    9910,
+    10094,
+    11234
+  ],
+  "selection_policy": "Eight action/scene representatives spanning all three task-specific group-held-out splits and 25 / 30000/1001 FPS. Human semantic and privacy acceptance pending.",
+  "prepared_source": {
+    "summary_sha256": "3e56e4f8b9e3bbceab07404985a5c361269b99fb7f4cd60aebb1f2ea03fb6640"
+  }
+}

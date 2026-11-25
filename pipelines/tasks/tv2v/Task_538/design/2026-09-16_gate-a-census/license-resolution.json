@@ -1,0 +1,30 @@
+{
+  "schema": "task538-license-resolution/1",
+  "task": "Task_538",
+  "resolved_at": "2026-09-16",
+  "sources": [
+    {
+      "role": "authoritative_dataset_license",
+      "url": "https://tartanair.org/",
+      "license": "CC-BY-4.0",
+      "evidence": "The TartanAir documentation states that the TartanAir V2 dataset is licensed under Creative Commons Attribution 4.0 International."
+    },
+    {
+      "role": "mirror_metadata",
+      "url": "https://huggingface.co/datasets/theairlabcmu/tartanair2",
+      "declared_license": "bsd-3-clause",
+      "evidence": "The mirror card exposes BSD-3-Clause metadata, while its README contains no licensing grant or terms."
+    }
+  ],
+  "decision": {
+    "dataset_license": "CC-BY-4.0",
+    "mirror_metadata": "UNVERIFIED_AND_NOT_AUTHORITATIVE",
+    "basis": "The dataset publisher's documentation is the primary license statement; the mirror label cannot supersede it without a publisher-issued relicensing statement.",
+    "operational_scope": "Use the Hugging Face copy only as a transient, non-redistributed scan source. Attribute TartanAir V2 under CC BY 4.0 in generated artifacts and retain the source URL.",
+    "raw_redistribution": "PROHIBITED_UNTIL_MIRROR_METADATA_CORRECTED_OR_PUBLISHER_CONFIRMS"
+  },
+  "references": {
+    "cc_by_4": "https://creativecommons.org/licenses/by/4.0/",
+    "hf_revision": "0d2d145e973832742a2aaa04b7d2ebffc8d82817"
+  }
+}

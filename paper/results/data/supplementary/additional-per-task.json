@@ -1,0 +1,4433 @@
+{
+  "date": "2026-11-03",
+  "source": {
+    "file": "2026-11-02-base-and-data-scale-integration/2026-11-02-integrated-results.json",
+    "sha256": "97aba64e5818e37e9cd87c05aa262d637682a2aa67edabec01d5b8cf9c70b9cf"
+  },
+  "models": [
+    "ltx-native-v2v-base",
+    "ours"
+  ],
+  "rows": [
+    {
+      "task_key": "tv2v:Task_244",
+      "family": "P",
+      "sub_capability": "P1",
+      "title": "Manipulated-face highlighting",
+      "base": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 0,
+        "fail_count": 5,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": false,
+        "unresolved": false
+      },
+      "ours": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 0,
+        "fail_count": 5,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": false,
+        "unresolved": false
+      }
+    },
+    {
+      "task_key": "tv2v:Task_350",
+      "family": "P",
+      "sub_capability": "P1",
+      "title": "Traffic-facility annotation",
+      "base": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 0,
+        "fail_count": 5,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": false,
+        "unresolved": false
+      },
+      "ours": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 0,
+        "fail_count": 5,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": false,
+        "unresolved": false
+      }
+    },
+    {
+      "task_key": "rv2v:Task_616",
+      "family": "P",
+      "sub_capability": "P1",
+      "title": "Echocardiography state visualization",
+      "base": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 0,
+        "fail_count": 5,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": false,
+        "unresolved": false
+      },
+      "ours": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 0,
+        "fail_count": 5,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": false,
+        "unresolved": false
+      }
+    },
+    {
+      "task_key": "tv2v:Task_619",
+      "family": "P",
+      "sub_capability": "P1",
+      "title": "CAD primitive recoloring",
+      "base": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 0,
+        "fail_count": 5,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": false,
+        "unresolved": false
+      },
+      "ours": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 0,
+        "fail_count": 5,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": false,
+        "unresolved": false
+      }
+    },
+    {
+      "task_key": "tv2v:Task_246",
+      "family": "P",
+      "sub_capability": "P2",
+      "title": "Surface-material identification",
+      "base": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 0,
+        "fail_count": 5,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": false,
+        "unresolved": false
+      },
+      "ours": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 0,
+        "fail_count": 5,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": false,
+        "unresolved": false
+      }
+    },
+    {
+      "task_key": "rv2v:Task_383",
+      "family": "P",
+      "sub_capability": "P2",
+      "title": "Instruction-to-action matching",
+      "base": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 0,
+        "fail_count": 5,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": false,
+        "unresolved": false
+      },
+      "ours": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 0,
+        "fail_count": 5,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": false,
+        "unresolved": false
+      }
+    },
+    {
+      "task_key": "tv2v:Task_461",
+      "family": "P",
+      "sub_capability": "P2",
+      "title": "Video question answering",
+      "base": {
+        "planned": 4,
+        "judged": 4,
+        "pass_count": 0,
+        "fail_count": 4,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": false,
+        "unresolved": false
+      },
+      "ours": {
+        "planned": 4,
+        "judged": 4,
+        "pass_count": 0,
+        "fail_count": 4,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": false,
+        "unresolved": false
+      }
+    },
+    {
+      "task_key": "rv2v:Task_527",
+      "family": "P",
+      "sub_capability": "P2",
+      "title": "Field-guide bird localization",
+      "base": {
+        "planned": 5,
+        "judged": 0,
+        "pass_count": 0,
+        "fail_count": 0,
+        "insufficient": 0,
+        "missing": 5,
+        "task_pass": false,
+        "unresolved": false
+      },
+      "ours": {
+        "planned": 5,
+        "judged": 0,
+        "pass_count": 0,
+        "fail_count": 0,
+        "insufficient": 0,
+        "missing": 5,
+        "task_pass": false,
+        "unresolved": true
+      }
+    },
+    {
+      "task_key": "tv2v:Task_552",
+      "family": "P",
+      "sub_capability": "P2",
+      "title": "Street-view city identification",
+      "base": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 0,
+        "fail_count": 5,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": false,
+        "unresolved": false
+      },
+      "ours": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 0,
+        "fail_count": 5,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": false,
+        "unresolved": false
+      }
+    },
+    {
+      "task_key": "tv2v:Task_566",
+      "family": "P",
+      "sub_capability": "P2",
+      "title": "Description selection",
+      "base": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 0,
+        "fail_count": 5,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": false,
+        "unresolved": false
+      },
+      "ours": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 0,
+        "fail_count": 5,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": false,
+        "unresolved": false
+      }
+    },
+    {
+      "task_key": "tv2v:Task_146",
+      "family": "P",
+      "sub_capability": "P3",
+      "title": "Action-interval timeline",
+      "base": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 0,
+        "fail_count": 5,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": false,
+        "unresolved": false
+      },
+      "ours": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 0,
+        "fail_count": 5,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": false,
+        "unresolved": false
+      }
+    },
+    {
+      "task_key": "tv2v:Task_282",
+      "family": "P",
+      "sub_capability": "P3",
+      "title": "Action-onset title insertion",
+      "base": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 0,
+        "fail_count": 5,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": false,
+        "unresolved": false
+      },
+      "ours": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 0,
+        "fail_count": 5,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": false,
+        "unresolved": false
+      }
+    },
+    {
+      "task_key": "tv2v:Task_338",
+      "family": "P",
+      "sub_capability": "P3",
+      "title": "Industrial-smoke classification",
+      "base": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 0,
+        "fail_count": 5,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": false,
+        "unresolved": false
+      },
+      "ours": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 0,
+        "fail_count": 5,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": false,
+        "unresolved": false
+      }
+    },
+    {
+      "task_key": "tv2v:Task_345",
+      "family": "P",
+      "sub_capability": "P3",
+      "title": "Language-based temporal localization",
+      "base": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 0,
+        "fail_count": 5,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": false,
+        "unresolved": false
+      },
+      "ours": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 0,
+        "fail_count": 5,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": false,
+        "unresolved": false
+      }
+    },
+    {
+      "task_key": "tv2v:Task_360",
+      "family": "P",
+      "sub_capability": "P3",
+      "title": "Building lifecycle annotation",
+      "base": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 0,
+        "fail_count": 5,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": false,
+        "unresolved": false
+      },
+      "ours": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 0,
+        "fail_count": 5,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": false,
+        "unresolved": false
+      }
+    },
+    {
+      "task_key": "tv2v:Task_365",
+      "family": "P",
+      "sub_capability": "P3",
+      "title": "Fine-grained human-object action labels",
+      "base": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 0,
+        "fail_count": 5,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": false,
+        "unresolved": false
+      },
+      "ours": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 0,
+        "fail_count": 5,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": false,
+        "unresolved": false
+      }
+    },
+    {
+      "task_key": "rv2v:Task_389",
+      "family": "P",
+      "sub_capability": "P3",
+      "title": "Focal-person action snapshots",
+      "base": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 0,
+        "fail_count": 5,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": false,
+        "unresolved": false
+      },
+      "ours": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 0,
+        "fail_count": 5,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": false,
+        "unresolved": false
+      }
+    },
+    {
+      "task_key": "tv2v:Task_399",
+      "family": "P",
+      "sub_capability": "P3",
+      "title": "Shot-transition annotation",
+      "base": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 0,
+        "fail_count": 5,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": false,
+        "unresolved": false
+      },
+      "ours": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 0,
+        "fail_count": 5,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": false,
+        "unresolved": false
+      }
+    },
+    {
+      "task_key": "rv2v:Task_410",
+      "family": "P",
+      "sub_capability": "P3",
+      "title": "Yeast-cell state transitions",
+      "base": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 0,
+        "fail_count": 5,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": false,
+        "unresolved": false
+      },
+      "ours": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 0,
+        "fail_count": 5,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": false,
+        "unresolved": false
+      }
+    },
+    {
+      "task_key": "rv2v:Task_439",
+      "family": "P",
+      "sub_capability": "P3",
+      "title": "Pouring-container fill levels",
+      "base": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 0,
+        "fail_count": 5,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": false,
+        "unresolved": false
+      },
+      "ours": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 0,
+        "fail_count": 5,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": false,
+        "unresolved": false
+      }
+    },
+    {
+      "task_key": "tv2v:Task_490",
+      "family": "P",
+      "sub_capability": "P3",
+      "title": "Procedure step timeline",
+      "base": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 0,
+        "fail_count": 5,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": false,
+        "unresolved": false
+      },
+      "ours": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 0,
+        "fail_count": 5,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": false,
+        "unresolved": false
+      }
+    },
+    {
+      "task_key": "tv2v:Task_545",
+      "family": "P",
+      "sub_capability": "P3",
+      "title": "Volleyball action localization",
+      "base": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 0,
+        "fail_count": 5,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": false,
+        "unresolved": false
+      },
+      "ours": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 0,
+        "fail_count": 5,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": false,
+        "unresolved": false
+      }
+    },
+    {
+      "task_key": "tv2v:Task_633",
+      "family": "P",
+      "sub_capability": "P3",
+      "title": "Mouse-event markers",
+      "base": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 0,
+        "fail_count": 5,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": false,
+        "unresolved": false
+      },
+      "ours": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 0,
+        "fail_count": 5,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": false,
+        "unresolved": false
+      }
+    },
+    {
+      "task_key": "tv2v:Task_669",
+      "family": "P",
+      "sub_capability": "P3",
+      "title": "Thermal human-action labels",
+      "base": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 0,
+        "fail_count": 5,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": false,
+        "unresolved": false
+      },
+      "ours": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 0,
+        "fail_count": 5,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": false,
+        "unresolved": false
+      }
+    },
+    {
+      "task_key": "tv2v:Task_348",
+      "family": "M",
+      "sub_capability": "M1",
+      "title": "Pedestrian motion projection",
+      "base": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 0,
+        "fail_count": 5,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": false,
+        "unresolved": false
+      },
+      "ours": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 0,
+        "fail_count": 5,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": false,
+        "unresolved": false
+      }
+    },
+    {
+      "task_key": "rv2v:Task_364",
+      "family": "M",
+      "sub_capability": "M1",
+      "title": "Vehicle selection propagation",
+      "base": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 0,
+        "fail_count": 5,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": false,
+        "unresolved": false
+      },
+      "ours": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 0,
+        "fail_count": 5,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": false,
+        "unresolved": false
+      }
+    },
+    {
+      "task_key": "tv2v:Task_367",
+      "family": "M",
+      "sub_capability": "M1",
+      "title": "Multi-person short trajectories",
+      "base": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 0,
+        "fail_count": 5,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": false,
+        "unresolved": false
+      },
+      "ours": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 0,
+        "fail_count": 5,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": false,
+        "unresolved": false
+      }
+    },
+    {
+      "task_key": "tv2v:Task_370",
+      "family": "M",
+      "sub_capability": "M1",
+      "title": "Pedestrian size-band timeline",
+      "base": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 0,
+        "fail_count": 5,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": false,
+        "unresolved": false
+      },
+      "ours": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 0,
+        "fail_count": 5,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": false,
+        "unresolved": false
+      }
+    },
+    {
+      "task_key": "tv2v:Task_411",
+      "family": "M",
+      "sub_capability": "M1",
+      "title": "Road-scene text tracking",
+      "base": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 0,
+        "fail_count": 5,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": false,
+        "unresolved": false
+      },
+      "ours": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 0,
+        "fail_count": 5,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": false,
+        "unresolved": false
+      }
+    },
+    {
+      "task_key": "rv2v:Task_492",
+      "family": "M",
+      "sub_capability": "M1",
+      "title": "Multi-subject reference-point tracking",
+      "base": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 0,
+        "fail_count": 5,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": false,
+        "unresolved": false
+      },
+      "ours": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 0,
+        "fail_count": 5,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": false,
+        "unresolved": false
+      }
+    },
+    {
+      "task_key": "tv2v:Task_108",
+      "family": "M",
+      "sub_capability": "M2",
+      "title": "Future pedestrian reprojection",
+      "base": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 0,
+        "fail_count": 5,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": false,
+        "unresolved": false
+      },
+      "ours": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 0,
+        "fail_count": 5,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": false,
+        "unresolved": false
+      }
+    },
+    {
+      "task_key": "tv2v:Task_120",
+      "family": "M",
+      "sub_capability": "M2",
+      "title": "Forward optical-flow visualization",
+      "base": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 0,
+        "fail_count": 5,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": false,
+        "unresolved": false
+      },
+      "ours": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 0,
+        "fail_count": 5,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": false,
+        "unresolved": false
+      }
+    },
+    {
+      "task_key": "tv2v:Task_221",
+      "family": "M",
+      "sub_capability": "M2",
+      "title": "Rigid-body motion annotation",
+      "base": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 0,
+        "fail_count": 5,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": false,
+        "unresolved": false
+      },
+      "ours": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 0,
+        "fail_count": 5,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": false,
+        "unresolved": false
+      }
+    },
+    {
+      "task_key": "tv2v:Task_351",
+      "family": "M",
+      "sub_capability": "M2",
+      "title": "Relative object velocity",
+      "base": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 0,
+        "fail_count": 5,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": false,
+        "unresolved": false
+      },
+      "ours": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 0,
+        "fail_count": 5,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": false,
+        "unresolved": false
+      }
+    },
+    {
+      "task_key": "tv2v:Task_533",
+      "family": "M",
+      "sub_capability": "M2",
+      "title": "Cyclone tracks and intensity",
+      "base": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 0,
+        "fail_count": 5,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": false,
+        "unresolved": false
+      },
+      "ours": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 0,
+        "fail_count": 5,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": false,
+        "unresolved": false
+      }
+    },
+    {
+      "task_key": "tv2v:Task_574",
+      "family": "M",
+      "sub_capability": "M2",
+      "title": "Camera-compensated surface motion",
+      "base": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 0,
+        "fail_count": 5,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": false,
+        "unresolved": false
+      },
+      "ours": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 0,
+        "fail_count": 5,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": false,
+        "unresolved": false
+      }
+    },
+    {
+      "task_key": "tv2v:Task_629",
+      "family": "M",
+      "sub_capability": "M2",
+      "title": "Ego-compensated traffic motion",
+      "base": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 0,
+        "fail_count": 5,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": false,
+        "unresolved": false
+      },
+      "ours": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 0,
+        "fail_count": 5,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": false,
+        "unresolved": false
+      }
+    },
+    {
+      "task_key": "tv2v:Task_660",
+      "family": "M",
+      "sub_capability": "M2",
+      "title": "Causal human motion silhouettes",
+      "base": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 0,
+        "fail_count": 5,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": false,
+        "unresolved": false
+      },
+      "ours": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 0,
+        "fail_count": 5,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": false,
+        "unresolved": false
+      }
+    },
+    {
+      "task_key": "tv2v:Task_313",
+      "family": "M",
+      "sub_capability": "M3",
+      "title": "Robot contact topology",
+      "base": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 0,
+        "fail_count": 5,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": false,
+        "unresolved": false
+      },
+      "ours": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 0,
+        "fail_count": 5,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": false,
+        "unresolved": false
+      }
+    },
+    {
+      "task_key": "rv2v:Task_328",
+      "family": "M",
+      "sub_capability": "M3",
+      "title": "Robot grasp-state panels",
+      "base": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 0,
+        "fail_count": 5,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": false,
+        "unresolved": false
+      },
+      "ours": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 0,
+        "fail_count": 5,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": false,
+        "unresolved": false
+      }
+    },
+    {
+      "task_key": "rv2v:Task_384",
+      "family": "M",
+      "sub_capability": "M3",
+      "title": "Stable-contact event timeline",
+      "base": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 0,
+        "fail_count": 5,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": false,
+        "unresolved": false
+      },
+      "ours": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 0,
+        "fail_count": 5,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": false,
+        "unresolved": false
+      }
+    },
+    {
+      "task_key": "rv2v:Task_300",
+      "family": "M",
+      "sub_capability": "M4",
+      "title": "Reference-entity masks and labels",
+      "base": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 0,
+        "fail_count": 5,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": false,
+        "unresolved": false
+      },
+      "ours": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 0,
+        "fail_count": 5,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": false,
+        "unresolved": false
+      }
+    },
+    {
+      "task_key": "tv2v:Task_491",
+      "family": "M",
+      "sub_capability": "M4",
+      "title": "Identity-consistent visible-instance segmentation",
+      "base": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 0,
+        "fail_count": 5,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": false,
+        "unresolved": false
+      },
+      "ours": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 0,
+        "fail_count": 5,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": false,
+        "unresolved": false
+      }
+    },
+    {
+      "task_key": "tv2v:Task_556",
+      "family": "M",
+      "sub_capability": "M4",
+      "title": "Wildlife identity masks",
+      "base": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 0,
+        "fail_count": 5,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": false,
+        "unresolved": false
+      },
+      "ours": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 3,
+        "fail_count": 2,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": true,
+        "unresolved": false
+      }
+    },
+    {
+      "task_key": "rv2v:Task_575",
+      "family": "M",
+      "sub_capability": "M4",
+      "title": "Reference-label panoptic segmentation",
+      "base": {
+        "planned": 5,
+        "judged": 0,
+        "pass_count": 0,
+        "fail_count": 0,
+        "insufficient": 0,
+        "missing": 5,
+        "task_pass": false,
+        "unresolved": false
+      },
+      "ours": {
+        "planned": 5,
+        "judged": 0,
+        "pass_count": 0,
+        "fail_count": 0,
+        "insufficient": 0,
+        "missing": 5,
+        "task_pass": false,
+        "unresolved": true
+      }
+    },
+    {
+      "task_key": "tv2v:Task_668",
+      "family": "M",
+      "sub_capability": "M4",
+      "title": "Fixed-palette foreground masks",
+      "base": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 0,
+        "fail_count": 5,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": false,
+        "unresolved": false
+      },
+      "ours": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 1,
+        "fail_count": 4,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": false,
+        "unresolved": false
+      }
+    },
+    {
+      "task_key": "tv2v:Task_715",
+      "family": "M",
+      "sub_capability": "M4",
+      "title": "Deformation-aware identity segmentation",
+      "base": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 0,
+        "fail_count": 5,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": false,
+        "unresolved": false
+      },
+      "ours": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 0,
+        "fail_count": 5,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": false,
+        "unresolved": false
+      }
+    },
+    {
+      "task_key": "tv2v:Task_396",
+      "family": "G",
+      "sub_capability": "G1",
+      "title": "Four-view RGB to LiDAR range",
+      "base": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 0,
+        "fail_count": 5,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": false,
+        "unresolved": false
+      },
+      "ours": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 0,
+        "fail_count": 5,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": false,
+        "unresolved": false
+      }
+    },
+    {
+      "task_key": "tv2v:Task_403",
+      "family": "G",
+      "sub_capability": "G1",
+      "title": "Fixed-scale depth video",
+      "base": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 0,
+        "fail_count": 5,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": false,
+        "unresolved": false
+      },
+      "ours": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 1,
+        "fail_count": 4,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": false,
+        "unresolved": false
+      }
+    },
+    {
+      "task_key": "rv2v:Task_415",
+      "family": "G",
+      "sub_capability": "G1",
+      "title": "Event-assisted depth visualization",
+      "base": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 0,
+        "fail_count": 5,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": false,
+        "unresolved": false
+      },
+      "ours": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 1,
+        "fail_count": 4,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": false,
+        "unresolved": false
+      }
+    },
+    {
+      "task_key": "tv2v:Task_521",
+      "family": "G",
+      "sub_capability": "G1",
+      "title": "RGB to fixed-palette depth",
+      "base": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 0,
+        "fail_count": 5,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": false,
+        "unresolved": false
+      },
+      "ours": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 0,
+        "fail_count": 5,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": false,
+        "unresolved": false
+      }
+    },
+    {
+      "task_key": "tv2v:Task_538",
+      "family": "G",
+      "sub_capability": "G1",
+      "title": "Dense stereo depth",
+      "base": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 0,
+        "fail_count": 5,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": false,
+        "unresolved": false
+      },
+      "ours": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 1,
+        "fail_count": 4,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": false,
+        "unresolved": false
+      }
+    },
+    {
+      "task_key": "tv2v:Task_742",
+      "family": "G",
+      "sub_capability": "G1",
+      "title": "Optical-axis depth representation",
+      "base": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 0,
+        "fail_count": 5,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": false,
+        "unresolved": false
+      },
+      "ours": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 1,
+        "fail_count": 4,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": false,
+        "unresolved": false
+      }
+    },
+    {
+      "task_key": "tv2v:Task_366",
+      "family": "G",
+      "sub_capability": "G2",
+      "title": "Left/right finger skeletons",
+      "base": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 0,
+        "fail_count": 5,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": false,
+        "unresolved": false
+      },
+      "ours": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 2,
+        "fail_count": 3,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": false,
+        "unresolved": false
+      }
+    },
+    {
+      "task_key": "tv2v:Task_743",
+      "family": "G",
+      "sub_capability": "G2",
+      "title": "Basketball player pose tracking",
+      "base": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 0,
+        "fail_count": 5,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": false,
+        "unresolved": false
+      },
+      "ours": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 0,
+        "fail_count": 5,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": false,
+        "unresolved": false
+      }
+    },
+    {
+      "task_key": "tv2v:Task_100",
+      "family": "G",
+      "sub_capability": "G3",
+      "title": "Camera-motion 2D trajectory",
+      "base": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 0,
+        "fail_count": 5,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": false,
+        "unresolved": false
+      },
+      "ours": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 0,
+        "fail_count": 5,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": false,
+        "unresolved": false
+      }
+    },
+    {
+      "task_key": "tv2v:Task_243",
+      "family": "G",
+      "sub_capability": "G3",
+      "title": "Causal indoor floor-plan mapping",
+      "base": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 0,
+        "fail_count": 5,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": false,
+        "unresolved": false
+      },
+      "ours": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 0,
+        "fail_count": 5,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": false,
+        "unresolved": false
+      }
+    },
+    {
+      "task_key": "tv2v:Task_305",
+      "family": "G",
+      "sub_capability": "G3",
+      "title": "Egomotion minimap",
+      "base": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 0,
+        "fail_count": 5,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": false,
+        "unresolved": false
+      },
+      "ours": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 0,
+        "fail_count": 5,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": false,
+        "unresolved": false
+      }
+    },
+    {
+      "task_key": "tv2v:Task_433",
+      "family": "G",
+      "sub_capability": "G3",
+      "title": "Soccer top-down motion reprojection",
+      "base": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 0,
+        "fail_count": 5,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": false,
+        "unresolved": false
+      },
+      "ours": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 0,
+        "fail_count": 5,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": false,
+        "unresolved": false
+      }
+    },
+    {
+      "task_key": "tv2v:Task_468",
+      "family": "G",
+      "sub_capability": "G3",
+      "title": "Soccer-field line reconstruction",
+      "base": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 0,
+        "fail_count": 5,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": false,
+        "unresolved": false
+      },
+      "ours": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 0,
+        "fail_count": 5,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": false,
+        "unresolved": false
+      }
+    },
+    {
+      "task_key": "rv2v:Task_469",
+      "family": "G",
+      "sub_capability": "G3",
+      "title": "Reference-initialized soccer minimaps",
+      "base": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 0,
+        "fail_count": 5,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": false,
+        "unresolved": false
+      },
+      "ours": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 0,
+        "fail_count": 5,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": false,
+        "unresolved": false
+      }
+    },
+    {
+      "task_key": "rv2v:Task_589",
+      "family": "G",
+      "sub_capability": "G3",
+      "title": "Top-down ankle trajectories",
+      "base": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 0,
+        "fail_count": 5,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": false,
+        "unresolved": false
+      },
+      "ours": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 0,
+        "fail_count": 5,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": false,
+        "unresolved": false
+      }
+    },
+    {
+      "task_key": "tv2v:Task_618",
+      "family": "G",
+      "sub_capability": "G3",
+      "title": "Product dimensions and 3D boxes",
+      "base": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 0,
+        "fail_count": 5,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": false,
+        "unresolved": false
+      },
+      "ours": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 0,
+        "fail_count": 5,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": false,
+        "unresolved": false
+      }
+    },
+    {
+      "task_key": "tv2v:Task_654",
+      "family": "G",
+      "sub_capability": "G3",
+      "title": "Geographic anchoring on a globe",
+      "base": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 0,
+        "fail_count": 5,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": false,
+        "unresolved": false
+      },
+      "ours": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 0,
+        "fail_count": 5,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": false,
+        "unresolved": false
+      }
+    },
+    {
+      "task_key": "rv2v:Task_672",
+      "family": "G",
+      "sub_capability": "G3",
+      "title": "Map-anchored semantic bird's-eye view",
+      "base": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 0,
+        "fail_count": 5,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": false,
+        "unresolved": false
+      },
+      "ours": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 0,
+        "fail_count": 5,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": false,
+        "unresolved": false
+      }
+    },
+    {
+      "task_key": "tv2v:Task_145",
+      "family": "G",
+      "sub_capability": "G4",
+      "title": "Oriented 3D-box projection",
+      "base": {
+        "planned": 5,
+        "judged": 3,
+        "pass_count": 0,
+        "fail_count": 3,
+        "insufficient": 0,
+        "missing": 2,
+        "task_pass": false,
+        "unresolved": false
+      },
+      "ours": {
+        "planned": 5,
+        "judged": 3,
+        "pass_count": 0,
+        "fail_count": 3,
+        "insufficient": 0,
+        "missing": 2,
+        "task_pass": false,
+        "unresolved": false
+      }
+    },
+    {
+      "task_key": "rv2v:Task_290",
+      "family": "V",
+      "sub_capability": "V1",
+      "title": "Reference-camera novel view",
+      "base": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 0,
+        "fail_count": 5,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": false,
+        "unresolved": false
+      },
+      "ours": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 0,
+        "fail_count": 5,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": false,
+        "unresolved": false
+      }
+    },
+    {
+      "task_key": "tv2v:Task_450",
+      "family": "V",
+      "sub_capability": "V1",
+      "title": "Underside and inverted-view continuation",
+      "base": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 1,
+        "fail_count": 4,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": false,
+        "unresolved": false
+      },
+      "ours": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 1,
+        "fail_count": 4,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": false,
+        "unresolved": false
+      }
+    },
+    {
+      "task_key": "rv2v:Task_563",
+      "family": "V",
+      "sub_capability": "V1",
+      "title": "Reference camera-motion transfer",
+      "base": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 0,
+        "fail_count": 5,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": false,
+        "unresolved": false
+      },
+      "ours": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 0,
+        "fail_count": 5,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": false,
+        "unresolved": false
+      }
+    },
+    {
+      "task_key": "tv2v:Task_250",
+      "family": "V",
+      "sub_capability": "V2",
+      "title": "External-to-hand-camera assembly",
+      "base": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 0,
+        "fail_count": 5,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": false,
+        "unresolved": false
+      },
+      "ours": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 0,
+        "fail_count": 5,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": false,
+        "unresolved": false
+      }
+    },
+    {
+      "task_key": "tv2v:Task_251",
+      "family": "V",
+      "sub_capability": "V2",
+      "title": "External-to-wrist view",
+      "base": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 0,
+        "fail_count": 5,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": false,
+        "unresolved": false
+      },
+      "ours": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 0,
+        "fail_count": 5,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": false,
+        "unresolved": false
+      }
+    },
+    {
+      "task_key": "tv2v:Task_435",
+      "family": "V",
+      "sub_capability": "V2",
+      "title": "Missing surround-camera view",
+      "base": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 0,
+        "fail_count": 5,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": false,
+        "unresolved": false
+      },
+      "ours": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 0,
+        "fail_count": 5,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": false,
+        "unresolved": false
+      }
+    },
+    {
+      "task_key": "tv2v:Task_584",
+      "family": "V",
+      "sub_capability": "V2",
+      "title": "Frontal-to-right sign-language view",
+      "base": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 0,
+        "fail_count": 5,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": false,
+        "unresolved": false
+      },
+      "ours": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 0,
+        "fail_count": 5,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": false,
+        "unresolved": false
+      }
+    },
+    {
+      "task_key": "rv2v:Task_590",
+      "family": "V",
+      "sub_capability": "V2",
+      "title": "Reference-guided grasp viewpoint",
+      "base": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 0,
+        "fail_count": 5,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": false,
+        "unresolved": false
+      },
+      "ours": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 0,
+        "fail_count": 5,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": false,
+        "unresolved": false
+      }
+    },
+    {
+      "task_key": "tv2v:Task_162",
+      "family": "R",
+      "sub_capability": "R1",
+      "title": "Compression-artifact removal",
+      "base": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 1,
+        "fail_count": 4,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": false,
+        "unresolved": false
+      },
+      "ours": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 2,
+        "fail_count": 3,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": false,
+        "unresolved": false
+      }
+    },
+    {
+      "task_key": "tv2v:Task_196",
+      "family": "R",
+      "sub_capability": "R1",
+      "title": "Progressive video reconstruction",
+      "base": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 5,
+        "fail_count": 0,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": true,
+        "unresolved": false
+      },
+      "ours": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 5,
+        "fail_count": 0,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": true,
+        "unresolved": false
+      }
+    },
+    {
+      "task_key": "rv2v:Task_301",
+      "family": "R",
+      "sub_capability": "R1",
+      "title": "Reference-guided ultra-wide super-resolution",
+      "base": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 0,
+        "fail_count": 5,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": false,
+        "unresolved": false
+      },
+      "ours": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 1,
+        "fail_count": 4,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": false,
+        "unresolved": false
+      }
+    },
+    {
+      "task_key": "tv2v:Task_536",
+      "family": "R",
+      "sub_capability": "R1",
+      "title": "Full-aperture ultrasound restoration",
+      "base": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 0,
+        "fail_count": 5,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": false,
+        "unresolved": false
+      },
+      "ours": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 0,
+        "fail_count": 5,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": false,
+        "unresolved": false
+      }
+    },
+    {
+      "task_key": "tv2v:Task_540",
+      "family": "R",
+      "sub_capability": "R1",
+      "title": "Composite-video signal repair",
+      "base": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 1,
+        "fail_count": 4,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": false,
+        "unresolved": false
+      },
+      "ours": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 3,
+        "fail_count": 2,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": true,
+        "unresolved": false
+      }
+    },
+    {
+      "task_key": "tv2v:Task_541",
+      "family": "R",
+      "sub_capability": "R1",
+      "title": "Analog-tape scan-line repair",
+      "base": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 0,
+        "fail_count": 5,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": false,
+        "unresolved": false
+      },
+      "ours": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 2,
+        "fail_count": 3,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": false,
+        "unresolved": false
+      }
+    },
+    {
+      "task_key": "tv2v:Task_657",
+      "family": "R",
+      "sub_capability": "R1",
+      "title": "Delayed-frame ghost removal",
+      "base": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 5,
+        "fail_count": 0,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": true,
+        "unresolved": false
+      },
+      "ours": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 2,
+        "fail_count": 3,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": false,
+        "unresolved": false
+      }
+    },
+    {
+      "task_key": "tv2v:Task_712",
+      "family": "R",
+      "sub_capability": "R1",
+      "title": "Sensor denoising",
+      "base": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 0,
+        "fail_count": 5,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": false,
+        "unresolved": false
+      },
+      "ours": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 5,
+        "fail_count": 0,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": true,
+        "unresolved": false
+      }
+    },
+    {
+      "task_key": "tv2v:Task_738",
+      "family": "R",
+      "sub_capability": "R1",
+      "title": "Compression and text-edge repair",
+      "base": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 0,
+        "fail_count": 5,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": false,
+        "unresolved": false
+      },
+      "ours": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 0,
+        "fail_count": 5,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": false,
+        "unresolved": false
+      }
+    },
+    {
+      "task_key": "tv2v:Task_119",
+      "family": "R",
+      "sub_capability": "R2",
+      "title": "Rolling-shutter correction",
+      "base": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 0,
+        "fail_count": 5,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": false,
+        "unresolved": false
+      },
+      "ours": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 0,
+        "fail_count": 5,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": false,
+        "unresolved": false
+      }
+    },
+    {
+      "task_key": "tv2v:Task_544",
+      "family": "R",
+      "sub_capability": "R2",
+      "title": "Uncropped stabilization",
+      "base": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 0,
+        "fail_count": 5,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": false,
+        "unresolved": false
+      },
+      "ours": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 5,
+        "fail_count": 0,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": true,
+        "unresolved": false
+      }
+    },
+    {
+      "task_key": "tv2v:Task_558",
+      "family": "R",
+      "sub_capability": "R2",
+      "title": "Document rectification and stabilization",
+      "base": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 0,
+        "fail_count": 5,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": false,
+        "unresolved": false
+      },
+      "ours": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 0,
+        "fail_count": 5,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": false,
+        "unresolved": false
+      }
+    },
+    {
+      "task_key": "tv2v:Task_658",
+      "family": "R",
+      "sub_capability": "R2",
+      "title": "Focus-breathing compensation",
+      "base": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 0,
+        "fail_count": 5,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": false,
+        "unresolved": false
+      },
+      "ours": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 0,
+        "fail_count": 5,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": false,
+        "unresolved": false
+      }
+    },
+    {
+      "task_key": "tv2v:Task_134",
+      "family": "R",
+      "sub_capability": "R3",
+      "title": "Fourfold frame interpolation",
+      "base": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 0,
+        "fail_count": 5,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": false,
+        "unresolved": false
+      },
+      "ours": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 2,
+        "fail_count": 3,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": false,
+        "unresolved": false
+      }
+    },
+    {
+      "task_key": "tv2v:Task_510",
+      "family": "R",
+      "sub_capability": "R3",
+      "title": "Foreign-frame intrusion repair",
+      "base": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 0,
+        "fail_count": 5,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": false,
+        "unresolved": false
+      },
+      "ours": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 3,
+        "fail_count": 2,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": true,
+        "unresolved": false
+      }
+    },
+    {
+      "task_key": "tv2v:Task_441",
+      "family": "R",
+      "sub_capability": "R4",
+      "title": "Brightness deflickering",
+      "base": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 0,
+        "fail_count": 5,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": false,
+        "unresolved": false
+      },
+      "ours": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 5,
+        "fail_count": 0,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": true,
+        "unresolved": false
+      }
+    },
+    {
+      "task_key": "rv2v:Task_592",
+      "family": "R",
+      "sub_capability": "R4",
+      "title": "Reference-guided colorization",
+      "base": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 0,
+        "fail_count": 5,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": false,
+        "unresolved": false
+      },
+      "ours": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 5,
+        "fail_count": 0,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": true,
+        "unresolved": false
+      }
+    },
+    {
+      "task_key": "tv2v:Task_379",
+      "family": "R",
+      "sub_capability": "R5",
+      "title": "SAR-guided cloud removal",
+      "base": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 0,
+        "fail_count": 5,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": false,
+        "unresolved": false
+      },
+      "ours": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 0,
+        "fail_count": 5,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": false,
+        "unresolved": false
+      }
+    },
+    {
+      "task_key": "tv2v:Task_405",
+      "family": "R",
+      "sub_capability": "R5",
+      "title": "Temporally consistent deraining",
+      "base": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 2,
+        "fail_count": 3,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": false,
+        "unresolved": false
+      },
+      "ours": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 5,
+        "fail_count": 0,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": true,
+        "unresolved": false
+      }
+    },
+    {
+      "task_key": "tv2v:Task_15",
+      "family": "E",
+      "sub_capability": "E1",
+      "title": "Green-screen background replacement",
+      "base": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 0,
+        "fail_count": 5,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": false,
+        "unresolved": false
+      },
+      "ours": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 0,
+        "fail_count": 5,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": false,
+        "unresolved": false
+      }
+    },
+    {
+      "task_key": "tv2v:Task_349",
+      "family": "E",
+      "sub_capability": "E1",
+      "title": "Subject and style editing",
+      "base": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 0,
+        "fail_count": 5,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": false,
+        "unresolved": false
+      },
+      "ours": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 4,
+        "fail_count": 1,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": true,
+        "unresolved": false
+      }
+    },
+    {
+      "task_key": "tv2v:Task_359",
+      "family": "E",
+      "sub_capability": "E1",
+      "title": "Selective semantic-region editing",
+      "base": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 0,
+        "fail_count": 5,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": false,
+        "unresolved": false
+      },
+      "ours": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 1,
+        "fail_count": 4,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": false,
+        "unresolved": false
+      }
+    },
+    {
+      "task_key": "tv2v:Task_447",
+      "family": "E",
+      "sub_capability": "E1",
+      "title": "Targeted dynamic visual effects",
+      "base": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 0,
+        "fail_count": 5,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": false,
+        "unresolved": false
+      },
+      "ours": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 4,
+        "fail_count": 1,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": true,
+        "unresolved": false
+      }
+    },
+    {
+      "task_key": "tv2v:Task_458",
+      "family": "E",
+      "sub_capability": "E1",
+      "title": "Foreground-preserving background control",
+      "base": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 0,
+        "fail_count": 5,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": false,
+        "unresolved": false
+      },
+      "ours": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 2,
+        "fail_count": 3,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": false,
+        "unresolved": false
+      }
+    },
+    {
+      "task_key": "rv2v:Task_588",
+      "family": "E",
+      "sub_capability": "E1",
+      "title": "Ground-anchored arrow compositing",
+      "base": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 0,
+        "fail_count": 5,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": false,
+        "unresolved": false
+      },
+      "ours": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 0,
+        "fail_count": 5,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": false,
+        "unresolved": false
+      }
+    },
+    {
+      "task_key": "tv2v:Task_641",
+      "family": "E",
+      "sub_capability": "E1",
+      "title": "Surface color and text edits",
+      "base": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 0,
+        "fail_count": 5,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": false,
+        "unresolved": false
+      },
+      "ours": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 2,
+        "fail_count": 3,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": false,
+        "unresolved": false
+      }
+    },
+    {
+      "task_key": "rv2v:Task_7",
+      "family": "E",
+      "sub_capability": "E2",
+      "title": "Reference-guided style transfer",
+      "base": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 0,
+        "fail_count": 5,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": false,
+        "unresolved": false
+      },
+      "ours": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 1,
+        "fail_count": 4,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": false,
+        "unresolved": false
+      }
+    },
+    {
+      "task_key": "tv2v:Task_84",
+      "family": "E",
+      "sub_capability": "E2",
+      "title": "Discrete directional relighting",
+      "base": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 0,
+        "fail_count": 5,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": false,
+        "unresolved": false
+      },
+      "ours": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 0,
+        "fail_count": 5,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": false,
+        "unresolved": false
+      }
+    },
+    {
+      "task_key": "tv2v:Task_444",
+      "family": "E",
+      "sub_capability": "E2",
+      "title": "Directional scene relighting",
+      "base": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 0,
+        "fail_count": 5,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": false,
+        "unresolved": false
+      },
+      "ours": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 3,
+        "fail_count": 2,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": true,
+        "unresolved": false
+      }
+    },
+    {
+      "task_key": "tv2v:Task_445",
+      "family": "E",
+      "sub_capability": "E2",
+      "title": "Weather and time-of-day conversion",
+      "base": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 0,
+        "fail_count": 5,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": false,
+        "unresolved": false
+      },
+      "ours": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 4,
+        "fail_count": 1,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": true,
+        "unresolved": false
+      }
+    },
+    {
+      "task_key": "tv2v:Task_548",
+      "family": "E",
+      "sub_capability": "E2",
+      "title": "Whole-frame grayscale conversion",
+      "base": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 0,
+        "fail_count": 5,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": false,
+        "unresolved": false
+      },
+      "ours": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 4,
+        "fail_count": 1,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": true,
+        "unresolved": false
+      }
+    },
+    {
+      "task_key": "tv2v:Task_570",
+      "family": "E",
+      "sub_capability": "E2",
+      "title": "Motion-aware exposure blur",
+      "base": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 1,
+        "fail_count": 4,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": false,
+        "unresolved": false
+      },
+      "ours": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 1,
+        "fail_count": 4,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": false,
+        "unresolved": false
+      }
+    },
+    {
+      "task_key": "tv2v:Task_40",
+      "family": "D",
+      "sub_capability": "D1",
+      "title": "Time-lapse process continuation",
+      "base": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 1,
+        "fail_count": 4,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": false,
+        "unresolved": false
+      },
+      "ours": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 1,
+        "fail_count": 4,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": false,
+        "unresolved": false
+      }
+    },
+    {
+      "task_key": "tv2v:Task_60",
+      "family": "D",
+      "sub_capability": "D1",
+      "title": "Cup-manipulation continuation",
+      "base": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 2,
+        "fail_count": 3,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": false,
+        "unresolved": false
+      },
+      "ours": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 1,
+        "fail_count": 4,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": false,
+        "unresolved": false
+      }
+    },
+    {
+      "task_key": "tv2v:Task_498",
+      "family": "D",
+      "sub_capability": "D1",
+      "title": "Specified vault continuation",
+      "base": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 0,
+        "fail_count": 5,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": false,
+        "unresolved": false
+      },
+      "ours": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 0,
+        "fail_count": 5,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": false,
+        "unresolved": false
+      }
+    },
+    {
+      "task_key": "tv2v:Task_501",
+      "family": "D",
+      "sub_capability": "D1",
+      "title": "Short driving continuation",
+      "base": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 0,
+        "fail_count": 5,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": false,
+        "unresolved": false
+      },
+      "ours": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 0,
+        "fail_count": 5,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": false,
+        "unresolved": false
+      }
+    },
+    {
+      "task_key": "tv2v:Task_649",
+      "family": "D",
+      "sub_capability": "D1",
+      "title": "Action-guided three-second continuation",
+      "base": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 1,
+        "fail_count": 4,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": false,
+        "unresolved": false
+      },
+      "ours": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 3,
+        "fail_count": 2,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": true,
+        "unresolved": false
+      }
+    },
+    {
+      "task_key": "tv2v:Task_697",
+      "family": "D",
+      "sub_capability": "D1",
+      "title": "Accident and failure continuation",
+      "base": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 0,
+        "fail_count": 5,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": false,
+        "unresolved": false
+      },
+      "ours": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 0,
+        "fail_count": 5,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": false,
+        "unresolved": false
+      }
+    },
+    {
+      "task_key": "tv2v:Task_279",
+      "family": "D",
+      "sub_capability": "D2",
+      "title": "Three-view robot continuation",
+      "base": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 0,
+        "fail_count": 5,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": false,
+        "unresolved": false
+      },
+      "ours": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 0,
+        "fail_count": 5,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": false,
+        "unresolved": false
+      }
+    },
+    {
+      "task_key": "tv2v:Task_293",
+      "family": "D",
+      "sub_capability": "D2",
+      "title": "Planned laundry-action prediction",
+      "base": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 0,
+        "fail_count": 5,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": false,
+        "unresolved": false
+      },
+      "ours": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 0,
+        "fail_count": 5,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": false,
+        "unresolved": false
+      }
+    },
+    {
+      "task_key": "rv2v:Task_455",
+      "family": "D",
+      "sub_capability": "D2",
+      "title": "Goal-guided robot block manipulation",
+      "base": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 0,
+        "fail_count": 5,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": false,
+        "unresolved": false
+      },
+      "ours": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 1,
+        "fail_count": 4,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": false,
+        "unresolved": false
+      }
+    },
+    {
+      "task_key": "rv2v:Task_681",
+      "family": "D",
+      "sub_capability": "D2",
+      "title": "Goal-state robot manipulation",
+      "base": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 0,
+        "fail_count": 5,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": false,
+        "unresolved": false
+      },
+      "ours": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 1,
+        "fail_count": 4,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": false,
+        "unresolved": false
+      }
+    },
+    {
+      "task_key": "tv2v:Task_696",
+      "family": "D",
+      "sub_capability": "D2",
+      "title": "Egocentric kitchen-step continuation",
+      "base": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 1,
+        "fail_count": 4,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": false,
+        "unresolved": false
+      },
+      "ours": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 1,
+        "fail_count": 4,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": false,
+        "unresolved": false
+      }
+    },
+    {
+      "task_key": "tv2v:Task_37",
+      "family": "D",
+      "sub_capability": "D3",
+      "title": "Future-window seedling growth",
+      "base": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 0,
+        "fail_count": 5,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": false,
+        "unresolved": false
+      },
+      "ours": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 0,
+        "fail_count": 5,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": false,
+        "unresolved": false
+      }
+    },
+    {
+      "task_key": "tv2v:Task_74",
+      "family": "D",
+      "sub_capability": "D3",
+      "title": "Cloud time-lapse continuation",
+      "base": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 0,
+        "fail_count": 5,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": false,
+        "unresolved": false
+      },
+      "ours": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 2,
+        "fail_count": 3,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": false,
+        "unresolved": false
+      }
+    },
+    {
+      "task_key": "tv2v:Task_83",
+      "family": "D",
+      "sub_capability": "D3",
+      "title": "Wildfire smoke-plume evolution",
+      "base": {
+        "planned": 5,
+        "judged": 4,
+        "pass_count": 0,
+        "fail_count": 4,
+        "insufficient": 1,
+        "missing": 0,
+        "task_pass": false,
+        "unresolved": false
+      },
+      "ours": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 4,
+        "fail_count": 1,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": true,
+        "unresolved": false
+      }
+    },
+    {
+      "task_key": "rv2v:Task_488",
+      "family": "D",
+      "sub_capability": "D3",
+      "title": "Urban traffic-state forecasting",
+      "base": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 0,
+        "fail_count": 5,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": false,
+        "unresolved": false
+      },
+      "ours": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 0,
+        "fail_count": 5,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": false,
+        "unresolved": false
+      }
+    },
+    {
+      "task_key": "tv2v:Task_534",
+      "family": "D",
+      "sub_capability": "D3",
+      "title": "Global shallow-water forecasting",
+      "base": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 0,
+        "fail_count": 5,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": false,
+        "unresolved": false
+      },
+      "ours": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 0,
+        "fail_count": 5,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": false,
+        "unresolved": false
+      }
+    },
+    {
+      "task_key": "tv2v:Task_598",
+      "family": "D",
+      "sub_capability": "D3",
+      "title": "Adsorbate-catalyst relaxation",
+      "base": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 0,
+        "fail_count": 5,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": false,
+        "unresolved": false
+      },
+      "ours": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 0,
+        "fail_count": 5,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": false,
+        "unresolved": false
+      }
+    },
+    {
+      "task_key": "tv2v:Task_102",
+      "family": "D",
+      "sub_capability": "D4",
+      "title": "Near-surface anticipation",
+      "base": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 0,
+        "fail_count": 5,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": false,
+        "unresolved": false
+      },
+      "ours": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 0,
+        "fail_count": 5,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": false,
+        "unresolved": false
+      }
+    },
+    {
+      "task_key": "tv2v:Task_249",
+      "family": "D",
+      "sub_capability": "D4",
+      "title": "Next egocentric interaction",
+      "base": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 0,
+        "fail_count": 5,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": false,
+        "unresolved": false
+      },
+      "ours": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 0,
+        "fail_count": 5,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": false,
+        "unresolved": false
+      }
+    },
+    {
+      "task_key": "tv2v:Task_438",
+      "family": "D",
+      "sub_capability": "D4",
+      "title": "Vehicle and pedestrian collision risk",
+      "base": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 0,
+        "fail_count": 5,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": false,
+        "unresolved": false
+      },
+      "ours": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 0,
+        "fail_count": 5,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": false,
+        "unresolved": false
+      }
+    },
+    {
+      "task_key": "tv2v:Task_486",
+      "family": "D",
+      "sub_capability": "D4",
+      "title": "Next phone-tap prediction",
+      "base": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 0,
+        "fail_count": 5,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": false,
+        "unresolved": false
+      },
+      "ours": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 0,
+        "fail_count": 5,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": false,
+        "unresolved": false
+      }
+    },
+    {
+      "task_key": "rv2v:Task_631",
+      "family": "D",
+      "sub_capability": "D4",
+      "title": "Map-conditioned traffic anticipation",
+      "base": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 0,
+        "fail_count": 5,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": false,
+        "unresolved": false
+      },
+      "ours": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 0,
+        "fail_count": 5,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": false,
+        "unresolved": false
+      }
+    },
+    {
+      "task_key": "tv2v:Task_695",
+      "family": "D",
+      "sub_capability": "D4",
+      "title": "Gaze-guided interaction anticipation",
+      "base": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 1,
+        "fail_count": 4,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": false,
+        "unresolved": false
+      },
+      "ours": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 1,
+        "fail_count": 4,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": false,
+        "unresolved": false
+      }
+    },
+    {
+      "task_key": "tv2v:Task_19",
+      "family": "Q",
+      "sub_capability": "Q1",
+      "title": "Accident-prehistory reconstruction",
+      "base": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 0,
+        "fail_count": 5,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": false,
+        "unresolved": false
+      },
+      "ours": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 0,
+        "fail_count": 5,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": false,
+        "unresolved": false
+      }
+    },
+    {
+      "task_key": "tv2v:Task_33",
+      "family": "Q",
+      "sub_capability": "Q1",
+      "title": "Stable action-sequence reordering",
+      "base": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 0,
+        "fail_count": 5,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": false,
+        "unresolved": false
+      },
+      "ours": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 0,
+        "fail_count": 5,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": false,
+        "unresolved": false
+      }
+    },
+    {
+      "task_key": "tv2v:Task_565",
+      "family": "Q",
+      "sub_capability": "Q1",
+      "title": "Reversed stroke-order drawing",
+      "base": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 0,
+        "fail_count": 5,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": false,
+        "unresolved": false
+      },
+      "ours": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 0,
+        "fail_count": 5,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": false,
+        "unresolved": false
+      }
+    },
+    {
+      "task_key": "tv2v:Task_240",
+      "family": "Q",
+      "sub_capability": "Q2",
+      "title": "Chart difference demonstration",
+      "base": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 0,
+        "fail_count": 5,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": false,
+        "unresolved": false
+      },
+      "ours": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 0,
+        "fail_count": 5,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": false,
+        "unresolved": false
+      }
+    },
+    {
+      "task_key": "rv2v:Task_241",
+      "family": "Q",
+      "sub_capability": "Q2",
+      "title": "Demonstration-guided algorithm execution",
+      "base": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 0,
+        "fail_count": 5,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": false,
+        "unresolved": false
+      },
+      "ours": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 0,
+        "fail_count": 5,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": false,
+        "unresolved": false
+      }
+    },
+    {
+      "task_key": "tv2v:Task_311",
+      "family": "Q",
+      "sub_capability": "Q2",
+      "title": "Event question-answer banner",
+      "base": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 0,
+        "fail_count": 5,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": false,
+        "unresolved": false
+      },
+      "ours": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 0,
+        "fail_count": 5,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": false,
+        "unresolved": false
+      }
+    },
+    {
+      "task_key": "tv2v:Task_506",
+      "family": "Q",
+      "sub_capability": "Q2",
+      "title": "Traffic-accident analysis banner",
+      "base": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 0,
+        "fail_count": 5,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": false,
+        "unresolved": false
+      },
+      "ours": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 0,
+        "fail_count": 5,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": false,
+        "unresolved": false
+      }
+    },
+    {
+      "task_key": "tv2v:Task_595",
+      "family": "Q",
+      "sub_capability": "Q2",
+      "title": "Quantity-constrained math animation",
+      "base": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 0,
+        "fail_count": 5,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": false,
+        "unresolved": false
+      },
+      "ours": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 0,
+        "fail_count": 5,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": false,
+        "unresolved": false
+      }
+    },
+    {
+      "task_key": "tv2v:Task_245",
+      "family": "Q",
+      "sub_capability": "Q3",
+      "title": "Velocity-to-vorticity visualization",
+      "base": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 0,
+        "fail_count": 5,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": false,
+        "unresolved": false
+      },
+      "ours": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 0,
+        "fail_count": 5,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": false,
+        "unresolved": false
+      }
+    },
+    {
+      "task_key": "tv2v:Task_247",
+      "family": "Q",
+      "sub_capability": "Q3",
+      "title": "Current-to-voltage-drop prediction",
+      "base": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 0,
+        "fail_count": 5,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": false,
+        "unresolved": false
+      },
+      "ours": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 0,
+        "fail_count": 5,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": false,
+        "unresolved": false
+      }
+    },
+    {
+      "task_key": "tv2v:Task_329",
+      "family": "Q",
+      "sub_capability": "Q3",
+      "title": "Kinematic and friction annotations",
+      "base": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 0,
+        "fail_count": 5,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": false,
+        "unresolved": false
+      },
+      "ours": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 0,
+        "fail_count": 5,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": false,
+        "unresolved": false
+      }
+    },
+    {
+      "task_key": "tv2v:Task_644",
+      "family": "Q",
+      "sub_capability": "Q3",
+      "title": "Diffuse-albedo recovery",
+      "base": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 0,
+        "fail_count": 5,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": false,
+        "unresolved": false
+      },
+      "ours": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 0,
+        "fail_count": 5,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": false,
+        "unresolved": false
+      }
+    },
+    {
+      "task_key": "tv2v:Task_289",
+      "family": "Q",
+      "sub_capability": "Q4",
+      "title": "Assembly-action correctness",
+      "base": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 0,
+        "fail_count": 5,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": false,
+        "unresolved": false
+      },
+      "ours": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 0,
+        "fail_count": 5,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": false,
+        "unresolved": false
+      }
+    },
+    {
+      "task_key": "rv2v:Task_337",
+      "family": "Q",
+      "sub_capability": "Q4",
+      "title": "Robot demonstration assessment",
+      "base": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 0,
+        "fail_count": 5,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": false,
+        "unresolved": false
+      },
+      "ours": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 0,
+        "fail_count": 5,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": false,
+        "unresolved": false
+      }
+    },
+    {
+      "task_key": "rv2v:Task_341",
+      "family": "Q",
+      "sub_capability": "Q4",
+      "title": "Robot telemetry deviations",
+      "base": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 0,
+        "fail_count": 5,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": false,
+        "unresolved": false
+      },
+      "ours": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 0,
+        "fail_count": 5,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": false,
+        "unresolved": false
+      }
+    },
+    {
+      "task_key": "tv2v:Task_398",
+      "family": "Q",
+      "sub_capability": "Q4",
+      "title": "Perceptual-quality annotation",
+      "base": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 0,
+        "fail_count": 5,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": false,
+        "unresolved": false
+      },
+      "ours": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 0,
+        "fail_count": 5,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": false,
+        "unresolved": false
+      }
+    },
+    {
+      "task_key": "tv2v:Task_487",
+      "family": "Q",
+      "sub_capability": "Q4",
+      "title": "Exercise-error intervals",
+      "base": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 0,
+        "fail_count": 5,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": false,
+        "unresolved": false
+      },
+      "ours": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 0,
+        "fail_count": 5,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": false,
+        "unresolved": false
+      }
+    },
+    {
+      "task_key": "tv2v:Task_474",
+      "family": "Q",
+      "sub_capability": "Q5",
+      "title": "Stereo temporal synchronization",
+      "base": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 0,
+        "fail_count": 5,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": false,
+        "unresolved": false
+      },
+      "ours": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 0,
+        "fail_count": 5,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": false,
+        "unresolved": false
+      }
+    },
+    {
+      "task_key": "rv2v:Task_88",
+      "family": "X",
+      "sub_capability": "X1",
+      "title": "Radar-guided sky evolution",
+      "base": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 0,
+        "fail_count": 5,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": false,
+        "unresolved": false
+      },
+      "ours": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 2,
+        "fail_count": 3,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": false,
+        "unresolved": false
+      }
+    },
+    {
+      "task_key": "tv2v:Task_222",
+      "family": "X",
+      "sub_capability": "X1",
+      "title": "Visual-to-GelSight translation",
+      "base": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 0,
+        "fail_count": 5,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": false,
+        "unresolved": false
+      },
+      "ours": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 0,
+        "fail_count": 5,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": false,
+        "unresolved": false
+      }
+    },
+    {
+      "task_key": "tv2v:Task_434",
+      "family": "X",
+      "sub_capability": "X1",
+      "title": "Infrared-to-radar VIL estimation",
+      "base": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 0,
+        "fail_count": 5,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": false,
+        "unresolved": false
+      },
+      "ours": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 0,
+        "fail_count": 5,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": false,
+        "unresolved": false
+      }
+    },
+    {
+      "task_key": "tv2v:Task_465",
+      "family": "X",
+      "sub_capability": "X1",
+      "title": "Missing microscopy-channel continuation",
+      "base": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 0,
+        "fail_count": 5,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": false,
+        "unresolved": false
+      },
+      "ours": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 0,
+        "fail_count": 5,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": false,
+        "unresolved": false
+      }
+    },
+    {
+      "task_key": "tv2v:Task_475",
+      "family": "X",
+      "sub_capability": "X1",
+      "title": "RGB-to-top-down radar intensity",
+      "base": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 0,
+        "fail_count": 5,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": false,
+        "unresolved": false
+      },
+      "ours": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 0,
+        "fail_count": 5,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": false,
+        "unresolved": false
+      }
+    },
+    {
+      "task_key": "tv2v:Task_477",
+      "family": "X",
+      "sub_capability": "X1",
+      "title": "Infrared-to-lightning density",
+      "base": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 0,
+        "fail_count": 5,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": false,
+        "unresolved": false
+      },
+      "ours": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 0,
+        "fail_count": 5,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": false,
+        "unresolved": false
+      }
+    },
+    {
+      "task_key": "tv2v:Task_612",
+      "family": "X",
+      "sub_capability": "X1",
+      "title": "MR-to-CT translation",
+      "base": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 0,
+        "fail_count": 5,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": false,
+        "unresolved": false
+      },
+      "ours": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 0,
+        "fail_count": 5,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": false,
+        "unresolved": false
+      }
+    },
+    {
+      "task_key": "tv2v:Task_627",
+      "family": "X",
+      "sub_capability": "X1",
+      "title": "Eye-in-hand RGB to tactile markers",
+      "base": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 0,
+        "fail_count": 5,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": false,
+        "unresolved": false
+      },
+      "ours": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 0,
+        "fail_count": 5,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": false,
+        "unresolved": false
+      }
+    },
+    {
+      "task_key": "tv2v:Task_22",
+      "family": "X",
+      "sub_capability": "X2",
+      "title": "Subtitle-to-sign-language performance",
+      "base": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 0,
+        "fail_count": 5,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": false,
+        "unresolved": false
+      },
+      "ours": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 0,
+        "fail_count": 5,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": false,
+        "unresolved": false
+      }
+    },
+    {
+      "task_key": "tv2v:Task_89",
+      "family": "X",
+      "sub_capability": "X2",
+      "title": "Piano-roll transcription",
+      "base": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 0,
+        "fail_count": 5,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": false,
+        "unresolved": false
+      },
+      "ours": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 0,
+        "fail_count": 5,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": false,
+        "unresolved": false
+      }
+    },
+    {
+      "task_key": "tv2v:Task_412",
+      "family": "X",
+      "sub_capability": "X2",
+      "title": "Six-word lip-reading subtitles",
+      "base": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 0,
+        "fail_count": 5,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": false,
+        "unresolved": false
+      },
+      "ours": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 0,
+        "fail_count": 5,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": false,
+        "unresolved": false
+      }
+    },
+    {
+      "task_key": "tv2v:Task_464",
+      "family": "X",
+      "sub_capability": "X2",
+      "title": "Air-writing recognition",
+      "base": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 0,
+        "fail_count": 5,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": false,
+        "unresolved": false
+      },
+      "ours": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 0,
+        "fail_count": 5,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": false,
+        "unresolved": false
+      }
+    },
+    {
+      "task_key": "tv2v:Task_586",
+      "family": "X",
+      "sub_capability": "X2",
+      "title": "Sign-language prefix completion",
+      "base": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 0,
+        "fail_count": 5,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": false,
+        "unresolved": false
+      },
+      "ours": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 0,
+        "fail_count": 5,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": false,
+        "unresolved": false
+      }
+    },
+    {
+      "task_key": "rv2v:Task_356",
+      "family": "X",
+      "sub_capability": "X3",
+      "title": "Human-object relation tuples",
+      "base": {
+        "planned": 5,
+        "judged": 0,
+        "pass_count": 0,
+        "fail_count": 0,
+        "insufficient": 0,
+        "missing": 5,
+        "task_pass": false,
+        "unresolved": false
+      },
+      "ours": {
+        "planned": 5,
+        "judged": 0,
+        "pass_count": 0,
+        "fail_count": 0,
+        "insufficient": 0,
+        "missing": 5,
+        "task_pass": false,
+        "unresolved": true
+      }
+    },
+    {
+      "task_key": "tv2v:Task_377",
+      "family": "X",
+      "sub_capability": "X3",
+      "title": "Dual-gripper state panels",
+      "base": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 0,
+        "fail_count": 5,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": false,
+        "unresolved": false
+      },
+      "ours": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 0,
+        "fail_count": 5,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": false,
+        "unresolved": false
+      }
+    },
+    {
+      "task_key": "tv2v:Task_397",
+      "family": "X",
+      "sub_capability": "X3",
+      "title": "Face-video PPG-style waveform",
+      "base": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 0,
+        "fail_count": 5,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": false,
+        "unresolved": false
+      },
+      "ours": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 0,
+        "fail_count": 5,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": false,
+        "unresolved": false
+      }
+    },
+    {
+      "task_key": "tv2v:Task_417",
+      "family": "X",
+      "sub_capability": "X3",
+      "title": "Gripper-opening readouts",
+      "base": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 0,
+        "fail_count": 5,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": false,
+        "unresolved": false
+      },
+      "ours": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 0,
+        "fail_count": 5,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": false,
+        "unresolved": false
+      }
+    },
+    {
+      "task_key": "tv2v:Task_499",
+      "family": "X",
+      "sub_capability": "X3",
+      "title": "Endoscopy information panels",
+      "base": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 0,
+        "fail_count": 5,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": false,
+        "unresolved": false
+      },
+      "ours": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 0,
+        "fail_count": 5,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": false,
+        "unresolved": false
+      }
+    },
+    {
+      "task_key": "tv2v:Task_614",
+      "family": "X",
+      "sub_capability": "X3",
+      "title": "Foot ground-reaction forces",
+      "base": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 0,
+        "fail_count": 5,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": false,
+        "unresolved": false
+      },
+      "ours": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 0,
+        "fail_count": 5,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": false,
+        "unresolved": false
+      }
+    },
+    {
+      "task_key": "tv2v:Task_628",
+      "family": "X",
+      "sub_capability": "X3",
+      "title": "Traffic-object 3D boxes",
+      "base": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 0,
+        "fail_count": 5,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": false,
+        "unresolved": false
+      },
+      "ours": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 0,
+        "fail_count": 5,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": false,
+        "unresolved": false
+      }
+    },
+    {
+      "task_key": "tv2v:Task_744",
+      "family": "X",
+      "sub_capability": "X3",
+      "title": "Ultrasound cardiac-wall annotation",
+      "base": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 0,
+        "fail_count": 5,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": false,
+        "unresolved": false
+      },
+      "ours": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 0,
+        "fail_count": 5,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": false,
+        "unresolved": false
+      }
+    },
+    {
+      "task_key": "rv2v:Task_497",
+      "family": "X",
+      "sub_capability": "X4",
+      "title": "Skeleton-driven character animation",
+      "base": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 0,
+        "fail_count": 5,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": false,
+        "unresolved": false
+      },
+      "ours": {
+        "planned": 5,
+        "judged": 5,
+        "pass_count": 0,
+        "fail_count": 5,
+        "insufficient": 0,
+        "missing": 0,
+        "task_pass": false,
+        "unresolved": false
+      }
+    },
+    {
+      "task_key": "rv2v:Task_537",
+      "family": "X",
+      "sub_capability": "X4",
+      "title": "Segmentation/depth-conditioned RGB",
+      "base": {
+        "planned": 5,
+        "judged": 0,
+        "pass_count": 0,
+        "fail_count": 0,
+        "insufficient": 0,
+        "missing": 5,
+        "task_pass": false,
+        "unresolved": false
+      },
+      "ours": {
+        "planned": 5,
+        "judged": 0,
+        "pass_count": 0,
+        "fail_count": 0,
+        "insufficient": 0,
+        "missing": 5,
+        "task_pass": false,
+        "unresolved": true
+      }
+    }
+  ]
+}

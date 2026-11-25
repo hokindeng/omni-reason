@@ -1,0 +1,51 @@
+{
+  "added_reserve_source_ids": [
+    "aberystwyth-leaf-evaluation-zenodo-168158-v1:PSI_Tray034:global-repair-block-0013-half-1-block-0030-half-0",
+    "hoyer-ago7-complementation-zenodo-1322154-v1:fov-01:global-repair-block-0001-half-1-block-0003-half-1",
+    "hoyer-ago7-complementation-zenodo-1322154-v1:fov-12:global-repair-block-0000-half-1-block-0006-half-0",
+    "hoyer-col0-8h-2-zenodo-3235784-v1:fov-01:global-repair-block-0002-half-0-block-0006-half-1"
+  ],
+  "carry_forward_sha256": "f9f77eca0fda1edf1ad14130d4bb0454390b57eec095a5706ca8f6a878ae4070",
+  "carry_forward_source_count": 987,
+  "classification_sha256": "812e4da3a298281346f311adfe1d6affe9c865f58144ede0e72a2e2db610f4bf",
+  "classifier_counts": {
+    "NO_VISIBLE_PLANT_REQUIRES_STAGE_REVIEW": 91,
+    "VISIBLE_PLANT_CANDIDATE": 909
+  },
+  "endpoint_acquisition_counts": {
+    "resumed_verified_thumbnail": 52,
+    "trusted_content_equivalent_carry_forward": 3948
+  },
+  "endpoint_audit_sha256": "3a18dd45a45d597d4341b1831ffed0815ebb45b12f9d545449fbee6c64922b40",
+  "endpoint_count": 4000,
+  "fresh_source_count": 13,
+  "lowest_visible_review_count": 100,
+  "manual_stage_review_count": 91,
+  "policy": {
+    "grown_target_requires_visible_input": true,
+    "pre_emergence_input_allowed_only_for_germination_only_target": true,
+    "static_synthetic_or_reused_frames_forbidden": true
+  },
+  "post_repair_sample_count": 1000,
+  "pre_emergence_to_germination_lane_count": 70,
+  "pre_repair_sample_count": 1000,
+  "raw_frame_count": 48000,
+  "removed_source_ids": [
+    "commons-growing-grass-5d-v1:commons-growing-grass-5d-fixed-camera:decoded-pair-0002",
+    "commons-growing-grass-5d-v1:commons-growing-grass-5d-fixed-camera:decoded-pair-0003",
+    "inrae-id-02-doi-amfjtk-v1:ID-02:2022-03-15:INTEL6:visible-tray-0007-0032-1-156-48-248",
+    "inrae-id-11-doi-amfjtk-v1:ID-11:2022-12-13:INTEL4:visible-tray-0004-0015-0-131-101-206"
+  ],
+  "repaired_lima_pair_count": 9,
+  "reuse_counts": {
+    "archive_member": 0,
+    "byte_sha256": 0,
+    "decoded_sha256": 0,
+    "relative_key": 0,
+    "source_video_ordinal": 0
+  },
+  "schema": "task37-stage-aware-visible-input-repair-plan/1",
+  "source_records_sha256": "b5af5d97d280e89d44e0db95aeb385198e709cb12b2e8cceed42a3dfaecd6601",
+  "status": "FULL_ENDPOINT_REAUDIT_PASS",
+  "visible_plant_lane_count": 930
+}

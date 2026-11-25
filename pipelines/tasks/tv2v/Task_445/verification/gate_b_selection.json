@@ -1,0 +1,149 @@
+{
+  "schema_version": "task445-gate-b-selection/1",
+  "candidate_identity_sha256": "4ecceb1f12639c3ac53ba238152ab22086bf91171df7617a1d1a1d4c581e7c1c",
+  "eligible_count": 49235,
+  "sample_indices": [
+    0,
+    1,
+    2,
+    5,
+    19,
+    28,
+    6540,
+    15160,
+    46584,
+    49234
+  ],
+  "selection": [
+    {
+      "ordinal": 0,
+      "sample_id": "Task_445_instruction_guided_weather_editing_000000000",
+      "source_sample_id": "00016647adc7ed36c1428a147c0d92e6",
+      "shard": 501,
+      "stratum": "canonical_start_and_night",
+      "semantic_tags": [
+        "night"
+      ],
+      "payload_bytes": 2275621,
+      "prompt": "Make it nighttime with dark shadows under pale moonlight."
+    },
+    {
+      "ordinal": 15160,
+      "sample_id": "Task_445_instruction_guided_weather_editing_000015160",
+      "source_sample_id": "4f0d675bd20631160db035c47c09190e",
+      "shard": 520,
+      "stratum": "smallest_encoded_pair",
+      "semantic_tags": [
+        "night"
+      ],
+      "payload_bytes": 115744,
+      "prompt": "Make it nighttime with low ambient light in calm darkness."
+    },
+    {
+      "ordinal": 46584,
+      "sample_id": "Task_445_instruction_guided_weather_editing_000046584",
+      "source_sample_id": "f214b1db1ae0181fc369ac1c5fff8d56",
+      "shard": 557,
+      "stratum": "p99_encoded_pair",
+      "semantic_tags": [
+        "sky_light",
+        "snow",
+        "wind"
+      ],
+      "payload_bytes": 10606129,
+      "prompt": "Change the weather to heavy snow swirling in strong wind, turning the sunny day into a blizzard with snow-covered trees, ground, and runners in winter gear."
+    },
+    {
+      "ordinal": 6540,
+      "sample_id": "Task_445_instruction_guided_weather_editing_000006540",
+      "source_sample_id": "21f85ef2d5c9f5d2ee0d5b4290b0290d",
+      "shard": 509,
+      "stratum": "largest_encoded_pair",
+      "semantic_tags": [
+        "day_transition",
+        "night"
+      ],
+      "payload_bytes": 24009816,
+      "prompt": "Change the weather to low ambient light in calm darkness, shifting from bright daylight to evening or night with muted, deep greens and obscured details."
+    },
+    {
+      "ordinal": 1,
+      "sample_id": "Task_445_instruction_guided_weather_editing_000000001",
+      "source_sample_id": "0002424a97f7435a098696528c560481",
+      "shard": 501,
+      "stratum": "rain_and_storm",
+      "semantic_tags": [
+        "night",
+        "rain",
+        "storm"
+      ],
+      "payload_bytes": 3440836,
+      "prompt": "Turn the weather into a heavy downpour reducing visibility quickly, turning the bright, calm day into a dark, stormy night with turbulent water."
+    },
+    {
+      "ordinal": 2,
+      "sample_id": "Task_445_instruction_guided_weather_editing_000000002",
+      "source_sample_id": "000366c59d9e27719f84b1d259d7f5c3",
+      "shard": 501,
+      "stratum": "fog_or_haze",
+      "semantic_tags": [
+        "fog_haze",
+        "rain"
+      ],
+      "payload_bytes": 4854493,
+      "prompt": "Change the weather to warm drizzle under a hazy spring sky, softening light and moistening the land."
+    },
+    {
+      "ordinal": 19,
+      "sample_id": "Task_445_instruction_guided_weather_editing_000000019",
+      "source_sample_id": "001679aad529c29d08e4951cfe5075ec",
+      "shard": 501,
+      "stratum": "wind",
+      "semantic_tags": [
+        "night",
+        "wind"
+      ],
+      "payload_bytes": 2496726,
+      "prompt": "Change the weather into: Still night with faint breeze."
+    },
+    {
+      "ordinal": 28,
+      "sample_id": "Task_445_instruction_guided_weather_editing_000000028",
+      "source_sample_id": "0022230ffc5dec36bec5ffcdbc060479",
+      "shard": 501,
+      "stratum": "heat_or_humidity",
+      "semantic_tags": [
+        "heat_atmosphere",
+        "storm"
+      ],
+      "payload_bytes": 1506240,
+      "prompt": "Change the weather into: Distant thunder rolling through humid air."
+    },
+    {
+      "ordinal": 5,
+      "sample_id": "Task_445_instruction_guided_weather_editing_000000005",
+      "source_sample_id": "00071d7b6f397ce303e5c490dadee118",
+      "shard": 501,
+      "stratum": "sky_or_light_condition",
+      "semantic_tags": [
+        "day_transition",
+        "sky_light"
+      ],
+      "payload_bytes": 2855442,
+      "prompt": "Change the weather to warm hues in soft low sunlight, turning day into golden sunset."
+    },
+    {
+      "ordinal": 49234,
+      "sample_id": "Task_445_instruction_guided_weather_editing_000049234",
+      "source_sample_id": "ffff3347df8c29051ed5d5bb3dd39942",
+      "shard": 561,
+      "stratum": "canonical_end_snow_and_daylight",
+      "semantic_tags": [
+        "day_transition",
+        "snow"
+      ],
+      "payload_bytes": 3560213,
+      "prompt": "Change the weather to snowy, with gentle flakes drifting slowly downward, while keeping the time of day consistent as daylight."
+    }
+  ]
+}

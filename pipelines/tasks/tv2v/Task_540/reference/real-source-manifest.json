@@ -1,0 +1,98 @@
+{
+  "schema": "task540-real-source-manifest/1",
+  "dataset": "nkp37/OpenVid-1M",
+  "revision": "d8a63bd22989c80b5734ec2bb989f4e1b61a5807",
+  "license": "dataset card cc-by-4.0; upstream per-video terms unverified",
+  "scope": "Eight existing game/screen recordings, engineering pilot only",
+  "inventory_uri": "s3://__OMNI_TV2V_BUCKET__/raw/taxonomy/Task_539_screen_tearing_video_restoration_data-pipeline/openvid-1m-visual-pilot-20260921/control/raw-inventory.json",
+  "candidates": [
+    {
+      "ordinal": 0,
+      "video": "-127zinONeU_1_0to147.mp4",
+      "uri": "s3://__OMNI_TV2V_BUCKET__/raw/taxonomy/Task_539_screen_tearing_video_restoration_data-pipeline/openvid-1m-visual-pilot-20260921/media/-127zinONeU/-127zinONeU_1_0to147.mp4",
+      "version_id": "vM6PjJKK_tN.MV4G4d6M7qmOL5JkgV4H",
+      "sha256": "7935e23715017ca8ce9e49150d34ff86cba0783d7b6212e793af7c1776fc9834",
+      "bytes": 4269610,
+      "start_frame": 0,
+      "num_frames": 48,
+      "standard": "NTSC"
+    },
+    {
+      "ordinal": 1,
+      "video": "-4s2MeUgduo_49_77to413.mp4",
+      "uri": "s3://__OMNI_TV2V_BUCKET__/raw/taxonomy/Task_539_screen_tearing_video_restoration_data-pipeline/openvid-1m-visual-pilot-20260921/media/-4s2MeUgduo/-4s2MeUgduo_49_77to413.mp4",
+      "version_id": "wtFM3qqRdrWQesmogaADNxS1uwAIclVL",
+      "sha256": "331eb8f05f228d63373d1359fa54d9b47cba347d0b0645d923a134ccfe892634",
+      "bytes": 16072968,
+      "start_frame": 24,
+      "num_frames": 48,
+      "standard": "PAL"
+    },
+    {
+      "ordinal": 2,
+      "video": "-9Aj_whJ3ME_17_26to384.mp4",
+      "uri": "s3://__OMNI_TV2V_BUCKET__/raw/taxonomy/Task_539_screen_tearing_video_restoration_data-pipeline/openvid-1m-visual-pilot-20260921/media/-9Aj/-9Aj_whJ3ME_17_26to384.mp4",
+      "version_id": "YcBANUeohg8Lb_dv076E7JYmVSB4bn84",
+      "sha256": "520f3a6a6c27415a723b4f4a86f83f8db07dcc8b49f3e4a33d6e9ef67caf7bb1",
+      "bytes": 23027783,
+      "start_frame": 48,
+      "num_frames": 48,
+      "standard": "NTSC"
+    },
+    {
+      "ordinal": 3,
+      "video": "-9B73k9CxP8_1_31to218.mp4",
+      "uri": "s3://__OMNI_TV2V_BUCKET__/raw/taxonomy/Task_539_screen_tearing_video_restoration_data-pipeline/openvid-1m-visual-pilot-20260921/media/-9B73k9CxP8/-9B73k9CxP8_1_31to218.mp4",
+      "version_id": "h6w453jO0pVWSRLVVk1QSSAJT4Ipz06f",
+      "sha256": "409ad80b8babe93917a1cf1676fcbfd4a5e8780882c4a0474266ff8bf8bcfcd6",
+      "bytes": 4922780,
+      "start_frame": 0,
+      "num_frames": 48,
+      "standard": "PAL"
+    },
+    {
+      "ordinal": 4,
+      "video": "-HE0eTYSLoE_3_103to233.mp4",
+      "uri": "s3://__OMNI_TV2V_BUCKET__/raw/taxonomy/Task_539_screen_tearing_video_restoration_data-pipeline/openvid-1m-visual-pilot-20260921/media/-HE0eTYSLoE/-HE0eTYSLoE_3_103to233.mp4",
+      "version_id": "ho0RwBHsHs50.pXrnzOJnzdCmwmHyElm",
+      "sha256": "41c35973ec3bb6a7d584586726acd9ae2986de9f195810d5d45affd46ce37839",
+      "bytes": 6464243,
+      "start_frame": 24,
+      "num_frames": 48,
+      "standard": "NTSC"
+    },
+    {
+      "ordinal": 5,
+      "video": "-VoYIPmKlhQ_20_0to119.mp4",
+      "uri": "s3://__OMNI_TV2V_BUCKET__/raw/taxonomy/Task_539_screen_tearing_video_restoration_data-pipeline/openvid-1m-visual-pilot-20260921/media/-VoYIPmKlhQ/-VoYIPmKlhQ_20_0to119.mp4",
+      "version_id": "c2EEdMFNiwuqqLEkxkcgBucLSnB.A.O8",
+      "sha256": "19bd7359eedf17d366e169557b0c5ea6e8808399e2b8a054cd8c6db37332772a",
+      "bytes": 5122556,
+      "start_frame": 48,
+      "num_frames": 48,
+      "standard": "PAL"
+    },
+    {
+      "ordinal": 6,
+      "video": "-Xfqtzvjick_11_0to258.mp4",
+      "uri": "s3://__OMNI_TV2V_BUCKET__/raw/taxonomy/Task_539_screen_tearing_video_restoration_data-pipeline/openvid-1m-visual-pilot-20260921/media/-Xfqtzvjick/-Xfqtzvjick_11_0to258.mp4",
+      "version_id": "u5ukokbFO4jUnb9k84.N0gyeEmDEv2Rs",
+      "sha256": "9737760212a0e0cf9e0fcf5a175ed0e8989195080febed667191e6f7fc5b097d",
+      "bytes": 7415982,
+      "start_frame": 0,
+      "num_frames": 48,
+      "standard": "NTSC"
+    },
+    {
+      "ordinal": 7,
+      "video": "-q8qLuQxiK8_33_0to169.mp4",
+      "uri": "s3://__OMNI_TV2V_BUCKET__/raw/taxonomy/Task_539_screen_tearing_video_restoration_data-pipeline/openvid-1m-visual-pilot-20260921/media/-q8qLuQxiK8/-q8qLuQxiK8_33_0to169.mp4",
+      "version_id": "RHPm6Jz6_ZudCw.PoN.CofEi9p8nd4CM",
+      "sha256": "a85129770860699f6f8a13923ed27e58baff1e7ac60f66018502dd03745154a5",
+      "bytes": 16100057,
+      "start_frame": 24,
+      "num_frames": 48,
+      "standard": "PAL"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+boto3==1.40.1
+botocore==1.40.1
+imageio==2.37.0
+imageio-ffmpeg==0.6.0
+jmespath==1.0.1
+numpy==2.2.6
+opencv-python-headless==4.12.0.88
+packaging==25.0
+pillow==11.3.0
+pluggy==1.6.0
+pyarrow==25.0.1
+pytest==8.4.1
+python-dateutil==2.9.0.post0
+s3transfer==0.13.1
+six==1.17.0
+urllib3==2.5.0

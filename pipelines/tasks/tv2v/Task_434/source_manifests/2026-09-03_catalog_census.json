@@ -1,0 +1,32 @@
+{
+  "accepted_candidates": 10437,
+  "accepted_split_counts": {
+    "test": 2520,
+    "train": 7917
+  },
+  "candidate_key": "event_id + footprint rounded to 8 decimals",
+  "canonical_catalog_manifest_bytes": 22391373,
+  "canonical_catalog_manifest_sha256": "6e7fb5618a4cee623d31e1055fd9224b788084d6d7a511f5acaac09e52a05a68",
+  "catalog_bytes": 33838047,
+  "catalog_field_clean_candidates_before_temporal_checks": 11824,
+  "catalog_sha256": "3209386cde96ffa80ccec3c1919090ffc601333cc651116f9fc48f224a5c2f57",
+  "duplicate_id_additional_footprints": 72,
+  "exclusive_clean_rejections": {
+    "malformed_source_row": 3,
+    "minute_offsets_mismatch": 792,
+    "minute_offsets_not_strictly_increasing": 579,
+    "pct_missing_nonzero": 1141,
+    "utc_date_mismatch": 16
+  },
+  "incomplete_event_footprint_groups": 7988,
+  "observed_at": "2026-09-03",
+  "public_source_objects": 31,
+  "public_source_total_bytes": 214782726687,
+  "publication_protocol": "task434-create-only-commit-marker-v2",
+  "relevant_catalog_rows": 47486,
+  "render_contract_sha256": "70da6acf4a972fcc1eb20073b7753fdaa44604addf411a19f8ab16a41d323920",
+  "render_contract_updated_at": "2026-09-16",
+  "spatial_event_triples": 12968,
+  "temporal_pairing": "official indices 0..48 with identical strictly increasing minute_offsets; acquisition-center timestamps may differ",
+  "unique_event_ids_in_triples": 12896
+}

@@ -1,0 +1,98 @@
+[
+  {
+    "ordinal": 154,
+    "source_id": "-IuaBN2ug4U",
+    "category": "Science & Technology",
+    "title": "Plastics in the mixed recycling cart",
+    "start_seconds": 30,
+    "split": "val"
+  },
+  {
+    "ordinal": 16983,
+    "source_id": "6A_Bll5AKl0",
+    "category": "Automotive",
+    "title": "Nissan tests new V8 Supercar (Raw Engine Sounds)",
+    "start_seconds": 21,
+    "split": "train"
+  },
+  {
+    "ordinal": 24276,
+    "source_id": "8x2oUKWd-5c",
+    "category": "News & Politics",
+    "title": "Roel S. Espiritu, Maynilad Water Services, Philippines",
+    "start_seconds": 15,
+    "split": "test"
+  },
+  {
+    "ordinal": 28376,
+    "source_id": "AvpglWsVd9o",
+    "category": "Lifestyle",
+    "title": "How To Travel From Puerto Princesa To El Nido (Copyright Free Content)",
+    "start_seconds": 3,
+    "split": "test"
+  },
+  {
+    "ordinal": 31863,
+    "source_id": "D8jbD1QUZ-U",
+    "category": "Art & Creativity",
+    "title": "I went to the Broad #ContemporaryArt museum in downtown LA. #art #artmuseum #jeffkoons #shorts",
+    "start_seconds": 12,
+    "split": "val"
+  },
+  {
+    "ordinal": 45587,
+    "source_id": "OwSC3YFuRAY",
+    "category": "Science & Technology",
+    "title": "3 Astronauts Blast off for International Space Station",
+    "start_seconds": 18,
+    "split": "train"
+  },
+  {
+    "ordinal": 51548,
+    "source_id": "TtX63OPkFuo",
+    "category": "Hobbies & Interests",
+    "title": "Video #272 // Bonzai Barny Camping Sale",
+    "start_seconds": 18,
+    "split": "train"
+  },
+  {
+    "ordinal": 60748,
+    "source_id": "_zWy951fwh0",
+    "category": "Lifestyle",
+    "title": "All about Korean Melons (Chamoe) + Taste Test Review",
+    "start_seconds": 96,
+    "split": "val"
+  },
+  {
+    "ordinal": 65732,
+    "source_id": "dJEnX78jTrk",
+    "category": "Sports",
+    "title": "Chipping Lesson - Wes - Part 1.wmv",
+    "start_seconds": 30,
+    "split": "train"
+  },
+  {
+    "ordinal": 75932,
+    "source_id": "jLkMCvCN4-g",
+    "category": "Education",
+    "title": "Craft Shoelace - how to tie shoelaces - Please stay relaxed and enjoy our videos",
+    "start_seconds": 9,
+    "split": "train"
+  },
+  {
+    "ordinal": 81015,
+    "source_id": "ng7NevFqCrA",
+    "category": "Art & Creativity",
+    "title": "🚨 GOLD LEVEL Lion El Jonson Commission Painting Showcase #warhammer40k",
+    "start_seconds": 6,
+    "split": "train"
+  },
+  {
+    "ordinal": 92037,
+    "source_id": "xIHRuQnnfbc",
+    "category": "Entertainment",
+    "title": "otter tigu wants to listen a song my wrote",
+    "start_seconds": 12,
+    "split": "train"
+  }
+]

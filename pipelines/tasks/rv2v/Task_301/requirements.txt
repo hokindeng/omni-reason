@@ -1,0 +1,5 @@
+# Python runtime: standard library only.
+# Required system tools:
+# - ffmpeg and ffprobe with libx264
+# - 7z
+# - fallocate (outer transport reconstruction only)

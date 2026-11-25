@@ -1,0 +1,17 @@
+{
+  "directory_inventory_exact": true,
+  "extraction_report_bytes": 59439108,
+  "extraction_report_sha256": "b3b92473b6983d2990f6fcfd31abbe1950467ad76770022e0c7338c95c810a98",
+  "member_hashes_exact": true,
+  "report_sha256": "60e19ef98b96d24c2716cd6c618c14d039a35337612839955d4f1d7b214377b3",
+  "schema": "task375-full-source-extraction-integrity/2",
+  "source_archive": {
+    "bytes": 21475254280,
+    "sha256": "65d3f1bec7d95ca80214eb1ce1c5deb1a79f0ceb9517eb516b8a5e88dae52510"
+  },
+  "source_root": "/opt/task375/full-a03186ad49f2/sources/vima_v6",
+  "status": "PASS",
+  "verified_member_count": 300000,
+  "verified_unit_count": 150000,
+  "verifier_script_sha256": "43170bef2ec9790e77626151b2d52c42aee1e8e212a60c9fa04dd69f86385bfd"
+}

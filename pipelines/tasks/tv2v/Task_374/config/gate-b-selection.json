@@ -1,0 +1,194 @@
+{
+  "census_sha256": "d3c793ae3039ad9e516b34c69af2737c7c1f2c9b59976590b66bf9c50cf64d0a",
+  "coverage_plan": {
+    "geometry_postconditions": [
+      "nonzero newly-visible pixels",
+      "nonzero occluded/out-of-view pixels",
+      "depth-discontinuity and FOV-boundary behavior checked manually"
+    ],
+    "platforms": [
+      "diff",
+      "omni"
+    ],
+    "pose_motion": "4 low + 4 high within predeclared sources",
+    "postcondition_policy": "FAIL Gate B; do not replace after viewing target preference",
+    "scene": [
+      "indoor",
+      "industrial outdoor",
+      "natural outdoor",
+      "urban outdoor",
+      "mixed indoor/outdoor"
+    ]
+  },
+  "dataset_revision": "388faf9c800568cfc6828fa47e063f8369397eb3",
+  "engineering_demo_reused": false,
+  "rows": [
+    {
+      "candidate_index": 803,
+      "end_frame": 299,
+      "environment": "ConstructionSite",
+      "metadata_probe": {
+        "bytes": 5490459,
+        "official_relative_path": "ConstructionSite/Data_diff/P1000/metadata.zip",
+        "sha256": "a28510e81e5fece4d1b06d3eba90b95665dd4331590f23162b83b58eb9759549"
+      },
+      "pose_motion_score": 10.38297466159516,
+      "pose_stratum": "high-motion-within-predeclared-source",
+      "rotation_path_rad": 0.754043756174519,
+      "sample_id": "Task_374_temporal_disocclusion_region_visualization_000000803",
+      "scene_type": "industrial-outdoor",
+      "source_identity": "ConstructionSite/Data_diff/P1000",
+      "split": "train",
+      "start_frame": 260,
+      "translation_path_m": 9.62893090542064
+    },
+    {
+      "candidate_index": 1728,
+      "end_frame": 599,
+      "environment": "Hospital",
+      "metadata_probe": {
+        "bytes": 7998115,
+        "official_relative_path": "Hospital/Data_diff/P1004/metadata.zip",
+        "sha256": "a61945a6658ddf75aaddd2a26b573b278322d2584ed75f17daf74dd888767aa0"
+      },
+      "pose_motion_score": 9.745109364624513,
+      "pose_stratum": "high-motion-within-predeclared-source",
+      "rotation_path_rad": 0.9119374746696152,
+      "sample_id": "Task_374_temporal_disocclusion_region_visualization_000001728",
+      "scene_type": "indoor-hospital",
+      "source_identity": "Hospital/Data_diff/P1004",
+      "split": "train",
+      "start_frame": 560,
+      "translation_path_m": 8.833171889954897
+    },
+    {
+      "candidate_index": 2412,
+      "end_frame": 819,
+      "environment": "Office",
+      "metadata_probe": {
+        "bytes": 3290791,
+        "official_relative_path": "Office/Data_omni/P0003/metadata.zip",
+        "sha256": "bb030522017e7e4eedfae759b1d17e26adcf31a9c173064464d2df2271bcb9c2"
+      },
+      "pose_motion_score": 2.305912014728169,
+      "pose_stratum": "low-motion-within-predeclared-source",
+      "rotation_path_rad": 0.17039395716543138,
+      "sample_id": "Task_374_temporal_disocclusion_region_visualization_000002412",
+      "scene_type": "indoor-office",
+      "source_identity": "Office/Data_omni/P0003",
+      "split": "train",
+      "start_frame": 780,
+      "translation_path_m": 2.135518057562738
+    },
+    {
+      "candidate_index": 6722,
+      "end_frame": 2859,
+      "environment": "NordicHarbor",
+      "metadata_probe": {
+        "bytes": 10578178,
+        "official_relative_path": "NordicHarbor/Data_diff/P1002/metadata.zip",
+        "sha256": "66fae748b569eb2b5b3e1306332afce3d353afc20697415ef5944334d0c90dc8"
+      },
+      "pose_motion_score": 2.315587054318532,
+      "pose_stratum": "low-motion-within-predeclared-source",
+      "rotation_path_rad": 0.0,
+      "sample_id": "Task_374_temporal_disocclusion_region_visualization_000006722",
+      "scene_type": "urban-waterfront-outdoor",
+      "source_identity": "NordicHarbor/Data_diff/P1002",
+      "split": "train",
+      "start_frame": 2820,
+      "translation_path_m": 2.315587054318532
+    },
+    {
+      "candidate_index": 8054,
+      "end_frame": 159,
+      "environment": "MiddleEast",
+      "metadata_probe": {
+        "bytes": 2910025,
+        "official_relative_path": "MiddleEast/Data_diff/P1000/metadata.zip",
+        "sha256": "6503610dfbf22c2bb9084b1de2e3a8e0084b458ad9d613963b5c0a9455449d7d"
+      },
+      "pose_motion_score": 2.1869668404359976,
+      "pose_stratum": "low-motion-within-predeclared-source",
+      "rotation_path_rad": 0.10436670349597739,
+      "sample_id": "Task_374_temporal_disocclusion_region_visualization_000008054",
+      "scene_type": "urban-outdoor",
+      "source_identity": "MiddleEast/Data_diff/P1000",
+      "split": "val",
+      "start_frame": 120,
+      "translation_path_m": 2.0826001369400204
+    },
+    {
+      "candidate_index": 8803,
+      "end_frame": 2139,
+      "environment": "ForestEnv",
+      "metadata_probe": {
+        "bytes": 8523137,
+        "official_relative_path": "ForestEnv/Data_omni/P0010/metadata.zip",
+        "sha256": "edcc9673be72f835a1ec332bd6fec797cfe4dc309eaf55bed502dbd0953cd148"
+      },
+      "pose_motion_score": 19.22457882775034,
+      "pose_stratum": "high-motion-within-predeclared-source",
+      "rotation_path_rad": 1.8954249503428329,
+      "sample_id": "Task_374_temporal_disocclusion_region_visualization_000008803",
+      "scene_type": "natural-outdoor",
+      "source_identity": "ForestEnv/Data_omni/P0010",
+      "split": "val",
+      "start_frame": 2100,
+      "translation_path_m": 17.329153877407506
+    },
+    {
+      "candidate_index": 9065,
+      "end_frame": 179,
+      "environment": "HQWesternSaloon",
+      "metadata_probe": {
+        "bytes": 1775009,
+        "official_relative_path": "HQWesternSaloon/Data_omni/P0002/metadata.zip",
+        "sha256": "f23ebf89ff9f3256ef762e49a0e6a54f0145f61f5f2d3c2672bce34f5b7514dd"
+      },
+      "pose_motion_score": 2.5328357079921213,
+      "pose_stratum": "low-motion-within-predeclared-source",
+      "rotation_path_rad": 0.3861697882363493,
+      "sample_id": "Task_374_temporal_disocclusion_region_visualization_000009065",
+      "scene_type": "mixed-indoor-outdoor",
+      "source_identity": "HQWesternSaloon/Data_omni/P0002",
+      "split": "test",
+      "start_frame": 140,
+      "translation_path_m": 2.146665919755772
+    },
+    {
+      "candidate_index": 9822,
+      "end_frame": 2099,
+      "environment": "GreatMarsh",
+      "metadata_probe": {
+        "bytes": 14410850,
+        "official_relative_path": "GreatMarsh/Data_diff/P1001/metadata.zip",
+        "sha256": "b68c48a132f9892d0b706e4c91758c63083a7ed67ab820a4848e1e90e126e250"
+      },
+      "pose_motion_score": 20.340042084417924,
+      "pose_stratum": "high-motion-within-predeclared-source",
+      "rotation_path_rad": 0.5706774575272443,
+      "sample_id": "Task_374_temporal_disocclusion_region_visualization_000009822",
+      "scene_type": "natural-outdoor",
+      "source_identity": "GreatMarsh/Data_diff/P1001",
+      "split": "test",
+      "start_frame": 2060,
+      "translation_path_m": 19.76936462689068
+    }
+  ],
+  "schema": "task374-gate-b-selection/1",
+  "selection_basis": "eight predeclared source trajectories; deterministic per-source argmin/argmax of 40-frame translation-path-plus-rotation-path over frozen primary windows",
+  "selection_count": 8,
+  "selection_sha256": "e03e258557007b0caeaefa4ecec09ec39924a35cfe98a728960a2c27c0efb9f8",
+  "split_counts": {
+    "test": 2,
+    "train": 4,
+    "val": 2
+  },
+  "status": "FROZEN_BEFORE_FORMAL_GENERATION",
+  "target_qc_used": false,
+  "task": {
+    "id": "Task_374",
+    "name": "temporal_disocclusion_region_visualization"
+  }
+}

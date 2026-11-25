@@ -1,0 +1,222 @@
+{
+  "schema_version": "task241-rv2v-algorithm-semantics/1",
+  "stage": "gate-a",
+  "shared_prompt_rules": {
+    "boundary": "Continue from the last visible Input hint state; do not restart the algorithm.",
+    "tie_breaking": "Follow the exact publisher-recorded dm-clrs hint order whenever multiple legal operations exist.",
+    "reference_role": "References demonstrate the same algorithm and renderer grammar on different values; never copy Reference values into the current record.",
+    "future_fact_policy": "Do not state future hints, remaining-step count, official output values, or any fact unavailable in Input."
+  },
+  "algorithms": [
+    {
+      "id": "articulation_points",
+      "goal": "Identify graph vertices whose removal disconnects the reachable graph.",
+      "visible_inputs": "graph adjacency/weights and node positions",
+      "transition": "Continue depth-first traversal, maintaining parent, discovery/finish time, low-link value, child count, and the DFS stack; mark a cut candidate only under the recorded root/non-root low-link rule.",
+      "stop_and_output": "Finish the DFS forest and reveal is_cut."
+    },
+    {
+      "id": "activity_selector",
+      "goal": "Select a maximum-size set of mutually compatible activities.",
+      "visible_inputs": "activity start and finish times",
+      "transition": "Continue the finish-time greedy scan and select the next activity whose start is compatible with the last selected finish.",
+      "stop_and_output": "Stop after the final activity and reveal selected."
+    },
+    {
+      "id": "bellman_ford",
+      "goal": "Compute source-rooted shortest-path parents by repeated edge relaxation.",
+      "visible_inputs": "weighted directed graph and source",
+      "transition": "Continue the publisher edge schedule; relax an edge only when its candidate distance improves the current distance and update its parent consistently.",
+      "stop_and_output": "Stop after the recorded relaxation passes and reveal pi."
+    },
+    {
+      "id": "bfs",
+      "goal": "Discover every vertex reachable from the source in breadth-first order.",
+      "visible_inputs": "graph and source",
+      "transition": "Continue the queue frontier; newly reached neighbors receive their first parent and are not rediscovered.",
+      "stop_and_output": "Stop when the queue is empty and reveal the BFS parent array pi."
+    },
+    {
+      "id": "binary_search",
+      "goal": "Return the first sorted-array index whose value is greater than or equal to the target.",
+      "visible_inputs": "sorted keys, target, and current low/high/mid bounds",
+      "transition": "Compare the current midpoint to the target and shrink exactly one lower-bound interval side while preserving the answer in the interval.",
+      "stop_and_output": "Stop when the interval converges and reveal return."
+    },
+    {
+      "id": "bridges",
+      "goal": "Identify graph edges whose removal disconnects the reachable graph.",
+      "visible_inputs": "graph adjacency/weights and node positions",
+      "transition": "Continue depth-first traversal, maintaining parent, discovery/finish times and low-link values; mark a tree edge only when the child's low-link value proves no back edge bypasses it.",
+      "stop_and_output": "Finish the DFS forest and reveal is_bridge."
+    },
+    {
+      "id": "bubble_sort",
+      "goal": "Sort the array by repeated adjacent inversion exchanges.",
+      "visible_inputs": "array keys and current permutation",
+      "transition": "Continue the publisher pass and compare adjacent positions; exchange only an out-of-order pair while preserving the permutation.",
+      "stop_and_output": "Stop after the final pass and reveal pred."
+    },
+    {
+      "id": "dag_shortest_paths",
+      "goal": "Compute shortest-path parents from the source in a directed acyclic graph.",
+      "visible_inputs": "weighted DAG and source",
+      "transition": "Complete the topological-order phase, then relax outgoing edges in that exact order while updating distance and parent on improvement.",
+      "stop_and_output": "Stop after the final topological relaxation and reveal pi."
+    },
+    {
+      "id": "dfs",
+      "goal": "Build a depth-first-search forest with parent and discovery/finish order.",
+      "visible_inputs": "graph adjacency and node positions",
+      "transition": "Continue from the active stack, discover the next recorded unvisited neighbor, and finish a vertex only after its recorded descendants.",
+      "stop_and_output": "Stop when the DFS forest is complete and reveal pi."
+    },
+    {
+      "id": "dijkstra",
+      "goal": "Compute shortest-path parents from the source under nonnegative weights.",
+      "visible_inputs": "weighted graph, source, tentative distances, queue and settled mask",
+      "transition": "Select the recorded minimum-distance unsettled vertex, settle it, and relax its outgoing edges with consistent distance and parent updates.",
+      "stop_and_output": "Stop when the queue is exhausted and reveal pi."
+    },
+    {
+      "id": "find_maximum_subarray_kadane",
+      "goal": "Find the contiguous subarray with the maximum sum.",
+      "visible_inputs": "array keys, current running segment, and current best segment",
+      "transition": "Extend or restart the running segment according to the recorded sum comparison, then update best bounds only when the recorded candidate improves the best sum.",
+      "stop_and_output": "Stop after the final element and reveal start and end."
+    },
+    {
+      "id": "floyd_warshall",
+      "goal": "Compute all-pairs shortest-path predecessor structure.",
+      "visible_inputs": "weighted adjacency matrix",
+      "transition": "Advance the recorded intermediate vertex k and update a pair only when routing through k improves its distance, carrying the matching predecessor update.",
+      "stop_and_output": "Stop after the final intermediate vertex and reveal Pi."
+    },
+    {
+      "id": "graham_scan",
+      "goal": "Identify the convex-hull points with a polar-angle scan.",
+      "visible_inputs": "planar point coordinates",
+      "transition": "Continue the recorded polar ordering and maintain the hull stack, popping non-hull turns and pushing the next accepted point.",
+      "stop_and_output": "Stop after the scan closes and reveal in_hull."
+    },
+    {
+      "id": "heapsort",
+      "goal": "Sort the array by building a max heap and repeatedly extracting its root.",
+      "visible_inputs": "array keys, permutation, heap size and phase",
+      "transition": "Continue the recorded heapify comparison/exchange; during extraction move the root to the sorted suffix, shrink the heap, and restore the heap property.",
+      "stop_and_output": "Stop when the heap is exhausted and reveal pred."
+    },
+    {
+      "id": "insertion_sort",
+      "goal": "Sort the array by inserting each next key into the sorted prefix.",
+      "visible_inputs": "array keys, current permutation, outer and insertion positions",
+      "transition": "Continue shifting larger prefix values and place the active key at the recorded insertion position while preserving the permutation.",
+      "stop_and_output": "Stop after the final outer position and reveal pred."
+    },
+    {
+      "id": "jarvis_march",
+      "goal": "Identify convex-hull points by repeatedly choosing the next wrapping endpoint.",
+      "visible_inputs": "planar point coordinates and current hull endpoint",
+      "transition": "Scan candidate points in recorded order and replace the endpoint only when the orientation rule selects a more exterior point.",
+      "stop_and_output": "Stop when wrapping returns to the start and reveal in_hull."
+    },
+    {
+      "id": "kmp_matcher",
+      "goal": "Find pattern matches in the text using the prefix-function fallback rule.",
+      "visible_inputs": "text, pattern, prefix state, alignment and current indices",
+      "transition": "Complete the prefix-table phase before matching; on mismatch follow recorded prefix fallback without rechecking known characters, and on match advance the pattern state.",
+      "stop_and_output": "Stop after the text scan and reveal match."
+    },
+    {
+      "id": "lcs_length",
+      "goal": "Build the dynamic-programming decisions for a longest common subsequence.",
+      "visible_inputs": "two sequences and current DP table state",
+      "transition": "For the recorded cell, use a diagonal match when symbols agree; otherwise keep the recorded better predecessor direction and length.",
+      "stop_and_output": "Stop after the final DP cell and reveal b."
+    },
+    {
+      "id": "matrix_chain_order",
+      "goal": "Choose matrix-chain split points minimizing scalar multiplication cost.",
+      "visible_inputs": "matrix dimension sequence and current interval DP state",
+      "transition": "Continue interval lengths and candidate split points in publisher order; update cost and split only on the recorded improvement.",
+      "stop_and_output": "Stop after the full chain interval and reveal s."
+    },
+    {
+      "id": "minimum",
+      "goal": "Find the minimum key in the array.",
+      "visible_inputs": "array keys, scan position and current minimum",
+      "transition": "Advance one recorded position and replace the current minimum only when the visible key is smaller under publisher tie handling.",
+      "stop_and_output": "Stop after the final key and reveal min."
+    },
+    {
+      "id": "mst_kruskal",
+      "goal": "Construct a minimum spanning forest by accepting safe edges in nondecreasing weight order.",
+      "visible_inputs": "weighted graph, current components and edge under consideration",
+      "transition": "Continue the recorded edge order; accept an edge only when its endpoints have different roots, then union their components.",
+      "stop_and_output": "Stop after the edge schedule and reveal in_mst."
+    },
+    {
+      "id": "mst_prim",
+      "goal": "Construct a source-rooted minimum spanning tree using minimum connection keys.",
+      "visible_inputs": "weighted graph, source, queue, keys and parents",
+      "transition": "Select the recorded minimum-key queued vertex, add it to the tree, and lower a neighbor key/parent only when its connecting edge improves the key.",
+      "stop_and_output": "Stop when the queue is empty and reveal pi."
+    },
+    {
+      "id": "naive_string_matcher",
+      "goal": "Find every exact pattern occurrence by testing each valid text alignment.",
+      "visible_inputs": "text, pattern, alignment and character indices",
+      "transition": "Compare characters in the recorded order; reject an alignment on its first mismatch and advance to the next alignment.",
+      "stop_and_output": "Stop after the last valid alignment and reveal match."
+    },
+    {
+      "id": "optimal_bst",
+      "goal": "Choose roots minimizing expected search cost for an ordered key set.",
+      "visible_inputs": "successful/unsuccessful probabilities and current interval DP tables",
+      "transition": "Advance interval lengths and candidate roots in publisher order, computing interval weight and replacing cost/root only on the recorded improvement.",
+      "stop_and_output": "Stop after the full interval and reveal root."
+    },
+    {
+      "id": "quickselect",
+      "goal": "Select the target order statistic by partitioning only the containing subarray.",
+      "visible_inputs": "array keys, permutation, active bounds, pivot partition and target rank",
+      "transition": "Complete the recorded partition, compare pivot rank to target rank, and continue only in the side containing the target.",
+      "stop_and_output": "Stop when the target rank is resolved and reveal median."
+    },
+    {
+      "id": "quicksort",
+      "goal": "Sort the array by recursive partitioning.",
+      "visible_inputs": "array keys, permutation, active bounds and partition indices",
+      "transition": "Continue the recorded partition comparisons/exchanges, place the pivot, and then process the recorded subarray order.",
+      "stop_and_output": "Stop when all subarrays are resolved and reveal pred."
+    },
+    {
+      "id": "segments_intersect",
+      "goal": "Decide whether two planar line segments intersect.",
+      "visible_inputs": "four endpoint coordinates",
+      "transition": "Continue the recorded orientation tests and on-segment boundary checks without changing endpoint geometry.",
+      "stop_and_output": "Stop after the required tests and reveal intersect."
+    },
+    {
+      "id": "strongly_connected_components",
+      "goal": "Assign each vertex to its strongly connected component.",
+      "visible_inputs": "directed graph, DFS state, transpose phase and component labels",
+      "transition": "Finish the first DFS order, switch to the transposed graph, and continue second-pass DFS roots in decreasing recorded finish order while assigning one component ID per tree.",
+      "stop_and_output": "Stop after the second DFS forest and reveal scc_id."
+    },
+    {
+      "id": "task_scheduling",
+      "goal": "Select a maximum-weight feasible set of unit-time tasks with deadlines.",
+      "visible_inputs": "task deadlines, weights, current time/feasibility and selection state",
+      "transition": "Consider tasks in publisher order and accept the current task only when the recorded feasibility test preserves a schedulable selected set.",
+      "stop_and_output": "Stop after the final task and reveal selected."
+    },
+    {
+      "id": "topological_sort",
+      "goal": "Produce a topological ordering of a directed acyclic graph.",
+      "visible_inputs": "directed graph and current DFS/stack state",
+      "transition": "Continue recorded depth-first exploration and prepend or push a vertex only after all recorded outgoing descendants finish.",
+      "stop_and_output": "Stop after the DFS forest and reveal topo and topo_head."
+    }
+  ]
+}

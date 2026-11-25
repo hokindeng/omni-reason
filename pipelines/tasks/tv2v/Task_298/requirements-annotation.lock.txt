@@ -1,0 +1,11 @@
+accelerate==1.8.1
+autoawq==0.2.9
+boto3==1.40.1
+datasets==4.0.0
+decord==0.6.0
+Pillow==11.3.0
+qwen-vl-utils==0.0.8
+torch==2.7.1
+torchvision==0.22.1
+transformers==4.52.4
+zstandard==0.23.0

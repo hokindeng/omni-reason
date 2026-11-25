@@ -1,0 +1,10 @@
+Pillow==12.3.0
+boto3==1.43.62
+botocore==1.43.62
+jmespath==1.1.0
+python-dateutil==2.9.0.post0
+s3transfer==0.19.2
+six==1.17.0
+urllib3==2.7.0
+
+# System dependency: ffmpeg/ffprobe 4.4+ with libx264.

@@ -1,0 +1,1303 @@
+{
+ "kitti": {
+  "name": "Cityscapes official colormap",
+  "source": "Cordts et al., 'The Cityscapes Dataset', CVPR 2016 (cityscapesscripts labels.py); KITTI semantic_rgb uses it verbatim",
+  "verified": "2026-07-13: all 22 colours observed in KITTI training/semantic_rgb match this table",
+  "classes": [
+   {
+    "class": "void/unlabeled",
+    "rgb": [
+     0,
+     0,
+     0
+    ],
+    "hex": "#000000"
+   },
+   {
+    "class": "dynamic",
+    "rgb": [
+     111,
+     74,
+     0
+    ],
+    "hex": "#6f4a00"
+   },
+   {
+    "class": "ground",
+    "rgb": [
+     81,
+     0,
+     81
+    ],
+    "hex": "#510051"
+   },
+   {
+    "class": "road",
+    "rgb": [
+     128,
+     64,
+     128
+    ],
+    "hex": "#804080"
+   },
+   {
+    "class": "sidewalk",
+    "rgb": [
+     244,
+     35,
+     232
+    ],
+    "hex": "#f423e8"
+   },
+   {
+    "class": "parking",
+    "rgb": [
+     250,
+     170,
+     160
+    ],
+    "hex": "#faaaa0"
+   },
+   {
+    "class": "rail track",
+    "rgb": [
+     230,
+     150,
+     140
+    ],
+    "hex": "#e6968c"
+   },
+   {
+    "class": "building",
+    "rgb": [
+     70,
+     70,
+     70
+    ],
+    "hex": "#464646"
+   },
+   {
+    "class": "wall",
+    "rgb": [
+     102,
+     102,
+     156
+    ],
+    "hex": "#66669c"
+   },
+   {
+    "class": "fence",
+    "rgb": [
+     190,
+     153,
+     153
+    ],
+    "hex": "#be9999"
+   },
+   {
+    "class": "guard rail",
+    "rgb": [
+     180,
+     165,
+     180
+    ],
+    "hex": "#b4a5b4"
+   },
+   {
+    "class": "bridge",
+    "rgb": [
+     150,
+     100,
+     100
+    ],
+    "hex": "#966464"
+   },
+   {
+    "class": "tunnel",
+    "rgb": [
+     150,
+     120,
+     90
+    ],
+    "hex": "#96785a"
+   },
+   {
+    "class": "pole",
+    "rgb": [
+     153,
+     153,
+     153
+    ],
+    "hex": "#999999"
+   },
+   {
+    "class": "traffic light",
+    "rgb": [
+     250,
+     170,
+     30
+    ],
+    "hex": "#faaa1e"
+   },
+   {
+    "class": "traffic sign",
+    "rgb": [
+     220,
+     220,
+     0
+    ],
+    "hex": "#dcdc00"
+   },
+   {
+    "class": "vegetation",
+    "rgb": [
+     107,
+     142,
+     35
+    ],
+    "hex": "#6b8e23"
+   },
+   {
+    "class": "terrain",
+    "rgb": [
+     152,
+     251,
+     152
+    ],
+    "hex": "#98fb98"
+   },
+   {
+    "class": "sky",
+    "rgb": [
+     70,
+     130,
+     180
+    ],
+    "hex": "#4682b4"
+   },
+   {
+    "class": "person",
+    "rgb": [
+     220,
+     20,
+     60
+    ],
+    "hex": "#dc143c"
+   },
+   {
+    "class": "rider",
+    "rgb": [
+     255,
+     0,
+     0
+    ],
+    "hex": "#ff0000"
+   },
+   {
+    "class": "car",
+    "rgb": [
+     0,
+     0,
+     142
+    ],
+    "hex": "#00008e"
+   },
+   {
+    "class": "truck",
+    "rgb": [
+     0,
+     0,
+     70
+    ],
+    "hex": "#000046"
+   },
+   {
+    "class": "bus",
+    "rgb": [
+     0,
+     60,
+     100
+    ],
+    "hex": "#003c64"
+   },
+   {
+    "class": "caravan",
+    "rgb": [
+     0,
+     0,
+     90
+    ],
+    "hex": "#00005a"
+   },
+   {
+    "class": "trailer",
+    "rgb": [
+     0,
+     0,
+     110
+    ],
+    "hex": "#00006e"
+   },
+   {
+    "class": "train",
+    "rgb": [
+     0,
+     80,
+     100
+    ],
+    "hex": "#005064"
+   },
+   {
+    "class": "motorcycle",
+    "rgb": [
+     0,
+     0,
+     230
+    ],
+    "hex": "#0000e6"
+   },
+   {
+    "class": "bicycle",
+    "rgb": [
+     119,
+     11,
+     32
+    ],
+    "hex": "#770b20"
+   }
+  ]
+ },
+ "camvid": {
+  "name": "CamVid official 32-class label_colors",
+  "source": "Brostow et al., 'Semantic object classes in video', PRL 2009 (label_colors.txt)",
+  "verified": "2026-07-13: all 21 colours observed in sampled CamVid *_L.png match this table",
+  "classes": [
+   {
+    "class": "Animal",
+    "rgb": [
+     64,
+     128,
+     64
+    ],
+    "hex": "#408040"
+   },
+   {
+    "class": "Archway",
+    "rgb": [
+     192,
+     0,
+     128
+    ],
+    "hex": "#c00080"
+   },
+   {
+    "class": "Bicyclist",
+    "rgb": [
+     0,
+     128,
+     192
+    ],
+    "hex": "#0080c0"
+   },
+   {
+    "class": "Bridge",
+    "rgb": [
+     0,
+     128,
+     64
+    ],
+    "hex": "#008040"
+   },
+   {
+    "class": "Building",
+    "rgb": [
+     128,
+     0,
+     0
+    ],
+    "hex": "#800000"
+   },
+   {
+    "class": "Car",
+    "rgb": [
+     64,
+     0,
+     128
+    ],
+    "hex": "#400080"
+   },
+   {
+    "class": "CartLuggagePram",
+    "rgb": [
+     64,
+     0,
+     192
+    ],
+    "hex": "#4000c0"
+   },
+   {
+    "class": "Child",
+    "rgb": [
+     192,
+     128,
+     64
+    ],
+    "hex": "#c08040"
+   },
+   {
+    "class": "Column_Pole",
+    "rgb": [
+     192,
+     192,
+     128
+    ],
+    "hex": "#c0c080"
+   },
+   {
+    "class": "Fence",
+    "rgb": [
+     64,
+     64,
+     128
+    ],
+    "hex": "#404080"
+   },
+   {
+    "class": "LaneMkgsDriv",
+    "rgb": [
+     128,
+     0,
+     192
+    ],
+    "hex": "#8000c0"
+   },
+   {
+    "class": "LaneMkgsNonDriv",
+    "rgb": [
+     192,
+     0,
+     64
+    ],
+    "hex": "#c00040"
+   },
+   {
+    "class": "Misc_Text",
+    "rgb": [
+     128,
+     128,
+     64
+    ],
+    "hex": "#808040"
+   },
+   {
+    "class": "MotorcycleScooter",
+    "rgb": [
+     192,
+     0,
+     192
+    ],
+    "hex": "#c000c0"
+   },
+   {
+    "class": "OtherMoving",
+    "rgb": [
+     128,
+     64,
+     64
+    ],
+    "hex": "#804040"
+   },
+   {
+    "class": "ParkingBlock",
+    "rgb": [
+     64,
+     192,
+     128
+    ],
+    "hex": "#40c080"
+   },
+   {
+    "class": "Pedestrian",
+    "rgb": [
+     64,
+     64,
+     0
+    ],
+    "hex": "#404000"
+   },
+   {
+    "class": "Road",
+    "rgb": [
+     128,
+     64,
+     128
+    ],
+    "hex": "#804080"
+   },
+   {
+    "class": "RoadShoulder",
+    "rgb": [
+     128,
+     128,
+     192
+    ],
+    "hex": "#8080c0"
+   },
+   {
+    "class": "Sidewalk",
+    "rgb": [
+     0,
+     0,
+     192
+    ],
+    "hex": "#0000c0"
+   },
+   {
+    "class": "SignSymbol",
+    "rgb": [
+     192,
+     128,
+     128
+    ],
+    "hex": "#c08080"
+   },
+   {
+    "class": "Sky",
+    "rgb": [
+     128,
+     128,
+     128
+    ],
+    "hex": "#808080"
+   },
+   {
+    "class": "SUVPickupTruck",
+    "rgb": [
+     64,
+     128,
+     192
+    ],
+    "hex": "#4080c0"
+   },
+   {
+    "class": "TrafficCone",
+    "rgb": [
+     0,
+     0,
+     64
+    ],
+    "hex": "#000040"
+   },
+   {
+    "class": "TrafficLight",
+    "rgb": [
+     0,
+     64,
+     64
+    ],
+    "hex": "#004040"
+   },
+   {
+    "class": "Train",
+    "rgb": [
+     192,
+     64,
+     128
+    ],
+    "hex": "#c04080"
+   },
+   {
+    "class": "Tree",
+    "rgb": [
+     128,
+     128,
+     0
+    ],
+    "hex": "#808000"
+   },
+   {
+    "class": "Truck_Bus",
+    "rgb": [
+     192,
+     128,
+     192
+    ],
+    "hex": "#c080c0"
+   },
+   {
+    "class": "Tunnel",
+    "rgb": [
+     64,
+     0,
+     64
+    ],
+    "hex": "#400040"
+   },
+   {
+    "class": "VegetationMisc",
+    "rgb": [
+     192,
+     192,
+     0
+    ],
+    "hex": "#c0c000"
+   },
+   {
+    "class": "Void",
+    "rgb": [
+     0,
+     0,
+     0
+    ],
+    "hex": "#000000"
+   },
+   {
+    "class": "Wall",
+    "rgb": [
+     64,
+     192,
+     0
+    ],
+    "hex": "#40c000"
+   }
+  ]
+ },
+ "a2d2": {
+  "name": "A2D2 official class list (55 colours, 38 base classes)",
+  "source": "class_list.json shipped inside camera_lidar_semantic.tar (Geyer et al., 2020)",
+  "verified": "2026-07-13: table taken verbatim from the dataset's own class_list.json",
+  "classes": [
+   {
+    "class": "Car 1",
+    "rgb": [
+     255,
+     0,
+     0
+    ],
+    "hex": "#ff0000"
+   },
+   {
+    "class": "Car 2",
+    "rgb": [
+     200,
+     0,
+     0
+    ],
+    "hex": "#c80000"
+   },
+   {
+    "class": "Car 3",
+    "rgb": [
+     150,
+     0,
+     0
+    ],
+    "hex": "#960000"
+   },
+   {
+    "class": "Car 4",
+    "rgb": [
+     128,
+     0,
+     0
+    ],
+    "hex": "#800000"
+   },
+   {
+    "class": "Bicycle 1",
+    "rgb": [
+     182,
+     89,
+     6
+    ],
+    "hex": "#b65906"
+   },
+   {
+    "class": "Bicycle 2",
+    "rgb": [
+     150,
+     50,
+     4
+    ],
+    "hex": "#963204"
+   },
+   {
+    "class": "Bicycle 3",
+    "rgb": [
+     90,
+     30,
+     1
+    ],
+    "hex": "#5a1e01"
+   },
+   {
+    "class": "Bicycle 4",
+    "rgb": [
+     90,
+     30,
+     30
+    ],
+    "hex": "#5a1e1e"
+   },
+   {
+    "class": "Pedestrian 1",
+    "rgb": [
+     204,
+     153,
+     255
+    ],
+    "hex": "#cc99ff"
+   },
+   {
+    "class": "Pedestrian 2",
+    "rgb": [
+     189,
+     73,
+     155
+    ],
+    "hex": "#bd499b"
+   },
+   {
+    "class": "Pedestrian 3",
+    "rgb": [
+     239,
+     89,
+     191
+    ],
+    "hex": "#ef59bf"
+   },
+   {
+    "class": "Truck 1",
+    "rgb": [
+     255,
+     128,
+     0
+    ],
+    "hex": "#ff8000"
+   },
+   {
+    "class": "Truck 2",
+    "rgb": [
+     200,
+     128,
+     0
+    ],
+    "hex": "#c88000"
+   },
+   {
+    "class": "Truck 3",
+    "rgb": [
+     150,
+     128,
+     0
+    ],
+    "hex": "#968000"
+   },
+   {
+    "class": "Small vehicles 1",
+    "rgb": [
+     0,
+     255,
+     0
+    ],
+    "hex": "#00ff00"
+   },
+   {
+    "class": "Small vehicles 2",
+    "rgb": [
+     0,
+     200,
+     0
+    ],
+    "hex": "#00c800"
+   },
+   {
+    "class": "Small vehicles 3",
+    "rgb": [
+     0,
+     150,
+     0
+    ],
+    "hex": "#009600"
+   },
+   {
+    "class": "Traffic signal 1",
+    "rgb": [
+     0,
+     128,
+     255
+    ],
+    "hex": "#0080ff"
+   },
+   {
+    "class": "Traffic signal 2",
+    "rgb": [
+     30,
+     28,
+     158
+    ],
+    "hex": "#1e1c9e"
+   },
+   {
+    "class": "Traffic signal 3",
+    "rgb": [
+     60,
+     28,
+     100
+    ],
+    "hex": "#3c1c64"
+   },
+   {
+    "class": "Traffic sign 1",
+    "rgb": [
+     0,
+     255,
+     255
+    ],
+    "hex": "#00ffff"
+   },
+   {
+    "class": "Traffic sign 2",
+    "rgb": [
+     30,
+     220,
+     220
+    ],
+    "hex": "#1edcdc"
+   },
+   {
+    "class": "Traffic sign 3",
+    "rgb": [
+     60,
+     157,
+     199
+    ],
+    "hex": "#3c9dc7"
+   },
+   {
+    "class": "Utility vehicle 1",
+    "rgb": [
+     255,
+     255,
+     0
+    ],
+    "hex": "#ffff00"
+   },
+   {
+    "class": "Utility vehicle 2",
+    "rgb": [
+     255,
+     255,
+     200
+    ],
+    "hex": "#ffffc8"
+   },
+   {
+    "class": "Sidebars",
+    "rgb": [
+     233,
+     100,
+     0
+    ],
+    "hex": "#e96400"
+   },
+   {
+    "class": "Speed bumper",
+    "rgb": [
+     110,
+     110,
+     0
+    ],
+    "hex": "#6e6e00"
+   },
+   {
+    "class": "Curbstone",
+    "rgb": [
+     128,
+     128,
+     0
+    ],
+    "hex": "#808000"
+   },
+   {
+    "class": "Solid line",
+    "rgb": [
+     255,
+     193,
+     37
+    ],
+    "hex": "#ffc125"
+   },
+   {
+    "class": "Irrelevant signs",
+    "rgb": [
+     64,
+     0,
+     64
+    ],
+    "hex": "#400040"
+   },
+   {
+    "class": "Road blocks",
+    "rgb": [
+     185,
+     122,
+     87
+    ],
+    "hex": "#b97a57"
+   },
+   {
+    "class": "Tractor",
+    "rgb": [
+     0,
+     0,
+     100
+    ],
+    "hex": "#000064"
+   },
+   {
+    "class": "Non-drivable street",
+    "rgb": [
+     139,
+     99,
+     108
+    ],
+    "hex": "#8b636c"
+   },
+   {
+    "class": "Zebra crossing",
+    "rgb": [
+     210,
+     50,
+     115
+    ],
+    "hex": "#d23273"
+   },
+   {
+    "class": "Obstacles / trash",
+    "rgb": [
+     255,
+     0,
+     128
+    ],
+    "hex": "#ff0080"
+   },
+   {
+    "class": "Poles",
+    "rgb": [
+     255,
+     246,
+     143
+    ],
+    "hex": "#fff68f"
+   },
+   {
+    "class": "RD restricted area",
+    "rgb": [
+     150,
+     0,
+     150
+    ],
+    "hex": "#960096"
+   },
+   {
+    "class": "Animals",
+    "rgb": [
+     204,
+     255,
+     153
+    ],
+    "hex": "#ccff99"
+   },
+   {
+    "class": "Grid structure",
+    "rgb": [
+     238,
+     162,
+     173
+    ],
+    "hex": "#eea2ad"
+   },
+   {
+    "class": "Signal corpus",
+    "rgb": [
+     33,
+     44,
+     177
+    ],
+    "hex": "#212cb1"
+   },
+   {
+    "class": "Drivable cobblestone",
+    "rgb": [
+     180,
+     50,
+     180
+    ],
+    "hex": "#b432b4"
+   },
+   {
+    "class": "Electronic traffic",
+    "rgb": [
+     255,
+     70,
+     185
+    ],
+    "hex": "#ff46b9"
+   },
+   {
+    "class": "Slow drive area",
+    "rgb": [
+     238,
+     233,
+     191
+    ],
+    "hex": "#eee9bf"
+   },
+   {
+    "class": "Nature object",
+    "rgb": [
+     147,
+     253,
+     194
+    ],
+    "hex": "#93fdc2"
+   },
+   {
+    "class": "Parking area",
+    "rgb": [
+     150,
+     150,
+     200
+    ],
+    "hex": "#9696c8"
+   },
+   {
+    "class": "Sidewalk",
+    "rgb": [
+     180,
+     150,
+     200
+    ],
+    "hex": "#b496c8"
+   },
+   {
+    "class": "Ego car",
+    "rgb": [
+     72,
+     209,
+     204
+    ],
+    "hex": "#48d1cc"
+   },
+   {
+    "class": "Painted driv. instr.",
+    "rgb": [
+     200,
+     125,
+     210
+    ],
+    "hex": "#c87dd2"
+   },
+   {
+    "class": "Traffic guide obj.",
+    "rgb": [
+     159,
+     121,
+     238
+    ],
+    "hex": "#9f79ee"
+   },
+   {
+    "class": "Dashed line",
+    "rgb": [
+     128,
+     0,
+     255
+    ],
+    "hex": "#8000ff"
+   },
+   {
+    "class": "RD normal street",
+    "rgb": [
+     255,
+     0,
+     255
+    ],
+    "hex": "#ff00ff"
+   },
+   {
+    "class": "Sky",
+    "rgb": [
+     135,
+     206,
+     255
+    ],
+    "hex": "#87ceff"
+   },
+   {
+    "class": "Buildings",
+    "rgb": [
+     241,
+     230,
+     255
+    ],
+    "hex": "#f1e6ff"
+   },
+   {
+    "class": "Blurred area",
+    "rgb": [
+     96,
+     69,
+     143
+    ],
+    "hex": "#60458f"
+   },
+   {
+    "class": "Rain dirt",
+    "rgb": [
+     53,
+     46,
+     82
+    ],
+    "hex": "#352e52"
+   }
+  ]
+ },
+ "synthia": {
+  "name": "Cityscapes colours + SYNTHIA lane-marking green",
+  "source": "targets re-rendered from SYNTHIA GT/LABELS class ids (deterministic, one colour per class); colours follow Cityscapes for shared classes, lane marking keeps SYNTHIA green (0,175,0)",
+  "verified": "class-id mapping verified against GT/LABELS + GT/COLOR correspondence before re-render",
+  "classes": [
+   {
+    "class": "void",
+    "rgb": [
+     0,
+     0,
+     0
+    ],
+    "hex": "#000000"
+   },
+   {
+    "class": "sky",
+    "rgb": [
+     70,
+     130,
+     180
+    ],
+    "hex": "#4682b4"
+   },
+   {
+    "class": "building",
+    "rgb": [
+     70,
+     70,
+     70
+    ],
+    "hex": "#464646"
+   },
+   {
+    "class": "road",
+    "rgb": [
+     128,
+     64,
+     128
+    ],
+    "hex": "#804080"
+   },
+   {
+    "class": "sidewalk",
+    "rgb": [
+     244,
+     35,
+     232
+    ],
+    "hex": "#f423e8"
+   },
+   {
+    "class": "fence",
+    "rgb": [
+     190,
+     153,
+     153
+    ],
+    "hex": "#be9999"
+   },
+   {
+    "class": "vegetation",
+    "rgb": [
+     107,
+     142,
+     35
+    ],
+    "hex": "#6b8e23"
+   },
+   {
+    "class": "pole",
+    "rgb": [
+     153,
+     153,
+     153
+    ],
+    "hex": "#999999"
+   },
+   {
+    "class": "car",
+    "rgb": [
+     0,
+     0,
+     142
+    ],
+    "hex": "#00008e"
+   },
+   {
+    "class": "traffic sign",
+    "rgb": [
+     220,
+     220,
+     0
+    ],
+    "hex": "#dcdc00"
+   },
+   {
+    "class": "pedestrian",
+    "rgb": [
+     220,
+     20,
+     60
+    ],
+    "hex": "#dc143c"
+   },
+   {
+    "class": "bicycle",
+    "rgb": [
+     119,
+     11,
+     32
+    ],
+    "hex": "#770b20"
+   },
+   {
+    "class": "motorcycle",
+    "rgb": [
+     0,
+     0,
+     230
+    ],
+    "hex": "#0000e6"
+   },
+   {
+    "class": "parking slot",
+    "rgb": [
+     250,
+     170,
+     160
+    ],
+    "hex": "#faaaa0"
+   },
+   {
+    "class": "road work",
+    "rgb": [
+     128,
+     64,
+     64
+    ],
+    "hex": "#804040"
+   },
+   {
+    "class": "traffic light",
+    "rgb": [
+     250,
+     170,
+     30
+    ],
+    "hex": "#faaa1e"
+   },
+   {
+    "class": "terrain",
+    "rgb": [
+     152,
+     251,
+     152
+    ],
+    "hex": "#98fb98"
+   },
+   {
+    "class": "rider",
+    "rgb": [
+     255,
+     0,
+     0
+    ],
+    "hex": "#ff0000"
+   },
+   {
+    "class": "truck",
+    "rgb": [
+     0,
+     0,
+     70
+    ],
+    "hex": "#000046"
+   },
+   {
+    "class": "bus",
+    "rgb": [
+     0,
+     60,
+     100
+    ],
+    "hex": "#003c64"
+   },
+   {
+    "class": "train",
+    "rgb": [
+     0,
+     80,
+     100
+    ],
+    "hex": "#005064"
+   },
+   {
+    "class": "wall",
+    "rgb": [
+     102,
+     102,
+     156
+    ],
+    "hex": "#66669c"
+   },
+   {
+    "class": "lane marking",
+    "rgb": [
+     0,
+     175,
+     0
+    ],
+    "hex": "#00af00"
+   }
+  ]
+ },
+ "virtual_kitti_2": {
+  "name": "Virtual KITTI 2 official classSegmentation colours",
+  "source": "Virtual KITTI 2 official documentation",
+  "verified": "2026-07-27: values copied from the official class-colour table",
+  "classes": [
+   {"class": "Terrain", "rgb": [210, 0, 200], "hex": "#d200c8"},
+   {"class": "Sky", "rgb": [90, 200, 255], "hex": "#5ac8ff"},
+   {"class": "Tree", "rgb": [0, 199, 0], "hex": "#00c700"},
+   {"class": "Vegetation", "rgb": [90, 240, 0], "hex": "#5af000"},
+   {"class": "Building", "rgb": [140, 140, 140], "hex": "#8c8c8c"},
+   {"class": "Road", "rgb": [100, 60, 100], "hex": "#643c64"},
+   {"class": "GuardRail", "rgb": [250, 100, 255], "hex": "#fa64ff"},
+   {"class": "TrafficSign", "rgb": [255, 255, 0], "hex": "#ffff00"},
+   {"class": "TrafficLight", "rgb": [200, 200, 0], "hex": "#c8c800"},
+   {"class": "Pole", "rgb": [255, 130, 0], "hex": "#ff8200"},
+   {"class": "Misc", "rgb": [80, 80, 80], "hex": "#505050"},
+   {"class": "Truck", "rgb": [160, 60, 60], "hex": "#a03c3c"},
+   {"class": "Car", "rgb": [255, 127, 80], "hex": "#ff7f50"},
+   {"class": "Van", "rgb": [0, 139, 139], "hex": "#008b8b"},
+   {"class": "Undefined", "rgb": [0, 0, 0], "hex": "#000000"}
+  ]
+ }
+}

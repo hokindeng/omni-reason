@@ -1,0 +1,103 @@
+{
+  "schema": "task681-gate-b-selection/2",
+  "source_census_sha256": "b5e5aa94887a69c66578e246083b356354c6ffc1cde479d8dfff99dc3bc18b0f",
+  "stride_frames": 300,
+  "selected": [
+    {
+      "candidate_id": 591383,
+      "source_index": 102839,
+      "task_id": 549,
+      "episode_id": 794338,
+      "start_frame": 180,
+      "source_frame_count": 1840,
+      "source_key": "raw/taxonomy/Task_321_language_state_conditioned_multiview_robot_video_continuation_data-pipeline/episodes/549/794338/videos/head_color.mp4",
+      "source_version_id": "GLNsicGo5O1epKxjO4ArOinURApeh7Gv",
+      "source_sha256": "e0a7583b872d08e8a86aba906d7a8e89864e797211b58948ca226ae188d152d8",
+      "source_bytes": 23864062
+    },
+    {
+      "candidate_id": 591385,
+      "source_index": 102839,
+      "task_id": 549,
+      "episode_id": 794338,
+      "start_frame": 780,
+      "source_frame_count": 1840,
+      "source_key": "raw/taxonomy/Task_321_language_state_conditioned_multiview_robot_video_continuation_data-pipeline/episodes/549/794338/videos/head_color.mp4",
+      "source_version_id": "GLNsicGo5O1epKxjO4ArOinURApeh7Gv",
+      "source_sha256": "e0a7583b872d08e8a86aba906d7a8e89864e797211b58948ca226ae188d152d8",
+      "source_bytes": 23864062
+    },
+    {
+      "candidate_id": 591387,
+      "source_index": 102839,
+      "task_id": 549,
+      "episode_id": 794338,
+      "start_frame": 1380,
+      "source_frame_count": 1840,
+      "source_key": "raw/taxonomy/Task_321_language_state_conditioned_multiview_robot_video_continuation_data-pipeline/episodes/549/794338/videos/head_color.mp4",
+      "source_version_id": "GLNsicGo5O1epKxjO4ArOinURApeh7Gv",
+      "source_sha256": "e0a7583b872d08e8a86aba906d7a8e89864e797211b58948ca226ae188d152d8",
+      "source_bytes": 23864062
+    },
+    {
+      "candidate_id": 613877,
+      "source_index": 107610,
+      "task_id": 558,
+      "episode_id": 792737,
+      "start_frame": 180,
+      "source_frame_count": 1269,
+      "source_key": "raw/taxonomy/Task_321_language_state_conditioned_multiview_robot_video_continuation_data-pipeline/episodes/558/792737/videos/head_color.mp4",
+      "source_version_id": "RiBHKmYsmS5p5yb9t0._pE7Tgd53sMvT",
+      "source_sha256": "9af5540bfe69b9a076e7b82d2ddb635df591d01e3b560a18e94bd9323ff1197f",
+      "source_bytes": 13578062
+    },
+    {
+      "candidate_id": 613878,
+      "source_index": 107610,
+      "task_id": 558,
+      "episode_id": 792737,
+      "start_frame": 480,
+      "source_frame_count": 1269,
+      "source_key": "raw/taxonomy/Task_321_language_state_conditioned_multiview_robot_video_continuation_data-pipeline/episodes/558/792737/videos/head_color.mp4",
+      "source_version_id": "RiBHKmYsmS5p5yb9t0._pE7Tgd53sMvT",
+      "source_sha256": "9af5540bfe69b9a076e7b82d2ddb635df591d01e3b560a18e94bd9323ff1197f",
+      "source_bytes": 13578062
+    },
+    {
+      "candidate_id": 613879,
+      "source_index": 107610,
+      "task_id": 558,
+      "episode_id": 792737,
+      "start_frame": 780,
+      "source_frame_count": 1269,
+      "source_key": "raw/taxonomy/Task_321_language_state_conditioned_multiview_robot_video_continuation_data-pipeline/episodes/558/792737/videos/head_color.mp4",
+      "source_version_id": "RiBHKmYsmS5p5yb9t0._pE7Tgd53sMvT",
+      "source_sha256": "9af5540bfe69b9a076e7b82d2ddb635df591d01e3b560a18e94bd9323ff1197f",
+      "source_bytes": 13578062
+    },
+    {
+      "candidate_id": 743625,
+      "source_index": 132294,
+      "task_id": 688,
+      "episode_id": 861771,
+      "start_frame": 180,
+      "source_frame_count": 782,
+      "source_key": "raw/taxonomy/Task_321_language_state_conditioned_multiview_robot_video_continuation_data-pipeline/episodes/688/861771/videos/head_color.mp4",
+      "source_version_id": "R_Ls8ykL260Hjo0tQpPjSGcRFPWJ_hPh",
+      "source_sha256": "d3a2ca8760a2bcaba068820b0a9547c708384163a18774fa309068d4ee38618d",
+      "source_bytes": 6134286
+    },
+    {
+      "candidate_id": 743626,
+      "source_index": 132294,
+      "task_id": 688,
+      "episode_id": 861771,
+      "start_frame": 480,
+      "source_frame_count": 782,
+      "source_key": "raw/taxonomy/Task_321_language_state_conditioned_multiview_robot_video_continuation_data-pipeline/episodes/688/861771/videos/head_color.mp4",
+      "source_version_id": "R_Ls8ykL260Hjo0tQpPjSGcRFPWJ_hPh",
+      "source_sha256": "d3a2ca8760a2bcaba068820b0a9547c708384163a18774fa309068d4ee38618d",
+      "source_bytes": 6134286
+    }
+  ]
+}

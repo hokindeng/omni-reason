@@ -1,0 +1,2 @@
+# Python code uses only the standard library.
+# Runtime executables required on PATH: ffmpeg, yt-dlp

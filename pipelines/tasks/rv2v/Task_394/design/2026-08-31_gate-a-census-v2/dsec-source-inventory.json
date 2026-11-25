@@ -1,0 +1,1497 @@
+{
+  "schema_version": "rv2v-raw-source-inventory/1",
+  "task": {
+    "id": "Task_394",
+    "name": "synchronized_stereo_rgb_to_disparity_visualization"
+  },
+  "source_id": "dsec",
+  "dataset": "DSEC",
+  "split": "train",
+  "source_page": {
+    "url": "https://dsec.ifi.uzh.ch/dsec-datasets/download/",
+    "bytes": 137809,
+    "etag": "",
+    "last_modified": "",
+    "sha256": "b71c29ed9b2aa265220f2f29404e49273260539907060d022fd9c01410514573"
+  },
+  "sequence_count": 41,
+  "records": [
+    {
+      "sequence": "interlaken_00_c",
+      "family": "interlaken_00",
+      "split": "train",
+      "frame_count": 269,
+      "candidate_count": 8,
+      "remainder_frames": 29,
+      "assets": {
+        "disparity_image": {
+          "url": "https://download.ifi.uzh.ch/rpg/DSEC/train/interlaken_00_c/interlaken_00_c_disparity_image.zip",
+          "bytes": 112890456,
+          "etag": "\"6ba9258-5ce8efad377a3\"",
+          "last_modified": "Sun, 17 Oct 2021 16:32:52 GMT"
+        },
+        "disparity_timestamps": {
+          "url": "https://download.ifi.uzh.ch/rpg/DSEC/train/interlaken_00_c/interlaken_00_c_disparity_timestamps.txt",
+          "bytes": 3228,
+          "etag": "\"c9c-5ce8efad377a3\"",
+          "last_modified": "Sun, 17 Oct 2021 16:32:52 GMT",
+          "sha256": "b7999930f8812533da44218f548e2d5b4c3be3ef46ac70899e6f6888fbf46eed",
+          "frame_count": 269
+        },
+        "images_rectified_left": {
+          "url": "https://download.ifi.uzh.ch/rpg/DSEC/train/interlaken_00_c/interlaken_00_c_images_rectified_left.zip",
+          "bytes": 1358423573,
+          "etag": "\"50f7e615-5ce8ea75f7175\"",
+          "last_modified": "Sun, 17 Oct 2021 16:09:32 GMT"
+        },
+        "images_rectified_right": {
+          "url": "https://download.ifi.uzh.ch/rpg/DSEC/train/interlaken_00_c/interlaken_00_c_images_rectified_right.zip",
+          "bytes": 1305360954,
+          "etag": "\"4dce3a3a-5ce8ef3b299de\"",
+          "last_modified": "Sun, 17 Oct 2021 16:30:52 GMT"
+        }
+      }
+    },
+    {
+      "sequence": "interlaken_00_d",
+      "family": "interlaken_00",
+      "split": "train",
+      "frame_count": 996,
+      "candidate_count": 33,
+      "remainder_frames": 6,
+      "assets": {
+        "disparity_image": {
+          "url": "https://download.ifi.uzh.ch/rpg/DSEC/train/interlaken_00_d/interlaken_00_d_disparity_image.zip",
+          "bytes": 407558328,
+          "etag": "\"184ad8b8-5ce8e9bf1b4d8\"",
+          "last_modified": "Sun, 17 Oct 2021 16:06:20 GMT"
+        },
+        "disparity_timestamps": {
+          "url": "https://download.ifi.uzh.ch/rpg/DSEC/train/interlaken_00_d/interlaken_00_d_disparity_timestamps.txt",
+          "bytes": 11952,
+          "etag": "\"2eb0-5ce8e9bfa9e0f\"",
+          "last_modified": "Sun, 17 Oct 2021 16:06:21 GMT",
+          "sha256": "8bf9a5f37cc14377adaa3298fb8c4fa678ac367acef0c7199b6a206e96f914a4",
+          "frame_count": 996
+        },
+        "images_rectified_left": {
+          "url": "https://download.ifi.uzh.ch/rpg/DSEC/train/interlaken_00_d/interlaken_00_d_images_rectified_left.zip",
+          "bytes": 4566729865,
+          "etag": "\"11032c489-5ce8e60e65bd3\"",
+          "last_modified": "Sun, 17 Oct 2021 15:49:49 GMT"
+        },
+        "images_rectified_right": {
+          "url": "https://download.ifi.uzh.ch/rpg/DSEC/train/interlaken_00_d/interlaken_00_d_images_rectified_right.zip",
+          "bytes": 4415804017,
+          "etag": "\"10733d271-5ce8e82953c5e\"",
+          "last_modified": "Sun, 17 Oct 2021 15:59:15 GMT"
+        }
+      }
+    },
+    {
+      "sequence": "interlaken_00_e",
+      "family": "interlaken_00",
+      "split": "train",
+      "frame_count": 996,
+      "candidate_count": 33,
+      "remainder_frames": 6,
+      "assets": {
+        "disparity_image": {
+          "url": "https://download.ifi.uzh.ch/rpg/DSEC/train/interlaken_00_e/interlaken_00_e_disparity_image.zip",
+          "bytes": 338201912,
+          "etag": "\"14288d38-5ce8e1291b49f\"",
+          "last_modified": "Sun, 17 Oct 2021 15:27:55 GMT"
+        },
+        "disparity_timestamps": {
+          "url": "https://download.ifi.uzh.ch/rpg/DSEC/train/interlaken_00_e/interlaken_00_e_disparity_timestamps.txt",
+          "bytes": 11952,
+          "etag": "\"2eb0-5ce8e1291b49f\"",
+          "last_modified": "Sun, 17 Oct 2021 15:27:55 GMT",
+          "sha256": "5a14f3153d14e6a01300bc9078e08946b2edd58b2bfe54c0405b82ad4eb1df74",
+          "frame_count": 996
+        },
+        "images_rectified_left": {
+          "url": "https://download.ifi.uzh.ch/rpg/DSEC/train/interlaken_00_e/interlaken_00_e_images_rectified_left.zip",
+          "bytes": 4212178139,
+          "etag": "\"fb10bcdb-5ce8ddf8765aa\"",
+          "last_modified": "Sun, 17 Oct 2021 15:13:39 GMT"
+        },
+        "images_rectified_right": {
+          "url": "https://download.ifi.uzh.ch/rpg/DSEC/train/interlaken_00_e/interlaken_00_e_images_rectified_right.zip",
+          "bytes": 4093976289,
+          "etag": "\"f4051ee1-5ce8ded5db664\"",
+          "last_modified": "Sun, 17 Oct 2021 15:17:31 GMT"
+        }
+      }
+    },
+    {
+      "sequence": "interlaken_00_f",
+      "family": "interlaken_00",
+      "split": "train",
+      "frame_count": 746,
+      "candidate_count": 24,
+      "remainder_frames": 26,
+      "assets": {
+        "disparity_image": {
+          "url": "https://download.ifi.uzh.ch/rpg/DSEC/train/interlaken_00_f/interlaken_00_f_disparity_image.zip",
+          "bytes": 214044714,
+          "etag": "\"cc2102a-5ce8f862ea22c\"",
+          "last_modified": "Sun, 17 Oct 2021 17:11:50 GMT"
+        },
+        "disparity_timestamps": {
+          "url": "https://download.ifi.uzh.ch/rpg/DSEC/train/interlaken_00_f/interlaken_00_f_disparity_timestamps.txt",
+          "bytes": 8952,
+          "etag": "\"22f8-5ce8f863cdac0\"",
+          "last_modified": "Sun, 17 Oct 2021 17:11:51 GMT",
+          "sha256": "6eb71bbede7a6fe021b5ab37c832a6de8b8e269aec201269e9e1b7dd34f55f76",
+          "frame_count": 746
+        },
+        "images_rectified_left": {
+          "url": "https://download.ifi.uzh.ch/rpg/DSEC/train/interlaken_00_f/interlaken_00_f_images_rectified_left.zip",
+          "bytes": 2889682461,
+          "etag": "\"ac3d0e1d-5ce8f33a364d2\"",
+          "last_modified": "Sun, 17 Oct 2021 16:48:45 GMT"
+        },
+        "images_rectified_right": {
+          "url": "https://download.ifi.uzh.ch/rpg/DSEC/train/interlaken_00_f/interlaken_00_f_images_rectified_right.zip",
+          "bytes": 2868492168,
+          "etag": "\"aaf9b788-5ce8f7e0fbe29\"",
+          "last_modified": "Sun, 17 Oct 2021 17:09:34 GMT"
+        }
+      }
+    },
+    {
+      "sequence": "interlaken_00_g",
+      "family": "interlaken_00",
+      "split": "train",
+      "frame_count": 668,
+      "candidate_count": 22,
+      "remainder_frames": 8,
+      "assets": {
+        "disparity_image": {
+          "url": "https://download.ifi.uzh.ch/rpg/DSEC/train/interlaken_00_g/interlaken_00_g_disparity_image.zip",
+          "bytes": 247192349,
+          "etag": "\"ebbdb1d-5ce8ecd3e3fea\"",
+          "last_modified": "Sun, 17 Oct 2021 16:20:07 GMT"
+        },
+        "disparity_timestamps": {
+          "url": "https://download.ifi.uzh.ch/rpg/DSEC/train/interlaken_00_g/interlaken_00_g_disparity_timestamps.txt",
+          "bytes": 8016,
+          "etag": "\"1f50-5ce8ecd3e3fea\"",
+          "last_modified": "Sun, 17 Oct 2021 16:20:07 GMT",
+          "sha256": "004294198c2a0e8aee3873e69de90e28ab96462bf7fdbc3a859ae7c3c167a887",
+          "frame_count": 668
+        },
+        "images_rectified_left": {
+          "url": "https://download.ifi.uzh.ch/rpg/DSEC/train/interlaken_00_g/interlaken_00_g_images_rectified_left.zip",
+          "bytes": 2429968774,
+          "etag": "\"90d66186-5ce8e0f6ff51e\"",
+          "last_modified": "Sun, 17 Oct 2021 15:27:03 GMT"
+        },
+        "images_rectified_right": {
+          "url": "https://download.ifi.uzh.ch/rpg/DSEC/train/interlaken_00_g/interlaken_00_g_images_rectified_right.zip",
+          "bytes": 2380698469,
+          "etag": "\"8de69365-5ce8ec0708627\"",
+          "last_modified": "Sun, 17 Oct 2021 16:16:32 GMT"
+        }
+      }
+    },
+    {
+      "sequence": "thun_00_a",
+      "family": "thun_00",
+      "split": "validation",
+      "frame_count": 120,
+      "candidate_count": 4,
+      "remainder_frames": 0,
+      "assets": {
+        "disparity_image": {
+          "url": "https://download.ifi.uzh.ch/rpg/DSEC/train/thun_00_a/thun_00_a_disparity_image.zip",
+          "bytes": 47488692,
+          "etag": "\"2d49eb4-5ce8d935e9fe1\"",
+          "last_modified": "Sun, 17 Oct 2021 14:52:21 GMT"
+        },
+        "disparity_timestamps": {
+          "url": "https://download.ifi.uzh.ch/rpg/DSEC/train/thun_00_a/thun_00_a_disparity_timestamps.txt",
+          "bytes": 1440,
+          "etag": "\"5a0-5ce8d935e9fe1\"",
+          "last_modified": "Sun, 17 Oct 2021 14:52:21 GMT",
+          "sha256": "eb81b0abae72688860e8db078abeed59d93def12876959d11ffeb2ede2b23354",
+          "frame_count": 120
+        },
+        "images_rectified_left": {
+          "url": "https://download.ifi.uzh.ch/rpg/DSEC/train/thun_00_a/thun_00_a_images_rectified_left.zip",
+          "bytes": 493472967,
+          "etag": "\"1d69ccc7-5ce8d6acf53f1\"",
+          "last_modified": "Sun, 17 Oct 2021 14:41:01 GMT"
+        },
+        "images_rectified_right": {
+          "url": "https://download.ifi.uzh.ch/rpg/DSEC/train/thun_00_a/thun_00_a_images_rectified_right.zip",
+          "bytes": 479711364,
+          "etag": "\"1c97d084-5ce8d8b0d0303\"",
+          "last_modified": "Sun, 17 Oct 2021 14:50:02 GMT"
+        }
+      }
+    },
+    {
+      "sequence": "zurich_city_00_a",
+      "family": "zurich_city_00",
+      "split": "test",
+      "frame_count": 470,
+      "candidate_count": 15,
+      "remainder_frames": 20,
+      "assets": {
+        "disparity_image": {
+          "url": "https://download.ifi.uzh.ch/rpg/DSEC/train/zurich_city_00_a/zurich_city_00_a_disparity_image.zip",
+          "bytes": 186521075,
+          "etag": "\"b1e15f3-5ce8f4f8d595f\"",
+          "last_modified": "Sun, 17 Oct 2021 16:56:33 GMT"
+        },
+        "disparity_timestamps": {
+          "url": "https://download.ifi.uzh.ch/rpg/DSEC/train/zurich_city_00_a/zurich_city_00_a_disparity_timestamps.txt",
+          "bytes": 5640,
+          "etag": "\"1608-5ce8f4f8d595f\"",
+          "last_modified": "Sun, 17 Oct 2021 16:56:33 GMT",
+          "sha256": "9342494c15a41f0ed2698177e6359d0f3aec623597f991d0addc0dfbb70a424d",
+          "frame_count": 470
+        },
+        "images_rectified_left": {
+          "url": "https://download.ifi.uzh.ch/rpg/DSEC/train/zurich_city_00_a/zurich_city_00_a_images_rectified_left.zip",
+          "bytes": 1924775951,
+          "etag": "\"72b9c00f-5ce8ef96830da\"",
+          "last_modified": "Sun, 17 Oct 2021 16:32:28 GMT"
+        },
+        "images_rectified_right": {
+          "url": "https://download.ifi.uzh.ch/rpg/DSEC/train/zurich_city_00_a/zurich_city_00_a_images_rectified_right.zip",
+          "bytes": 1943069313,
+          "etag": "\"73d0e281-5ce8f448dc694\"",
+          "last_modified": "Sun, 17 Oct 2021 16:53:29 GMT"
+        }
+      }
+    },
+    {
+      "sequence": "zurich_city_00_b",
+      "family": "zurich_city_00",
+      "split": "test",
+      "frame_count": 732,
+      "candidate_count": 24,
+      "remainder_frames": 12,
+      "assets": {
+        "disparity_image": {
+          "url": "https://download.ifi.uzh.ch/rpg/DSEC/train/zurich_city_00_b/zurich_city_00_b_disparity_image.zip",
+          "bytes": 298603811,
+          "etag": "\"11cc5523-5ce8f92141067\"",
+          "last_modified": "Sun, 17 Oct 2021 17:15:09 GMT"
+        },
+        "disparity_timestamps": {
+          "url": "https://download.ifi.uzh.ch/rpg/DSEC/train/zurich_city_00_b/zurich_city_00_b_disparity_timestamps.txt",
+          "bytes": 8784,
+          "etag": "\"2250-5ce8f92141067\"",
+          "last_modified": "Sun, 17 Oct 2021 17:15:09 GMT",
+          "sha256": "81ca59d800a88ebc2acb70eb12da2474c3090559b72f587b34301bbada7c9f50",
+          "frame_count": 732
+        },
+        "images_rectified_left": {
+          "url": "https://download.ifi.uzh.ch/rpg/DSEC/train/zurich_city_00_b/zurich_city_00_b_images_rectified_left.zip",
+          "bytes": 3081020576,
+          "etag": "\"b7a4a4a0-5ce8f565d6796\"",
+          "last_modified": "Sun, 17 Oct 2021 16:58:28 GMT"
+        },
+        "images_rectified_right": {
+          "url": "https://download.ifi.uzh.ch/rpg/DSEC/train/zurich_city_00_b/zurich_city_00_b_images_rectified_right.zip",
+          "bytes": 3093863843,
+          "etag": "\"b8689da3-5ce8f86ab72df\"",
+          "last_modified": "Sun, 17 Oct 2021 17:11:58 GMT"
+        }
+      }
+    },
+    {
+      "sequence": "zurich_city_01_a",
+      "family": "zurich_city_01",
+      "split": "train",
+      "frame_count": 341,
+      "candidate_count": 11,
+      "remainder_frames": 11,
+      "assets": {
+        "disparity_image": {
+          "url": "https://download.ifi.uzh.ch/rpg/DSEC/train/zurich_city_01_a/zurich_city_01_a_disparity_image.zip",
+          "bytes": 143711767,
+          "etag": "\"890de17-5ce8e3c7512a6\"",
+          "last_modified": "Sun, 17 Oct 2021 15:39:38 GMT"
+        },
+        "disparity_timestamps": {
+          "url": "https://download.ifi.uzh.ch/rpg/DSEC/train/zurich_city_01_a/zurich_city_01_a_disparity_timestamps.txt",
+          "bytes": 4092,
+          "etag": "\"ffc-5ce8e3c7512a6\"",
+          "last_modified": "Sun, 17 Oct 2021 15:39:38 GMT",
+          "sha256": "45b2a20f4bf42ce812714f03ea47380ac16fa7011961f6f667ec326611bb834f",
+          "frame_count": 341
+        },
+        "images_rectified_left": {
+          "url": "https://download.ifi.uzh.ch/rpg/DSEC/train/zurich_city_01_a/zurich_city_01_a_images_rectified_left.zip",
+          "bytes": 1420511974,
+          "etag": "\"54ab4ae6-5ce8dc9e783c1\"",
+          "last_modified": "Sun, 17 Oct 2021 15:07:36 GMT"
+        },
+        "images_rectified_right": {
+          "url": "https://download.ifi.uzh.ch/rpg/DSEC/train/zurich_city_01_a/zurich_city_01_a_images_rectified_right.zip",
+          "bytes": 1450328476,
+          "etag": "\"5672419c-5ce8e357eee67\"",
+          "last_modified": "Sun, 17 Oct 2021 15:37:41 GMT"
+        }
+      }
+    },
+    {
+      "sequence": "zurich_city_01_b",
+      "family": "zurich_city_01",
+      "split": "train",
+      "frame_count": 663,
+      "candidate_count": 22,
+      "remainder_frames": 3,
+      "assets": {
+        "disparity_image": {
+          "url": "https://download.ifi.uzh.ch/rpg/DSEC/train/zurich_city_01_b/zurich_city_01_b_disparity_image.zip",
+          "bytes": 225097369,
+          "etag": "\"d6ab699-5ce8ee6e81ba2\"",
+          "last_modified": "Sun, 17 Oct 2021 16:27:18 GMT"
+        },
+        "disparity_timestamps": {
+          "url": "https://download.ifi.uzh.ch/rpg/DSEC/train/zurich_city_01_b/zurich_city_01_b_disparity_timestamps.txt",
+          "bytes": 7956,
+          "etag": "\"1f14-5ce8ee6f0f53a\"",
+          "last_modified": "Sun, 17 Oct 2021 16:27:18 GMT",
+          "sha256": "7a6fb7b7143b2db594bd3004877e0055fd22606770a28105004e2c4446b99916",
+          "frame_count": 663
+        },
+        "images_rectified_left": {
+          "url": "https://download.ifi.uzh.ch/rpg/DSEC/train/zurich_city_01_b/zurich_city_01_b_images_rectified_left.zip",
+          "bytes": 2916895325,
+          "etag": "\"addc4a5d-5ce8e41fa143b\"",
+          "last_modified": "Sun, 17 Oct 2021 15:41:11 GMT"
+        },
+        "images_rectified_right": {
+          "url": "https://download.ifi.uzh.ch/rpg/DSEC/train/zurich_city_01_b/zurich_city_01_b_images_rectified_right.zip",
+          "bytes": 2948304737,
+          "etag": "\"afbb8f61-5ce8ede967f5c\"",
+          "last_modified": "Sun, 17 Oct 2021 16:24:58 GMT"
+        }
+      }
+    },
+    {
+      "sequence": "zurich_city_01_c",
+      "family": "zurich_city_01",
+      "split": "train",
+      "frame_count": 489,
+      "candidate_count": 16,
+      "remainder_frames": 9,
+      "assets": {
+        "disparity_image": {
+          "url": "https://download.ifi.uzh.ch/rpg/DSEC/train/zurich_city_01_c/zurich_city_01_c_disparity_image.zip",
+          "bytes": 144616016,
+          "etag": "\"89eaa50-5ce8f6cca6a5b\"",
+          "last_modified": "Sun, 17 Oct 2021 17:04:44 GMT"
+        },
+        "disparity_timestamps": {
+          "url": "https://download.ifi.uzh.ch/rpg/DSEC/train/zurich_city_01_c/zurich_city_01_c_disparity_timestamps.txt",
+          "bytes": 5868,
+          "etag": "\"16ec-5ce8f6cca6a5b\"",
+          "last_modified": "Sun, 17 Oct 2021 17:04:44 GMT",
+          "sha256": "79c744c9589e481e51207096f2d28e1830ec557bc077a62ce92b35cbfdde3ccc",
+          "frame_count": 489
+        },
+        "images_rectified_left": {
+          "url": "https://download.ifi.uzh.ch/rpg/DSEC/train/zurich_city_01_c/zurich_city_01_c_images_rectified_left.zip",
+          "bytes": 2132981379,
+          "etag": "\"7f22b683-5ce8f20f5ab02\"",
+          "last_modified": "Sun, 17 Oct 2021 16:43:32 GMT"
+        },
+        "images_rectified_right": {
+          "url": "https://download.ifi.uzh.ch/rpg/DSEC/train/zurich_city_01_c/zurich_city_01_c_images_rectified_right.zip",
+          "bytes": 2156478423,
+          "etag": "\"80893fd7-5ce8f66d77c9f\"",
+          "last_modified": "Sun, 17 Oct 2021 17:03:04 GMT"
+        }
+      }
+    },
+    {
+      "sequence": "zurich_city_01_d",
+      "family": "zurich_city_01",
+      "split": "train",
+      "frame_count": 398,
+      "candidate_count": 13,
+      "remainder_frames": 8,
+      "assets": {
+        "disparity_image": {
+          "url": "https://download.ifi.uzh.ch/rpg/DSEC/train/zurich_city_01_d/zurich_city_01_d_disparity_image.zip",
+          "bytes": 123781324,
+          "etag": "\"760c0cc-5ce8def8ad5a8\"",
+          "last_modified": "Sun, 17 Oct 2021 15:18:08 GMT"
+        },
+        "disparity_timestamps": {
+          "url": "https://download.ifi.uzh.ch/rpg/DSEC/train/zurich_city_01_d/zurich_city_01_d_disparity_timestamps.txt",
+          "bytes": 4776,
+          "etag": "\"12a8-5ce8def8ad5a8\"",
+          "last_modified": "Sun, 17 Oct 2021 15:18:08 GMT",
+          "sha256": "d86c4d454599d9b96bc7ccac84ce2b844059615850cf2556db7d153dc259a4a1",
+          "frame_count": 398
+        },
+        "images_rectified_left": {
+          "url": "https://download.ifi.uzh.ch/rpg/DSEC/train/zurich_city_01_d/zurich_city_01_d_images_rectified_left.zip",
+          "bytes": 1712036965,
+          "etag": "\"660b9c65-5ce8d72e399e3\"",
+          "last_modified": "Sun, 17 Oct 2021 14:43:16 GMT"
+        },
+        "images_rectified_right": {
+          "url": "https://download.ifi.uzh.ch/rpg/DSEC/train/zurich_city_01_d/zurich_city_01_d_images_rectified_right.zip",
+          "bytes": 1741340088,
+          "etag": "\"67cabdb8-5ce8deceb45df\"",
+          "last_modified": "Sun, 17 Oct 2021 15:17:24 GMT"
+        }
+      }
+    },
+    {
+      "sequence": "zurich_city_01_e",
+      "family": "zurich_city_01",
+      "split": "train",
+      "frame_count": 996,
+      "candidate_count": 33,
+      "remainder_frames": 6,
+      "assets": {
+        "disparity_image": {
+          "url": "https://download.ifi.uzh.ch/rpg/DSEC/train/zurich_city_01_e/zurich_city_01_e_disparity_image.zip",
+          "bytes": 319609859,
+          "etag": "\"130cdc03-5ce8ee3108a16\"",
+          "last_modified": "Sun, 17 Oct 2021 16:26:13 GMT"
+        },
+        "disparity_timestamps": {
+          "url": "https://download.ifi.uzh.ch/rpg/DSEC/train/zurich_city_01_e/zurich_city_01_e_disparity_timestamps.txt",
+          "bytes": 11952,
+          "etag": "\"2eb0-5ce8ee3108a16\"",
+          "last_modified": "Sun, 17 Oct 2021 16:26:13 GMT",
+          "sha256": "d39fc060952c17b219316a2c84a23e1f815839417c1a1de16149c8936c7d8ba6",
+          "frame_count": 996
+        },
+        "images_rectified_left": {
+          "url": "https://download.ifi.uzh.ch/rpg/DSEC/train/zurich_city_01_e/zurich_city_01_e_images_rectified_left.zip",
+          "bytes": 4358868177,
+          "etag": "\"103cf0cd1-5ce8e545c8f92\"",
+          "last_modified": "Sun, 17 Oct 2021 15:46:19 GMT"
+        },
+        "images_rectified_right": {
+          "url": "https://download.ifi.uzh.ch/rpg/DSEC/train/zurich_city_01_e/zurich_city_01_e_images_rectified_right.zip",
+          "bytes": 4421238046,
+          "etag": "\"10786bd1e-5ce8eca7a6f45\"",
+          "last_modified": "Sun, 17 Oct 2021 16:19:21 GMT"
+        }
+      }
+    },
+    {
+      "sequence": "zurich_city_01_f",
+      "family": "zurich_city_01",
+      "split": "train",
+      "frame_count": 787,
+      "candidate_count": 26,
+      "remainder_frames": 7,
+      "assets": {
+        "disparity_image": {
+          "url": "https://download.ifi.uzh.ch/rpg/DSEC/train/zurich_city_01_f/zurich_city_01_f_disparity_image.zip",
+          "bytes": 276633347,
+          "etag": "\"107d1703-5ce8e60094acb\"",
+          "last_modified": "Sun, 17 Oct 2021 15:49:35 GMT"
+        },
+        "disparity_timestamps": {
+          "url": "https://download.ifi.uzh.ch/rpg/DSEC/train/zurich_city_01_f/zurich_city_01_f_disparity_timestamps.txt",
+          "bytes": 9444,
+          "etag": "\"24e4-5ce8e600dfde7\"",
+          "last_modified": "Sun, 17 Oct 2021 15:49:35 GMT",
+          "sha256": "e92c01596fe3c3fc60ae76ee8d67ed724fa34df8c379ce2ef52914e6d663e707",
+          "frame_count": 787
+        },
+        "images_rectified_left": {
+          "url": "https://download.ifi.uzh.ch/rpg/DSEC/train/zurich_city_01_f/zurich_city_01_f_images_rectified_left.zip",
+          "bytes": 3621474553,
+          "etag": "\"d7db50f9-5ce8e05bcd559\"",
+          "last_modified": "Sun, 17 Oct 2021 15:24:20 GMT"
+        },
+        "images_rectified_right": {
+          "url": "https://download.ifi.uzh.ch/rpg/DSEC/train/zurich_city_01_f/zurich_city_01_f_images_rectified_right.zip",
+          "bytes": 3661662315,
+          "etag": "\"da40886b-5ce8e42ade2e0\"",
+          "last_modified": "Sun, 17 Oct 2021 15:41:22 GMT"
+        }
+      }
+    },
+    {
+      "sequence": "zurich_city_02_a",
+      "family": "zurich_city_02",
+      "split": "train",
+      "frame_count": 118,
+      "candidate_count": 3,
+      "remainder_frames": 28,
+      "assets": {
+        "disparity_image": {
+          "url": "https://download.ifi.uzh.ch/rpg/DSEC/train/zurich_city_02_a/zurich_city_02_a_disparity_image.zip",
+          "bytes": 45186953,
+          "etag": "\"2b17f89-5ce8bfe87ed72\"",
+          "last_modified": "Sun, 17 Oct 2021 12:59:09 GMT"
+        },
+        "disparity_timestamps": {
+          "url": "https://download.ifi.uzh.ch/rpg/DSEC/train/zurich_city_02_a/zurich_city_02_a_disparity_timestamps.txt",
+          "bytes": 1416,
+          "etag": "\"588-5ce8bfe87ed72\"",
+          "last_modified": "Sun, 17 Oct 2021 12:59:09 GMT",
+          "sha256": "887b936fd4ea5f0252569aad7d17a10e8d78b6fce4a92c27de326bc6a2310b9a",
+          "frame_count": 118
+        },
+        "images_rectified_left": {
+          "url": "https://download.ifi.uzh.ch/rpg/DSEC/train/zurich_city_02_a/zurich_city_02_a_images_rectified_left.zip",
+          "bytes": 526334752,
+          "etag": "\"1f5f3b20-5ce8bfcb198b6\"",
+          "last_modified": "Sun, 17 Oct 2021 12:58:38 GMT"
+        },
+        "images_rectified_right": {
+          "url": "https://download.ifi.uzh.ch/rpg/DSEC/train/zurich_city_02_a/zurich_city_02_a_images_rectified_right.zip",
+          "bytes": 533481935,
+          "etag": "\"1fcc49cf-5ce8bfe5c2a76\"",
+          "last_modified": "Sun, 17 Oct 2021 12:59:06 GMT"
+        }
+      }
+    },
+    {
+      "sequence": "zurich_city_02_b",
+      "family": "zurich_city_02",
+      "split": "train",
+      "frame_count": 613,
+      "candidate_count": 20,
+      "remainder_frames": 13,
+      "assets": {
+        "disparity_image": {
+          "url": "https://download.ifi.uzh.ch/rpg/DSEC/train/zurich_city_02_b/zurich_city_02_b_disparity_image.zip",
+          "bytes": 194712107,
+          "etag": "\"b9b122b-5ce8f91d8dc5b\"",
+          "last_modified": "Sun, 17 Oct 2021 17:15:06 GMT"
+        },
+        "disparity_timestamps": {
+          "url": "https://download.ifi.uzh.ch/rpg/DSEC/train/zurich_city_02_b/zurich_city_02_b_disparity_timestamps.txt",
+          "bytes": 7356,
+          "etag": "\"1cbc-5ce8f91d949bb\"",
+          "last_modified": "Sun, 17 Oct 2021 17:15:06 GMT",
+          "sha256": "bc904247e0a347e8991c4d0edd80791302037a033f8dcae3c31df2ea24454699",
+          "frame_count": 613
+        },
+        "images_rectified_left": {
+          "url": "https://download.ifi.uzh.ch/rpg/DSEC/train/zurich_city_02_b/zurich_city_02_b_images_rectified_left.zip",
+          "bytes": 3001573368,
+          "etag": "\"b2e85ff8-5ce8f5dbff157\"",
+          "last_modified": "Sun, 17 Oct 2021 17:00:32 GMT"
+        },
+        "images_rectified_right": {
+          "url": "https://download.ifi.uzh.ch/rpg/DSEC/train/zurich_city_02_b/zurich_city_02_b_images_rectified_right.zip",
+          "bytes": 3050053120,
+          "etag": "\"b5cc1e00-5ce8f8e94cff5\"",
+          "last_modified": "Sun, 17 Oct 2021 17:14:11 GMT"
+        }
+      }
+    },
+    {
+      "sequence": "zurich_city_02_c",
+      "family": "zurich_city_02",
+      "split": "train",
+      "frame_count": 1442,
+      "candidate_count": 48,
+      "remainder_frames": 2,
+      "assets": {
+        "disparity_image": {
+          "url": "https://download.ifi.uzh.ch/rpg/DSEC/train/zurich_city_02_c/zurich_city_02_c_disparity_image.zip",
+          "bytes": 359322708,
+          "etag": "\"156ad454-5ce8f94689d1f\"",
+          "last_modified": "Sun, 17 Oct 2021 17:15:49 GMT"
+        },
+        "disparity_timestamps": {
+          "url": "https://download.ifi.uzh.ch/rpg/DSEC/train/zurich_city_02_c/zurich_city_02_c_disparity_timestamps.txt",
+          "bytes": 17304,
+          "etag": "\"4398-5ce8f9468acbf\"",
+          "last_modified": "Sun, 17 Oct 2021 17:15:49 GMT",
+          "sha256": "0a6a11682ac475b384e0ae5e3342a6ebd93a0d8378c165dc83a9b4de2da981d3",
+          "frame_count": 1442
+        },
+        "images_rectified_left": {
+          "url": "https://download.ifi.uzh.ch/rpg/DSEC/train/zurich_city_02_c/zurich_city_02_c_images_rectified_left.zip",
+          "bytes": 6830642948,
+          "etag": "\"197235704-5ce8e901b4a26\"",
+          "last_modified": "Sun, 17 Oct 2021 16:03:01 GMT"
+        },
+        "images_rectified_right": {
+          "url": "https://download.ifi.uzh.ch/rpg/DSEC/train/zurich_city_02_c/zurich_city_02_c_images_rectified_right.zip",
+          "bytes": 6952167467,
+          "etag": "\"19e61a82b-5ce8f8fc10a4f\"",
+          "last_modified": "Sun, 17 Oct 2021 17:14:30 GMT"
+        }
+      }
+    },
+    {
+      "sequence": "zurich_city_02_d",
+      "family": "zurich_city_02",
+      "split": "train",
+      "frame_count": 922,
+      "candidate_count": 30,
+      "remainder_frames": 22,
+      "assets": {
+        "disparity_image": {
+          "url": "https://download.ifi.uzh.ch/rpg/DSEC/train/zurich_city_02_d/zurich_city_02_d_disparity_image.zip",
+          "bytes": 214423074,
+          "etag": "\"cc7d622-5ce8ec0e845f9\"",
+          "last_modified": "Sun, 17 Oct 2021 16:16:40 GMT"
+        },
+        "disparity_timestamps": {
+          "url": "https://download.ifi.uzh.ch/rpg/DSEC/train/zurich_city_02_d/zurich_city_02_d_disparity_timestamps.txt",
+          "bytes": 11064,
+          "etag": "\"2b38-5ce8ec0e85599\"",
+          "last_modified": "Sun, 17 Oct 2021 16:16:40 GMT",
+          "sha256": "fda2cbc8d6f824da37ad052cb4fe5803640109f7355fdeeb6c3381b3e55090be",
+          "frame_count": 922
+        },
+        "images_rectified_left": {
+          "url": "https://download.ifi.uzh.ch/rpg/DSEC/train/zurich_city_02_d/zurich_city_02_d_images_rectified_left.zip",
+          "bytes": 4536016333,
+          "etag": "\"10e5e1dcd-5ce8e4a31624f\"",
+          "last_modified": "Sun, 17 Oct 2021 15:43:28 GMT"
+        },
+        "images_rectified_right": {
+          "url": "https://download.ifi.uzh.ch/rpg/DSEC/train/zurich_city_02_d/zurich_city_02_d_images_rectified_right.zip",
+          "bytes": 4615728559,
+          "etag": "\"1131e6daf-5ce8ea704edf1\"",
+          "last_modified": "Sun, 17 Oct 2021 16:09:26 GMT"
+        }
+      }
+    },
+    {
+      "sequence": "zurich_city_02_e",
+      "family": "zurich_city_02",
+      "split": "train",
+      "frame_count": 923,
+      "candidate_count": 30,
+      "remainder_frames": 23,
+      "assets": {
+        "disparity_image": {
+          "url": "https://download.ifi.uzh.ch/rpg/DSEC/train/zurich_city_02_e/zurich_city_02_e_disparity_image.zip",
+          "bytes": 221681340,
+          "etag": "\"d3696bc-5ce8f5ec53b0e\"",
+          "last_modified": "Sun, 17 Oct 2021 17:00:49 GMT"
+        },
+        "disparity_timestamps": {
+          "url": "https://download.ifi.uzh.ch/rpg/DSEC/train/zurich_city_02_e/zurich_city_02_e_disparity_timestamps.txt",
+          "bytes": 11076,
+          "etag": "\"2b44-5ce8f5ec53b0e\"",
+          "last_modified": "Sun, 17 Oct 2021 17:00:49 GMT",
+          "sha256": "92d5af29d2a07d243b77f984be98093e5c80192beaf2e6b54492223cb6fc5e6a",
+          "frame_count": 923
+        },
+        "images_rectified_left": {
+          "url": "https://download.ifi.uzh.ch/rpg/DSEC/train/zurich_city_02_e/zurich_city_02_e_images_rectified_left.zip",
+          "bytes": 4532152367,
+          "etag": "\"10e23282f-5ce8ef9381883\"",
+          "last_modified": "Sun, 17 Oct 2021 16:32:25 GMT"
+        },
+        "images_rectified_right": {
+          "url": "https://download.ifi.uzh.ch/rpg/DSEC/train/zurich_city_02_e/zurich_city_02_e_images_rectified_right.zip",
+          "bytes": 4621275298,
+          "etag": "\"1137310a2-5ce8f501e0fbc\"",
+          "last_modified": "Sun, 17 Oct 2021 16:56:43 GMT"
+        }
+      }
+    },
+    {
+      "sequence": "zurich_city_03_a",
+      "family": "zurich_city_03",
+      "split": "test",
+      "frame_count": 442,
+      "candidate_count": 14,
+      "remainder_frames": 22,
+      "assets": {
+        "disparity_image": {
+          "url": "https://download.ifi.uzh.ch/rpg/DSEC/train/zurich_city_03_a/zurich_city_03_a_disparity_image.zip",
+          "bytes": 111835984,
+          "etag": "\"6aa7b50-5ce8ce49f3499\"",
+          "last_modified": "Sun, 17 Oct 2021 14:03:29 GMT"
+        },
+        "disparity_timestamps": {
+          "url": "https://download.ifi.uzh.ch/rpg/DSEC/train/zurich_city_03_a/zurich_city_03_a_disparity_timestamps.txt",
+          "bytes": 5304,
+          "etag": "\"14b8-5ce8ce49f3499\"",
+          "last_modified": "Sun, 17 Oct 2021 14:03:29 GMT",
+          "sha256": "e45aaa7836a69c0adae62310576757e1e5e69db0eeffc7ea41e98a1a1eeeb4e8",
+          "frame_count": 442
+        },
+        "images_rectified_left": {
+          "url": "https://download.ifi.uzh.ch/rpg/DSEC/train/zurich_city_03_a/zurich_city_03_a_images_rectified_left.zip",
+          "bytes": 1941217082,
+          "etag": "\"73b49f3a-5ce8c1fbd58db\"",
+          "last_modified": "Sun, 17 Oct 2021 13:08:26 GMT"
+        },
+        "images_rectified_right": {
+          "url": "https://download.ifi.uzh.ch/rpg/DSEC/train/zurich_city_03_a/zurich_city_03_a_images_rectified_right.zip",
+          "bytes": 1942096661,
+          "etag": "\"73c20b15-5ce8cddfb7544\"",
+          "last_modified": "Sun, 17 Oct 2021 14:01:38 GMT"
+        }
+      }
+    },
+    {
+      "sequence": "zurich_city_04_a",
+      "family": "zurich_city_04",
+      "split": "validation",
+      "frame_count": 351,
+      "candidate_count": 11,
+      "remainder_frames": 21,
+      "assets": {
+        "disparity_image": {
+          "url": "https://download.ifi.uzh.ch/rpg/DSEC/train/zurich_city_04_a/zurich_city_04_a_disparity_image.zip",
+          "bytes": 176139677,
+          "etag": "\"a7fad9d-5ce8d433b4f33\"",
+          "last_modified": "Sun, 17 Oct 2021 14:29:57 GMT"
+        },
+        "disparity_timestamps": {
+          "url": "https://download.ifi.uzh.ch/rpg/DSEC/train/zurich_city_04_a/zurich_city_04_a_disparity_timestamps.txt",
+          "bytes": 4212,
+          "etag": "\"1074-5ce8d433b4f33\"",
+          "last_modified": "Sun, 17 Oct 2021 14:29:57 GMT",
+          "sha256": "b9a49678e9671390cf65f9002e87b2f5bdd1b4b336ee2bca6e315f928b950253",
+          "frame_count": 351
+        },
+        "images_rectified_left": {
+          "url": "https://download.ifi.uzh.ch/rpg/DSEC/train/zurich_city_04_a/zurich_city_04_a_images_rectified_left.zip",
+          "bytes": 1506716343,
+          "etag": "\"59ceaab7-5ce8cd22dd3cc\"",
+          "last_modified": "Sun, 17 Oct 2021 13:58:20 GMT"
+        },
+        "images_rectified_right": {
+          "url": "https://download.ifi.uzh.ch/rpg/DSEC/train/zurich_city_04_a/zurich_city_04_a_images_rectified_right.zip",
+          "bytes": 1489669535,
+          "etag": "\"58ca8d9f-5ce8d12fa10ac\"",
+          "last_modified": "Sun, 17 Oct 2021 14:16:27 GMT"
+        }
+      }
+    },
+    {
+      "sequence": "zurich_city_04_b",
+      "family": "zurich_city_04",
+      "split": "validation",
+      "frame_count": 135,
+      "candidate_count": 4,
+      "remainder_frames": 15,
+      "assets": {
+        "disparity_image": {
+          "url": "https://download.ifi.uzh.ch/rpg/DSEC/train/zurich_city_04_b/zurich_city_04_b_disparity_image.zip",
+          "bytes": 67279765,
+          "etag": "\"4029b95-5ce8ef3f91881\"",
+          "last_modified": "Sun, 17 Oct 2021 16:30:57 GMT"
+        },
+        "disparity_timestamps": {
+          "url": "https://download.ifi.uzh.ch/rpg/DSEC/train/zurich_city_04_b/zurich_city_04_b_disparity_timestamps.txt",
+          "bytes": 1620,
+          "etag": "\"654-5ce8ef3f91881\"",
+          "last_modified": "Sun, 17 Oct 2021 16:30:57 GMT",
+          "sha256": "1b5844704b400adbdccc3a7cfd4d75a38144359a1b46a1ed2d5f7177fc53995f",
+          "frame_count": 135
+        },
+        "images_rectified_left": {
+          "url": "https://download.ifi.uzh.ch/rpg/DSEC/train/zurich_city_04_b/zurich_city_04_b_images_rectified_left.zip",
+          "bytes": 569826206,
+          "etag": "\"21f6db9e-5ce8ecec00c31\"",
+          "last_modified": "Sun, 17 Oct 2021 16:20:32 GMT"
+        },
+        "images_rectified_right": {
+          "url": "https://download.ifi.uzh.ch/rpg/DSEC/train/zurich_city_04_b/zurich_city_04_b_images_rectified_right.zip",
+          "bytes": 563535388,
+          "etag": "\"2196de1c-5ce8eeda7326f\"",
+          "last_modified": "Sun, 17 Oct 2021 16:29:11 GMT"
+        }
+      }
+    },
+    {
+      "sequence": "zurich_city_04_c",
+      "family": "zurich_city_04",
+      "split": "validation",
+      "frame_count": 591,
+      "candidate_count": 19,
+      "remainder_frames": 21,
+      "assets": {
+        "disparity_image": {
+          "url": "https://download.ifi.uzh.ch/rpg/DSEC/train/zurich_city_04_c/zurich_city_04_c_disparity_image.zip",
+          "bytes": 248796234,
+          "etag": "\"ed4544a-5ce8f2b3ebe95\"",
+          "last_modified": "Sun, 17 Oct 2021 16:46:24 GMT"
+        },
+        "disparity_timestamps": {
+          "url": "https://download.ifi.uzh.ch/rpg/DSEC/train/zurich_city_04_c/zurich_city_04_c_disparity_timestamps.txt",
+          "bytes": 7092,
+          "etag": "\"1bb4-5ce8f2b3ebe95\"",
+          "last_modified": "Sun, 17 Oct 2021 16:46:24 GMT",
+          "sha256": "45aa9521ce2740239e1430acbde7de865200d8aface2a3f4bab53d4348bc42d0",
+          "frame_count": 591
+        },
+        "images_rectified_left": {
+          "url": "https://download.ifi.uzh.ch/rpg/DSEC/train/zurich_city_04_c/zurich_city_04_c_images_rectified_left.zip",
+          "bytes": 2349032410,
+          "etag": "\"8c0363da-5ce8ece095f34\"",
+          "last_modified": "Sun, 17 Oct 2021 16:20:20 GMT"
+        },
+        "images_rectified_right": {
+          "url": "https://download.ifi.uzh.ch/rpg/DSEC/train/zurich_city_04_c/zurich_city_04_c_images_rectified_right.zip",
+          "bytes": 2312660828,
+          "etag": "\"89d8675c-5ce8f24722bbf\"",
+          "last_modified": "Sun, 17 Oct 2021 16:44:30 GMT"
+        }
+      }
+    },
+    {
+      "sequence": "zurich_city_04_d",
+      "family": "zurich_city_04",
+      "split": "validation",
+      "frame_count": 479,
+      "candidate_count": 15,
+      "remainder_frames": 29,
+      "assets": {
+        "disparity_image": {
+          "url": "https://download.ifi.uzh.ch/rpg/DSEC/train/zurich_city_04_d/zurich_city_04_d_disparity_image.zip",
+          "bytes": 182077441,
+          "etag": "\"ada4801-5ce8ded4e1671\"",
+          "last_modified": "Sun, 17 Oct 2021 15:17:30 GMT"
+        },
+        "disparity_timestamps": {
+          "url": "https://download.ifi.uzh.ch/rpg/DSEC/train/zurich_city_04_d/zurich_city_04_d_disparity_timestamps.txt",
+          "bytes": 5748,
+          "etag": "\"1674-5ce8ded4e1671\"",
+          "last_modified": "Sun, 17 Oct 2021 15:17:30 GMT",
+          "sha256": "112bcd1b8b0df3b08879b8f2f1481e12002db37e6d4434badd901ee07f47a23d",
+          "frame_count": 479
+        },
+        "images_rectified_left": {
+          "url": "https://download.ifi.uzh.ch/rpg/DSEC/train/zurich_city_04_d/zurich_city_04_d_images_rectified_left.zip",
+          "bytes": 1875187118,
+          "etag": "\"6fc515ae-5ce8d5a27f3ad\"",
+          "last_modified": "Sun, 17 Oct 2021 14:36:21 GMT"
+        },
+        "images_rectified_right": {
+          "url": "https://download.ifi.uzh.ch/rpg/DSEC/train/zurich_city_04_d/zurich_city_04_d_images_rectified_right.zip",
+          "bytes": 1840209724,
+          "etag": "\"6daf5f3c-5ce8de0ff6e1e\"",
+          "last_modified": "Sun, 17 Oct 2021 15:14:04 GMT"
+        }
+      }
+    },
+    {
+      "sequence": "zurich_city_04_e",
+      "family": "zurich_city_04",
+      "split": "validation",
+      "frame_count": 135,
+      "candidate_count": 4,
+      "remainder_frames": 15,
+      "assets": {
+        "disparity_image": {
+          "url": "https://download.ifi.uzh.ch/rpg/DSEC/train/zurich_city_04_e/zurich_city_04_e_disparity_image.zip",
+          "bytes": 56212304,
+          "etag": "\"359bb50-5ce8ca15b525a\"",
+          "last_modified": "Sun, 17 Oct 2021 13:44:41 GMT"
+        },
+        "disparity_timestamps": {
+          "url": "https://download.ifi.uzh.ch/rpg/DSEC/train/zurich_city_04_e/zurich_city_04_e_disparity_timestamps.txt",
+          "bytes": 1620,
+          "etag": "\"654-5ce8ca15b525a\"",
+          "last_modified": "Sun, 17 Oct 2021 13:44:41 GMT",
+          "sha256": "ccbf2c0ca71bf6ce456dd8e10674ad9ea44a12c1919037c9894c8e914adaf035",
+          "frame_count": 135
+        },
+        "images_rectified_left": {
+          "url": "https://download.ifi.uzh.ch/rpg/DSEC/train/zurich_city_04_e/zurich_city_04_e_images_rectified_left.zip",
+          "bytes": 547982250,
+          "etag": "\"20a98baa-5ce8c5e3c3dbf\"",
+          "last_modified": "Sun, 17 Oct 2021 13:25:55 GMT"
+        },
+        "images_rectified_right": {
+          "url": "https://download.ifi.uzh.ch/rpg/DSEC/train/zurich_city_04_e/zurich_city_04_e_images_rectified_right.zip",
+          "bytes": 539684641,
+          "etag": "\"202aef21-5ce8c95acb251\"",
+          "last_modified": "Sun, 17 Oct 2021 13:41:25 GMT"
+        }
+      }
+    },
+    {
+      "sequence": "zurich_city_04_f",
+      "family": "zurich_city_04",
+      "split": "validation",
+      "frame_count": 430,
+      "candidate_count": 14,
+      "remainder_frames": 10,
+      "assets": {
+        "disparity_image": {
+          "url": "https://download.ifi.uzh.ch/rpg/DSEC/train/zurich_city_04_f/zurich_city_04_f_disparity_image.zip",
+          "bytes": 157951786,
+          "etag": "\"96a272a-5ce8f51d0cf12\"",
+          "last_modified": "Sun, 17 Oct 2021 16:57:11 GMT"
+        },
+        "disparity_timestamps": {
+          "url": "https://download.ifi.uzh.ch/rpg/DSEC/train/zurich_city_04_f/zurich_city_04_f_disparity_timestamps.txt",
+          "bytes": 5160,
+          "etag": "\"1428-5ce8f51d0cf12\"",
+          "last_modified": "Sun, 17 Oct 2021 16:57:11 GMT",
+          "sha256": "1fa05a1d8fabe16dc67a800685b990a494263d9fdde1c1387e192f51e853cc78",
+          "frame_count": 430
+        },
+        "images_rectified_left": {
+          "url": "https://download.ifi.uzh.ch/rpg/DSEC/train/zurich_city_04_f/zurich_city_04_f_images_rectified_left.zip",
+          "bytes": 1726322906,
+          "etag": "\"66e598da-5ce8f0b779ad5\"",
+          "last_modified": "Sun, 17 Oct 2021 16:37:31 GMT"
+        },
+        "images_rectified_right": {
+          "url": "https://download.ifi.uzh.ch/rpg/DSEC/train/zurich_city_04_f/zurich_city_04_f_images_rectified_right.zip",
+          "bytes": 1721080246,
+          "etag": "\"669599b6-5ce8f4e479be8\"",
+          "last_modified": "Sun, 17 Oct 2021 16:56:12 GMT"
+        }
+      }
+    },
+    {
+      "sequence": "zurich_city_05_a",
+      "family": "zurich_city_05",
+      "split": "train",
+      "frame_count": 877,
+      "candidate_count": 29,
+      "remainder_frames": 7,
+      "assets": {
+        "disparity_image": {
+          "url": "https://download.ifi.uzh.ch/rpg/DSEC/train/zurich_city_05_a/zurich_city_05_a_disparity_image.zip",
+          "bytes": 448771464,
+          "etag": "\"1abfb588-5ce8d9e525cc5\"",
+          "last_modified": "Sun, 17 Oct 2021 14:55:25 GMT"
+        },
+        "disparity_timestamps": {
+          "url": "https://download.ifi.uzh.ch/rpg/DSEC/train/zurich_city_05_a/zurich_city_05_a_disparity_timestamps.txt",
+          "bytes": 10524,
+          "etag": "\"291c-5ce8d9e525cc5\"",
+          "last_modified": "Sun, 17 Oct 2021 14:55:25 GMT",
+          "sha256": "0793bcfd7a69ebfab17e16c85f87ff299aa9d580da927c0f5c9b1600761f01fd",
+          "frame_count": 877
+        },
+        "images_rectified_left": {
+          "url": "https://download.ifi.uzh.ch/rpg/DSEC/train/zurich_city_05_a/zurich_city_05_a_images_rectified_left.zip",
+          "bytes": 3643453984,
+          "etag": "\"d92ab220-5ce8d60448213\"",
+          "last_modified": "Sun, 17 Oct 2021 14:38:04 GMT"
+        },
+        "images_rectified_right": {
+          "url": "https://download.ifi.uzh.ch/rpg/DSEC/train/zurich_city_05_a/zurich_city_05_a_images_rectified_right.zip",
+          "bytes": 3536008502,
+          "etag": "\"d2c33536-5ce8d6b5db8a0\"",
+          "last_modified": "Sun, 17 Oct 2021 14:41:10 GMT"
+        }
+      }
+    },
+    {
+      "sequence": "zurich_city_05_b",
+      "family": "zurich_city_05",
+      "split": "train",
+      "frame_count": 815,
+      "candidate_count": 27,
+      "remainder_frames": 5,
+      "assets": {
+        "disparity_image": {
+          "url": "https://download.ifi.uzh.ch/rpg/DSEC/train/zurich_city_05_b/zurich_city_05_b_disparity_image.zip",
+          "bytes": 370261051,
+          "etag": "\"1611bc3b-5ce8e36068cae\"",
+          "last_modified": "Sun, 17 Oct 2021 15:37:50 GMT"
+        },
+        "disparity_timestamps": {
+          "url": "https://download.ifi.uzh.ch/rpg/DSEC/train/zurich_city_05_b/zurich_city_05_b_disparity_timestamps.txt",
+          "bytes": 9780,
+          "etag": "\"2634-5ce8e36068cae\"",
+          "last_modified": "Sun, 17 Oct 2021 15:37:50 GMT",
+          "sha256": "96ec955a26aa71b51311936fe727e35821811c4d92a82bb6df781f03f5abf493",
+          "frame_count": 815
+        },
+        "images_rectified_left": {
+          "url": "https://download.ifi.uzh.ch/rpg/DSEC/train/zurich_city_05_b/zurich_city_05_b_images_rectified_left.zip",
+          "bytes": 3299651945,
+          "etag": "\"c4acb169-5ce8df71cebe0\"",
+          "last_modified": "Sun, 17 Oct 2021 15:20:15 GMT"
+        },
+        "images_rectified_right": {
+          "url": "https://download.ifi.uzh.ch/rpg/DSEC/train/zurich_city_05_b/zurich_city_05_b_images_rectified_right.zip",
+          "bytes": 3184959642,
+          "etag": "\"bdd6a09a-5ce8e1a38ba25\"",
+          "last_modified": "Sun, 17 Oct 2021 15:30:04 GMT"
+        }
+      }
+    },
+    {
+      "sequence": "zurich_city_06_a",
+      "family": "zurich_city_06",
+      "split": "train",
+      "frame_count": 762,
+      "candidate_count": 25,
+      "remainder_frames": 12,
+      "assets": {
+        "disparity_image": {
+          "url": "https://download.ifi.uzh.ch/rpg/DSEC/train/zurich_city_06_a/zurich_city_06_a_disparity_image.zip",
+          "bytes": 371866566,
+          "etag": "\"162a3bc6-5ce8e82bfb73c\"",
+          "last_modified": "Sun, 17 Oct 2021 15:59:17 GMT"
+        },
+        "disparity_timestamps": {
+          "url": "https://download.ifi.uzh.ch/rpg/DSEC/train/zurich_city_06_a/zurich_city_06_a_disparity_timestamps.txt",
+          "bytes": 9144,
+          "etag": "\"23b8-5ce8e82bfc6db\"",
+          "last_modified": "Sun, 17 Oct 2021 15:59:17 GMT",
+          "sha256": "c556921bbf28b62c33d64d6b619f19b385987ba67ae5e08482036729940a06f8",
+          "frame_count": 762
+        },
+        "images_rectified_left": {
+          "url": "https://download.ifi.uzh.ch/rpg/DSEC/train/zurich_city_06_a/zurich_city_06_a_images_rectified_left.zip",
+          "bytes": 3494585618,
+          "etag": "\"d04b2512-5ce8e0d378b43\"",
+          "last_modified": "Sun, 17 Oct 2021 15:26:25 GMT"
+        },
+        "images_rectified_right": {
+          "url": "https://download.ifi.uzh.ch/rpg/DSEC/train/zurich_city_06_a/zurich_city_06_a_images_rectified_right.zip",
+          "bytes": 3482698307,
+          "etag": "\"cf95c243-5ce8e5e200a63\"",
+          "last_modified": "Sun, 17 Oct 2021 15:49:03 GMT"
+        }
+      }
+    },
+    {
+      "sequence": "zurich_city_07_a",
+      "family": "zurich_city_07",
+      "split": "test",
+      "frame_count": 732,
+      "candidate_count": 24,
+      "remainder_frames": 12,
+      "assets": {
+        "disparity_image": {
+          "url": "https://download.ifi.uzh.ch/rpg/DSEC/train/zurich_city_07_a/zurich_city_07_a_disparity_image.zip",
+          "bytes": 309471189,
+          "etag": "\"127227d5-5ce8d2d773b87\"",
+          "last_modified": "Sun, 17 Oct 2021 14:23:52 GMT"
+        },
+        "disparity_timestamps": {
+          "url": "https://download.ifi.uzh.ch/rpg/DSEC/train/zurich_city_07_a/zurich_city_07_a_disparity_timestamps.txt",
+          "bytes": 8784,
+          "etag": "\"2250-5ce8d2d774b27\"",
+          "last_modified": "Sun, 17 Oct 2021 14:23:52 GMT",
+          "sha256": "593426d48c68282c5c8a57ccd578a84f3c579c53bdba4c73a56d28ce16400f1b",
+          "frame_count": 732
+        },
+        "images_rectified_left": {
+          "url": "https://download.ifi.uzh.ch/rpg/DSEC/train/zurich_city_07_a/zurich_city_07_a_images_rectified_left.zip",
+          "bytes": 3129511538,
+          "etag": "\"ba888e72-5ce8c66b3257d\"",
+          "last_modified": "Sun, 17 Oct 2021 13:28:17 GMT"
+        },
+        "images_rectified_right": {
+          "url": "https://download.ifi.uzh.ch/rpg/DSEC/train/zurich_city_07_a/zurich_city_07_a_images_rectified_right.zip",
+          "bytes": 3145164252,
+          "etag": "\"bb7765dc-5ce8d20d30138\"",
+          "last_modified": "Sun, 17 Oct 2021 14:20:19 GMT"
+        }
+      }
+    },
+    {
+      "sequence": "zurich_city_08_a",
+      "family": "zurich_city_08",
+      "split": "validation",
+      "frame_count": 394,
+      "candidate_count": 13,
+      "remainder_frames": 4,
+      "assets": {
+        "disparity_image": {
+          "url": "https://download.ifi.uzh.ch/rpg/DSEC/train/zurich_city_08_a/zurich_city_08_a_disparity_image.zip",
+          "bytes": 210297605,
+          "etag": "\"c88e305-5ce8f028ccc2c\"",
+          "last_modified": "Sun, 17 Oct 2021 16:35:01 GMT"
+        },
+        "disparity_timestamps": {
+          "url": "https://download.ifi.uzh.ch/rpg/DSEC/train/zurich_city_08_a/zurich_city_08_a_disparity_timestamps.txt",
+          "bytes": 4728,
+          "etag": "\"1278-5ce8f028ccc2c\"",
+          "last_modified": "Sun, 17 Oct 2021 16:35:01 GMT",
+          "sha256": "1d429d9122d785081d564978570707f6c611f251f3fb5f75e69c04d9ea16d348",
+          "frame_count": 394
+        },
+        "images_rectified_left": {
+          "url": "https://download.ifi.uzh.ch/rpg/DSEC/train/zurich_city_08_a/zurich_city_08_a_images_rectified_left.zip",
+          "bytes": 1534602511,
+          "etag": "\"5b782d0f-5ce8ea703a5d3\"",
+          "last_modified": "Sun, 17 Oct 2021 16:09:26 GMT"
+        },
+        "images_rectified_right": {
+          "url": "https://download.ifi.uzh.ch/rpg/DSEC/train/zurich_city_08_a/zurich_city_08_a_images_rectified_right.zip",
+          "bytes": 1510084613,
+          "etag": "\"5a021005-5ce8ef715d696\"",
+          "last_modified": "Sun, 17 Oct 2021 16:31:49 GMT"
+        }
+      }
+    },
+    {
+      "sequence": "zurich_city_09_a",
+      "family": "zurich_city_09",
+      "split": "train",
+      "frame_count": 907,
+      "candidate_count": 30,
+      "remainder_frames": 7,
+      "assets": {
+        "disparity_image": {
+          "url": "https://download.ifi.uzh.ch/rpg/DSEC/train/zurich_city_09_a/zurich_city_09_a_disparity_image.zip",
+          "bytes": 183185996,
+          "etag": "\"aeb324c-5ce8e1cb86dc8\"",
+          "last_modified": "Sun, 17 Oct 2021 15:30:46 GMT"
+        },
+        "disparity_timestamps": {
+          "url": "https://download.ifi.uzh.ch/rpg/DSEC/train/zurich_city_09_a/zurich_city_09_a_disparity_timestamps.txt",
+          "bytes": 10884,
+          "etag": "\"2a84-5ce8e1cb86dc8\"",
+          "last_modified": "Sun, 17 Oct 2021 15:30:46 GMT",
+          "sha256": "ac4c5c46885ed5d23ff69f34e46d1aa836dcace67544803ae5bcf709b4f3b76f",
+          "frame_count": 907
+        },
+        "images_rectified_left": {
+          "url": "https://download.ifi.uzh.ch/rpg/DSEC/train/zurich_city_09_a/zurich_city_09_a_images_rectified_left.zip",
+          "bytes": 3594860642,
+          "etag": "\"d6453862-5ce8e0837d5df\"",
+          "last_modified": "Sun, 17 Oct 2021 15:25:02 GMT"
+        },
+        "images_rectified_right": {
+          "url": "https://download.ifi.uzh.ch/rpg/DSEC/train/zurich_city_09_a/zurich_city_09_a_images_rectified_right.zip",
+          "bytes": 3633514262,
+          "etag": "\"d8930716-5ce8e117f1c9a\"",
+          "last_modified": "Sun, 17 Oct 2021 15:27:37 GMT"
+        }
+      }
+    },
+    {
+      "sequence": "zurich_city_09_b",
+      "family": "zurich_city_09",
+      "split": "train",
+      "frame_count": 184,
+      "candidate_count": 6,
+      "remainder_frames": 4,
+      "assets": {
+        "disparity_image": {
+          "url": "https://download.ifi.uzh.ch/rpg/DSEC/train/zurich_city_09_b/zurich_city_09_b_disparity_image.zip",
+          "bytes": 34041053,
+          "etag": "\"2076cdd-5ce8e75e4ae30\"",
+          "last_modified": "Sun, 17 Oct 2021 15:55:42 GMT"
+        },
+        "disparity_timestamps": {
+          "url": "https://download.ifi.uzh.ch/rpg/DSEC/train/zurich_city_09_b/zurich_city_09_b_disparity_timestamps.txt",
+          "bytes": 2208,
+          "etag": "\"8a0-5ce8e75e4ae30\"",
+          "last_modified": "Sun, 17 Oct 2021 15:55:42 GMT",
+          "sha256": "d5ca53befeee88908185b078dd15f4939709a2df850808d12924d9ba30f896fc",
+          "frame_count": 184
+        },
+        "images_rectified_left": {
+          "url": "https://download.ifi.uzh.ch/rpg/DSEC/train/zurich_city_09_b/zurich_city_09_b_images_rectified_left.zip",
+          "bytes": 779453445,
+          "etag": "\"2e758405-5ce8e465fbc53\"",
+          "last_modified": "Sun, 17 Oct 2021 15:42:24 GMT"
+        },
+        "images_rectified_right": {
+          "url": "https://download.ifi.uzh.ch/rpg/DSEC/train/zurich_city_09_b/zurich_city_09_b_images_rectified_right.zip",
+          "bytes": 781791439,
+          "etag": "\"2e9930cf-5ce8e749fdafb\"",
+          "last_modified": "Sun, 17 Oct 2021 15:55:20 GMT"
+        }
+      }
+    },
+    {
+      "sequence": "zurich_city_09_c",
+      "family": "zurich_city_09",
+      "split": "train",
+      "frame_count": 662,
+      "candidate_count": 22,
+      "remainder_frames": 2,
+      "assets": {
+        "disparity_image": {
+          "url": "https://download.ifi.uzh.ch/rpg/DSEC/train/zurich_city_09_c/zurich_city_09_c_disparity_image.zip",
+          "bytes": 150411555,
+          "etag": "\"8f71923-5ce8daa2107e0\"",
+          "last_modified": "Sun, 17 Oct 2021 14:58:43 GMT"
+        },
+        "disparity_timestamps": {
+          "url": "https://download.ifi.uzh.ch/rpg/DSEC/train/zurich_city_09_c/zurich_city_09_c_disparity_timestamps.txt",
+          "bytes": 7944,
+          "etag": "\"1f08-5ce8daa211780\"",
+          "last_modified": "Sun, 17 Oct 2021 14:58:43 GMT",
+          "sha256": "7e0fc3282adb90c9e16bb2920d1c90861539129dab2db9e02ed0d89630c11886",
+          "frame_count": 662
+        },
+        "images_rectified_left": {
+          "url": "https://download.ifi.uzh.ch/rpg/DSEC/train/zurich_city_09_c/zurich_city_09_c_images_rectified_left.zip",
+          "bytes": 2853769327,
+          "etag": "\"aa19106f-5ce8d7693ae73\"",
+          "last_modified": "Sun, 17 Oct 2021 14:44:18 GMT"
+        },
+        "images_rectified_right": {
+          "url": "https://download.ifi.uzh.ch/rpg/DSEC/train/zurich_city_09_c/zurich_city_09_c_images_rectified_right.zip",
+          "bytes": 2873327293,
+          "etag": "\"ab437ebd-5ce8da5027ff0\"",
+          "last_modified": "Sun, 17 Oct 2021 14:57:17 GMT"
+        }
+      }
+    },
+    {
+      "sequence": "zurich_city_09_d",
+      "family": "zurich_city_09",
+      "split": "train",
+      "frame_count": 850,
+      "candidate_count": 28,
+      "remainder_frames": 10,
+      "assets": {
+        "disparity_image": {
+          "url": "https://download.ifi.uzh.ch/rpg/DSEC/train/zurich_city_09_d/zurich_city_09_d_disparity_image.zip",
+          "bytes": 162697273,
+          "etag": "\"9b29039-5ce8cb31a1ced\"",
+          "last_modified": "Sun, 17 Oct 2021 13:49:39 GMT"
+        },
+        "disparity_timestamps": {
+          "url": "https://download.ifi.uzh.ch/rpg/DSEC/train/zurich_city_09_d/zurich_city_09_d_disparity_timestamps.txt",
+          "bytes": 10200,
+          "etag": "\"27d8-5ce8cb31a1ced\"",
+          "last_modified": "Sun, 17 Oct 2021 13:49:39 GMT",
+          "sha256": "cafb414bea575bb073a267129c74d165ef3f2a27c5d8372666c6aed7fbc17c70",
+          "frame_count": 850
+        },
+        "images_rectified_left": {
+          "url": "https://download.ifi.uzh.ch/rpg/DSEC/train/zurich_city_09_d/zurich_city_09_d_images_rectified_left.zip",
+          "bytes": 3601206047,
+          "etag": "\"d6a60b1f-5ce8c954fbdbb\"",
+          "last_modified": "Sun, 17 Oct 2021 13:41:19 GMT"
+        },
+        "images_rectified_right": {
+          "url": "https://download.ifi.uzh.ch/rpg/DSEC/train/zurich_city_09_d/zurich_city_09_d_images_rectified_right.zip",
+          "bytes": 3611591406,
+          "etag": "\"d74482ee-5ce8c9ef53185\"",
+          "last_modified": "Sun, 17 Oct 2021 13:44:01 GMT"
+        }
+      }
+    },
+    {
+      "sequence": "zurich_city_09_e",
+      "family": "zurich_city_09",
+      "split": "train",
+      "frame_count": 409,
+      "candidate_count": 13,
+      "remainder_frames": 19,
+      "assets": {
+        "disparity_image": {
+          "url": "https://download.ifi.uzh.ch/rpg/DSEC/train/zurich_city_09_e/zurich_city_09_e_disparity_image.zip",
+          "bytes": 72388384,
+          "etag": "\"4508f20-5ce8e82d283ac\"",
+          "last_modified": "Sun, 17 Oct 2021 15:59:19 GMT"
+        },
+        "disparity_timestamps": {
+          "url": "https://download.ifi.uzh.ch/rpg/DSEC/train/zurich_city_09_e/zurich_city_09_e_disparity_timestamps.txt",
+          "bytes": 4908,
+          "etag": "\"132c-5ce8e82d283ac\"",
+          "last_modified": "Sun, 17 Oct 2021 15:59:19 GMT",
+          "sha256": "62ea4cebcaacde41b294261368c5fcf3fccdcdbe907434d06b8d883d244a64e7",
+          "frame_count": 409
+        },
+        "images_rectified_left": {
+          "url": "https://download.ifi.uzh.ch/rpg/DSEC/train/zurich_city_09_e/zurich_city_09_e_images_rectified_left.zip",
+          "bytes": 1813988327,
+          "etag": "\"6c1f43e7-5ce8e0eac8679\"",
+          "last_modified": "Sun, 17 Oct 2021 15:26:50 GMT"
+        },
+        "images_rectified_right": {
+          "url": "https://download.ifi.uzh.ch/rpg/DSEC/train/zurich_city_09_e/zurich_city_09_e_images_rectified_right.zip",
+          "bytes": 1826321327,
+          "etag": "\"6cdb73af-5ce8e7e6eb028\"",
+          "last_modified": "Sun, 17 Oct 2021 15:58:05 GMT"
+        }
+      }
+    },
+    {
+      "sequence": "zurich_city_10_a",
+      "family": "zurich_city_10",
+      "split": "train",
+      "frame_count": 1158,
+      "candidate_count": 38,
+      "remainder_frames": 18,
+      "assets": {
+        "disparity_image": {
+          "url": "https://download.ifi.uzh.ch/rpg/DSEC/train/zurich_city_10_a/zurich_city_10_a_disparity_image.zip",
+          "bytes": 283711111,
+          "etag": "\"10e91687-5ce8f078eb3c9\"",
+          "last_modified": "Sun, 17 Oct 2021 16:36:25 GMT"
+        },
+        "disparity_timestamps": {
+          "url": "https://download.ifi.uzh.ch/rpg/DSEC/train/zurich_city_10_a/zurich_city_10_a_disparity_timestamps.txt",
+          "bytes": 13896,
+          "etag": "\"3648-5ce8f078eb3c9\"",
+          "last_modified": "Sun, 17 Oct 2021 16:36:25 GMT",
+          "sha256": "9bd6546ac08337570b100be711247480c1730fa536b92ed0e71ff45451f31fe0",
+          "frame_count": 1158
+        },
+        "images_rectified_left": {
+          "url": "https://download.ifi.uzh.ch/rpg/DSEC/train/zurich_city_10_a/zurich_city_10_a_images_rectified_left.zip",
+          "bytes": 5475343725,
+          "etag": "\"1465b1d6d-5ce8e9abc4351\"",
+          "last_modified": "Sun, 17 Oct 2021 16:06:00 GMT"
+        },
+        "images_rectified_right": {
+          "url": "https://download.ifi.uzh.ch/rpg/DSEC/train/zurich_city_10_a/zurich_city_10_a_images_rectified_right.zip",
+          "bytes": 5519051124,
+          "etag": "\"148f60974-5ce8efc9d29fc\"",
+          "last_modified": "Sun, 17 Oct 2021 16:33:22 GMT"
+        }
+      }
+    },
+    {
+      "sequence": "zurich_city_10_b",
+      "family": "zurich_city_10",
+      "split": "train",
+      "frame_count": 1203,
+      "candidate_count": 40,
+      "remainder_frames": 3,
+      "assets": {
+        "disparity_image": {
+          "url": "https://download.ifi.uzh.ch/rpg/DSEC/train/zurich_city_10_b/zurich_city_10_b_disparity_image.zip",
+          "bytes": 286290942,
+          "etag": "\"111073fe-5ce8f376d0b8d\"",
+          "last_modified": "Sun, 17 Oct 2021 16:49:49 GMT"
+        },
+        "disparity_timestamps": {
+          "url": "https://download.ifi.uzh.ch/rpg/DSEC/train/zurich_city_10_b/zurich_city_10_b_disparity_timestamps.txt",
+          "bytes": 14436,
+          "etag": "\"3864-5ce8f3771af08\"",
+          "last_modified": "Sun, 17 Oct 2021 16:49:49 GMT",
+          "sha256": "9370986794ac91c691cc91c4e24954f941972a249c692dd2a3c8892b3e4cbd28",
+          "frame_count": 1203
+        },
+        "images_rectified_left": {
+          "url": "https://download.ifi.uzh.ch/rpg/DSEC/train/zurich_city_10_b/zurich_city_10_b_images_rectified_left.zip",
+          "bytes": 5362999060,
+          "etag": "\"13fa8df14-5ce8efd7122e7\"",
+          "last_modified": "Sun, 17 Oct 2021 16:33:36 GMT"
+        },
+        "images_rectified_right": {
+          "url": "https://download.ifi.uzh.ch/rpg/DSEC/train/zurich_city_10_b/zurich_city_10_b_images_rectified_right.zip",
+          "bytes": 5431123559,
+          "etag": "\"143b85e67-5ce8f285d061c\"",
+          "last_modified": "Sun, 17 Oct 2021 16:45:36 GMT"
+        }
+      }
+    },
+    {
+      "sequence": "zurich_city_11_a",
+      "family": "zurich_city_11",
+      "split": "train",
+      "frame_count": 233,
+      "candidate_count": 7,
+      "remainder_frames": 23,
+      "assets": {
+        "disparity_image": {
+          "url": "https://download.ifi.uzh.ch/rpg/DSEC/train/zurich_city_11_a/zurich_city_11_a_disparity_image.zip",
+          "bytes": 123610460,
+          "etag": "\"75e255c-5ce8d794994eb\"",
+          "last_modified": "Sun, 17 Oct 2021 14:45:04 GMT"
+        },
+        "disparity_timestamps": {
+          "url": "https://download.ifi.uzh.ch/rpg/DSEC/train/zurich_city_11_a/zurich_city_11_a_disparity_timestamps.txt",
+          "bytes": 2796,
+          "etag": "\"aec-5ce8d794994eb\"",
+          "last_modified": "Sun, 17 Oct 2021 14:45:04 GMT",
+          "sha256": "55aeb95ca18df2e2037c00117573bdbb56a644a53c9c356ad061420575ef8744",
+          "frame_count": 233
+        },
+        "images_rectified_left": {
+          "url": "https://download.ifi.uzh.ch/rpg/DSEC/train/zurich_city_11_a/zurich_city_11_a_images_rectified_left.zip",
+          "bytes": 902098246,
+          "etag": "\"35c4ed46-5ce8d0cf484dd\"",
+          "last_modified": "Sun, 17 Oct 2021 14:14:46 GMT"
+        },
+        "images_rectified_right": {
+          "url": "https://download.ifi.uzh.ch/rpg/DSEC/train/zurich_city_11_a/zurich_city_11_a_images_rectified_right.zip",
+          "bytes": 880645397,
+          "etag": "\"347d9515-5ce8d6713d589\"",
+          "last_modified": "Sun, 17 Oct 2021 14:39:58 GMT"
+        }
+      }
+    },
+    {
+      "sequence": "zurich_city_11_b",
+      "family": "zurich_city_11",
+      "split": "train",
+      "frame_count": 967,
+      "candidate_count": 32,
+      "remainder_frames": 7,
+      "assets": {
+        "disparity_image": {
+          "url": "https://download.ifi.uzh.ch/rpg/DSEC/train/zurich_city_11_b/zurich_city_11_b_disparity_image.zip",
+          "bytes": 500011818,
+          "etag": "\"1dcd932a-5ce8f718100d3\"",
+          "last_modified": "Sun, 17 Oct 2021 17:06:03 GMT"
+        },
+        "disparity_timestamps": {
+          "url": "https://download.ifi.uzh.ch/rpg/DSEC/train/zurich_city_11_b/zurich_city_11_b_disparity_timestamps.txt",
+          "bytes": 11604,
+          "etag": "\"2d54-5ce8f7185468f\"",
+          "last_modified": "Sun, 17 Oct 2021 17:06:03 GMT",
+          "sha256": "905aa11bbd81d467d1d1fd62eb59b82905e1eb3d08b1f4827cdd88d59ee26485",
+          "frame_count": 967
+        },
+        "images_rectified_left": {
+          "url": "https://download.ifi.uzh.ch/rpg/DSEC/train/zurich_city_11_b/zurich_city_11_b_images_rectified_left.zip",
+          "bytes": 3889939319,
+          "etag": "\"e7dbc377-5ce8ed51b67ed\"",
+          "last_modified": "Sun, 17 Oct 2021 16:22:19 GMT"
+        },
+        "images_rectified_right": {
+          "url": "https://download.ifi.uzh.ch/rpg/DSEC/train/zurich_city_11_b/zurich_city_11_b_images_rectified_right.zip",
+          "bytes": 3761224158,
+          "etag": "\"e02fb9de-5ce8f5b29f6e7\"",
+          "last_modified": "Sun, 17 Oct 2021 16:59:48 GMT"
+        }
+      }
+    },
+    {
+      "sequence": "zurich_city_11_c",
+      "family": "zurich_city_11",
+      "split": "train",
+      "frame_count": 979,
+      "candidate_count": 32,
+      "remainder_frames": 19,
+      "assets": {
+        "disparity_image": {
+          "url": "https://download.ifi.uzh.ch/rpg/DSEC/train/zurich_city_11_c/zurich_city_11_c_disparity_image.zip",
+          "bytes": 474180724,
+          "etag": "\"1c436c74-5ce8dc20da6c0\"",
+          "last_modified": "Sun, 17 Oct 2021 15:05:24 GMT"
+        },
+        "disparity_timestamps": {
+          "url": "https://download.ifi.uzh.ch/rpg/DSEC/train/zurich_city_11_c/zurich_city_11_c_disparity_timestamps.txt",
+          "bytes": 11748,
+          "etag": "\"2de4-5ce8dc20da6c0\"",
+          "last_modified": "Sun, 17 Oct 2021 15:05:24 GMT",
+          "sha256": "97b6196030856682e4bd2389a008b13428d2d3f6c1175830274895ae4ada7dee",
+          "frame_count": 979
+        },
+        "images_rectified_left": {
+          "url": "https://download.ifi.uzh.ch/rpg/DSEC/train/zurich_city_11_c/zurich_city_11_c_images_rectified_left.zip",
+          "bytes": 3813834082,
+          "etag": "\"e3527d62-5ce8d8fed1ac0\"",
+          "last_modified": "Sun, 17 Oct 2021 14:51:23 GMT"
+        },
+        "images_rectified_right": {
+          "url": "https://download.ifi.uzh.ch/rpg/DSEC/train/zurich_city_11_c/zurich_city_11_c_images_rectified_right.zip",
+          "bytes": 3719714908,
+          "etag": "\"ddb6585c-5ce8d9acca3d4\"",
+          "last_modified": "Sun, 17 Oct 2021 14:54:26 GMT"
+        }
+      }
+    }
+  ],
+  "inventory_sha256": "5ddfdaaf9c654b91b07d03d629da88968d3f9be2989430e432565ccb58ec9eb0"
+}

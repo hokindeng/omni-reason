@@ -1,0 +1,4 @@
+numpy>=1.24
+boto3>=1.34
+rarfile>=4.2
+# Runtime also requires Python 3.10+ and system FFmpeg/FFprobe.

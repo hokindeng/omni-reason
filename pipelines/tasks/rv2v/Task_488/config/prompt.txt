@@ -1,0 +1,1 @@
+Using the supplied traffic legend as the guide to directions, colors, brightness, and time intervals, predict the next hour of this city's traffic state from the observed hour. Output only the next twelve traffic-map frames in the same grid and encoding, at the same five-minute physical interval and presentation frame rate. Keep the legend separate from the output video.

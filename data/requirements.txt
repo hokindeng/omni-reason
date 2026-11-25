@@ -1,0 +1,3 @@
+# CPU download dependencies; no model or training packages required.
+omni-reason>=1.1.0
+boto3>=1.34,<2

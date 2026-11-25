@@ -1,0 +1,1352 @@
+{
+  "schema": "task530-candidates/1",
+  "task_id": "Task_530",
+  "task_name": "query_cell_descendant_lineage_tracking_video",
+  "scope": "hela-two-sequences-pixel-QC-census; proposed, not Full-authorized",
+  "cases": [
+    {
+      "ordinal": 1,
+      "sequence": "01",
+      "mother": 326,
+      "start": 0,
+      "end": 23,
+      "strata": [
+        "source-sequence:01",
+        "single-division"
+      ],
+      "source_split_group": "Fluo-N2DL-HeLa/01"
+    },
+    {
+      "ordinal": 2,
+      "sequence": "01",
+      "mother": 204,
+      "start": 3,
+      "end": 47,
+      "strata": [
+        "source-sequence:01",
+        "recursive-lineage"
+      ],
+      "source_split_group": "Fluo-N2DL-HeLa/01"
+    },
+    {
+      "ordinal": 3,
+      "sequence": "01",
+      "mother": 76,
+      "start": 5,
+      "end": 28,
+      "strata": [
+        "source-sequence:01",
+        "single-division"
+      ],
+      "source_split_group": "Fluo-N2DL-HeLa/01"
+    },
+    {
+      "ordinal": 4,
+      "sequence": "01",
+      "mother": 257,
+      "start": 5,
+      "end": 50,
+      "strata": [
+        "source-sequence:01",
+        "recursive-lineage"
+      ],
+      "source_split_group": "Fluo-N2DL-HeLa/01"
+    },
+    {
+      "ordinal": 5,
+      "sequence": "01",
+      "mother": 225,
+      "start": 6,
+      "end": 29,
+      "strata": [
+        "source-sequence:01",
+        "single-division"
+      ],
+      "source_split_group": "Fluo-N2DL-HeLa/01"
+    },
+    {
+      "ordinal": 6,
+      "sequence": "01",
+      "mother": 270,
+      "start": 6,
+      "end": 29,
+      "strata": [
+        "source-sequence:01",
+        "single-division"
+      ],
+      "source_split_group": "Fluo-N2DL-HeLa/01"
+    },
+    {
+      "ordinal": 7,
+      "sequence": "01",
+      "mother": 86,
+      "start": 7,
+      "end": 30,
+      "strata": [
+        "source-sequence:01",
+        "single-division"
+      ],
+      "source_split_group": "Fluo-N2DL-HeLa/01"
+    },
+    {
+      "ordinal": 8,
+      "sequence": "01",
+      "mother": 125,
+      "start": 7,
+      "end": 30,
+      "strata": [
+        "source-sequence:01",
+        "single-division"
+      ],
+      "source_split_group": "Fluo-N2DL-HeLa/01"
+    },
+    {
+      "ordinal": 9,
+      "sequence": "01",
+      "mother": 133,
+      "start": 7,
+      "end": 30,
+      "strata": [
+        "source-sequence:01",
+        "single-division"
+      ],
+      "source_split_group": "Fluo-N2DL-HeLa/01"
+    },
+    {
+      "ordinal": 10,
+      "sequence": "01",
+      "mother": 16,
+      "start": 15,
+      "end": 38,
+      "strata": [
+        "source-sequence:01",
+        "single-division"
+      ],
+      "source_split_group": "Fluo-N2DL-HeLa/01"
+    },
+    {
+      "ordinal": 11,
+      "sequence": "01",
+      "mother": 137,
+      "start": 18,
+      "end": 41,
+      "strata": [
+        "source-sequence:01",
+        "single-division"
+      ],
+      "source_split_group": "Fluo-N2DL-HeLa/01"
+    },
+    {
+      "ordinal": 12,
+      "sequence": "01",
+      "mother": 1,
+      "start": 23,
+      "end": 46,
+      "strata": [
+        "source-sequence:01",
+        "single-division"
+      ],
+      "source_split_group": "Fluo-N2DL-HeLa/01"
+    },
+    {
+      "ordinal": 13,
+      "sequence": "01",
+      "mother": 41,
+      "start": 25,
+      "end": 48,
+      "strata": [
+        "source-sequence:01",
+        "single-division"
+      ],
+      "source_split_group": "Fluo-N2DL-HeLa/01"
+    },
+    {
+      "ordinal": 14,
+      "sequence": "01",
+      "mother": 144,
+      "start": 30,
+      "end": 53,
+      "strata": [
+        "source-sequence:01",
+        "single-division"
+      ],
+      "source_split_group": "Fluo-N2DL-HeLa/01"
+    },
+    {
+      "ordinal": 15,
+      "sequence": "01",
+      "mother": 12,
+      "start": 31,
+      "end": 54,
+      "strata": [
+        "source-sequence:01",
+        "single-division"
+      ],
+      "source_split_group": "Fluo-N2DL-HeLa/01"
+    },
+    {
+      "ordinal": 16,
+      "sequence": "01",
+      "mother": 32,
+      "start": 32,
+      "end": 55,
+      "strata": [
+        "source-sequence:01",
+        "single-division"
+      ],
+      "source_split_group": "Fluo-N2DL-HeLa/01"
+    },
+    {
+      "ordinal": 17,
+      "sequence": "01",
+      "mother": 220,
+      "start": 33,
+      "end": 56,
+      "strata": [
+        "source-sequence:01",
+        "single-division"
+      ],
+      "source_split_group": "Fluo-N2DL-HeLa/01"
+    },
+    {
+      "ordinal": 18,
+      "sequence": "01",
+      "mother": 336,
+      "start": 34,
+      "end": 57,
+      "strata": [
+        "source-sequence:01",
+        "single-division"
+      ],
+      "source_split_group": "Fluo-N2DL-HeLa/01"
+    },
+    {
+      "ordinal": 19,
+      "sequence": "01",
+      "mother": 259,
+      "start": 35,
+      "end": 58,
+      "strata": [
+        "source-sequence:01",
+        "single-division"
+      ],
+      "source_split_group": "Fluo-N2DL-HeLa/01"
+    },
+    {
+      "ordinal": 20,
+      "sequence": "01",
+      "mother": 287,
+      "start": 35,
+      "end": 58,
+      "strata": [
+        "source-sequence:01",
+        "single-division"
+      ],
+      "source_split_group": "Fluo-N2DL-HeLa/01"
+    },
+    {
+      "ordinal": 21,
+      "sequence": "01",
+      "mother": 291,
+      "start": 35,
+      "end": 58,
+      "strata": [
+        "source-sequence:01",
+        "single-division"
+      ],
+      "source_split_group": "Fluo-N2DL-HeLa/01"
+    },
+    {
+      "ordinal": 22,
+      "sequence": "01",
+      "mother": 33,
+      "start": 37,
+      "end": 60,
+      "strata": [
+        "source-sequence:01",
+        "single-division"
+      ],
+      "source_split_group": "Fluo-N2DL-HeLa/01"
+    },
+    {
+      "ordinal": 23,
+      "sequence": "01",
+      "mother": 260,
+      "start": 38,
+      "end": 61,
+      "strata": [
+        "source-sequence:01",
+        "single-division"
+      ],
+      "source_split_group": "Fluo-N2DL-HeLa/01"
+    },
+    {
+      "ordinal": 24,
+      "sequence": "01",
+      "mother": 227,
+      "start": 40,
+      "end": 63,
+      "strata": [
+        "source-sequence:01",
+        "single-division"
+      ],
+      "source_split_group": "Fluo-N2DL-HeLa/01"
+    },
+    {
+      "ordinal": 25,
+      "sequence": "01",
+      "mother": 28,
+      "start": 42,
+      "end": 65,
+      "strata": [
+        "source-sequence:01",
+        "single-division"
+      ],
+      "source_split_group": "Fluo-N2DL-HeLa/01"
+    },
+    {
+      "ordinal": 26,
+      "sequence": "01",
+      "mother": 272,
+      "start": 42,
+      "end": 65,
+      "strata": [
+        "source-sequence:01",
+        "single-division"
+      ],
+      "source_split_group": "Fluo-N2DL-HeLa/01"
+    },
+    {
+      "ordinal": 27,
+      "sequence": "01",
+      "mother": 78,
+      "start": 44,
+      "end": 67,
+      "strata": [
+        "source-sequence:01",
+        "single-division"
+      ],
+      "source_split_group": "Fluo-N2DL-HeLa/01"
+    },
+    {
+      "ordinal": 28,
+      "sequence": "01",
+      "mother": 273,
+      "start": 45,
+      "end": 68,
+      "strata": [
+        "source-sequence:01",
+        "single-division"
+      ],
+      "source_split_group": "Fluo-N2DL-HeLa/01"
+    },
+    {
+      "ordinal": 29,
+      "sequence": "01",
+      "mother": 307,
+      "start": 53,
+      "end": 76,
+      "strata": [
+        "source-sequence:01",
+        "single-division"
+      ],
+      "source_split_group": "Fluo-N2DL-HeLa/01"
+    },
+    {
+      "ordinal": 30,
+      "sequence": "01",
+      "mother": 127,
+      "start": 62,
+      "end": 85,
+      "strata": [
+        "source-sequence:01",
+        "single-division"
+      ],
+      "source_split_group": "Fluo-N2DL-HeLa/01"
+    },
+    {
+      "ordinal": 31,
+      "sequence": "01",
+      "mother": 58,
+      "start": 68,
+      "end": 91,
+      "strata": [
+        "source-sequence:01",
+        "single-division"
+      ],
+      "source_split_group": "Fluo-N2DL-HeLa/01"
+    },
+    {
+      "ordinal": 32,
+      "sequence": "01",
+      "mother": 347,
+      "start": 68,
+      "end": 91,
+      "strata": [
+        "source-sequence:01",
+        "single-division"
+      ],
+      "source_split_group": "Fluo-N2DL-HeLa/01"
+    },
+    {
+      "ordinal": 33,
+      "sequence": "01",
+      "mother": 66,
+      "start": 68,
+      "end": 91,
+      "strata": [
+        "source-sequence:01",
+        "single-division"
+      ],
+      "source_split_group": "Fluo-N2DL-HeLa/01"
+    },
+    {
+      "ordinal": 34,
+      "sequence": "01",
+      "mother": 212,
+      "start": 68,
+      "end": 91,
+      "strata": [
+        "source-sequence:01",
+        "single-division"
+      ],
+      "source_split_group": "Fluo-N2DL-HeLa/01"
+    },
+    {
+      "ordinal": 35,
+      "sequence": "02",
+      "mother": 83,
+      "start": 0,
+      "end": 23,
+      "strata": [
+        "source-sequence:02",
+        "single-division"
+      ],
+      "source_split_group": "Fluo-N2DL-HeLa/02"
+    },
+    {
+      "ordinal": 36,
+      "sequence": "02",
+      "mother": 87,
+      "start": 0,
+      "end": 23,
+      "strata": [
+        "source-sequence:02",
+        "single-division"
+      ],
+      "source_split_group": "Fluo-N2DL-HeLa/02"
+    },
+    {
+      "ordinal": 37,
+      "sequence": "02",
+      "mother": 455,
+      "start": 0,
+      "end": 23,
+      "strata": [
+        "source-sequence:02",
+        "single-division"
+      ],
+      "source_split_group": "Fluo-N2DL-HeLa/02"
+    },
+    {
+      "ordinal": 38,
+      "sequence": "02",
+      "mother": 498,
+      "start": 0,
+      "end": 23,
+      "strata": [
+        "source-sequence:02",
+        "single-division"
+      ],
+      "source_split_group": "Fluo-N2DL-HeLa/02"
+    },
+    {
+      "ordinal": 39,
+      "sequence": "02",
+      "mother": 613,
+      "start": 0,
+      "end": 46,
+      "strata": [
+        "source-sequence:02",
+        "recursive-lineage"
+      ],
+      "source_split_group": "Fluo-N2DL-HeLa/02"
+    },
+    {
+      "ordinal": 40,
+      "sequence": "02",
+      "mother": 603,
+      "start": 1,
+      "end": 44,
+      "strata": [
+        "source-sequence:02",
+        "recursive-lineage"
+      ],
+      "source_split_group": "Fluo-N2DL-HeLa/02"
+    },
+    {
+      "ordinal": 41,
+      "sequence": "02",
+      "mother": 358,
+      "start": 2,
+      "end": 47,
+      "strata": [
+        "source-sequence:02",
+        "recursive-lineage"
+      ],
+      "source_split_group": "Fluo-N2DL-HeLa/02"
+    },
+    {
+      "ordinal": 42,
+      "sequence": "02",
+      "mother": 277,
+      "start": 3,
+      "end": 26,
+      "strata": [
+        "source-sequence:02",
+        "single-division"
+      ],
+      "source_split_group": "Fluo-N2DL-HeLa/02"
+    },
+    {
+      "ordinal": 43,
+      "sequence": "02",
+      "mother": 771,
+      "start": 3,
+      "end": 26,
+      "strata": [
+        "source-sequence:02",
+        "single-division"
+      ],
+      "source_split_group": "Fluo-N2DL-HeLa/02"
+    },
+    {
+      "ordinal": 44,
+      "sequence": "02",
+      "mother": 73,
+      "start": 4,
+      "end": 27,
+      "strata": [
+        "source-sequence:02",
+        "single-division"
+      ],
+      "source_split_group": "Fluo-N2DL-HeLa/02"
+    },
+    {
+      "ordinal": 45,
+      "sequence": "02",
+      "mother": 258,
+      "start": 4,
+      "end": 46,
+      "strata": [
+        "source-sequence:02",
+        "recursive-lineage"
+      ],
+      "source_split_group": "Fluo-N2DL-HeLa/02"
+    },
+    {
+      "ordinal": 46,
+      "sequence": "02",
+      "mother": 412,
+      "start": 4,
+      "end": 27,
+      "strata": [
+        "source-sequence:02",
+        "single-division"
+      ],
+      "source_split_group": "Fluo-N2DL-HeLa/02"
+    },
+    {
+      "ordinal": 47,
+      "sequence": "02",
+      "mother": 736,
+      "start": 4,
+      "end": 45,
+      "strata": [
+        "source-sequence:02",
+        "recursive-lineage"
+      ],
+      "source_split_group": "Fluo-N2DL-HeLa/02"
+    },
+    {
+      "ordinal": 48,
+      "sequence": "02",
+      "mother": 368,
+      "start": 5,
+      "end": 28,
+      "strata": [
+        "source-sequence:02",
+        "single-division"
+      ],
+      "source_split_group": "Fluo-N2DL-HeLa/02"
+    },
+    {
+      "ordinal": 49,
+      "sequence": "02",
+      "mother": 420,
+      "start": 5,
+      "end": 28,
+      "strata": [
+        "source-sequence:02",
+        "single-division"
+      ],
+      "source_split_group": "Fluo-N2DL-HeLa/02"
+    },
+    {
+      "ordinal": 50,
+      "sequence": "02",
+      "mother": 431,
+      "start": 5,
+      "end": 28,
+      "strata": [
+        "source-sequence:02",
+        "single-division"
+      ],
+      "source_split_group": "Fluo-N2DL-HeLa/02"
+    },
+    {
+      "ordinal": 51,
+      "sequence": "02",
+      "mother": 398,
+      "start": 7,
+      "end": 52,
+      "strata": [
+        "source-sequence:02",
+        "recursive-lineage"
+      ],
+      "source_split_group": "Fluo-N2DL-HeLa/02"
+    },
+    {
+      "ordinal": 52,
+      "sequence": "02",
+      "mother": 710,
+      "start": 8,
+      "end": 53,
+      "strata": [
+        "source-sequence:02",
+        "recursive-lineage"
+      ],
+      "source_split_group": "Fluo-N2DL-HeLa/02"
+    },
+    {
+      "ordinal": 53,
+      "sequence": "02",
+      "mother": 332,
+      "start": 10,
+      "end": 33,
+      "strata": [
+        "source-sequence:02",
+        "single-division"
+      ],
+      "source_split_group": "Fluo-N2DL-HeLa/02"
+    },
+    {
+      "ordinal": 54,
+      "sequence": "02",
+      "mother": 653,
+      "start": 11,
+      "end": 34,
+      "strata": [
+        "source-sequence:02",
+        "single-division"
+      ],
+      "source_split_group": "Fluo-N2DL-HeLa/02"
+    },
+    {
+      "ordinal": 55,
+      "sequence": "02",
+      "mother": 701,
+      "start": 11,
+      "end": 34,
+      "strata": [
+        "source-sequence:02",
+        "single-division"
+      ],
+      "source_split_group": "Fluo-N2DL-HeLa/02"
+    },
+    {
+      "ordinal": 56,
+      "sequence": "02",
+      "mother": 593,
+      "start": 12,
+      "end": 35,
+      "strata": [
+        "source-sequence:02",
+        "single-division"
+      ],
+      "source_split_group": "Fluo-N2DL-HeLa/02"
+    },
+    {
+      "ordinal": 57,
+      "sequence": "02",
+      "mother": 32,
+      "start": 14,
+      "end": 37,
+      "strata": [
+        "source-sequence:02",
+        "single-division"
+      ],
+      "source_split_group": "Fluo-N2DL-HeLa/02"
+    },
+    {
+      "ordinal": 58,
+      "sequence": "02",
+      "mother": 642,
+      "start": 14,
+      "end": 37,
+      "strata": [
+        "source-sequence:02",
+        "single-division"
+      ],
+      "source_split_group": "Fluo-N2DL-HeLa/02"
+    },
+    {
+      "ordinal": 59,
+      "sequence": "02",
+      "mother": 28,
+      "start": 15,
+      "end": 38,
+      "strata": [
+        "source-sequence:02",
+        "single-division"
+      ],
+      "source_split_group": "Fluo-N2DL-HeLa/02"
+    },
+    {
+      "ordinal": 60,
+      "sequence": "02",
+      "mother": 625,
+      "start": 15,
+      "end": 38,
+      "strata": [
+        "source-sequence:02",
+        "single-division"
+      ],
+      "source_split_group": "Fluo-N2DL-HeLa/02"
+    },
+    {
+      "ordinal": 61,
+      "sequence": "02",
+      "mother": 237,
+      "start": 19,
+      "end": 42,
+      "strata": [
+        "source-sequence:02",
+        "single-division"
+      ],
+      "source_split_group": "Fluo-N2DL-HeLa/02"
+    },
+    {
+      "ordinal": 62,
+      "sequence": "02",
+      "mother": 386,
+      "start": 19,
+      "end": 42,
+      "strata": [
+        "source-sequence:02",
+        "single-division"
+      ],
+      "source_split_group": "Fluo-N2DL-HeLa/02"
+    },
+    {
+      "ordinal": 63,
+      "sequence": "02",
+      "mother": 416,
+      "start": 19,
+      "end": 42,
+      "strata": [
+        "source-sequence:02",
+        "single-division"
+      ],
+      "source_split_group": "Fluo-N2DL-HeLa/02"
+    },
+    {
+      "ordinal": 64,
+      "sequence": "02",
+      "mother": 220,
+      "start": 20,
+      "end": 43,
+      "strata": [
+        "source-sequence:02",
+        "single-division"
+      ],
+      "source_split_group": "Fluo-N2DL-HeLa/02"
+    },
+    {
+      "ordinal": 65,
+      "sequence": "02",
+      "mother": 720,
+      "start": 21,
+      "end": 44,
+      "strata": [
+        "source-sequence:02",
+        "single-division"
+      ],
+      "source_split_group": "Fluo-N2DL-HeLa/02"
+    },
+    {
+      "ordinal": 66,
+      "sequence": "02",
+      "mother": 24,
+      "start": 22,
+      "end": 45,
+      "strata": [
+        "source-sequence:02",
+        "single-division"
+      ],
+      "source_split_group": "Fluo-N2DL-HeLa/02"
+    },
+    {
+      "ordinal": 67,
+      "sequence": "02",
+      "mother": 530,
+      "start": 22,
+      "end": 45,
+      "strata": [
+        "source-sequence:02",
+        "single-division"
+      ],
+      "source_split_group": "Fluo-N2DL-HeLa/02"
+    },
+    {
+      "ordinal": 68,
+      "sequence": "02",
+      "mother": 38,
+      "start": 23,
+      "end": 46,
+      "strata": [
+        "source-sequence:02",
+        "single-division"
+      ],
+      "source_split_group": "Fluo-N2DL-HeLa/02"
+    },
+    {
+      "ordinal": 69,
+      "sequence": "02",
+      "mother": 194,
+      "start": 23,
+      "end": 46,
+      "strata": [
+        "source-sequence:02",
+        "single-division"
+      ],
+      "source_split_group": "Fluo-N2DL-HeLa/02"
+    },
+    {
+      "ordinal": 70,
+      "sequence": "02",
+      "mother": 766,
+      "start": 23,
+      "end": 46,
+      "strata": [
+        "source-sequence:02",
+        "single-division"
+      ],
+      "source_split_group": "Fluo-N2DL-HeLa/02"
+    },
+    {
+      "ordinal": 71,
+      "sequence": "02",
+      "mother": 224,
+      "start": 25,
+      "end": 48,
+      "strata": [
+        "source-sequence:02",
+        "single-division"
+      ],
+      "source_split_group": "Fluo-N2DL-HeLa/02"
+    },
+    {
+      "ordinal": 72,
+      "sequence": "02",
+      "mother": 229,
+      "start": 25,
+      "end": 48,
+      "strata": [
+        "source-sequence:02",
+        "single-division"
+      ],
+      "source_split_group": "Fluo-N2DL-HeLa/02"
+    },
+    {
+      "ordinal": 73,
+      "sequence": "02",
+      "mother": 311,
+      "start": 25,
+      "end": 48,
+      "strata": [
+        "source-sequence:02",
+        "single-division"
+      ],
+      "source_split_group": "Fluo-N2DL-HeLa/02"
+    },
+    {
+      "ordinal": 74,
+      "sequence": "02",
+      "mother": 310,
+      "start": 26,
+      "end": 49,
+      "strata": [
+        "source-sequence:02",
+        "single-division"
+      ],
+      "source_split_group": "Fluo-N2DL-HeLa/02"
+    },
+    {
+      "ordinal": 75,
+      "sequence": "02",
+      "mother": 560,
+      "start": 26,
+      "end": 49,
+      "strata": [
+        "source-sequence:02",
+        "single-division"
+      ],
+      "source_split_group": "Fluo-N2DL-HeLa/02"
+    },
+    {
+      "ordinal": 76,
+      "sequence": "02",
+      "mother": 298,
+      "start": 27,
+      "end": 50,
+      "strata": [
+        "source-sequence:02",
+        "single-division"
+      ],
+      "source_split_group": "Fluo-N2DL-HeLa/02"
+    },
+    {
+      "ordinal": 77,
+      "sequence": "02",
+      "mother": 39,
+      "start": 29,
+      "end": 52,
+      "strata": [
+        "source-sequence:02",
+        "single-division"
+      ],
+      "source_split_group": "Fluo-N2DL-HeLa/02"
+    },
+    {
+      "ordinal": 78,
+      "sequence": "02",
+      "mother": 466,
+      "start": 29,
+      "end": 52,
+      "strata": [
+        "source-sequence:02",
+        "single-division"
+      ],
+      "source_split_group": "Fluo-N2DL-HeLa/02"
+    },
+    {
+      "ordinal": 79,
+      "sequence": "02",
+      "mother": 551,
+      "start": 29,
+      "end": 52,
+      "strata": [
+        "source-sequence:02",
+        "single-division"
+      ],
+      "source_split_group": "Fluo-N2DL-HeLa/02"
+    },
+    {
+      "ordinal": 80,
+      "sequence": "02",
+      "mother": 562,
+      "start": 29,
+      "end": 52,
+      "strata": [
+        "source-sequence:02",
+        "single-division"
+      ],
+      "source_split_group": "Fluo-N2DL-HeLa/02"
+    },
+    {
+      "ordinal": 81,
+      "sequence": "02",
+      "mother": 604,
+      "start": 29,
+      "end": 52,
+      "strata": [
+        "source-sequence:02",
+        "single-division"
+      ],
+      "source_split_group": "Fluo-N2DL-HeLa/02"
+    },
+    {
+      "ordinal": 82,
+      "sequence": "02",
+      "mother": 761,
+      "start": 29,
+      "end": 52,
+      "strata": [
+        "source-sequence:02",
+        "single-division"
+      ],
+      "source_split_group": "Fluo-N2DL-HeLa/02"
+    },
+    {
+      "ordinal": 83,
+      "sequence": "02",
+      "mother": 779,
+      "start": 29,
+      "end": 52,
+      "strata": [
+        "source-sequence:02",
+        "single-division"
+      ],
+      "source_split_group": "Fluo-N2DL-HeLa/02"
+    },
+    {
+      "ordinal": 84,
+      "sequence": "02",
+      "mother": 467,
+      "start": 30,
+      "end": 53,
+      "strata": [
+        "source-sequence:02",
+        "single-division"
+      ],
+      "source_split_group": "Fluo-N2DL-HeLa/02"
+    },
+    {
+      "ordinal": 85,
+      "sequence": "02",
+      "mother": 614,
+      "start": 31,
+      "end": 54,
+      "strata": [
+        "source-sequence:02",
+        "single-division"
+      ],
+      "source_split_group": "Fluo-N2DL-HeLa/02"
+    },
+    {
+      "ordinal": 86,
+      "sequence": "02",
+      "mother": 616,
+      "start": 31,
+      "end": 54,
+      "strata": [
+        "source-sequence:02",
+        "single-division"
+      ],
+      "source_split_group": "Fluo-N2DL-HeLa/02"
+    },
+    {
+      "ordinal": 87,
+      "sequence": "02",
+      "mother": 361,
+      "start": 32,
+      "end": 55,
+      "strata": [
+        "source-sequence:02",
+        "single-division"
+      ],
+      "source_split_group": "Fluo-N2DL-HeLa/02"
+    },
+    {
+      "ordinal": 88,
+      "sequence": "02",
+      "mother": 606,
+      "start": 32,
+      "end": 55,
+      "strata": [
+        "source-sequence:02",
+        "single-division"
+      ],
+      "source_split_group": "Fluo-N2DL-HeLa/02"
+    },
+    {
+      "ordinal": 89,
+      "sequence": "02",
+      "mother": 739,
+      "start": 32,
+      "end": 55,
+      "strata": [
+        "source-sequence:02",
+        "single-division"
+      ],
+      "source_split_group": "Fluo-N2DL-HeLa/02"
+    },
+    {
+      "ordinal": 90,
+      "sequence": "02",
+      "mother": 261,
+      "start": 33,
+      "end": 56,
+      "strata": [
+        "source-sequence:02",
+        "single-division"
+      ],
+      "source_split_group": "Fluo-N2DL-HeLa/02"
+    },
+    {
+      "ordinal": 91,
+      "sequence": "02",
+      "mother": 526,
+      "start": 33,
+      "end": 56,
+      "strata": [
+        "source-sequence:02",
+        "single-division"
+      ],
+      "source_split_group": "Fluo-N2DL-HeLa/02"
+    },
+    {
+      "ordinal": 92,
+      "sequence": "02",
+      "mother": 46,
+      "start": 34,
+      "end": 57,
+      "strata": [
+        "source-sequence:02",
+        "single-division"
+      ],
+      "source_split_group": "Fluo-N2DL-HeLa/02"
+    },
+    {
+      "ordinal": 93,
+      "sequence": "02",
+      "mother": 458,
+      "start": 34,
+      "end": 57,
+      "strata": [
+        "source-sequence:02",
+        "single-division"
+      ],
+      "source_split_group": "Fluo-N2DL-HeLa/02"
+    },
+    {
+      "ordinal": 94,
+      "sequence": "02",
+      "mother": 280,
+      "start": 37,
+      "end": 60,
+      "strata": [
+        "source-sequence:02",
+        "single-division"
+      ],
+      "source_split_group": "Fluo-N2DL-HeLa/02"
+    },
+    {
+      "ordinal": 95,
+      "sequence": "02",
+      "mother": 400,
+      "start": 37,
+      "end": 60,
+      "strata": [
+        "source-sequence:02",
+        "single-division"
+      ],
+      "source_split_group": "Fluo-N2DL-HeLa/02"
+    },
+    {
+      "ordinal": 96,
+      "sequence": "02",
+      "mother": 711,
+      "start": 38,
+      "end": 61,
+      "strata": [
+        "source-sequence:02",
+        "single-division"
+      ],
+      "source_split_group": "Fluo-N2DL-HeLa/02"
+    },
+    {
+      "ordinal": 97,
+      "sequence": "02",
+      "mother": 732,
+      "start": 38,
+      "end": 61,
+      "strata": [
+        "source-sequence:02",
+        "single-division"
+      ],
+      "source_split_group": "Fluo-N2DL-HeLa/02"
+    },
+    {
+      "ordinal": 98,
+      "sequence": "02",
+      "mother": 443,
+      "start": 40,
+      "end": 63,
+      "strata": [
+        "source-sequence:02",
+        "single-division"
+      ],
+      "source_split_group": "Fluo-N2DL-HeLa/02"
+    },
+    {
+      "ordinal": 99,
+      "sequence": "02",
+      "mother": 323,
+      "start": 41,
+      "end": 64,
+      "strata": [
+        "source-sequence:02",
+        "single-division"
+      ],
+      "source_split_group": "Fluo-N2DL-HeLa/02"
+    },
+    {
+      "ordinal": 100,
+      "sequence": "02",
+      "mother": 401,
+      "start": 41,
+      "end": 64,
+      "strata": [
+        "source-sequence:02",
+        "single-division"
+      ],
+      "source_split_group": "Fluo-N2DL-HeLa/02"
+    },
+    {
+      "ordinal": 101,
+      "sequence": "02",
+      "mother": 501,
+      "start": 41,
+      "end": 64,
+      "strata": [
+        "source-sequence:02",
+        "single-division"
+      ],
+      "source_split_group": "Fluo-N2DL-HeLa/02"
+    },
+    {
+      "ordinal": 102,
+      "sequence": "02",
+      "mother": 584,
+      "start": 42,
+      "end": 65,
+      "strata": [
+        "source-sequence:02",
+        "single-division"
+      ],
+      "source_split_group": "Fluo-N2DL-HeLa/02"
+    },
+    {
+      "ordinal": 103,
+      "sequence": "02",
+      "mother": 586,
+      "start": 42,
+      "end": 65,
+      "strata": [
+        "source-sequence:02",
+        "single-division"
+      ],
+      "source_split_group": "Fluo-N2DL-HeLa/02"
+    },
+    {
+      "ordinal": 104,
+      "sequence": "02",
+      "mother": 369,
+      "start": 44,
+      "end": 67,
+      "strata": [
+        "source-sequence:02",
+        "single-division"
+      ],
+      "source_split_group": "Fluo-N2DL-HeLa/02"
+    },
+    {
+      "ordinal": 105,
+      "sequence": "02",
+      "mother": 656,
+      "start": 47,
+      "end": 70,
+      "strata": [
+        "source-sequence:02",
+        "single-division"
+      ],
+      "source_split_group": "Fluo-N2DL-HeLa/02"
+    },
+    {
+      "ordinal": 106,
+      "sequence": "02",
+      "mother": 90,
+      "start": 50,
+      "end": 73,
+      "strata": [
+        "source-sequence:02",
+        "single-division"
+      ],
+      "source_split_group": "Fluo-N2DL-HeLa/02"
+    },
+    {
+      "ordinal": 107,
+      "sequence": "02",
+      "mother": 645,
+      "start": 51,
+      "end": 74,
+      "strata": [
+        "source-sequence:02",
+        "single-division"
+      ],
+      "source_split_group": "Fluo-N2DL-HeLa/02"
+    },
+    {
+      "ordinal": 108,
+      "sequence": "02",
+      "mother": 704,
+      "start": 53,
+      "end": 76,
+      "strata": [
+        "source-sequence:02",
+        "single-division"
+      ],
+      "source_split_group": "Fluo-N2DL-HeLa/02"
+    },
+    {
+      "ordinal": 109,
+      "sequence": "02",
+      "mother": 571,
+      "start": 56,
+      "end": 79,
+      "strata": [
+        "source-sequence:02",
+        "single-division"
+      ],
+      "source_split_group": "Fluo-N2DL-HeLa/02"
+    },
+    {
+      "ordinal": 110,
+      "sequence": "02",
+      "mother": 596,
+      "start": 56,
+      "end": 79,
+      "strata": [
+        "source-sequence:02",
+        "single-division"
+      ],
+      "source_split_group": "Fluo-N2DL-HeLa/02"
+    },
+    {
+      "ordinal": 111,
+      "sequence": "02",
+      "mother": 198,
+      "start": 61,
+      "end": 84,
+      "strata": [
+        "source-sequence:02",
+        "single-division"
+      ],
+      "source_split_group": "Fluo-N2DL-HeLa/02"
+    },
+    {
+      "ordinal": 112,
+      "sequence": "02",
+      "mother": 89,
+      "start": 68,
+      "end": 91,
+      "strata": [
+        "source-sequence:02",
+        "single-division"
+      ],
+      "source_split_group": "Fluo-N2DL-HeLa/02"
+    }
+  ]
+}

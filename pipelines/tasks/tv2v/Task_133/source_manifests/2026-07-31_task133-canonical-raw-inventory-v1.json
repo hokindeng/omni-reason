@@ -1,0 +1,110 @@
+{
+  "schema_version": "task133-canonical-raw-inventory/1",
+  "created_at_utc": "2026-07-31T10:45:00Z",
+  "bucket": "tv2v-data",
+  "region": "us-east-1",
+  "prefix": "raw/taxonomy/Task_133_video_saliency_gaze_prediction_data-pipeline/",
+  "generation_source_subdirectories": [
+    "DHF1K/",
+    "Hollywood2-Vig-Dorr-Cox/"
+  ],
+  "object_count": 12,
+  "total_bytes": 25624308766,
+  "version_audit": {
+    "current_versions": 12,
+    "noncurrent_versions": 0,
+    "delete_markers": 0
+  },
+  "historical_flat_objects": {
+    "object_count": 4,
+    "total_bytes": 7921167955,
+    "generation_source": false,
+    "deleted": false
+  },
+  "objects": [
+    {
+      "key": "raw/taxonomy/Task_133_video_saliency_gaze_prediction_data-pipeline/DHF1K/annotation.rar",
+      "bytes": 3888600981,
+      "sha256": "9216c1b9a5b7e8541bf14aa5097bc451dff1b7411620b05ab7f69531c7a6af95",
+      "version_id": "fIdnceXIQPqiYIS5hE.EQimf3HGZ2mjx",
+      "server_side_encryption": "AES256"
+    },
+    {
+      "key": "raw/taxonomy/Task_133_video_saliency_gaze_prediction_data-pipeline/DHF1K/exportdata_train.rar",
+      "bytes": 758878229,
+      "sha256": "2a9a3c84441e8d64112038812fd20c20e8c0f098bbbd6041d663ba78ade0d772",
+      "version_id": "B_Ui5kFIqaT4pDuh24Cv_JGz3W_q6omN",
+      "server_side_encryption": "AES256"
+    },
+    {
+      "key": "raw/taxonomy/Task_133_video_saliency_gaze_prediction_data-pipeline/DHF1K/generate_frame.m",
+      "bytes": 853,
+      "sha256": "fa391a883332c3016b76ccad9ff3974db2a7685ecefd267b79e4313f8c4efd21",
+      "version_id": "F30Gq3kQX7cHgAf4uMRt5K7FTQs2xRw5",
+      "server_side_encryption": "AES256"
+    },
+    {
+      "key": "raw/taxonomy/Task_133_video_saliency_gaze_prediction_data-pipeline/DHF1K/readme.txt",
+      "bytes": 2740,
+      "sha256": "f6f9f0d59e04c26c151f55acbae228c5ee5002f90a3ed0df929869d1c438db1b",
+      "version_id": "xMZBT7TBSXLJHpAdoXr2OMS4suBYgVVs",
+      "server_side_encryption": "AES256"
+    },
+    {
+      "key": "raw/taxonomy/Task_133_video_saliency_gaze_prediction_data-pipeline/DHF1K/video.rar",
+      "bytes": 4032563381,
+      "sha256": "0a9da0d057a22217e3ab513515d04325c3478b3bb57ebcefbd9178e70d25875b",
+      "version_id": "zzMgLuZwt9_UJiq8ydiNDClhltBg46tB",
+      "server_side_encryption": "AES256"
+    },
+    {
+      "key": "raw/taxonomy/Task_133_video_saliency_gaze_prediction_data-pipeline/Hollywood2-Vig-Dorr-Cox/Hollywood2-actions.tar.gz",
+      "bytes": 16257179185,
+      "sha256": "6fb4abb8b3d4f38e2481607ae24fbf4628126274ccd36832ed90ef579555c64d",
+      "version_id": "sWahg3Hf09ohldETrPmmcA5eeDYMKPX0",
+      "server_side_encryption": "AES256"
+    },
+    {
+      "key": "raw/taxonomy/Task_133_video_saliency_gaze_prediction_data-pipeline/Hollywood2-Vig-Dorr-Cox/readme.txt",
+      "bytes": 2807,
+      "sha256": "4ba25be623f9dab1675db389d49fc95bca8fe1c79ae984b40799e88c88d96831",
+      "version_id": "TohFvT0QIe05DfI5sroRPH7QdlDoFpf5",
+      "server_side_encryption": "AES256"
+    },
+    {
+      "key": "raw/taxonomy/Task_133_video_saliency_gaze_prediction_data-pipeline/Hollywood2-Vig-Dorr-Cox/subject0.zip",
+      "bytes": 135084735,
+      "sha256": "85c83c44ade352c610cd8473b520623e7de228d3f2817996107c2bf2496866e1",
+      "version_id": "Cj8bH.kGUPfrIb12mgbgMt1xc66b_O_r",
+      "server_side_encryption": "AES256"
+    },
+    {
+      "key": "raw/taxonomy/Task_133_video_saliency_gaze_prediction_data-pipeline/Hollywood2-Vig-Dorr-Cox/subject1.zip",
+      "bytes": 143488810,
+      "sha256": "672c1002970b1fe3fee01c4203a21b2b8988d1ad066a10e26bd5a4cb40744e5d",
+      "version_id": "GWqVv9AbIs7e8ZSvx.VY_LGZiHtUlAeJ",
+      "server_side_encryption": "AES256"
+    },
+    {
+      "key": "raw/taxonomy/Task_133_video_saliency_gaze_prediction_data-pipeline/Hollywood2-Vig-Dorr-Cox/subject2.zip",
+      "bytes": 146358265,
+      "sha256": "e7704d5a89c25dc2b73b86b86775893c8f2442d02dc8bcfd9f01efec41f6153f",
+      "version_id": "Eu4.M0v4wbpV.YAURJX0LVJTkAcDYeXZ",
+      "server_side_encryption": "AES256"
+    },
+    {
+      "key": "raw/taxonomy/Task_133_video_saliency_gaze_prediction_data-pipeline/Hollywood2-Vig-Dorr-Cox/subject3.zip",
+      "bytes": 134646771,
+      "sha256": "94cd8280c3c8dfd09825f888ceeba0d48841a33ce4e5ed92b390cfc6fbab915e",
+      "version_id": "boS7N6Y8qJVNhM_itK15.QOqS8I14DAX",
+      "server_side_encryption": "AES256"
+    },
+    {
+      "key": "raw/taxonomy/Task_133_video_saliency_gaze_prediction_data-pipeline/Hollywood2-Vig-Dorr-Cox/subject4.zip",
+      "bytes": 127502009,
+      "sha256": "f3b5ff02194ad5b6ecff09fd592a566fe6ba3d243c1aa33fdd098931a8b69776",
+      "version_id": "Mfxaln33j2yJf43J19PjJKP2rErlX2fA",
+      "server_side_encryption": "AES256"
+    }
+  ]
+}

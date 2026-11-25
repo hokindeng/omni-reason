@@ -1,0 +1,68 @@
+[
+  {
+    "file": "tv2v-task-264-input.png",
+    "task_key": "tv2v:Task_264",
+    "sample_id": "Task_264_robot_masked_action_visualization_000001843",
+    "role": "input",
+    "source_sha256": "6ac60a272dccbc83b6d33de6af617e53c151d07909cf2dd9523418d057eac708",
+    "selected_frames": [
+      0,
+      49,
+      98
+    ],
+    "bytes": 205862,
+    "sha256": "3fe2c5ac240b34e55e47cb739c589a71ad3174048f608d239c05cef22fdca1f8"
+  },
+  {
+    "file": "tv2v-task-264-target.png",
+    "task_key": "tv2v:Task_264",
+    "sample_id": "Task_264_robot_masked_action_visualization_000001843",
+    "role": "target",
+    "source_sha256": "4aabc19ead83e358717f09b39df45339e72754d158f15c67d6903ed6532dbc99",
+    "selected_frames": [
+      0,
+      49,
+      98
+    ],
+    "bytes": 203983,
+    "sha256": "df975f3f8409d483f7b9a0dff9a25eeed5c508082fdbdf4c4b0b06e3fc10b9c1"
+  },
+  {
+    "file": "rv2v-task-251-input.png",
+    "task_key": "rv2v:Task_251",
+    "sample_id": "Task_251_real_robot_cross_view_translation_000073986",
+    "role": "input",
+    "source_sha256": "e01ac4515dfe5416cb6c22336e9b844a11b985e8bd50acb639d3ee380db9b374",
+    "selected_frames": [
+      0,
+      30,
+      59
+    ],
+    "bytes": 221930,
+    "sha256": "d2f68fc7efeecf45a8eabcfccb28e16428012cea86d2146115b718e6ebbf8ba7"
+  },
+  {
+    "file": "rv2v-task-251-target.png",
+    "task_key": "rv2v:Task_251",
+    "sample_id": "Task_251_real_robot_cross_view_translation_000073986",
+    "role": "target",
+    "source_sha256": "3e8bca5b18bf76d6c1ccbe086833fee657706a146384453f1f0eda48571751cf",
+    "selected_frames": [
+      0,
+      30,
+      59
+    ],
+    "bytes": 172360,
+    "sha256": "6312e3b742071242d206e4c3e009019e3322205f749697f8f207e58dfa745428"
+  },
+  {
+    "file": "rv2v-task-251-reference.png",
+    "task_key": "rv2v:Task_251",
+    "sample_id": "Task_251_real_robot_cross_view_translation_000073986",
+    "role": "reference",
+    "source_sha256": "94f6d76077298a1a625ec611b1f64997aff26ad41f445ff4b4cfc9bb1f98c58c",
+    "selected_frames": [],
+    "bytes": 50711,
+    "sha256": "08996f6786357b6ecbe3ac57932b9937ae52e8cc41747937c39daa8e6077e183"
+  }
+]

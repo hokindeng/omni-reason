@@ -1,0 +1,1 @@
+Apply the tactical idea demonstrated in the reference game to solve the current chess puzzle. Show the complete sequence of moves from the current position, including both sides' responses.

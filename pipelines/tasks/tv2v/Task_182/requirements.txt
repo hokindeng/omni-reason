@@ -1,0 +1,5 @@
+Pillow==12.3.0
+numpy==2.5.1
+boto3==1.43.59
+
+# System dependencies: ffmpeg/ffprobe 4.4 or newer with libx264, and tar.

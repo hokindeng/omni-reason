@@ -1,0 +1,87 @@
+{
+  "schema_version": "build-__OMNI_TV2V_BUCKET__set-task/1",
+  "task": {
+    "id": "Task_311",
+    "slug": "causal_video_question_answer_visualization",
+    "modality": "tv2v",
+    "route": "overlay_renderer",
+    "behavior_summary": "Render the exact official NExT-QA open-ended answer in one frozen full-duration bottom banner while preserving the complete normalized daily-life video everywhere outside that banner."
+  },
+  "contract": {
+    "input": "One complete eligible NExTVideo daily-life clip, deterministically resampled without cropping to 640x360 at 15 FPS; no Task text, burned-in source text overlay, or audio is model-visible.",
+    "reference": "none",
+    "prompt": "Watch the video and answer the following question: {question} Render the correct answer as text in the fixed banner at the bottom of the video, keeping the banner style constant and everything else in the video unchanged.",
+    "target": "A decode of the final model-visible Input, with only one fixed 640x72 black bottom banner added on every frame before the independent Target encode; the banner contains the outer-trimmed official NExT-OE answer in centered white Pillow default font at size 28.",
+    "metadata": "TV2V Metadata Contract 1.2 with stable official question, answer, question type/family, qid, CSV line, video/VidOR identity, Raw SHA-256/VersionId, source/output media facts, normalization, and overlay facts under optional.",
+    "evaluation": "Complete source/output decode, frozen 2 FPS plus boundary-frame RapidOCR source-overlay screening, exact per-sample Prompt and Metadata 1.2 validation, official-answer reconstruction, answer visibility on every frame, measured codec-bound preservation outside the banner, split/video-group isolation, deterministic reproduction and resume, immutable S3 readback, and complete-playback Owner plus independent evaluator review.",
+    "retained_from_input": [
+      "complete source event order and full-clip temporal scope",
+      "people, objects, actions, camera motion, color, and scene content outside the bottom banner, using the decoded final Input as the Target canvas",
+      "matching 640x360 geometry, 15 FPS cadence, frame count, and duration between Input and Target"
+    ],
+    "transferred_from_reference": [],
+    "reference_required": false,
+    "reference_rationale": "The model sees only Input plus the per-sample question Prompt; NExT-QA annotations are pipeline-only Target authority rather than model-visible Reference assets.",
+    "target_leakage_control": "The answer never appears in Prompt or Input and is not VLM-generated. Optional answer metadata is audit-only and exporters must expose only input_video.mp4 plus prompt.txt as conditioning. Each official video remains wholly inside its official split.",
+    "identical_target_policy": "forbid"
+  },
+  "source": {
+    "name": "NExT-QA Open-Ended plus NExTVideo from VidOR",
+    "official_url": "https://github.com/doc-doc/NExT-QA",
+    "paper_url": "https://openaccess.thecvf.com/content/CVPR2021/html/Xiao_NExT-QA_Next_Phase_of_Question-Answering_to_Explaining_Temporal_Actions_CVPR_2021_paper.html",
+    "version": "NExT-OE commit a83f8f581191da07675e0fc83074e0dfcf907273; NExT-QA commit 2432e9724f88ed9f40010e2989f104570a91de4e; official NExTVideo Google Drive object observed 2026-08-22 at 24253160380 bytes; shared VidOR revision ada7e5ceebdeccea3840c98a41e67bf74804b77e.",
+    "access_method": "Official public GitHub annotations and official public Google Drive NExTVideo archive linked by the publisher. Byte-identical members are read-only exact-VersionId references into Task 309 Raw; only NExTVideo members absent there and NExT-QA authority files enter Task 311 supplemental Raw.",
+    "license_status": "Documented mixed status: the NExT-QA and NExT-OE repositories use MIT for repository code/annotation files, while the official VidOR/NExTVideo pages state no blanket video redistribution, training, or commercial-use license; no clearance claim is made.",
+    "license_url": "https://github.com/doc-doc/NExT-QA/blob/main/LICENSE",
+    "provenance_status": "Verified official provenance: NExT-QA links NExTVideo and states that its videos are sourced from VidOR; official video IDs map through map_vid_vidorID.json, and official NExT-OE human answers are the only Target authority.",
+    "declared_scale": "5440 NExTVideo clips, 52044 human open-ended QA rows, average video length about 44 seconds; causal 48 percent, temporal 29 percent, descriptive 23 percent; official train/val/test video counts 3870/570/1000.",
+    "eligible_scale": "Measured annotation policy before media screening: 16271 causal/temporal samples over 5439 videos after excluding descriptive rows, one answer over 8 words, all 24 rows in 12 exact-question duplicate groups, and applying fixed K=3.",
+    "split_source": "Official NExT-OE train, val, and test CSV partitions.",
+    "group_key": "source split plus official NExT-QA video ID"
+  },
+  "media": {
+    "view": "Complete official clip, aspect-ratio-preserving resize with symmetric black padding and no crop",
+    "clip_seconds": 44.0,
+    "fps": 15.0,
+    "width": 640,
+    "height": 360,
+    "temporal_relationship": "Input is encoded first at H.264 CRF 18 and decoded as the Target canvas. Target is independently encoded at H.264 CRF 16 to bound second-generation codec drift without changing the frozen preservation thresholds. Input and Target remain frame-aligned over the same deterministic full-video source-frame indices; only Target pixels inside y=288..359 may intentionally change before codec-bound re-encoding error."
+  },
+  "sampling": {
+    "smoke_count": 2,
+    "pilot_count": 8,
+    "full_expected_count": 16271,
+    "seed": 311,
+    "order": "Exclude descriptive, over-eight-word, exact-question-duplicate, and source-text-screening-ineligible videos first; within split/video sort numeric qid then official CSV line, take earliest causal and earliest temporal when present, fill earliest remaining to K=3, then output train,val,test followed by numeric video,qid,source line.",
+    "source_text_screening": "Fully decode all 5440 MP4s; RapidOCR 3.9.2 at deterministic 2 FPS plus exact first/last frames; fail closed on any >=0.75 result with at least two alphanumeric characters or a small stable >=0.90 one-character corner watermark, with exact dependency/model/config hashes and privacy-minimized text hashes.",
+    "split_names": [
+      "train",
+      "val",
+      "test"
+    ]
+  },
+  "storage": {
+    "raw_prefix": "s3://__OMNI_TV2V_BUCKET__/raw/taxonomy/Task_311_causal_video_question_answer_visualization_data-pipeline/",
+    "shared_video_raw_prefix": "s3://__OMNI_TV2V_BUCKET__/raw/taxonomy/Task_309_video_object_relation_annotation_data-pipeline/",
+    "validation_prefix": "s3://__OMNI_TV2V_BUCKET__/validation/Task_311_causal_video_question_answer_visualization/",
+    "final_prefix": "s3://__OMNI_TV2V_BUCKET__/final/taxonomy/Task_311_causal_video_question_answer_visualization/"
+  },
+  "thresholds": {
+    "max_duration_delta_seconds": 0.0,
+    "max_frame_count_delta": 0,
+    "min_reference_assets": 0,
+    "required_human_review_fraction": 1.0,
+    "max_outside_banner_mean_rgb_error": 2.0,
+    "max_outside_banner_p99_rgb_error": 12,
+    "max_outside_banner_p999_rgb_error": 32,
+    "max_banner_render_p99_rgb_error": 20,
+    "minimum_changed_banner_pixels_per_frame": 100
+  },
+  "gates": {
+    "workflow_name": "engineering-workflow/3.6.0 implementation with engineering-workflow/3.5.0 signed evidence protocol",
+    "gate_a_policy": "design-record-only",
+    "owner": "human-reviewer",
+    "evaluator": "human-reviewer",
+    "publish_review_mode": "public project-authorized Workflow 3.5 HTML"
+  }
+}

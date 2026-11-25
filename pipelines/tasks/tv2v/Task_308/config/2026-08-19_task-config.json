@@ -1,0 +1,83 @@
+{
+  "schema_version": "build-__OMNI_TV2V_BUCKET__set-task/1",
+  "task": {
+    "id": "Task_308",
+    "slug": "repetitive_action_counting_annotation",
+    "modality": "tv2v",
+    "route": "overlay_renderer",
+    "behavior_summary": "Render a bottom counter that increments on the exact mapped RepCount cycle-end frame and a ring that linearly tracks the active cycle, while preserving every normalized input pixel outside the overlay."
+  },
+  "contract": {
+    "input": "One complete RepCount-A video, deterministically normalized without cropping to 640x360 at 15 FPS; no audio is model-visible.",
+    "reference": "none",
+    "prompt": "Count the repetitions of the action in the video. Overlay a counter at the bottom that increments by one exactly when each action cycle completes according to the true cycle boundaries, with a progress ring that fills over the current cycle and shows a dash when no action is being performed. Keep everything else in the video unchanged.",
+    "target": "The same normalized frame sequence with only the frozen bottom counter/progress-ring plate added; the counter changes on mapped GT end frames with zero-frame tolerance.",
+    "metadata": "TV2V Metadata Contract 1.2 with stable RepCount action class, official source and output cycle boundaries, increment frames, total repetitions, normalization, and render parameters under optional.",
+    "evaluation": "Complete decode, Metadata 1.2, exact prompt, split/group isolation, deterministic reproduction, per-frame GT-to-counter trace equality, exact decoded equality outside the overlay rectangle, and complete-playback Owner plus independent evaluator review.",
+    "retained_from_input": [
+      "complete normalized frame order and duration",
+      "geometry, cadence, action content, people, objects, and background outside the bottom overlay rectangle",
+      "all idle, interrupted, variable-speed, and incomplete-action portions of the official clip"
+    ],
+    "transferred_from_reference": [],
+    "reference_required": false,
+    "reference_rationale": "Input plus Prompt uniquely determine the requested output behavior; RepCount annotations are Target authority used by the pipeline, not model-visible Reference input.",
+    "target_leakage_control": "The fixed Prompt contains no action class, count, boundary, coordinate, or frame answer. Official GT is used only by the Target renderer and non-model-visible metadata/audit. Every video ID remains wholly inside its official split.",
+    "identical_target_policy": "forbid"
+  },
+  "source": {
+    "name": "RepCount Part-A",
+    "official_url": "https://svip-lab.github.io/dataset/RepCount_dataset.html",
+    "paper_url": "https://arxiv.org/abs/2204.01018",
+    "version": "Official RepCountA.tar.gz observed 2026-08-19, declared length 9465215262 bytes",
+    "access_method": "Official password-protected OneDrive folder linked by the publisher; the public extraction code is printed on the official dataset page and no application is required.",
+    "license_status": "Documented status: the official dataset page states no dataset-specific license. Owner-directed internal preparation and exact Raw preservation are authorized for this task; no blanket redistribution or commercial-use claim is made. Apache-2.0 applies only to the TransRAC code repository.",
+    "license_url": "https://svip-lab.github.io/dataset/RepCount_dataset.html",
+    "provenance_status": "Verified publisher provenance: ShanghaiTech SVIP RepCount Part-A consists of YouTube-derived clips with publisher-provided action labels and fine-grained cycle boundaries; the official archive and mapping/source-link files remain authoritative.",
+    "declared_scale": "Part-A: 1041 YouTube videos; full RepCount: 1451 videos and 19280 annotations, average duration 39.359 seconds.",
+    "eligible_scale": "Measured official archive: 1035 eligible videos with 15513 valid positive-duration GT cycles; 6 videos are fail-closed exclusions after annotation and complete media/timing audit.",
+    "split_source": "Official RepCount-A train, valid, and test CSV/video partitions.",
+    "group_key": "source.sample_id"
+  },
+  "media": {
+    "view": "Complete official clip, aspect-ratio-preserving scale with symmetric black padding and no crop",
+    "clip_seconds": 39.359,
+    "fps": 15.0,
+    "width": 640,
+    "height": 360,
+    "temporal_relationship": "Input and Target are frame-aligned and use the same deterministic normalized source-frame indices."
+  },
+  "sampling": {
+    "smoke_count": 2,
+    "pilot_count": 8,
+    "full_expected_count": 1035,
+    "seed": 308,
+    "order": "Official split order train, valid, test; then casefolded video filename and exact filename. Sample ordinal is the zero-based position in this immutable order.",
+    "split_names": [
+      "train",
+      "valid",
+      "test"
+    ]
+  },
+  "storage": {
+    "raw_prefix": "s3://__OMNI_TV2V_BUCKET__/raw/taxonomy/Task_308_repetitive_action_counting_annotation_data-pipeline/",
+    "validation_prefix": "s3://__OMNI_TV2V_BUCKET__/validation/Task_308_repetitive_action_counting_annotation/",
+    "final_prefix": "s3://__OMNI_TV2V_BUCKET__/final/taxonomy/Task_308_repetitive_action_counting_annotation/"
+  },
+  "thresholds": {
+    "max_duration_delta_seconds": 0.0,
+    "max_frame_count_delta": 0,
+    "min_reference_assets": 0,
+    "required_human_review_fraction": 1.0,
+    "counter_transition_frame_tolerance": 0,
+    "max_outside_overlay_rgb_error": 0,
+    "max_render_rgb_error": 4
+  },
+  "gates": {
+    "workflow_name": "engineering-workflow/3.5.0",
+    "gate_a_policy": "design-record-only",
+    "owner": "human-reviewer",
+    "evaluator": "human-reviewer",
+    "publish_review_mode": "public project-authorized Workflow 3.5 HTML"
+  }
+}

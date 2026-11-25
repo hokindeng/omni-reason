@@ -1,0 +1,25 @@
+{
+  "accepted_sample_count": 11556,
+  "action_archetype_count": 14,
+  "anomaly_distribution": {
+    "mixed": 2889,
+    "pause": 2889,
+    "slow-down": 2889,
+    "speed-up": 2889
+  },
+  "candidate_episode_count": 27500,
+  "census_digest": "8b0720d412609ec83e0fa55a4074766a953ee79ba33b08cf1775c90c80535b60",
+  "excluded_episode_count": 15944,
+  "exclusion_counts": {
+    "no_one_second_mapping": 15677,
+    "no_semantic_reference": 265,
+    "no_semantic_reference_with_one_second_mapping": 2
+  },
+  "manifest_digest": "498ab0ee9ba0ee6c399d646a78b2937a8d0fd75a5f40f00a8f4db88ef250aef6",
+  "pass": true,
+  "schema_version": "task-339-full-semantic-census/1",
+  "semantic_candidate_pool_maximum": 549,
+  "semantic_candidate_pool_minimum": 0,
+  "source_revision": "1287871839fae2296bc27b88a5457c3e1eba8e1f",
+  "task_block_count": 35
+}

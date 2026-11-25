@@ -1,0 +1,14 @@
+{
+  "schema": "task450-asset-byte-inventory-manifest/1",
+  "dataset_revision": "21e4e142159e2153706c23a3a02e55cec5591cea",
+  "record_count": 704846,
+  "payload_bytes": 7451762299620,
+  "logical_sha256_tsv_lf": "8da505aa8cb1d0b8e4daa6ff1446e86e1cbd61202004147aaee7be8ed0996db6",
+  "artifact": {
+    "format": "gzip-tsv",
+    "header": "uid\tobject_path\tbytes\tsha256",
+    "bytes": 48397415,
+    "sha256": "6618a18b283e2e6b92c064b1c976d279f6c04933afedbfcbf1156a783a2da563",
+    "raw_uri": "s3://__OMNI_TV2V_BUCKET__/raw/taxonomy/Task_450_objaverse_upper_hemisphere_to_full_sphere_orbit_completion_data-generator/inventories/objaverse-1.0-cc-by-asset-bytes.tsv.gz"
+  }
+}

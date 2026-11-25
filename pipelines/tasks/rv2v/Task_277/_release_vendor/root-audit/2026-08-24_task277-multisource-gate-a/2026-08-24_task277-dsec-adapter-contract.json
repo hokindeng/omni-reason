@@ -1,0 +1,32 @@
+{
+  "artifact": "adapter-semantic-contract",
+  "workflow": "engineering-workflow/3.5.1",
+  "task": {
+    "id": "Task_277",
+    "name": "event_guided_rgb_video_continuation",
+    "modality": "rv2v"
+  },
+  "source_id": "dsec",
+  "dataset": "DSEC",
+  "adapter_id": "task277-dsec-event-rgb/2",
+  "semantic_contract": {
+    "reference": "same rectified target RGB camera frames [s-20,s-1]",
+    "input": "81 rectified Event visualizations for target frames [s,s+80]",
+    "target": "same rectified target RGB camera frames [s,s+80]",
+    "event_window": "for every native DSEC RGB timestamp T_i, [T_i,T_i+50000us)",
+    "reference_target_overlap_frames": 0,
+    "output": "20 FPS; 640x480; H.264/yuv420p",
+    "rgb_spatial": "official rectified 1440x1080 full-frame resize to 640x480; no crop",
+    "event_spatial": "official rectify_map.h5 rectification to 640x480",
+    "cross_camera": "calibrated adjacent Event/RGB cameras; no cross-camera warp; parallax expected; no pixel-alignment claim",
+    "dataset_specific_geometry": "DSEC rig; approximately 4.5 cm baseline",
+    "prompt": "Using the preceding RGB reference clip to preserve appearance, color, and the target-camera viewpoint, generate the next 81 frames from the same RGB camera. Use the temporally synchronized adjacent-camera event visualization to guide motion and brightness changes during the target interval. Preserve continuity from the reference; do not assume that the Event and RGB views are pixel-aligned."
+  },
+  "rejection_semantics": [
+    "missing Reference or Target frame",
+    "missing or shortened Event window",
+    "non-increasing timestamps",
+    "Raw VersionId/checksum drift",
+    "padding, repeated frames, crop, or cross-camera warp"
+  ]
+}

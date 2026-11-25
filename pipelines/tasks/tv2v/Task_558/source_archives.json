@@ -1,0 +1,269 @@
+{
+  "schema_version": "task558-midv500-source-catalog/1",
+  "expected_document_count": 50,
+  "conditions": [
+    "CA",
+    "CS",
+    "HA",
+    "HS",
+    "KA",
+    "KS",
+    "PA",
+    "PS",
+    "TA",
+    "TS"
+  ],
+  "frames_per_condition": 30,
+  "archives": [
+    {
+      "document_index": 1,
+      "archive_name": "01_alb_id.zip",
+      "source_url": "ftp://smartengines.com/midv-500/dataset/01_alb_id.zip"
+    },
+    {
+      "document_index": 2,
+      "archive_name": "02_aut_drvlic_new.zip",
+      "source_url": "ftp://smartengines.com/midv-500/dataset/02_aut_drvlic_new.zip"
+    },
+    {
+      "document_index": 3,
+      "archive_name": "03_aut_id_old.zip",
+      "source_url": "ftp://smartengines.com/midv-500/dataset/03_aut_id_old.zip"
+    },
+    {
+      "document_index": 4,
+      "archive_name": "04_aut_id.zip",
+      "source_url": "ftp://smartengines.com/midv-500/dataset/04_aut_id.zip"
+    },
+    {
+      "document_index": 5,
+      "archive_name": "05_aze_passport.zip",
+      "source_url": "ftp://smartengines.com/midv-500/dataset/05_aze_passport.zip"
+    },
+    {
+      "document_index": 6,
+      "archive_name": "06_bra_passport.zip",
+      "source_url": "ftp://smartengines.com/midv-500/dataset/06_bra_passport.zip"
+    },
+    {
+      "document_index": 7,
+      "archive_name": "07_chl_id.zip",
+      "source_url": "ftp://smartengines.com/midv-500/dataset/07_chl_id.zip"
+    },
+    {
+      "document_index": 8,
+      "archive_name": "08_chn_homereturn.zip",
+      "source_url": "ftp://smartengines.com/midv-500/dataset/08_chn_homereturn.zip"
+    },
+    {
+      "document_index": 9,
+      "archive_name": "09_chn_id.zip",
+      "source_url": "ftp://smartengines.com/midv-500/dataset/09_chn_id.zip"
+    },
+    {
+      "document_index": 10,
+      "archive_name": "10_cze_id.zip",
+      "source_url": "ftp://smartengines.com/midv-500/dataset/10_cze_id.zip"
+    },
+    {
+      "document_index": 11,
+      "archive_name": "11_cze_passport.zip",
+      "source_url": "ftp://smartengines.com/midv-500/dataset/11_cze_passport.zip"
+    },
+    {
+      "document_index": 12,
+      "archive_name": "12_deu_drvlic_new.zip",
+      "source_url": "ftp://smartengines.com/midv-500/dataset/12_deu_drvlic_new.zip"
+    },
+    {
+      "document_index": 13,
+      "archive_name": "13_deu_drvlic_old.zip",
+      "source_url": "ftp://smartengines.com/midv-500/dataset/13_deu_drvlic_old.zip"
+    },
+    {
+      "document_index": 14,
+      "archive_name": "14_deu_id_new.zip",
+      "source_url": "ftp://smartengines.com/midv-500/dataset/14_deu_id_new.zip"
+    },
+    {
+      "document_index": 15,
+      "archive_name": "15_deu_id_old.zip",
+      "source_url": "ftp://smartengines.com/midv-500/dataset/15_deu_id_old.zip"
+    },
+    {
+      "document_index": 16,
+      "archive_name": "16_deu_passport_new.zip",
+      "source_url": "ftp://smartengines.com/midv-500/dataset/16_deu_passport_new.zip"
+    },
+    {
+      "document_index": 17,
+      "archive_name": "17_deu_passport_old.zip",
+      "source_url": "ftp://smartengines.com/midv-500/dataset/17_deu_passport_old.zip"
+    },
+    {
+      "document_index": 18,
+      "archive_name": "18_dza_passport.zip",
+      "source_url": "ftp://smartengines.com/midv-500/dataset/18_dza_passport.zip"
+    },
+    {
+      "document_index": 19,
+      "archive_name": "19_esp_drvlic.zip",
+      "source_url": "ftp://smartengines.com/midv-500/dataset/19_esp_drvlic.zip"
+    },
+    {
+      "document_index": 20,
+      "archive_name": "20_esp_id_new.zip",
+      "source_url": "ftp://smartengines.com/midv-500/dataset/20_esp_id_new.zip"
+    },
+    {
+      "document_index": 21,
+      "archive_name": "21_esp_id_old.zip",
+      "source_url": "ftp://smartengines.com/midv-500/dataset/21_esp_id_old.zip"
+    },
+    {
+      "document_index": 22,
+      "archive_name": "22_est_id.zip",
+      "source_url": "ftp://smartengines.com/midv-500/dataset/22_est_id.zip"
+    },
+    {
+      "document_index": 23,
+      "archive_name": "23_fin_drvlic.zip",
+      "source_url": "ftp://smartengines.com/midv-500/dataset/23_fin_drvlic.zip"
+    },
+    {
+      "document_index": 24,
+      "archive_name": "24_fin_id.zip",
+      "source_url": "ftp://smartengines.com/midv-500/dataset/24_fin_id.zip"
+    },
+    {
+      "document_index": 25,
+      "archive_name": "25_grc_passport.zip",
+      "source_url": "ftp://smartengines.com/midv-500/dataset/25_grc_passport.zip"
+    },
+    {
+      "document_index": 26,
+      "archive_name": "26_hrv_drvlic.zip",
+      "source_url": "ftp://smartengines.com/midv-500/dataset/26_hrv_drvlic.zip"
+    },
+    {
+      "document_index": 27,
+      "archive_name": "27_hrv_passport.zip",
+      "source_url": "ftp://smartengines.com/midv-500/dataset/27_hrv_passport.zip"
+    },
+    {
+      "document_index": 28,
+      "archive_name": "28_hun_passport.zip",
+      "source_url": "ftp://smartengines.com/midv-500/dataset/28_hun_passport.zip"
+    },
+    {
+      "document_index": 29,
+      "archive_name": "29_irn_drvlic.zip",
+      "source_url": "ftp://smartengines.com/midv-500/dataset/29_irn_drvlic.zip"
+    },
+    {
+      "document_index": 30,
+      "archive_name": "30_ita_drvlic.zip",
+      "source_url": "ftp://smartengines.com/midv-500/dataset/30_ita_drvlic.zip"
+    },
+    {
+      "document_index": 31,
+      "archive_name": "31_jpn_drvlic.zip",
+      "source_url": "ftp://smartengines.com/midv-500/dataset/31_jpn_drvlic.zip"
+    },
+    {
+      "document_index": 32,
+      "archive_name": "32_lva_passport.zip",
+      "source_url": "ftp://smartengines.com/midv-500/dataset/32_lva_passport.zip"
+    },
+    {
+      "document_index": 33,
+      "archive_name": "33_mac_id.zip",
+      "source_url": "ftp://smartengines.com/midv-500/dataset/33_mac_id.zip"
+    },
+    {
+      "document_index": 34,
+      "archive_name": "34_mda_passport.zip",
+      "source_url": "ftp://smartengines.com/midv-500/dataset/34_mda_passport.zip"
+    },
+    {
+      "document_index": 35,
+      "archive_name": "35_nor_drvlic.zip",
+      "source_url": "ftp://smartengines.com/midv-500/dataset/35_nor_drvlic.zip"
+    },
+    {
+      "document_index": 36,
+      "archive_name": "36_pol_drvlic.zip",
+      "source_url": "ftp://smartengines.com/midv-500/dataset/36_pol_drvlic.zip"
+    },
+    {
+      "document_index": 37,
+      "archive_name": "37_prt_id.zip",
+      "source_url": "ftp://smartengines.com/midv-500/dataset/37_prt_id.zip"
+    },
+    {
+      "document_index": 38,
+      "archive_name": "38_rou_drvlic.zip",
+      "source_url": "ftp://smartengines.com/midv-500/dataset/38_rou_drvlic.zip"
+    },
+    {
+      "document_index": 39,
+      "archive_name": "39_rus_internalpassport.zip",
+      "source_url": "ftp://smartengines.com/midv-500/dataset/39_rus_internalpassport.zip"
+    },
+    {
+      "document_index": 40,
+      "archive_name": "40_srb_id.zip",
+      "source_url": "ftp://smartengines.com/midv-500/dataset/40_srb_id.zip"
+    },
+    {
+      "document_index": 41,
+      "archive_name": "41_srb_passport.zip",
+      "source_url": "ftp://smartengines.com/midv-500/dataset/41_srb_passport.zip"
+    },
+    {
+      "document_index": 42,
+      "archive_name": "42_svk_id.zip",
+      "source_url": "ftp://smartengines.com/midv-500/dataset/42_svk_id.zip"
+    },
+    {
+      "document_index": 43,
+      "archive_name": "43_tur_id.zip",
+      "source_url": "ftp://smartengines.com/midv-500/dataset/43_tur_id.zip"
+    },
+    {
+      "document_index": 44,
+      "archive_name": "44_ukr_id.zip",
+      "source_url": "ftp://smartengines.com/midv-500/dataset/44_ukr_id.zip"
+    },
+    {
+      "document_index": 45,
+      "archive_name": "45_ukr_passport.zip",
+      "source_url": "ftp://smartengines.com/midv-500/dataset/45_ukr_passport.zip"
+    },
+    {
+      "document_index": 46,
+      "archive_name": "46_ury_passport.zip",
+      "source_url": "ftp://smartengines.com/midv-500/dataset/46_ury_passport.zip"
+    },
+    {
+      "document_index": 47,
+      "archive_name": "47_usa_bordercrossing.zip",
+      "source_url": "ftp://smartengines.com/midv-500/dataset/47_usa_bordercrossing.zip"
+    },
+    {
+      "document_index": 48,
+      "archive_name": "48_usa_passportcard.zip",
+      "source_url": "ftp://smartengines.com/midv-500/dataset/48_usa_passportcard.zip"
+    },
+    {
+      "document_index": 49,
+      "archive_name": "49_usa_ssn82.zip",
+      "source_url": "ftp://smartengines.com/midv-500/dataset/49_usa_ssn82.zip"
+    },
+    {
+      "document_index": 50,
+      "archive_name": "50_xpo_id.zip",
+      "source_url": "ftp://smartengines.com/midv-500/dataset/50_xpo_id.zip"
+    }
+  ]
+}

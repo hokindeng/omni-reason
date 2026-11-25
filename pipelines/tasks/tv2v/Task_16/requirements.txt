@@ -1,0 +1,5 @@
+boto3==1.43.55
+easyocr==1.7.2
+numpy==2.2.6
+opencv-python-headless==4.13.0.92
+yt-dlp==2026.7.4

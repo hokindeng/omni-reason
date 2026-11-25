@@ -1,0 +1,16 @@
+{
+  "schema": "uavdt-rv2v-gate-b-selection/1",
+  "candidate_policy": "train_then_test_sequence_lexical_stride_40_plus_annotation_end_aligned_tail",
+  "candidate_count": 984,
+  "indices": [0, 78, 92, 149, 240, 296, 551, 746],
+  "samples": [
+    {"index": 0, "split": "train", "sequence_id": "M0101", "start_frame": 1, "end_frame": 81, "risk": "normal mixed-class baseline", "source_stats_sha256": "48b84637e7d229ec2e7d1ca0494b17bc5a0c704025c8c8167c5254f00bbcbaf9"},
+    {"index": 78, "split": "train", "sequence_id": "M0207", "start_frame": 491, "end_frame": 571, "risk": "remediated annotation-end boundary; excludes 314-frame unannotated tail", "source_stats_sha256": "fa862fe111a56f154805145cfeacdce4a684b2e32a3fd01f9d528e80e22ace6e"},
+    {"index": 92, "split": "train", "sequence_id": "M0210", "start_frame": 503, "end_frame": 583, "risk": "end-aligned truck-heavy boundary", "source_stats_sha256": "21ab9c4aef5e7a840f433b4611a91161fb09072168ba90dfd6b1965cd7108beb"},
+    {"index": 149, "split": "train", "sequence_id": "M0603", "start_frame": 601, "end_frame": 681, "risk": "long-term mixed-class sequence", "source_stats_sha256": "467ca6d42d29e182b449b035ffcdb0dbfbe4939a3f99450a3c00c5186284192c"},
+    {"index": 240, "split": "train", "sequence_id": "M0702", "start_frame": 441, "end_frame": 521, "risk": "dense bus-heavy traffic", "source_stats_sha256": "0fe501f7c8507f4d7bc912656904db85340b784a2315aa9463be23e17f613a4d"},
+    {"index": 296, "split": "train", "sequence_id": "M0901", "start_frame": 441, "end_frame": 521, "risk": "native 960x540 geometry, night, long-term bird-view tracking", "source_stats_sha256": "88ea2d90b99e453610b6e5c103d6b97f2624d916f83bbb0944566e74a4486aed"},
+    {"index": 551, "split": "train", "sequence_id": "M1306", "start_frame": 41, "end_frame": 121, "risk": "heavy occlusion", "source_stats_sha256": "1613795f3d136ad83bc9119fcd51f9b0a4a4e2aafbeef36b375482f70cca95bb"},
+    {"index": 746, "split": "test", "sequence_id": "M0701", "start_frame": 601, "end_frame": 681, "risk": "fog high-altitude bird-view tiny-object density", "source_stats_sha256": "d1e5540b68bbe3a9b0e61db5be033cafc8a7518bfe5523a619cbacc71d3f9fba"}
+  ]
+}

@@ -1,0 +1,4 @@
+boto3==1.40.21
+h5py==3.14.0
+imageio-ffmpeg==0.6.0
+numpy==2.0.2

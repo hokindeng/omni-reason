@@ -1,0 +1,117 @@
+{
+  "schema": "task289-gate-b-selection/3",
+  "source_manifest": "selected_manifest_v3.json",
+  "source_manifest_sha256": "34bcca57b7c8d6ae1111e88fc0d17b7b4c48b0e1b4ea88bc66f2549fcc6491fa",
+  "semantic_window_contract": "semantic_window_contract_v1.json",
+  "semantic_window_contract_sha256": "94e4cbbaa211b98e03d670188b6f0de97fea9d6687f56da78ea3eda092f47029",
+  "semantic_candidate_inventory_sha256": "9eec9e80e1b39ee0f7695ae3194265bb1898ac6b3509d0d9bc1672d68b441156",
+  "selection_policy": "eight fixed 81-frame risk-stratified semantic windows from the six immutable Raw v2 Gate B parent clips",
+  "selected_indices": [
+    1,
+    49,
+    4825,
+    4841,
+    5127,
+    5409,
+    9494,
+    9495
+  ],
+  "samples": [
+    {
+      "index": 1,
+      "sample_id": "Task_289_assembly_mistake_detection_annotation_000000001",
+      "source_id": "nusar-2021_action_both_9011-b06b_9011_user_id_2021-02-01_154253::e1::window-00000",
+      "strata": ["process-start", "forced-core-boundary", "correct-only", "no-action"],
+      "selection_reason": "First canonical candidate; exercises source-start clamping and a forced core cut without padding or frame repetition.",
+      "viewing_cues": [
+        "The pair must contain exactly 81 aligned frames at 10 FPS.",
+        "The first source frame is retained and the forced core boundary remains inside the 8.1-second window.",
+        "No red MISTAKE state may be invented in this correct-only process."
+      ]
+    },
+    {
+      "index": 49,
+      "sample_id": "Task_289_assembly_mistake_detection_annotation_000000049",
+      "source_id": "nusar-2021_action_both_9011-b06b_9011_user_id_2021-02-01_154253::e1::window-00024",
+      "strata": ["process-end", "demonstration-tail", "stable-neutral-cut", "correct-only"],
+      "selection_reason": "Last window of the original tail-regression process; proves the official demonstration tail remains reachable after semantic segmentation.",
+      "viewing_cues": [
+        "The window must end on the actual assembly-process endpoint with no repeated padding frame.",
+        "The demonstration tail and its action labels must remain visible.",
+        "Input and Target must stay synchronized through the final frame."
+      ]
+    },
+    {
+      "index": 4825,
+      "sample_id": "Task_289_assembly_mistake_detection_annotation_000004825",
+      "source_id": "nusar-2021_action_both_9023-c09c_9023_user_id_2021-02-03_133550::e1::window-00005",
+      "strata": ["previous-one-is-mistake", "shouldnt-have-happened", "correction", "mistake-without-fine-action"],
+      "selection_reason": "Dense causal-risk window combining two rare mistake types, correction provenance, neutral spans, and mistakes without a fine label.",
+      "viewing_cues": [
+        "Red states must distinguish previous one is mistake from shouldn't have happened.",
+        "Correction frames must not be rendered as MISTAKE.",
+        "A red mistake may remain visible while the action field is a dash."
+      ]
+    },
+    {
+      "index": 4841,
+      "sample_id": "Task_289_assembly_mistake_detection_annotation_000004841",
+      "source_id": "nusar-2021_action_both_9023-c09c_9023_user_id_2021-02-03_133550::e1::window-00013",
+      "strata": ["wrong-position", "correction", "mistake-without-fine-action", "state-boundary-cut"],
+      "selection_reason": "Wrong-position window with both correction and no-fine-action boundary behavior.",
+      "viewing_cues": [
+        "The wrong-position text must fit without truncation.",
+        "Status changes must occur on the sampled official boundary, not a smoothed transition.",
+        "Both sides of each internal core boundary must retain at least 0.5 seconds of source context."
+      ]
+    },
+    {
+      "index": 5127,
+      "sample_id": "Task_289_assembly_mistake_detection_annotation_000005127",
+      "source_id": "nusar-2021_action_both_9024-b08b_9024_user_id_2021-02-23_150955::e2::window-00015",
+      "strata": ["e2-fallback", "shouldnt-have-happened", "mistake-without-fine-action"],
+      "selection_reason": "Rare minimum-available e2 view containing a source-defined mistake and a no-fine-action red span.",
+      "viewing_cues": [
+        "Metadata must identify e2 rather than silently substituting another ego view.",
+        "The monochrome source remains clear after 10 FPS sampling.",
+        "No-action mistake frames must keep the red error type and dash action field."
+      ]
+    },
+    {
+      "index": 5409,
+      "sample_id": "Task_289_assembly_mistake_detection_annotation_000005409",
+      "source_id": "nusar-2021_action_both_9024-c13b_9024_user_id_2021-02-23_150503::e2::window-00019",
+      "strata": ["e2-fallback", "five-overlapping-actions", "correct-only", "no-neutral-frame"],
+      "selection_reason": "Maximum observed five-way fine-action concurrency in the repaired e2 Raw clip.",
+      "viewing_cues": [
+        "All five simultaneous action labels must remain present and legible.",
+        "The status stays green because this window contains no released mistake.",
+        "The repaired Raw container must still map to exactly 81 sampled frames."
+      ]
+    },
+    {
+      "index": 9494,
+      "sample_id": "Task_289_assembly_mistake_detection_annotation_000009494",
+      "source_id": "nusar-2021_action_both_9034-a31_9034_user_id_2021-02-23_171931::v3::window-00011",
+      "strata": ["static-v3", "wrong-order", "correction", "paired-view"],
+      "selection_reason": "Static half of one exact same-process/window cross-view pair with wrong-order and correction states.",
+      "viewing_cues": [
+        "The static view must show the same sampled timeline and state sequence as its paired ego view.",
+        "Wrong-order frames are red while correction remains non-red.",
+        "The top bar must not obscure the lower assembly workspace."
+      ]
+    },
+    {
+      "index": 9495,
+      "sample_id": "Task_289_assembly_mistake_detection_annotation_000009495",
+      "source_id": "nusar-2021_action_both_9034-a31_9034_user_id_2021-02-23_171931::e1::window-00011",
+      "strata": ["egocentric-e1", "wrong-order", "correction", "paired-view"],
+      "selection_reason": "Egocentric half of the exact same-process/window cross-view pair.",
+      "viewing_cues": [
+        "The e1 clip must use the same source-frame indices and status sequence as sample 9494.",
+        "Action text and error type must remain legible against the monochrome ego view.",
+        "Nothing below the top bar may change perceptibly."
+      ]
+    }
+  ]
+}

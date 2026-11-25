@@ -1,0 +1,17 @@
+[build-system]
+requires = ["hatchling==1.27.0"]
+build-backend = "hatchling.build"
+
+[project]
+name = "videoeval-core"
+version = "0.1.0"
+description = "GPT-as-Judge evaluation against the supplied task Core"
+requires-python = ">=3.11"
+dependencies = ["v2v-gpt-judge==0.1.0"]
+
+[project.entry-points."videoeval.protocols"]
+gpt-as-judge = "videoeval_core.protocol:GPTAsJudgeProtocol"
+core-only = "videoeval_core.protocol:CoreOnlyProtocol"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/videoeval_core"]

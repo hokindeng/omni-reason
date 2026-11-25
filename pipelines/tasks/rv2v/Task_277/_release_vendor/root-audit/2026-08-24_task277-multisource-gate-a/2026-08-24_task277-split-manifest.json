@@ -1,0 +1,487 @@
+{
+  "artifact": "multi-source-sequence-split-manifest",
+  "workflow": "engineering-workflow/3.5.1",
+  "task": {
+    "id": "Task_277",
+    "name": "event_guided_rgb_video_continuation",
+    "modality": "rv2v"
+  },
+  "split_unit": "source dataset + source family; every sequence and related route family stays in one split",
+  "official_test_used": false,
+  "counts": {
+    "combined": {
+      "train": 1300,
+      "val": 209,
+      "test": 164
+    },
+    "dsec": {
+      "train": 493,
+      "val": 66,
+      "test": 63
+    },
+    "m3ed": {
+      "train": 807,
+      "val": 143,
+      "test": 101
+    }
+  },
+  "records": [
+    {
+      "source_id": "dsec",
+      "source_dataset": "DSEC",
+      "source_family": "interlaken_00",
+      "sequence": "interlaken_00_c",
+      "split": "train",
+      "unit_count": 6
+    },
+    {
+      "source_id": "dsec",
+      "source_dataset": "DSEC",
+      "source_family": "interlaken_00",
+      "sequence": "interlaken_00_d",
+      "split": "train",
+      "unit_count": 24
+    },
+    {
+      "source_id": "dsec",
+      "source_dataset": "DSEC",
+      "source_family": "interlaken_00",
+      "sequence": "interlaken_00_e",
+      "split": "train",
+      "unit_count": 24
+    },
+    {
+      "source_id": "dsec",
+      "source_dataset": "DSEC",
+      "source_family": "interlaken_00",
+      "sequence": "interlaken_00_f",
+      "split": "train",
+      "unit_count": 18
+    },
+    {
+      "source_id": "dsec",
+      "source_dataset": "DSEC",
+      "source_family": "interlaken_00",
+      "sequence": "interlaken_00_g",
+      "split": "train",
+      "unit_count": 16
+    },
+    {
+      "source_id": "dsec",
+      "source_dataset": "DSEC",
+      "source_family": "thun_00",
+      "sequence": "thun_00_a",
+      "split": "test",
+      "unit_count": 2
+    },
+    {
+      "source_id": "dsec",
+      "source_dataset": "DSEC",
+      "source_family": "zurich_city_00",
+      "sequence": "zurich_city_00_a",
+      "split": "train",
+      "unit_count": 11
+    },
+    {
+      "source_id": "dsec",
+      "source_dataset": "DSEC",
+      "source_family": "zurich_city_00",
+      "sequence": "zurich_city_00_b",
+      "split": "train",
+      "unit_count": 17
+    },
+    {
+      "source_id": "dsec",
+      "source_dataset": "DSEC",
+      "source_family": "zurich_city_01",
+      "sequence": "zurich_city_01_a",
+      "split": "train",
+      "unit_count": 8
+    },
+    {
+      "source_id": "dsec",
+      "source_dataset": "DSEC",
+      "source_family": "zurich_city_01",
+      "sequence": "zurich_city_01_b",
+      "split": "train",
+      "unit_count": 16
+    },
+    {
+      "source_id": "dsec",
+      "source_dataset": "DSEC",
+      "source_family": "zurich_city_01",
+      "sequence": "zurich_city_01_c",
+      "split": "train",
+      "unit_count": 11
+    },
+    {
+      "source_id": "dsec",
+      "source_dataset": "DSEC",
+      "source_family": "zurich_city_01",
+      "sequence": "zurich_city_01_d",
+      "split": "train",
+      "unit_count": 9
+    },
+    {
+      "source_id": "dsec",
+      "source_dataset": "DSEC",
+      "source_family": "zurich_city_01",
+      "sequence": "zurich_city_01_e",
+      "split": "train",
+      "unit_count": 24
+    },
+    {
+      "source_id": "dsec",
+      "source_dataset": "DSEC",
+      "source_family": "zurich_city_01",
+      "sequence": "zurich_city_01_f",
+      "split": "train",
+      "unit_count": 19
+    },
+    {
+      "source_id": "dsec",
+      "source_dataset": "DSEC",
+      "source_family": "zurich_city_02",
+      "sequence": "zurich_city_02_a",
+      "split": "train",
+      "unit_count": 2
+    },
+    {
+      "source_id": "dsec",
+      "source_dataset": "DSEC",
+      "source_family": "zurich_city_02",
+      "sequence": "zurich_city_02_b",
+      "split": "train",
+      "unit_count": 14
+    },
+    {
+      "source_id": "dsec",
+      "source_dataset": "DSEC",
+      "source_family": "zurich_city_02",
+      "sequence": "zurich_city_02_c",
+      "split": "train",
+      "unit_count": 35
+    },
+    {
+      "source_id": "dsec",
+      "source_dataset": "DSEC",
+      "source_family": "zurich_city_02",
+      "sequence": "zurich_city_02_d",
+      "split": "train",
+      "unit_count": 22
+    },
+    {
+      "source_id": "dsec",
+      "source_dataset": "DSEC",
+      "source_family": "zurich_city_02",
+      "sequence": "zurich_city_02_e",
+      "split": "train",
+      "unit_count": 22
+    },
+    {
+      "source_id": "dsec",
+      "source_dataset": "DSEC",
+      "source_family": "zurich_city_03",
+      "sequence": "zurich_city_03_a",
+      "split": "test",
+      "unit_count": 10
+    },
+    {
+      "source_id": "dsec",
+      "source_dataset": "DSEC",
+      "source_family": "zurich_city_04",
+      "sequence": "zurich_city_04_a",
+      "split": "train",
+      "unit_count": 8
+    },
+    {
+      "source_id": "dsec",
+      "source_dataset": "DSEC",
+      "source_family": "zurich_city_04",
+      "sequence": "zurich_city_04_b",
+      "split": "train",
+      "unit_count": 3
+    },
+    {
+      "source_id": "dsec",
+      "source_dataset": "DSEC",
+      "source_family": "zurich_city_04",
+      "sequence": "zurich_city_04_c",
+      "split": "train",
+      "unit_count": 14
+    },
+    {
+      "source_id": "dsec",
+      "source_dataset": "DSEC",
+      "source_family": "zurich_city_04",
+      "sequence": "zurich_city_04_d",
+      "split": "train",
+      "unit_count": 11
+    },
+    {
+      "source_id": "dsec",
+      "source_dataset": "DSEC",
+      "source_family": "zurich_city_04",
+      "sequence": "zurich_city_04_e",
+      "split": "train",
+      "unit_count": 3
+    },
+    {
+      "source_id": "dsec",
+      "source_dataset": "DSEC",
+      "source_family": "zurich_city_04",
+      "sequence": "zurich_city_04_f",
+      "split": "train",
+      "unit_count": 10
+    },
+    {
+      "source_id": "dsec",
+      "source_dataset": "DSEC",
+      "source_family": "zurich_city_05",
+      "sequence": "zurich_city_05_a",
+      "split": "train",
+      "unit_count": 21
+    },
+    {
+      "source_id": "dsec",
+      "source_dataset": "DSEC",
+      "source_family": "zurich_city_05",
+      "sequence": "zurich_city_05_b",
+      "split": "train",
+      "unit_count": 19
+    },
+    {
+      "source_id": "dsec",
+      "source_dataset": "DSEC",
+      "source_family": "zurich_city_06",
+      "sequence": "zurich_city_06_a",
+      "split": "train",
+      "unit_count": 18
+    },
+    {
+      "source_id": "dsec",
+      "source_dataset": "DSEC",
+      "source_family": "zurich_city_07",
+      "sequence": "zurich_city_07_a",
+      "split": "train",
+      "unit_count": 17
+    },
+    {
+      "source_id": "dsec",
+      "source_dataset": "DSEC",
+      "source_family": "zurich_city_08",
+      "sequence": "zurich_city_08_a",
+      "split": "val",
+      "unit_count": 9
+    },
+    {
+      "source_id": "dsec",
+      "source_dataset": "DSEC",
+      "source_family": "zurich_city_09",
+      "sequence": "zurich_city_09_a",
+      "split": "train",
+      "unit_count": 22
+    },
+    {
+      "source_id": "dsec",
+      "source_dataset": "DSEC",
+      "source_family": "zurich_city_09",
+      "sequence": "zurich_city_09_b",
+      "split": "train",
+      "unit_count": 4
+    },
+    {
+      "source_id": "dsec",
+      "source_dataset": "DSEC",
+      "source_family": "zurich_city_09",
+      "sequence": "zurich_city_09_c",
+      "split": "train",
+      "unit_count": 16
+    },
+    {
+      "source_id": "dsec",
+      "source_dataset": "DSEC",
+      "source_family": "zurich_city_09",
+      "sequence": "zurich_city_09_d",
+      "split": "train",
+      "unit_count": 20
+    },
+    {
+      "source_id": "dsec",
+      "source_dataset": "DSEC",
+      "source_family": "zurich_city_09",
+      "sequence": "zurich_city_09_e",
+      "split": "train",
+      "unit_count": 9
+    },
+    {
+      "source_id": "dsec",
+      "source_dataset": "DSEC",
+      "source_family": "zurich_city_10",
+      "sequence": "zurich_city_10_a",
+      "split": "val",
+      "unit_count": 28
+    },
+    {
+      "source_id": "dsec",
+      "source_dataset": "DSEC",
+      "source_family": "zurich_city_10",
+      "sequence": "zurich_city_10_b",
+      "split": "val",
+      "unit_count": 29
+    },
+    {
+      "source_id": "dsec",
+      "source_dataset": "DSEC",
+      "source_family": "zurich_city_11",
+      "sequence": "zurich_city_11_a",
+      "split": "test",
+      "unit_count": 5
+    },
+    {
+      "source_id": "dsec",
+      "source_dataset": "DSEC",
+      "source_family": "zurich_city_11",
+      "sequence": "zurich_city_11_b",
+      "split": "test",
+      "unit_count": 23
+    },
+    {
+      "source_id": "dsec",
+      "source_dataset": "DSEC",
+      "source_family": "zurich_city_11",
+      "sequence": "zurich_city_11_c",
+      "split": "test",
+      "unit_count": 23
+    },
+    {
+      "source_id": "m3ed",
+      "source_dataset": "M3ED",
+      "source_family": "m3ed:city_hall",
+      "sequence": "car_urban_day_city_hall",
+      "split": "val",
+      "unit_count": 73
+    },
+    {
+      "source_id": "m3ed",
+      "source_dataset": "M3ED",
+      "source_family": "m3ed:city_hall",
+      "sequence": "car_urban_night_city_hall",
+      "split": "val",
+      "unit_count": 70
+    },
+    {
+      "source_id": "m3ed",
+      "source_dataset": "M3ED",
+      "source_family": "m3ed:forest_into_ponds",
+      "sequence": "car_forest_into_ponds_long",
+      "split": "train",
+      "unit_count": 104
+    },
+    {
+      "source_id": "m3ed",
+      "source_dataset": "M3ED",
+      "source_family": "m3ed:forest_into_ponds",
+      "sequence": "car_forest_into_ponds_short",
+      "split": "train",
+      "unit_count": 50
+    },
+    {
+      "source_id": "m3ed",
+      "source_dataset": "M3ED",
+      "source_family": "m3ed:forest_sand",
+      "sequence": "car_forest_sand_1",
+      "split": "test",
+      "unit_count": 38
+    },
+    {
+      "source_id": "m3ed",
+      "source_dataset": "M3ED",
+      "source_family": "m3ed:forest_tree_tunnel",
+      "sequence": "car_forest_tree_tunnel",
+      "split": "test",
+      "unit_count": 30
+    },
+    {
+      "source_id": "m3ed",
+      "source_dataset": "M3ED",
+      "source_family": "m3ed:horse",
+      "sequence": "car_urban_day_horse",
+      "split": "train",
+      "unit_count": 6
+    },
+    {
+      "source_id": "m3ed",
+      "source_dataset": "M3ED",
+      "source_family": "m3ed:penno_big_loop",
+      "sequence": "car_urban_day_penno_big_loop",
+      "split": "train",
+      "unit_count": 77
+    },
+    {
+      "source_id": "m3ed",
+      "source_dataset": "M3ED",
+      "source_family": "m3ed:penno_big_loop",
+      "sequence": "car_urban_night_penno_big_loop",
+      "split": "train",
+      "unit_count": 81
+    },
+    {
+      "source_id": "m3ed",
+      "source_dataset": "M3ED",
+      "source_family": "m3ed:penno_small_loop",
+      "sequence": "car_urban_day_penno_small_loop",
+      "split": "test",
+      "unit_count": 10
+    },
+    {
+      "source_id": "m3ed",
+      "source_dataset": "M3ED",
+      "source_family": "m3ed:penno_small_loop",
+      "sequence": "car_urban_night_penno_small_loop",
+      "split": "test",
+      "unit_count": 11
+    },
+    {
+      "source_id": "m3ed",
+      "source_dataset": "M3ED",
+      "source_family": "m3ed:penno_small_loop",
+      "sequence": "car_urban_night_penno_small_loop_darker",
+      "split": "test",
+      "unit_count": 12
+    },
+    {
+      "source_id": "m3ed",
+      "source_dataset": "M3ED",
+      "source_family": "m3ed:rittenhouse",
+      "sequence": "car_urban_day_rittenhouse",
+      "split": "train",
+      "unit_count": 96
+    },
+    {
+      "source_id": "m3ed",
+      "source_dataset": "M3ED",
+      "source_family": "m3ed:rittenhouse",
+      "sequence": "car_urban_night_rittenhouse",
+      "split": "train",
+      "unit_count": 101
+    },
+    {
+      "source_id": "m3ed",
+      "source_dataset": "M3ED",
+      "source_family": "m3ed:ucity_small_loop",
+      "sequence": "car_urban_day_ucity_small_loop",
+      "split": "train",
+      "unit_count": 166
+    },
+    {
+      "source_id": "m3ed",
+      "source_dataset": "M3ED",
+      "source_family": "m3ed:ucity_small_loop",
+      "sequence": "car_urban_night_ucity_small_loop",
+      "split": "train",
+      "unit_count": 126
+    }
+  ],
+  "status": "PASS"
+}

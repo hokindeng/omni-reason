@@ -1,0 +1,197 @@
+{
+  "schema_version": "task355-gate-b-selection/1",
+  "source_inventory_sha256": "5873fd659e19708c3d0145b13e6ae14989f730562215eb774f8deaa2b434c1c5",
+  "selection_rule": "Eight distinct labels covering caption length, compound formatting, participant-count extrema, tar-size extrema, and the middle vocabulary cell; source positions rotate early/late/middle and prefer distinct anonymous participants.",
+  "samples": [
+    {
+      "ordinal": 2760,
+      "sample_id": "Task_355_reference_guided_isolated_sign_word_caption_overlay_000002760",
+      "source_sample_id": "up/4a.6001-up-2022_12_14_14_41_44.611-0.mp4",
+      "display_label": "UP",
+      "anonymous_participant_id": "4a.6001",
+      "strata": [
+        "shortest-caption",
+        "label:up",
+        "caption-chars:2",
+        "participant-count:31",
+        "official-game-train"
+      ],
+      "selection_reason": "Shortest frozen caption",
+      "viewing_cues": [
+        "Read the exact official English word in the Prompt and match it to the Target caption.",
+        "Confirm Input and Target remain synchronized for the entire isolated sign.",
+        "Inspect the area above the bottom caption for any unintended scene change."
+      ]
+    },
+    {
+      "ordinal": 2270,
+      "sample_id": "Task_355_reference_guided_isolated_sign_word_caption_overlay_000002270",
+      "source_sample_id": "refrigerator/gtsignstudy4a.8049-refrigerator-2023_01_26_07_07_46.989-0.mp4",
+      "display_label": "REFRIGERATOR",
+      "anonymous_participant_id": "gtsignstudy4a.8049",
+      "strata": [
+        "longest-caption",
+        "label:refrigerator",
+        "caption-chars:12",
+        "participant-count:17",
+        "official-game-train"
+      ],
+      "selection_reason": "Longest single-word frozen caption",
+      "viewing_cues": [
+        "Read the exact official English word in the Prompt and match it to the Target caption.",
+        "Confirm Input and Target remain synchronized for the entire isolated sign.",
+        "Inspect the area above the bottom caption for any unintended scene change."
+      ]
+    },
+    {
+      "ordinal": 1148,
+      "sample_id": "Task_355_reference_guided_isolated_sign_word_caption_overlay_000001148",
+      "source_sample_id": "glasswindow/4a.8028-glasswindow-2023_01_10_15_10_43.540-1.mp4",
+      "display_label": "GLASS / WINDOW",
+      "anonymous_participant_id": "4a.8028",
+      "strata": [
+        "compound-caption",
+        "label:glasswindow",
+        "caption-chars:14",
+        "participant-count:18",
+        "official-game-train"
+      ],
+      "selection_reason": "Compound-word formatting override",
+      "viewing_cues": [
+        "Read the exact official English word in the Prompt and match it to the Target caption.",
+        "Confirm Input and Target remain synchronized for the entire isolated sign.",
+        "Inspect the area above the bottom caption for any unintended scene change."
+      ]
+    },
+    {
+      "ordinal": 840,
+      "sample_id": "Task_355_reference_guided_isolated_sign_word_caption_overlay_000000840",
+      "source_sample_id": "every/4a.7003-every-2023_01_01_13_46_41.848-0.mp4",
+      "display_label": "EVERY",
+      "anonymous_participant_id": "4a.7003",
+      "strata": [
+        "fewest-participants",
+        "label:every",
+        "caption-chars:5",
+        "participant-count:14",
+        "official-game-train"
+      ],
+      "selection_reason": "Fewest represented source participants",
+      "viewing_cues": [
+        "Read the exact official English word in the Prompt and match it to the Target caption.",
+        "Confirm Input and Target remain synchronized for the entire isolated sign.",
+        "Inspect the area above the bottom caption for any unintended scene change."
+      ]
+    },
+    {
+      "ordinal": 90,
+      "sample_id": "Task_355_reference_guided_isolated_sign_word_caption_overlay_000000090",
+      "source_sample_id": "another/gtsignstudy4a.8050-another-2023_01_27_16_02_03.933-0.mp4",
+      "display_label": "ANOTHER",
+      "anonymous_participant_id": "gtsignstudy4a.8050",
+      "strata": [
+        "most-participants",
+        "label:another",
+        "caption-chars:7",
+        "participant-count:31",
+        "official-game-train"
+      ],
+      "selection_reason": "Most represented source participants",
+      "viewing_cues": [
+        "Read the exact official English word in the Prompt and match it to the Target caption.",
+        "Confirm Input and Target remain synchronized for the entire isolated sign.",
+        "Inspect the area above the bottom caption for any unintended scene change."
+      ]
+    },
+    {
+      "ordinal": 2913,
+      "sample_id": "Task_355_reference_guided_isolated_sign_word_caption_overlay_000002913",
+      "source_sample_id": "why/4a.8030-why-2023_01_26_19_41_22.980-0.mp4",
+      "display_label": "WHY",
+      "anonymous_participant_id": "4a.8030",
+      "strata": [
+        "smallest-tar",
+        "label:why",
+        "caption-chars:3",
+        "participant-count:23",
+        "official-game-train"
+      ],
+      "selection_reason": "Smallest immutable source tar",
+      "viewing_cues": [
+        "Read the exact official English word in the Prompt and match it to the Target caption.",
+        "Confirm Input and Target remain synchronized for the entire isolated sign.",
+        "Inspect the area above the bottom caption for any unintended scene change."
+      ]
+    },
+    {
+      "ordinal": 662,
+      "sample_id": "Task_355_reference_guided_isolated_sign_word_caption_overlay_000000662",
+      "source_sample_id": "dance/4a.7005-dance-2022_12_19_18_09_34.143-0.mp4",
+      "display_label": "DANCE",
+      "anonymous_participant_id": "4a.7005",
+      "strata": [
+        "largest-tar",
+        "label:dance",
+        "caption-chars:5",
+        "participant-count:31",
+        "official-game-train"
+      ],
+      "selection_reason": "Largest immutable source tar",
+      "viewing_cues": [
+        "Read the exact official English word in the Prompt and match it to the Target caption.",
+        "Confirm Input and Target remain synchronized for the entire isolated sign.",
+        "Inspect the area above the bottom caption for any unintended scene change."
+      ]
+    },
+    {
+      "ordinal": 1556,
+      "sample_id": "Task_355_reference_guided_isolated_sign_word_caption_overlay_000001556",
+      "source_sample_id": "jeans/gtsignstudy4a.8048-jeans-2023_01_27_15_42_53.445-0.mp4",
+      "display_label": "JEANS",
+      "anonymous_participant_id": "gtsignstudy4a.8048",
+      "strata": [
+        "middle-vocabulary",
+        "label:jeans",
+        "caption-chars:5",
+        "participant-count:18",
+        "official-game-train"
+      ],
+      "selection_reason": "Middle alphabetic vocabulary cell",
+      "viewing_cues": [
+        "Read the exact official English word in the Prompt and match it to the Target caption.",
+        "Confirm Input and Target remain synchronized for the entire isolated sign.",
+        "Inspect the area above the bottom caption for any unintended scene change."
+      ]
+    }
+  ],
+  "coverage_counts": {
+    "caption-chars:12": 1,
+    "caption-chars:14": 1,
+    "caption-chars:2": 1,
+    "caption-chars:3": 1,
+    "caption-chars:5": 3,
+    "caption-chars:7": 1,
+    "compound-caption": 1,
+    "fewest-participants": 1,
+    "label:another": 1,
+    "label:dance": 1,
+    "label:every": 1,
+    "label:glasswindow": 1,
+    "label:jeans": 1,
+    "label:refrigerator": 1,
+    "label:up": 1,
+    "label:why": 1,
+    "largest-tar": 1,
+    "longest-caption": 1,
+    "middle-vocabulary": 1,
+    "most-participants": 1,
+    "official-game-train": 8,
+    "participant-count:14": 1,
+    "participant-count:17": 1,
+    "participant-count:18": 2,
+    "participant-count:23": 1,
+    "participant-count:31": 3,
+    "shortest-caption": 1,
+    "smallest-tar": 1
+  }
+}

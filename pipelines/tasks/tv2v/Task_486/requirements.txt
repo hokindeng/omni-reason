@@ -1,0 +1,2 @@
+# EC2 Linux / CPython 3.9; complete tested dependency pins
+-r requirements-lock.txt

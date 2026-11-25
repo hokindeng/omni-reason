@@ -1,0 +1,6 @@
+boto3==1.40.76
+huggingface_hub==1.26.0
+imageio-ffmpeg==0.6.0
+numpy==2.3.3
+Pillow==12.3.0
+requests==2.34.2

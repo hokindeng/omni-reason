@@ -1,0 +1,163 @@
+{
+  "schema_version": "task40-construction-prompt-policy/1.0.0",
+  "source": {
+    "dataset": "ChronoMagic",
+    "caption_uri": "s3://__OMNI_TV2V_BUCKET__/raw/taxonomy/Task_40_metamorphic_timelapse_prediction/ChronoMagic/caption/ChronoMagic_train.csv",
+    "upstream_revision": "381c7958895f40ae49ff2fd4060ae1fe9e5247f6"
+  },
+  "selection": "Exhaustive owner-reviewed virtual-construction IDs among the v3-ledger continuous pool. Prompt end states are normalized only from the authoritative retained source caption; absent or ambiguous end states are excluded.",
+  "entries": {
+    "1PeCokM0GsM_0010": {
+      "disposition": "prompt",
+      "end_state": "a completed modern Minecraft house surrounded by fully developed landscaping"
+    },
+    "1PeCokM0GsM_0011": {
+      "disposition": "prompt",
+      "end_state": "a completed Minecraft tree structure with a dense, symmetrical canopy"
+    },
+    "1PeCokM0GsM_0016": {
+      "disposition": "exclude",
+      "exclusion_reason": "source caption reports a static interior with no construction progress"
+    },
+    "1PeCokM0GsM_0019": {
+      "disposition": "prompt",
+      "end_state": "a completed Minecraft modern bathroom containing a toilet and sink against stone walls"
+    },
+    "1PeCokM0GsM_0027": {
+      "disposition": "exclude",
+      "exclusion_reason": "source caption reports no significant furnishing or room-decor change"
+    },
+    "1PeCokM0GsM_0028": {
+      "disposition": "exclude",
+      "exclusion_reason": "source caption reports no visible construction progress"
+    },
+    "1PeCokM0GsM_0029": {
+      "disposition": "exclude",
+      "exclusion_reason": "source caption reports no visible sofa or room construction progress"
+    },
+    "1T19DzTG38A_0001": {
+      "disposition": "prompt",
+      "end_state": "a near-complete tiered Minecraft space rocket with a defined upper stage"
+    },
+    "1T19DzTG38A_0002": {
+      "disposition": "prompt",
+      "end_state": "a launched Minecraft rocket ascending above its nighttime launch pad"
+    },
+    "1T19DzTG38A_0003": {
+      "disposition": "prompt",
+      "end_state": "a fully constructed Minecraft space rocket against a starry backdrop"
+    },
+    "1T19DzTG38A_0007": {
+      "disposition": "prompt",
+      "end_state": "a complete tall Minecraft rocket-like structure"
+    },
+    "1T19DzTG38A_0008": {
+      "disposition": "exclude",
+      "exclusion_reason": "source caption reports a paused build with no visible end-state change"
+    },
+    "1aQwWJGt9vU_0001": {
+      "disposition": "prompt",
+      "end_state": "a tall, complex Minecraft Ocean Stone Island surrounded by patterned ocean floor"
+    },
+    "1dGiOGpUczk_0002": {
+      "disposition": "prompt",
+      "end_state": "a near-complete tall and thick Minecraft ocean volcano island structure"
+    },
+    "1dGiOGpUczk_0003": {
+      "disposition": "prompt",
+      "end_state": "a fully developed solid Minecraft ocean volcano island"
+    },
+    "1dGiOGpUczk_0006": {
+      "disposition": "prompt",
+      "end_state": "a fully formed intricate Minecraft volcanic island"
+    },
+    "1dGiOGpUczk_0011": {
+      "disposition": "prompt",
+      "end_state": "a Minecraft ocean volcano island with its finishing touches and adjacent grown tree"
+    },
+    "2OSt5VAqR94_0006": {
+      "disposition": "prompt",
+      "end_state": "a completed Minecraft fortress tower capped in teal"
+    },
+    "2QXO1MCFKx4_0006": {
+      "disposition": "prompt",
+      "end_state": "a finished modern Minecraft house with a path and mature landscaping"
+    },
+    "2vv6HbjhhZY_0001": {
+      "disposition": "prompt",
+      "end_state": "a near-complete detailed Minecraft UFO"
+    },
+    "3EWMAzWCEnk_0005": {
+      "disposition": "exclude",
+      "exclusion_reason": "source caption reports no visible progress beyond the initial foundation"
+    },
+    "3Ju-AAw2ZDs_0003": {
+      "disposition": "prompt",
+      "end_state": "a fully constructed Minecraft hot-air balloon"
+    },
+    "3URe1DDrv50_0017_0001": {
+      "disposition": "prompt",
+      "end_state": "an active completed Minecraft factory interior with assembled equipment"
+    },
+    "3eBTyCnxnkg_0002": {
+      "disposition": "prompt",
+      "end_state": "a completed Minecraft Christmas market with buildings, walls, decorations, and a tree"
+    },
+    "3eBTyCnxnkg_0004": {
+      "disposition": "prompt",
+      "end_state": "a completed festive Minecraft Christmas market with stalls and decorative details"
+    },
+    "3eBTyCnxnkg_0015": {
+      "disposition": "prompt",
+      "end_state": "a Minecraft sausage stand whose completed sign reads 20 FOOT SAUSAGE"
+    },
+    "3eBTyCnxnkg_0031": {
+      "disposition": "prompt",
+      "end_state": "a fully decorated Minecraft Christmas market with stalls and a central tree"
+    },
+    "G6yUzF6Iyt4": {
+      "disposition": "prompt",
+      "end_state": "a completed fortified Minecraft Mountain Castle Village with roofs, walls, and towers"
+    },
+    "J2zexjYMEx4": {
+      "disposition": "prompt",
+      "end_state": "a fully completed detailed Kenshin pixel-art character in Minecraft"
+    },
+    "MGJzwu6q4UM": {
+      "disposition": "prompt",
+      "end_state": "a completed pixel-art Rock Lee face with detailed hair and facial features"
+    },
+    "StQ_UfJdsYE": {
+      "disposition": "prompt",
+      "end_state": "a complete anime-style pixel-art character face"
+    },
+    "_J1WzSvrJWo_0002_0001": {
+      "disposition": "prompt",
+      "end_state": "a completed detailed virtual building with a finished roof"
+    },
+    "_J1WzSvrJWo_0003": {
+      "disposition": "prompt",
+      "end_state": "a completed detailed virtual tower with an architectural roof"
+    },
+    "_prvs8c0XPo_0001": {
+      "disposition": "prompt",
+      "end_state": "a vibrant completed Minecraft waterfront village with paths, buildings, docks, and ships"
+    },
+    "ac5ZEZ-L1qg": {
+      "disposition": "prompt",
+      "end_state": "a fully developed Minecraft Medieval Sea Town with buildings and landscaping"
+    },
+    "euThCp4lru4": {
+      "disposition": "prompt",
+      "end_state": "a completed Wanda-style pixel-art head with black hair, green eyes, and a detailed face"
+    },
+    "vYuhYShG7RA": {
+      "disposition": "prompt",
+      "end_state": "a completed Minecraft Barnyard Production Outpost with fortified walls and a moat"
+    },
+    "womyhq5FNcI": {
+      "disposition": "prompt",
+      "end_state": "a near-complete Minecraft castle with raised walls, ornamentation, and internal divisions"
+    }
+  }
+}

@@ -1,0 +1,511 @@
+{
+  "schema_version": "task537-semantic-label-legend/1",
+  "source_map_sha256": "fe7cf411901d257542ee1052a08d7b35f07954f2929ab9cd4cba11f4a704f572",
+  "color_encoding": "RGB8; task-wide deterministic palette; no interpolation",
+  "labels": [
+    {
+      "id": 1,
+      "class_name": "sink",
+      "rgb": [
+        73,
+        151,
+        199
+      ]
+    },
+    {
+      "id": 6,
+      "class_name": "airconditioner",
+      "rgb": [
+        182,
+        138,
+        170
+      ]
+    },
+    {
+      "id": 7,
+      "class_name": "log",
+      "rgb": [
+        255,
+        33,
+        113
+      ]
+    },
+    {
+      "id": 8,
+      "class_name": "electricburner",
+      "rgb": [
+        72,
+        184,
+        56
+      ]
+    },
+    {
+      "id": 9,
+      "class_name": "drawer",
+      "rgb": [
+        145,
+        79,
+        255
+      ]
+    },
+    {
+      "id": 16,
+      "class_name": "z",
+      "rgb": [
+        144,
+        112,
+        112
+      ]
+    },
+    {
+      "id": 23,
+      "class_name": "cupboard",
+      "rgb": [
+        143,
+        145,
+        225
+      ]
+    },
+    {
+      "id": 27,
+      "class_name": "carpet",
+      "rgb": [
+        179,
+        237,
+        253
+      ]
+    },
+    {
+      "id": 28,
+      "class_name": "floor",
+      "rgb": [
+        252,
+        132,
+        196
+      ]
+    },
+    {
+      "id": 31,
+      "class_name": "toilet",
+      "rgb": [
+        215,
+        73,
+        25
+      ]
+    },
+    {
+      "id": 33,
+      "class_name": "utensils",
+      "rgb": [
+        105,
+        119,
+        167
+      ]
+    },
+    {
+      "id": 34,
+      "class_name": "television",
+      "rgb": [
+        178,
+        14,
+        110
+      ]
+    },
+    {
+      "id": 36,
+      "class_name": "box",
+      "rgb": [
+        68,
+        60,
+        252
+      ]
+    },
+    {
+      "id": 48,
+      "class_name": "switch",
+      "rgb": [
+        176,
+        80,
+        80
+      ]
+    },
+    {
+      "id": 49,
+      "class_name": "socket",
+      "rgb": [
+        249,
+        231,
+        23
+      ]
+    },
+    {
+      "id": 59,
+      "class_name": "bookend",
+      "rgb": [
+        211,
+        205,
+        221
+      ]
+    },
+    {
+      "id": 60,
+      "class_name": "mirror",
+      "rgb": [
+        28,
+        100,
+        164
+      ]
+    },
+    {
+      "id": 64,
+      "class_name": "book",
+      "rgb": [
+        64,
+        192,
+        192
+      ]
+    },
+    {
+      "id": 65,
+      "class_name": "fridge",
+      "rgb": [
+        137,
+        87,
+        135
+      ]
+    },
+    {
+      "id": 69,
+      "class_name": "plate",
+      "rgb": [
+        173,
+        179,
+        163
+      ]
+    },
+    {
+      "id": 70,
+      "class_name": "ground",
+      "rgb": [
+        246,
+        74,
+        106
+      ]
+    },
+    {
+      "id": 72,
+      "class_name": "board",
+      "rgb": [
+        136,
+        120,
+        248
+      ]
+    },
+    {
+      "id": 74,
+      "class_name": "table",
+      "rgb": [
+        26,
+        166,
+        134
+      ]
+    },
+    {
+      "id": 87,
+      "class_name": "shelf",
+      "rgb": [
+        207,
+        81,
+        161
+      ]
+    },
+    {
+      "id": 90,
+      "class_name": "support",
+      "rgb": [
+        170,
+        22,
+        246
+      ]
+    },
+    {
+      "id": 92,
+      "class_name": "window",
+      "rgb": [
+        60,
+        68,
+        132
+      ]
+    },
+    {
+      "id": 106,
+      "class_name": "stump",
+      "rgb": [
+        58,
+        134,
+        102
+      ]
+    },
+    {
+      "id": 109,
+      "class_name": "teapot",
+      "rgb": [
+        21,
+        75,
+        187
+      ]
+    },
+    {
+      "id": 115,
+      "class_name": "wall",
+      "rgb": [
+        203,
+        213,
+        101
+      ]
+    },
+    {
+      "id": 116,
+      "class_name": "door",
+      "rgb": [
+        20,
+        108,
+        44
+      ]
+    },
+    {
+      "id": 119,
+      "class_name": "vase",
+      "rgb": [
+        239,
+        49,
+        129
+      ]
+    },
+    {
+      "id": 123,
+      "class_name": "plant",
+      "rgb": [
+        19,
+        141,
+        157
+      ]
+    },
+    {
+      "id": 125,
+      "class_name": "tree",
+      "rgb": [
+        165,
+        187,
+        43
+      ]
+    },
+    {
+      "id": 129,
+      "class_name": "stair",
+      "rgb": [
+        201,
+        23,
+        71
+      ]
+    },
+    {
+      "id": 132,
+      "class_name": "rafter",
+      "rgb": [
+        164,
+        220,
+        156
+      ]
+    },
+    {
+      "id": 143,
+      "class_name": "lamp",
+      "rgb": [
+        199,
+        89,
+        41
+      ]
+    },
+    {
+      "id": 146,
+      "class_name": "cup",
+      "rgb": [
+        162,
+        30,
+        126
+      ]
+    },
+    {
+      "id": 157,
+      "class_name": "pillow",
+      "rgb": [
+        197,
+        155,
+        11
+      ]
+    },
+    {
+      "id": 160,
+      "class_name": "cuttingboard",
+      "rgb": [
+        160,
+        96,
+        96
+      ]
+    },
+    {
+      "id": 161,
+      "class_name": "metalrail",
+      "rgb": [
+        233,
+        247,
+        39
+      ]
+    },
+    {
+      "id": 171,
+      "class_name": "lightswitch",
+      "rgb": [
+        195,
+        221,
+        237
+      ]
+    },
+    {
+      "id": 175,
+      "class_name": "rock",
+      "rgb": [
+        231,
+        57,
+        9
+      ]
+    },
+    {
+      "id": 180,
+      "class_name": "ceiling",
+      "rgb": [
+        84,
+        44,
+        236
+      ]
+    },
+    {
+      "id": 188,
+      "class_name": "oven",
+      "rgb": [
+        156,
+        228,
+        36
+      ]
+    },
+    {
+      "id": 191,
+      "class_name": "bed",
+      "rgb": [
+        119,
+        169,
+        121
+      ]
+    },
+    {
+      "id": 195,
+      "class_name": "building",
+      "rgb": [
+        155,
+        5,
+        149
+      ]
+    },
+    {
+      "id": 199,
+      "class_name": "chair",
+      "rgb": [
+        191,
+        97,
+        177
+      ]
+    },
+    {
+      "id": 200,
+      "class_name": "washingmachine",
+      "rgb": [
+        8,
+        248,
+        120
+      ]
+    },
+    {
+      "id": 205,
+      "class_name": "painting",
+      "rgb": [
+        117,
+        235,
+        91
+      ]
+    },
+    {
+      "id": 208,
+      "class_name": "ottoman",
+      "rgb": [
+        80,
+        176,
+        176
+      ]
+    },
+    {
+      "id": 214,
+      "class_name": "sofa",
+      "rgb": [
+        6,
+        58,
+        90
+      ]
+    },
+    {
+      "id": 229,
+      "class_name": "sky",
+      "rgb": [
+        77,
+        19,
+        3
+      ]
+    },
+    {
+      "id": 238,
+      "class_name": "tap",
+      "rgb": [
+        222,
+        98,
+        2
+      ]
+    },
+    {
+      "id": 239,
+      "class_name": "countertop",
+      "rgb": [
+        39,
+        249,
+        201
+      ]
+    },
+    {
+      "id": 242,
+      "class_name": "showerhead",
+      "rgb": [
+        2,
+        190,
+        30
+      ]
+    },
+    {
+      "id": 244,
+      "class_name": "soap",
+      "rgb": [
+        148,
+        236,
+        172
+      ]
+    }
+  ]
+}

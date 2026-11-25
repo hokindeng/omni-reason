@@ -1,0 +1,3742 @@
+[
+  {
+    "task_key": "rv2v:Task_391",
+    "name": "language grounded multi object grasp video generation",
+    "capability": "Future Prediction & Conditioned Action",
+    "modality": "rv2v",
+    "split": "Main",
+    "final_samples": 3116,
+    "source_directories": [
+      "pipelines/tasks/rv2v/Task_391"
+    ]
+  },
+  {
+    "task_key": "rv2v:Task_453",
+    "name": "lewm pusht goal conditioned video rollout",
+    "capability": "Future Prediction & Conditioned Action",
+    "modality": "rv2v",
+    "split": "Main",
+    "final_samples": 18592,
+    "source_directories": [
+      "pipelines/tasks/rv2v/Task_453"
+    ]
+  },
+  {
+    "task_key": "rv2v:Task_455",
+    "name": "ogbench cube goal conditioned manipulation rollout",
+    "capability": "Future Prediction & Conditioned Action",
+    "modality": "rv2v",
+    "split": "Transfer",
+    "final_samples": 5650,
+    "source_directories": [
+      "pipelines/tasks/rv2v/Task_455"
+    ]
+  },
+  {
+    "task_key": "rv2v:Task_470",
+    "name": "pldm tworooms goal conditioned rollout",
+    "capability": "Future Prediction & Conditioned Action",
+    "modality": "rv2v",
+    "split": "Main",
+    "final_samples": 3707,
+    "source_directories": [
+      "pipelines/tasks/rv2v/Task_470"
+    ]
+  },
+  {
+    "task_key": "rv2v:Task_488",
+    "name": "urban traffic flow nowcasting",
+    "capability": "Future Prediction & Conditioned Action",
+    "modality": "rv2v",
+    "split": "Transfer",
+    "final_samples": 684621,
+    "source_directories": [
+      "pipelines/tasks/rv2v/Task_488"
+    ]
+  },
+  {
+    "task_key": "rv2v:Task_631",
+    "name": "av2 multiview rgb and map to future 3d scene evolution",
+    "capability": "Future Prediction & Conditioned Action",
+    "modality": "rv2v",
+    "split": "Transfer",
+    "final_samples": 1697,
+    "source_directories": [
+      "pipelines/tasks/rv2v/Task_631"
+    ]
+  },
+  {
+    "task_key": "rv2v:Task_681",
+    "name": "agibot goal image conditioned short horizon rollout",
+    "capability": "Future Prediction & Conditioned Action",
+    "modality": "rv2v",
+    "split": "Transfer",
+    "final_samples": 891595,
+    "source_directories": [
+      "pipelines/tasks/rv2v/Task_681"
+    ]
+  },
+  {
+    "task_key": "tv2v:Task_102",
+    "name": "near field obstacle warning",
+    "capability": "Future Prediction & Conditioned Action",
+    "modality": "tv2v",
+    "split": "Transfer",
+    "final_samples": 32,
+    "source_directories": [
+      "pipelines/tasks/tv2v/Task_102"
+    ]
+  },
+  {
+    "task_key": "tv2v:Task_131",
+    "name": "robot table manipulation prediction",
+    "capability": "Future Prediction & Conditioned Action",
+    "modality": "tv2v",
+    "split": "Main",
+    "final_samples": 27486,
+    "source_directories": [
+      "pipelines/tasks/tv2v/Task_131"
+    ]
+  },
+  {
+    "task_key": "tv2v:Task_17",
+    "name": "billiard trajectory prediction",
+    "capability": "Future Prediction & Conditioned Action",
+    "modality": "tv2v",
+    "split": "Main",
+    "final_samples": 2000,
+    "source_directories": [
+      "pipelines/tasks/tv2v/Task_17"
+    ]
+  },
+  {
+    "task_key": "tv2v:Task_234",
+    "name": "action conditioned continuation",
+    "capability": "Future Prediction & Conditioned Action",
+    "modality": "tv2v",
+    "split": "Main",
+    "final_samples": 193690,
+    "source_directories": [
+      "pipelines/tasks/tv2v/Task_234"
+    ]
+  },
+  {
+    "task_key": "tv2v:Task_242",
+    "name": "radar precipitation nowcasting",
+    "capability": "Future Prediction & Conditioned Action",
+    "modality": "tv2v",
+    "split": "Main",
+    "final_samples": 55882,
+    "source_directories": [
+      "pipelines/tasks/tv2v/Task_242"
+    ]
+  },
+  {
+    "task_key": "tv2v:Task_249",
+    "name": "next active object anticipation",
+    "capability": "Future Prediction & Conditioned Action",
+    "modality": "tv2v",
+    "split": "Transfer",
+    "final_samples": 121351,
+    "source_directories": [
+      "pipelines/tasks/tv2v/Task_249"
+    ]
+  },
+  {
+    "task_key": "tv2v:Task_275",
+    "name": "action conditioned bimanual manipulation video continuation",
+    "capability": "Future Prediction & Conditioned Action",
+    "modality": "tv2v",
+    "split": "Main",
+    "final_samples": 351,
+    "source_directories": [
+      "pipelines/tasks/tv2v/Task_275"
+    ]
+  },
+  {
+    "task_key": "tv2v:Task_279",
+    "name": "multiview state conditioned robot operation continuation",
+    "capability": "Future Prediction & Conditioned Action",
+    "modality": "tv2v",
+    "split": "Transfer",
+    "final_samples": 16130,
+    "source_directories": [
+      "pipelines/tasks/tv2v/Task_279"
+    ]
+  },
+  {
+    "task_key": "tv2v:Task_293",
+    "name": "action conditioned multiview robot world rollout",
+    "capability": "Future Prediction & Conditioned Action",
+    "modality": "tv2v",
+    "split": "Transfer",
+    "final_samples": 7984,
+    "source_directories": [
+      "pipelines/tasks/tv2v/Task_293"
+    ]
+  },
+  {
+    "task_key": "tv2v:Task_298",
+    "name": "droid language conditioned robot task completion",
+    "capability": "Future Prediction & Conditioned Action",
+    "modality": "tv2v",
+    "split": "Main",
+    "final_samples": 2297,
+    "source_directories": [
+      "pipelines/tasks/tv2v/Task_298"
+    ]
+  },
+  {
+    "task_key": "tv2v:Task_332",
+    "name": "raw physics video to goal force causal overlay visualization",
+    "capability": "Future Prediction & Conditioned Action",
+    "modality": "tv2v",
+    "split": "Main",
+    "final_samples": 7492,
+    "source_directories": [
+      "pipelines/tasks/tv2v/Task_332"
+    ]
+  },
+  {
+    "task_key": "tv2v:Task_37",
+    "name": "crop growth intervention",
+    "capability": "Future Prediction & Conditioned Action",
+    "modality": "tv2v",
+    "split": "Transfer",
+    "final_samples": 926,
+    "source_directories": [
+      "pipelines/tasks/tv2v/Task_37"
+    ]
+  },
+  {
+    "task_key": "tv2v:Task_40",
+    "name": "metamorphic timelapse prediction",
+    "capability": "Future Prediction & Conditioned Action",
+    "modality": "tv2v",
+    "split": "Transfer",
+    "final_samples": 962,
+    "source_directories": [
+      "pipelines/tasks/tv2v/Task_40"
+    ]
+  },
+  {
+    "task_key": "tv2v:Task_408",
+    "name": "buoyancy float sink prediction data-generator",
+    "capability": "Future Prediction & Conditioned Action",
+    "modality": "tv2v",
+    "split": "Main",
+    "final_samples": 10000,
+    "source_directories": [
+      "pipelines/tasks/tv2v/Task_408"
+    ]
+  },
+  {
+    "task_key": "tv2v:Task_409",
+    "name": "communicating vessels water level data-generator",
+    "capability": "Future Prediction & Conditioned Action",
+    "modality": "tv2v",
+    "split": "Main",
+    "final_samples": 10000,
+    "source_directories": [
+      "pipelines/tasks/tv2v/Task_409"
+    ]
+  },
+  {
+    "task_key": "tv2v:Task_419",
+    "name": "mrms radar precipitation nowcasting",
+    "capability": "Future Prediction & Conditioned Action",
+    "modality": "tv2v",
+    "split": "Main",
+    "final_samples": 24,
+    "source_directories": [
+      "pipelines/tasks/tv2v/Task_419"
+    ]
+  },
+  {
+    "task_key": "tv2v:Task_438",
+    "name": "time to collision risk visualization",
+    "capability": "Future Prediction & Conditioned Action",
+    "modality": "tv2v",
+    "split": "Transfer",
+    "final_samples": 2544,
+    "source_directories": [
+      "pipelines/tasks/tv2v/Task_438"
+    ]
+  },
+  {
+    "task_key": "tv2v:Task_454",
+    "name": "libero language conditioned video continuation",
+    "capability": "Future Prediction & Conditioned Action",
+    "modality": "tv2v",
+    "split": "Main",
+    "final_samples": 6500,
+    "source_directories": [
+      "pipelines/tasks/tv2v/Task_454"
+    ]
+  },
+  {
+    "task_key": "tv2v:Task_486",
+    "name": "mobile ui next action prediction",
+    "capability": "Future Prediction & Conditioned Action",
+    "modality": "tv2v",
+    "split": "Transfer",
+    "final_samples": 1450058,
+    "source_directories": [
+      "pipelines/tasks/tv2v/Task_486"
+    ]
+  },
+  {
+    "task_key": "tv2v:Task_495",
+    "name": "synthetic room camera history to immediate future video",
+    "capability": "Future Prediction & Conditioned Action",
+    "modality": "tv2v",
+    "split": "Main",
+    "final_samples": 140000,
+    "source_directories": [
+      "pipelines/tasks/tv2v/Task_495"
+    ]
+  },
+  {
+    "task_key": "tv2v:Task_496",
+    "name": "locomotion rgb history to immediate future video",
+    "capability": "Future Prediction & Conditioned Action",
+    "modality": "tv2v",
+    "split": "Main",
+    "final_samples": 131286,
+    "source_directories": [
+      "pipelines/tasks/tv2v/Task_496"
+    ]
+  },
+  {
+    "task_key": "tv2v:Task_498",
+    "name": "finegym subaction phase continuation",
+    "capability": "Future Prediction & Conditioned Action",
+    "modality": "tv2v",
+    "split": "Transfer",
+    "final_samples": 2853,
+    "source_directories": [
+      "pipelines/tasks/tv2v/Task_498"
+    ]
+  },
+  {
+    "task_key": "tv2v:Task_501",
+    "name": "nexar dashcam pre event continuation",
+    "capability": "Future Prediction & Conditioned Action",
+    "modality": "tv2v",
+    "split": "Transfer",
+    "final_samples": 1500,
+    "source_directories": [
+      "pipelines/tasks/tv2v/Task_501"
+    ]
+  },
+  {
+    "task_key": "tv2v:Task_534",
+    "name": "global shallow water height anomaly rollout forecasting",
+    "capability": "Future Prediction & Conditioned Action",
+    "modality": "tv2v",
+    "split": "Transfer",
+    "final_samples": 8400,
+    "source_directories": [
+      "pipelines/tasks/tv2v/Task_534"
+    ]
+  },
+  {
+    "task_key": "tv2v:Task_598",
+    "name": "adsorbate catalyst relaxation continuation",
+    "capability": "Future Prediction & Conditioned Action",
+    "modality": "tv2v",
+    "split": "Transfer",
+    "final_samples": 8758,
+    "source_directories": [
+      "pipelines/tasks/tv2v/Task_598"
+    ]
+  },
+  {
+    "task_key": "tv2v:Task_60",
+    "name": "tcow occlusion state completion",
+    "capability": "Future Prediction & Conditioned Action",
+    "modality": "tv2v",
+    "split": "Transfer",
+    "final_samples": 31,
+    "source_directories": [
+      "pipelines/tasks/tv2v/Task_60"
+    ]
+  },
+  {
+    "task_key": "tv2v:Task_649",
+    "name": "ava kinetics action continuation",
+    "capability": "Future Prediction & Conditioned Action",
+    "modality": "tv2v",
+    "split": "Transfer",
+    "final_samples": 8,
+    "source_directories": [
+      "pipelines/tasks/tv2v/Task_649"
+    ]
+  },
+  {
+    "task_key": "tv2v:Task_695",
+    "name": "gaze conditioned egocentric interaction continuation",
+    "capability": "Future Prediction & Conditioned Action",
+    "modality": "tv2v",
+    "split": "Transfer",
+    "final_samples": 7489,
+    "source_directories": [
+      "pipelines/tasks/tv2v/Task_695"
+    ]
+  },
+  {
+    "task_key": "tv2v:Task_696",
+    "name": "instruction conditioned procedural execution outcome continuation",
+    "capability": "Future Prediction & Conditioned Action",
+    "modality": "tv2v",
+    "split": "Transfer",
+    "final_samples": 4679,
+    "source_directories": [
+      "pipelines/tasks/tv2v/Task_696"
+    ]
+  },
+  {
+    "task_key": "tv2v:Task_697",
+    "name": "pre failure unintentional aftermath continuation",
+    "capability": "Future Prediction & Conditioned Action",
+    "modality": "tv2v",
+    "split": "Transfer",
+    "final_samples": 508,
+    "source_directories": [
+      "pipelines/tasks/tv2v/Task_697"
+    ]
+  },
+  {
+    "task_key": "tv2v:Task_74",
+    "name": "timelapse prediction",
+    "capability": "Future Prediction & Conditioned Action",
+    "modality": "tv2v",
+    "split": "Transfer",
+    "final_samples": 785,
+    "source_directories": [
+      "pipelines/tasks/tv2v/Task_74"
+    ]
+  },
+  {
+    "task_key": "tv2v:Task_83",
+    "name": "fire smoke spread evolution",
+    "capability": "Future Prediction & Conditioned Action",
+    "modality": "tv2v",
+    "split": "Transfer",
+    "final_samples": 182,
+    "source_directories": [
+      "pipelines/tasks/tv2v/Task_83"
+    ]
+  },
+  {
+    "task_key": "rv2v:Task_320",
+    "name": "urdf conditioned egocentric human to robot video editing",
+    "capability": "Content & Appearance Editing",
+    "modality": "rv2v",
+    "split": "Main",
+    "final_samples": 10000,
+    "source_directories": [
+      "pipelines/tasks/rv2v/Task_320"
+    ]
+  },
+  {
+    "task_key": "rv2v:Task_479",
+    "name": "reference guided progressive makeup transfer",
+    "capability": "Content & Appearance Editing",
+    "modality": "rv2v",
+    "split": "Main",
+    "final_samples": 2184,
+    "source_directories": [
+      "pipelines/tasks/rv2v/Task_479"
+    ]
+  },
+  {
+    "task_key": "rv2v:Task_588",
+    "name": "reference anchored world surface decal propagation",
+    "capability": "Content & Appearance Editing",
+    "modality": "rv2v",
+    "split": "Transfer",
+    "final_samples": 4149,
+    "source_directories": [
+      "pipelines/tasks/rv2v/Task_588"
+    ]
+  },
+  {
+    "task_key": "rv2v:Task_7",
+    "name": "reference guided global style transfer",
+    "capability": "Content & Appearance Editing",
+    "modality": "rv2v",
+    "split": "Transfer",
+    "final_samples": 79337,
+    "source_directories": [
+      "pipelines/tasks/rv2v/Task_7"
+    ]
+  },
+  {
+    "task_key": "tv2v:Task_15",
+    "name": "background replacement",
+    "capability": "Content & Appearance Editing",
+    "modality": "tv2v",
+    "split": "Transfer",
+    "final_samples": 89,
+    "source_directories": [
+      "pipelines/tasks/tv2v/Task_15"
+    ]
+  },
+  {
+    "task_key": "tv2v:Task_151",
+    "name": "instruction guided video object addition",
+    "capability": "Content & Appearance Editing",
+    "modality": "tv2v",
+    "split": "Main",
+    "final_samples": 115645,
+    "source_directories": [
+      "pipelines/tasks/tv2v/Task_151"
+    ]
+  },
+  {
+    "task_key": "tv2v:Task_152",
+    "name": "instruction guided video object removal",
+    "capability": "Content & Appearance Editing",
+    "modality": "tv2v",
+    "split": "Main",
+    "final_samples": 121541,
+    "source_directories": [
+      "pipelines/tasks/tv2v/Task_152"
+    ]
+  },
+  {
+    "task_key": "tv2v:Task_153",
+    "name": "instruction guided video object replacement",
+    "capability": "Content & Appearance Editing",
+    "modality": "tv2v",
+    "split": "Main",
+    "final_samples": 156678,
+    "source_directories": [
+      "pipelines/tasks/tv2v/Task_153"
+    ]
+  },
+  {
+    "task_key": "tv2v:Task_154",
+    "name": "instruction guided video stylization",
+    "capability": "Content & Appearance Editing",
+    "modality": "tv2v",
+    "split": "Main",
+    "final_samples": 130657,
+    "source_directories": [
+      "pipelines/tasks/tv2v/Task_154"
+    ]
+  },
+  {
+    "task_key": "tv2v:Task_195",
+    "name": "subject auto reframe",
+    "capability": "Content & Appearance Editing",
+    "modality": "tv2v",
+    "split": "Main",
+    "final_samples": 10990,
+    "source_directories": [
+      "pipelines/tasks/tv2v/Task_195"
+    ]
+  },
+  {
+    "task_key": "tv2v:Task_23",
+    "name": "video outpainting",
+    "capability": "Content & Appearance Editing",
+    "modality": "tv2v",
+    "split": "Main",
+    "final_samples": 179615,
+    "source_directories": [
+      "pipelines/tasks/tv2v/Task_23"
+    ]
+  },
+  {
+    "task_key": "tv2v:Task_276",
+    "name": "video scene text replacement",
+    "capability": "Content & Appearance Editing",
+    "modality": "tv2v",
+    "split": "Main",
+    "final_samples": 330,
+    "source_directories": [
+      "pipelines/tasks/tv2v/Task_276"
+    ]
+  },
+  {
+    "task_key": "tv2v:Task_325",
+    "name": "ditto local video editing",
+    "capability": "Content & Appearance Editing",
+    "modality": "tv2v",
+    "split": "Main",
+    "final_samples": 369381,
+    "source_directories": [
+      "pipelines/tasks/tv2v/Task_325"
+    ]
+  },
+  {
+    "task_key": "tv2v:Task_349",
+    "name": "instruction guided region preserving video editing",
+    "capability": "Content & Appearance Editing",
+    "modality": "tv2v",
+    "split": "Transfer",
+    "final_samples": 524634,
+    "source_directories": [
+      "pipelines/tasks/tv2v/Task_349"
+    ]
+  },
+  {
+    "task_key": "tv2v:Task_354",
+    "name": "instruction guided video editing",
+    "capability": "Content & Appearance Editing",
+    "modality": "tv2v",
+    "split": "Main",
+    "final_samples": 1019570,
+    "source_directories": [
+      "pipelines/tasks/tv2v/Task_354"
+    ]
+  },
+  {
+    "task_key": "tv2v:Task_359",
+    "name": "joint audio visual video editing",
+    "capability": "Content & Appearance Editing",
+    "modality": "tv2v",
+    "split": "Transfer",
+    "final_samples": 9050,
+    "source_directories": [
+      "pipelines/tasks/tv2v/Task_359"
+    ]
+  },
+  {
+    "task_key": "tv2v:Task_381",
+    "name": "subject aware background bokeh editing",
+    "capability": "Content & Appearance Editing",
+    "modality": "tv2v",
+    "split": "Main",
+    "final_samples": 928,
+    "source_directories": [
+      "pipelines/tasks/tv2v/Task_381"
+    ]
+  },
+  {
+    "task_key": "tv2v:Task_402",
+    "name": "compositional multi instruction video editing",
+    "capability": "Content & Appearance Editing",
+    "modality": "tv2v",
+    "split": "Main",
+    "final_samples": 102649,
+    "source_directories": [
+      "pipelines/tasks/tv2v/Task_402"
+    ]
+  },
+  {
+    "task_key": "tv2v:Task_428",
+    "name": "same time background and scenery replacement data-generator",
+    "capability": "Content & Appearance Editing",
+    "modality": "tv2v",
+    "split": "Main",
+    "final_samples": 229,
+    "source_directories": [
+      "pipelines/tasks/tv2v/Task_428"
+    ]
+  },
+  {
+    "task_key": "tv2v:Task_444",
+    "name": "text guided directional relighting",
+    "capability": "Content & Appearance Editing",
+    "modality": "tv2v",
+    "split": "Transfer",
+    "final_samples": 62185,
+    "source_directories": [
+      "pipelines/tasks/tv2v/Task_444"
+    ]
+  },
+  {
+    "task_key": "tv2v:Task_445",
+    "name": "instruction guided weather editing",
+    "capability": "Content & Appearance Editing",
+    "modality": "tv2v",
+    "split": "Transfer",
+    "final_samples": 49233,
+    "source_directories": [
+      "pipelines/tasks/tv2v/Task_445"
+    ]
+  },
+  {
+    "task_key": "tv2v:Task_446",
+    "name": "instruction guided season environment editing",
+    "capability": "Content & Appearance Editing",
+    "modality": "tv2v",
+    "split": "Main",
+    "final_samples": 7750,
+    "source_directories": [
+      "pipelines/tasks/tv2v/Task_446"
+    ]
+  },
+  {
+    "task_key": "tv2v:Task_447",
+    "name": "instruction guided vfx editing",
+    "capability": "Content & Appearance Editing",
+    "modality": "tv2v",
+    "split": "Transfer",
+    "final_samples": 605,
+    "source_directories": [
+      "pipelines/tasks/tv2v/Task_447"
+    ]
+  },
+  {
+    "task_key": "tv2v:Task_458",
+    "name": "openve hq 1m",
+    "capability": "Content & Appearance Editing",
+    "modality": "tv2v",
+    "split": "Transfer",
+    "final_samples": 134822,
+    "source_directories": [
+      "pipelines/tasks/tv2v/Task_458"
+    ]
+  },
+  {
+    "task_key": "tv2v:Task_548",
+    "name": "finevideo rgb to grayscale video conversion",
+    "capability": "Content & Appearance Editing",
+    "modality": "tv2v",
+    "split": "Transfer",
+    "final_samples": 76757,
+    "source_directories": [
+      "pipelines/tasks/tv2v/Task_548"
+    ]
+  },
+  {
+    "task_key": "tv2v:Task_570",
+    "name": "motion aware video exposure blur synthesis",
+    "capability": "Content & Appearance Editing",
+    "modality": "tv2v",
+    "split": "Transfer",
+    "final_samples": 270,
+    "source_directories": [
+      "pipelines/tasks/tv2v/Task_570"
+    ]
+  },
+  {
+    "task_key": "tv2v:Task_585",
+    "name": "laia trajectory preserving clear to hard rain driving translation",
+    "capability": "Content & Appearance Editing",
+    "modality": "tv2v",
+    "split": "Main",
+    "final_samples": 16312,
+    "source_directories": [
+      "pipelines/tasks/tv2v/Task_585"
+    ]
+  },
+  {
+    "task_key": "tv2v:Task_641",
+    "name": "anakin local appearance swap",
+    "capability": "Content & Appearance Editing",
+    "modality": "tv2v",
+    "split": "Transfer",
+    "final_samples": 233,
+    "source_directories": [
+      "pipelines/tasks/tv2v/Task_641"
+    ]
+  },
+  {
+    "task_key": "tv2v:Task_84",
+    "name": "shadow consistency moving light",
+    "capability": "Content & Appearance Editing",
+    "modality": "tv2v",
+    "split": "Transfer",
+    "final_samples": 1015,
+    "source_directories": [
+      "pipelines/tasks/tv2v/Task_84"
+    ]
+  },
+  {
+    "task_key": "rv2v:Task_256",
+    "name": "lane topology annotation",
+    "capability": "Spatial Structure & Geometry",
+    "modality": "rv2v",
+    "split": "Main",
+    "final_samples": 1712,
+    "source_directories": [
+      "pipelines/tasks/rv2v/Task_256"
+    ]
+  },
+  {
+    "task_key": "rv2v:Task_394",
+    "name": "synchronized stereo rgb to disparity visualization",
+    "capability": "Spatial Structure & Geometry",
+    "modality": "rv2v",
+    "split": "Main",
+    "final_samples": 862,
+    "source_directories": [
+      "pipelines/tasks/rv2v/Task_394"
+    ]
+  },
+  {
+    "task_key": "rv2v:Task_415",
+    "name": "event guided synchronized depth video reconstruction",
+    "capability": "Spatial Structure & Geometry",
+    "modality": "rv2v",
+    "split": "Transfer",
+    "final_samples": 32,
+    "source_directories": [
+      "pipelines/tasks/rv2v/Task_415"
+    ]
+  },
+  {
+    "task_key": "rv2v:Task_469",
+    "name": "reference initialized soccer team position minimap reconstruction",
+    "capability": "Spatial Structure & Geometry",
+    "modality": "rv2v",
+    "split": "Transfer",
+    "final_samples": 13211,
+    "source_directories": [
+      "pipelines/tasks/rv2v/Task_469"
+    ]
+  },
+  {
+    "task_key": "rv2v:Task_589",
+    "name": "reference initialized dance footwork top view reconstruction",
+    "capability": "Spatial Structure & Geometry",
+    "modality": "rv2v",
+    "split": "Transfer",
+    "final_samples": 14415,
+    "source_directories": [
+      "pipelines/tasks/rv2v/Task_589"
+    ]
+  },
+  {
+    "task_key": "rv2v:Task_672",
+    "name": "av2 multiview rgb and map to synchronized 3d scene bev",
+    "capability": "Spatial Structure & Geometry",
+    "modality": "rv2v",
+    "split": "Transfer",
+    "final_samples": 1712,
+    "source_directories": [
+      "pipelines/tasks/rv2v/Task_672"
+    ]
+  },
+  {
+    "task_key": "tv2v:Task_100",
+    "name": "camera ego motion trajectory visualization",
+    "capability": "Spatial Structure & Geometry",
+    "modality": "tv2v",
+    "split": "Transfer",
+    "final_samples": 100,
+    "source_directories": [
+      "pipelines/tasks/tv2v/Task_100"
+    ]
+  },
+  {
+    "task_key": "tv2v:Task_145",
+    "name": "indoor 3d object box visualization",
+    "capability": "Spatial Structure & Geometry",
+    "modality": "tv2v",
+    "split": "Transfer",
+    "final_samples": 9988,
+    "source_directories": [
+      "pipelines/tasks/tv2v/Task_145"
+    ]
+  },
+  {
+    "task_key": "tv2v:Task_171",
+    "name": "human skeleton annotation",
+    "capability": "Spatial Structure & Geometry",
+    "modality": "tv2v",
+    "split": "Main",
+    "final_samples": 77495,
+    "source_directories": [
+      "pipelines/tasks/tv2v/Task_171"
+    ]
+  },
+  {
+    "task_key": "tv2v:Task_184",
+    "name": "slam loop closure detection",
+    "capability": "Spatial Structure & Geometry",
+    "modality": "tv2v",
+    "split": "Main",
+    "final_samples": 1000,
+    "source_directories": [
+      "pipelines/tasks/tv2v/Task_184"
+    ]
+  },
+  {
+    "task_key": "tv2v:Task_243",
+    "name": "walkthrough to floorplan reconstruction data-generator",
+    "capability": "Spatial Structure & Geometry",
+    "modality": "tv2v",
+    "split": "Transfer",
+    "final_samples": 3500,
+    "source_directories": [
+      "pipelines/tasks/tv2v/Task_243"
+    ]
+  },
+  {
+    "task_key": "tv2v:Task_254",
+    "name": "depth map video rendering",
+    "capability": "Spatial Structure & Geometry",
+    "modality": "tv2v",
+    "split": "Main",
+    "final_samples": 42383,
+    "source_directories": [
+      "pipelines/tasks/tv2v/Task_254"
+    ]
+  },
+  {
+    "task_key": "tv2v:Task_263",
+    "name": "prompt guided single object 3d grounding",
+    "capability": "Spatial Structure & Geometry",
+    "modality": "tv2v",
+    "split": "Main",
+    "final_samples": 1044,
+    "source_directories": [
+      "pipelines/tasks/tv2v/Task_263"
+    ]
+  },
+  {
+    "task_key": "tv2v:Task_305",
+    "name": "camera egomotion trajectory visualization",
+    "capability": "Spatial Structure & Geometry",
+    "modality": "tv2v",
+    "split": "Transfer",
+    "final_samples": 1122,
+    "source_directories": [
+      "pipelines/tasks/tv2v/Task_305"
+    ]
+  },
+  {
+    "task_key": "tv2v:Task_315",
+    "name": "egocentric amodal object pose continuity visualization",
+    "capability": "Spatial Structure & Geometry",
+    "modality": "tv2v",
+    "split": "Main",
+    "final_samples": 526,
+    "source_directories": [
+      "pipelines/tasks/tv2v/Task_315"
+    ]
+  },
+  {
+    "task_key": "tv2v:Task_317",
+    "name": "rgb video to publisher relative depth",
+    "capability": "Spatial Structure & Geometry",
+    "modality": "tv2v",
+    "split": "Main",
+    "final_samples": 327528,
+    "source_directories": [
+      "pipelines/tasks/tv2v/Task_317"
+    ]
+  },
+  {
+    "task_key": "tv2v:Task_34",
+    "name": "motion transfer",
+    "capability": "Spatial Structure & Geometry",
+    "modality": "tv2v",
+    "split": "Main",
+    "final_samples": 3386,
+    "source_directories": [
+      "pipelines/tasks/tv2v/Task_34"
+    ]
+  },
+  {
+    "task_key": "tv2v:Task_347",
+    "name": "temporal road structure bev reconstruction",
+    "capability": "Spatial Structure & Geometry",
+    "modality": "tv2v",
+    "split": "Main",
+    "final_samples": 1140,
+    "source_directories": [
+      "pipelines/tasks/tv2v/Task_347"
+    ]
+  },
+  {
+    "task_key": "tv2v:Task_366",
+    "name": "frame aligned bimanual hand skeleton overlay",
+    "capability": "Spatial Structure & Geometry",
+    "modality": "tv2v",
+    "split": "Transfer",
+    "final_samples": 81802,
+    "source_directories": [
+      "pipelines/tasks/tv2v/Task_366"
+    ]
+  },
+  {
+    "task_key": "tv2v:Task_372",
+    "name": "tartanground front rgb to fixed scale depth colormap",
+    "capability": "Spatial Structure & Geometry",
+    "modality": "tv2v",
+    "split": "Main",
+    "final_samples": 14792,
+    "source_directories": [
+      "pipelines/tasks/tv2v/Task_372"
+    ]
+  },
+  {
+    "task_key": "tv2v:Task_396",
+    "name": "multiview rgb to lidar range video",
+    "capability": "Spatial Structure & Geometry",
+    "modality": "tv2v",
+    "split": "Transfer",
+    "final_samples": 10000,
+    "source_directories": [
+      "pipelines/tasks/tv2v/Task_396"
+    ]
+  },
+  {
+    "task_key": "tv2v:Task_403",
+    "name": "dynamic camera intrinsics depth video visualization",
+    "capability": "Spatial Structure & Geometry",
+    "modality": "tv2v",
+    "split": "Transfer",
+    "final_samples": 818,
+    "source_directories": [
+      "pipelines/tasks/tv2v/Task_403"
+    ]
+  },
+  {
+    "task_key": "tv2v:Task_414",
+    "name": "event camera object 6d pose mask overlay visualization",
+    "capability": "Spatial Structure & Geometry",
+    "modality": "tv2v",
+    "split": "Main",
+    "final_samples": 3948,
+    "source_directories": [
+      "pipelines/tasks/tv2v/Task_414"
+    ]
+  },
+  {
+    "task_key": "tv2v:Task_433",
+    "name": "identity aware soccer game state minimap reconstruction",
+    "capability": "Spatial Structure & Geometry",
+    "modality": "tv2v",
+    "split": "Transfer",
+    "final_samples": 16275,
+    "source_directories": [
+      "pipelines/tasks/tv2v/Task_433"
+    ]
+  },
+  {
+    "task_key": "tv2v:Task_468",
+    "name": "soccer pitch marking semantic video reconstruction",
+    "capability": "Spatial Structure & Geometry",
+    "modality": "tv2v",
+    "split": "Transfer",
+    "final_samples": 9091,
+    "source_directories": [
+      "pipelines/tasks/tv2v/Task_468"
+    ]
+  },
+  {
+    "task_key": "tv2v:Task_47",
+    "name": "depth estimation",
+    "capability": "Spatial Structure & Geometry",
+    "modality": "tv2v",
+    "split": "Main",
+    "final_samples": 5640,
+    "source_directories": [
+      "pipelines/tasks/tv2v/Task_47"
+    ]
+  },
+  {
+    "task_key": "tv2v:Task_502",
+    "name": "tartanair depth heatmap overlay editing",
+    "capability": "Spatial Structure & Geometry",
+    "modality": "tv2v",
+    "split": "Main",
+    "final_samples": 4350,
+    "source_directories": [
+      "pipelines/tasks/tv2v/Task_502"
+    ]
+  },
+  {
+    "task_key": "tv2v:Task_507",
+    "name": "monocular video to 3d human mesh recovery",
+    "capability": "Spatial Structure & Geometry",
+    "modality": "tv2v",
+    "split": "Main",
+    "final_samples": 9930,
+    "source_directories": [
+      "pipelines/tasks/tv2v/Task_507"
+    ]
+  },
+  {
+    "task_key": "tv2v:Task_521",
+    "name": "synthetic physics rgb to metric depth video",
+    "capability": "Spatial Structure & Geometry",
+    "modality": "tv2v",
+    "split": "Transfer",
+    "final_samples": 14834,
+    "source_directories": [
+      "pipelines/tasks/tv2v/Task_521"
+    ]
+  },
+  {
+    "task_key": "tv2v:Task_538",
+    "name": "stereo rgb to metric depth video",
+    "capability": "Spatial Structure & Geometry",
+    "modality": "tv2v",
+    "split": "Transfer",
+    "final_samples": 14826,
+    "source_directories": [
+      "pipelines/tasks/tv2v/Task_538"
+    ]
+  },
+  {
+    "task_key": "tv2v:Task_549",
+    "name": "pedestrian pose depth occlusion visualization",
+    "capability": "Spatial Structure & Geometry",
+    "modality": "tv2v",
+    "split": "Main",
+    "final_samples": 16808,
+    "source_directories": [
+      "pipelines/tasks/tv2v/Task_549"
+    ]
+  },
+  {
+    "task_key": "tv2v:Task_577",
+    "name": "wild sdg synthetic rgb to publisher depth pseudolabel video",
+    "capability": "Spatial Structure & Geometry",
+    "modality": "tv2v",
+    "split": "Main",
+    "final_samples": 952089,
+    "source_directories": [
+      "pipelines/tasks/tv2v/Task_577"
+    ]
+  },
+  {
+    "task_key": "tv2v:Task_578",
+    "name": "synthetic human rgb to publisher 2d pose projection overlay",
+    "capability": "Spatial Structure & Geometry",
+    "modality": "tv2v",
+    "split": "Main",
+    "final_samples": 49862,
+    "source_directories": [
+      "pipelines/tasks/tv2v/Task_578"
+    ]
+  },
+  {
+    "task_key": "tv2v:Task_580",
+    "name": "robot rgb to publisher depth video",
+    "capability": "Spatial Structure & Geometry",
+    "modality": "tv2v",
+    "split": "Main",
+    "final_samples": 35819,
+    "source_directories": [
+      "pipelines/tasks/tv2v/Task_580"
+    ]
+  },
+  {
+    "task_key": "tv2v:Task_618",
+    "name": "calibrated product metric dimension visualization data-generator",
+    "capability": "Spatial Structure & Geometry",
+    "modality": "tv2v",
+    "split": "Transfer",
+    "final_samples": 1024,
+    "source_directories": [
+      "pipelines/tasks/tv2v/Task_618"
+    ]
+  },
+  {
+    "task_key": "tv2v:Task_630",
+    "name": "av2 rgb to dynamic lidar geometry",
+    "capability": "Spatial Structure & Geometry",
+    "modality": "tv2v",
+    "split": "Main",
+    "final_samples": 17832,
+    "source_directories": [
+      "pipelines/tasks/tv2v/Task_630"
+    ]
+  },
+  {
+    "task_key": "tv2v:Task_654",
+    "name": "gps coordinate conditioned rotating globe marking",
+    "capability": "Spatial Structure & Geometry",
+    "modality": "tv2v",
+    "split": "Transfer",
+    "final_samples": 32850,
+    "source_directories": [
+      "pipelines/tasks/tv2v/Task_654"
+    ]
+  },
+  {
+    "task_key": "tv2v:Task_670",
+    "name": "textured animation to skeletal motion visualization",
+    "capability": "Spatial Structure & Geometry",
+    "modality": "tv2v",
+    "split": "Main",
+    "final_samples": 8285,
+    "source_directories": [
+      "pipelines/tasks/tv2v/Task_670"
+    ]
+  },
+  {
+    "task_key": "tv2v:Task_742",
+    "name": "synthetic rgb to metric depth video",
+    "capability": "Spatial Structure & Geometry",
+    "modality": "tv2v",
+    "split": "Transfer",
+    "final_samples": 8493,
+    "source_directories": [
+      "pipelines/tasks/tv2v/Task_742"
+    ]
+  },
+  {
+    "task_key": "tv2v:Task_743",
+    "name": "basketball pose track visualization",
+    "capability": "Spatial Structure & Geometry",
+    "modality": "tv2v",
+    "split": "Transfer",
+    "final_samples": 1855,
+    "source_directories": [
+      "pipelines/tasks/tv2v/Task_743"
+    ]
+  },
+  {
+    "task_key": "rv2v:Task_300",
+    "name": "visor egocentric entity mask and label overlay",
+    "capability": "Identity, Motion & Interaction",
+    "modality": "rv2v",
+    "split": "Transfer",
+    "final_samples": 28414,
+    "source_directories": [
+      "pipelines/tasks/rv2v/Task_300"
+    ]
+  },
+  {
+    "task_key": "rv2v:Task_322",
+    "name": "reference conditioned physical point tracking",
+    "capability": "Identity, Motion & Interaction",
+    "modality": "rv2v",
+    "split": "Main",
+    "final_samples": 2145,
+    "source_directories": [
+      "pipelines/tasks/rv2v/Task_322"
+    ]
+  },
+  {
+    "task_key": "rv2v:Task_328",
+    "name": "bimanual manipulation process panel",
+    "capability": "Identity, Motion & Interaction",
+    "modality": "rv2v",
+    "split": "Transfer",
+    "final_samples": 70720,
+    "source_directories": [
+      "pipelines/tasks/rv2v/Task_328"
+    ]
+  },
+  {
+    "task_key": "rv2v:Task_364",
+    "name": "aerial vehicle trajectory overlay",
+    "capability": "Identity, Motion & Interaction",
+    "modality": "rv2v",
+    "split": "Transfer",
+    "final_samples": 984,
+    "source_directories": [
+      "pipelines/tasks/rv2v/Task_364"
+    ]
+  },
+  {
+    "task_key": "rv2v:Task_384",
+    "name": "robot touch contact onset visualization",
+    "capability": "Identity, Motion & Interaction",
+    "modality": "rv2v",
+    "split": "Transfer",
+    "final_samples": 8883,
+    "source_directories": [
+      "pipelines/tasks/rv2v/Task_384"
+    ]
+  },
+  {
+    "task_key": "rv2v:Task_492",
+    "name": "synthetic rgb to long term point track visualization",
+    "capability": "Identity, Motion & Interaction",
+    "modality": "rv2v",
+    "split": "Transfer",
+    "final_samples": 8,
+    "source_directories": [
+      "pipelines/tasks/rv2v/Task_492"
+    ]
+  },
+  {
+    "task_key": "rv2v:Task_530",
+    "name": "query cell descendant lineage tracking video",
+    "capability": "Identity, Motion & Interaction",
+    "modality": "rv2v",
+    "split": "Main",
+    "final_samples": 29261,
+    "source_directories": [
+      "pipelines/tasks/rv2v/Task_530"
+    ]
+  },
+  {
+    "task_key": "rv2v:Task_575",
+    "name": "vipseg temporally consistent video panoptic segmentation",
+    "capability": "Identity, Motion & Interaction",
+    "modality": "rv2v",
+    "split": "Transfer",
+    "final_samples": 3137,
+    "source_directories": [
+      "pipelines/tasks/rv2v/Task_575"
+    ]
+  },
+  {
+    "task_key": "rv2v:Task_579",
+    "name": "rgb with first frame object reference to publisher mask overlay",
+    "capability": "Identity, Motion & Interaction",
+    "modality": "rv2v",
+    "split": "Main",
+    "final_samples": 41727,
+    "source_directories": [
+      "pipelines/tasks/rv2v/Task_579"
+    ]
+  },
+  {
+    "task_key": "tv2v:Task_10",
+    "name": "sports analysis",
+    "capability": "Identity, Motion & Interaction",
+    "modality": "tv2v",
+    "split": "Main",
+    "final_samples": 856,
+    "source_directories": [
+      "pipelines/tasks/tv2v/Task_10"
+    ]
+  },
+  {
+    "task_key": "tv2v:Task_108",
+    "name": "pedestrian future position edit",
+    "capability": "Identity, Motion & Interaction",
+    "modality": "tv2v",
+    "split": "Transfer",
+    "final_samples": 392,
+    "source_directories": [
+      "pipelines/tasks/tv2v/Task_108"
+    ]
+  },
+  {
+    "task_key": "tv2v:Task_120",
+    "name": "dense optical flow visualization",
+    "capability": "Identity, Motion & Interaction",
+    "modality": "tv2v",
+    "split": "Transfer",
+    "final_samples": 46,
+    "source_directories": [
+      "pipelines/tasks/tv2v/Task_120"
+    ]
+  },
+  {
+    "task_key": "tv2v:Task_14",
+    "name": "ball tracking",
+    "capability": "Identity, Motion & Interaction",
+    "modality": "tv2v",
+    "split": "Main",
+    "final_samples": 185,
+    "source_directories": [
+      "pipelines/tasks/tv2v/Task_14"
+    ]
+  },
+  {
+    "task_key": "tv2v:Task_144",
+    "name": "video instance identity tracking",
+    "capability": "Identity, Motion & Interaction",
+    "modality": "tv2v",
+    "split": "Main",
+    "final_samples": 3149,
+    "source_directories": [
+      "pipelines/tasks/tv2v/Task_144"
+    ]
+  },
+  {
+    "task_key": "tv2v:Task_150",
+    "name": "language grounded target tracking",
+    "capability": "Identity, Motion & Interaction",
+    "modality": "tv2v",
+    "split": "Main",
+    "final_samples": 36891,
+    "source_directories": [
+      "pipelines/tasks/tv2v/Task_150"
+    ]
+  },
+  {
+    "task_key": "tv2v:Task_156",
+    "name": "motion expression referring segmentation",
+    "capability": "Identity, Motion & Interaction",
+    "modality": "tv2v",
+    "split": "Main",
+    "final_samples": 24593,
+    "source_directories": [
+      "pipelines/tasks/tv2v/Task_156"
+    ]
+  },
+  {
+    "task_key": "tv2v:Task_181",
+    "name": "category instance counting",
+    "capability": "Identity, Motion & Interaction",
+    "modality": "tv2v",
+    "split": "Main",
+    "final_samples": 3906,
+    "source_directories": [
+      "pipelines/tasks/tv2v/Task_181"
+    ]
+  },
+  {
+    "task_key": "tv2v:Task_182",
+    "name": "first frame guided single object video segmentation",
+    "capability": "Identity, Motion & Interaction",
+    "modality": "tv2v",
+    "split": "Main",
+    "final_samples": 8427,
+    "source_directories": [
+      "pipelines/tasks/tv2v/Task_182"
+    ]
+  },
+  {
+    "task_key": "tv2v:Task_20",
+    "name": "crowd flow direction",
+    "capability": "Identity, Motion & Interaction",
+    "modality": "tv2v",
+    "split": "Main",
+    "final_samples": 497,
+    "source_directories": [
+      "pipelines/tasks/tv2v/Task_20"
+    ]
+  },
+  {
+    "task_key": "tv2v:Task_221",
+    "name": "rigid body 3d velocity visualization",
+    "capability": "Identity, Motion & Interaction",
+    "modality": "tv2v",
+    "split": "Transfer",
+    "final_samples": 58803,
+    "source_directories": [
+      "pipelines/tasks/tv2v/Task_221"
+    ]
+  },
+  {
+    "task_key": "tv2v:Task_248",
+    "name": "category conditioned multi object tracking",
+    "capability": "Identity, Motion & Interaction",
+    "modality": "tv2v",
+    "split": "Main",
+    "final_samples": 1552,
+    "source_directories": [
+      "pipelines/tasks/tv2v/Task_248"
+    ]
+  },
+  {
+    "task_key": "tv2v:Task_252",
+    "name": "vehicle motion state annotation",
+    "capability": "Identity, Motion & Interaction",
+    "modality": "tv2v",
+    "split": "Main",
+    "final_samples": 1000,
+    "source_directories": [
+      "pipelines/tasks/tv2v/Task_252"
+    ]
+  },
+  {
+    "task_key": "tv2v:Task_255",
+    "name": "vehicle motion state annotation",
+    "capability": "Identity, Motion & Interaction",
+    "modality": "tv2v",
+    "split": "Main",
+    "final_samples": 850,
+    "source_directories": [
+      "pipelines/tasks/tv2v/Task_255"
+    ]
+  },
+  {
+    "task_key": "tv2v:Task_271",
+    "name": "visual prompt mask propagation",
+    "capability": "Identity, Motion & Interaction",
+    "modality": "tv2v",
+    "split": "Main",
+    "final_samples": 3337,
+    "source_directories": [
+      "pipelines/tasks/tv2v/Task_271"
+    ]
+  },
+  {
+    "task_key": "tv2v:Task_291",
+    "name": "celebv hq talking head",
+    "capability": "Identity, Motion & Interaction",
+    "modality": "tv2v",
+    "split": "Main",
+    "final_samples": 19964,
+    "source_directories": [
+      "pipelines/tasks/tv2v/Task_291"
+    ]
+  },
+  {
+    "task_key": "tv2v:Task_297",
+    "name": "gaze primed hand object interaction phase visualization",
+    "capability": "Identity, Motion & Interaction",
+    "modality": "tv2v",
+    "split": "Main",
+    "final_samples": 8334,
+    "source_directories": [
+      "pipelines/tasks/tv2v/Task_297"
+    ]
+  },
+  {
+    "task_key": "tv2v:Task_307",
+    "name": "point trajectory tracking visualization data-generator",
+    "capability": "Identity, Motion & Interaction",
+    "modality": "tv2v",
+    "split": "Main",
+    "final_samples": 10000,
+    "source_directories": [
+      "pipelines/tasks/tv2v/Task_307"
+    ]
+  },
+  {
+    "task_key": "tv2v:Task_309",
+    "name": "video object relation annotation",
+    "capability": "Identity, Motion & Interaction",
+    "modality": "tv2v",
+    "split": "Main",
+    "final_samples": 4802,
+    "source_directories": [
+      "pipelines/tasks/tv2v/Task_309"
+    ]
+  },
+  {
+    "task_key": "tv2v:Task_313",
+    "name": "tool mediated contact topology state visualization",
+    "capability": "Identity, Motion & Interaction",
+    "modality": "tv2v",
+    "split": "Transfer",
+    "final_samples": 3030,
+    "source_directories": [
+      "pipelines/tasks/tv2v/Task_313"
+    ]
+  },
+  {
+    "task_key": "tv2v:Task_314",
+    "name": "multi object bin custody and occupancy visualization",
+    "capability": "Identity, Motion & Interaction",
+    "modality": "tv2v",
+    "split": "Main",
+    "final_samples": 8871,
+    "source_directories": [
+      "pipelines/tasks/tv2v/Task_314"
+    ]
+  },
+  {
+    "task_key": "tv2v:Task_316",
+    "name": "bimanual object mesh contact state visualization",
+    "capability": "Identity, Motion & Interaction",
+    "modality": "tv2v",
+    "split": "Main",
+    "final_samples": 710,
+    "source_directories": [
+      "pipelines/tasks/tv2v/Task_316"
+    ]
+  },
+  {
+    "task_key": "tv2v:Task_336",
+    "name": "mask-guided video object segmentation",
+    "capability": "Identity, Motion & Interaction",
+    "modality": "tv2v",
+    "split": "Main",
+    "final_samples": 4797,
+    "source_directories": [
+      "pipelines/tasks/tv2v/Task_336"
+    ]
+  },
+  {
+    "task_key": "tv2v:Task_348",
+    "name": "driving actor motion state trajectory annotation",
+    "capability": "Identity, Motion & Interaction",
+    "modality": "tv2v",
+    "split": "Transfer",
+    "final_samples": 1339,
+    "source_directories": [
+      "pipelines/tasks/tv2v/Task_348"
+    ]
+  },
+  {
+    "task_key": "tv2v:Task_351",
+    "name": "physion object relative velocity visualization",
+    "capability": "Identity, Motion & Interaction",
+    "modality": "tv2v",
+    "split": "Transfer",
+    "final_samples": 19907,
+    "source_directories": [
+      "pipelines/tasks/tv2v/Task_351"
+    ]
+  },
+  {
+    "task_key": "tv2v:Task_352",
+    "name": "support relation loss falling onset annotation",
+    "capability": "Identity, Motion & Interaction",
+    "modality": "tv2v",
+    "split": "Main",
+    "final_samples": 1666,
+    "source_directories": [
+      "pipelines/tasks/tv2v/Task_352"
+    ]
+  },
+  {
+    "task_key": "tv2v:Task_367",
+    "name": "multi person identity and trajectory visualization",
+    "capability": "Identity, Motion & Interaction",
+    "modality": "tv2v",
+    "split": "Transfer",
+    "final_samples": 11456,
+    "source_directories": [
+      "pipelines/tasks/tv2v/Task_367"
+    ]
+  },
+  {
+    "task_key": "tv2v:Task_370",
+    "name": "pedestrian scale transition timeline",
+    "capability": "Identity, Motion & Interaction",
+    "modality": "tv2v",
+    "split": "Transfer",
+    "final_samples": 10966,
+    "source_directories": [
+      "pipelines/tasks/tv2v/Task_370"
+    ]
+  },
+  {
+    "task_key": "tv2v:Task_374",
+    "name": "temporal disocclusion region visualization",
+    "capability": "Identity, Motion & Interaction",
+    "modality": "tv2v",
+    "split": "Main",
+    "final_samples": 10000,
+    "source_directories": [
+      "pipelines/tasks/tv2v/Task_374"
+    ]
+  },
+  {
+    "task_key": "tv2v:Task_411",
+    "name": "temporal road text spotting tracking and transcription visualization",
+    "capability": "Identity, Motion & Interaction",
+    "modality": "tv2v",
+    "split": "Transfer",
+    "final_samples": 4989,
+    "source_directories": [
+      "pipelines/tasks/tv2v/Task_411"
+    ]
+  },
+  {
+    "task_key": "tv2v:Task_423",
+    "name": "humanoid foot contact slip visualization",
+    "capability": "Identity, Motion & Interaction",
+    "modality": "tv2v",
+    "split": "Main",
+    "final_samples": 7717,
+    "source_directories": [
+      "pipelines/tasks/tv2v/Task_423"
+    ]
+  },
+  {
+    "task_key": "tv2v:Task_491",
+    "name": "visible object instance segmentation video",
+    "capability": "Identity, Motion & Interaction",
+    "modality": "tv2v",
+    "split": "Transfer",
+    "final_samples": 9669,
+    "source_directories": [
+      "pipelines/tasks/tv2v/Task_491"
+    ]
+  },
+  {
+    "task_key": "tv2v:Task_505",
+    "name": "collision event causal annotation",
+    "capability": "Identity, Motion & Interaction",
+    "modality": "tv2v",
+    "split": "Main",
+    "final_samples": 13659,
+    "source_directories": [
+      "pipelines/tasks/tv2v/Task_505"
+    ]
+  },
+  {
+    "task_key": "tv2v:Task_533",
+    "name": "digital typhoon intensity track visualization",
+    "capability": "Identity, Motion & Interaction",
+    "modality": "tv2v",
+    "split": "Transfer",
+    "final_samples": 10232,
+    "source_directories": [
+      "pipelines/tasks/tv2v/Task_533"
+    ]
+  },
+  {
+    "task_key": "tv2v:Task_556",
+    "name": "wildlife instance mask tracking visualization",
+    "capability": "Identity, Motion & Interaction",
+    "modality": "tv2v",
+    "split": "Transfer",
+    "final_samples": 11607,
+    "source_directories": [
+      "pipelines/tasks/tv2v/Task_556"
+    ]
+  },
+  {
+    "task_key": "tv2v:Task_557",
+    "name": "camouflaged animal bbox motion state visualization",
+    "capability": "Identity, Motion & Interaction",
+    "modality": "tv2v",
+    "split": "Main",
+    "final_samples": 141,
+    "source_directories": [
+      "pipelines/tasks/tv2v/Task_557"
+    ]
+  },
+  {
+    "task_key": "tv2v:Task_574",
+    "name": "vkitti2 monocular world motion magnitude heatmap",
+    "capability": "Identity, Motion & Interaction",
+    "modality": "tv2v",
+    "split": "Transfer",
+    "final_samples": 199,
+    "source_directories": [
+      "pipelines/tasks/tv2v/Task_574"
+    ]
+  },
+  {
+    "task_key": "tv2v:Task_629",
+    "name": "av2 actor motion state visualization",
+    "capability": "Identity, Motion & Interaction",
+    "modality": "tv2v",
+    "split": "Transfer",
+    "final_samples": 15119,
+    "source_directories": [
+      "pipelines/tasks/tv2v/Task_629"
+    ]
+  },
+  {
+    "task_key": "tv2v:Task_639",
+    "name": "first frame query point trajectory visualization",
+    "capability": "Identity, Motion & Interaction",
+    "modality": "tv2v",
+    "split": "Main",
+    "final_samples": 1728,
+    "source_directories": [
+      "pipelines/tasks/tv2v/Task_639"
+    ]
+  },
+  {
+    "task_key": "tv2v:Task_660",
+    "name": "human motion trail overlay video",
+    "capability": "Identity, Motion & Interaction",
+    "modality": "tv2v",
+    "split": "Transfer",
+    "final_samples": 3000,
+    "source_directories": [
+      "pipelines/tasks/tv2v/Task_660"
+    ]
+  },
+  {
+    "task_key": "tv2v:Task_668",
+    "name": "physinone rgb instance mask overlay",
+    "capability": "Identity, Motion & Interaction",
+    "modality": "tv2v",
+    "split": "Transfer",
+    "final_samples": 11164,
+    "source_directories": [
+      "pipelines/tasks/tv2v/Task_668"
+    ]
+  },
+  {
+    "task_key": "tv2v:Task_715",
+    "name": "object transformation identity segmentation",
+    "capability": "Identity, Motion & Interaction",
+    "modality": "tv2v",
+    "split": "Transfer",
+    "final_samples": 765,
+    "source_directories": [
+      "pipelines/tasks/tv2v/Task_715"
+    ]
+  },
+  {
+    "task_key": "rv2v:Task_375",
+    "name": "prompt conditioned robot subgoal progress visualization",
+    "capability": "Semantic Perception & Understanding",
+    "modality": "rv2v",
+    "split": "Main",
+    "final_samples": 149398,
+    "source_directories": [
+      "pipelines/tasks/rv2v/Task_375"
+    ]
+  },
+  {
+    "task_key": "rv2v:Task_383",
+    "name": "language robot video matching visualization",
+    "capability": "Semantic Perception & Understanding",
+    "modality": "rv2v",
+    "split": "Transfer",
+    "final_samples": 39976,
+    "source_directories": [
+      "pipelines/tasks/rv2v/Task_383"
+    ]
+  },
+  {
+    "task_key": "rv2v:Task_389",
+    "name": "multi person keyframe action snapshot visualization",
+    "capability": "Semantic Perception & Understanding",
+    "modality": "rv2v",
+    "split": "Transfer",
+    "final_samples": 2500,
+    "source_directories": [
+      "pipelines/tasks/rv2v/Task_389"
+    ]
+  },
+  {
+    "task_key": "rv2v:Task_410",
+    "name": "yeast budding state visualization",
+    "capability": "Semantic Perception & Understanding",
+    "modality": "rv2v",
+    "split": "Transfer",
+    "final_samples": 5000,
+    "source_directories": [
+      "pipelines/tasks/rv2v/Task_410"
+    ]
+  },
+  {
+    "task_key": "rv2v:Task_439",
+    "name": "reference guided liquid pouring overflow status visualization",
+    "capability": "Semantic Perception & Understanding",
+    "modality": "rv2v",
+    "split": "Transfer",
+    "final_samples": 594,
+    "source_directories": [
+      "pipelines/tasks/rv2v/Task_439"
+    ]
+  },
+  {
+    "task_key": "rv2v:Task_527",
+    "name": "wetland bird species localization visualization",
+    "capability": "Semantic Perception & Understanding",
+    "modality": "rv2v",
+    "split": "Transfer",
+    "final_samples": 1395,
+    "source_directories": [
+      "pipelines/tasks/rv2v/Task_527"
+    ]
+  },
+  {
+    "task_key": "rv2v:Task_616",
+    "name": "echocardiography cardiac cycle function visualization",
+    "capability": "Semantic Perception & Understanding",
+    "modality": "rv2v",
+    "split": "Transfer",
+    "final_samples": 9888,
+    "source_directories": [
+      "pipelines/tasks/rv2v/Task_616"
+    ]
+  },
+  {
+    "task_key": "tv2v:Task_1",
+    "name": "medical segmentation",
+    "capability": "Semantic Perception & Understanding",
+    "modality": "tv2v",
+    "split": "Main",
+    "final_samples": 36053,
+    "source_directories": [
+      "pipelines/tasks/tv2v/Task_1"
+    ]
+  },
+  {
+    "task_key": "tv2v:Task_115",
+    "name": "video semantic segmentation",
+    "capability": "Semantic Perception & Understanding",
+    "modality": "tv2v",
+    "split": "Main",
+    "final_samples": 2495,
+    "source_directories": [
+      "pipelines/tasks/tv2v/Task_115"
+    ]
+  },
+  {
+    "task_key": "tv2v:Task_133",
+    "name": "video saliency gaze prediction",
+    "capability": "Semantic Perception & Understanding",
+    "modality": "tv2v",
+    "split": "Main",
+    "final_samples": 7540,
+    "source_directories": [
+      "pipelines/tasks/tv2v/Task_133"
+    ]
+  },
+  {
+    "task_key": "tv2v:Task_146",
+    "name": "video action boundary visualization",
+    "capability": "Semantic Perception & Understanding",
+    "modality": "tv2v",
+    "split": "Transfer",
+    "final_samples": 1000,
+    "source_directories": [
+      "pipelines/tasks/tv2v/Task_146"
+    ]
+  },
+  {
+    "task_key": "tv2v:Task_157",
+    "name": "hand object interaction segmentation",
+    "capability": "Semantic Perception & Understanding",
+    "modality": "tv2v",
+    "split": "Main",
+    "final_samples": 4204,
+    "source_directories": [
+      "pipelines/tasks/tv2v/Task_157"
+    ]
+  },
+  {
+    "task_key": "tv2v:Task_163",
+    "name": "temporal video alpha matting",
+    "capability": "Semantic Perception & Understanding",
+    "modality": "tv2v",
+    "split": "Main",
+    "final_samples": 7274,
+    "source_directories": [
+      "pipelines/tasks/tv2v/Task_163"
+    ]
+  },
+  {
+    "task_key": "tv2v:Task_239",
+    "name": "document layout role visualization",
+    "capability": "Semantic Perception & Understanding",
+    "modality": "tv2v",
+    "split": "Main",
+    "final_samples": 1200,
+    "source_directories": [
+      "pipelines/tasks/tv2v/Task_239"
+    ]
+  },
+  {
+    "task_key": "tv2v:Task_244",
+    "name": "face manipulation region localization",
+    "capability": "Semantic Perception & Understanding",
+    "modality": "tv2v",
+    "split": "Transfer",
+    "final_samples": 3999,
+    "source_directories": [
+      "pipelines/tasks/tv2v/Task_244"
+    ]
+  },
+  {
+    "task_key": "tv2v:Task_246",
+    "name": "surface material property visualization",
+    "capability": "Semantic Perception & Understanding",
+    "modality": "tv2v",
+    "split": "Transfer",
+    "final_samples": 19208,
+    "source_directories": [
+      "pipelines/tasks/tv2v/Task_246"
+    ]
+  },
+  {
+    "task_key": "tv2v:Task_264",
+    "name": "robot masked action visualization",
+    "capability": "Semantic Perception & Understanding",
+    "modality": "tv2v",
+    "split": "Main",
+    "final_samples": 3484,
+    "source_directories": [
+      "pipelines/tasks/tv2v/Task_264"
+    ]
+  },
+  {
+    "task_key": "tv2v:Task_282",
+    "name": "action prediction overlay",
+    "capability": "Semantic Perception & Understanding",
+    "modality": "tv2v",
+    "split": "Transfer",
+    "final_samples": 76545,
+    "source_directories": [
+      "pipelines/tasks/tv2v/Task_282"
+    ]
+  },
+  {
+    "task_key": "tv2v:Task_308",
+    "name": "repetitive action counting annotation",
+    "capability": "Semantic Perception & Understanding",
+    "modality": "tv2v",
+    "split": "Main",
+    "final_samples": 1035,
+    "source_directories": [
+      "pipelines/tasks/tv2v/Task_308"
+    ]
+  },
+  {
+    "task_key": "tv2v:Task_331",
+    "name": "robot tool target semantic role highlighting",
+    "capability": "Semantic Perception & Understanding",
+    "modality": "tv2v",
+    "split": "Main",
+    "final_samples": 1207,
+    "source_directories": [
+      "pipelines/tasks/tv2v/Task_331"
+    ]
+  },
+  {
+    "task_key": "tv2v:Task_338",
+    "name": "industrial smoke emission status visualization",
+    "capability": "Semantic Perception & Understanding",
+    "modality": "tv2v",
+    "split": "Transfer",
+    "final_samples": 12514,
+    "source_directories": [
+      "pipelines/tasks/tv2v/Task_338"
+    ]
+  },
+  {
+    "task_key": "tv2v:Task_345",
+    "name": "activitynet caption guided event clip extraction",
+    "capability": "Semantic Perception & Understanding",
+    "modality": "tv2v",
+    "split": "Transfer",
+    "final_samples": 16709,
+    "source_directories": [
+      "pipelines/tasks/tv2v/Task_345"
+    ]
+  },
+  {
+    "task_key": "tv2v:Task_350",
+    "name": "road traffic control facility mask and label overlay",
+    "capability": "Semantic Perception & Understanding",
+    "modality": "tv2v",
+    "split": "Transfer",
+    "final_samples": 530,
+    "source_directories": [
+      "pipelines/tasks/tv2v/Task_350"
+    ]
+  },
+  {
+    "task_key": "tv2v:Task_353",
+    "name": "domino chain trigger order reconstruction",
+    "capability": "Semantic Perception & Understanding",
+    "modality": "tv2v",
+    "split": "Main",
+    "final_samples": 2834,
+    "source_directories": [
+      "pipelines/tasks/tv2v/Task_353"
+    ]
+  },
+  {
+    "task_key": "tv2v:Task_360",
+    "name": "satellite building lifecycle tracking",
+    "capability": "Semantic Perception & Understanding",
+    "modality": "tv2v",
+    "split": "Transfer",
+    "final_samples": 704,
+    "source_directories": [
+      "pipelines/tasks/tv2v/Task_360"
+    ]
+  },
+  {
+    "task_key": "tv2v:Task_365",
+    "name": "clip action recognition overlay",
+    "capability": "Semantic Perception & Understanding",
+    "modality": "tv2v",
+    "split": "Transfer",
+    "final_samples": 193686,
+    "source_directories": [
+      "pipelines/tasks/tv2v/Task_365"
+    ]
+  },
+  {
+    "task_key": "tv2v:Task_380",
+    "name": "dyadic mouse social behavior role visualization",
+    "capability": "Semantic Perception & Understanding",
+    "modality": "tv2v",
+    "split": "Main",
+    "final_samples": 5679,
+    "source_directories": [
+      "pipelines/tasks/tv2v/Task_380"
+    ]
+  },
+  {
+    "task_key": "tv2v:Task_395",
+    "name": "robust moving foreground segmentation",
+    "capability": "Semantic Perception & Understanding",
+    "modality": "tv2v",
+    "split": "Main",
+    "final_samples": 1092,
+    "source_directories": [
+      "pipelines/tasks/tv2v/Task_395"
+    ]
+  },
+  {
+    "task_key": "tv2v:Task_399",
+    "name": "shot transition boundary annotation video generation data-generator",
+    "capability": "Semantic Perception & Understanding",
+    "modality": "tv2v",
+    "split": "Transfer",
+    "final_samples": 10000,
+    "source_directories": [
+      "pipelines/tasks/tv2v/Task_399"
+    ]
+  },
+  {
+    "task_key": "tv2v:Task_431",
+    "name": "egocentric gaze scanpath state reconstruction",
+    "capability": "Semantic Perception & Understanding",
+    "modality": "tv2v",
+    "split": "Main",
+    "final_samples": 783,
+    "source_directories": [
+      "pipelines/tasks/tv2v/Task_431"
+    ]
+  },
+  {
+    "task_key": "tv2v:Task_461",
+    "name": "funqa",
+    "capability": "Semantic Perception & Understanding",
+    "modality": "tv2v",
+    "split": "Transfer",
+    "final_samples": 4,
+    "source_directories": [
+      "pipelines/tasks/tv2v/Task_461"
+    ]
+  },
+  {
+    "task_key": "tv2v:Task_471",
+    "name": "moving cable motion segmentation",
+    "capability": "Semantic Perception & Understanding",
+    "modality": "tv2v",
+    "split": "Main",
+    "final_samples": 312,
+    "source_directories": [
+      "pipelines/tasks/tv2v/Task_471"
+    ]
+  },
+  {
+    "task_key": "tv2v:Task_490",
+    "name": "industrial procedure keystep timeline overlay",
+    "capability": "Semantic Perception & Understanding",
+    "modality": "tv2v",
+    "split": "Transfer",
+    "final_samples": 307,
+    "source_directories": [
+      "pipelines/tasks/tv2v/Task_490"
+    ]
+  },
+  {
+    "task_key": "tv2v:Task_504",
+    "name": "accident driver attention prediction",
+    "capability": "Semantic Perception & Understanding",
+    "modality": "tv2v",
+    "split": "Main",
+    "final_samples": 1278,
+    "source_directories": [
+      "pipelines/tasks/tv2v/Task_504"
+    ]
+  },
+  {
+    "task_key": "tv2v:Task_545",
+    "name": "multi person sports phase coordination visualization",
+    "capability": "Semantic Perception & Understanding",
+    "modality": "tv2v",
+    "split": "Transfer",
+    "final_samples": 5000,
+    "source_directories": [
+      "pipelines/tasks/tv2v/Task_545"
+    ]
+  },
+  {
+    "task_key": "tv2v:Task_552",
+    "name": "street scene city option selection",
+    "capability": "Semantic Perception & Understanding",
+    "modality": "tv2v",
+    "split": "Transfer",
+    "final_samples": 6695,
+    "source_directories": [
+      "pipelines/tasks/tv2v/Task_552"
+    ]
+  },
+  {
+    "task_key": "tv2v:Task_566",
+    "name": "automatic descriptive caption overlay",
+    "capability": "Semantic Perception & Understanding",
+    "modality": "tv2v",
+    "split": "Transfer",
+    "final_samples": 16625,
+    "source_directories": [
+      "pipelines/tasks/tv2v/Task_566"
+    ]
+  },
+  {
+    "task_key": "tv2v:Task_6",
+    "name": "autonomous driving object recognition",
+    "capability": "Semantic Perception & Understanding",
+    "modality": "tv2v",
+    "split": "Main",
+    "final_samples": 11445,
+    "source_directories": [
+      "pipelines/tasks/tv2v/Task_6"
+    ]
+  },
+  {
+    "task_key": "tv2v:Task_619",
+    "name": "cad primitive type visualization",
+    "capability": "Semantic Perception & Understanding",
+    "modality": "tv2v",
+    "split": "Transfer",
+    "final_samples": 9804899,
+    "source_directories": [
+      "pipelines/tasks/tv2v/Task_619"
+    ]
+  },
+  {
+    "task_key": "tv2v:Task_633",
+    "name": "desktop gui action event visualization",
+    "capability": "Semantic Perception & Understanding",
+    "modality": "tv2v",
+    "split": "Transfer",
+    "final_samples": 5402,
+    "source_directories": [
+      "pipelines/tasks/tv2v/Task_633"
+    ]
+  },
+  {
+    "task_key": "tv2v:Task_647",
+    "name": "road pothole binary mask video segmentation",
+    "capability": "Semantic Perception & Understanding",
+    "modality": "tv2v",
+    "split": "Main",
+    "final_samples": 619,
+    "source_directories": [
+      "pipelines/tasks/tv2v/Task_647"
+    ]
+  },
+  {
+    "task_key": "tv2v:Task_669",
+    "name": "darkact thermal action label panel",
+    "capability": "Semantic Perception & Understanding",
+    "modality": "tv2v",
+    "split": "Transfer",
+    "final_samples": 8769,
+    "source_directories": [
+      "pipelines/tasks/tv2v/Task_669"
+    ]
+  },
+  {
+    "task_key": "rv2v:Task_241",
+    "name": "classical algorithm execution trace visualization",
+    "capability": "Constraint Reasoning, Assessment & Correction",
+    "modality": "rv2v",
+    "split": "Transfer",
+    "final_samples": 29582,
+    "source_directories": [
+      "pipelines/tasks/rv2v/Task_241"
+    ]
+  },
+  {
+    "task_key": "rv2v:Task_337",
+    "name": "robot demonstration completion quality visualization",
+    "capability": "Constraint Reasoning, Assessment & Correction",
+    "modality": "rv2v",
+    "split": "Transfer",
+    "final_samples": 5113,
+    "source_directories": [
+      "pipelines/tasks/rv2v/Task_337"
+    ]
+  },
+  {
+    "task_key": "rv2v:Task_339",
+    "name": "reference guided robot cycle timing normalization",
+    "capability": "Constraint Reasoning, Assessment & Correction",
+    "modality": "rv2v",
+    "split": "Main",
+    "final_samples": 11556,
+    "source_directories": [
+      "pipelines/tasks/rv2v/Task_339"
+    ]
+  },
+  {
+    "task_key": "rv2v:Task_341",
+    "name": "robot command state tracking error visualization",
+    "capability": "Constraint Reasoning, Assessment & Correction",
+    "modality": "rv2v",
+    "split": "Transfer",
+    "final_samples": 53930,
+    "source_directories": [
+      "pipelines/tasks/rv2v/Task_341"
+    ]
+  },
+  {
+    "task_key": "rv2v:Task_452",
+    "name": "reference guided analogical chess puzzle solving",
+    "capability": "Constraint Reasoning, Assessment & Correction",
+    "modality": "rv2v",
+    "split": "Main",
+    "final_samples": 100000,
+    "source_directories": [
+      "pipelines/tasks/rv2v/Task_452"
+    ]
+  },
+  {
+    "task_key": "tv2v:S-269",
+    "name": "temporal rewrite data-generator",
+    "capability": "Constraint Reasoning, Assessment & Correction",
+    "modality": "tv2v",
+    "split": "Main",
+    "final_samples": 17037,
+    "source_directories": [
+      "pipelines/tasks/tv2v/S-269"
+    ]
+  },
+  {
+    "task_key": "tv2v:Task_19",
+    "name": "oops reverse video",
+    "capability": "Constraint Reasoning, Assessment & Correction",
+    "modality": "tv2v",
+    "split": "Transfer",
+    "final_samples": 6,
+    "source_directories": [
+      "pipelines/tasks/tv2v/Task_19"
+    ]
+  },
+  {
+    "task_key": "tv2v:Task_194",
+    "name": "tracking error correction",
+    "capability": "Constraint Reasoning, Assessment & Correction",
+    "modality": "tv2v",
+    "split": "Main",
+    "final_samples": 13819,
+    "source_directories": [
+      "pipelines/tasks/tv2v/Task_194"
+    ]
+  },
+  {
+    "task_key": "tv2v:Task_240",
+    "name": "scientific plot reasoning visualization",
+    "capability": "Constraint Reasoning, Assessment & Correction",
+    "modality": "tv2v",
+    "split": "Transfer",
+    "final_samples": 90309,
+    "source_directories": [
+      "pipelines/tasks/tv2v/Task_240"
+    ]
+  },
+  {
+    "task_key": "tv2v:Task_245",
+    "name": "fluid vorticity field visualization",
+    "capability": "Constraint Reasoning, Assessment & Correction",
+    "modality": "tv2v",
+    "split": "Transfer",
+    "final_samples": 10368,
+    "source_directories": [
+      "pipelines/tasks/tv2v/Task_245"
+    ]
+  },
+  {
+    "task_key": "tv2v:Task_247",
+    "name": "chip power map to ir drop visualization",
+    "capability": "Constraint Reasoning, Assessment & Correction",
+    "modality": "tv2v",
+    "split": "Transfer",
+    "final_samples": 8,
+    "source_directories": [
+      "pipelines/tasks/tv2v/Task_247"
+    ]
+  },
+  {
+    "task_key": "tv2v:Task_285",
+    "name": "segmentation mask correction",
+    "capability": "Constraint Reasoning, Assessment & Correction",
+    "modality": "tv2v",
+    "split": "Main",
+    "final_samples": 50583,
+    "source_directories": [
+      "pipelines/tasks/tv2v/Task_285"
+    ]
+  },
+  {
+    "task_key": "tv2v:Task_289",
+    "name": "assembly mistake detection annotation",
+    "capability": "Constraint Reasoning, Assessment & Correction",
+    "modality": "tv2v",
+    "split": "Transfer",
+    "final_samples": 29134,
+    "source_directories": [
+      "pipelines/tasks/tv2v/Task_289"
+    ]
+  },
+  {
+    "task_key": "tv2v:Task_306",
+    "name": "laser reflection path prediction data-generator",
+    "capability": "Constraint Reasoning, Assessment & Correction",
+    "modality": "tv2v",
+    "split": "Main",
+    "final_samples": 10000,
+    "source_directories": [
+      "pipelines/tasks/tv2v/Task_306"
+    ]
+  },
+  {
+    "task_key": "tv2v:Task_31",
+    "name": "causal completion",
+    "capability": "Constraint Reasoning, Assessment & Correction",
+    "modality": "tv2v",
+    "split": "Main",
+    "final_samples": 10455,
+    "source_directories": [
+      "pipelines/tasks/tv2v/Task_31"
+    ]
+  },
+  {
+    "task_key": "tv2v:Task_311",
+    "name": "causal video question answer visualization",
+    "capability": "Constraint Reasoning, Assessment & Correction",
+    "modality": "tv2v",
+    "split": "Transfer",
+    "final_samples": 10321,
+    "source_directories": [
+      "pipelines/tasks/tv2v/Task_311"
+    ]
+  },
+  {
+    "task_key": "tv2v:Task_327",
+    "name": "video-delighting-material-recovery",
+    "capability": "Constraint Reasoning, Assessment & Correction",
+    "modality": "tv2v",
+    "split": "Main",
+    "final_samples": 1470,
+    "source_directories": [
+      "pipelines/tasks/tv2v/Task_327"
+    ]
+  },
+  {
+    "task_key": "tv2v:Task_329",
+    "name": "sliding friction coefficient visualization",
+    "capability": "Constraint Reasoning, Assessment & Correction",
+    "modality": "tv2v",
+    "split": "Transfer",
+    "final_samples": 10638,
+    "source_directories": [
+      "pipelines/tasks/tv2v/Task_329"
+    ]
+  },
+  {
+    "task_key": "tv2v:Task_33",
+    "name": "vector narrative reordering",
+    "capability": "Constraint Reasoning, Assessment & Correction",
+    "modality": "tv2v",
+    "split": "Transfer",
+    "final_samples": 4800,
+    "source_directories": [
+      "pipelines/tasks/tv2v/Task_33"
+    ]
+  },
+  {
+    "task_key": "tv2v:Task_398",
+    "name": "perceptual video quality score visualization",
+    "capability": "Constraint Reasoning, Assessment & Correction",
+    "modality": "tv2v",
+    "split": "Transfer",
+    "final_samples": 10000,
+    "source_directories": [
+      "pipelines/tasks/tv2v/Task_398"
+    ]
+  },
+  {
+    "task_key": "tv2v:Task_406",
+    "name": "paper folding punch unfolding data-generator",
+    "capability": "Constraint Reasoning, Assessment & Correction",
+    "modality": "tv2v",
+    "split": "Main",
+    "final_samples": 10000,
+    "source_directories": [
+      "pipelines/tasks/tv2v/Task_406"
+    ]
+  },
+  {
+    "task_key": "tv2v:Task_407",
+    "name": "circuit connectivity reasoning data-generator",
+    "capability": "Constraint Reasoning, Assessment & Correction",
+    "modality": "tv2v",
+    "split": "Main",
+    "final_samples": 10000,
+    "source_directories": [
+      "pipelines/tasks/tv2v/Task_407"
+    ]
+  },
+  {
+    "task_key": "tv2v:Task_440",
+    "name": "deformable object strain visualization data-generator",
+    "capability": "Constraint Reasoning, Assessment & Correction",
+    "modality": "tv2v",
+    "split": "Main",
+    "final_samples": 4096,
+    "source_directories": [
+      "pipelines/tasks/tv2v/Task_440"
+    ]
+  },
+  {
+    "task_key": "tv2v:Task_457",
+    "name": "clevrer counterfactual event visualization",
+    "capability": "Constraint Reasoning, Assessment & Correction",
+    "modality": "tv2v",
+    "split": "Main",
+    "final_samples": 15000,
+    "source_directories": [
+      "pipelines/tasks/tv2v/Task_457"
+    ]
+  },
+  {
+    "task_key": "tv2v:Task_474",
+    "name": "stereo pair temporal desynchronization correction",
+    "capability": "Constraint Reasoning, Assessment & Correction",
+    "modality": "tv2v",
+    "split": "Transfer",
+    "final_samples": 10000,
+    "source_directories": [
+      "pipelines/tasks/tv2v/Task_474"
+    ]
+  },
+  {
+    "task_key": "tv2v:Task_48",
+    "name": "rehabilitation action assessment",
+    "capability": "Constraint Reasoning, Assessment & Correction",
+    "modality": "tv2v",
+    "split": "Main",
+    "final_samples": 483,
+    "source_directories": [
+      "pipelines/tasks/tv2v/Task_48"
+    ]
+  },
+  {
+    "task_key": "tv2v:Task_487",
+    "name": "workout form error annotation",
+    "capability": "Constraint Reasoning, Assessment & Correction",
+    "modality": "tv2v",
+    "split": "Transfer",
+    "final_samples": 3875,
+    "source_directories": [
+      "pipelines/tasks/tv2v/Task_487"
+    ]
+  },
+  {
+    "task_key": "tv2v:Task_506",
+    "name": "traffic event causal qa visualization",
+    "capability": "Constraint Reasoning, Assessment & Correction",
+    "modality": "tv2v",
+    "split": "Transfer",
+    "final_samples": 13,
+    "source_directories": [
+      "pipelines/tasks/tv2v/Task_506"
+    ]
+  },
+  {
+    "task_key": "tv2v:Task_565",
+    "name": "reverse stroke order redrawing",
+    "capability": "Constraint Reasoning, Assessment & Correction",
+    "modality": "tv2v",
+    "split": "Transfer",
+    "final_samples": 1000000,
+    "source_directories": [
+      "pipelines/tasks/tv2v/Task_565"
+    ]
+  },
+  {
+    "task_key": "tv2v:Task_595",
+    "name": "manim instruction conditioned animation continuation data-generator",
+    "capability": "Constraint Reasoning, Assessment & Correction",
+    "modality": "tv2v",
+    "split": "Transfer",
+    "final_samples": 987,
+    "source_directories": [
+      "pipelines/tasks/tv2v/Task_595"
+    ]
+  },
+  {
+    "task_key": "tv2v:Task_617",
+    "name": "prompt conditioned analog clock time shift data-generator",
+    "capability": "Constraint Reasoning, Assessment & Correction",
+    "modality": "tv2v",
+    "split": "Main",
+    "final_samples": 1440,
+    "source_directories": [
+      "pipelines/tasks/tv2v/Task_617"
+    ]
+  },
+  {
+    "task_key": "tv2v:Task_644",
+    "name": "rgb to diffuse albedo video",
+    "capability": "Constraint Reasoning, Assessment & Correction",
+    "modality": "tv2v",
+    "split": "Transfer",
+    "final_samples": 540,
+    "source_directories": [
+      "pipelines/tasks/tv2v/Task_644"
+    ]
+  },
+  {
+    "task_key": "tv2v:Task_662",
+    "name": "contact response timing repair data-generator",
+    "capability": "Constraint Reasoning, Assessment & Correction",
+    "modality": "tv2v",
+    "split": "Main",
+    "final_samples": 1024,
+    "source_directories": [
+      "pipelines/tasks/tv2v/Task_662"
+    ]
+  },
+  {
+    "task_key": "tv2v:Task_673",
+    "name": "droid local temporal corruption restoration",
+    "capability": "Constraint Reasoning, Assessment & Correction",
+    "modality": "tv2v",
+    "split": "Main",
+    "final_samples": 548,
+    "source_directories": [
+      "pipelines/tasks/tv2v/Task_673"
+    ]
+  },
+  {
+    "task_key": "tv2v:Task_674",
+    "name": "robot manipulation local temporal corruption restoration",
+    "capability": "Constraint Reasoning, Assessment & Correction",
+    "modality": "tv2v",
+    "split": "Main",
+    "final_samples": 1562797,
+    "source_directories": [
+      "pipelines/tasks/tv2v/Task_674"
+    ]
+  },
+  {
+    "task_key": "rv2v:Task_301",
+    "name": "multi camera reference guided video super resolution",
+    "capability": "Visual Restoration & Completion",
+    "modality": "rv2v",
+    "split": "Transfer",
+    "final_samples": 206,
+    "source_directories": [
+      "pipelines/tasks/rv2v/Task_301"
+    ]
+  },
+  {
+    "task_key": "rv2v:Task_303",
+    "name": "industrial egocentric temporal gap repair with exocentric video reference",
+    "capability": "Visual Restoration & Completion",
+    "modality": "rv2v",
+    "split": "Main",
+    "final_samples": 23,
+    "source_directories": [
+      "pipelines/tasks/rv2v/Task_303"
+    ]
+  },
+  {
+    "task_key": "rv2v:Task_592",
+    "name": "reference guided ucf101 video colorization",
+    "capability": "Visual Restoration & Completion",
+    "modality": "rv2v",
+    "split": "Transfer",
+    "final_samples": 12344,
+    "source_directories": [
+      "pipelines/tasks/rv2v/Task_592"
+    ]
+  },
+  {
+    "task_key": "rv2v:Task_698",
+    "name": "reference guided video colorization",
+    "capability": "Visual Restoration & Completion",
+    "modality": "rv2v",
+    "split": "Main",
+    "final_samples": 898556,
+    "source_directories": [
+      "pipelines/tasks/rv2v/Task_698"
+    ]
+  },
+  {
+    "task_key": "tv2v:Task_105",
+    "name": "video harmonization",
+    "capability": "Visual Restoration & Completion",
+    "modality": "tv2v",
+    "split": "Main",
+    "final_samples": 3194,
+    "source_directories": [
+      "pipelines/tasks/tv2v/Task_105"
+    ]
+  },
+  {
+    "task_key": "tv2v:Task_117",
+    "name": "fisheye video rectification",
+    "capability": "Visual Restoration & Completion",
+    "modality": "tv2v",
+    "split": "Main",
+    "final_samples": 5558,
+    "source_directories": [
+      "pipelines/tasks/tv2v/Task_117"
+    ]
+  },
+  {
+    "task_key": "tv2v:Task_119",
+    "name": "rolling shutter correction",
+    "capability": "Visual Restoration & Completion",
+    "modality": "tv2v",
+    "split": "Transfer",
+    "final_samples": 1831,
+    "source_directories": [
+      "pipelines/tasks/tv2v/Task_119"
+    ]
+  },
+  {
+    "task_key": "tv2v:Task_121",
+    "name": "indoor video dehazing",
+    "capability": "Visual Restoration & Completion",
+    "modality": "tv2v",
+    "split": "Main",
+    "final_samples": 48,
+    "source_directories": [
+      "pipelines/tasks/tv2v/Task_121"
+    ]
+  },
+  {
+    "task_key": "tv2v:Task_130",
+    "name": "video motion deblurring",
+    "capability": "Visual Restoration & Completion",
+    "modality": "tv2v",
+    "split": "Main",
+    "final_samples": 333,
+    "source_directories": [
+      "pipelines/tasks/tv2v/Task_130"
+    ]
+  },
+  {
+    "task_key": "tv2v:Task_132",
+    "name": "outdoor video dehazing",
+    "capability": "Visual Restoration & Completion",
+    "modality": "tv2v",
+    "split": "Main",
+    "final_samples": 2924,
+    "source_directories": [
+      "pipelines/tasks/tv2v/Task_132"
+    ]
+  },
+  {
+    "task_key": "tv2v:Task_134",
+    "name": "video frame interpolation",
+    "capability": "Visual Restoration & Completion",
+    "modality": "tv2v",
+    "split": "Transfer",
+    "final_samples": 4408,
+    "source_directories": [
+      "pipelines/tasks/tv2v/Task_134"
+    ]
+  },
+  {
+    "task_key": "tv2v:Task_135",
+    "name": "low light video enhancement",
+    "capability": "Visual Restoration & Completion",
+    "modality": "tv2v",
+    "split": "Main",
+    "final_samples": 390,
+    "source_directories": [
+      "pipelines/tasks/tv2v/Task_135"
+    ]
+  },
+  {
+    "task_key": "tv2v:Task_162",
+    "name": "video compression artifact removal",
+    "capability": "Visual Restoration & Completion",
+    "modality": "tv2v",
+    "split": "Transfer",
+    "final_samples": 810,
+    "source_directories": [
+      "pipelines/tasks/tv2v/Task_162"
+    ]
+  },
+  {
+    "task_key": "tv2v:Task_164",
+    "name": "screen video moire removal",
+    "capability": "Visual Restoration & Completion",
+    "modality": "tv2v",
+    "split": "Main",
+    "final_samples": 1160,
+    "source_directories": [
+      "pipelines/tasks/tv2v/Task_164"
+    ]
+  },
+  {
+    "task_key": "tv2v:Task_196",
+    "name": "video deinterlacing artifact removal",
+    "capability": "Visual Restoration & Completion",
+    "modality": "tv2v",
+    "split": "Transfer",
+    "final_samples": 66120,
+    "source_directories": [
+      "pipelines/tasks/tv2v/Task_196"
+    ]
+  },
+  {
+    "task_key": "tv2v:Task_197",
+    "name": "temporal auto white balance pumping correction",
+    "capability": "Visual Restoration & Completion",
+    "modality": "tv2v",
+    "split": "Main",
+    "final_samples": 10278,
+    "source_directories": [
+      "pipelines/tasks/tv2v/Task_197"
+    ]
+  },
+  {
+    "task_key": "tv2v:Task_198",
+    "name": "dashcam video super resolution",
+    "capability": "Visual Restoration & Completion",
+    "modality": "tv2v",
+    "split": "Main",
+    "final_samples": 43806,
+    "source_directories": [
+      "pipelines/tasks/tv2v/Task_198"
+    ]
+  },
+  {
+    "task_key": "tv2v:Task_199",
+    "name": "dashcam video compression artifact removal",
+    "capability": "Visual Restoration & Completion",
+    "modality": "tv2v",
+    "split": "Main",
+    "final_samples": 43806,
+    "source_directories": [
+      "pipelines/tasks/tv2v/Task_199"
+    ]
+  },
+  {
+    "task_key": "tv2v:Task_238",
+    "name": "doodle stroke order reconstruction",
+    "capability": "Visual Restoration & Completion",
+    "modality": "tv2v",
+    "split": "Main",
+    "final_samples": 1200,
+    "source_directories": [
+      "pipelines/tasks/tv2v/Task_238"
+    ]
+  },
+  {
+    "task_key": "tv2v:Task_266",
+    "name": "analog head switching noise correction",
+    "capability": "Visual Restoration & Completion",
+    "modality": "tv2v",
+    "split": "Main",
+    "final_samples": 9654,
+    "source_directories": [
+      "pipelines/tasks/tv2v/Task_266"
+    ]
+  },
+  {
+    "task_key": "tv2v:Task_278",
+    "name": "action-conditioned gameplay stutter repair",
+    "capability": "Visual Restoration & Completion",
+    "modality": "tv2v",
+    "split": "Main",
+    "final_samples": 119045,
+    "source_directories": [
+      "pipelines/tasks/tv2v/Task_278"
+    ]
+  },
+  {
+    "task_key": "tv2v:Task_296",
+    "name": "sparse frame dance motion restoration",
+    "capability": "Visual Restoration & Completion",
+    "modality": "tv2v",
+    "split": "Main",
+    "final_samples": 99937,
+    "source_directories": [
+      "pipelines/tasks/tv2v/Task_296"
+    ]
+  },
+  {
+    "task_key": "tv2v:Task_318",
+    "name": "clean reference guided video lens flare removal",
+    "capability": "Visual Restoration & Completion",
+    "modality": "tv2v",
+    "split": "Main",
+    "final_samples": 1073,
+    "source_directories": [
+      "pipelines/tasks/tv2v/Task_318"
+    ]
+  },
+  {
+    "task_key": "tv2v:Task_335",
+    "name": "tone mapped hdr to rich color short exposure rendering",
+    "capability": "Visual Restoration & Completion",
+    "modality": "tv2v",
+    "split": "Main",
+    "final_samples": 1000,
+    "source_directories": [
+      "pipelines/tasks/tv2v/Task_335"
+    ]
+  },
+  {
+    "task_key": "tv2v:Task_342",
+    "name": "atmospheric turbulence restoration",
+    "capability": "Visual Restoration & Completion",
+    "modality": "tv2v",
+    "split": "Main",
+    "final_samples": 23720,
+    "source_directories": [
+      "pipelines/tasks/tv2v/Task_342"
+    ]
+  },
+  {
+    "task_key": "tv2v:Task_357",
+    "name": "blind bitstream corrupted video recovery",
+    "capability": "Visual Restoration & Completion",
+    "modality": "tv2v",
+    "split": "Main",
+    "final_samples": 29192,
+    "source_directories": [
+      "pipelines/tasks/tv2v/Task_357"
+    ]
+  },
+  {
+    "task_key": "tv2v:Task_378",
+    "name": "bounded compression degradation video restoration",
+    "capability": "Visual Restoration & Completion",
+    "modality": "tv2v",
+    "split": "Main",
+    "final_samples": 11524,
+    "source_directories": [
+      "pipelines/tasks/tv2v/Task_378"
+    ]
+  },
+  {
+    "task_key": "tv2v:Task_379",
+    "name": "sar guided multitemporal satellite cloud removal",
+    "capability": "Visual Restoration & Completion",
+    "modality": "tv2v",
+    "split": "Transfer",
+    "final_samples": 3714,
+    "source_directories": [
+      "pipelines/tasks/tv2v/Task_379"
+    ]
+  },
+  {
+    "task_key": "tv2v:Task_405",
+    "name": "temporally consistent rain restoration",
+    "capability": "Visual Restoration & Completion",
+    "modality": "tv2v",
+    "split": "Transfer",
+    "final_samples": 1000,
+    "source_directories": [
+      "pipelines/tasks/tv2v/Task_405"
+    ]
+  },
+  {
+    "task_key": "tv2v:Task_424",
+    "name": "dynamic snow video removal",
+    "capability": "Visual Restoration & Completion",
+    "modality": "tv2v",
+    "split": "Main",
+    "final_samples": 76,
+    "source_directories": [
+      "pipelines/tasks/tv2v/Task_424"
+    ]
+  },
+  {
+    "task_key": "tv2v:Task_441",
+    "name": "periodic flicker banding removal",
+    "capability": "Visual Restoration & Completion",
+    "modality": "tv2v",
+    "split": "Transfer",
+    "final_samples": 1011,
+    "source_directories": [
+      "pipelines/tasks/tv2v/Task_441"
+    ]
+  },
+  {
+    "task_key": "tv2v:Task_484",
+    "name": "accelerated cardiac cine mri reconstruction",
+    "capability": "Visual Restoration & Completion",
+    "modality": "tv2v",
+    "split": "Main",
+    "final_samples": 837,
+    "source_directories": [
+      "pipelines/tasks/tv2v/Task_484"
+    ]
+  },
+  {
+    "task_key": "tv2v:Task_510",
+    "name": "foreign frame intrusion repair",
+    "capability": "Visual Restoration & Completion",
+    "modality": "tv2v",
+    "split": "Transfer",
+    "final_samples": 6,
+    "source_directories": [
+      "pipelines/tasks/tv2v/Task_510"
+    ]
+  },
+  {
+    "task_key": "tv2v:Task_535",
+    "name": "laparoscopic surgical smoke removal",
+    "capability": "Visual Restoration & Completion",
+    "modality": "tv2v",
+    "split": "Main",
+    "final_samples": 120,
+    "source_directories": [
+      "pipelines/tasks/tv2v/Task_535"
+    ]
+  },
+  {
+    "task_key": "tv2v:Task_536",
+    "name": "ultrasound sparse array video reconstruction",
+    "capability": "Visual Restoration & Completion",
+    "modality": "tv2v",
+    "split": "Transfer",
+    "final_samples": 23,
+    "source_directories": [
+      "pipelines/tasks/tv2v/Task_536"
+    ]
+  },
+  {
+    "task_key": "tv2v:Task_540",
+    "name": "composite video dot crawl removal",
+    "capability": "Visual Restoration & Completion",
+    "modality": "tv2v",
+    "split": "Transfer",
+    "final_samples": 8,
+    "source_directories": [
+      "pipelines/tasks/tv2v/Task_540"
+    ]
+  },
+  {
+    "task_key": "tv2v:Task_541",
+    "name": "analog scanline dropout repair data-generator",
+    "capability": "Visual Restoration & Completion",
+    "modality": "tv2v",
+    "split": "Transfer",
+    "final_samples": 10000,
+    "source_directories": [
+      "pipelines/tasks/tv2v/Task_541"
+    ]
+  },
+  {
+    "task_key": "tv2v:Task_544",
+    "name": "uncropped full frame video stabilization",
+    "capability": "Visual Restoration & Completion",
+    "modality": "tv2v",
+    "split": "Transfer",
+    "final_samples": 1303,
+    "source_directories": [
+      "pipelines/tasks/tv2v/Task_544"
+    ]
+  },
+  {
+    "task_key": "tv2v:Task_558",
+    "name": "mobile document video perspective rectification",
+    "capability": "Visual Restoration & Completion",
+    "modality": "tv2v",
+    "split": "Transfer",
+    "final_samples": 500,
+    "source_directories": [
+      "pipelines/tasks/tv2v/Task_558"
+    ]
+  },
+  {
+    "task_key": "tv2v:Task_615",
+    "name": "video gamma transfer mismatch correction",
+    "capability": "Visual Restoration & Completion",
+    "modality": "tv2v",
+    "split": "Main",
+    "final_samples": 6000,
+    "source_directories": [
+      "pipelines/tasks/tv2v/Task_615"
+    ]
+  },
+  {
+    "task_key": "tv2v:Task_64",
+    "name": "object permanence repair",
+    "capability": "Visual Restoration & Completion",
+    "modality": "tv2v",
+    "split": "Main",
+    "final_samples": 1465,
+    "source_directories": [
+      "pipelines/tasks/tv2v/Task_64"
+    ]
+  },
+  {
+    "task_key": "tv2v:Task_656",
+    "name": "radial chromatic aberration correction",
+    "capability": "Visual Restoration & Completion",
+    "modality": "tv2v",
+    "split": "Main",
+    "final_samples": 847,
+    "source_directories": [
+      "pipelines/tasks/tv2v/Task_656"
+    ]
+  },
+  {
+    "task_key": "tv2v:Task_657",
+    "name": "temporal frame echo removal",
+    "capability": "Visual Restoration & Completion",
+    "modality": "tv2v",
+    "split": "Transfer",
+    "final_samples": 350,
+    "source_directories": [
+      "pipelines/tasks/tv2v/Task_657"
+    ]
+  },
+  {
+    "task_key": "tv2v:Task_658",
+    "name": "temporal focus breathing correction",
+    "capability": "Visual Restoration & Completion",
+    "modality": "tv2v",
+    "split": "Transfer",
+    "final_samples": 3200,
+    "source_directories": [
+      "pipelines/tasks/tv2v/Task_658"
+    ]
+  },
+  {
+    "task_key": "tv2v:Task_663",
+    "name": "robot trajectory gap completion",
+    "capability": "Visual Restoration & Completion",
+    "modality": "tv2v",
+    "split": "Main",
+    "final_samples": 9525,
+    "source_directories": [
+      "pipelines/tasks/tv2v/Task_663"
+    ]
+  },
+  {
+    "task_key": "tv2v:Task_70",
+    "name": "video stabilization",
+    "capability": "Visual Restoration & Completion",
+    "modality": "tv2v",
+    "split": "Main",
+    "final_samples": 1303,
+    "source_directories": [
+      "pipelines/tasks/tv2v/Task_70"
+    ]
+  },
+  {
+    "task_key": "tv2v:Task_712",
+    "name": "pvdd dynamic scene video denoising",
+    "capability": "Visual Restoration & Completion",
+    "modality": "tv2v",
+    "split": "Transfer",
+    "final_samples": 558,
+    "source_directories": [
+      "pipelines/tasks/tv2v/Task_712"
+    ]
+  },
+  {
+    "task_key": "tv2v:Task_738",
+    "name": "compressed text video restoration",
+    "capability": "Visual Restoration & Completion",
+    "modality": "tv2v",
+    "split": "Transfer",
+    "final_samples": 992,
+    "source_directories": [
+      "pipelines/tasks/tv2v/Task_738"
+    ]
+  },
+  {
+    "task_key": "tv2v:Task_9",
+    "name": "old film restoration",
+    "capability": "Visual Restoration & Completion",
+    "modality": "tv2v",
+    "split": "Main",
+    "final_samples": 9174,
+    "source_directories": [
+      "pipelines/tasks/tv2v/Task_9"
+    ]
+  },
+  {
+    "task_key": "tv2v:Task_91",
+    "name": "sparse frame motion restoration",
+    "capability": "Visual Restoration & Completion",
+    "modality": "tv2v",
+    "split": "Main",
+    "final_samples": 67442,
+    "source_directories": [
+      "pipelines/tasks/tv2v/Task_91"
+    ]
+  },
+  {
+    "task_key": "rv2v:Task_24",
+    "name": "reference guided bimanual robot exo to head ego translation",
+    "capability": "View Synthesis & Transformation",
+    "modality": "rv2v",
+    "split": "Main",
+    "final_samples": 8951,
+    "source_directories": [
+      "pipelines/tasks/rv2v/Task_24"
+    ]
+  },
+  {
+    "task_key": "rv2v:Task_251",
+    "name": "real robot cross view translation",
+    "capability": "View Synthesis & Transformation",
+    "modality": "rv2v",
+    "split": "Main",
+    "final_samples": 90517,
+    "source_directories": [
+      "pipelines/tasks/rv2v/Task_251"
+    ]
+  },
+  {
+    "task_key": "rv2v:Task_290",
+    "name": "camera conditioned novel view video rerendering",
+    "capability": "View Synthesis & Transformation",
+    "modality": "rv2v",
+    "split": "Transfer",
+    "final_samples": 30600,
+    "source_directories": [
+      "pipelines/tasks/rv2v/Task_290"
+    ]
+  },
+  {
+    "task_key": "rv2v:Task_413",
+    "name": "external to eye in hand video translation",
+    "capability": "View Synthesis & Transformation",
+    "modality": "rv2v",
+    "split": "Main",
+    "final_samples": 4213,
+    "source_directories": [
+      "pipelines/tasks/rv2v/Task_413"
+    ]
+  },
+  {
+    "task_key": "rv2v:Task_422",
+    "name": "reference guided cross wrist garment manipulation view translation",
+    "capability": "View Synthesis & Transformation",
+    "modality": "rv2v",
+    "split": "Main",
+    "final_samples": 2000,
+    "source_directories": [
+      "pipelines/tasks/rv2v/Task_422"
+    ]
+  },
+  {
+    "task_key": "rv2v:Task_494",
+    "name": "robot multiview reproduction",
+    "capability": "View Synthesis & Transformation",
+    "modality": "rv2v",
+    "split": "Main",
+    "final_samples": 1567038,
+    "source_directories": [
+      "pipelines/tasks/rv2v/Task_494"
+    ]
+  },
+  {
+    "task_key": "rv2v:Task_563",
+    "name": "reference guided camera motion transfer",
+    "capability": "View Synthesis & Transformation",
+    "modality": "rv2v",
+    "split": "Transfer",
+    "final_samples": 1154791,
+    "source_directories": [
+      "pipelines/tasks/rv2v/Task_563"
+    ]
+  },
+  {
+    "task_key": "rv2v:Task_590",
+    "name": "reference guided dexycb grasp cross view translation",
+    "capability": "View Synthesis & Transformation",
+    "modality": "rv2v",
+    "split": "Transfer",
+    "final_samples": 56000,
+    "source_directories": [
+      "pipelines/tasks/rv2v/Task_590"
+    ]
+  },
+  {
+    "task_key": "tv2v:Task_13",
+    "name": "novel view generation",
+    "capability": "View Synthesis & Transformation",
+    "modality": "tv2v",
+    "split": "Main",
+    "final_samples": 8916,
+    "source_directories": [
+      "pipelines/tasks/tv2v/Task_13"
+    ]
+  },
+  {
+    "task_key": "tv2v:Task_16",
+    "name": "scene novel view generation",
+    "capability": "View Synthesis & Transformation",
+    "modality": "tv2v",
+    "split": "Main",
+    "final_samples": 6772,
+    "source_directories": [
+      "pipelines/tasks/tv2v/Task_16"
+    ]
+  },
+  {
+    "task_key": "tv2v:Task_250",
+    "name": "reassemble cross view translation",
+    "capability": "View Synthesis & Transformation",
+    "modality": "tv2v",
+    "split": "Transfer",
+    "final_samples": 11717,
+    "source_directories": [
+      "pipelines/tasks/tv2v/Task_250"
+    ]
+  },
+  {
+    "task_key": "tv2v:Task_251",
+    "name": "real robot cross view translation",
+    "capability": "View Synthesis & Transformation",
+    "modality": "tv2v",
+    "split": "Transfer",
+    "final_samples": 90517,
+    "source_directories": [
+      "pipelines/tasks/tv2v/Task_251"
+    ]
+  },
+  {
+    "task_key": "tv2v:Task_334",
+    "name": "prompt guided single view multishot recinematography",
+    "capability": "View Synthesis & Transformation",
+    "modality": "tv2v",
+    "split": "Main",
+    "final_samples": 3410,
+    "source_directories": [
+      "pipelines/tasks/tv2v/Task_334"
+    ]
+  },
+  {
+    "task_key": "tv2v:Task_373",
+    "name": "synchronized multiview pinhole to robot fisheye video synthesis",
+    "capability": "View Synthesis & Transformation",
+    "modality": "tv2v",
+    "split": "Main",
+    "final_samples": 1392409,
+    "source_directories": [
+      "pipelines/tasks/tv2v/Task_373"
+    ]
+  },
+  {
+    "task_key": "tv2v:Task_421",
+    "name": "synchronized top to wrist garment manipulation view translation",
+    "capability": "View Synthesis & Transformation",
+    "modality": "tv2v",
+    "split": "Main",
+    "final_samples": 2000,
+    "source_directories": [
+      "pipelines/tasks/tv2v/Task_421"
+    ]
+  },
+  {
+    "task_key": "tv2v:Task_435",
+    "name": "partial multiview to hidden camera reconstruction",
+    "capability": "View Synthesis & Transformation",
+    "modality": "tv2v",
+    "split": "Transfer",
+    "final_samples": 49244,
+    "source_directories": [
+      "pipelines/tasks/tv2v/Task_435"
+    ]
+  },
+  {
+    "task_key": "tv2v:Task_450",
+    "name": "objaverse upper hemisphere to full sphere orbit completion data-generator",
+    "capability": "View Synthesis & Transformation",
+    "modality": "tv2v",
+    "split": "Transfer",
+    "final_samples": 18346,
+    "source_directories": [
+      "pipelines/tasks/tv2v/Task_450"
+    ]
+  },
+  {
+    "task_key": "tv2v:Task_531",
+    "name": "synchronized hand object novel view video generation",
+    "capability": "View Synthesis & Transformation",
+    "modality": "tv2v",
+    "split": "Main",
+    "final_samples": 3687,
+    "source_directories": [
+      "pipelines/tasks/tv2v/Task_531"
+    ]
+  },
+  {
+    "task_key": "tv2v:Task_584",
+    "name": "frontal asl to temporally aligned side view",
+    "capability": "View Synthesis & Transformation",
+    "modality": "tv2v",
+    "split": "Transfer",
+    "final_samples": 1109,
+    "source_directories": [
+      "pipelines/tasks/tv2v/Task_584"
+    ]
+  },
+  {
+    "task_key": "tv2v:Task_62",
+    "name": "video depth enhancement",
+    "capability": "View Synthesis & Transformation",
+    "modality": "tv2v",
+    "split": "Main",
+    "final_samples": 1715,
+    "source_directories": [
+      "pipelines/tasks/tv2v/Task_62"
+    ]
+  },
+  {
+    "task_key": "rv2v:Task_261",
+    "name": "masked visual action conditioned video generation",
+    "capability": "Cross-modal & Representation Translation",
+    "modality": "rv2v",
+    "split": "Main",
+    "final_samples": 3484,
+    "source_directories": [
+      "pipelines/tasks/rv2v/Task_261"
+    ]
+  },
+  {
+    "task_key": "rv2v:Task_277",
+    "name": "event guided rgb video continuation",
+    "capability": "Cross-modal & Representation Translation",
+    "modality": "rv2v",
+    "split": "Main",
+    "final_samples": 1673,
+    "source_directories": [
+      "pipelines/tasks/rv2v/Task_277"
+    ]
+  },
+  {
+    "task_key": "rv2v:Task_283",
+    "name": "robot skeleton action visualization",
+    "capability": "Cross-modal & Representation Translation",
+    "modality": "rv2v",
+    "split": "Main",
+    "final_samples": 3874,
+    "source_directories": [
+      "pipelines/tasks/rv2v/Task_283"
+    ]
+  },
+  {
+    "task_key": "rv2v:Task_284",
+    "name": "robot EEF action visualization",
+    "capability": "Cross-modal & Representation Translation",
+    "modality": "rv2v",
+    "split": "Main",
+    "final_samples": 8953,
+    "source_directories": [
+      "pipelines/tasks/rv2v/Task_284"
+    ]
+  },
+  {
+    "task_key": "rv2v:Task_356",
+    "name": "action genome dynamic human object relation visualization",
+    "capability": "Cross-modal & Representation Translation",
+    "modality": "rv2v",
+    "split": "Transfer",
+    "final_samples": 9570,
+    "source_directories": [
+      "pipelines/tasks/rv2v/Task_356"
+    ]
+  },
+  {
+    "task_key": "rv2v:Task_497",
+    "name": "appearance reference guided skeletal animation",
+    "capability": "Cross-modal & Representation Translation",
+    "modality": "rv2v",
+    "split": "Transfer",
+    "final_samples": 20764,
+    "source_directories": [
+      "pipelines/tasks/rv2v/Task_497"
+    ]
+  },
+  {
+    "task_key": "rv2v:Task_537",
+    "name": "semantic depth to rgb video synthesis",
+    "capability": "Cross-modal & Representation Translation",
+    "modality": "rv2v",
+    "split": "Transfer",
+    "final_samples": 500,
+    "source_directories": [
+      "pipelines/tasks/rv2v/Task_537"
+    ]
+  },
+  {
+    "task_key": "rv2v:Task_88",
+    "name": "radar echo and initial sky to ground sky",
+    "capability": "Cross-modal & Representation Translation",
+    "modality": "rv2v",
+    "split": "Transfer",
+    "final_samples": 12222,
+    "source_directories": [
+      "pipelines/tasks/rv2v/Task_88"
+    ]
+  },
+  {
+    "task_key": "tv2v:Task_22",
+    "name": "speech to sign",
+    "capability": "Cross-modal & Representation Translation",
+    "modality": "tv2v",
+    "split": "Transfer",
+    "final_samples": 16316,
+    "source_directories": [
+      "pipelines/tasks/tv2v/Task_22"
+    ]
+  },
+  {
+    "task_key": "tv2v:Task_222",
+    "name": "vision to tactile video prediction",
+    "capability": "Cross-modal & Representation Translation",
+    "modality": "tv2v",
+    "split": "Transfer",
+    "final_samples": 9766,
+    "source_directories": [
+      "pipelines/tasks/tv2v/Task_222"
+    ]
+  },
+  {
+    "task_key": "tv2v:Task_355",
+    "name": "reference guided isolated sign word caption overlay",
+    "capability": "Cross-modal & Representation Translation",
+    "modality": "tv2v",
+    "split": "Main",
+    "final_samples": 3000,
+    "source_directories": [
+      "pipelines/tasks/tv2v/Task_355"
+    ]
+  },
+  {
+    "task_key": "tv2v:Task_36",
+    "name": "thermal video",
+    "capability": "Cross-modal & Representation Translation",
+    "modality": "tv2v",
+    "split": "Main",
+    "final_samples": 1665,
+    "source_directories": [
+      "pipelines/tasks/tv2v/Task_36"
+    ]
+  },
+  {
+    "task_key": "tv2v:Task_376",
+    "name": "era5 500hpa geopotential to 2m temperature translation",
+    "capability": "Cross-modal & Representation Translation",
+    "modality": "tv2v",
+    "split": "Main",
+    "final_samples": 5752,
+    "source_directories": [
+      "pipelines/tasks/tv2v/Task_376"
+    ]
+  },
+  {
+    "task_key": "tv2v:Task_377",
+    "name": "code-v2",
+    "capability": "Cross-modal & Representation Translation",
+    "modality": "tv2v",
+    "split": "Transfer",
+    "final_samples": 479592,
+    "source_directories": [
+      "pipelines/tasks/tv2v/Task_377"
+    ]
+  },
+  {
+    "task_key": "tv2v:Task_397",
+    "name": "facepulse trace",
+    "capability": "Cross-modal & Representation Translation",
+    "modality": "tv2v",
+    "split": "Transfer",
+    "final_samples": 3600,
+    "source_directories": [
+      "pipelines/tasks/tv2v/Task_397"
+    ]
+  },
+  {
+    "task_key": "tv2v:Task_412",
+    "name": "grid visual lipreading to word timed subtitle video",
+    "capability": "Cross-modal & Representation Translation",
+    "modality": "tv2v",
+    "split": "Transfer",
+    "final_samples": 33000,
+    "source_directories": [
+      "pipelines/tasks/tv2v/Task_412"
+    ]
+  },
+  {
+    "task_key": "tv2v:Task_417",
+    "name": "visible wrist gripper opening state overlay",
+    "capability": "Cross-modal & Representation Translation",
+    "modality": "tv2v",
+    "split": "Transfer",
+    "final_samples": 5628,
+    "source_directories": [
+      "pipelines/tasks/tv2v/Task_417"
+    ]
+  },
+  {
+    "task_key": "tv2v:Task_418",
+    "name": "daytime visible to clean longwave infrared translation",
+    "capability": "Cross-modal & Representation Translation",
+    "modality": "tv2v",
+    "split": "Main",
+    "final_samples": 1951,
+    "source_directories": [
+      "pipelines/tasks/tv2v/Task_418"
+    ]
+  },
+  {
+    "task_key": "tv2v:Task_420",
+    "name": "rgb to event camera motion translation",
+    "capability": "Cross-modal & Representation Translation",
+    "modality": "tv2v",
+    "split": "Main",
+    "final_samples": 1207,
+    "source_directories": [
+      "pipelines/tasks/tv2v/Task_420"
+    ]
+  },
+  {
+    "task_key": "tv2v:Task_425",
+    "name": "thermal to visible rgb video translation",
+    "capability": "Cross-modal & Representation Translation",
+    "modality": "tv2v",
+    "split": "Main",
+    "final_samples": 1600,
+    "source_directories": [
+      "pipelines/tasks/tv2v/Task_425"
+    ]
+  },
+  {
+    "task_key": "tv2v:Task_434",
+    "name": "dual ir satellite to radar video translation",
+    "capability": "Cross-modal & Representation Translation",
+    "modality": "tv2v",
+    "split": "Transfer",
+    "final_samples": 10437,
+    "source_directories": [
+      "pipelines/tasks/tv2v/Task_434"
+    ]
+  },
+  {
+    "task_key": "tv2v:Task_464",
+    "name": "air writing transcription",
+    "capability": "Cross-modal & Representation Translation",
+    "modality": "tv2v",
+    "split": "Transfer",
+    "final_samples": 3116,
+    "source_directories": [
+      "pipelines/tasks/tv2v/Task_464"
+    ]
+  },
+  {
+    "task_key": "tv2v:Task_465",
+    "name": "jump-cell-painting-organelle-channel-completion",
+    "capability": "Cross-modal & Representation Translation",
+    "modality": "tv2v",
+    "split": "Transfer",
+    "final_samples": 957183,
+    "source_directories": [
+      "pipelines/tasks/tv2v/Task_465"
+    ]
+  },
+  {
+    "task_key": "tv2v:Task_475",
+    "name": "front rgb to automotive radar return power",
+    "capability": "Cross-modal & Representation Translation",
+    "modality": "tv2v",
+    "split": "Transfer",
+    "final_samples": 10000,
+    "source_directories": [
+      "pipelines/tasks/tv2v/Task_475"
+    ]
+  },
+  {
+    "task_key": "tv2v:Task_477",
+    "name": "goes ir to lightning flash extent density",
+    "capability": "Cross-modal & Representation Translation",
+    "modality": "tv2v",
+    "split": "Transfer",
+    "final_samples": 10000,
+    "source_directories": [
+      "pipelines/tasks/tv2v/Task_477"
+    ]
+  },
+  {
+    "task_key": "tv2v:Task_493",
+    "name": "hmi vector magnetic field to aia 171 euv translation",
+    "capability": "Cross-modal & Representation Translation",
+    "modality": "tv2v",
+    "split": "Main",
+    "final_samples": 4344,
+    "source_directories": [
+      "pipelines/tasks/tv2v/Task_493"
+    ]
+  },
+  {
+    "task_key": "tv2v:Task_499",
+    "name": "hyperkvasir endoscopy finding timeline editing",
+    "capability": "Cross-modal & Representation Translation",
+    "modality": "tv2v",
+    "split": "Transfer",
+    "final_samples": 1119,
+    "source_directories": [
+      "pipelines/tasks/tv2v/Task_499"
+    ]
+  },
+  {
+    "task_key": "tv2v:Task_586",
+    "name": "how2sign asl sentence prefix reconstruction",
+    "capability": "Cross-modal & Representation Translation",
+    "modality": "tv2v",
+    "split": "Transfer",
+    "final_samples": 27614,
+    "source_directories": [
+      "pipelines/tasks/tv2v/Task_586"
+    ]
+  },
+  {
+    "task_key": "tv2v:Task_612",
+    "name": "mri to radiotherapy ct synthesis",
+    "capability": "Cross-modal & Representation Translation",
+    "modality": "tv2v",
+    "split": "Transfer",
+    "final_samples": 2594,
+    "source_directories": [
+      "pipelines/tasks/tv2v/Task_612"
+    ]
+  },
+  {
+    "task_key": "tv2v:Task_614",
+    "name": "human motion to ground reaction force visualization",
+    "capability": "Cross-modal & Representation Translation",
+    "modality": "tv2v",
+    "split": "Transfer",
+    "final_samples": 3600,
+    "source_directories": [
+      "pipelines/tasks/tv2v/Task_614"
+    ]
+  },
+  {
+    "task_key": "tv2v:Task_627",
+    "name": "eye in hand rgb to bilateral tactile video translation",
+    "capability": "Cross-modal & Representation Translation",
+    "modality": "tv2v",
+    "split": "Transfer",
+    "final_samples": 4213,
+    "source_directories": [
+      "pipelines/tasks/tv2v/Task_627"
+    ]
+  },
+  {
+    "task_key": "tv2v:Task_628",
+    "name": "av2 3d cuboid annotation",
+    "capability": "Cross-modal & Representation Translation",
+    "modality": "tv2v",
+    "split": "Transfer",
+    "final_samples": 41810,
+    "source_directories": [
+      "pipelines/tasks/tv2v/Task_628"
+    ]
+  },
+  {
+    "task_key": "tv2v:Task_744",
+    "name": "echocardiography sparse expert wall annotation visualization",
+    "capability": "Cross-modal & Representation Translation",
+    "modality": "tv2v",
+    "split": "Transfer",
+    "final_samples": 1625,
+    "source_directories": [
+      "pipelines/tasks/tv2v/Task_744"
+    ]
+  },
+  {
+    "task_key": "tv2v:Task_89",
+    "name": "piano performance to score",
+    "capability": "Cross-modal & Representation Translation",
+    "modality": "tv2v",
+    "split": "Transfer",
+    "final_samples": 2412,
+    "source_directories": [
+      "pipelines/tasks/tv2v/Task_89"
+    ]
+  }
+]

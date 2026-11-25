@@ -1,0 +1,106 @@
+{
+  "accepted_episode_count": 27500,
+  "anomaly_distribution": {
+    "mixed": 6875,
+    "pause": 6875,
+    "slow-down": 6875,
+    "speed-up": 6875
+  },
+  "anomaly_mapping_pass_count": 27500,
+  "archetype_distribution": {
+    "articulated-open": 1100,
+    "articulated-placement": 1100,
+    "contact-tool": 1100,
+    "container-sequence": 1100,
+    "dual-arm-lift": 1100,
+    "dual-object": 1100,
+    "dual-object-tool-use": 550,
+    "handoff": 1100,
+    "multi-object-arrangement": 1100,
+    "multi-object-receptacle": 2750,
+    "multi-object-stack": 2200,
+    "oriented-placement": 1100,
+    "pick-place": 6600,
+    "pour": 550,
+    "press": 2200,
+    "relative-placement": 1100,
+    "shake": 1100,
+    "tool-use": 550
+  },
+  "candidate_episode_count": 27500,
+  "census_digest": "0d934d576f92e349d0cc5bcf0ab6438e0b46238038d08af752668265de2bd925",
+  "data_files": [
+    {
+      "bytes": 36540076,
+      "file_index": 0,
+      "sha256": "a6afe2c46a97fe507f6eea52f48b283c225662ad3bed0567eabc041f94d364a2"
+    },
+    {
+      "bytes": 41350450,
+      "file_index": 1,
+      "sha256": "982be06fb385e21edc14fbc996c9357912ac71ebe2112ee5ccc52e5c448bf226"
+    },
+    {
+      "bytes": 34945477,
+      "file_index": 2,
+      "sha256": "d9c9841950927c5397ab6d05801a513bfeb73367ef819cac4bce7b79a1efba26"
+    },
+    {
+      "bytes": 44866481,
+      "file_index": 3,
+      "sha256": "96dfec1aca4524fe4b8aa3fbc515bea5a6974e32d5aa9599d78b8f75141ab0c3"
+    },
+    {
+      "bytes": 40439233,
+      "file_index": 4,
+      "sha256": "d9d80cf9f10b9754e06801744c511f3bf074bf8e2f4472799a64837a96150eb9"
+    },
+    {
+      "bytes": 40596501,
+      "file_index": 5,
+      "sha256": "12a1472fdead34bbf9d73f64ec0d0b69bb9d38c036d47bd2afa6bc4eafa31a8e"
+    },
+    {
+      "bytes": 37741720,
+      "file_index": 6,
+      "sha256": "a178a6cc322f63c3172166b57be28df61586daad959345eed291eeca678eba18"
+    },
+    {
+      "bytes": 26248693,
+      "file_index": 7,
+      "sha256": "95c43e132c8307588889d114d8ce040c14a8b877dba81bb3b312a3f273374e33"
+    }
+  ],
+  "dataset": "lerobot/robotwin_unified",
+  "episodes_parquet_sha256": "68b9d56020aa7b5317f3d6af24c487990869955b7a1213ce4f09356760578ed8",
+  "episodes_per_task": 550,
+  "formal_validation_count": 12,
+  "formal_validation_task_blocks": [
+    0,
+    1,
+    2,
+    4,
+    6,
+    8,
+    10,
+    17,
+    24,
+    38,
+    41,
+    46
+  ],
+  "frame_count": 6075103,
+  "license_release_gate": "BLOCKED_MISSING_DATASET_CONTENT_LICENSE_EVIDENCE",
+  "maximum_source_step": 2,
+  "minimum_joint_motion_l1": 4.672846794,
+  "minimum_timing_distance_margin": 0.019204389,
+  "pass": true,
+  "phase_anchor_pass_count": 27500,
+  "rejected_episode_count": 0,
+  "revision": "1287871839fae2296bc27b88a5457c3e1eba8e1f",
+  "same_task_distinct_reference_pass_count": 27500,
+  "schema_version": "task-339-full-scope-census/1",
+  "source_inventory_sha256": "c7c2fa87a6badbcf399a1a5fbb31654b6879bbc7233a17b20231b375a24221cd",
+  "source_task_count": 50,
+  "task_catalog_sha256": "6950986127e7932b3071c3b7e616c90dcefa32046dc3c2a3549f97afce4a1cb3"
+}

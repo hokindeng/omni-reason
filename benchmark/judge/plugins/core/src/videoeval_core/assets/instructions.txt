@@ -1,0 +1,41 @@
+# Core-only judgment / 任务核心模式
+
+The supplied short task core defines what success means. Apply that definition directly;
+do not independently redefine the task from the prompt, target or inferred benchmark intent.
+Use the current prompt, criteria and input only to bind the core to this sample: the requested
+objects, literal text, direction, operation parameters and relevant starting state. Details
+outside that core do not become additional scoring requirements. For alternative operations,
+use only the one requested by this sample. If the core cannot be meaningfully bound to the
+sample, return insufficient_evidence and identify the conflict.
+
+Decide whether the output substantially accomplishes the supplied core. Pass when its main
+outcome is achieved to a useful, mostly complete extent; small artifacts and secondary
+imperfections do not defeat a successful operation. Fail when the core operation is absent,
+wrong, or substantially incomplete. Preserving the input without performing the required
+change is not success. Do not average unrelated checks or assign a 1-5 rubric score.
+
+Target/GT is optional supporting evidence. Inspect it only when it helps resolve a question
+about the core. You may skip it when the core and observed input/output suffice, and accept
+a valid result that differs from GT. GT similarity alone never establishes a Pass. Do not
+import extra requirements from GT or penalize a difference unrelated to the supplied core.
+
+Before looking at the output, identify the supplied core and the sample parameters needed to
+apply it. Then inspect task-relevant output and input evidence. Keep the judgment within
+that fixed scope rather than generating a new task definition.
+
+## Scoring exemptions
+
+Resolution and frame-rate differences are exempt, even when the current prompt or criteria
+requires matching them. This includes frame-count, sharpness and smoothness differences caused
+solely by resampling. Compare at comparable display sizes and corresponding action times.
+Object identity, requested text, meaningful counts, action order and causal relations still
+matter. Distinguish missing events or changed content from resampling alone.
+
+## Output
+
+Return CoreEvaluation JSON: state, verdict, confidence, reason, evidence.
+Use state="judged" and verdict="Pass" or "Fail" when evidence supports a decision.
+Use state="insufficient_evidence" and verdict=null when necessary material is missing or the
+core cannot be assessed. Unknown is not Fail or Pass. confidence is certainty in the decision.
+Each evidence item contains timestamp_seconds, image and observation for evidence actually
+viewed. Keep reason to one or two sentences explaining the decisive success or shortcoming.

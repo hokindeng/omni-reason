@@ -1,0 +1,200 @@
+{
+  "schema": "task278-training-screening-calibration/1",
+  "benchmark": {
+    "run_id": "d898a2c88e4e284b1a0f10eaba2578927ec648f8ad8290ee10bfc9c117351f37",
+    "producing_commit": "a297043c3adc54e0b14e3523ec3644045faa7637",
+    "mode": [
+      "--metrics-only",
+      "--local-only"
+    ],
+    "source_ordinals": [
+      5319,
+      20496,
+      22087,
+      26530
+    ],
+    "rows_by_source_ordinal": {
+      "5319": 22,
+      "20496": 22,
+      "22087": 22,
+      "26530": 21
+    },
+    "metric_rows": 87,
+    "metric_ledger_sha256": "8604967fc8ab5390beebe10944a8005635af2717f490a2070b4eb6d1cb0be7d0",
+    "candidate_ledger_sha256": "fd1f4456031c28cee05b59779ac496db83e278293c2e4c211b63cb86485d02bb",
+    "raw_bundle_sha256": "57078a6ed2d599a915d8d8c7c2adb691e47fc47b4ad413b15c377d3665ab1276",
+    "metrics_elapsed_seconds": 115.426822,
+    "metrics_candidates_per_second": 0.753724296,
+    "workers": 1
+  },
+  "parallel_throughput_pilot": {
+    "run_id": "0bca0318c59d08aaf66cd512645c509965e1b6df44c4391948be69ea62f3ca55",
+    "producing_commit": "70a380ff1d661e1d741114e236a42184819d9775",
+    "mode": [
+      "--metrics-only",
+      "--local-only"
+    ],
+    "source_ordinals": [
+      5319,
+      20496,
+      22087,
+      26530
+    ],
+    "metric_rows": 87,
+    "metric_ledger_sha256": "8604967fc8ab5390beebe10944a8005635af2717f490a2070b4eb6d1cb0be7d0",
+    "workers": 4,
+    "metrics_elapsed_seconds": 38.650393,
+    "metrics_candidates_per_second": 2.250947363,
+    "speedup_over_one_worker": 2.986433335,
+    "fixed_scope_verification": {
+      "before": "PASS",
+      "after": "PASS",
+      "publication_allowed": false
+    },
+    "compute": {
+      "region": "us-east-2",
+      "instance_id": "worker-instance",
+      "instance_type": "c7i.4xlarge",
+      "purchase_option": "on-demand",
+      "official_hourly_usd": 0.714,
+      "launch_time": "2026-09-01T05:59:38Z",
+      "terminate_requested_time": "2026-09-01T06:13:42Z",
+      "estimated_instance_cost_usd": 0.167394,
+      "instance_state_after_cleanup": "terminated",
+      "root_volume_state_after_cleanup": "not-found"
+    }
+  },
+  "metric_quantiles": {
+    "quantile_probabilities": [
+      0.0,
+      0.1,
+      0.25,
+      0.3333333333333333,
+      0.5,
+      0.6666666666666666,
+      0.75,
+      0.9,
+      1.0
+    ],
+    "interval_mean_mad": [
+      1.599633488,
+      2.654938272,
+      3.65303498,
+      4.040059156,
+      5.327546296,
+      8.212277092,
+      8.636895577,
+      10.429398148,
+      18.72029321
+    ],
+    "mean_luma": [
+      23.483635545,
+      36.12033179,
+      48.505353009,
+      56.68630687,
+      97.133460862,
+      119.158652335,
+      149.602165316,
+      183.546241641,
+      187.371768904
+    ],
+    "mean_luma_std": [
+      20.1499365,
+      23.42512471,
+      26.171899544,
+      27.935677142,
+      32.298843974,
+      37.217133833,
+      43.940918905,
+      55.349132143,
+      69.252923523
+    ],
+    "mean_edge_energy": [
+      5.656984147,
+      7.465426451,
+      8.376066502,
+      8.662131163,
+      9.682987744,
+      11.880592594,
+      12.577689986,
+      13.658527344,
+      14.233626257
+    ],
+    "maximum_histogram_jump": [
+      0.016059028,
+      0.021527778,
+      0.025607639,
+      0.027633102,
+      0.03125,
+      0.03515625,
+      0.039279514,
+      0.059982639,
+      0.287760417
+    ]
+  },
+  "distance_quantiles": {
+    "quantile_probabilities": [
+      0.0,
+      0.1,
+      0.25,
+      0.5,
+      0.75,
+      0.9,
+      1.0
+    ],
+    "adjacent_scene_distance": [
+      0.00466003,
+      0.010079876,
+      0.016796594,
+      0.026092322,
+      0.037627036,
+      0.049692906,
+      0.085735672
+    ],
+    "adjacent_visual_distance": [
+      0.044362745,
+      0.067998366,
+      0.082230392,
+      0.104656863,
+      0.139848856,
+      0.152712418,
+      0.235334967
+    ],
+    "all_pair_visual_distance": [
+      0.037581699,
+      0.080294118,
+      0.095588235,
+      0.13125,
+      0.163664216,
+      0.200972222,
+      0.306862745
+    ]
+  },
+  "threshold_derivation": {
+    "staging_min_interval_mean_mad": "2.65 is the measured p10 rounded down to two decimals; it removes the weakest action-visible motion tail without using a requested sample count.",
+    "staging_motion_reference": "8.64 is the measured p75 rounded to two decimals.",
+    "staging_dark_and_flat_fraction_caps": "Both measured distributions were exactly zero; 0.05 is a bounded fail-closed tolerance for no more than four of 81 decoded frames.",
+    "staging_max_histogram_jump": "0.10 lies above measured p90 0.059982639 and below the three discontinuity outliers 0.142361111, 0.150173611, and 0.287760417.",
+    "composition_envelope": "Luma 20-220, luma standard deviation >=18, and edge energy >=5 conservatively enclose the measured extrema 23.483635545-187.371768904, 20.1499365, and 5.656984147.",
+    "composition_references": "Contrast 44.0 and edge energy 12.6 are the measured p75 values rounded to one decimal.",
+    "scene_distance_threshold": "0.05 is the measured adjacent-scene p90 rounded up; larger adjacent changes start a new episode-local scene.",
+    "visual_distance_threshold": "0.06 is below the measured adjacent-visual p10 0.067998366; only exceptionally similar windows inside one scene collapse.",
+    "motion_bin_boundaries": "4.04 and 8.21 are measured p33 and p67 rounded to two decimals and split the 87 benchmark rows into 29 low, 29 medium, and 29 high rows."
+  },
+  "chosen_policy": {
+    "path": "eval/training_screening_policy.json",
+    "policy_id": "dc200d65075ede97d47fe7c71c84b3503e50d04185e4e10889602fadc612a99c"
+  },
+  "benchmark_policy_outcome": {
+    "quality_pass_rows": 75,
+    "quality_rejected_rows": 12,
+    "rejections_by_check": {
+      "staging_min_interval_mean_mad": 9,
+      "staging_max_histogram_jump": 3
+    },
+    "scene_clusters": 12,
+    "visual_similarity_clusters": 80,
+    "quality_pass_visual_similarity_clusters": 72
+  },
+  "scope_note": "This four-episode calibration freezes machine thresholds only. It is not a complete feature census and does not establish or estimate the final selected sample count."
+}

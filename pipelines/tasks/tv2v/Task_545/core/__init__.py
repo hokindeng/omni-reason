@@ -1,0 +1,1 @@
+"""Shared metadata validation helpers."""

@@ -1,0 +1,2 @@
+# Stage 1 has no runnable generator dependencies.
+# Historical legacy_chronomagic_dl.sh used huggingface_hub and system unzip/AWS CLI.

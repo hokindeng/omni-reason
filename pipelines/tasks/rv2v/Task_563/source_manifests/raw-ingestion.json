@@ -1,0 +1,196 @@
+{
+  "schema": "raw-ingestion-receipt/1",
+  "status": "VERIFIED",
+  "dataset": "KlingTeam/CameraClone-Dataset",
+  "revision": "80fd475dd0409076a74170837a370e88f332e5e9",
+  "source_file_count": 18,
+  "source_bytes": 296076870594,
+  "verification": "all source SHA256/Git blob IDs checked; every S3 source object fully read back and SHA256 matched",
+  "objects": [
+    {
+      "key": "raw/taxonomy/CameraClone-Dataset/80fd475dd0409076a74170837a370e88f332e5e9/.gitattributes",
+      "bytes": 3343,
+      "sha256": "47da68337d5d53fd7d0de83bb9fd1fb616e4bad5550f7226b7034b8d6b248a6d",
+      "version_id": "Rw.2APd1FxZMUt19_BGwAfuYekmbVnLV",
+      "verified_utc": "2026-09-13T09:42:56.618524+00:00",
+      "source_git_blob_oid": "22cec213f3b350e4134621b0eecea5fc1d79cdae"
+    },
+    {
+      "key": "raw/taxonomy/CameraClone-Dataset/80fd475dd0409076a74170837a370e88f332e5e9/CamCloneDataset.csv",
+      "bytes": 1332612291,
+      "sha256": "9e6bf814dc09563723a06683b3c841b45495791fdb0bee61b9969f567c820555",
+      "source_lfs_sha256": "9e6bf814dc09563723a06683b3c841b45495791fdb0bee61b9969f567c820555",
+      "version_id": "QaxG8QdV27A8NGmqFstkLsZnZ4w92Mzq",
+      "parts": 80,
+      "uploaded_utc": "2026-09-13T09:43:04.044245+00:00",
+      "verified_utc": "2026-09-13T09:43:11.991420+00:00"
+    },
+    {
+      "key": "raw/taxonomy/CameraClone-Dataset/80fd475dd0409076a74170837a370e88f332e5e9/CamCloneDataset.partaa",
+      "bytes": 21474836480,
+      "sha256": "327cbce3031b3db2b96f66c6027756f93280eebf94d15f4897df274a6183725f",
+      "source_lfs_sha256": "327cbce3031b3db2b96f66c6027756f93280eebf94d15f4897df274a6183725f",
+      "version_id": "tplAMYyZf7RJWspumlVYSMRDiiVYpvja",
+      "parts": 1280,
+      "uploaded_utc": "2026-09-13T09:44:36.555120+00:00",
+      "verified_utc": "2026-09-13T09:47:35.658716+00:00"
+    },
+    {
+      "key": "raw/taxonomy/CameraClone-Dataset/80fd475dd0409076a74170837a370e88f332e5e9/CamCloneDataset.partab",
+      "bytes": 21474836480,
+      "sha256": "bb6832e63c0e136a063c6cb013922bde813778181c748b7ad4577d2f01b47aa6",
+      "source_lfs_sha256": "bb6832e63c0e136a063c6cb013922bde813778181c748b7ad4577d2f01b47aa6",
+      "version_id": "xcxJZZ488oqkF1mg9CD4ILp.vETfPTLg",
+      "parts": 1280,
+      "uploaded_utc": "2026-09-13T09:46:37.730378+00:00",
+      "verified_utc": "2026-09-13T09:49:52.606806+00:00"
+    },
+    {
+      "key": "raw/taxonomy/CameraClone-Dataset/80fd475dd0409076a74170837a370e88f332e5e9/CamCloneDataset.partac",
+      "bytes": 21474836480,
+      "sha256": "3cc65517387a7a74e60aa4df14bf5bf3d5952190ec45b94fa3afb33400024e74",
+      "source_lfs_sha256": "3cc65517387a7a74e60aa4df14bf5bf3d5952190ec45b94fa3afb33400024e74",
+      "version_id": "Cvmx3hsAa4CtDySWB1WwE5hPSgkidn79",
+      "parts": 1280,
+      "uploaded_utc": "2026-09-13T09:48:46.913032+00:00",
+      "verified_utc": "2026-09-13T09:51:58.674055+00:00"
+    },
+    {
+      "key": "raw/taxonomy/CameraClone-Dataset/80fd475dd0409076a74170837a370e88f332e5e9/CamCloneDataset.partad",
+      "bytes": 21474836480,
+      "sha256": "b3fd24b519c608ba0bbd3f3e2c86248dd96be91e1fbe8cb2fdd88ef701a82813",
+      "source_lfs_sha256": "b3fd24b519c608ba0bbd3f3e2c86248dd96be91e1fbe8cb2fdd88ef701a82813",
+      "version_id": "z1TE9CvNmTWKIKYT_yecDGukcaP5m.sn",
+      "parts": 1280,
+      "uploaded_utc": "2026-09-13T09:50:54.445868+00:00",
+      "verified_utc": "2026-09-13T09:54:01.903489+00:00"
+    },
+    {
+      "key": "raw/taxonomy/CameraClone-Dataset/80fd475dd0409076a74170837a370e88f332e5e9/CamCloneDataset.partae",
+      "bytes": 21474836480,
+      "sha256": "ff14bad6cb3c9ce80511d18465b3fc7148989a38585e562560c8ceb4fab8f6f7",
+      "source_lfs_sha256": "ff14bad6cb3c9ce80511d18465b3fc7148989a38585e562560c8ceb4fab8f6f7",
+      "version_id": "mlrcEZrIkbGcbB8JnVomcJ49MV0v4pVo",
+      "parts": 1280,
+      "uploaded_utc": "2026-09-13T09:53:03.777953+00:00",
+      "verified_utc": "2026-09-13T09:56:08.583326+00:00"
+    },
+    {
+      "key": "raw/taxonomy/CameraClone-Dataset/80fd475dd0409076a74170837a370e88f332e5e9/CamCloneDataset.partaf",
+      "bytes": 21474836480,
+      "sha256": "52c735150b419f2498080bbd0c9f2e6ef1c59fe94b92d1ad51b3d217c423dc01",
+      "source_lfs_sha256": "52c735150b419f2498080bbd0c9f2e6ef1c59fe94b92d1ad51b3d217c423dc01",
+      "version_id": "ePJGI_xAF8ECk.d4ZambMgmhrKrXSVBS",
+      "parts": 1280,
+      "uploaded_utc": "2026-09-13T09:55:09.967123+00:00",
+      "verified_utc": "2026-09-13T09:58:15.764478+00:00"
+    },
+    {
+      "key": "raw/taxonomy/CameraClone-Dataset/80fd475dd0409076a74170837a370e88f332e5e9/CamCloneDataset.partag",
+      "bytes": 21474836480,
+      "sha256": "87f2bf6cfdfa05cd9dc82eb45df8c2d1b7af48c21dcfce7dc394f8c88ba609a9",
+      "source_lfs_sha256": "87f2bf6cfdfa05cd9dc82eb45df8c2d1b7af48c21dcfce7dc394f8c88ba609a9",
+      "version_id": "ttRzGPrpAVKlNoWbVdh6rEMOyCgUFSMj",
+      "parts": 1280,
+      "uploaded_utc": "2026-09-13T09:57:13.787928+00:00",
+      "verified_utc": "2026-09-13T10:00:14.000980+00:00"
+    },
+    {
+      "key": "raw/taxonomy/CameraClone-Dataset/80fd475dd0409076a74170837a370e88f332e5e9/CamCloneDataset.partah",
+      "bytes": 21474836480,
+      "sha256": "24f5cb7b35e628880bed94c8d7c8f78fafa4689f5291ab953a0b2160ac3b4526",
+      "source_lfs_sha256": "24f5cb7b35e628880bed94c8d7c8f78fafa4689f5291ab953a0b2160ac3b4526",
+      "version_id": "TwgvzrwFZ4Xo8fLp7tG0Nj9.biTLkBIN",
+      "parts": 1280,
+      "uploaded_utc": "2026-09-13T09:59:22.587959+00:00",
+      "verified_utc": "2026-09-13T10:02:21.052753+00:00"
+    },
+    {
+      "key": "raw/taxonomy/CameraClone-Dataset/80fd475dd0409076a74170837a370e88f332e5e9/CamCloneDataset.partai",
+      "bytes": 21474836480,
+      "sha256": "fbea41dc266260f0dcf5a18e6bd2aee8ed13938bae40d4dfde877d5d2fa82ba2",
+      "source_lfs_sha256": "fbea41dc266260f0dcf5a18e6bd2aee8ed13938bae40d4dfde877d5d2fa82ba2",
+      "version_id": "HCtpwEShYgoMlBydDcupyETw95kEkpLB",
+      "parts": 1280,
+      "uploaded_utc": "2026-09-13T10:01:29.965522+00:00",
+      "verified_utc": "2026-09-13T10:04:36.773713+00:00"
+    },
+    {
+      "key": "raw/taxonomy/CameraClone-Dataset/80fd475dd0409076a74170837a370e88f332e5e9/CamCloneDataset.partaj",
+      "bytes": 21474836480,
+      "sha256": "d079c92d4487dd710f44f214f40accea13c8d111396445f5a373de68dc260dcf",
+      "source_lfs_sha256": "d079c92d4487dd710f44f214f40accea13c8d111396445f5a373de68dc260dcf",
+      "version_id": "viBdZcznKIY4x7Cq8O.RC9JzbPlqP_lY",
+      "parts": 1280,
+      "uploaded_utc": "2026-09-13T10:03:33.710886+00:00",
+      "verified_utc": "2026-09-13T10:06:44.511088+00:00"
+    },
+    {
+      "key": "raw/taxonomy/CameraClone-Dataset/80fd475dd0409076a74170837a370e88f332e5e9/CamCloneDataset.partak",
+      "bytes": 21474836480,
+      "sha256": "c3e38bb8b41e4851e15e7d88a8115701d4ffb32d28a023c68c7d09c254bba715",
+      "source_lfs_sha256": "c3e38bb8b41e4851e15e7d88a8115701d4ffb32d28a023c68c7d09c254bba715",
+      "version_id": "BYjizMVKjigyfrnPPSZ.MziNIdxirPdK",
+      "parts": 1280,
+      "uploaded_utc": "2026-09-13T10:05:42.058456+00:00",
+      "verified_utc": "2026-09-13T10:08:49.513517+00:00"
+    },
+    {
+      "key": "raw/taxonomy/CameraClone-Dataset/80fd475dd0409076a74170837a370e88f332e5e9/CamCloneDataset.partal",
+      "bytes": 21474836480,
+      "sha256": "9c2478d937498ba78bf97bd58ea48703b5ccbbaa9dda9f9b4e98b78db3acd532",
+      "source_lfs_sha256": "9c2478d937498ba78bf97bd58ea48703b5ccbbaa9dda9f9b4e98b78db3acd532",
+      "version_id": "QJeL_5d6CKvPRmdJHcz_PbSJ6pCmIps7",
+      "parts": 1280,
+      "uploaded_utc": "2026-09-13T10:07:47.683061+00:00",
+      "verified_utc": "2026-09-13T10:11:02.521976+00:00"
+    },
+    {
+      "key": "raw/taxonomy/CameraClone-Dataset/80fd475dd0409076a74170837a370e88f332e5e9/CamCloneDataset.partam",
+      "bytes": 21474836480,
+      "sha256": "856c85c1ab76ffd402755bcf315e3993c38bb3e8fd5f1880f051dc0526203873",
+      "source_lfs_sha256": "856c85c1ab76ffd402755bcf315e3993c38bb3e8fd5f1880f051dc0526203873",
+      "version_id": "lsWDq_svk4PpGhMoRX5jhq94oFtl6kpn",
+      "parts": 1280,
+      "uploaded_utc": "2026-09-13T10:09:54.893098+00:00",
+      "verified_utc": "2026-09-13T10:12:15.122925+00:00"
+    },
+    {
+      "key": "raw/taxonomy/CameraClone-Dataset/80fd475dd0409076a74170837a370e88f332e5e9/CamCloneDataset.partan",
+      "bytes": 15566658639,
+      "sha256": "f3ac6f8747864367691c7b49e7483568095f9a0642415164634d5c744cd32395",
+      "source_lfs_sha256": "f3ac6f8747864367691c7b49e7483568095f9a0642415164634d5c744cd32395",
+      "version_id": "n41iDdEshd87EH9yiw_8utkmHuE7L5zh",
+      "parts": 928,
+      "uploaded_utc": "2026-09-13T10:11:31.359914+00:00",
+      "verified_utc": "2026-09-13T10:12:22.164811+00:00"
+    },
+    {
+      "key": "raw/taxonomy/CameraClone-Dataset/80fd475dd0409076a74170837a370e88f332e5e9/README.md",
+      "bytes": 6536,
+      "sha256": "d1bfcb44dfee7c9240622765d42753c4b89131bee4c397afa82f204912fa5a1c",
+      "version_id": "es29R5nMRz4I3ay67s6gYE4Xwb.17K88",
+      "verified_utc": "2026-09-13T09:42:56.779963+00:00",
+      "source_git_blob_oid": "a014188e3afa2209788db82ba0a08d3711f9ee11"
+    },
+    {
+      "key": "raw/taxonomy/CameraClone-Dataset/80fd475dd0409076a74170837a370e88f332e5e9/dataset.mp4",
+      "bytes": 4715545,
+      "sha256": "58bf5ca738a14b08b28a9f0ad1b8d01a4299b8555ef514be26b58966ae8cb3f1",
+      "version_id": "sOqVGAXHfphcB8I8BJ0DOfN5XTxAGWnm",
+      "verified_utc": "2026-09-13T09:42:57.443730+00:00",
+      "source_git_blob_oid": "e38c5df81c18a850e62763af1c1d09d48cec9df7"
+    }
+  ],
+  "source_provenance": {
+    "key": "raw/taxonomy/CameraClone-Dataset/80fd475dd0409076a74170837a370e88f332e5e9/_provenance/source-release.json",
+    "bytes": 7343,
+    "sha256": "cae6ba85970bdb1a1b0ffce1f77778bffb33bf2f5f1316101caac1b044a860b5",
+    "version_id": "Nv9VwCBbzFaA9HEhqf2T0TbF91uNhXLJ",
+    "verified_utc": "2026-09-13T09:42:56.449987+00:00"
+  },
+  "instance_id": "worker-instance",
+  "region": "us-east-2",
+  "completed_utc": "2026-09-13T10:12:22.165717+00:00",
+  "elapsed_seconds": 1765.9038949012756
+}

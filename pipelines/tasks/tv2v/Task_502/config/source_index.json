@@ -1,0 +1,3698 @@
+{
+  "schema": "task502-tartanair-source-index/1",
+  "frames_per_sample": 120,
+  "stride_frames": 60,
+  "trajectories": [
+    {
+      "environment": "abandonedfactory",
+      "difficulty": "Easy",
+      "trajectory": "P000",
+      "first_frame": 0,
+      "last_frame": 2175,
+      "frame_count": 2176,
+      "frame_id_sha256": "5dfb3fe1218f3d048274e1640015dee3e99283433612064b10f40a6a83c6f520",
+      "candidate_count": 35
+    },
+    {
+      "environment": "abandonedfactory",
+      "difficulty": "Easy",
+      "trajectory": "P001",
+      "first_frame": 0,
+      "last_frame": 433,
+      "frame_count": 434,
+      "frame_id_sha256": "9083c8ac88cb46a26638c96116e40ad7ede98056eade2e1d325b7b23e969b562",
+      "candidate_count": 6
+    },
+    {
+      "environment": "abandonedfactory",
+      "difficulty": "Easy",
+      "trajectory": "P002",
+      "first_frame": 0,
+      "last_frame": 926,
+      "frame_count": 927,
+      "frame_id_sha256": "e5d62c1c515b97b734106c4ce4b02f07e2679ac94e9be4f369e7ecc86c3084a2",
+      "candidate_count": 14
+    },
+    {
+      "environment": "abandonedfactory",
+      "difficulty": "Easy",
+      "trajectory": "P004",
+      "first_frame": 0,
+      "last_frame": 1356,
+      "frame_count": 1357,
+      "frame_id_sha256": "1907f06139ba2f4a45984f9d0a26138280105f100e04802f36b6c704756d52fe",
+      "candidate_count": 21
+    },
+    {
+      "environment": "abandonedfactory",
+      "difficulty": "Easy",
+      "trajectory": "P005",
+      "first_frame": 0,
+      "last_frame": 1076,
+      "frame_count": 1077,
+      "frame_id_sha256": "6b36997441be2036b13d5bb5f065a5a81844aefabc99bf47c328d6b46250613b",
+      "candidate_count": 16
+    },
+    {
+      "environment": "abandonedfactory",
+      "difficulty": "Easy",
+      "trajectory": "P006",
+      "first_frame": 0,
+      "last_frame": 730,
+      "frame_count": 731,
+      "frame_id_sha256": "ada138877f5be3b1914afb5c8b582a4deeaf6f2c5596947d94493e4633a7b9e6",
+      "candidate_count": 11
+    },
+    {
+      "environment": "abandonedfactory",
+      "difficulty": "Easy",
+      "trajectory": "P008",
+      "first_frame": 0,
+      "last_frame": 1655,
+      "frame_count": 1656,
+      "frame_id_sha256": "0e12223abb541d5fcfdea0e8ebf15e45b86d2328f0b28f112ef003735dcfa41f",
+      "candidate_count": 26
+    },
+    {
+      "environment": "abandonedfactory",
+      "difficulty": "Easy",
+      "trajectory": "P009",
+      "first_frame": 0,
+      "last_frame": 338,
+      "frame_count": 339,
+      "frame_id_sha256": "c83e185098f9ec3fffec1e3d0e90d04cf9402a92d2eeca994fe3ab926eb27ef3",
+      "candidate_count": 4
+    },
+    {
+      "environment": "abandonedfactory",
+      "difficulty": "Easy",
+      "trajectory": "P010",
+      "first_frame": 0,
+      "last_frame": 3716,
+      "frame_count": 3717,
+      "frame_id_sha256": "f92d8be941a1a8eda42af3e8e15069074de7cc68637dc53cc3ccf4e50ca3b204",
+      "candidate_count": 60
+    },
+    {
+      "environment": "abandonedfactory",
+      "difficulty": "Easy",
+      "trajectory": "P011",
+      "first_frame": 0,
+      "last_frame": 3083,
+      "frame_count": 3084,
+      "frame_id_sha256": "000f136688adb392594e7e6cc10f6fdf01154998acf4ddb31323ba98463cfc15",
+      "candidate_count": 50
+    },
+    {
+      "environment": "abandonedfactory",
+      "difficulty": "Hard",
+      "trajectory": "P000",
+      "first_frame": 0,
+      "last_frame": 1196,
+      "frame_count": 1197,
+      "frame_id_sha256": "5fc5676fc9662df9561b6e41360bd7b9d405d9d6523e9540c46b514dc3e4c930",
+      "candidate_count": 18
+    },
+    {
+      "environment": "abandonedfactory",
+      "difficulty": "Hard",
+      "trajectory": "P001",
+      "first_frame": 0,
+      "last_frame": 558,
+      "frame_count": 559,
+      "frame_id_sha256": "4c4b2c47818097dd84029c531cec37f9c90edbecc129fc56dc4b5e6d2c5b22b3",
+      "candidate_count": 8
+    },
+    {
+      "environment": "abandonedfactory",
+      "difficulty": "Hard",
+      "trajectory": "P002",
+      "first_frame": 0,
+      "last_frame": 398,
+      "frame_count": 399,
+      "frame_id_sha256": "d68c64026560714f755e16e85b2173ef0814ded0b2e256374ad24ca56c5d0577",
+      "candidate_count": 5
+    },
+    {
+      "environment": "abandonedfactory",
+      "difficulty": "Hard",
+      "trajectory": "P003",
+      "first_frame": 0,
+      "last_frame": 768,
+      "frame_count": 769,
+      "frame_id_sha256": "e21c24189c0a33fd65d99cd9330984129896911ea9ddf8058eb1ce3acc9a52d7",
+      "candidate_count": 11
+    },
+    {
+      "environment": "abandonedfactory",
+      "difficulty": "Hard",
+      "trajectory": "P004",
+      "first_frame": 0,
+      "last_frame": 889,
+      "frame_count": 890,
+      "frame_id_sha256": "8d0459a4a43db35a78ab3a8f17de347702c32e74d730f607a82368408ef613bd",
+      "candidate_count": 13
+    },
+    {
+      "environment": "abandonedfactory",
+      "difficulty": "Hard",
+      "trajectory": "P005",
+      "first_frame": 0,
+      "last_frame": 1006,
+      "frame_count": 1007,
+      "frame_id_sha256": "81873545c266d3bdef9547299f96e1782f3890f0e50870615de5a66f9d0090f5",
+      "candidate_count": 15
+    },
+    {
+      "environment": "abandonedfactory",
+      "difficulty": "Hard",
+      "trajectory": "P006",
+      "first_frame": 0,
+      "last_frame": 342,
+      "frame_count": 343,
+      "frame_id_sha256": "288a9cb29f32c9b0b576f33f70bcc9b791ddf963a435939cad4ce427734fac44",
+      "candidate_count": 4
+    },
+    {
+      "environment": "abandonedfactory",
+      "difficulty": "Hard",
+      "trajectory": "P007",
+      "first_frame": 0,
+      "last_frame": 994,
+      "frame_count": 995,
+      "frame_id_sha256": "45f0b5295abf7585cb83319b32013b6776fbc84c8265872ad5f09bb978d8ea8d",
+      "candidate_count": 15
+    },
+    {
+      "environment": "abandonedfactory",
+      "difficulty": "Hard",
+      "trajectory": "P008",
+      "first_frame": 0,
+      "last_frame": 919,
+      "frame_count": 920,
+      "frame_id_sha256": "282bd31ac89129518ed1422c4dd3a28628fefd876dc0c835995a33cb619fc35d",
+      "candidate_count": 14
+    },
+    {
+      "environment": "abandonedfactory",
+      "difficulty": "Hard",
+      "trajectory": "P009",
+      "first_frame": 0,
+      "last_frame": 2039,
+      "frame_count": 2040,
+      "frame_id_sha256": "86da1a52e5465e5876c7e0cca9a78781665044ded34628233d3e9caf1000100e",
+      "candidate_count": 33
+    },
+    {
+      "environment": "abandonedfactory",
+      "difficulty": "Hard",
+      "trajectory": "P010",
+      "first_frame": 0,
+      "last_frame": 1106,
+      "frame_count": 1107,
+      "frame_id_sha256": "e6cc5116b93a6dfbda93c948cbec3b9e91f052772bc9dcba3e9a34e8f9ee1e60",
+      "candidate_count": 17
+    },
+    {
+      "environment": "abandonedfactory",
+      "difficulty": "Hard",
+      "trajectory": "P011",
+      "first_frame": 0,
+      "last_frame": 633,
+      "frame_count": 634,
+      "frame_id_sha256": "a1526bba14cdce864463d17625eca92d41e68fd7b0a7be26c306a0da4c9eec8b",
+      "candidate_count": 9
+    },
+    {
+      "environment": "abandonedfactory_night",
+      "difficulty": "Easy",
+      "trajectory": "P001",
+      "first_frame": 0,
+      "last_frame": 836,
+      "frame_count": 837,
+      "frame_id_sha256": "06d11b5e04d0276768cc744fc687cb78e93ae6c00db4a98622b030e74bfdd36c",
+      "candidate_count": 12
+    },
+    {
+      "environment": "abandonedfactory_night",
+      "difficulty": "Easy",
+      "trajectory": "P002",
+      "first_frame": 0,
+      "last_frame": 455,
+      "frame_count": 456,
+      "frame_id_sha256": "cad2a48d77059fd5335f8fb22e83756279468d8cca5a7ae022bd70ae5ca39de2",
+      "candidate_count": 6
+    },
+    {
+      "environment": "abandonedfactory_night",
+      "difficulty": "Easy",
+      "trajectory": "P003",
+      "first_frame": 0,
+      "last_frame": 1080,
+      "frame_count": 1081,
+      "frame_id_sha256": "cb2ccf8f0b880b93873ad18145a33e3e2296f158199a40f2eddc308889e4f986",
+      "candidate_count": 17
+    },
+    {
+      "environment": "abandonedfactory_night",
+      "difficulty": "Easy",
+      "trajectory": "P004",
+      "first_frame": 0,
+      "last_frame": 1122,
+      "frame_count": 1123,
+      "frame_id_sha256": "5d84121608a5649b357033e69c747a11346e0f01078e2265304e3d697e0901d2",
+      "candidate_count": 17
+    },
+    {
+      "environment": "abandonedfactory_night",
+      "difficulty": "Easy",
+      "trajectory": "P005",
+      "first_frame": 0,
+      "last_frame": 637,
+      "frame_count": 638,
+      "frame_id_sha256": "329128e39eed6089d7146c758a86907eb65a98a0d5aadbe084f0284155a002ca",
+      "candidate_count": 9
+    },
+    {
+      "environment": "abandonedfactory_night",
+      "difficulty": "Easy",
+      "trajectory": "P006",
+      "first_frame": 0,
+      "last_frame": 990,
+      "frame_count": 991,
+      "frame_id_sha256": "16cbf7d31d00911c5023514502592999bf5ceeff8a9e5dcc787150d77ed18f4f",
+      "candidate_count": 15
+    },
+    {
+      "environment": "abandonedfactory_night",
+      "difficulty": "Easy",
+      "trajectory": "P007",
+      "first_frame": 0,
+      "last_frame": 1567,
+      "frame_count": 1568,
+      "frame_id_sha256": "4b43fe031c543ceed4012f837e48732c3e1639d331e55e8a49161d0e29fd2c3e",
+      "candidate_count": 25
+    },
+    {
+      "environment": "abandonedfactory_night",
+      "difficulty": "Easy",
+      "trajectory": "P008",
+      "first_frame": 0,
+      "last_frame": 1831,
+      "frame_count": 1832,
+      "frame_id_sha256": "d90707176530ad2f70e0d1d1b8805ed51a817a1ce25415972d228835c45c8b0a",
+      "candidate_count": 29
+    },
+    {
+      "environment": "abandonedfactory_night",
+      "difficulty": "Easy",
+      "trajectory": "P009",
+      "first_frame": 0,
+      "last_frame": 368,
+      "frame_count": 369,
+      "frame_id_sha256": "68ed54091395a01340d492f5e9773b8248baabe1a575004dcb2fa687b1f94525",
+      "candidate_count": 5
+    },
+    {
+      "environment": "abandonedfactory_night",
+      "difficulty": "Easy",
+      "trajectory": "P010",
+      "first_frame": 0,
+      "last_frame": 598,
+      "frame_count": 599,
+      "frame_id_sha256": "b9baa650b970194b78510c96192f0f4804b5140732c6a8ac3a46b1a383891ebf",
+      "candidate_count": 8
+    },
+    {
+      "environment": "abandonedfactory_night",
+      "difficulty": "Easy",
+      "trajectory": "P011",
+      "first_frame": 0,
+      "last_frame": 1910,
+      "frame_count": 1911,
+      "frame_id_sha256": "81ca3f2a81ba4fba08e6f3c3956b70c558497e940dfbebb94bf5b8424a961ab6",
+      "candidate_count": 30
+    },
+    {
+      "environment": "abandonedfactory_night",
+      "difficulty": "Easy",
+      "trajectory": "P012",
+      "first_frame": 0,
+      "last_frame": 304,
+      "frame_count": 305,
+      "frame_id_sha256": "4d3a132e40cfc22c6a27ccd27445c553fcda782903934ced3110aa79710f157d",
+      "candidate_count": 4
+    },
+    {
+      "environment": "abandonedfactory_night",
+      "difficulty": "Easy",
+      "trajectory": "P013",
+      "first_frame": 0,
+      "last_frame": 2812,
+      "frame_count": 2813,
+      "frame_id_sha256": "f6642cbb2539d86bde8eeb576c576003d952a52db5e6c6843ad7efcf72cf05f7",
+      "candidate_count": 45
+    },
+    {
+      "environment": "abandonedfactory_night",
+      "difficulty": "Hard",
+      "trajectory": "P000",
+      "first_frame": 0,
+      "last_frame": 1356,
+      "frame_count": 1357,
+      "frame_id_sha256": "1907f06139ba2f4a45984f9d0a26138280105f100e04802f36b6c704756d52fe",
+      "candidate_count": 21
+    },
+    {
+      "environment": "abandonedfactory_night",
+      "difficulty": "Hard",
+      "trajectory": "P001",
+      "first_frame": 0,
+      "last_frame": 463,
+      "frame_count": 464,
+      "frame_id_sha256": "78029e79b9cb4e317424c177c2c1095b07b71f194323f2a3677e0a41cbfaeb11",
+      "candidate_count": 6
+    },
+    {
+      "environment": "abandonedfactory_night",
+      "difficulty": "Hard",
+      "trajectory": "P002",
+      "first_frame": 0,
+      "last_frame": 319,
+      "frame_count": 320,
+      "frame_id_sha256": "4812cd1b8c2010d92a57153331b913ddf17725303af5621e550eed1f5b1d9aeb",
+      "candidate_count": 4
+    },
+    {
+      "environment": "abandonedfactory_night",
+      "difficulty": "Hard",
+      "trajectory": "P003",
+      "first_frame": 0,
+      "last_frame": 852,
+      "frame_count": 853,
+      "frame_id_sha256": "e20a181955647268aee23e4d00a395db257e1a67f256aab3e580822a7656a638",
+      "candidate_count": 13
+    },
+    {
+      "environment": "abandonedfactory_night",
+      "difficulty": "Hard",
+      "trajectory": "P005",
+      "first_frame": 0,
+      "last_frame": 598,
+      "frame_count": 599,
+      "frame_id_sha256": "b9baa650b970194b78510c96192f0f4804b5140732c6a8ac3a46b1a383891ebf",
+      "candidate_count": 8
+    },
+    {
+      "environment": "abandonedfactory_night",
+      "difficulty": "Hard",
+      "trajectory": "P006",
+      "first_frame": 0,
+      "last_frame": 391,
+      "frame_count": 392,
+      "frame_id_sha256": "d52cac363df92a773b7e2bdcbd5c1581e237f8da24e1c272085fb290b7837ab9",
+      "candidate_count": 5
+    },
+    {
+      "environment": "abandonedfactory_night",
+      "difficulty": "Hard",
+      "trajectory": "P007",
+      "first_frame": 0,
+      "last_frame": 1040,
+      "frame_count": 1041,
+      "frame_id_sha256": "71c7ee0292ccedc561ba300262b9d4ef67febd6ae6c4960a63a9053572cfae18",
+      "candidate_count": 16
+    },
+    {
+      "environment": "abandonedfactory_night",
+      "difficulty": "Hard",
+      "trajectory": "P008",
+      "first_frame": 0,
+      "last_frame": 819,
+      "frame_count": 820,
+      "frame_id_sha256": "2d7c1ecbd0c5cafefa396b567903028fbb7f84d43a1fe862e741339c313de407",
+      "candidate_count": 12
+    },
+    {
+      "environment": "abandonedfactory_night",
+      "difficulty": "Hard",
+      "trajectory": "P009",
+      "first_frame": 0,
+      "last_frame": 312,
+      "frame_count": 313,
+      "frame_id_sha256": "cfd46f4c536707afb24bc242549c21ec024309adb3f81763b60346db140ed4ca",
+      "candidate_count": 4
+    },
+    {
+      "environment": "abandonedfactory_night",
+      "difficulty": "Hard",
+      "trajectory": "P010",
+      "first_frame": 0,
+      "last_frame": 524,
+      "frame_count": 525,
+      "frame_id_sha256": "855fb87d5516357ddd96d126e1db4192c3bdfafd3b7d2405e4ae497851750a87",
+      "candidate_count": 7
+    },
+    {
+      "environment": "abandonedfactory_night",
+      "difficulty": "Hard",
+      "trajectory": "P011",
+      "first_frame": 0,
+      "last_frame": 333,
+      "frame_count": 334,
+      "frame_id_sha256": "e9c4fab0b1758755c37ee28192a9642ce77cf274c84bb59235b1758d72a2d19b",
+      "candidate_count": 4
+    },
+    {
+      "environment": "abandonedfactory_night",
+      "difficulty": "Hard",
+      "trajectory": "P012",
+      "first_frame": 0,
+      "last_frame": 1379,
+      "frame_count": 1380,
+      "frame_id_sha256": "a496583df0ab2e124b7a8f128796edce85adb7361f64c6cb277c54fcbc2ba8f3",
+      "candidate_count": 22
+    },
+    {
+      "environment": "abandonedfactory_night",
+      "difficulty": "Hard",
+      "trajectory": "P013",
+      "first_frame": 0,
+      "last_frame": 1299,
+      "frame_count": 1300,
+      "frame_id_sha256": "85260b8497d5d64d2cb634e886933a407a6979174218c35ad3625c75053a6c0c",
+      "candidate_count": 20
+    },
+    {
+      "environment": "abandonedfactory_night",
+      "difficulty": "Hard",
+      "trajectory": "P014",
+      "first_frame": 0,
+      "last_frame": 459,
+      "frame_count": 460,
+      "frame_id_sha256": "7af83558bdec471e091c754bb2c3c4246f75889cf8ec17cae1d3fb89dcdf35a7",
+      "candidate_count": 6
+    },
+    {
+      "environment": "amusement",
+      "difficulty": "Easy",
+      "trajectory": "P001",
+      "first_frame": 0,
+      "last_frame": 733,
+      "frame_count": 734,
+      "frame_id_sha256": "47f83dd3941d01234e7f772b707b52933b95a9abf59eb04c2d6202e9be986ad3",
+      "candidate_count": 11
+    },
+    {
+      "environment": "amusement",
+      "difficulty": "Easy",
+      "trajectory": "P002",
+      "first_frame": 0,
+      "last_frame": 1357,
+      "frame_count": 1358,
+      "frame_id_sha256": "d3943626008d7aa5d4fe1feadd2dde8dd6065794e592de1c86772f1bb9ffa693",
+      "candidate_count": 21
+    },
+    {
+      "environment": "amusement",
+      "difficulty": "Easy",
+      "trajectory": "P003",
+      "first_frame": 0,
+      "last_frame": 1568,
+      "frame_count": 1569,
+      "frame_id_sha256": "32695eb40defd1f55f163f0879f9f8947e0f307f90f199a582c7196052ce66e0",
+      "candidate_count": 25
+    },
+    {
+      "environment": "amusement",
+      "difficulty": "Easy",
+      "trajectory": "P004",
+      "first_frame": 0,
+      "last_frame": 1360,
+      "frame_count": 1361,
+      "frame_id_sha256": "9df0d9828b6f48bfc87ba3ed1a699947cfa3c89e2ced67c0b0b077f047f5492e",
+      "candidate_count": 21
+    },
+    {
+      "environment": "amusement",
+      "difficulty": "Easy",
+      "trajectory": "P006",
+      "first_frame": 0,
+      "last_frame": 1550,
+      "frame_count": 1551,
+      "frame_id_sha256": "7e08e7b7244bd4d35263e5005f6adc68f16ac3221bf409534a515fee01b7280b",
+      "candidate_count": 24
+    },
+    {
+      "environment": "amusement",
+      "difficulty": "Easy",
+      "trajectory": "P007",
+      "first_frame": 0,
+      "last_frame": 531,
+      "frame_count": 532,
+      "frame_id_sha256": "80d0cc4b2dcea6bf60fc2e7daedde0759027e7ae1cf8d0ac19ce2540ec66ead9",
+      "candidate_count": 7
+    },
+    {
+      "environment": "amusement",
+      "difficulty": "Easy",
+      "trajectory": "P008",
+      "first_frame": 0,
+      "last_frame": 644,
+      "frame_count": 645,
+      "frame_id_sha256": "4fe4c67842f02a8877f0c5049a6dcc98e6e302dbc6c9a10aefb73f463171bcfe",
+      "candidate_count": 9
+    },
+    {
+      "environment": "amusement",
+      "difficulty": "Hard",
+      "trajectory": "P000",
+      "first_frame": 0,
+      "last_frame": 511,
+      "frame_count": 512,
+      "frame_id_sha256": "a770b5e33645ee150a456952f157e1ad895d5003328ce99596ef05f0f5c58bdb",
+      "candidate_count": 7
+    },
+    {
+      "environment": "amusement",
+      "difficulty": "Hard",
+      "trajectory": "P001",
+      "first_frame": 0,
+      "last_frame": 536,
+      "frame_count": 537,
+      "frame_id_sha256": "32a62acbb3d0e82e54bb4f05d2c6d5626220bebc77025a968779de476a4fc55e",
+      "candidate_count": 7
+    },
+    {
+      "environment": "amusement",
+      "difficulty": "Hard",
+      "trajectory": "P002",
+      "first_frame": 0,
+      "last_frame": 894,
+      "frame_count": 895,
+      "frame_id_sha256": "b5ad84de89161712cb4e37ee355ec18d676b2e186e9ddb6835e98f18f1b04320",
+      "candidate_count": 13
+    },
+    {
+      "environment": "amusement",
+      "difficulty": "Hard",
+      "trajectory": "P003",
+      "first_frame": 0,
+      "last_frame": 701,
+      "frame_count": 702,
+      "frame_id_sha256": "1192771653a8e2c539af437b5c20d017ddcdad05641beea988c1746c2102a5b7",
+      "candidate_count": 10
+    },
+    {
+      "environment": "amusement",
+      "difficulty": "Hard",
+      "trajectory": "P004",
+      "first_frame": 0,
+      "last_frame": 1042,
+      "frame_count": 1043,
+      "frame_id_sha256": "9dd8c2ee07d3b01357856d87458b47fa1279a0f3641a62d993c6c9039ad9a1f1",
+      "candidate_count": 16
+    },
+    {
+      "environment": "amusement",
+      "difficulty": "Hard",
+      "trajectory": "P005",
+      "first_frame": 0,
+      "last_frame": 795,
+      "frame_count": 796,
+      "frame_id_sha256": "c75145d5bb215a855fd09e843187f9b8ec41a061e700db3813814094cae739e3",
+      "candidate_count": 12
+    },
+    {
+      "environment": "amusement",
+      "difficulty": "Hard",
+      "trajectory": "P006",
+      "first_frame": 0,
+      "last_frame": 809,
+      "frame_count": 810,
+      "frame_id_sha256": "782e1104e6bbb6a7098f62afe78525849ee5fb1df76cca9b43b7725eb1184600",
+      "candidate_count": 12
+    },
+    {
+      "environment": "amusement",
+      "difficulty": "Hard",
+      "trajectory": "P007",
+      "first_frame": 0,
+      "last_frame": 549,
+      "frame_count": 550,
+      "frame_id_sha256": "5cfd8dcdabe004fa6ea477ae1bfcf0f89464231584e723d73c6a65255f4f214b",
+      "candidate_count": 8
+    },
+    {
+      "environment": "carwelding",
+      "difficulty": "Easy",
+      "trajectory": "P001",
+      "first_frame": 0,
+      "last_frame": 975,
+      "frame_count": 976,
+      "frame_id_sha256": "45a8de5a7b76cf29aa6c93e11bc9543cc7752c60fa46f2282fabad632e3c5704",
+      "candidate_count": 15
+    },
+    {
+      "environment": "carwelding",
+      "difficulty": "Easy",
+      "trajectory": "P002",
+      "first_frame": 0,
+      "last_frame": 1313,
+      "frame_count": 1314,
+      "frame_id_sha256": "e3ee686811c8b065395d2317e8fe05c71e6a38f91287818f7ef868c9c849e56c",
+      "candidate_count": 20
+    },
+    {
+      "environment": "carwelding",
+      "difficulty": "Easy",
+      "trajectory": "P004",
+      "first_frame": 0,
+      "last_frame": 391,
+      "frame_count": 392,
+      "frame_id_sha256": "d52cac363df92a773b7e2bdcbd5c1581e237f8da24e1c272085fb290b7837ab9",
+      "candidate_count": 5
+    },
+    {
+      "environment": "carwelding",
+      "difficulty": "Easy",
+      "trajectory": "P005",
+      "first_frame": 0,
+      "last_frame": 428,
+      "frame_count": 429,
+      "frame_id_sha256": "c57279f811e9161f10537b03b8bf7d7228830cb99d78910087e45d6b85293603",
+      "candidate_count": 6
+    },
+    {
+      "environment": "carwelding",
+      "difficulty": "Easy",
+      "trajectory": "P006",
+      "first_frame": 0,
+      "last_frame": 303,
+      "frame_count": 304,
+      "frame_id_sha256": "623940358d8359147934ac72b2c48bb5f603efd478e0066a404831d75912abe1",
+      "candidate_count": 4
+    },
+    {
+      "environment": "carwelding",
+      "difficulty": "Easy",
+      "trajectory": "P007",
+      "first_frame": 0,
+      "last_frame": 356,
+      "frame_count": 357,
+      "frame_id_sha256": "2ffc729a18f53fdfc284032a06ad7c612353f8c373c042b88c8245ac081c7408",
+      "candidate_count": 4
+    },
+    {
+      "environment": "carwelding",
+      "difficulty": "Hard",
+      "trajectory": "P000",
+      "first_frame": 0,
+      "last_frame": 451,
+      "frame_count": 452,
+      "frame_id_sha256": "5ffd4a98169ba1cf6195bcc6a2b3b17ec67661eb0debffa02a3346efaef7ac59",
+      "candidate_count": 6
+    },
+    {
+      "environment": "carwelding",
+      "difficulty": "Hard",
+      "trajectory": "P001",
+      "first_frame": 0,
+      "last_frame": 831,
+      "frame_count": 832,
+      "frame_id_sha256": "13c1fdeb8ff6d53d10fb8d0628b0fec68136f7876517757b0c079b7553ec6852",
+      "candidate_count": 12
+    },
+    {
+      "environment": "carwelding",
+      "difficulty": "Hard",
+      "trajectory": "P002",
+      "first_frame": 0,
+      "last_frame": 506,
+      "frame_count": 507,
+      "frame_id_sha256": "8942a5b1e786b9cd5d5b7bd9c4a6d86a996c2217a3b517a597eb37f6167d6f2c",
+      "candidate_count": 7
+    },
+    {
+      "environment": "carwelding",
+      "difficulty": "Hard",
+      "trajectory": "P003",
+      "first_frame": 0,
+      "last_frame": 351,
+      "frame_count": 352,
+      "frame_id_sha256": "e8d8ee9b90ac87c833e0fe5beaba81c50c27e2e166cbe2c78769df3f82ce83e3",
+      "candidate_count": 4
+    },
+    {
+      "environment": "endofworld",
+      "difficulty": "Easy",
+      "trajectory": "P000",
+      "first_frame": 0,
+      "last_frame": 1547,
+      "frame_count": 1548,
+      "frame_id_sha256": "87e7078f9657c8f5de22d54f7b7972c40902f4f060df8fff8be8cc44a6000949",
+      "candidate_count": 24
+    },
+    {
+      "environment": "endofworld",
+      "difficulty": "Easy",
+      "trajectory": "P001",
+      "first_frame": 0,
+      "last_frame": 465,
+      "frame_count": 466,
+      "frame_id_sha256": "04c9051ecb3c3323a4146f085447bbb757ecf38143bbe233e0117a7e80c359ed",
+      "candidate_count": 6
+    },
+    {
+      "environment": "endofworld",
+      "difficulty": "Easy",
+      "trajectory": "P002",
+      "first_frame": 0,
+      "last_frame": 786,
+      "frame_count": 787,
+      "frame_id_sha256": "79e90b09a076b380d87c7d8ec88bf7fd69bba815185cbfe6ff230e0f58e2df2e",
+      "candidate_count": 12
+    },
+    {
+      "environment": "endofworld",
+      "difficulty": "Easy",
+      "trajectory": "P003",
+      "first_frame": 0,
+      "last_frame": 597,
+      "frame_count": 598,
+      "frame_id_sha256": "e6b7ca9f5584168f2d2b91f6d4fc8806e93994514bd8e80d13840d0b704b810c",
+      "candidate_count": 8
+    },
+    {
+      "environment": "endofworld",
+      "difficulty": "Easy",
+      "trajectory": "P004",
+      "first_frame": 0,
+      "last_frame": 982,
+      "frame_count": 983,
+      "frame_id_sha256": "1d72644f25734ca3d9438795d7c2bc2d99d41d32ff0d8f34c73ec241f8a89cad",
+      "candidate_count": 15
+    },
+    {
+      "environment": "endofworld",
+      "difficulty": "Easy",
+      "trajectory": "P005",
+      "first_frame": 0,
+      "last_frame": 1283,
+      "frame_count": 1284,
+      "frame_id_sha256": "93643ecc26976955d095f406f076cf78a1467a85b0ecc8a050943845b1609220",
+      "candidate_count": 20
+    },
+    {
+      "environment": "endofworld",
+      "difficulty": "Easy",
+      "trajectory": "P006",
+      "first_frame": 0,
+      "last_frame": 1080,
+      "frame_count": 1081,
+      "frame_id_sha256": "cb2ccf8f0b880b93873ad18145a33e3e2296f158199a40f2eddc308889e4f986",
+      "candidate_count": 17
+    },
+    {
+      "environment": "endofworld",
+      "difficulty": "Easy",
+      "trajectory": "P007",
+      "first_frame": 0,
+      "last_frame": 541,
+      "frame_count": 542,
+      "frame_id_sha256": "82cbff2ea83cb439e2bfe6927a14eefcad5216403c4c1c362c6e8057b0369b5e",
+      "candidate_count": 8
+    },
+    {
+      "environment": "endofworld",
+      "difficulty": "Easy",
+      "trajectory": "P008",
+      "first_frame": 0,
+      "last_frame": 590,
+      "frame_count": 591,
+      "frame_id_sha256": "5aa32c283abc5e4ffa1eaea10815c40ab8256867c0e49fb80b424ec19952b1b9",
+      "candidate_count": 8
+    },
+    {
+      "environment": "endofworld",
+      "difficulty": "Easy",
+      "trajectory": "P009",
+      "first_frame": 0,
+      "last_frame": 542,
+      "frame_count": 543,
+      "frame_id_sha256": "0422c41da24d68eedde6db01e838254f446f549a62c5615da419a0fc02aef5ab",
+      "candidate_count": 8
+    },
+    {
+      "environment": "endofworld",
+      "difficulty": "Hard",
+      "trajectory": "P000",
+      "first_frame": 0,
+      "last_frame": 918,
+      "frame_count": 919,
+      "frame_id_sha256": "a14e6288dc9eaa23cac1b3f14bb43cdcbe71be658aed80fabd88fba4d00d6dfd",
+      "candidate_count": 14
+    },
+    {
+      "environment": "endofworld",
+      "difficulty": "Hard",
+      "trajectory": "P001",
+      "first_frame": 0,
+      "last_frame": 631,
+      "frame_count": 632,
+      "frame_id_sha256": "9031b5d5a04a9eed1caa55be73175d4691e43377bc4d22ea9d92804286557524",
+      "candidate_count": 9
+    },
+    {
+      "environment": "endofworld",
+      "difficulty": "Hard",
+      "trajectory": "P002",
+      "first_frame": 0,
+      "last_frame": 501,
+      "frame_count": 502,
+      "frame_id_sha256": "8067f51fa81951a87ea29dfef84462f173d3f38e525b487a691104b5da9e0843",
+      "candidate_count": 7
+    },
+    {
+      "environment": "endofworld",
+      "difficulty": "Hard",
+      "trajectory": "P005",
+      "first_frame": 0,
+      "last_frame": 482,
+      "frame_count": 483,
+      "frame_id_sha256": "d647e56618527e5f619f732dd6704a7a4cc213bd332823613ec76341dcfd1423",
+      "candidate_count": 7
+    },
+    {
+      "environment": "endofworld",
+      "difficulty": "Hard",
+      "trajectory": "P006",
+      "first_frame": 0,
+      "last_frame": 345,
+      "frame_count": 346,
+      "frame_id_sha256": "67a8dba62df05c438c3b4f1e8540198be6b9347674d062d7f28bcf7627039be2",
+      "candidate_count": 4
+    },
+    {
+      "environment": "gascola",
+      "difficulty": "Easy",
+      "trajectory": "P001",
+      "first_frame": 0,
+      "last_frame": 381,
+      "frame_count": 382,
+      "frame_id_sha256": "23ca036facbceb91f6408b6c08834e8d8f5152575bc529c1b9471e89ac332bfd",
+      "candidate_count": 5
+    },
+    {
+      "environment": "gascola",
+      "difficulty": "Easy",
+      "trajectory": "P003",
+      "first_frame": 0,
+      "last_frame": 1542,
+      "frame_count": 1543,
+      "frame_id_sha256": "52a9451f6f029e36c367d66c937e72201dbb632645b1ad96dd7e49f9d375da3d",
+      "candidate_count": 24
+    },
+    {
+      "environment": "gascola",
+      "difficulty": "Easy",
+      "trajectory": "P004",
+      "first_frame": 0,
+      "last_frame": 2965,
+      "frame_count": 2966,
+      "frame_id_sha256": "d0c3c613e428a2f86c76f314cedb51464ef7267b38eca7bc159325df24e5fd21",
+      "candidate_count": 48
+    },
+    {
+      "environment": "gascola",
+      "difficulty": "Easy",
+      "trajectory": "P005",
+      "first_frame": 0,
+      "last_frame": 1692,
+      "frame_count": 1693,
+      "frame_id_sha256": "2775b68ea163d96414fd807b8b53d65e6207867be2489501a3d025afed99dd03",
+      "candidate_count": 27
+    },
+    {
+      "environment": "gascola",
+      "difficulty": "Easy",
+      "trajectory": "P006",
+      "first_frame": 0,
+      "last_frame": 2717,
+      "frame_count": 2718,
+      "frame_id_sha256": "803a35f3f76170f1a5c70ddae3702d55b849ec2c7a3baa419b85bcde2225809f",
+      "candidate_count": 44
+    },
+    {
+      "environment": "gascola",
+      "difficulty": "Easy",
+      "trajectory": "P007",
+      "first_frame": 0,
+      "last_frame": 2449,
+      "frame_count": 2450,
+      "frame_id_sha256": "b41890a214f6b35e2317ee236a1323e290fbcfc827eb03f744662a15d4b6905f",
+      "candidate_count": 39
+    },
+    {
+      "environment": "gascola",
+      "difficulty": "Easy",
+      "trajectory": "P008",
+      "first_frame": 0,
+      "last_frame": 1446,
+      "frame_count": 1447,
+      "frame_id_sha256": "f91d0af67dccb3bce20fa69d4a1cfe6223164657d3a8f49269922d318e4e816b",
+      "candidate_count": 23
+    },
+    {
+      "environment": "gascola",
+      "difficulty": "Hard",
+      "trajectory": "P000",
+      "first_frame": 0,
+      "last_frame": 344,
+      "frame_count": 345,
+      "frame_id_sha256": "5c894925c92936939e63768a8b3510e82147ec14525257b311228e73559e8ecc",
+      "candidate_count": 4
+    },
+    {
+      "environment": "gascola",
+      "difficulty": "Hard",
+      "trajectory": "P001",
+      "first_frame": 0,
+      "last_frame": 374,
+      "frame_count": 375,
+      "frame_id_sha256": "21f8fef9da862f85865a246a9d204bb74166b86bb33dd163736aee869a7041f6",
+      "candidate_count": 5
+    },
+    {
+      "environment": "gascola",
+      "difficulty": "Hard",
+      "trajectory": "P002",
+      "first_frame": 0,
+      "last_frame": 1412,
+      "frame_count": 1413,
+      "frame_id_sha256": "e20a8b5f2949716c29e0a93468d4c03d912d344cd3df8fe09493b72566d019c9",
+      "candidate_count": 22
+    },
+    {
+      "environment": "gascola",
+      "difficulty": "Hard",
+      "trajectory": "P003",
+      "first_frame": 0,
+      "last_frame": 670,
+      "frame_count": 671,
+      "frame_id_sha256": "01b63942c1c85feff393d670625cc11acc97ccf59016ae9b6f9d89a864c52b7b",
+      "candidate_count": 10
+    },
+    {
+      "environment": "gascola",
+      "difficulty": "Hard",
+      "trajectory": "P004",
+      "first_frame": 0,
+      "last_frame": 1847,
+      "frame_count": 1848,
+      "frame_id_sha256": "0be2a5dd2fbafdf3399637a89170b0b628ebabf98bf267a6bc0eb59e7d5b446c",
+      "candidate_count": 29
+    },
+    {
+      "environment": "gascola",
+      "difficulty": "Hard",
+      "trajectory": "P005",
+      "first_frame": 0,
+      "last_frame": 1405,
+      "frame_count": 1406,
+      "frame_id_sha256": "d354b0a9baf22b25f66e137ee0d54d575f646cd6b145de41eae2f530a1e604b7",
+      "candidate_count": 22
+    },
+    {
+      "environment": "gascola",
+      "difficulty": "Hard",
+      "trajectory": "P006",
+      "first_frame": 0,
+      "last_frame": 1531,
+      "frame_count": 1532,
+      "frame_id_sha256": "d694725ece68d4637f8e022705718edd1ee6dd3ec8a47a174f6e978c630bc281",
+      "candidate_count": 24
+    },
+    {
+      "environment": "gascola",
+      "difficulty": "Hard",
+      "trajectory": "P007",
+      "first_frame": 0,
+      "last_frame": 710,
+      "frame_count": 711,
+      "frame_id_sha256": "440e332b14f5c610ded721ead4c9d56bf18a94e755d389f5b6c7e8951bf8bc74",
+      "candidate_count": 10
+    },
+    {
+      "environment": "gascola",
+      "difficulty": "Hard",
+      "trajectory": "P008",
+      "first_frame": 0,
+      "last_frame": 1466,
+      "frame_count": 1467,
+      "frame_id_sha256": "256cd9de85bc28f7561f83e768582704da0a8dff4fa50631ae8ecde6c50f4d0a",
+      "candidate_count": 23
+    },
+    {
+      "environment": "gascola",
+      "difficulty": "Hard",
+      "trajectory": "P009",
+      "first_frame": 0,
+      "last_frame": 763,
+      "frame_count": 764,
+      "frame_id_sha256": "75792b1aa79a0b82419e8fdc5efa2babe004bbd3b33e3370552e6be147e484f3",
+      "candidate_count": 11
+    },
+    {
+      "environment": "hospital",
+      "difficulty": "Easy",
+      "trajectory": "P000",
+      "first_frame": 0,
+      "last_frame": 562,
+      "frame_count": 563,
+      "frame_id_sha256": "0ff7df85d40eecc46ef92431bef4ac373116df982ad1142a0b0c2e26e5ab771b",
+      "candidate_count": 8
+    },
+    {
+      "environment": "hospital",
+      "difficulty": "Easy",
+      "trajectory": "P001",
+      "first_frame": 0,
+      "last_frame": 479,
+      "frame_count": 480,
+      "frame_id_sha256": "5efc80b4dbd3060f45a38aebd01e2a20224791bae691b50b48d3fbad898dfa8f",
+      "candidate_count": 7
+    },
+    {
+      "environment": "hospital",
+      "difficulty": "Easy",
+      "trajectory": "P002",
+      "first_frame": 0,
+      "last_frame": 384,
+      "frame_count": 385,
+      "frame_id_sha256": "87e2a20dabbe6f22d92c9b42b87873ff5185c0ce0abd08e8b2093a146d421fb4",
+      "candidate_count": 5
+    },
+    {
+      "environment": "hospital",
+      "difficulty": "Easy",
+      "trajectory": "P003",
+      "first_frame": 0,
+      "last_frame": 467,
+      "frame_count": 468,
+      "frame_id_sha256": "f03ffdf1cd9fdfe20694dff2fc7ba5f7d77deec135904b5be7b500a3bbdc3314",
+      "candidate_count": 6
+    },
+    {
+      "environment": "hospital",
+      "difficulty": "Easy",
+      "trajectory": "P004",
+      "first_frame": 0,
+      "last_frame": 338,
+      "frame_count": 339,
+      "frame_id_sha256": "c83e185098f9ec3fffec1e3d0e90d04cf9402a92d2eeca994fe3ab926eb27ef3",
+      "candidate_count": 4
+    },
+    {
+      "environment": "hospital",
+      "difficulty": "Easy",
+      "trajectory": "P005",
+      "first_frame": 0,
+      "last_frame": 493,
+      "frame_count": 494,
+      "frame_id_sha256": "d84d898045d0f002672bd19dfdd164020f21ed201f33d53e06169c3df1db43a6",
+      "candidate_count": 7
+    },
+    {
+      "environment": "hospital",
+      "difficulty": "Easy",
+      "trajectory": "P006",
+      "first_frame": 0,
+      "last_frame": 623,
+      "frame_count": 624,
+      "frame_id_sha256": "0feaaa7f9bfa42066211913e4e8cee0cfbce166577c6f3bdfbe453c8dc189b0d",
+      "candidate_count": 9
+    },
+    {
+      "environment": "hospital",
+      "difficulty": "Easy",
+      "trajectory": "P007",
+      "first_frame": 0,
+      "last_frame": 996,
+      "frame_count": 997,
+      "frame_id_sha256": "9afc047be6bffa0ab389266750ad2ba97afe2bd51a9f24aaaa08e858bd6569cf",
+      "candidate_count": 15
+    },
+    {
+      "environment": "hospital",
+      "difficulty": "Easy",
+      "trajectory": "P008",
+      "first_frame": 0,
+      "last_frame": 363,
+      "frame_count": 364,
+      "frame_id_sha256": "c2d238449a4602712877bd2a91b93486f25812848c2f5bbb7f6d1a5c2c6005bc",
+      "candidate_count": 5
+    },
+    {
+      "environment": "hospital",
+      "difficulty": "Easy",
+      "trajectory": "P009",
+      "first_frame": 0,
+      "last_frame": 405,
+      "frame_count": 406,
+      "frame_id_sha256": "b3e6ae34ad4b3ff2b0f23c08bedcbdb2ee64d1b6e0772db2fe2cea519cd7b0fe",
+      "candidate_count": 5
+    },
+    {
+      "environment": "hospital",
+      "difficulty": "Easy",
+      "trajectory": "P010",
+      "first_frame": 0,
+      "last_frame": 323,
+      "frame_count": 324,
+      "frame_id_sha256": "e518bde0856cf184817bebea4947cd21446fc750ff87a0aeb3b6074a31ad7d57",
+      "candidate_count": 4
+    },
+    {
+      "environment": "hospital",
+      "difficulty": "Easy",
+      "trajectory": "P011",
+      "first_frame": 0,
+      "last_frame": 328,
+      "frame_count": 329,
+      "frame_id_sha256": "71ea6ef2edb6aa65e562c0fee79ef64753a0c1e90b991d3802aa0cc73e9bfb4e",
+      "candidate_count": 4
+    },
+    {
+      "environment": "hospital",
+      "difficulty": "Easy",
+      "trajectory": "P012",
+      "first_frame": 0,
+      "last_frame": 301,
+      "frame_count": 302,
+      "frame_id_sha256": "289af20a39224f1e9ee0637d6cf5ce307a91ebf2cbcde54a8e8818b1c3a870e7",
+      "candidate_count": 4
+    },
+    {
+      "environment": "hospital",
+      "difficulty": "Easy",
+      "trajectory": "P013",
+      "first_frame": 0,
+      "last_frame": 340,
+      "frame_count": 341,
+      "frame_id_sha256": "c1f6d3b837661570f075a3dcde75ef75df36bc0ff2a09b986098b03045171340",
+      "candidate_count": 4
+    },
+    {
+      "environment": "hospital",
+      "difficulty": "Easy",
+      "trajectory": "P014",
+      "first_frame": 0,
+      "last_frame": 306,
+      "frame_count": 307,
+      "frame_id_sha256": "a59a75cb22246a7d613c93c591dda0654f54419181ce39ef6d865b7884f93414",
+      "candidate_count": 4
+    },
+    {
+      "environment": "hospital",
+      "difficulty": "Easy",
+      "trajectory": "P015",
+      "first_frame": 0,
+      "last_frame": 574,
+      "frame_count": 575,
+      "frame_id_sha256": "251ed4cb927d688a66fdf7488a04c6595de27ebaeb851f21fbbc4927bdba56d8",
+      "candidate_count": 8
+    },
+    {
+      "environment": "hospital",
+      "difficulty": "Easy",
+      "trajectory": "P016",
+      "first_frame": 0,
+      "last_frame": 488,
+      "frame_count": 489,
+      "frame_id_sha256": "a22395034694d3aae3cbf6de891a60de05a3d04abdfbbd47206dbdb184b45428",
+      "candidate_count": 7
+    },
+    {
+      "environment": "hospital",
+      "difficulty": "Easy",
+      "trajectory": "P017",
+      "first_frame": 0,
+      "last_frame": 336,
+      "frame_count": 337,
+      "frame_id_sha256": "666f076aeb1ab05e1cc0965cdb811c118aea223a52b270fe92a93e9107c225c1",
+      "candidate_count": 4
+    },
+    {
+      "environment": "hospital",
+      "difficulty": "Easy",
+      "trajectory": "P018",
+      "first_frame": 0,
+      "last_frame": 1431,
+      "frame_count": 1432,
+      "frame_id_sha256": "5dd6e9fb4e144850885233de15f53169f1e438c8cd81dc7429a2f9f01c77f365",
+      "candidate_count": 22
+    },
+    {
+      "environment": "hospital",
+      "difficulty": "Easy",
+      "trajectory": "P019",
+      "first_frame": 0,
+      "last_frame": 379,
+      "frame_count": 380,
+      "frame_id_sha256": "e085ea0b440c0837638a34e94e10c466ca2a417fe814ab3ece1ddd71de0649e8",
+      "candidate_count": 5
+    },
+    {
+      "environment": "hospital",
+      "difficulty": "Easy",
+      "trajectory": "P020",
+      "first_frame": 0,
+      "last_frame": 385,
+      "frame_count": 386,
+      "frame_id_sha256": "19a597073e20e8218ffc782d919b848c82aad8d575d892a4afd581ee18b0c431",
+      "candidate_count": 5
+    },
+    {
+      "environment": "hospital",
+      "difficulty": "Easy",
+      "trajectory": "P021",
+      "first_frame": 0,
+      "last_frame": 487,
+      "frame_count": 488,
+      "frame_id_sha256": "584611e42db75ea4db11293572325c78be8c6944d4b5ff2e184f5ca788bc4e25",
+      "candidate_count": 7
+    },
+    {
+      "environment": "hospital",
+      "difficulty": "Easy",
+      "trajectory": "P022",
+      "first_frame": 0,
+      "last_frame": 359,
+      "frame_count": 360,
+      "frame_id_sha256": "0e1c6e3ab6191fdfb125dac602d210ef65fe24d824dd828de7a31a954af63f11",
+      "candidate_count": 5
+    },
+    {
+      "environment": "hospital",
+      "difficulty": "Easy",
+      "trajectory": "P023",
+      "first_frame": 0,
+      "last_frame": 386,
+      "frame_count": 387,
+      "frame_id_sha256": "79f82fe47bfabef1e241692acd979fba092a112ba9d362f6846ac412e960c053",
+      "candidate_count": 5
+    },
+    {
+      "environment": "hospital",
+      "difficulty": "Easy",
+      "trajectory": "P024",
+      "first_frame": 0,
+      "last_frame": 374,
+      "frame_count": 375,
+      "frame_id_sha256": "21f8fef9da862f85865a246a9d204bb74166b86bb33dd163736aee869a7041f6",
+      "candidate_count": 5
+    },
+    {
+      "environment": "hospital",
+      "difficulty": "Easy",
+      "trajectory": "P025",
+      "first_frame": 0,
+      "last_frame": 341,
+      "frame_count": 342,
+      "frame_id_sha256": "b00e33d422f7e700fdcd352626a8b683dba29b3c02a8370d4c0b5c64e49da5a9",
+      "candidate_count": 4
+    },
+    {
+      "environment": "hospital",
+      "difficulty": "Easy",
+      "trajectory": "P026",
+      "first_frame": 0,
+      "last_frame": 446,
+      "frame_count": 447,
+      "frame_id_sha256": "8aa7ea614489f8ca1e469a69b27be08f4bd1c3d4dd72e9028f593eb6a6425401",
+      "candidate_count": 6
+    },
+    {
+      "environment": "hospital",
+      "difficulty": "Easy",
+      "trajectory": "P027",
+      "first_frame": 0,
+      "last_frame": 373,
+      "frame_count": 374,
+      "frame_id_sha256": "1fe61d778e6d70b26cdee7d1df7d548a518ea170f6599a86f5b61af292adca96",
+      "candidate_count": 5
+    },
+    {
+      "environment": "hospital",
+      "difficulty": "Easy",
+      "trajectory": "P028",
+      "first_frame": 0,
+      "last_frame": 367,
+      "frame_count": 368,
+      "frame_id_sha256": "9daecdeaa1facfe65ab8b65450903eef15c53fc3ab79acde3a17b7dbacca2421",
+      "candidate_count": 5
+    },
+    {
+      "environment": "hospital",
+      "difficulty": "Easy",
+      "trajectory": "P029",
+      "first_frame": 0,
+      "last_frame": 643,
+      "frame_count": 644,
+      "frame_id_sha256": "d808cf2eefd175c80856f5c6115f7bf68fe5ae91f9787033e804d6be80f3b3ee",
+      "candidate_count": 9
+    },
+    {
+      "environment": "hospital",
+      "difficulty": "Easy",
+      "trajectory": "P030",
+      "first_frame": 0,
+      "last_frame": 580,
+      "frame_count": 581,
+      "frame_id_sha256": "f56734c7305f15dd20b4f8a6952e213ee747ba58caaa31eb06dc8a50cfa68a75",
+      "candidate_count": 8
+    },
+    {
+      "environment": "hospital",
+      "difficulty": "Easy",
+      "trajectory": "P031",
+      "first_frame": 0,
+      "last_frame": 442,
+      "frame_count": 443,
+      "frame_id_sha256": "e07fe226e924884daaa49636d4d5bbce0a8a0b4f7eb5856a459141c242f78cc0",
+      "candidate_count": 6
+    },
+    {
+      "environment": "hospital",
+      "difficulty": "Easy",
+      "trajectory": "P032",
+      "first_frame": 0,
+      "last_frame": 1006,
+      "frame_count": 1007,
+      "frame_id_sha256": "81873545c266d3bdef9547299f96e1782f3890f0e50870615de5a66f9d0090f5",
+      "candidate_count": 15
+    },
+    {
+      "environment": "hospital",
+      "difficulty": "Easy",
+      "trajectory": "P033",
+      "first_frame": 0,
+      "last_frame": 340,
+      "frame_count": 341,
+      "frame_id_sha256": "c1f6d3b837661570f075a3dcde75ef75df36bc0ff2a09b986098b03045171340",
+      "candidate_count": 4
+    },
+    {
+      "environment": "hospital",
+      "difficulty": "Easy",
+      "trajectory": "P034",
+      "first_frame": 0,
+      "last_frame": 569,
+      "frame_count": 570,
+      "frame_id_sha256": "bcccc8b52551b03ab710d58fcd04daae6c41f5b56147aedcdd5f269d32ce1cbb",
+      "candidate_count": 8
+    },
+    {
+      "environment": "hospital",
+      "difficulty": "Easy",
+      "trajectory": "P035",
+      "first_frame": 0,
+      "last_frame": 306,
+      "frame_count": 307,
+      "frame_id_sha256": "a59a75cb22246a7d613c93c591dda0654f54419181ce39ef6d865b7884f93414",
+      "candidate_count": 4
+    },
+    {
+      "environment": "hospital",
+      "difficulty": "Easy",
+      "trajectory": "P036",
+      "first_frame": 0,
+      "last_frame": 415,
+      "frame_count": 416,
+      "frame_id_sha256": "e3e90dc80a863d9eb80bdc1707746c3f0ed9cd96518431388fbed65e64d1d36f",
+      "candidate_count": 5
+    },
+    {
+      "environment": "hospital",
+      "difficulty": "Hard",
+      "trajectory": "P037",
+      "first_frame": 0,
+      "last_frame": 402,
+      "frame_count": 403,
+      "frame_id_sha256": "01fd846f012f52df6efbbe7ea7e3f1e88ae774f64d52c98c5d32ea76706c3612",
+      "candidate_count": 5
+    },
+    {
+      "environment": "hospital",
+      "difficulty": "Hard",
+      "trajectory": "P038",
+      "first_frame": 0,
+      "last_frame": 307,
+      "frame_count": 308,
+      "frame_id_sha256": "e0e11be1b94898a76e8ccfdd7f37bb9114cd3905527fd2c40fcf9770520c54ac",
+      "candidate_count": 4
+    },
+    {
+      "environment": "hospital",
+      "difficulty": "Hard",
+      "trajectory": "P039",
+      "first_frame": 0,
+      "last_frame": 438,
+      "frame_count": 439,
+      "frame_id_sha256": "d1b6e906d790354faa82fa7366286fcb530d5ca1c08733f85d4fba9004f9aaa6",
+      "candidate_count": 6
+    },
+    {
+      "environment": "hospital",
+      "difficulty": "Hard",
+      "trajectory": "P040",
+      "first_frame": 0,
+      "last_frame": 436,
+      "frame_count": 437,
+      "frame_id_sha256": "72684d7a65eccda7f838a517ab772f32bbc3fdd3afa8c4978772385784638789",
+      "candidate_count": 6
+    },
+    {
+      "environment": "hospital",
+      "difficulty": "Hard",
+      "trajectory": "P041",
+      "first_frame": 0,
+      "last_frame": 588,
+      "frame_count": 589,
+      "frame_id_sha256": "767d15fa7e635c6caabb5bca792f8253079e6824b4b0b0fd24f0fd43a039141e",
+      "candidate_count": 8
+    },
+    {
+      "environment": "hospital",
+      "difficulty": "Hard",
+      "trajectory": "P042",
+      "first_frame": 0,
+      "last_frame": 550,
+      "frame_count": 551,
+      "frame_id_sha256": "868d85a1a00a52dd3ef041c1abfba2c301cba2fec60239f5aaf7d18878fbf416",
+      "candidate_count": 8
+    },
+    {
+      "environment": "hospital",
+      "difficulty": "Hard",
+      "trajectory": "P043",
+      "first_frame": 0,
+      "last_frame": 1111,
+      "frame_count": 1112,
+      "frame_id_sha256": "2b3899f65036245fc01e2697b0c6429aded588c29645f359da5b51682aebf665",
+      "candidate_count": 17
+    },
+    {
+      "environment": "hospital",
+      "difficulty": "Hard",
+      "trajectory": "P044",
+      "first_frame": 0,
+      "last_frame": 576,
+      "frame_count": 577,
+      "frame_id_sha256": "5bc7240c243b02f8f702173f18f9c963c9f87dc761f9a937f70264f869962335",
+      "candidate_count": 8
+    },
+    {
+      "environment": "hospital",
+      "difficulty": "Hard",
+      "trajectory": "P045",
+      "first_frame": 0,
+      "last_frame": 341,
+      "frame_count": 342,
+      "frame_id_sha256": "b00e33d422f7e700fdcd352626a8b683dba29b3c02a8370d4c0b5c64e49da5a9",
+      "candidate_count": 4
+    },
+    {
+      "environment": "hospital",
+      "difficulty": "Hard",
+      "trajectory": "P046",
+      "first_frame": 0,
+      "last_frame": 472,
+      "frame_count": 473,
+      "frame_id_sha256": "efea5f391127a1ef549e20270effa3f3a678c75578cb8d77b4cb2a196c6fe2cf",
+      "candidate_count": 6
+    },
+    {
+      "environment": "hospital",
+      "difficulty": "Hard",
+      "trajectory": "P047",
+      "first_frame": 0,
+      "last_frame": 532,
+      "frame_count": 533,
+      "frame_id_sha256": "3a2f01a548e4791e0ade12d6d6e51320ab9d9ce34f76bcbdbc2c793675155149",
+      "candidate_count": 7
+    },
+    {
+      "environment": "hospital",
+      "difficulty": "Hard",
+      "trajectory": "P048",
+      "first_frame": 0,
+      "last_frame": 492,
+      "frame_count": 493,
+      "frame_id_sha256": "41ddfb113babc9be4a799dc0a40805cc9e26549b31746b2b21d0c6776799761c",
+      "candidate_count": 7
+    },
+    {
+      "environment": "hospital",
+      "difficulty": "Hard",
+      "trajectory": "P049",
+      "first_frame": 0,
+      "last_frame": 310,
+      "frame_count": 311,
+      "frame_id_sha256": "ef91985ba5340e198aec1e88932129482eb3c73bdc9a2efd698a083dc5f36744",
+      "candidate_count": 4
+    },
+    {
+      "environment": "japanesealley",
+      "difficulty": "Easy",
+      "trajectory": "P001",
+      "first_frame": 0,
+      "last_frame": 1057,
+      "frame_count": 1058,
+      "frame_id_sha256": "c9d5014e559b126f7f913e9afae603072754946450fc184a421b62656c0e58b5",
+      "candidate_count": 16
+    },
+    {
+      "environment": "japanesealley",
+      "difficulty": "Easy",
+      "trajectory": "P002",
+      "first_frame": 0,
+      "last_frame": 652,
+      "frame_count": 653,
+      "frame_id_sha256": "5ff27618770adac90e30851e4dcace110dc5e6f456be71cf3b8b35a0346fff90",
+      "candidate_count": 9
+    },
+    {
+      "environment": "japanesealley",
+      "difficulty": "Easy",
+      "trajectory": "P003",
+      "first_frame": 0,
+      "last_frame": 839,
+      "frame_count": 840,
+      "frame_id_sha256": "bb992e6ef0daca6afbdace5e62f9c8b26242b8b315179d6069ddc44c4e2db30e",
+      "candidate_count": 13
+    },
+    {
+      "environment": "japanesealley",
+      "difficulty": "Easy",
+      "trajectory": "P004",
+      "first_frame": 0,
+      "last_frame": 776,
+      "frame_count": 777,
+      "frame_id_sha256": "ddd943c9956fe4cf8ce9458b89456e242ee41c53913610cdfdb3caa82f040b81",
+      "candidate_count": 11
+    },
+    {
+      "environment": "japanesealley",
+      "difficulty": "Easy",
+      "trajectory": "P005",
+      "first_frame": 0,
+      "last_frame": 578,
+      "frame_count": 579,
+      "frame_id_sha256": "b96c528f200377864cc78df9291c7b262ccfc6ff69b3e2fefd249bbb9148c8f5",
+      "candidate_count": 8
+    },
+    {
+      "environment": "japanesealley",
+      "difficulty": "Easy",
+      "trajectory": "P007",
+      "first_frame": 0,
+      "last_frame": 509,
+      "frame_count": 510,
+      "frame_id_sha256": "957a4df738c369cd81d8a2b69d4d1ae46d61992cc6e3b614aa36dd3cafe21854",
+      "candidate_count": 7
+    },
+    {
+      "environment": "japanesealley",
+      "difficulty": "Hard",
+      "trajectory": "P000",
+      "first_frame": 0,
+      "last_frame": 396,
+      "frame_count": 397,
+      "frame_id_sha256": "7a6ee59014ebbac50b11280621dd7f9417e74bdd5c207168f9eba3a35d802a40",
+      "candidate_count": 5
+    },
+    {
+      "environment": "japanesealley",
+      "difficulty": "Hard",
+      "trajectory": "P001",
+      "first_frame": 0,
+      "last_frame": 652,
+      "frame_count": 653,
+      "frame_id_sha256": "5ff27618770adac90e30851e4dcace110dc5e6f456be71cf3b8b35a0346fff90",
+      "candidate_count": 9
+    },
+    {
+      "environment": "japanesealley",
+      "difficulty": "Hard",
+      "trajectory": "P002",
+      "first_frame": 0,
+      "last_frame": 390,
+      "frame_count": 391,
+      "frame_id_sha256": "7c38b60065fe85981948c228c166b1da6bc30717d7b5e15edc8375067ce2cbd2",
+      "candidate_count": 5
+    },
+    {
+      "environment": "japanesealley",
+      "difficulty": "Hard",
+      "trajectory": "P003",
+      "first_frame": 0,
+      "last_frame": 308,
+      "frame_count": 309,
+      "frame_id_sha256": "9e62529e70ee6798d529394f6b2283cd6ac9d382a5a5a4bc77cde8424485d5e8",
+      "candidate_count": 4
+    },
+    {
+      "environment": "japanesealley",
+      "difficulty": "Hard",
+      "trajectory": "P004",
+      "first_frame": 0,
+      "last_frame": 361,
+      "frame_count": 362,
+      "frame_id_sha256": "c34a99c9b08b623e5f665426f0284667da66d76ce719748f45dd8864c5ebc1d8",
+      "candidate_count": 5
+    },
+    {
+      "environment": "japanesealley",
+      "difficulty": "Hard",
+      "trajectory": "P005",
+      "first_frame": 0,
+      "last_frame": 592,
+      "frame_count": 593,
+      "frame_id_sha256": "c0557329e59d9e277583ebb01de5fa0737409ddb329e5c66ecfd1d42d4ef611d",
+      "candidate_count": 8
+    },
+    {
+      "environment": "neighborhood",
+      "difficulty": "Easy",
+      "trajectory": "P000",
+      "first_frame": 0,
+      "last_frame": 4203,
+      "frame_count": 4204,
+      "frame_id_sha256": "481e8fc4c73832b1e9539255f682c8ee38db1ffb6de084b859128082d391c457",
+      "candidate_count": 69
+    },
+    {
+      "environment": "neighborhood",
+      "difficulty": "Easy",
+      "trajectory": "P001",
+      "first_frame": 0,
+      "last_frame": 2816,
+      "frame_count": 2817,
+      "frame_id_sha256": "0d2cb270c9ab9014b6eb453ccf981bbb8bbd5c0441e2fa2567715d88a657afdd",
+      "candidate_count": 45
+    },
+    {
+      "environment": "neighborhood",
+      "difficulty": "Easy",
+      "trajectory": "P002",
+      "first_frame": 0,
+      "last_frame": 522,
+      "frame_count": 523,
+      "frame_id_sha256": "38c67ef53d51b298e1fe7f75a1cebe4ae87f41e546c2eddc944cb45e6baef9c5",
+      "candidate_count": 7
+    },
+    {
+      "environment": "neighborhood",
+      "difficulty": "Easy",
+      "trajectory": "P003",
+      "first_frame": 0,
+      "last_frame": 2025,
+      "frame_count": 2026,
+      "frame_id_sha256": "40b9be2fae1c298e93efefbe0cb26837858c5fd065f1e768935fd790f0a805eb",
+      "candidate_count": 32
+    },
+    {
+      "environment": "neighborhood",
+      "difficulty": "Easy",
+      "trajectory": "P004",
+      "first_frame": 0,
+      "last_frame": 1103,
+      "frame_count": 1104,
+      "frame_id_sha256": "ed4b205eff035b409fb61983e88b4230d1171cd9e032505e7175225655cc056a",
+      "candidate_count": 17
+    },
+    {
+      "environment": "neighborhood",
+      "difficulty": "Easy",
+      "trajectory": "P005",
+      "first_frame": 0,
+      "last_frame": 723,
+      "frame_count": 724,
+      "frame_id_sha256": "a4eb3cdb7599c576b73b5a3e24ac206246084668ad6e02bc2405dc6513e31669",
+      "candidate_count": 11
+    },
+    {
+      "environment": "neighborhood",
+      "difficulty": "Easy",
+      "trajectory": "P007",
+      "first_frame": 0,
+      "last_frame": 869,
+      "frame_count": 870,
+      "frame_id_sha256": "821948a63983ab8efb01e25692c515d39b26b38dfd01fa0fe493572bca968ddc",
+      "candidate_count": 13
+    },
+    {
+      "environment": "neighborhood",
+      "difficulty": "Easy",
+      "trajectory": "P008",
+      "first_frame": 0,
+      "last_frame": 1463,
+      "frame_count": 1464,
+      "frame_id_sha256": "40e65dd8e559bb65fff599579009d26e4b025b97cbade1e0a0f54c93a43ba6a7",
+      "candidate_count": 23
+    },
+    {
+      "environment": "neighborhood",
+      "difficulty": "Easy",
+      "trajectory": "P009",
+      "first_frame": 0,
+      "last_frame": 1090,
+      "frame_count": 1091,
+      "frame_id_sha256": "f2af7ff98e7ef3a5cc58a0a5eca8740845fa9c9ea53c74b8640d10e03de5852c",
+      "candidate_count": 17
+    },
+    {
+      "environment": "neighborhood",
+      "difficulty": "Easy",
+      "trajectory": "P010",
+      "first_frame": 0,
+      "last_frame": 1033,
+      "frame_count": 1034,
+      "frame_id_sha256": "e35962ac9f544a46d192892773b28f556a16df923525eb466927fe8ecabeafdd",
+      "candidate_count": 16
+    },
+    {
+      "environment": "neighborhood",
+      "difficulty": "Easy",
+      "trajectory": "P012",
+      "first_frame": 0,
+      "last_frame": 895,
+      "frame_count": 896,
+      "frame_id_sha256": "e305bcc88aa6ff53be3fe44eb7a567c12b9a633a1b767f1da855925274d7c0af",
+      "candidate_count": 13
+    },
+    {
+      "environment": "neighborhood",
+      "difficulty": "Easy",
+      "trajectory": "P013",
+      "first_frame": 0,
+      "last_frame": 2637,
+      "frame_count": 2638,
+      "frame_id_sha256": "3630f878ca498260a78fe6916e52dd9f09501f2183136bc7db50bfd0c74e6d3e",
+      "candidate_count": 42
+    },
+    {
+      "environment": "neighborhood",
+      "difficulty": "Easy",
+      "trajectory": "P014",
+      "first_frame": 0,
+      "last_frame": 1628,
+      "frame_count": 1629,
+      "frame_id_sha256": "048717065921000290c1e8f0bffc5ee180da13b5ef398c9946c1c5082cc838f0",
+      "candidate_count": 26
+    },
+    {
+      "environment": "neighborhood",
+      "difficulty": "Easy",
+      "trajectory": "P015",
+      "first_frame": 0,
+      "last_frame": 364,
+      "frame_count": 365,
+      "frame_id_sha256": "02fce6dd674c1b32d00687af1d555c582d0526fde2804870cd65630c5b79872e",
+      "candidate_count": 5
+    },
+    {
+      "environment": "neighborhood",
+      "difficulty": "Easy",
+      "trajectory": "P016",
+      "first_frame": 0,
+      "last_frame": 1367,
+      "frame_count": 1368,
+      "frame_id_sha256": "f26832e225b387b627550a7435a238a632f51284722211abfb7395a83a520443",
+      "candidate_count": 21
+    },
+    {
+      "environment": "neighborhood",
+      "difficulty": "Easy",
+      "trajectory": "P017",
+      "first_frame": 0,
+      "last_frame": 841,
+      "frame_count": 842,
+      "frame_id_sha256": "32815c628f9a57a800c8d1ef5d592285e07c556cd7c646e80cb4051014805721",
+      "candidate_count": 13
+    },
+    {
+      "environment": "neighborhood",
+      "difficulty": "Easy",
+      "trajectory": "P018",
+      "first_frame": 0,
+      "last_frame": 963,
+      "frame_count": 964,
+      "frame_id_sha256": "61e76bfc1e49be4c169f7e8eb7d1a731464ea328007edf38c5f1db8bcbbfa832",
+      "candidate_count": 15
+    },
+    {
+      "environment": "neighborhood",
+      "difficulty": "Easy",
+      "trajectory": "P019",
+      "first_frame": 0,
+      "last_frame": 1662,
+      "frame_count": 1663,
+      "frame_id_sha256": "cd4000f9fdbc2a759d359dc1d865d6a4a4cfde2a997d775fc5f00b5750ee525b",
+      "candidate_count": 26
+    },
+    {
+      "environment": "neighborhood",
+      "difficulty": "Easy",
+      "trajectory": "P020",
+      "first_frame": 0,
+      "last_frame": 1421,
+      "frame_count": 1422,
+      "frame_id_sha256": "7e5c49219c8184a32334e616274eaf4066104f86fcd61d484b7bde1c899996d4",
+      "candidate_count": 22
+    },
+    {
+      "environment": "neighborhood",
+      "difficulty": "Easy",
+      "trajectory": "P021",
+      "first_frame": 0,
+      "last_frame": 1088,
+      "frame_count": 1089,
+      "frame_id_sha256": "7a451b7b35c4d476dd339ffc276a6061a6e40e4f52302c072488eeb679457931",
+      "candidate_count": 17
+    },
+    {
+      "environment": "neighborhood",
+      "difficulty": "Hard",
+      "trajectory": "P000",
+      "first_frame": 0,
+      "last_frame": 2315,
+      "frame_count": 2316,
+      "frame_id_sha256": "ac548d0b2188278ce5ec5ebffd38b6baa821491623c12889c3908277d5ae3f9f",
+      "candidate_count": 37
+    },
+    {
+      "environment": "neighborhood",
+      "difficulty": "Hard",
+      "trajectory": "P001",
+      "first_frame": 0,
+      "last_frame": 1991,
+      "frame_count": 1992,
+      "frame_id_sha256": "06d66b49e1fedf3dddff55a6c90659d5c29299566017f0d71f5cd82390f8b4f1",
+      "candidate_count": 32
+    },
+    {
+      "environment": "neighborhood",
+      "difficulty": "Hard",
+      "trajectory": "P002",
+      "first_frame": 0,
+      "last_frame": 1064,
+      "frame_count": 1065,
+      "frame_id_sha256": "43b147b38443a16e5f2fc671926b4f885781b795c3d41c3b8515c6887529cc2c",
+      "candidate_count": 16
+    },
+    {
+      "environment": "neighborhood",
+      "difficulty": "Hard",
+      "trajectory": "P003",
+      "first_frame": 0,
+      "last_frame": 586,
+      "frame_count": 587,
+      "frame_id_sha256": "dcfe15a266d6ba9b9026fe7544c71dd4873b6d627bc4bd36a37ebedf518e6a40",
+      "candidate_count": 8
+    },
+    {
+      "environment": "neighborhood",
+      "difficulty": "Hard",
+      "trajectory": "P004",
+      "first_frame": 0,
+      "last_frame": 1276,
+      "frame_count": 1277,
+      "frame_id_sha256": "a173c9fb61e653692dd00d1bd84808153eea2d689a15d3dc6f81c8df322008d6",
+      "candidate_count": 20
+    },
+    {
+      "environment": "neighborhood",
+      "difficulty": "Hard",
+      "trajectory": "P005",
+      "first_frame": 0,
+      "last_frame": 857,
+      "frame_count": 858,
+      "frame_id_sha256": "82bf17627f403c8514342a7b52404e5af7f57179b49646ab801ba8b9be59a4f4",
+      "candidate_count": 13
+    },
+    {
+      "environment": "neighborhood",
+      "difficulty": "Hard",
+      "trajectory": "P006",
+      "first_frame": 0,
+      "last_frame": 577,
+      "frame_count": 578,
+      "frame_id_sha256": "4a00dca3f938ae759fad64acb1fe228729363f2171d58e422634750af1e9977f",
+      "candidate_count": 8
+    },
+    {
+      "environment": "neighborhood",
+      "difficulty": "Hard",
+      "trajectory": "P007",
+      "first_frame": 0,
+      "last_frame": 532,
+      "frame_count": 533,
+      "frame_id_sha256": "3a2f01a548e4791e0ade12d6d6e51320ab9d9ce34f76bcbdbc2c793675155149",
+      "candidate_count": 7
+    },
+    {
+      "environment": "neighborhood",
+      "difficulty": "Hard",
+      "trajectory": "P008",
+      "first_frame": 0,
+      "last_frame": 1133,
+      "frame_count": 1134,
+      "frame_id_sha256": "5219a705c4dfaec0c9d176bcb2dd250394dc8d027468519e978c4b0a891672d2",
+      "candidate_count": 17
+    },
+    {
+      "environment": "neighborhood",
+      "difficulty": "Hard",
+      "trajectory": "P009",
+      "first_frame": 0,
+      "last_frame": 300,
+      "frame_count": 301,
+      "frame_id_sha256": "0b9f7907647bdabcb69abd91bc23e8a525e72e65d8f56a1257592b229f7e0a86",
+      "candidate_count": 4
+    },
+    {
+      "environment": "neighborhood",
+      "difficulty": "Hard",
+      "trajectory": "P010",
+      "first_frame": 0,
+      "last_frame": 1547,
+      "frame_count": 1548,
+      "frame_id_sha256": "87e7078f9657c8f5de22d54f7b7972c40902f4f060df8fff8be8cc44a6000949",
+      "candidate_count": 24
+    },
+    {
+      "environment": "neighborhood",
+      "difficulty": "Hard",
+      "trajectory": "P011",
+      "first_frame": 0,
+      "last_frame": 983,
+      "frame_count": 984,
+      "frame_id_sha256": "581d30945dc2b37deb954015ea49a3248fd41afcbe556ac4be7be55b4812efbd",
+      "candidate_count": 15
+    },
+    {
+      "environment": "neighborhood",
+      "difficulty": "Hard",
+      "trajectory": "P012",
+      "first_frame": 0,
+      "last_frame": 1215,
+      "frame_count": 1216,
+      "frame_id_sha256": "065d9996b8fd4be06cf1cb732cb8a22494c3686c6abd62a64e7e9cb6cb293664",
+      "candidate_count": 19
+    },
+    {
+      "environment": "neighborhood",
+      "difficulty": "Hard",
+      "trajectory": "P013",
+      "first_frame": 0,
+      "last_frame": 496,
+      "frame_count": 497,
+      "frame_id_sha256": "cd92ec0b0dc36ca3e800eb014adb51421d5cb8f19ce9ac261fcd7119bb911d27",
+      "candidate_count": 7
+    },
+    {
+      "environment": "neighborhood",
+      "difficulty": "Hard",
+      "trajectory": "P014",
+      "first_frame": 0,
+      "last_frame": 553,
+      "frame_count": 554,
+      "frame_id_sha256": "b8987ba66733c5f4a743e045d4eb1a2ea80629f4a45cc2fcf2545d6bb2268a60",
+      "candidate_count": 8
+    },
+    {
+      "environment": "neighborhood",
+      "difficulty": "Hard",
+      "trajectory": "P015",
+      "first_frame": 0,
+      "last_frame": 614,
+      "frame_count": 615,
+      "frame_id_sha256": "07de0e321a2d48bc4c7431726ba4cfdf1feea22abaddef30b837dc22b578a6fb",
+      "candidate_count": 9
+    },
+    {
+      "environment": "neighborhood",
+      "difficulty": "Hard",
+      "trajectory": "P016",
+      "first_frame": 0,
+      "last_frame": 1028,
+      "frame_count": 1029,
+      "frame_id_sha256": "e47af3dfa5920b2a3e73ec4429477f3475ce5d39598625717baae3b16afa8f60",
+      "candidate_count": 16
+    },
+    {
+      "environment": "neighborhood",
+      "difficulty": "Hard",
+      "trajectory": "P017",
+      "first_frame": 0,
+      "last_frame": 879,
+      "frame_count": 880,
+      "frame_id_sha256": "9f21017f3cc69ef9911138f277c03a627885681a048d3571740663f9e5136b98",
+      "candidate_count": 13
+    },
+    {
+      "environment": "ocean",
+      "difficulty": "Easy",
+      "trajectory": "P000",
+      "first_frame": 0,
+      "last_frame": 1315,
+      "frame_count": 1316,
+      "frame_id_sha256": "497166ff0f6f8086dd9f7f879057d80ed3d9610b17ce0ab52fc57d14bc207760",
+      "candidate_count": 20
+    },
+    {
+      "environment": "ocean",
+      "difficulty": "Easy",
+      "trajectory": "P001",
+      "first_frame": 0,
+      "last_frame": 479,
+      "frame_count": 480,
+      "frame_id_sha256": "5efc80b4dbd3060f45a38aebd01e2a20224791bae691b50b48d3fbad898dfa8f",
+      "candidate_count": 7
+    },
+    {
+      "environment": "ocean",
+      "difficulty": "Easy",
+      "trajectory": "P002",
+      "first_frame": 0,
+      "last_frame": 525,
+      "frame_count": 526,
+      "frame_id_sha256": "fdffc61dba41cd75c0d87fedf4b3d338badc484730b6afe58a979bd7be837578",
+      "candidate_count": 7
+    },
+    {
+      "environment": "ocean",
+      "difficulty": "Easy",
+      "trajectory": "P004",
+      "first_frame": 0,
+      "last_frame": 1110,
+      "frame_count": 1111,
+      "frame_id_sha256": "1b5b94a9133dbffed9293b73fe00dc527bad1f06ec78844e378ab50d49dcddeb",
+      "candidate_count": 17
+    },
+    {
+      "environment": "ocean",
+      "difficulty": "Easy",
+      "trajectory": "P005",
+      "first_frame": 0,
+      "last_frame": 439,
+      "frame_count": 440,
+      "frame_id_sha256": "8463bbf828f127105d9f6fcf1ae748893d1f83f6edee3f66dea012bcc9c01a79",
+      "candidate_count": 6
+    },
+    {
+      "environment": "ocean",
+      "difficulty": "Easy",
+      "trajectory": "P006",
+      "first_frame": 0,
+      "last_frame": 317,
+      "frame_count": 318,
+      "frame_id_sha256": "44855655b0fd084dc110025d4fd8b9483e036b4c3b869f44f3bea8ade4cc7fe9",
+      "candidate_count": 4
+    },
+    {
+      "environment": "ocean",
+      "difficulty": "Easy",
+      "trajectory": "P008",
+      "first_frame": 0,
+      "last_frame": 1215,
+      "frame_count": 1216,
+      "frame_id_sha256": "065d9996b8fd4be06cf1cb732cb8a22494c3686c6abd62a64e7e9cb6cb293664",
+      "candidate_count": 19
+    },
+    {
+      "environment": "ocean",
+      "difficulty": "Easy",
+      "trajectory": "P009",
+      "first_frame": 0,
+      "last_frame": 372,
+      "frame_count": 373,
+      "frame_id_sha256": "15bea9b0c58fbe8a85249d5618cf23db11a75ceeffc0a42860738da043622ecb",
+      "candidate_count": 5
+    },
+    {
+      "environment": "ocean",
+      "difficulty": "Easy",
+      "trajectory": "P010",
+      "first_frame": 0,
+      "last_frame": 305,
+      "frame_count": 306,
+      "frame_id_sha256": "290e48ed8014330164f25aef2daeff788faa052c8860b461882fcc9b34755b2b",
+      "candidate_count": 4
+    },
+    {
+      "environment": "ocean",
+      "difficulty": "Easy",
+      "trajectory": "P011",
+      "first_frame": 0,
+      "last_frame": 552,
+      "frame_count": 553,
+      "frame_id_sha256": "945de643937667269a483b72dfb1f143ea259cabbe6105610674e9b8efa75326",
+      "candidate_count": 8
+    },
+    {
+      "environment": "ocean",
+      "difficulty": "Easy",
+      "trajectory": "P012",
+      "first_frame": 0,
+      "last_frame": 522,
+      "frame_count": 523,
+      "frame_id_sha256": "38c67ef53d51b298e1fe7f75a1cebe4ae87f41e546c2eddc944cb45e6baef9c5",
+      "candidate_count": 7
+    },
+    {
+      "environment": "ocean",
+      "difficulty": "Easy",
+      "trajectory": "P013",
+      "first_frame": 0,
+      "last_frame": 594,
+      "frame_count": 595,
+      "frame_id_sha256": "f2a0c0fa8f9939a6de7266725c2f2e0dbc8081e09b616dc6f0b8db719bc7c574",
+      "candidate_count": 8
+    },
+    {
+      "environment": "ocean",
+      "difficulty": "Hard",
+      "trajectory": "P000",
+      "first_frame": 0,
+      "last_frame": 996,
+      "frame_count": 997,
+      "frame_id_sha256": "9afc047be6bffa0ab389266750ad2ba97afe2bd51a9f24aaaa08e858bd6569cf",
+      "candidate_count": 15
+    },
+    {
+      "environment": "ocean",
+      "difficulty": "Hard",
+      "trajectory": "P001",
+      "first_frame": 0,
+      "last_frame": 520,
+      "frame_count": 521,
+      "frame_id_sha256": "ea1b963f1a29ea44981a28b0840e1326106f46aa85cd0fcc6b4285e8416a0ef2",
+      "candidate_count": 7
+    },
+    {
+      "environment": "ocean",
+      "difficulty": "Hard",
+      "trajectory": "P002",
+      "first_frame": 0,
+      "last_frame": 627,
+      "frame_count": 628,
+      "frame_id_sha256": "f2895293a07cfa3988d91512be17dd3748edbc6f74f7fad88239c1c54f547162",
+      "candidate_count": 9
+    },
+    {
+      "environment": "ocean",
+      "difficulty": "Hard",
+      "trajectory": "P003",
+      "first_frame": 0,
+      "last_frame": 313,
+      "frame_count": 314,
+      "frame_id_sha256": "d3baf7366b7ce18edfb95bfe3f2eacde61e589da43d32e9f818ba080d56ab86f",
+      "candidate_count": 4
+    },
+    {
+      "environment": "ocean",
+      "difficulty": "Hard",
+      "trajectory": "P004",
+      "first_frame": 0,
+      "last_frame": 489,
+      "frame_count": 490,
+      "frame_id_sha256": "c7e59ce916e87ba646c566849289568ea46a56ddda3697f63a39887d6bcb6bd1",
+      "candidate_count": 7
+    },
+    {
+      "environment": "ocean",
+      "difficulty": "Hard",
+      "trajectory": "P005",
+      "first_frame": 0,
+      "last_frame": 386,
+      "frame_count": 387,
+      "frame_id_sha256": "79f82fe47bfabef1e241692acd979fba092a112ba9d362f6846ac412e960c053",
+      "candidate_count": 5
+    },
+    {
+      "environment": "ocean",
+      "difficulty": "Hard",
+      "trajectory": "P006",
+      "first_frame": 0,
+      "last_frame": 736,
+      "frame_count": 737,
+      "frame_id_sha256": "c3dade7c0e917e610e3b7a31b742ba4f289bce532aa96ac4c4ba644370bf2019",
+      "candidate_count": 11
+    },
+    {
+      "environment": "ocean",
+      "difficulty": "Hard",
+      "trajectory": "P007",
+      "first_frame": 0,
+      "last_frame": 674,
+      "frame_count": 675,
+      "frame_id_sha256": "dc54b2846c1d9c74f8e208e7ccb9f16c563863e9dc49252dad11e90caaa96ad1",
+      "candidate_count": 10
+    },
+    {
+      "environment": "ocean",
+      "difficulty": "Hard",
+      "trajectory": "P008",
+      "first_frame": 0,
+      "last_frame": 563,
+      "frame_count": 564,
+      "frame_id_sha256": "95dacab16c0bf44b005b291bc33d4747fdfcc829f6eef6410d3fe54890eccb25",
+      "candidate_count": 8
+    },
+    {
+      "environment": "ocean",
+      "difficulty": "Hard",
+      "trajectory": "P009",
+      "first_frame": 0,
+      "last_frame": 512,
+      "frame_count": 513,
+      "frame_id_sha256": "9bf7c0dbcd43f68d285e2c64cf61682c4a32b0153ef2c88351b7e58ff0f53ea8",
+      "candidate_count": 7
+    },
+    {
+      "environment": "office",
+      "difficulty": "Easy",
+      "trajectory": "P000",
+      "first_frame": 0,
+      "last_frame": 1418,
+      "frame_count": 1419,
+      "frame_id_sha256": "931e7232e85778e489004c67f79a65b4b111c2e8d0fffdefdbd107c6b84c7a9c",
+      "candidate_count": 22
+    },
+    {
+      "environment": "office",
+      "difficulty": "Easy",
+      "trajectory": "P001",
+      "first_frame": 0,
+      "last_frame": 1394,
+      "frame_count": 1395,
+      "frame_id_sha256": "d0744671e4e48e8ba30e8d99582fab39d945a0bef58badcbc188fc3b323d6b97",
+      "candidate_count": 22
+    },
+    {
+      "environment": "office",
+      "difficulty": "Easy",
+      "trajectory": "P002",
+      "first_frame": 0,
+      "last_frame": 1623,
+      "frame_count": 1624,
+      "frame_id_sha256": "c26ceadf67517b2f61fc37c1d5955128092c482a5a5b5f6a4b700a0ce5918ec2",
+      "candidate_count": 26
+    },
+    {
+      "environment": "office",
+      "difficulty": "Easy",
+      "trajectory": "P003",
+      "first_frame": 0,
+      "last_frame": 1822,
+      "frame_count": 1823,
+      "frame_id_sha256": "a481cada904c5b1ea66e978ce13387989bd8c1fd86ee6dd074ee09553baa2dc4",
+      "candidate_count": 29
+    },
+    {
+      "environment": "office",
+      "difficulty": "Easy",
+      "trajectory": "P004",
+      "first_frame": 0,
+      "last_frame": 1581,
+      "frame_count": 1582,
+      "frame_id_sha256": "ffac69245e3c3be08ccec21fe8f061ef0133becddfb1f232ad42bb711b71edcf",
+      "candidate_count": 25
+    },
+    {
+      "environment": "office",
+      "difficulty": "Easy",
+      "trajectory": "P005",
+      "first_frame": 0,
+      "last_frame": 958,
+      "frame_count": 959,
+      "frame_id_sha256": "e03db3824aa135ae3cedd01f7bf698dc865e3e1109be3b4e71f2ed1ff45d2fb4",
+      "candidate_count": 14
+    },
+    {
+      "environment": "office",
+      "difficulty": "Easy",
+      "trajectory": "P006",
+      "first_frame": 0,
+      "last_frame": 1067,
+      "frame_count": 1068,
+      "frame_id_sha256": "e60381afa1a382c0e0570be9d49ab64a87b1b200748175805cb5e6177cf3b6b3",
+      "candidate_count": 16
+    },
+    {
+      "environment": "office",
+      "difficulty": "Hard",
+      "trajectory": "P000",
+      "first_frame": 0,
+      "last_frame": 766,
+      "frame_count": 767,
+      "frame_id_sha256": "1d800e3b0e1d8fd800b9c7335fd3616540136893102ab9f05f4323a1efbd0d66",
+      "candidate_count": 11
+    },
+    {
+      "environment": "office",
+      "difficulty": "Hard",
+      "trajectory": "P001",
+      "first_frame": 0,
+      "last_frame": 651,
+      "frame_count": 652,
+      "frame_id_sha256": "99a8ec2747dfc82f41cc43d182ca2c8d62cf3555acb78cf1be88dfc0352cb1de",
+      "candidate_count": 9
+    },
+    {
+      "environment": "office",
+      "difficulty": "Hard",
+      "trajectory": "P002",
+      "first_frame": 0,
+      "last_frame": 992,
+      "frame_count": 993,
+      "frame_id_sha256": "a08ba5da9983b09ccb29279285721f6d884e12a2735b1e37e932b8640723e940",
+      "candidate_count": 15
+    },
+    {
+      "environment": "office",
+      "difficulty": "Hard",
+      "trajectory": "P003",
+      "first_frame": 0,
+      "last_frame": 299,
+      "frame_count": 300,
+      "frame_id_sha256": "561f76423416bd6b7010cb3b88a621249e69c6e8c197dc8214b4bbc36d8aef2f",
+      "candidate_count": 4
+    },
+    {
+      "environment": "office",
+      "difficulty": "Hard",
+      "trajectory": "P004",
+      "first_frame": 0,
+      "last_frame": 681,
+      "frame_count": 682,
+      "frame_id_sha256": "b04fc6701aabb8794230ade0f99f713ec673f0426de9387d96f6f8d9ff3374b9",
+      "candidate_count": 10
+    },
+    {
+      "environment": "office",
+      "difficulty": "Hard",
+      "trajectory": "P005",
+      "first_frame": 0,
+      "last_frame": 895,
+      "frame_count": 896,
+      "frame_id_sha256": "e305bcc88aa6ff53be3fe44eb7a567c12b9a633a1b767f1da855925274d7c0af",
+      "candidate_count": 13
+    },
+    {
+      "environment": "office",
+      "difficulty": "Hard",
+      "trajectory": "P006",
+      "first_frame": 0,
+      "last_frame": 495,
+      "frame_count": 496,
+      "frame_id_sha256": "f70bb630b1a21ec1b872a31d8135e4f53b788f84c5fbebc42a81a6541f97576c",
+      "candidate_count": 7
+    },
+    {
+      "environment": "office",
+      "difficulty": "Hard",
+      "trajectory": "P007",
+      "first_frame": 0,
+      "last_frame": 883,
+      "frame_count": 884,
+      "frame_id_sha256": "1b672934079f2467e740ece8da6776712bcc94b32b92b6e0f18e0f711604432a",
+      "candidate_count": 13
+    },
+    {
+      "environment": "office2",
+      "difficulty": "Easy",
+      "trajectory": "P000",
+      "first_frame": 0,
+      "last_frame": 377,
+      "frame_count": 378,
+      "frame_id_sha256": "f96d41a66d0f7acce095dbabe538a21f0b041d0fdf44caf322b88d75d6a37674",
+      "candidate_count": 5
+    },
+    {
+      "environment": "office2",
+      "difficulty": "Easy",
+      "trajectory": "P003",
+      "first_frame": 0,
+      "last_frame": 611,
+      "frame_count": 612,
+      "frame_id_sha256": "2e10c372df027a6b85cda5f620d013bf3ff7021a2c3a32d89568ec8bd268c72f",
+      "candidate_count": 9
+    },
+    {
+      "environment": "office2",
+      "difficulty": "Easy",
+      "trajectory": "P004",
+      "first_frame": 0,
+      "last_frame": 1697,
+      "frame_count": 1698,
+      "frame_id_sha256": "199d5315fb59f3d0c641de07daf397cfc302ceacdfdf6c3d70064083dac86b9e",
+      "candidate_count": 27
+    },
+    {
+      "environment": "office2",
+      "difficulty": "Easy",
+      "trajectory": "P005",
+      "first_frame": 0,
+      "last_frame": 541,
+      "frame_count": 542,
+      "frame_id_sha256": "82cbff2ea83cb439e2bfe6927a14eefcad5216403c4c1c362c6e8057b0369b5e",
+      "candidate_count": 8
+    },
+    {
+      "environment": "office2",
+      "difficulty": "Easy",
+      "trajectory": "P006",
+      "first_frame": 0,
+      "last_frame": 915,
+      "frame_count": 916,
+      "frame_id_sha256": "a5ce874f13666128b6df2fc3a6266bed2eb0d1d083840e4a2c5fa6bb12507ce2",
+      "candidate_count": 14
+    },
+    {
+      "environment": "office2",
+      "difficulty": "Easy",
+      "trajectory": "P007",
+      "first_frame": 0,
+      "last_frame": 309,
+      "frame_count": 310,
+      "frame_id_sha256": "c1aa75019d17047d18b7a18198e3c023fcfe1fab89298966c2ca5013bdf225b3",
+      "candidate_count": 4
+    },
+    {
+      "environment": "office2",
+      "difficulty": "Easy",
+      "trajectory": "P008",
+      "first_frame": 0,
+      "last_frame": 1470,
+      "frame_count": 1471,
+      "frame_id_sha256": "65cf4d25a659edd3ad7b0264912bc6c6a1f27ebd4f2304f34dc0edc665c989bb",
+      "candidate_count": 23
+    },
+    {
+      "environment": "office2",
+      "difficulty": "Easy",
+      "trajectory": "P009",
+      "first_frame": 0,
+      "last_frame": 1593,
+      "frame_count": 1594,
+      "frame_id_sha256": "3d05e4f0b3856d6b4feca5df5e463672a0a75cecc6f32bde56f6c101cfac734a",
+      "candidate_count": 25
+    },
+    {
+      "environment": "office2",
+      "difficulty": "Easy",
+      "trajectory": "P010",
+      "first_frame": 0,
+      "last_frame": 303,
+      "frame_count": 304,
+      "frame_id_sha256": "623940358d8359147934ac72b2c48bb5f603efd478e0066a404831d75912abe1",
+      "candidate_count": 4
+    },
+    {
+      "environment": "office2",
+      "difficulty": "Easy",
+      "trajectory": "P011",
+      "first_frame": 0,
+      "last_frame": 708,
+      "frame_count": 709,
+      "frame_id_sha256": "1839e9813347d3504342d9bcc6bf58154143e9ee492de0ddf2ed6d777fffb113",
+      "candidate_count": 10
+    },
+    {
+      "environment": "office2",
+      "difficulty": "Hard",
+      "trajectory": "P000",
+      "first_frame": 0,
+      "last_frame": 307,
+      "frame_count": 308,
+      "frame_id_sha256": "e0e11be1b94898a76e8ccfdd7f37bb9114cd3905527fd2c40fcf9770520c54ac",
+      "candidate_count": 4
+    },
+    {
+      "environment": "office2",
+      "difficulty": "Hard",
+      "trajectory": "P001",
+      "first_frame": 0,
+      "last_frame": 349,
+      "frame_count": 350,
+      "frame_id_sha256": "0ef0bd6d9d77c72ea5370b1f11461077888544df1405f6cdbef7c193fa27333e",
+      "candidate_count": 4
+    },
+    {
+      "environment": "office2",
+      "difficulty": "Hard",
+      "trajectory": "P002",
+      "first_frame": 0,
+      "last_frame": 703,
+      "frame_count": 704,
+      "frame_id_sha256": "b15c7b9221b947b7b13f1f6dce68828f7bf7cbcfdf7d399aa846cfac33d80290",
+      "candidate_count": 10
+    },
+    {
+      "environment": "office2",
+      "difficulty": "Hard",
+      "trajectory": "P003",
+      "first_frame": 0,
+      "last_frame": 1509,
+      "frame_count": 1510,
+      "frame_id_sha256": "09fc780dbabdacb04638fe3c719168479d84e34e522ad048098a86debcde43fd",
+      "candidate_count": 24
+    },
+    {
+      "environment": "office2",
+      "difficulty": "Hard",
+      "trajectory": "P004",
+      "first_frame": 0,
+      "last_frame": 344,
+      "frame_count": 345,
+      "frame_id_sha256": "5c894925c92936939e63768a8b3510e82147ec14525257b311228e73559e8ecc",
+      "candidate_count": 4
+    },
+    {
+      "environment": "office2",
+      "difficulty": "Hard",
+      "trajectory": "P005",
+      "first_frame": 0,
+      "last_frame": 1166,
+      "frame_count": 1167,
+      "frame_id_sha256": "edc2e374ea2d9dda7a9eb9c40d175d11b77497a4e2be2268766db338295fb049",
+      "candidate_count": 18
+    },
+    {
+      "environment": "office2",
+      "difficulty": "Hard",
+      "trajectory": "P006",
+      "first_frame": 0,
+      "last_frame": 354,
+      "frame_count": 355,
+      "frame_id_sha256": "659d31372c9c59d40da06e6dca2d6255801b5e9da68defc927a3c50a986ac168",
+      "candidate_count": 4
+    },
+    {
+      "environment": "office2",
+      "difficulty": "Hard",
+      "trajectory": "P007",
+      "first_frame": 0,
+      "last_frame": 472,
+      "frame_count": 473,
+      "frame_id_sha256": "efea5f391127a1ef549e20270effa3f3a678c75578cb8d77b4cb2a196c6fe2cf",
+      "candidate_count": 6
+    },
+    {
+      "environment": "office2",
+      "difficulty": "Hard",
+      "trajectory": "P008",
+      "first_frame": 0,
+      "last_frame": 829,
+      "frame_count": 830,
+      "frame_id_sha256": "6c841e724349a6712653f230b348e8d88472c12e08d17f4dc575ca3344f0487e",
+      "candidate_count": 12
+    },
+    {
+      "environment": "office2",
+      "difficulty": "Hard",
+      "trajectory": "P009",
+      "first_frame": 0,
+      "last_frame": 1038,
+      "frame_count": 1039,
+      "frame_id_sha256": "3a6ca1de3b2cb986eff69ff25c00bd45a3471dc0b8df3d0642cdc3a6a8a86fdc",
+      "candidate_count": 16
+    },
+    {
+      "environment": "office2",
+      "difficulty": "Hard",
+      "trajectory": "P010",
+      "first_frame": 0,
+      "last_frame": 557,
+      "frame_count": 558,
+      "frame_id_sha256": "7d9a2c9de807519f99ea74d05a20d0425a910a8d97142ce913e37cdd2079247e",
+      "candidate_count": 8
+    },
+    {
+      "environment": "oldtown",
+      "difficulty": "Easy",
+      "trajectory": "P000",
+      "first_frame": 0,
+      "last_frame": 1690,
+      "frame_count": 1691,
+      "frame_id_sha256": "38fce77cb7a757bae15fa1b416a3ef97f9be0dfb48250a83505daf582873c318",
+      "candidate_count": 27
+    },
+    {
+      "environment": "oldtown",
+      "difficulty": "Easy",
+      "trajectory": "P001",
+      "first_frame": 0,
+      "last_frame": 1623,
+      "frame_count": 1624,
+      "frame_id_sha256": "c26ceadf67517b2f61fc37c1d5955128092c482a5a5b5f6a4b700a0ce5918ec2",
+      "candidate_count": 26
+    },
+    {
+      "environment": "oldtown",
+      "difficulty": "Easy",
+      "trajectory": "P002",
+      "first_frame": 0,
+      "last_frame": 1714,
+      "frame_count": 1715,
+      "frame_id_sha256": "738524c08534d43f961b7f7086fb923584eaf34a3a7107959aad4f37a24c8fc4",
+      "candidate_count": 27
+    },
+    {
+      "environment": "oldtown",
+      "difficulty": "Easy",
+      "trajectory": "P004",
+      "first_frame": 0,
+      "last_frame": 644,
+      "frame_count": 645,
+      "frame_id_sha256": "4fe4c67842f02a8877f0c5049a6dcc98e6e302dbc6c9a10aefb73f463171bcfe",
+      "candidate_count": 9
+    },
+    {
+      "environment": "oldtown",
+      "difficulty": "Easy",
+      "trajectory": "P005",
+      "first_frame": 0,
+      "last_frame": 825,
+      "frame_count": 826,
+      "frame_id_sha256": "ed03151f3373b4c4e68715160125f8b026de8ed509ef64cef9437eada0ebaf4c",
+      "candidate_count": 12
+    },
+    {
+      "environment": "oldtown",
+      "difficulty": "Easy",
+      "trajectory": "P007",
+      "first_frame": 0,
+      "last_frame": 1895,
+      "frame_count": 1896,
+      "frame_id_sha256": "93599d1061b35c2289192ca876cd0e8c3b0e8cdc1430b2aa55e0e64d427e0c33",
+      "candidate_count": 30
+    },
+    {
+      "environment": "oldtown",
+      "difficulty": "Hard",
+      "trajectory": "P000",
+      "first_frame": 0,
+      "last_frame": 789,
+      "frame_count": 790,
+      "frame_id_sha256": "59616dc659e146f0380790e37a4b190ead85ed9e2a46b6aded3afa6e1364a215",
+      "candidate_count": 12
+    },
+    {
+      "environment": "oldtown",
+      "difficulty": "Hard",
+      "trajectory": "P001",
+      "first_frame": 0,
+      "last_frame": 882,
+      "frame_count": 883,
+      "frame_id_sha256": "698955f10d8d5caf00896fd888481eba83ce2995d202a36ed85f375faf0e9724",
+      "candidate_count": 13
+    },
+    {
+      "environment": "oldtown",
+      "difficulty": "Hard",
+      "trajectory": "P002",
+      "first_frame": 0,
+      "last_frame": 927,
+      "frame_count": 928,
+      "frame_id_sha256": "ff6092aad16eec3bb5eb01e5b1079fbbcd8fbec0082373c419993ec52db4a258",
+      "candidate_count": 14
+    },
+    {
+      "environment": "oldtown",
+      "difficulty": "Hard",
+      "trajectory": "P003",
+      "first_frame": 0,
+      "last_frame": 928,
+      "frame_count": 929,
+      "frame_id_sha256": "e12d121771f420acf3dff293affd66b524f587221aaaecc7708b31197173b722",
+      "candidate_count": 14
+    },
+    {
+      "environment": "oldtown",
+      "difficulty": "Hard",
+      "trajectory": "P004",
+      "first_frame": 0,
+      "last_frame": 451,
+      "frame_count": 452,
+      "frame_id_sha256": "5ffd4a98169ba1cf6195bcc6a2b3b17ec67661eb0debffa02a3346efaef7ac59",
+      "candidate_count": 6
+    },
+    {
+      "environment": "oldtown",
+      "difficulty": "Hard",
+      "trajectory": "P005",
+      "first_frame": 0,
+      "last_frame": 569,
+      "frame_count": 570,
+      "frame_id_sha256": "bcccc8b52551b03ab710d58fcd04daae6c41f5b56147aedcdd5f269d32ce1cbb",
+      "candidate_count": 8
+    },
+    {
+      "environment": "oldtown",
+      "difficulty": "Hard",
+      "trajectory": "P006",
+      "first_frame": 0,
+      "last_frame": 503,
+      "frame_count": 504,
+      "frame_id_sha256": "70c1502385519199078fe7a928c0a8022ab1a83ec41b45439f2ea0da2bc6098d",
+      "candidate_count": 7
+    },
+    {
+      "environment": "oldtown",
+      "difficulty": "Hard",
+      "trajectory": "P007",
+      "first_frame": 0,
+      "last_frame": 729,
+      "frame_count": 730,
+      "frame_id_sha256": "2251207711035a786dfc4e5c42c80c9fcb11939de2c0c76e019ccd6d9eac6358",
+      "candidate_count": 11
+    },
+    {
+      "environment": "oldtown",
+      "difficulty": "Hard",
+      "trajectory": "P008",
+      "first_frame": 0,
+      "last_frame": 1214,
+      "frame_count": 1215,
+      "frame_id_sha256": "1a597eb35069e2ba82f6fceae28b9cc9a1f09a1e55e4f472771c90cfe290a53c",
+      "candidate_count": 19
+    },
+    {
+      "environment": "seasidetown",
+      "difficulty": "Easy",
+      "trajectory": "P000",
+      "first_frame": 0,
+      "last_frame": 560,
+      "frame_count": 561,
+      "frame_id_sha256": "3c93395783fc65012e2e6c7acf60a50317c23b9c7861854d0ea3c17613591dc9",
+      "candidate_count": 8
+    },
+    {
+      "environment": "seasidetown",
+      "difficulty": "Easy",
+      "trajectory": "P001",
+      "first_frame": 0,
+      "last_frame": 402,
+      "frame_count": 403,
+      "frame_id_sha256": "01fd846f012f52df6efbbe7ea7e3f1e88ae774f64d52c98c5d32ea76706c3612",
+      "candidate_count": 5
+    },
+    {
+      "environment": "seasidetown",
+      "difficulty": "Easy",
+      "trajectory": "P002",
+      "first_frame": 0,
+      "last_frame": 336,
+      "frame_count": 337,
+      "frame_id_sha256": "666f076aeb1ab05e1cc0965cdb811c118aea223a52b270fe92a93e9107c225c1",
+      "candidate_count": 4
+    },
+    {
+      "environment": "seasidetown",
+      "difficulty": "Easy",
+      "trajectory": "P003",
+      "first_frame": 0,
+      "last_frame": 334,
+      "frame_count": 335,
+      "frame_id_sha256": "4bcd899b2b5d42125f0dc4bcb1c7c8f702b7fa1a5b0b56c76dd03c863aedf8ee",
+      "candidate_count": 4
+    },
+    {
+      "environment": "seasidetown",
+      "difficulty": "Easy",
+      "trajectory": "P004",
+      "first_frame": 0,
+      "last_frame": 506,
+      "frame_count": 507,
+      "frame_id_sha256": "8942a5b1e786b9cd5d5b7bd9c4a6d86a996c2217a3b517a597eb37f6167d6f2c",
+      "candidate_count": 7
+    },
+    {
+      "environment": "seasidetown",
+      "difficulty": "Easy",
+      "trajectory": "P005",
+      "first_frame": 0,
+      "last_frame": 629,
+      "frame_count": 630,
+      "frame_id_sha256": "dbf73ab9e446939ac588b8cc92e6889a1bc7d4768c3269aa349f0411139bae5c",
+      "candidate_count": 9
+    },
+    {
+      "environment": "seasidetown",
+      "difficulty": "Easy",
+      "trajectory": "P006",
+      "first_frame": 0,
+      "last_frame": 1024,
+      "frame_count": 1025,
+      "frame_id_sha256": "7dc6df638e6fa9986dac78519ca697dda7fe547c025101a3ffc463719c1779b2",
+      "candidate_count": 16
+    },
+    {
+      "environment": "seasidetown",
+      "difficulty": "Easy",
+      "trajectory": "P007",
+      "first_frame": 0,
+      "last_frame": 945,
+      "frame_count": 946,
+      "frame_id_sha256": "9c28d0e7eba53cee2857a52acb3532439c170e9f4724204c6b814b9d88f4f2ff",
+      "candidate_count": 14
+    },
+    {
+      "environment": "seasidetown",
+      "difficulty": "Easy",
+      "trajectory": "P008",
+      "first_frame": 0,
+      "last_frame": 874,
+      "frame_count": 875,
+      "frame_id_sha256": "a5c7514641772f3cf85f4b179fe4353c050c6604eaa8b5362c2cffc45b64fdef",
+      "candidate_count": 13
+    },
+    {
+      "environment": "seasidetown",
+      "difficulty": "Easy",
+      "trajectory": "P009",
+      "first_frame": 0,
+      "last_frame": 915,
+      "frame_count": 916,
+      "frame_id_sha256": "a5ce874f13666128b6df2fc3a6266bed2eb0d1d083840e4a2c5fa6bb12507ce2",
+      "candidate_count": 14
+    },
+    {
+      "environment": "seasidetown",
+      "difficulty": "Hard",
+      "trajectory": "P000",
+      "first_frame": 0,
+      "last_frame": 313,
+      "frame_count": 314,
+      "frame_id_sha256": "d3baf7366b7ce18edfb95bfe3f2eacde61e589da43d32e9f818ba080d56ab86f",
+      "candidate_count": 4
+    },
+    {
+      "environment": "seasidetown",
+      "difficulty": "Hard",
+      "trajectory": "P001",
+      "first_frame": 0,
+      "last_frame": 311,
+      "frame_count": 312,
+      "frame_id_sha256": "5270fb1dab4ee95a55670b025f0f74b8545c18f363bd7211963d067f9356384f",
+      "candidate_count": 4
+    },
+    {
+      "environment": "seasidetown",
+      "difficulty": "Hard",
+      "trajectory": "P002",
+      "first_frame": 0,
+      "last_frame": 892,
+      "frame_count": 893,
+      "frame_id_sha256": "471f1fbfb045e750faee0fc861e901c7239a9205b4fec3fb9c9b41caefec3776",
+      "candidate_count": 13
+    },
+    {
+      "environment": "seasidetown",
+      "difficulty": "Hard",
+      "trajectory": "P003",
+      "first_frame": 0,
+      "last_frame": 366,
+      "frame_count": 367,
+      "frame_id_sha256": "ab3db8f235aec593db8bd0909d3b243d214bb67ab7141fc6a44551078cf5d2eb",
+      "candidate_count": 5
+    },
+    {
+      "environment": "seasidetown",
+      "difficulty": "Hard",
+      "trajectory": "P004",
+      "first_frame": 0,
+      "last_frame": 936,
+      "frame_count": 937,
+      "frame_id_sha256": "af45d5d28e03c08cb8f684755b4cfb8d17235bce0af91d4e946e54df82acee19",
+      "candidate_count": 14
+    },
+    {
+      "environment": "seasonsforest",
+      "difficulty": "Easy",
+      "trajectory": "P001",
+      "first_frame": 0,
+      "last_frame": 318,
+      "frame_count": 319,
+      "frame_id_sha256": "a97d346efda44488b3eb86bf2fc5be4d378451730610ee3d1bc65132122e420f",
+      "candidate_count": 4
+    },
+    {
+      "environment": "seasonsforest",
+      "difficulty": "Easy",
+      "trajectory": "P002",
+      "first_frame": 0,
+      "last_frame": 300,
+      "frame_count": 301,
+      "frame_id_sha256": "0b9f7907647bdabcb69abd91bc23e8a525e72e65d8f56a1257592b229f7e0a86",
+      "candidate_count": 4
+    },
+    {
+      "environment": "seasonsforest",
+      "difficulty": "Easy",
+      "trajectory": "P003",
+      "first_frame": 0,
+      "last_frame": 519,
+      "frame_count": 520,
+      "frame_id_sha256": "a6a5ed749245438497005b2a52dfc3883c32831828f68c9aec16ee5829f324d2",
+      "candidate_count": 7
+    },
+    {
+      "environment": "seasonsforest",
+      "difficulty": "Easy",
+      "trajectory": "P004",
+      "first_frame": 0,
+      "last_frame": 639,
+      "frame_count": 640,
+      "frame_id_sha256": "df3be8b2af89c151ab22621f1b1dc3c3428ebef3e534c5a75a75f61bc1a42e3a",
+      "candidate_count": 9
+    },
+    {
+      "environment": "seasonsforest",
+      "difficulty": "Easy",
+      "trajectory": "P005",
+      "first_frame": 0,
+      "last_frame": 377,
+      "frame_count": 378,
+      "frame_id_sha256": "f96d41a66d0f7acce095dbabe538a21f0b041d0fdf44caf322b88d75d6a37674",
+      "candidate_count": 5
+    },
+    {
+      "environment": "seasonsforest",
+      "difficulty": "Easy",
+      "trajectory": "P007",
+      "first_frame": 0,
+      "last_frame": 458,
+      "frame_count": 459,
+      "frame_id_sha256": "cff439cc4ba7f0830c4997fbaa6f8ade2024741487062a3fdc15f6728e4ad800",
+      "candidate_count": 6
+    },
+    {
+      "environment": "seasonsforest",
+      "difficulty": "Easy",
+      "trajectory": "P008",
+      "first_frame": 0,
+      "last_frame": 440,
+      "frame_count": 441,
+      "frame_id_sha256": "2812d7ccdcae6e7fa8abc4bf141e4ada41c17063a29add99a909f741e6a83514",
+      "candidate_count": 6
+    },
+    {
+      "environment": "seasonsforest",
+      "difficulty": "Easy",
+      "trajectory": "P009",
+      "first_frame": 0,
+      "last_frame": 722,
+      "frame_count": 723,
+      "frame_id_sha256": "284f3e199027fbdfcfeceb8f96b0762e3a8b226c466e826ed2ad3283cfe56129",
+      "candidate_count": 11
+    },
+    {
+      "environment": "seasonsforest",
+      "difficulty": "Easy",
+      "trajectory": "P010",
+      "first_frame": 0,
+      "last_frame": 458,
+      "frame_count": 459,
+      "frame_id_sha256": "cff439cc4ba7f0830c4997fbaa6f8ade2024741487062a3fdc15f6728e4ad800",
+      "candidate_count": 6
+    },
+    {
+      "environment": "seasonsforest",
+      "difficulty": "Easy",
+      "trajectory": "P011",
+      "first_frame": 0,
+      "last_frame": 388,
+      "frame_count": 389,
+      "frame_id_sha256": "535cdcbac05c4dc39c3a24b6d90a1d103fb01e4f91d6a0a05257ea840cb0788f",
+      "candidate_count": 5
+    },
+    {
+      "environment": "seasonsforest",
+      "difficulty": "Hard",
+      "trajectory": "P001",
+      "first_frame": 0,
+      "last_frame": 549,
+      "frame_count": 550,
+      "frame_id_sha256": "5cfd8dcdabe004fa6ea477ae1bfcf0f89464231584e723d73c6a65255f4f214b",
+      "candidate_count": 8
+    },
+    {
+      "environment": "seasonsforest",
+      "difficulty": "Hard",
+      "trajectory": "P002",
+      "first_frame": 0,
+      "last_frame": 319,
+      "frame_count": 320,
+      "frame_id_sha256": "4812cd1b8c2010d92a57153331b913ddf17725303af5621e550eed1f5b1d9aeb",
+      "candidate_count": 4
+    },
+    {
+      "environment": "seasonsforest",
+      "difficulty": "Hard",
+      "trajectory": "P004",
+      "first_frame": 0,
+      "last_frame": 323,
+      "frame_count": 324,
+      "frame_id_sha256": "e518bde0856cf184817bebea4947cd21446fc750ff87a0aeb3b6074a31ad7d57",
+      "candidate_count": 4
+    },
+    {
+      "environment": "seasonsforest",
+      "difficulty": "Hard",
+      "trajectory": "P005",
+      "first_frame": 0,
+      "last_frame": 483,
+      "frame_count": 484,
+      "frame_id_sha256": "dce9b7d8c10210e205f488cea8f7c7008ae50c5753a5b0712385bdcdcb2d4c91",
+      "candidate_count": 7
+    },
+    {
+      "environment": "seasonsforest",
+      "difficulty": "Hard",
+      "trajectory": "P006",
+      "first_frame": 0,
+      "last_frame": 299,
+      "frame_count": 300,
+      "frame_id_sha256": "561f76423416bd6b7010cb3b88a621249e69c6e8c197dc8214b4bbc36d8aef2f",
+      "candidate_count": 4
+    },
+    {
+      "environment": "seasonsforest_winter",
+      "difficulty": "Easy",
+      "trajectory": "P000",
+      "first_frame": 0,
+      "last_frame": 2328,
+      "frame_count": 2329,
+      "frame_id_sha256": "9e0430c138dd0abd388c837a7501810302db6ede9def943c87de1409c0df8cbf",
+      "candidate_count": 37
+    },
+    {
+      "environment": "seasonsforest_winter",
+      "difficulty": "Easy",
+      "trajectory": "P001",
+      "first_frame": 0,
+      "last_frame": 846,
+      "frame_count": 847,
+      "frame_id_sha256": "5649f39861597925558abc057e4bc1097636cbef121cd589fe87f3e40b96f3a3",
+      "candidate_count": 13
+    },
+    {
+      "environment": "seasonsforest_winter",
+      "difficulty": "Easy",
+      "trajectory": "P002",
+      "first_frame": 0,
+      "last_frame": 977,
+      "frame_count": 978,
+      "frame_id_sha256": "95541cf4eee9efd080d03b883f4dd97b6009ea1c726e1214f651d3e21ac12923",
+      "candidate_count": 15
+    },
+    {
+      "environment": "seasonsforest_winter",
+      "difficulty": "Easy",
+      "trajectory": "P003",
+      "first_frame": 0,
+      "last_frame": 1051,
+      "frame_count": 1052,
+      "frame_id_sha256": "423d3910c3da0d4baa8ea79dd75cb82dbf747ba3af65d030e85658a29e5e13c5",
+      "candidate_count": 16
+    },
+    {
+      "environment": "seasonsforest_winter",
+      "difficulty": "Easy",
+      "trajectory": "P004",
+      "first_frame": 0,
+      "last_frame": 966,
+      "frame_count": 967,
+      "frame_id_sha256": "a94b8710dfbfa7583274ef7f44e5e1b981c8ece93126cf39e2fd39be82c4e00e",
+      "candidate_count": 15
+    },
+    {
+      "environment": "seasonsforest_winter",
+      "difficulty": "Easy",
+      "trajectory": "P005",
+      "first_frame": 0,
+      "last_frame": 1749,
+      "frame_count": 1750,
+      "frame_id_sha256": "5a08059e542d67d5a2eee39dd4bb93f3ecd262392c49936d657757699f86c5b3",
+      "candidate_count": 28
+    },
+    {
+      "environment": "seasonsforest_winter",
+      "difficulty": "Easy",
+      "trajectory": "P006",
+      "first_frame": 0,
+      "last_frame": 329,
+      "frame_count": 330,
+      "frame_id_sha256": "9d5f5e84fdcee41147b241d1c75383b57c489e15183f72cb09a0f816577081cb",
+      "candidate_count": 4
+    },
+    {
+      "environment": "seasonsforest_winter",
+      "difficulty": "Easy",
+      "trajectory": "P007",
+      "first_frame": 0,
+      "last_frame": 1189,
+      "frame_count": 1190,
+      "frame_id_sha256": "e59044848f068db8666d0ef37bcbbf30a4020cf81d8fbf59f10d00496c531a66",
+      "candidate_count": 18
+    },
+    {
+      "environment": "seasonsforest_winter",
+      "difficulty": "Easy",
+      "trajectory": "P008",
+      "first_frame": 0,
+      "last_frame": 398,
+      "frame_count": 399,
+      "frame_id_sha256": "d68c64026560714f755e16e85b2173ef0814ded0b2e256374ad24ca56c5d0577",
+      "candidate_count": 5
+    },
+    {
+      "environment": "seasonsforest_winter",
+      "difficulty": "Easy",
+      "trajectory": "P009",
+      "first_frame": 0,
+      "last_frame": 461,
+      "frame_count": 462,
+      "frame_id_sha256": "db907787dd6ffbcc700032d85f747efb992e4c3472eb3cdd1b6f1752d3bfadfa",
+      "candidate_count": 6
+    },
+    {
+      "environment": "seasonsforest_winter",
+      "difficulty": "Hard",
+      "trajectory": "P010",
+      "first_frame": 0,
+      "last_frame": 1576,
+      "frame_count": 1577,
+      "frame_id_sha256": "2c18d551a5170c66661b45adea8fe7eaf99f2e4e706296c9fd504c0db2b8e22d",
+      "candidate_count": 25
+    },
+    {
+      "environment": "seasonsforest_winter",
+      "difficulty": "Hard",
+      "trajectory": "P011",
+      "first_frame": 0,
+      "last_frame": 1419,
+      "frame_count": 1420,
+      "frame_id_sha256": "d6223a8eb7e06f38969f6f8995d7373d887f99573a22b95708e4e3bcce983c64",
+      "candidate_count": 22
+    },
+    {
+      "environment": "seasonsforest_winter",
+      "difficulty": "Hard",
+      "trajectory": "P012",
+      "first_frame": 0,
+      "last_frame": 686,
+      "frame_count": 687,
+      "frame_id_sha256": "97838885fb1f56664908f9d16bce43d568446ffe69193b400da2996a46755107",
+      "candidate_count": 10
+    },
+    {
+      "environment": "seasonsforest_winter",
+      "difficulty": "Hard",
+      "trajectory": "P013",
+      "first_frame": 0,
+      "last_frame": 528,
+      "frame_count": 529,
+      "frame_id_sha256": "01c6d963fc8433d4746f2ca1e0290ae6a52aecc8727f0428c49bf93184a572be",
+      "candidate_count": 7
+    },
+    {
+      "environment": "seasonsforest_winter",
+      "difficulty": "Hard",
+      "trajectory": "P014",
+      "first_frame": 0,
+      "last_frame": 479,
+      "frame_count": 480,
+      "frame_id_sha256": "5efc80b4dbd3060f45a38aebd01e2a20224791bae691b50b48d3fbad898dfa8f",
+      "candidate_count": 7
+    },
+    {
+      "environment": "seasonsforest_winter",
+      "difficulty": "Hard",
+      "trajectory": "P015",
+      "first_frame": 0,
+      "last_frame": 399,
+      "frame_count": 400,
+      "frame_id_sha256": "b37462125900a13d9388c138c9e3d0bf39b202711685dacaec134b2997ba9481",
+      "candidate_count": 5
+    },
+    {
+      "environment": "seasonsforest_winter",
+      "difficulty": "Hard",
+      "trajectory": "P016",
+      "first_frame": 0,
+      "last_frame": 323,
+      "frame_count": 324,
+      "frame_id_sha256": "e518bde0856cf184817bebea4947cd21446fc750ff87a0aeb3b6074a31ad7d57",
+      "candidate_count": 4
+    },
+    {
+      "environment": "seasonsforest_winter",
+      "difficulty": "Hard",
+      "trajectory": "P017",
+      "first_frame": 0,
+      "last_frame": 1220,
+      "frame_count": 1221,
+      "frame_id_sha256": "f1b364c95773b6123505aac04d0b5392dd535b3a6cba90f3a36593cbc400dac6",
+      "candidate_count": 19
+    },
+    {
+      "environment": "seasonsforest_winter",
+      "difficulty": "Hard",
+      "trajectory": "P018",
+      "first_frame": 0,
+      "last_frame": 733,
+      "frame_count": 734,
+      "frame_id_sha256": "47f83dd3941d01234e7f772b707b52933b95a9abf59eb04c2d6202e9be986ad3",
+      "candidate_count": 11
+    },
+    {
+      "environment": "soulcity",
+      "difficulty": "Easy",
+      "trajectory": "P000",
+      "first_frame": 0,
+      "last_frame": 1324,
+      "frame_count": 1325,
+      "frame_id_sha256": "73336dd8e17dc3eece99cd7ce3f202347b584a3dfcfeb23224e4510195920dee",
+      "candidate_count": 21
+    },
+    {
+      "environment": "soulcity",
+      "difficulty": "Easy",
+      "trajectory": "P001",
+      "first_frame": 0,
+      "last_frame": 1082,
+      "frame_count": 1083,
+      "frame_id_sha256": "3528d24a3bf331521daa2dcd20a304d13b98e1ffa4fd502b76f210cda86fc388",
+      "candidate_count": 17
+    },
+    {
+      "environment": "soulcity",
+      "difficulty": "Easy",
+      "trajectory": "P002",
+      "first_frame": 0,
+      "last_frame": 551,
+      "frame_count": 552,
+      "frame_id_sha256": "9aaba566ce0d4cdba58efd509e8e7a2d22ac0e7d513c95c26156ea33226c6332",
+      "candidate_count": 8
+    },
+    {
+      "environment": "soulcity",
+      "difficulty": "Easy",
+      "trajectory": "P003",
+      "first_frame": 0,
+      "last_frame": 359,
+      "frame_count": 360,
+      "frame_id_sha256": "0e1c6e3ab6191fdfb125dac602d210ef65fe24d824dd828de7a31a954af63f11",
+      "candidate_count": 5
+    },
+    {
+      "environment": "soulcity",
+      "difficulty": "Easy",
+      "trajectory": "P004",
+      "first_frame": 0,
+      "last_frame": 1074,
+      "frame_count": 1075,
+      "frame_id_sha256": "cc1242ec4b138d093d098ac0e23f7059768e2ee02928d65043d922a8b15e0e24",
+      "candidate_count": 16
+    },
+    {
+      "environment": "soulcity",
+      "difficulty": "Easy",
+      "trajectory": "P005",
+      "first_frame": 0,
+      "last_frame": 1063,
+      "frame_count": 1064,
+      "frame_id_sha256": "845030cf729cbd87a7aff90f64be5ccb291a688758b7163660da248382427366",
+      "candidate_count": 16
+    },
+    {
+      "environment": "soulcity",
+      "difficulty": "Easy",
+      "trajectory": "P006",
+      "first_frame": 0,
+      "last_frame": 1947,
+      "frame_count": 1948,
+      "frame_id_sha256": "caea09c4120e2305ccca78d7560c6d329706719a0a4ae76bee500176d14f56f0",
+      "candidate_count": 31
+    },
+    {
+      "environment": "soulcity",
+      "difficulty": "Easy",
+      "trajectory": "P007",
+      "first_frame": 0,
+      "last_frame": 496,
+      "frame_count": 497,
+      "frame_id_sha256": "cd92ec0b0dc36ca3e800eb014adb51421d5cb8f19ce9ac261fcd7119bb911d27",
+      "candidate_count": 7
+    },
+    {
+      "environment": "soulcity",
+      "difficulty": "Easy",
+      "trajectory": "P008",
+      "first_frame": 0,
+      "last_frame": 1349,
+      "frame_count": 1350,
+      "frame_id_sha256": "62ede8e7c900685d4a31d589205dcc1cba6c39b77e391fa555217bdd30e1a92d",
+      "candidate_count": 21
+    },
+    {
+      "environment": "soulcity",
+      "difficulty": "Easy",
+      "trajectory": "P009",
+      "first_frame": 0,
+      "last_frame": 646,
+      "frame_count": 647,
+      "frame_id_sha256": "8392d678f782484ed91d7498a0057ef5a07b86d657dbb166058adc54f2454288",
+      "candidate_count": 9
+    },
+    {
+      "environment": "soulcity",
+      "difficulty": "Easy",
+      "trajectory": "P010",
+      "first_frame": 0,
+      "last_frame": 1469,
+      "frame_count": 1470,
+      "frame_id_sha256": "f9716abcfef29b51168dd3a912d912478ffc6a176c8973284c715a8c472571e9",
+      "candidate_count": 23
+    },
+    {
+      "environment": "soulcity",
+      "difficulty": "Easy",
+      "trajectory": "P011",
+      "first_frame": 0,
+      "last_frame": 1126,
+      "frame_count": 1127,
+      "frame_id_sha256": "eabe86510c99af9663c310d4ada2bb47c8b2db60d3ebfd70d1fcd41ad2e451db",
+      "candidate_count": 17
+    },
+    {
+      "environment": "soulcity",
+      "difficulty": "Easy",
+      "trajectory": "P012",
+      "first_frame": 0,
+      "last_frame": 729,
+      "frame_count": 730,
+      "frame_id_sha256": "2251207711035a786dfc4e5c42c80c9fcb11939de2c0c76e019ccd6d9eac6358",
+      "candidate_count": 11
+    },
+    {
+      "environment": "soulcity",
+      "difficulty": "Hard",
+      "trajectory": "P000",
+      "first_frame": 0,
+      "last_frame": 646,
+      "frame_count": 647,
+      "frame_id_sha256": "8392d678f782484ed91d7498a0057ef5a07b86d657dbb166058adc54f2454288",
+      "candidate_count": 9
+    },
+    {
+      "environment": "soulcity",
+      "difficulty": "Hard",
+      "trajectory": "P001",
+      "first_frame": 0,
+      "last_frame": 482,
+      "frame_count": 483,
+      "frame_id_sha256": "d647e56618527e5f619f732dd6704a7a4cc213bd332823613ec76341dcfd1423",
+      "candidate_count": 7
+    },
+    {
+      "environment": "soulcity",
+      "difficulty": "Hard",
+      "trajectory": "P002",
+      "first_frame": 0,
+      "last_frame": 560,
+      "frame_count": 561,
+      "frame_id_sha256": "3c93395783fc65012e2e6c7acf60a50317c23b9c7861854d0ea3c17613591dc9",
+      "candidate_count": 8
+    },
+    {
+      "environment": "soulcity",
+      "difficulty": "Hard",
+      "trajectory": "P003",
+      "first_frame": 0,
+      "last_frame": 786,
+      "frame_count": 787,
+      "frame_id_sha256": "79e90b09a076b380d87c7d8ec88bf7fd69bba815185cbfe6ff230e0f58e2df2e",
+      "candidate_count": 12
+    },
+    {
+      "environment": "soulcity",
+      "difficulty": "Hard",
+      "trajectory": "P004",
+      "first_frame": 0,
+      "last_frame": 574,
+      "frame_count": 575,
+      "frame_id_sha256": "251ed4cb927d688a66fdf7488a04c6595de27ebaeb851f21fbbc4927bdba56d8",
+      "candidate_count": 8
+    },
+    {
+      "environment": "soulcity",
+      "difficulty": "Hard",
+      "trajectory": "P005",
+      "first_frame": 0,
+      "last_frame": 792,
+      "frame_count": 793,
+      "frame_id_sha256": "dc72c6fac32ac20e6052654be8c4321c8cf6bc1d48763bbed5c6092d1ac0f05d",
+      "candidate_count": 12
+    },
+    {
+      "environment": "soulcity",
+      "difficulty": "Hard",
+      "trajectory": "P008",
+      "first_frame": 0,
+      "last_frame": 560,
+      "frame_count": 561,
+      "frame_id_sha256": "3c93395783fc65012e2e6c7acf60a50317c23b9c7861854d0ea3c17613591dc9",
+      "candidate_count": 8
+    },
+    {
+      "environment": "soulcity",
+      "difficulty": "Hard",
+      "trajectory": "P009",
+      "first_frame": 0,
+      "last_frame": 358,
+      "frame_count": 359,
+      "frame_id_sha256": "c279c43fe3a221ca9c8a32a0ee0ded179680366fc31af6355c6f6ab12fd3abad",
+      "candidate_count": 4
+    },
+    {
+      "environment": "westerndesert",
+      "difficulty": "Easy",
+      "trajectory": "P001",
+      "first_frame": 0,
+      "last_frame": 321,
+      "frame_count": 322,
+      "frame_id_sha256": "cee323329dc6ab9903f02b478171b01f533e6f40f132a8bbcde8ebcbc7fc651a",
+      "candidate_count": 4
+    },
+    {
+      "environment": "westerndesert",
+      "difficulty": "Easy",
+      "trajectory": "P002",
+      "first_frame": 0,
+      "last_frame": 389,
+      "frame_count": 390,
+      "frame_id_sha256": "6de673e84ce008149db4158abf81d2685efaea6ccfe473529bc15dab37530d7d",
+      "candidate_count": 5
+    },
+    {
+      "environment": "westerndesert",
+      "difficulty": "Easy",
+      "trajectory": "P004",
+      "first_frame": 0,
+      "last_frame": 1075,
+      "frame_count": 1076,
+      "frame_id_sha256": "31dee991037152c5b9d1206c222c6be4e88ed1ec38ed9bb4b98ca5256b61bafe",
+      "candidate_count": 16
+    },
+    {
+      "environment": "westerndesert",
+      "difficulty": "Easy",
+      "trajectory": "P005",
+      "first_frame": 0,
+      "last_frame": 358,
+      "frame_count": 359,
+      "frame_id_sha256": "c279c43fe3a221ca9c8a32a0ee0ded179680366fc31af6355c6f6ab12fd3abad",
+      "candidate_count": 4
+    },
+    {
+      "environment": "westerndesert",
+      "difficulty": "Easy",
+      "trajectory": "P006",
+      "first_frame": 0,
+      "last_frame": 537,
+      "frame_count": 538,
+      "frame_id_sha256": "9bb390c819e1e955ca0c215745af64bfb489702d15d9bc49bb0112636ddced6c",
+      "candidate_count": 7
+    },
+    {
+      "environment": "westerndesert",
+      "difficulty": "Easy",
+      "trajectory": "P007",
+      "first_frame": 0,
+      "last_frame": 456,
+      "frame_count": 457,
+      "frame_id_sha256": "a48e6e2771bbebec9b4f213244ccfc4f304c2d904bb69b0905620861ed82799f",
+      "candidate_count": 6
+    },
+    {
+      "environment": "westerndesert",
+      "difficulty": "Easy",
+      "trajectory": "P008",
+      "first_frame": 0,
+      "last_frame": 429,
+      "frame_count": 430,
+      "frame_id_sha256": "b61c1765d95153138a639b295f313a34ca724c6a6217eef78ff0bc44c8bc8d52",
+      "candidate_count": 6
+    },
+    {
+      "environment": "westerndesert",
+      "difficulty": "Easy",
+      "trajectory": "P009",
+      "first_frame": 0,
+      "last_frame": 603,
+      "frame_count": 604,
+      "frame_id_sha256": "0cf92495ed2b20e706be680ec4903ed67cad083ab8979afc64159167ed294b2d",
+      "candidate_count": 9
+    },
+    {
+      "environment": "westerndesert",
+      "difficulty": "Easy",
+      "trajectory": "P010",
+      "first_frame": 0,
+      "last_frame": 476,
+      "frame_count": 477,
+      "frame_id_sha256": "2223277e231c530943dc24800b0835834c09616488b1a82b829ee6dc2a0ccc1e",
+      "candidate_count": 6
+    },
+    {
+      "environment": "westerndesert",
+      "difficulty": "Easy",
+      "trajectory": "P011",
+      "first_frame": 0,
+      "last_frame": 326,
+      "frame_count": 327,
+      "frame_id_sha256": "c60af01d12e69dd6c33384ac297e57ea6a92e35e8ca7d4a7d7c9092aa52b0e54",
+      "candidate_count": 4
+    },
+    {
+      "environment": "westerndesert",
+      "difficulty": "Easy",
+      "trajectory": "P012",
+      "first_frame": 0,
+      "last_frame": 340,
+      "frame_count": 341,
+      "frame_id_sha256": "c1f6d3b837661570f075a3dcde75ef75df36bc0ff2a09b986098b03045171340",
+      "candidate_count": 4
+    },
+    {
+      "environment": "westerndesert",
+      "difficulty": "Easy",
+      "trajectory": "P013",
+      "first_frame": 0,
+      "last_frame": 990,
+      "frame_count": 991,
+      "frame_id_sha256": "16cbf7d31d00911c5023514502592999bf5ceeff8a9e5dcc787150d77ed18f4f",
+      "candidate_count": 15
+    },
+    {
+      "environment": "westerndesert",
+      "difficulty": "Hard",
+      "trajectory": "P000",
+      "first_frame": 0,
+      "last_frame": 925,
+      "frame_count": 926,
+      "frame_id_sha256": "bfd1d6026b1f68b1708264b815e8896a6ce8c2b7b198359cd24332c99d243536",
+      "candidate_count": 14
+    },
+    {
+      "environment": "westerndesert",
+      "difficulty": "Hard",
+      "trajectory": "P001",
+      "first_frame": 0,
+      "last_frame": 306,
+      "frame_count": 307,
+      "frame_id_sha256": "a59a75cb22246a7d613c93c591dda0654f54419181ce39ef6d865b7884f93414",
+      "candidate_count": 4
+    },
+    {
+      "environment": "westerndesert",
+      "difficulty": "Hard",
+      "trajectory": "P002",
+      "first_frame": 0,
+      "last_frame": 834,
+      "frame_count": 835,
+      "frame_id_sha256": "be316448b9293e990316d543cb3b3c850e27b568f0a9650bbca2a79db572eb69",
+      "candidate_count": 12
+    },
+    {
+      "environment": "westerndesert",
+      "difficulty": "Hard",
+      "trajectory": "P003",
+      "first_frame": 0,
+      "last_frame": 509,
+      "frame_count": 510,
+      "frame_id_sha256": "957a4df738c369cd81d8a2b69d4d1ae46d61992cc6e3b614aa36dd3cafe21854",
+      "candidate_count": 7
+    },
+    {
+      "environment": "westerndesert",
+      "difficulty": "Hard",
+      "trajectory": "P004",
+      "first_frame": 0,
+      "last_frame": 461,
+      "frame_count": 462,
+      "frame_id_sha256": "db907787dd6ffbcc700032d85f747efb992e4c3472eb3cdd1b6f1752d3bfadfa",
+      "candidate_count": 6
+    },
+    {
+      "environment": "westerndesert",
+      "difficulty": "Hard",
+      "trajectory": "P005",
+      "first_frame": 0,
+      "last_frame": 589,
+      "frame_count": 590,
+      "frame_id_sha256": "aa00f04a390313eea43c91ee40163bc1614192fb3fc7fbac3c6c7cbf68f1f07a",
+      "candidate_count": 8
+    },
+    {
+      "environment": "westerndesert",
+      "difficulty": "Hard",
+      "trajectory": "P006",
+      "first_frame": 0,
+      "last_frame": 318,
+      "frame_count": 319,
+      "frame_id_sha256": "a97d346efda44488b3eb86bf2fc5be4d378451730610ee3d1bc65132122e420f",
+      "candidate_count": 4
+    },
+    {
+      "environment": "westerndesert",
+      "difficulty": "Hard",
+      "trajectory": "P007",
+      "first_frame": 0,
+      "last_frame": 302,
+      "frame_count": 303,
+      "frame_id_sha256": "0890af677843f4c9278352e05c38f254b07ca65a91310b4a248bce6efee76aa6",
+      "candidate_count": 4
+    }
+  ],
+  "origin_revision": "65e00180ea952475878a748543e11e9ec20beaac"
+}

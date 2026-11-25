@@ -1,0 +1,111 @@
+{
+  "schema_version": "task338-gate-b-selection/1",
+  "selection_policy": "four positive and four negative strict-clean Project RISE clips; distinct date and fixed view; SHA-256 rank task338-gate-b-v1:<upstream-id>",
+  "expected_full_candidates": 12514,
+  "samples": [
+    {
+      "ordinal": 2029,
+      "upstream_id": 35364,
+      "camera_id": 0,
+      "view_id": 1,
+      "date": "2018-07-07",
+      "start_time": 1531006275,
+      "file_name_180": "0-1-2018-07-07-6007-1008-6509-1510-180-180-10373-1531006275-1531006450",
+      "label_state": 23,
+      "label_state_admin": -1,
+      "label": 1,
+      "source_url": "https://smoke.createlab.org/videos/320/2018-07-07/0-1/0-1-2018-07-07-6007-1008-6509-1510-320-320-10373-1531006275-1531006450.mp4"
+    },
+    {
+      "ordinal": 1742,
+      "upstream_id": 32439,
+      "camera_id": 0,
+      "view_id": 6,
+      "date": "2018-06-14",
+      "start_time": 1529011050,
+      "file_name_180": "0-6-2018-06-14-3981-1084-4484-1587-180-180-10733-1529011050-1529011225",
+      "label_state": 23,
+      "label_state_admin": 23,
+      "label": 1,
+      "source_url": "https://smoke.createlab.org/videos/320/2018-06-14/0-6/0-6-2018-06-14-3981-1084-4484-1587-320-320-10733-1529011050-1529011225.mp4"
+    },
+    {
+      "ordinal": 6573,
+      "upstream_id": 11660,
+      "camera_id": 0,
+      "view_id": 10,
+      "date": "2019-01-17",
+      "start_time": 1547732530,
+      "file_name_180": "0-10-2019-01-17-2583-1011-3086-1514-180-180-3834-1547732530-1547732705",
+      "label_state": 23,
+      "label_state_admin": -1,
+      "label": 1,
+      "source_url": "https://smoke.createlab.org/videos/320/2019-01-17/0-10/0-10-2019-01-17-2583-1011-3086-1514-320-320-3834-1547732530-1547732705.mp4"
+    },
+    {
+      "ordinal": 6877,
+      "upstream_id": 12678,
+      "camera_id": 0,
+      "view_id": 0,
+      "date": "2019-01-18",
+      "start_time": 1547841130,
+      "file_name_180": "0-0-2019-01-18-6304-884-6807-1387-180-180-9177-1547841130-1547841305",
+      "label_state": -1,
+      "label_state_admin": 23,
+      "label": 1,
+      "source_url": "https://smoke.createlab.org/videos/320/2019-01-18/0-0/0-0-2019-01-18-6304-884-6807-1387-320-320-9177-1547841130-1547841305.mp4"
+    },
+    {
+      "ordinal": 8284,
+      "upstream_id": 17607,
+      "camera_id": 0,
+      "view_id": 13,
+      "date": "2019-01-22",
+      "start_time": 1548171745,
+      "file_name_180": "0-13-2019-01-22-1196-1035-1699-1538-180-180-6032-1548171745-1548171920",
+      "label_state": -1,
+      "label_state_admin": 16,
+      "label": 0,
+      "source_url": "https://smoke.createlab.org/videos/320/2019-01-22/0-13/0-13-2019-01-22-1196-1035-1699-1538-320-320-6032-1548171745-1548171920.mp4"
+    },
+    {
+      "ordinal": 994,
+      "upstream_id": 3371,
+      "camera_id": 0,
+      "view_id": 11,
+      "date": "2018-06-11",
+      "start_time": 1528725800,
+      "file_name_180": "0-11-2018-06-11-2053-1123-2556-1626-180-180-6206-1528725800-1528725975",
+      "label_state": -1,
+      "label_state_admin": 16,
+      "label": 0,
+      "source_url": "https://smoke.createlab.org/videos/320/2018-06-11/0-11/0-11-2018-06-11-2053-1123-2556-1626-320-320-6206-1528725800-1528725975.mp4"
+    },
+    {
+      "ordinal": 9628,
+      "upstream_id": 21900,
+      "camera_id": 0,
+      "view_id": 5,
+      "date": "2019-02-03",
+      "start_time": 1549200430,
+      "file_name_180": "0-5-2019-02-03-4365-994-4867-1496-180-180-4040-1549200430-1549200605",
+      "label_state": -1,
+      "label_state_admin": 16,
+      "label": 0,
+      "source_url": "https://smoke.createlab.org/videos/320/2019-02-03/0-5/0-5-2019-02-03-4365-994-4867-1496-320-320-4040-1549200430-1549200605.mp4"
+    },
+    {
+      "ordinal": 11066,
+      "upstream_id": 26388,
+      "camera_id": 0,
+      "view_id": 12,
+      "date": "2019-02-04",
+      "start_time": 1549310255,
+      "file_name_180": "0-12-2019-02-04-1626-1015-2129-1518-180-180-8834-1549310255-1549310435",
+      "label_state": -1,
+      "label_state_admin": 16,
+      "label": 0,
+      "source_url": "https://smoke.createlab.org/videos/320/2019-02-04/0-12/0-12-2019-02-04-1626-1015-2129-1518-320-320-8834-1549310255-1549310435.mp4"
+    }
+  ]
+}

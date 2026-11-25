@@ -1,0 +1,2 @@
+# Runtime uses only the Python standard library.
+# System prerequisites: ffmpeg (with libx264) and ffprobe on PATH.

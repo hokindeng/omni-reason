@@ -1,0 +1,245 @@
+{
+  "schema_version": "task-380-gate-b-selection/1",
+  "raw_inventory_sha256": "d2531d14c640746437c53b6d9c6d657a0c0a76a453fd36f862f310f17d9cbee2",
+  "candidate_inventory_sha256": "c7d10279dbab5aa49b905b0d02265f736f8fe7e40ab8bcaf590b11acf71fcc58",
+  "candidate_metrics_file_sha256": "9713a853f726d4705178bf0fcbb96adae0ad5969181a7e41740cb60c471fa7a5",
+  "eligible_candidate_count": 5679,
+  "selection_method": "Deterministic stratified selection from complete post-QC candidate metrics; no filename-only selection.",
+  "coverage": {
+    "sample_count": 8,
+    "splits": {
+      "train": 2,
+      "validation": 2,
+      "test_1": 2,
+      "test_2": 2
+    },
+    "pose_versions": [
+      "1_7",
+      "1_8"
+    ],
+    "behavior_labels": [
+      "attack",
+      "investigation",
+      "mount",
+      "other"
+    ]
+  },
+  "samples": [
+    {
+      "index": 96,
+      "sample_id": "Task_380_dyadic_mouse_social_behavior_role_visualization_000000096",
+      "split": "train",
+      "recording_key": "train/Mouse-Esr1-cre#6_20180810_14-41-50_00694-27215",
+      "start_frame": 5040,
+      "stop_frame": 5280,
+      "pose_version": "1_7",
+      "label_counts": {
+        "attack": 0,
+        "investigation": 0,
+        "mount": 240,
+        "other": 0
+      },
+      "label_transition_count": 0,
+      "invalid_frame_count": 0,
+      "valid_point_fraction": 1.0,
+      "minimum_point_score": 0.180293470621109,
+      "nose_distance_frame_count": 240,
+      "median_nose_distance": 78.04495776250475,
+      "selection_reason": "Pure mount window with perfect window-level pose validity from the implant/cable recording family.",
+      "review_cues": [
+        "Confirm the mount label throughout the clip.",
+        "Inspect cable/implant occlusion and require role colors to remain identity-consistent.",
+        "Check close-contact skeleton and arrow readability."
+      ]
+    },
+    {
+      "index": 1387,
+      "sample_id": "Task_380_dyadic_mouse_social_behavior_role_visualization_000001387",
+      "split": "train",
+      "recording_key": "train/Mouse1242_20190105_21-03-23_023686-027242",
+      "start_frame": 0,
+      "stop_frame": 240,
+      "pose_version": "1_7",
+      "label_counts": {
+        "attack": 0,
+        "investigation": 76,
+        "mount": 34,
+        "other": 130
+      },
+      "label_transition_count": 7,
+      "invalid_frame_count": 35,
+      "valid_point_fraction": 0.9321428571428572,
+      "minimum_point_score": 0.011178841814398766,
+      "nose_distance_frame_count": 206,
+      "median_nose_distance": 110.87458965006218,
+      "selection_reason": "Train-split boundary-quality window with three labels and repeated transitions.",
+      "review_cues": [
+        "Inspect pose omission behavior in the 35 invalid-pose frames; no invented points are allowed.",
+        "Confirm investigation, mount, and other transitions are frame-aligned.",
+        "Check identities through close interaction."
+      ]
+    },
+    {
+      "index": 3644,
+      "sample_id": "Task_380_dyadic_mouse_social_behavior_role_visualization_000003644",
+      "split": "validation",
+      "recording_key": "validation/Mouse158_20161018_15-46-30",
+      "start_frame": 17520,
+      "stop_frame": 17760,
+      "pose_version": "1_8",
+      "label_counts": {
+        "attack": 0,
+        "investigation": 206,
+        "mount": 0,
+        "other": 34
+      },
+      "label_transition_count": 1,
+      "invalid_frame_count": 3,
+      "valid_point_fraction": 0.9860119047619048,
+      "minimum_point_score": 0.037666819989681244,
+      "nose_distance_frame_count": 219,
+      "median_nose_distance": 16.394243252496317,
+      "selection_reason": "Extremely close-contact v1_8 investigation window with one behavior boundary.",
+      "review_cues": [
+        "Check that overlapping mice do not trigger a resident/intruder swap.",
+        "Confirm the investigation-to-other boundary is aligned.",
+        "Require skeletons and direction arrows to remain readable at very short nose distance."
+      ]
+    },
+    {
+      "index": 4215,
+      "sample_id": "Task_380_dyadic_mouse_social_behavior_role_visualization_000004215",
+      "split": "validation",
+      "recording_key": "validation/Mouse530_20180514_18-21-48",
+      "start_frame": 14400,
+      "stop_frame": 14640,
+      "pose_version": "1_7",
+      "label_counts": {
+        "attack": 0,
+        "investigation": 85,
+        "mount": 0,
+        "other": 155
+      },
+      "label_transition_count": 2,
+      "invalid_frame_count": 34,
+      "valid_point_fraction": 0.919047619047619,
+      "minimum_point_score": 0.01578656956553459,
+      "nose_distance_frame_count": 201,
+      "median_nose_distance": 188.24620341020233,
+      "selection_reason": "Lowest selected valid-point fraction, deliberately near the accepted pose-quality boundary.",
+      "review_cues": [
+        "Require missing low-confidence geometry to be omitted rather than guessed.",
+        "Check investigation/other transitions and label timing.",
+        "Confirm both identities remain stable across degraded pose frames."
+      ]
+    },
+    {
+      "index": 4407,
+      "sample_id": "Task_380_dyadic_mouse_social_behavior_role_visualization_000004407",
+      "split": "test_1",
+      "recording_key": "test_1/Mouse061_20160526_18-38-49",
+      "start_frame": 16080,
+      "stop_frame": 16320,
+      "pose_version": "1_8",
+      "label_counts": {
+        "attack": 0,
+        "investigation": 21,
+        "mount": 0,
+        "other": 219
+      },
+      "label_transition_count": 2,
+      "invalid_frame_count": 0,
+      "valid_point_fraction": 0.9982142857142857,
+      "minimum_point_score": 0.10046263784170151,
+      "nose_distance_frame_count": 234,
+      "median_nose_distance": 823.7118207482068,
+      "selection_reason": "Extreme separated-mouse case with the largest selected median nose distance.",
+      "review_cues": [
+        "Check that the long interaction-direction arrow is geometrically meaningful and not distracting.",
+        "Confirm pose overlays remain attached to distant mice.",
+        "Inspect both investigation/other transitions."
+      ]
+    },
+    {
+      "index": 4865,
+      "sample_id": "Task_380_dyadic_mouse_social_behavior_role_visualization_000004865",
+      "split": "test_1",
+      "recording_key": "test_1/Mouse077_20160709_18-29-34",
+      "start_frame": 11280,
+      "stop_frame": 11520,
+      "pose_version": "1_8",
+      "label_counts": {
+        "attack": 101,
+        "investigation": 46,
+        "mount": 0,
+        "other": 93
+      },
+      "label_transition_count": 16,
+      "invalid_frame_count": 3,
+      "valid_point_fraction": 0.9848214285714286,
+      "minimum_point_score": 0.0279301255941391,
+      "nose_distance_frame_count": 227,
+      "median_nose_distance": 116.78453860144123,
+      "selection_reason": "Highest-transition selected window with attack, investigation, and other labels.",
+      "review_cues": [
+        "Play the full clip and check all 16 label transitions for lag.",
+        "Confirm attack is not confused with investigation during rapid changes.",
+        "Check identity continuity during vigorous interaction."
+      ]
+    },
+    {
+      "index": 5166,
+      "sample_id": "Task_380_dyadic_mouse_social_behavior_role_visualization_000005166",
+      "split": "test_2",
+      "recording_key": "test_2/Mouse156_20151012_20-16-37",
+      "start_frame": 7920,
+      "stop_frame": 8160,
+      "pose_version": "1_7",
+      "label_counts": {
+        "attack": 52,
+        "investigation": 92,
+        "mount": 0,
+        "other": 96
+      },
+      "label_transition_count": 15,
+      "invalid_frame_count": 0,
+      "valid_point_fraction": 0.9976190476190476,
+      "minimum_point_score": 0.07881517708301544,
+      "nose_distance_frame_count": 238,
+      "median_nose_distance": 149.91335314876812,
+      "selection_reason": "High-quality v1_7 window with frequent attack/investigation/other transitions.",
+      "review_cues": [
+        "Check all behavior boundaries for frame alignment.",
+        "Confirm arrows and identities through rapid motion.",
+        "Compare displayed labels with the interaction, especially attack versus investigation."
+      ]
+    },
+    {
+      "index": 5497,
+      "sample_id": "Task_380_dyadic_mouse_social_behavior_role_visualization_000005497",
+      "split": "test_2",
+      "recording_key": "test_2/Mouse630_20181025_18-44-29_01807-21458",
+      "start_frame": 17040,
+      "stop_frame": 17280,
+      "pose_version": "1_7",
+      "label_counts": {
+        "attack": 0,
+        "investigation": 0,
+        "mount": 49,
+        "other": 191
+      },
+      "label_transition_count": 1,
+      "invalid_frame_count": 34,
+      "valid_point_fraction": 0.9410714285714286,
+      "minimum_point_score": 0.014302140101790428,
+      "nose_distance_frame_count": 195,
+      "median_nose_distance": 147.82557509614176,
+      "selection_reason": "Test_2 boundary-quality mount/other window from a cable/implant recording family.",
+      "review_cues": [
+        "Inspect cable/implant occlusion without accepting identity drift.",
+        "Check the mount/other boundary for correct timing.",
+        "Require omitted low-confidence geometry rather than hallucinated points."
+      ]
+    }
+  ]
+}

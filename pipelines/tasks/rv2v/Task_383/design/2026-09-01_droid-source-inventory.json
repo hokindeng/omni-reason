@@ -1,0 +1,19 @@
+{
+  "schema_version": "rv2v-task383-source-inventory/1",
+  "dataset": "DROID droid_100/1.0.0 face-blurred RLDS",
+  "official_root": "gs://gresearch/robotics/droid_100/1.0.0/",
+  "split": "train debugging subset",
+  "camera_stream": "exterior_image_2_left",
+  "support_files": {
+    "dataset_info.json": "58646aa75fd054a0d8670edd676620267adb32550dc228545d70a3418abb1834",
+    "features.json": "4c556e2e38e179e41089e07cf54273b1540d67d3c78a420898370329813c9a25"
+  },
+  "shards": {
+    "r2d2_faceblur-train.tfrecord-00000-of-00031": "37d04d3586fbde386d14122320d8f7d866b37007ff7a8d96625e72a3994dda70",
+    "r2d2_faceblur-train.tfrecord-00001-of-00031": "52e9f59da4f5739316219a011d0fa611e84d51934868f3947e3947097eaf9e8a",
+    "r2d2_faceblur-train.tfrecord-00002-of-00031": "7621455799c6aed1b770fef5d11909b7deccd225cf459fce0c4741c6296c174c",
+    "r2d2_faceblur-train.tfrecord-00008-of-00031": "1caf002f453a4503e1c5d9f88e7c165732a3ef9dafa4dec4e57729da5050fbef"
+  },
+  "license": "CC BY 4.0",
+  "selection_scope": "eight successful labeled episodes for bounded Gate B Coverage"
+}

@@ -1,0 +1,1286 @@
+{
+  "expected_full_units": 11556,
+  "formal_validation": [
+    {
+      "action_archetype": "articulated-open",
+      "anomaly": "speed-up",
+      "anomaly_description": "action phase 4 runs at roughly double speed and builds a clear 1.3-second lead; phase 5 is stretched only to keep total duration unchanged",
+      "compensating_phase": 4,
+      "cumulative_lead_lag_frames": 40,
+      "full_output_ordinal": 3292,
+      "input_phase_boundaries": [
+        0,
+        19,
+        51,
+        77,
+        118,
+        428
+      ],
+      "input_phase_lengths": [
+        19,
+        32,
+        26,
+        41,
+        310
+      ],
+      "input_reference_phase_l1": 0.196261682,
+      "major_action_topology": [
+        "approach",
+        "engage",
+        "task manipulation",
+        "complete task result",
+        "release/retract"
+      ],
+      "maximum_phase_boundary_shift_frames": 40,
+      "ordinal": 1,
+      "pause_frames": 0,
+      "pause_phase": null,
+      "primary_duration_ratio": 0.506173,
+      "primary_phase": 3,
+      "reference_episode": 9355,
+      "reference_frames": 428,
+      "reference_phase_boundaries": [
+        0,
+        19,
+        52,
+        77,
+        159,
+        428
+      ],
+      "reference_start_seconds": 559.5666666666666,
+      "reference_task_text": "Grab the handle and open the yellow-panel microwave with smooth sides.",
+      "reference_video_file": "videos/observation.images.cam_high/chunk-000/file-064.mp4",
+      "review_focus_phase": 4,
+      "review_focus_seconds": [
+        2.567,
+        3.933
+      ],
+      "source_pair_quality": {
+        "duration_ratio": 1.0,
+        "normalized_trajectory_rmse": 0.004346,
+        "pass": true,
+        "path_efficiency_ratio": 1.001364,
+        "reference_path_efficiency": 9.523304,
+        "reference_reversal_count": 12,
+        "reversal_count_difference": 0,
+        "target_path_efficiency": 9.51033,
+        "target_reversal_count": 12,
+        "thresholds": {
+          "maximum_duration_ratio": 1.05,
+          "maximum_normalized_trajectory_rmse": 0.12,
+          "maximum_path_efficiency_ratio": 1.1,
+          "maximum_reversal_count_difference": 4
+        }
+      },
+      "source_pair_screening": {
+        "decision": "PASS_AUTOMATED",
+        "gratuitous_motion_observed": false,
+        "independent_extra_major_action_observed": false,
+        "major_action_sequence_matches": true,
+        "method": "same-task nearest 14D normalized trajectory with duration, path-efficiency, and reversal gates",
+        "version": "semantic-full-max-v5"
+      },
+      "strata": [
+        "source:robotwin_unified",
+        "strict-full-semantic-max-v5",
+        "archetype:articulated-open",
+        "anomaly:speed-up",
+        "formal-validation-v5",
+        "full-output-ordinal:3292"
+      ],
+      "strength_version": "semantic-full-max-v5",
+      "target_episode": 9360,
+      "target_frames": 428,
+      "target_phase_boundaries": [
+        0,
+        19,
+        51,
+        77,
+        158,
+        428
+      ],
+      "target_reference_phase_l1": 0.009345794,
+      "target_start_seconds": 653.3333333333333,
+      "target_task_text": "Pull the handle to open the gray and yellow microwave with rounded edges.",
+      "target_video_file": "videos/observation.images.cam_high/chunk-000/file-064.mp4",
+      "task_block": 17,
+      "task_family_id": "open_microwave",
+      "timing_distance_margin": 0.186915888
+    },
+    {
+      "action_archetype": "pour",
+      "anomaly": "slow-down",
+      "anomaly_description": "action phase 4 runs at roughly half speed and builds a clear 1.0-second lag; phase 5 is compressed only to keep total duration unchanged",
+      "compensating_phase": 4,
+      "cumulative_lead_lag_frames": 30,
+      "full_output_ordinal": 1204,
+      "input_phase_boundaries": [
+        0,
+        17,
+        52,
+        77,
+        137,
+        174
+      ],
+      "input_phase_lengths": [
+        17,
+        35,
+        25,
+        60,
+        37
+      ],
+      "input_reference_phase_l1": 0.343416011,
+      "major_action_topology": [
+        "approach",
+        "engage",
+        "task manipulation",
+        "complete task result",
+        "release/retract"
+      ],
+      "maximum_phase_boundary_shift_frames": 30,
+      "ordinal": 2,
+      "pause_frames": 0,
+      "pause_phase": null,
+      "primary_duration_ratio": 2.0,
+      "primary_phase": 3,
+      "reference_episode": 3648,
+      "reference_frames": 171,
+      "reference_phase_boundaries": [
+        0,
+        17,
+        50,
+        75,
+        106,
+        171
+      ],
+      "reference_start_seconds": 1033.6000000000001,
+      "reference_task_text": "Hold the rectangular tabletop waste container, then pour contents.",
+      "reference_video_file": "videos/observation.images.cam_high/chunk-000/file-028.mp4",
+      "review_focus_phase": 4,
+      "review_focus_seconds": [
+        2.567,
+        4.567
+      ],
+      "source_pair_quality": {
+        "duration_ratio": 1.017544,
+        "normalized_trajectory_rmse": 0.013182,
+        "pass": true,
+        "path_efficiency_ratio": 1.010131,
+        "reference_path_efficiency": 9.206299,
+        "reference_reversal_count": 9,
+        "reversal_count_difference": 4,
+        "target_path_efficiency": 9.113967,
+        "target_reversal_count": 13,
+        "thresholds": {
+          "maximum_duration_ratio": 1.05,
+          "maximum_normalized_trajectory_rmse": 0.12,
+          "maximum_path_efficiency_ratio": 1.1,
+          "maximum_reversal_count_difference": 4
+        }
+      },
+      "source_pair_screening": {
+        "decision": "PASS_AUTOMATED",
+        "gratuitous_motion_observed": false,
+        "independent_extra_major_action_observed": false,
+        "major_action_sequence_matches": true,
+        "method": "same-task nearest 14D normalized trajectory with duration, path-efficiency, and reversal gates",
+        "version": "semantic-full-max-v5"
+      },
+      "strata": [
+        "source:robotwin_unified",
+        "strict-full-semantic-max-v5",
+        "archetype:pour",
+        "anomaly:slow-down",
+        "formal-validation-v5",
+        "full-output-ordinal:1204"
+      ],
+      "strength_version": "semantic-full-max-v5",
+      "target_episode": 3426,
+      "target_frames": 174,
+      "target_phase_boundaries": [
+        0,
+        17,
+        52,
+        77,
+        107,
+        174
+      ],
+      "target_reference_phase_l1": 0.026214963,
+      "target_start_seconds": 614.6333333333333,
+      "target_task_text": "Use the arm to lift the cylindrical small white trashbin and empty it.",
+      "target_video_file": "videos/observation.images.cam_high/chunk-000/file-027.mp4",
+      "task_block": 6,
+      "task_family_id": "pour_table_trashbin",
+      "timing_distance_margin": 0.317201049
+    },
+    {
+      "action_archetype": "container-sequence",
+      "anomaly": "pause",
+      "anomaly_description": "action phase 2 ends with a clearly visible 1.0-second freeze; phase 5 is sped up to keep total duration unchanged",
+      "compensating_phase": 4,
+      "cumulative_lead_lag_frames": 30,
+      "full_output_ordinal": 4861,
+      "input_phase_boundaries": [
+        0,
+        51,
+        125,
+        181,
+        195,
+        246
+      ],
+      "input_phase_lengths": [
+        51,
+        74,
+        56,
+        14,
+        51
+      ],
+      "input_reference_phase_l1": 0.247490208,
+      "major_action_topology": [
+        "approach",
+        "engage",
+        "task manipulation",
+        "complete task result",
+        "release/retract"
+      ],
+      "maximum_phase_boundary_shift_frames": 30,
+      "ordinal": 3,
+      "pause_frames": 30,
+      "pause_phase": 1,
+      "primary_duration_ratio": 1.681818,
+      "primary_phase": 1,
+      "reference_episode": 13838,
+      "reference_frames": 247,
+      "reference_phase_boundaries": [
+        0,
+        51,
+        95,
+        152,
+        166,
+        247
+      ],
+      "reference_start_seconds": 320.16666666666663,
+      "reference_task_text": "Take the can with sealed gold top and put it in the wooden basket with curved handle, then lift the wooden basket with curved handle.",
+      "reference_video_file": "videos/observation.images.cam_high/chunk-000/file-096.mp4",
+      "review_focus_phase": 2,
+      "review_focus_seconds": [
+        1.7,
+        4.167
+      ],
+      "source_pair_quality": {
+        "duration_ratio": 1.004065,
+        "normalized_trajectory_rmse": 0.012478,
+        "pass": true,
+        "path_efficiency_ratio": 1.000363,
+        "reference_path_efficiency": 18.843485,
+        "reference_reversal_count": 17,
+        "reversal_count_difference": 1,
+        "target_path_efficiency": 18.836639,
+        "target_reversal_count": 16,
+        "thresholds": {
+          "maximum_duration_ratio": 1.05,
+          "maximum_normalized_trajectory_rmse": 0.12,
+          "maximum_path_efficiency_ratio": 1.1,
+          "maximum_reversal_count_difference": 4
+        }
+      },
+      "source_pair_screening": {
+        "decision": "PASS_AUTOMATED",
+        "gratuitous_motion_observed": false,
+        "independent_extra_major_action_observed": false,
+        "major_action_sequence_matches": true,
+        "method": "same-task nearest 14D normalized trajectory with duration, path-efficiency, and reversal gates",
+        "version": "semantic-full-max-v5"
+      },
+      "strata": [
+        "source:robotwin_unified",
+        "strict-full-semantic-max-v5",
+        "archetype:container-sequence",
+        "anomaly:pause",
+        "formal-validation-v5",
+        "full-output-ordinal:4861"
+      ],
+      "strength_version": "semantic-full-max-v5",
+      "target_episode": 13829,
+      "target_frames": 246,
+      "target_phase_boundaries": [
+        0,
+        51,
+        95,
+        151,
+        165,
+        246
+      ],
+      "target_reference_phase_l1": 0.006253909,
+      "target_start_seconds": 244.56666666666663,
+      "target_task_text": "Use the right arm for the small white can with branding, place the small white can with branding in the basket for carrying things, and lift the basket for carrying things.",
+      "target_video_file": "videos/observation.images.cam_high/chunk-000/file-096.mp4",
+      "task_block": 25,
+      "task_family_id": "place_can_then_lift_basket",
+      "timing_distance_margin": 0.241236299
+    },
+    {
+      "action_archetype": "multi-object-receptacle",
+      "anomaly": "mixed",
+      "anomaly_description": "action phase 3 runs at roughly double speed, and phase 5 contains a clearly visible 1.0-second freeze; phase 2 keeps total duration unchanged",
+      "compensating_phase": 1,
+      "cumulative_lead_lag_frames": 32,
+      "full_output_ordinal": 4299,
+      "input_phase_boundaries": [
+        0,
+        23,
+        90,
+        124,
+        174,
+        240
+      ],
+      "input_phase_lengths": [
+        23,
+        67,
+        34,
+        50,
+        66
+      ],
+      "input_reference_phase_l1": 0.275206612,
+      "major_action_topology": [
+        "approach",
+        "engage",
+        "task manipulation",
+        "complete task result",
+        "release/retract"
+      ],
+      "maximum_phase_boundary_shift_frames": 32,
+      "ordinal": 4,
+      "pause_frames": 30,
+      "pause_phase": 4,
+      "primary_duration_ratio": 0.515152,
+      "primary_phase": 2,
+      "reference_episode": 13506,
+      "reference_frames": 242,
+      "reference_phase_boundaries": [
+        0,
+        23,
+        58,
+        125,
+        176,
+        242
+      ],
+      "reference_start_seconds": 1052.7000000000003,
+      "reference_task_text": "Pick the yellow marked white and orange hamburg, then the red container with yellow fries, and place them on the flat brown tray with raised edges.",
+      "reference_video_file": "videos/observation.images.cam_high/chunk-000/file-092.mp4",
+      "review_focus_phase": 3,
+      "review_focus_seconds": [
+        3.0,
+        8.0
+      ],
+      "source_pair_quality": {
+        "duration_ratio": 1.008333,
+        "normalized_trajectory_rmse": 0.015468,
+        "pass": true,
+        "path_efficiency_ratio": 1.006063,
+        "reference_path_efficiency": 21.146587,
+        "reference_reversal_count": 27,
+        "reversal_count_difference": 0,
+        "target_path_efficiency": 21.274807,
+        "target_reversal_count": 27,
+        "thresholds": {
+          "maximum_duration_ratio": 1.05,
+          "maximum_normalized_trajectory_rmse": 0.12,
+          "maximum_path_efficiency_ratio": 1.1,
+          "maximum_reversal_count_difference": 4
+        }
+      },
+      "source_pair_screening": {
+        "decision": "PASS_AUTOMATED",
+        "gratuitous_motion_observed": false,
+        "independent_extra_major_action_observed": false,
+        "major_action_sequence_matches": true,
+        "method": "same-task nearest 14D normalized trajectory with duration, path-efficiency, and reversal gates",
+        "version": "semantic-full-max-v5"
+      },
+      "strata": [
+        "source:robotwin_unified",
+        "strict-full-semantic-max-v5",
+        "archetype:multi-object-receptacle",
+        "anomaly:mixed",
+        "formal-validation-v5",
+        "full-output-ordinal:4299"
+      ],
+      "strength_version": "semantic-full-max-v5",
+      "target_episode": 13267,
+      "target_frames": 240,
+      "target_phase_boundaries": [
+        0,
+        23,
+        58,
+        124,
+        174,
+        240
+      ],
+      "target_reference_phase_l1": 0.008539945,
+      "target_start_seconds": 136.66666666666666,
+      "target_task_text": "Place the hand-sized orange hamburg and the bright red fries holder together onto the orange tray with smooth surface.",
+      "target_video_file": "videos/observation.images.cam_high/chunk-000/file-091.mp4",
+      "task_block": 24,
+      "task_family_id": "place_burger_and_fries_on_tray",
+      "timing_distance_margin": 0.266666667
+    },
+    {
+      "action_archetype": "handoff",
+      "anomaly": "speed-up",
+      "anomaly_description": "action phase 2 runs at roughly double speed and builds a clear 1.2-second lead; phase 1 is stretched only to keep total duration unchanged",
+      "compensating_phase": 0,
+      "cumulative_lead_lag_frames": 35,
+      "full_output_ordinal": 1807,
+      "input_phase_boundaries": [
+        0,
+        87,
+        123,
+        180,
+        229,
+        277
+      ],
+      "input_phase_lengths": [
+        87,
+        36,
+        57,
+        49,
+        48
+      ],
+      "input_reference_phase_l1": 0.262524998,
+      "major_action_topology": [
+        "approach",
+        "engage",
+        "task manipulation",
+        "complete task result",
+        "release/retract"
+      ],
+      "maximum_phase_boundary_shift_frames": 35,
+      "ordinal": 5,
+      "pause_frames": 0,
+      "pause_phase": null,
+      "primary_duration_ratio": 0.507042,
+      "primary_phase": 1,
+      "reference_episode": 4658,
+      "reference_frames": 278,
+      "reference_phase_boundaries": [
+        0,
+        51,
+        122,
+        180,
+        229,
+        278
+      ],
+      "reference_start_seconds": 866.2666666666663,
+      "reference_task_text": "Lift, switch arms, and place the red block.",
+      "reference_video_file": "videos/observation.images.cam_high/chunk-000/file-034.mp4",
+      "review_focus_phase": 2,
+      "review_focus_seconds": [
+        2.9,
+        4.1
+      ],
+      "source_pair_quality": {
+        "duration_ratio": 1.00361,
+        "normalized_trajectory_rmse": 0.017714,
+        "pass": true,
+        "path_efficiency_ratio": 1.003258,
+        "reference_path_efficiency": 19.455181,
+        "reference_reversal_count": 16,
+        "reversal_count_difference": 1,
+        "target_path_efficiency": 19.391994,
+        "target_reversal_count": 15,
+        "thresholds": {
+          "maximum_duration_ratio": 1.05,
+          "maximum_normalized_trajectory_rmse": 0.12,
+          "maximum_path_efficiency_ratio": 1.1,
+          "maximum_reversal_count_difference": 4
+        }
+      },
+      "source_pair_screening": {
+        "decision": "PASS_AUTOMATED",
+        "gratuitous_motion_observed": false,
+        "independent_extra_major_action_observed": false,
+        "major_action_sequence_matches": true,
+        "method": "same-task nearest 14D normalized trajectory with duration, path-efficiency, and reversal gates",
+        "version": "semantic-full-max-v5"
+      },
+      "strata": [
+        "source:robotwin_unified",
+        "strict-full-semantic-max-v5",
+        "archetype:handoff",
+        "anomaly:speed-up",
+        "formal-validation-v5",
+        "full-output-ordinal:1807"
+      ],
+      "strength_version": "semantic-full-max-v5",
+      "target_episode": 4604,
+      "target_frames": 277,
+      "target_phase_boundaries": [
+        0,
+        52,
+        123,
+        180,
+        229,
+        277
+      ],
+      "target_reference_phase_l1": 0.011661429,
+      "target_start_seconds": 360.33333333333326,
+      "target_task_text": "Hand over the red block to the right arm.",
+      "target_video_file": "videos/observation.images.cam_high/chunk-000/file-034.mp4",
+      "task_block": 8,
+      "task_family_id": "handover_red_block",
+      "timing_distance_margin": 0.250863569
+    },
+    {
+      "action_archetype": "shake",
+      "anomaly": "slow-down",
+      "anomaly_description": "action phase 3 runs at roughly half speed and builds a clear 1.2-second lag; phase 4 is compressed only to keep total duration unchanged",
+      "compensating_phase": 3,
+      "cumulative_lead_lag_frames": 37,
+      "full_output_ordinal": 8722,
+      "input_phase_boundaries": [
+        0,
+        22,
+        60,
+        134,
+        173,
+        245
+      ],
+      "input_phase_lengths": [
+        22,
+        38,
+        74,
+        39,
+        72
+      ],
+      "input_reference_phase_l1": 0.302040816,
+      "major_action_topology": [
+        "approach",
+        "engage",
+        "task manipulation",
+        "complete task result",
+        "release/retract"
+      ],
+      "maximum_phase_boundary_shift_frames": 37,
+      "ordinal": 6,
+      "pause_frames": 0,
+      "pause_phase": null,
+      "primary_duration_ratio": 2.0,
+      "primary_phase": 2,
+      "reference_episode": 23583,
+      "reference_frames": 245,
+      "reference_phase_boundaries": [
+        0,
+        22,
+        60,
+        97,
+        173,
+        245
+      ],
+      "reference_start_seconds": 275.0333333333333,
+      "reference_task_text": "Secure the drinking bottle with yellow label and perform a shake.",
+      "reference_video_file": "videos/observation.images.cam_high/chunk-000/file-165.mp4",
+      "review_focus_phase": 3,
+      "review_focus_seconds": [
+        2.0,
+        4.467
+      ],
+      "source_pair_quality": {
+        "duration_ratio": 1.0,
+        "normalized_trajectory_rmse": 0.018058,
+        "pass": true,
+        "path_efficiency_ratio": 1.040338,
+        "reference_path_efficiency": 14.063836,
+        "reference_reversal_count": 18,
+        "reversal_count_difference": 0,
+        "target_path_efficiency": 13.518528,
+        "target_reversal_count": 18,
+        "thresholds": {
+          "maximum_duration_ratio": 1.05,
+          "maximum_normalized_trajectory_rmse": 0.12,
+          "maximum_path_efficiency_ratio": 1.1,
+          "maximum_reversal_count_difference": 4
+        }
+      },
+      "source_pair_screening": {
+        "decision": "PASS_AUTOMATED",
+        "gratuitous_motion_observed": false,
+        "independent_extra_major_action_observed": false,
+        "major_action_sequence_matches": true,
+        "method": "same-task nearest 14D normalized trajectory with duration, path-efficiency, and reversal gates",
+        "version": "semantic-full-max-v5"
+      },
+      "strata": [
+        "source:robotwin_unified",
+        "strict-full-semantic-max-v5",
+        "archetype:shake",
+        "anomaly:slow-down",
+        "formal-validation-v5",
+        "full-output-ordinal:8722"
+      ],
+      "strength_version": "semantic-full-max-v5",
+      "target_episode": 23560,
+      "target_frames": 245,
+      "target_phase_boundaries": [
+        0,
+        22,
+        60,
+        97,
+        173,
+        245
+      ],
+      "target_reference_phase_l1": 0.0,
+      "target_start_seconds": 84.80000000000001,
+      "target_task_text": "Grab the black cylindrical bottle with ridges and shake it steadily.",
+      "target_video_file": "videos/observation.images.cam_high/chunk-000/file-165.mp4",
+      "task_block": 42,
+      "task_family_id": "shake_bottle",
+      "timing_distance_margin": 0.302040816
+    },
+    {
+      "action_archetype": "articulated-placement",
+      "anomaly": "pause",
+      "anomaly_description": "action phase 1 ends with a clearly visible 1.0-second freeze; phase 5 is sped up to keep total duration unchanged",
+      "compensating_phase": 4,
+      "cumulative_lead_lag_frames": 30,
+      "full_output_ordinal": 2256,
+      "input_phase_boundaries": [
+        0,
+        89,
+        189,
+        208,
+        277,
+        332
+      ],
+      "input_phase_lengths": [
+        89,
+        100,
+        19,
+        69,
+        55
+      ],
+      "input_reference_phase_l1": 0.203989611,
+      "major_action_topology": [
+        "approach",
+        "engage",
+        "task manipulation",
+        "complete task result",
+        "release/retract"
+      ],
+      "maximum_phase_boundary_shift_frames": 30,
+      "ordinal": 7,
+      "pause_frames": 30,
+      "pause_phase": 0,
+      "primary_duration_ratio": 1.508475,
+      "primary_phase": 0,
+      "reference_episode": 5606,
+      "reference_frames": 334,
+      "reference_phase_boundaries": [
+        0,
+        59,
+        162,
+        179,
+        247,
+        334
+      ],
+      "reference_start_seconds": 633.2666666666667,
+      "reference_task_text": "Take the medium-sized mug, rotate it, set it in the middle, then hang it on the angular rack with slanted support rod.",
+      "reference_video_file": "videos/observation.images.cam_high/chunk-000/file-042.mp4",
+      "review_focus_phase": 1,
+      "review_focus_seconds": [
+        0.0,
+        2.967
+      ],
+      "source_pair_quality": {
+        "duration_ratio": 1.006024,
+        "normalized_trajectory_rmse": 0.030163,
+        "pass": true,
+        "path_efficiency_ratio": 1.023576,
+        "reference_path_efficiency": 23.059008,
+        "reference_reversal_count": 24,
+        "reversal_count_difference": 0,
+        "target_path_efficiency": 23.602638,
+        "target_reversal_count": 24,
+        "thresholds": {
+          "maximum_duration_ratio": 1.05,
+          "maximum_normalized_trajectory_rmse": 0.12,
+          "maximum_path_efficiency_ratio": 1.1,
+          "maximum_reversal_count_difference": 4
+        }
+      },
+      "source_pair_screening": {
+        "decision": "PASS_AUTOMATED",
+        "gratuitous_motion_observed": false,
+        "independent_extra_major_action_observed": false,
+        "major_action_sequence_matches": true,
+        "method": "same-task nearest 14D normalized trajectory with duration, path-efficiency, and reversal gates",
+        "version": "semantic-full-max-v5"
+      },
+      "strata": [
+        "source:robotwin_unified",
+        "strict-full-semantic-max-v5",
+        "archetype:articulated-placement",
+        "anomaly:pause",
+        "formal-validation-v5",
+        "full-output-ordinal:2256"
+      ],
+      "strength_version": "semantic-full-max-v5",
+      "target_episode": 5605,
+      "target_frames": 332,
+      "target_phase_boundaries": [
+        0,
+        59,
+        159,
+        178,
+        247,
+        332
+      ],
+      "target_reference_phase_l1": 0.02326672,
+      "target_start_seconds": 622.1999999999999,
+      "target_task_text": "Lift the solid black ceramic mug, twist it, set it back, and secure it onto the metallic angular rack with rod pair.",
+      "target_video_file": "videos/observation.images.cam_high/chunk-000/file-042.mp4",
+      "task_block": 10,
+      "task_family_id": "hang_mug_on_rack",
+      "timing_distance_margin": 0.180722892
+    },
+    {
+      "action_archetype": "multi-object-arrangement",
+      "anomaly": "mixed",
+      "anomaly_description": "action phase 4 runs at roughly double speed, and phase 5 contains a clearly visible 1.0-second freeze; phase 3 keeps total duration unchanged",
+      "compensating_phase": 2,
+      "cumulative_lead_lag_frames": 59,
+      "full_output_ordinal": 318,
+      "input_phase_boundaries": [
+        0,
+        96,
+        171,
+        295,
+        356,
+        465
+      ],
+      "input_phase_lengths": [
+        96,
+        75,
+        124,
+        61,
+        109
+      ],
+      "input_reference_phase_l1": 0.319117442,
+      "major_action_topology": [
+        "approach",
+        "engage",
+        "task manipulation",
+        "complete task result",
+        "release/retract"
+      ],
+      "maximum_phase_boundary_shift_frames": 59,
+      "ordinal": 8,
+      "pause_frames": 30,
+      "pause_phase": 4,
+      "primary_duration_ratio": 0.508333,
+      "primary_phase": 3,
+      "reference_episode": 1399,
+      "reference_frames": 462,
+      "reference_phase_boundaries": [
+        0,
+        97,
+        171,
+        221,
+        353,
+        462
+      ],
+      "reference_start_seconds": 656.5,
+      "reference_task_text": "Using the right arm, the left arm, and the left arm, align red block, green block, and blue block in a row from left to right.",
+      "reference_video_file": "videos/observation.images.cam_high/chunk-000/file-010.mp4",
+      "review_focus_phase": 4,
+      "review_focus_seconds": [
+        9.833,
+        15.5
+      ],
+      "source_pair_quality": {
+        "duration_ratio": 1.006494,
+        "normalized_trajectory_rmse": 0.040528,
+        "pass": true,
+        "path_efficiency_ratio": 1.022686,
+        "reference_path_efficiency": 25.782068,
+        "reference_reversal_count": 40,
+        "reversal_count_difference": 0,
+        "target_path_efficiency": 25.210142,
+        "target_reversal_count": 40,
+        "thresholds": {
+          "maximum_duration_ratio": 1.05,
+          "maximum_normalized_trajectory_rmse": 0.12,
+          "maximum_path_efficiency_ratio": 1.1,
+          "maximum_reversal_count_difference": 4
+        }
+      },
+      "source_pair_screening": {
+        "decision": "PASS_AUTOMATED",
+        "gratuitous_motion_observed": false,
+        "independent_extra_major_action_observed": false,
+        "major_action_sequence_matches": true,
+        "method": "same-task nearest 14D normalized trajectory with duration, path-efficiency, and reversal gates",
+        "version": "semantic-full-max-v5"
+      },
+      "strata": [
+        "source:robotwin_unified",
+        "strict-full-semantic-max-v5",
+        "archetype:multi-object-arrangement",
+        "anomaly:mixed",
+        "formal-validation-v5",
+        "full-output-ordinal:318"
+      ],
+      "strength_version": "semantic-full-max-v5",
+      "target_episode": 1411,
+      "target_frames": 465,
+      "target_phase_boundaries": [
+        0,
+        96,
+        171,
+        236,
+        356,
+        465
+      ],
+      "target_reference_phase_l1": 0.065354001,
+      "target_start_seconds": 840.0999999999999,
+      "target_task_text": "Use the right arm to grab red block and position it on the left, then the left arm for green block, and the left arm for blue block.",
+      "target_video_file": "videos/observation.images.cam_high/chunk-000/file-010.mp4",
+      "task_block": 2,
+      "task_family_id": "arrange_colored_blocks",
+      "timing_distance_margin": 0.253763441
+    },
+    {
+      "action_archetype": "pick-place",
+      "anomaly": "speed-up",
+      "anomaly_description": "action phase 3 runs at roughly double speed and builds a clear 1.1-second lead; phase 5 is stretched only to keep total duration unchanged",
+      "compensating_phase": 4,
+      "cumulative_lead_lag_frames": 33,
+      "full_output_ordinal": 5,
+      "input_phase_boundaries": [
+        0,
+        26,
+        51,
+        85,
+        104,
+        176
+      ],
+      "input_phase_lengths": [
+        26,
+        25,
+        34,
+        19,
+        72
+      ],
+      "input_reference_phase_l1": 0.392894462,
+      "major_action_topology": [
+        "approach",
+        "engage",
+        "task manipulation",
+        "complete task result",
+        "release/retract"
+      ],
+      "maximum_phase_boundary_shift_frames": 33,
+      "ordinal": 9,
+      "pause_frames": 0,
+      "pause_phase": null,
+      "primary_duration_ratio": 0.507463,
+      "primary_phase": 2,
+      "reference_episode": 387,
+      "reference_frames": 174,
+      "reference_phase_boundaries": [
+        0,
+        26,
+        53,
+        118,
+        137,
+        174
+      ],
+      "reference_start_seconds": 550.2666666666667,
+      "reference_task_text": "Lift the bottle with white neck and red top off the table and hold it upright.",
+      "reference_video_file": "videos/observation.images.cam_high/chunk-000/file-002.mp4",
+      "review_focus_phase": 3,
+      "review_focus_seconds": [
+        1.7,
+        2.833
+      ],
+      "source_pair_quality": {
+        "duration_ratio": 1.011494,
+        "normalized_trajectory_rmse": 0.028669,
+        "pass": true,
+        "path_efficiency_ratio": 1.00815,
+        "reference_path_efficiency": 11.021711,
+        "reference_reversal_count": 13,
+        "reversal_count_difference": 1,
+        "target_path_efficiency": 11.111536,
+        "target_reversal_count": 12,
+        "thresholds": {
+          "maximum_duration_ratio": 1.05,
+          "maximum_normalized_trajectory_rmse": 0.12,
+          "maximum_path_efficiency_ratio": 1.1,
+          "maximum_reversal_count_difference": 4
+        }
+      },
+      "source_pair_screening": {
+        "decision": "PASS_AUTOMATED",
+        "gratuitous_motion_observed": false,
+        "independent_extra_major_action_observed": false,
+        "major_action_sequence_matches": true,
+        "method": "same-task nearest 14D normalized trajectory with duration, path-efficiency, and reversal gates",
+        "version": "semantic-full-max-v5"
+      },
+      "strata": [
+        "source:robotwin_unified",
+        "strict-full-semantic-max-v5",
+        "archetype:pick-place",
+        "anomaly:speed-up",
+        "formal-validation-v5",
+        "full-output-ordinal:5"
+      ],
+      "strength_version": "semantic-full-max-v5",
+      "target_episode": 152,
+      "target_frames": 176,
+      "target_phase_boundaries": [
+        0,
+        26,
+        51,
+        118,
+        137,
+        176
+      ],
+      "target_reference_phase_l1": 0.032131661,
+      "target_start_seconds": 486.4666666666669,
+      "target_task_text": "Using the left arm, pick the plastic drink bottle upright",
+      "target_video_file": "videos/observation.images.cam_high/chunk-000/file-001.mp4",
+      "task_block": 0,
+      "task_family_id": "pick_bottle_upright",
+      "timing_distance_margin": 0.3607628
+    },
+    {
+      "action_archetype": "multi-object-stack",
+      "anomaly": "slow-down",
+      "anomaly_description": "action phase 2 runs at roughly half speed and builds a clear 1.9-second lag; phase 5 is compressed only to keep total duration unchanged",
+      "compensating_phase": 4,
+      "cumulative_lead_lag_frames": 58,
+      "full_output_ordinal": 10591,
+      "input_phase_boundaries": [
+        0,
+        121,
+        237,
+        357,
+        401,
+        470
+      ],
+      "input_phase_lengths": [
+        121,
+        116,
+        120,
+        44,
+        69
+      ],
+      "input_reference_phase_l1": 0.29070066,
+      "major_action_topology": [
+        "approach",
+        "engage",
+        "task manipulation",
+        "complete task result",
+        "release/retract"
+      ],
+      "maximum_phase_boundary_shift_frames": 58,
+      "ordinal": 10,
+      "pause_frames": 0,
+      "pause_phase": null,
+      "primary_duration_ratio": 2.0,
+      "primary_phase": 1,
+      "reference_episode": 25628,
+      "reference_frames": 464,
+      "reference_phase_boundaries": [
+        0,
+        118,
+        176,
+        285,
+        337,
+        464
+      ],
+      "reference_start_seconds": 929.7999999999997,
+      "reference_task_text": "Place the bowls the small bowl with brown edge in a stacking order.",
+      "reference_video_file": "videos/observation.images.cam_high/chunk-000/file-188.mp4",
+      "review_focus_phase": 2,
+      "review_focus_seconds": [
+        4.033,
+        7.9
+      ],
+      "source_pair_quality": {
+        "duration_ratio": 1.012931,
+        "normalized_trajectory_rmse": 0.037972,
+        "pass": true,
+        "path_efficiency_ratio": 1.00738,
+        "reference_path_efficiency": 33.323997,
+        "reference_reversal_count": 47,
+        "reversal_count_difference": 0,
+        "target_path_efficiency": 33.079876,
+        "target_reversal_count": 47,
+        "thresholds": {
+          "maximum_duration_ratio": 1.05,
+          "maximum_normalized_trajectory_rmse": 0.12,
+          "maximum_path_efficiency_ratio": 1.1,
+          "maximum_reversal_count_difference": 4
+        }
+      },
+      "source_pair_screening": {
+        "decision": "PASS_AUTOMATED",
+        "gratuitous_motion_observed": false,
+        "independent_extra_major_action_observed": false,
+        "major_action_sequence_matches": true,
+        "method": "same-task nearest 14D normalized trajectory with duration, path-efficiency, and reversal gates",
+        "version": "semantic-full-max-v5"
+      },
+      "strata": [
+        "source:robotwin_unified",
+        "strict-full-semantic-max-v5",
+        "archetype:multi-object-stack",
+        "anomaly:slow-down",
+        "formal-validation-v5",
+        "full-output-ordinal:10591"
+      ],
+      "strength_version": "semantic-full-max-v5",
+      "target_episode": 25439,
+      "target_frames": 470,
+      "target_phase_boundaries": [
+        0,
+        121,
+        179,
+        299,
+        343,
+        470
+      ],
+      "target_reference_phase_l1": 0.047083639,
+      "target_start_seconds": 205.0,
+      "target_task_text": "Place the bowls the glazed bowl with curved sides in a stacking order.",
+      "target_video_file": "videos/observation.images.cam_high/chunk-000/file-186.mp4",
+      "task_block": 46,
+      "task_family_id": "stack_three_bowls",
+      "timing_distance_margin": 0.243617021
+    },
+    {
+      "action_archetype": "dual-object-tool-use",
+      "anomaly": "pause",
+      "anomaly_description": "action phase 2 ends with a clearly visible 1.0-second freeze; phase 5 is sped up to keep total duration unchanged",
+      "compensating_phase": 4,
+      "cumulative_lead_lag_frames": 30,
+      "full_output_ordinal": 8182,
+      "input_phase_boundaries": [
+        0,
+        18,
+        81,
+        92,
+        138,
+        169
+      ],
+      "input_phase_lengths": [
+        18,
+        63,
+        11,
+        46,
+        31
+      ],
+      "input_reference_phase_l1": 0.355029586,
+      "major_action_topology": [
+        "approach",
+        "engage",
+        "task manipulation",
+        "complete task result",
+        "release/retract"
+      ],
+      "maximum_phase_boundary_shift_frames": 30,
+      "ordinal": 11,
+      "pause_frames": 30,
+      "pause_phase": 1,
+      "primary_duration_ratio": 1.909091,
+      "primary_phase": 1,
+      "reference_episode": 22889,
+      "reference_frames": 169,
+      "reference_phase_boundaries": [
+        0,
+        18,
+        51,
+        62,
+        108,
+        169
+      ],
+      "reference_start_seconds": 527.8333333333335,
+      "reference_task_text": "Using one arm, grab the hand scanner with blue lens area, then grab the light yellow tea box with the other arm, and scan.",
+      "reference_video_file": "videos/observation.images.cam_high/chunk-000/file-160.mp4",
+      "review_focus_phase": 2,
+      "review_focus_seconds": [
+        0.6,
+        2.7
+      ],
+      "source_pair_quality": {
+        "duration_ratio": 1.0,
+        "normalized_trajectory_rmse": 0.052436,
+        "pass": true,
+        "path_efficiency_ratio": 1.011269,
+        "reference_path_efficiency": 17.653522,
+        "reference_reversal_count": 20,
+        "reversal_count_difference": 1,
+        "target_path_efficiency": 17.456795,
+        "target_reversal_count": 21,
+        "thresholds": {
+          "maximum_duration_ratio": 1.05,
+          "maximum_normalized_trajectory_rmse": 0.12,
+          "maximum_path_efficiency_ratio": 1.1,
+          "maximum_reversal_count_difference": 4
+        }
+      },
+      "source_pair_screening": {
+        "decision": "PASS_AUTOMATED",
+        "gratuitous_motion_observed": false,
+        "independent_extra_major_action_observed": false,
+        "major_action_sequence_matches": true,
+        "method": "same-task nearest 14D normalized trajectory with duration, path-efficiency, and reversal gates",
+        "version": "semantic-full-max-v5"
+      },
+      "strata": [
+        "source:robotwin_unified",
+        "strict-full-semantic-max-v5",
+        "archetype:dual-object-tool-use",
+        "anomaly:pause",
+        "formal-validation-v5",
+        "full-output-ordinal:8182"
+      ],
+      "strength_version": "semantic-full-max-v5",
+      "target_episode": 22841,
+      "target_frames": 169,
+      "target_phase_boundaries": [
+        0,
+        18,
+        51,
+        62,
+        108,
+        169
+      ],
+      "target_reference_phase_l1": 0.0,
+      "target_start_seconds": 254.76666666666668,
+      "target_task_text": "Hold the black plastic scanner with blue trim in one arm and the plastic tea-box in the other, then scan the plastic tea-box with the black plastic scanner with blue trim.",
+      "target_video_file": "videos/observation.images.cam_high/chunk-000/file-160.mp4",
+      "task_block": 41,
+      "task_family_id": "scan_object",
+      "timing_distance_margin": 0.355029586
+    },
+    {
+      "action_archetype": "shake",
+      "anomaly": "mixed",
+      "anomaly_description": "action phase 5 runs at roughly double speed, and phase 4 contains a clearly visible 1.0-second freeze; phase 3 keeps total duration unchanged",
+      "compensating_phase": 2,
+      "cumulative_lead_lag_frames": 38,
+      "full_output_ordinal": 8830,
+      "input_phase_boundaries": [
+        0,
+        24,
+        64,
+        157,
+        235,
+        275
+      ],
+      "input_phase_lengths": [
+        24,
+        40,
+        93,
+        78,
+        40
+      ],
+      "input_reference_phase_l1": 0.287747036,
+      "major_action_topology": [
+        "approach",
+        "engage",
+        "task manipulation",
+        "complete task result",
+        "release/retract"
+      ],
+      "maximum_phase_boundary_shift_frames": 38,
+      "ordinal": 12,
+      "pause_frames": 30,
+      "pause_phase": 3,
+      "primary_duration_ratio": 0.512821,
+      "primary_phase": 4,
+      "reference_episode": 23681,
+      "reference_frames": 276,
+      "reference_phase_boundaries": [
+        0,
+        24,
+        65,
+        119,
+        197,
+        276
+      ],
+      "reference_start_seconds": 1119.7999999999997,
+      "reference_task_text": "Grab the bottle shaped like small cylinder with the left arm and shake horizontally.",
+      "reference_video_file": "videos/observation.images.cam_high/chunk-000/file-165.mp4",
+      "review_focus_phase": 5,
+      "review_focus_seconds": [
+        5.233,
+        9.167
+      ],
+      "source_pair_quality": {
+        "duration_ratio": 1.003636,
+        "normalized_trajectory_rmse": 0.021662,
+        "pass": true,
+        "path_efficiency_ratio": 1.010269,
+        "reference_path_efficiency": 11.245971,
+        "reference_reversal_count": 17,
+        "reversal_count_difference": 0,
+        "target_path_efficiency": 11.36145,
+        "target_reversal_count": 17,
+        "thresholds": {
+          "maximum_duration_ratio": 1.05,
+          "maximum_normalized_trajectory_rmse": 0.12,
+          "maximum_path_efficiency_ratio": 1.1,
+          "maximum_reversal_count_difference": 4
+        }
+      },
+      "source_pair_screening": {
+        "decision": "PASS_AUTOMATED",
+        "gratuitous_motion_observed": false,
+        "independent_extra_major_action_observed": false,
+        "major_action_sequence_matches": true,
+        "method": "same-task nearest 14D normalized trajectory with duration, path-efficiency, and reversal gates",
+        "version": "semantic-full-max-v5"
+      },
+      "strata": [
+        "source:robotwin_unified",
+        "strict-full-semantic-max-v5",
+        "archetype:shake",
+        "anomaly:mixed",
+        "formal-validation-v5",
+        "full-output-ordinal:8830"
+      ],
+      "strength_version": "semantic-full-max-v5",
+      "target_episode": 23669,
+      "target_frames": 275,
+      "target_phase_boundaries": [
+        0,
+        24,
+        64,
+        119,
+        197,
+        275
+      ],
+      "target_reference_phase_l1": 0.011383399,
+      "target_start_seconds": 1008.3,
+      "target_task_text": "Lift the hand-sized bottle with screw cap and move it side-to-side.",
+      "target_video_file": "videos/observation.images.cam_high/chunk-000/file-165.mp4",
+      "task_block": 43,
+      "task_family_id": "shake_bottle_horizontally",
+      "timing_distance_margin": 0.276363636
+    }
+  ],
+  "full_candidate_units": 27500,
+  "full_excluded_units": 15944,
+  "full_manifest_digest": "498ab0ee9ba0ee6c399d646a78b2937a8d0fd75a5f40f00a8f4db88ef250aef6",
+  "schema_version": "task-339-full-scope-gate-b-selection/5",
+  "selection_policy": "twelve lowest-error strict-Full units with distinct task blocks and action archetypes; exactly three per anomaly",
+  "source_inventory_sha256": "c7c2fa87a6badbcf399a1a5fbb31654b6879bbc7233a17b20231b375a24221cd",
+  "source_revision": "1287871839fae2296bc27b88a5457c3e1eba8e1f",
+  "supersedes_for_review": "design/gate_b_full_scope_selection_v4.json",
+  "task_catalog_sha256": "6950986127e7932b3071c3b7e616c90dcefa32046dc3c2a3549f97afce4a1cb3"
+}

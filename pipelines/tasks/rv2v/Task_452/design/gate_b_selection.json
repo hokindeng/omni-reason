@@ -1,0 +1,444 @@
+{
+  "schema_version": "task452-gate-b-selection/1",
+  "task": {
+    "id": "Task_452",
+    "name": "reference_guided_analogical_chess_puzzle_solving",
+    "modality": "rv2v"
+  },
+  "raw": {
+    "uri": "s3://__OMNI_RV2V_BUCKET__/raw/taxonomy/Task_452_reference_guided_analogical_chess_puzzle_solving_data-pipeline/source/lichess_db_puzzle_2026-08-02.csv.zst?versionId=cCX6GwfvOpzO_SVPMTUmt1Ja.0eD3y_C",
+    "sha256": "a0ea9129c6b6434dfb34a9ac4ec660c9cfff22b2de465e01854f018fc847f073"
+  },
+  "expected_full_units": 100000,
+  "full_pair_digest": "538db66afb5cee49857d42dc5c2df6e8227750eea072f10f644e278d9dbb8740",
+  "selection_policy": "first deterministic validation pairs that add motif or board-orientation coverage, then earliest remaining pairs",
+  "formal_validation": [
+    {
+      "ordinal": 4,
+      "split": "validation",
+      "motif": "fork",
+      "rating_gap": 32,
+      "solution_ply_gap": 0,
+      "target": {
+        "puzzle_id": "003Jb",
+        "fen": "6k1/3bqr1p/2rpp1pR/p7/Pp1QP3/1B3P2/1PP3P1/2KR4 w - - 6 22",
+        "presented_fen": "6k1/Q2bqr1p/2rpp1pR/p7/Pp2P3/1B3P2/1PP3P1/2KR4 b - - 7 22",
+        "moves": [
+          "d4a7",
+          "e7g5",
+          "c1b1",
+          "g5h6"
+        ],
+        "rating": 993,
+        "rating_deviation": 81,
+        "popularity": 90,
+        "plays": 392,
+        "motif": "fork",
+        "game_url": "https://lichess.org/8RvK0idj#43",
+        "game_id": "8RvK0idj",
+        "solution_plies": 3,
+        "orientation": "black",
+        "split": "validation"
+      },
+      "reference": {
+        "puzzle_id": "003jb",
+        "fen": "r3kb1r/p4ppp/b1p1p3/3q4/3Q4/4BN2/PPP2PPP/R3K2R b KQkq - 0 11",
+        "presented_fen": "r3kb1r/p4ppp/b3p3/2pq4/3Q4/4BN2/PPP2PPP/R3K2R w KQkq - 0 12",
+        "moves": [
+          "c6c5",
+          "d4a4",
+          "a6b5",
+          "a4b5"
+        ],
+        "rating": 961,
+        "rating_deviation": 77,
+        "popularity": 95,
+        "plays": 2677,
+        "motif": "fork",
+        "game_url": "https://lichess.org/960EzUS0/black#22",
+        "game_id": "960EzUS0",
+        "solution_plies": 3,
+        "orientation": "white",
+        "split": "validation"
+      }
+    },
+    {
+      "ordinal": 182,
+      "split": "validation",
+      "motif": "advancedPawn",
+      "rating_gap": 41,
+      "solution_ply_gap": 0,
+      "target": {
+        "puzzle_id": "00OQt",
+        "fen": "8/8/8/p3b3/P1B2pKp/1Pk1p2P/6P1/8 w - - 8 50",
+        "presented_fen": "8/8/8/p3b3/P1B2p1K/1Pk1p2P/6P1/8 b - - 0 50",
+        "moves": [
+          "g4h4",
+          "c3d2",
+          "h4g4",
+          "e3e2",
+          "c4e2",
+          "d2e2"
+        ],
+        "rating": 1690,
+        "rating_deviation": 75,
+        "popularity": 88,
+        "plays": 362,
+        "motif": "advancedPawn",
+        "game_url": "https://lichess.org/vZaFj9IE#99",
+        "game_id": "vZaFj9IE",
+        "solution_plies": 5,
+        "orientation": "black",
+        "split": "validation"
+      },
+      "reference": {
+        "puzzle_id": "00yzd",
+        "fen": "6k1/8/4p1p1/1P5p/1B2PP2/3pb1KP/2p5/4R3 w - - 2 36",
+        "presented_fen": "6k1/8/4p1p1/1P5p/1B2PP2/3pbK1P/2p5/4R3 b - - 3 36",
+        "moves": [
+          "g3f3",
+          "d3d2",
+          "b4d2",
+          "e3d2",
+          "b5b6",
+          "d2e1"
+        ],
+        "rating": 1731,
+        "rating_deviation": 75,
+        "popularity": 94,
+        "plays": 2353,
+        "motif": "advancedPawn",
+        "game_url": "https://lichess.org/c9Rb9dVt#71",
+        "game_id": "c9Rb9dVt",
+        "solution_plies": 5,
+        "orientation": "black",
+        "split": "validation"
+      }
+    },
+    {
+      "ordinal": 307,
+      "split": "validation",
+      "motif": "defensiveMove",
+      "rating_gap": 24,
+      "solution_ply_gap": 0,
+      "target": {
+        "puzzle_id": "00lsn",
+        "fen": "rnb1r2k/ppp2Qb1/2qpN3/8/3P3P/2P5/PP3P2/RN2K1R1 b Q - 0 18",
+        "presented_fen": "rnb1r2k/ppp2Qb1/3pN3/8/3Pq2P/2P5/PP3P2/RN2K1R1 w Q - 1 19",
+        "moves": [
+          "c6e4",
+          "e1d1",
+          "e8e7",
+          "f7e7"
+        ],
+        "rating": 2169,
+        "rating_deviation": 80,
+        "popularity": 86,
+        "plays": 75,
+        "motif": "defensiveMove",
+        "game_url": "https://lichess.org/Sb8oEHsM/black#36",
+        "game_id": "Sb8oEHsM",
+        "solution_plies": 3,
+        "orientation": "white",
+        "split": "validation"
+      },
+      "reference": {
+        "puzzle_id": "01X47",
+        "fen": "1r2kr2/4b2p/2p3p1/p2QP3/8/6P1/PPq2BKP/R4R2 w - - 0 34",
+        "presented_fen": "1r2kr2/4b2p/2p3p1/Q3P3/8/6P1/PPq2BKP/R4R2 b - - 0 34",
+        "moves": [
+          "d5a5",
+          "b8b2",
+          "a5a8",
+          "e7d8"
+        ],
+        "rating": 2145,
+        "rating_deviation": 78,
+        "popularity": 82,
+        "plays": 109,
+        "motif": "defensiveMove",
+        "game_url": "https://lichess.org/oBX4V8iB#67",
+        "game_id": "oBX4V8iB",
+        "solution_plies": 3,
+        "orientation": "black",
+        "split": "validation"
+      }
+    },
+    {
+      "ordinal": 346,
+      "split": "validation",
+      "motif": "discoveredAttack",
+      "rating_gap": 67,
+      "solution_ply_gap": 0,
+      "target": {
+        "puzzle_id": "00f1Y",
+        "fen": "1r6/p2n1pkp/4p1p1/2Np4/1r6/1P1K1P1P/P3R1P1/2R5 b - - 5 36",
+        "presented_fen": "2r5/p2n1pkp/4p1p1/2Np4/1r6/1P1K1P1P/P3R1P1/2R5 w - - 6 37",
+        "moves": [
+          "b8c8",
+          "c5e6",
+          "f7e6",
+          "c1c8"
+        ],
+        "rating": 1197,
+        "rating_deviation": 75,
+        "popularity": 100,
+        "plays": 350,
+        "motif": "discoveredAttack",
+        "game_url": "https://lichess.org/5k1h2DTZ/black#72",
+        "game_id": "5k1h2DTZ",
+        "solution_plies": 3,
+        "orientation": "white",
+        "split": "validation"
+      },
+      "reference": {
+        "puzzle_id": "01gkL",
+        "fen": "r1b2bkr/ppp2Np1/3pPq1p/4n3/3Q4/8/PPP2PPP/RNB1K2R w KQ - 2 12",
+        "presented_fen": "r1b2bkN/ppp3p1/3pPq1p/4n3/3Q4/8/PPP2PPP/RNB1K2R b KQ - 0 12",
+        "moves": [
+          "f7h8",
+          "e5f3",
+          "g2f3",
+          "f6d4"
+        ],
+        "rating": 1264,
+        "rating_deviation": 77,
+        "popularity": 92,
+        "plays": 4164,
+        "motif": "discoveredAttack",
+        "game_url": "https://lichess.org/e9vKK71P#23",
+        "game_id": "e9vKK71P",
+        "solution_plies": 3,
+        "orientation": "black",
+        "split": "validation"
+      }
+    },
+    {
+      "ordinal": 385,
+      "split": "validation",
+      "motif": "sacrifice",
+      "rating_gap": 23,
+      "solution_ply_gap": 0,
+      "target": {
+        "puzzle_id": "00Cwz",
+        "fen": "1r5r/5pk1/4p3/2Np2PP/p1nP4/n1P5/P3B3/K1R4R w - - 2 34",
+        "presented_fen": "1r5r/5pk1/4p3/3p2PP/N1nP4/n1P5/P3B3/K1R4R b - - 0 34",
+        "moves": [
+          "c5a4",
+          "b8b1",
+          "c1b1",
+          "a3c2"
+        ],
+        "rating": 1475,
+        "rating_deviation": 78,
+        "popularity": 89,
+        "plays": 116,
+        "motif": "sacrifice",
+        "game_url": "https://lichess.org/o6LOeNAf#67",
+        "game_id": "o6LOeNAf",
+        "solution_plies": 3,
+        "orientation": "black",
+        "split": "validation"
+      },
+      "reference": {
+        "puzzle_id": "01qUO",
+        "fen": "1n4k1/p6p/2p1q3/2Pp4/P2bP3/1QN2r1P/6P1/R3R2K w - - 3 30",
+        "presented_fen": "1n4k1/p6p/2p1q3/2PP4/P2b4/1QN2r1P/6P1/R3R2K b - - 0 30",
+        "moves": [
+          "e4d5",
+          "f3h3",
+          "g2h3",
+          "e6h3"
+        ],
+        "rating": 1452,
+        "rating_deviation": 80,
+        "popularity": 92,
+        "plays": 415,
+        "motif": "sacrifice",
+        "game_url": "https://lichess.org/op7hHTzT#59",
+        "game_id": "op7hHTzT",
+        "solution_plies": 3,
+        "orientation": "black",
+        "split": "validation"
+      }
+    },
+    {
+      "ordinal": 617,
+      "split": "validation",
+      "motif": "kingsideAttack",
+      "rating_gap": 49,
+      "solution_ply_gap": 0,
+      "target": {
+        "puzzle_id": "00eae",
+        "fen": "2r3kr/1pq1b1p1/p1n1p1P1/3p1pB1/3P3p/P3Q3/1PP1N3/1K4RR b - - 4 26",
+        "presented_fen": "2r3kr/1pq3p1/p1n1p1P1/3p1pb1/3P3p/P3Q3/1PP1N3/1K4RR w - - 0 27",
+        "moves": [
+          "e7g5",
+          "e3e6",
+          "g8f8",
+          "g1g5"
+        ],
+        "rating": 1837,
+        "rating_deviation": 80,
+        "popularity": 93,
+        "plays": 635,
+        "motif": "kingsideAttack",
+        "game_url": "https://lichess.org/MLbXS3BJ/black#52",
+        "game_id": "MLbXS3BJ",
+        "solution_plies": 3,
+        "orientation": "white",
+        "split": "validation"
+      },
+      "reference": {
+        "puzzle_id": "02pdf",
+        "fen": "r1b3k1/pp5p/2p3r1/3p4/2Pb1q1P/3P1R2/PP2Q1B1/R4K2 b - - 2 26",
+        "presented_fen": "r1b3k1/pp5p/2p3r1/3p4/2Pb3q/3P1R2/PP2Q1B1/R4K2 w - - 0 27",
+        "moves": [
+          "f4h4",
+          "e2e8",
+          "g8g7",
+          "e8f8"
+        ],
+        "rating": 1886,
+        "rating_deviation": 75,
+        "popularity": 96,
+        "plays": 7634,
+        "motif": "kingsideAttack",
+        "game_url": "https://lichess.org/kWJHSmQJ/black#52",
+        "game_id": "kWJHSmQJ",
+        "solution_plies": 3,
+        "orientation": "white",
+        "split": "validation"
+      }
+    },
+    {
+      "ordinal": 794,
+      "split": "validation",
+      "motif": "quietMove",
+      "rating_gap": 47,
+      "solution_ply_gap": 2,
+      "target": {
+        "puzzle_id": "02xB9",
+        "fen": "8/6k1/1B2p1p1/3pPpK1/3P1P2/8/2n2NP1/5b2 w - - 21 55",
+        "presented_fen": "8/6k1/1B2p1p1/3pPpK1/3P1P2/6P1/2n2N2/5b2 b - - 0 55",
+        "moves": [
+          "g2g3",
+          "c2e1",
+          "g3g4",
+          "e1f3"
+        ],
+        "rating": 1859,
+        "rating_deviation": 80,
+        "popularity": 84,
+        "plays": 179,
+        "motif": "quietMove",
+        "game_url": "https://lichess.org/jAsy48A6#109",
+        "game_id": "jAsy48A6",
+        "solution_plies": 3,
+        "orientation": "black",
+        "split": "validation"
+      },
+      "reference": {
+        "puzzle_id": "03TP3",
+        "fen": "8/p7/5k2/1P6/P6p/5Qp1/5qP1/7K b - - 6 46",
+        "presented_fen": "8/p7/5k2/1P6/P6p/5qp1/6P1/7K w - - 0 47",
+        "moves": [
+          "f2f3",
+          "g2f3",
+          "f6e5",
+          "a4a5",
+          "h4h3",
+          "b5b6"
+        ],
+        "rating": 1906,
+        "rating_deviation": 75,
+        "popularity": 98,
+        "plays": 855,
+        "motif": "quietMove",
+        "game_url": "https://lichess.org/IkPyMBK4/black#92",
+        "game_id": "IkPyMBK4",
+        "solution_plies": 5,
+        "orientation": "white",
+        "split": "validation"
+      }
+    },
+    {
+      "ordinal": 862,
+      "split": "validation",
+      "motif": "hangingPiece",
+      "rating_gap": 54,
+      "solution_ply_gap": 2,
+      "target": {
+        "puzzle_id": "00Er4",
+        "fen": "r3k2r/p1bN2pp/2p1pp2/3p3b/3P1q2/2N4P/PPPQ1PP1/R3R1K1 w kq - 0 16",
+        "presented_fen": "r3k2r/p1bN2pp/2p1Rp2/3p3b/3P1q2/2N4P/PPPQ1PP1/R5K1 b kq - 0 16",
+        "moves": [
+          "e1e6",
+          "e8d7",
+          "d2f4",
+          "c7f4"
+        ],
+        "rating": 1269,
+        "rating_deviation": 77,
+        "popularity": 88,
+        "plays": 169,
+        "motif": "hangingPiece",
+        "game_url": "https://lichess.org/xukRQ21f#31",
+        "game_id": "xukRQ21f",
+        "solution_plies": 3,
+        "orientation": "black",
+        "split": "validation"
+      },
+      "reference": {
+        "puzzle_id": "03mLW",
+        "fen": "2r3k1/2q2pb1/p5p1/3pp3/1Pb4Q/1P6/2B2P1P/R1R3K1 b - - 0 36",
+        "presented_fen": "2r3k1/2q2pb1/p5p1/3pp3/1P5Q/1b6/2B2P1P/R1R3K1 w - - 0 37",
+        "moves": [
+          "c4b3",
+          "c2b3",
+          "c7c1",
+          "a1c1",
+          "c8c1",
+          "g1g2"
+        ],
+        "rating": 1215,
+        "rating_deviation": 80,
+        "popularity": 84,
+        "plays": 73,
+        "motif": "hangingPiece",
+        "game_url": "https://lichess.org/780eBXNN/black#72",
+        "game_id": "780eBXNN",
+        "solution_plies": 5,
+        "orientation": "white",
+        "split": "validation"
+      }
+    }
+  ],
+  "coverage": {
+    "motifs": [
+      "advancedPawn",
+      "defensiveMove",
+      "discoveredAttack",
+      "fork",
+      "hangingPiece",
+      "kingsideAttack",
+      "quietMove",
+      "sacrifice"
+    ],
+    "orientations": [
+      "black",
+      "white"
+    ],
+    "rating_bands": [
+      "1200-1599",
+      "1600-1999",
+      "2000-2399",
+      "800-1199"
+    ],
+    "solution_plies": [
+      3,
+      5
+    ]
+  },
+  "selection_sha256": "6222c90e949784736a40a4053f513da618d370bf9e8b8382af00dd5e71dd979a"
+}

@@ -1,0 +1,59 @@
+{
+  "allocation": "__OMNI_A10K_LOCATION_006__",
+  "cache": {
+    "bucket": "__OMNI_A10K_LOCATION_024__",
+    "connector_entries": 32,
+    "connector_metadata": "__OMNI_A10K_LOCATION_012__",
+    "context_tokens": 1024,
+    "context_width": 4096,
+    "enabled": true,
+    "max_bytes": 34359738368,
+    "min_free_bytes": 137438953472,
+    "region": "us-east-2",
+    "root": "__OMNI_A10K_LOCATION_001__"
+  },
+  "checkpoint": {
+    "final_full": true,
+    "full_every": 2000,
+    "full_includes_weights": true,
+    "min_free_bytes": 268435456000,
+    "weights_every": 1000,
+    "writers_per_wave": 8
+  },
+  "cosine_decay_start": 4000,
+  "diagnostics": {
+    "adam_audit_first": 3,
+    "dimensions": 4096,
+    "drift_every": 50,
+    "drift_tolerance": 1e-05,
+    "group_at_end": false,
+    "group_at_start": false,
+    "group_every_updates": 0,
+    "groups": {},
+    "paired_loss_every": 1000,
+    "paired_loss_first": 1,
+    "probe_seed": 4729,
+    "probe_sets": [],
+    "projection_every": 1,
+    "projection_seed": 4713,
+    "same_batch_every": 100,
+    "same_batch_first": 3,
+    "terminal_capture_attempts": 0
+  },
+  "empty_prompt": "__OMNI_A10K_LOCATION_015__",
+  "loss_nonfinite": "error",
+  "min_lr_ratio": 0.6923076923076923,
+  "num_threads": 1,
+  "prepared_manifest": "__OMNI_A10K_LOCATION_003__",
+  "safety": {
+    "disk_stop_bytes": 289910292480,
+    "heartbeat_path": "__OMNI_A10K_LOCATION_008__",
+    "heartbeat_timeout": 300
+  },
+  "scheduler": "floor_cosine",
+  "schema": "training-baseline-v1",
+  "selective_fsdp_pack": true,
+  "sigma_target_lengths": "h_native",
+  "tp_replica_sync": true,
+  "warmup_start_ratio": 0.1
+}

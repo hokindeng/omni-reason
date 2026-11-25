@@ -1,0 +1,35 @@
+{
+  "schema_version": "task152-prompt-clarifications/1",
+  "policy": "Input plus the emitted Prompt must unambiguously specify the transformation visible in Target. Publisher instructions remain provenance, not immutable output text.",
+  "coordinate_convention": "Left and right are screen-relative unless the Prompt explicitly says anatomical left or anatomical right.",
+  "records": [
+    {
+      "config_row_index": 6403,
+      "expected_publisher_prompt": "Remove Masha",
+      "clarified_prompt": "Remove Masha, the girl in the pink hood immediately to the left of the squirrel.",
+      "clarification_kind": "subject-identity-and-screen-relative-location",
+      "visual_basis": "Masha is the girl in the pink hood immediately to the left of the squirrel in Input."
+    },
+    {
+      "config_row_index": 13827,
+      "expected_publisher_prompt": "Remove the black fire pit, the purple and white striped sock on the man's right foot, and replace the man's right foot with a dark shoe and dark sock placed on the ground, and also replace the man's left foot with a dark shoe and dark sock placed on the ground.",
+      "clarified_prompt": "Remove the black fire pit and the purple-and-white striped sock from the screen-left man in the light-gray suit. Replace that man's anatomical right foot (the striped-sock foot on screen left) with a dark shoe and dark sock on the ground, and replace his anatomical left foot with a dark shoe and dark sock on the ground.",
+      "clarification_kind": "subject-identity-screen-relative-location-and-anatomical-sides",
+      "visual_basis": "The affected person is the screen-left man in the light-gray suit; the striped-sock foot is his anatomical right foot and appears on screen left."
+    },
+    {
+      "config_row_index": 69403,
+      "expected_publisher_prompt": "Remove the glowing ring on the left side of the original video.",
+      "clarified_prompt": "Remove the glowing ring near the center of the video, slightly to the left.",
+      "clarification_kind": "screen-relative-location-correction",
+      "visual_basis": "The glowing ring is near the frame center and only slightly left of it throughout Input."
+    },
+    {
+      "config_row_index": 112752,
+      "expected_publisher_prompt": "Remove the white scarf from the woman's neck.",
+      "clarified_prompt": "Remove the white scarf from the red-haired woman on the right side of the frame.",
+      "clarification_kind": "subject-identity-and-screen-relative-location",
+      "visual_basis": "The scarf belongs to the red-haired woman on screen right in Input."
+    }
+  ]
+}

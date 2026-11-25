@@ -1,0 +1,22 @@
+{
+  "camera_roles": {
+    "ext1": 5,
+    "ext2": 5
+  },
+  "candidate_count": 3963,
+  "frames": 1930,
+  "labs": [
+    "IPRL",
+    "RPL",
+    "REAL",
+    "GuptaLab",
+    "PennPAL",
+    "TRI",
+    "ILIAD",
+    "AUTOLab",
+    "RAIL",
+    "CLVR"
+  ],
+  "selected_count": 10,
+  "selection_sha256": "bef24b62edbd8693bd2b6ba350db2f892c856bd1ae3c0e46967d68aac43333b2"
+}

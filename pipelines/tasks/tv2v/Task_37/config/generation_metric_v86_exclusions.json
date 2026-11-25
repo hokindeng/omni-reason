@@ -1,0 +1,52 @@
+{
+  "schema_version": "task37-generation-metric-v86-exclusions/1.0.0",
+  "status": "PASS",
+  "audit_method": "exact S3 VersionId four-endpoint generation-time recomputation",
+  "historical_visible_base_count": 930,
+  "excluded_count": 4,
+  "effective_visible_base_count": 926,
+  "excluded": [
+    {
+      "historical_effective_index": 138,
+      "source_id": "hoyer-col0-8h-2-zenodo-3235784-v1:fov-01:global-repair-block-0002-half-0-block-0006-half-1",
+      "reason": "Input fails frozen non-static SSIM threshold",
+      "measured_input_first_last_ssim": 0.9990257,
+      "maximum_allowed_input_first_last_ssim": 0.999
+    },
+    {
+      "historical_effective_index": 264,
+      "source_id": "hoyer-ago7-complementation-zenodo-1322154-v1:fov-01:global-repair-block-0001-half-1-block-0003-half-1",
+      "reason": "full visible-growth delta is below frozen minimum",
+      "measured_full_green_delta": 0.03500705295138889,
+      "minimum_allowed_full_green_delta": 0.04
+    },
+    {
+      "historical_effective_index": 343,
+      "source_id": "hoyer-ago7-complementation-zenodo-1322154-v1:fov-12:global-repair-block-0000-half-1-block-0006-half-0",
+      "reason": "Input fails frozen non-static SSIM threshold",
+      "measured_input_first_last_ssim": 0.99901115,
+      "maximum_allowed_input_first_last_ssim": 0.999
+    },
+    {
+      "historical_effective_index": 509,
+      "source_id": "aberystwyth-leaf-evaluation-zenodo-168158-v1:PSI_Tray034:global-repair-block-0013-half-1-block-0030-half-0",
+      "reason": "exact Raw cropped visual-change metrics differ from the frozen inventory",
+      "expected_quality": {
+        "input_first_last_ssim": 0.9975452,
+        "input_first_last_mad": 1.338542,
+        "target_first_last_ssim": 0.99732088,
+        "target_first_last_mad": 1.306966,
+        "full_first_last_ssim": 0.79057874,
+        "full_first_last_mad": 16.381944
+      },
+      "measured_quality": {
+        "input_first_last_ssim": 0.99563073,
+        "input_first_last_mad": 1.823242,
+        "target_first_last_ssim": 0.99570857,
+        "target_first_last_mad": 1.979492,
+        "full_first_last_ssim": 0.77301446,
+        "full_first_last_mad": 21.921658
+      }
+    }
+  ]
+}

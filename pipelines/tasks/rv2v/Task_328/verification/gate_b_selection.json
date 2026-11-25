@@ -1,0 +1,353 @@
+{
+  "schema": "task328-gate-b-selection/1",
+  "source_revision": "2376c2eb477685ac5da47d3b634fbed31c0ccef5",
+  "source_inventory_sha256": "b864ef835946eb68b409b0f59e29d289d46ba93351f80babcc69f9d1792ac613",
+  "scan_cap": 64,
+  "formal_sample_count": 8,
+  "samples": [
+    {
+      "sample_index": 0,
+      "candidate_ordinal": 28563,
+      "source_chunk": "taco/taco_cut__knife__plate_20231020_227/chunk_00",
+      "episode_index": 3,
+      "episode_source_start_frame": 491,
+      "window_start_frame": 65,
+      "window_num_frames": 80,
+      "objects": ["Dark flat tool", "Light board"],
+      "answer_spans": [
+        {
+          "start": 0,
+          "stop": 80,
+          "answers": {
+            "left": {"object": "Light board", "status": "NOT GRASPING"},
+            "right": {"object": "Dark flat tool", "status": "GRASPING"}
+          }
+        }
+      ],
+      "reference_camera": "exo_cam_0",
+      "source_assets": {
+        "ego": {
+          "path": "taco/taco_cut__knife__plate_20231020_227/chunk_00/lerobot/videos/observation.images.ego_cam/chunk-000/file-000.mp4",
+          "bytes": 8299579,
+          "sha256": "0f7d9839861275290e32962895f503faf0f16d2ade233d0582dcab575ee18149"
+        },
+        "reference": {
+          "path": "taco/taco_cut__knife__plate_20231020_227/chunk_00/lerobot/videos/observation.images.exo_cam_0/chunk-000/file-000.mp4",
+          "bytes": 5353597,
+          "sha256": "9ccb27eefe1802a3783fd0a4a0ca2eb08549df1049115c6e9fe24491d8a412b2"
+        }
+      },
+      "strata": {"action": "cut", "scene": "wood-floor-red-wall", "status_pattern": "left-open-right-grasp"},
+      "selection_reason": "Locked prior accepted window; clear asymmetric hand roles and unobstructed grasp evidence.",
+      "visual_review": {
+        "accepted": true,
+        "views": ["ego_cam", "exo_cam_0"],
+        "frames_reviewed": 80,
+        "note": "All frames reviewed; left open hand steadies the board while right fingers remain visibly wrapped around the dark tool."
+      }
+    },
+    {
+      "sample_index": 1,
+      "candidate_ordinal": 56569,
+      "source_chunk": "taco/taco_empty__cup__kettle_20231019_038/chunk_02",
+      "episode_index": 9,
+      "episode_source_start_frame": 2009,
+      "window_start_frame": 60,
+      "window_num_frames": 80,
+      "objects": ["Large pitcher", "Small cup"],
+      "answer_spans": [
+        {
+          "start": 0,
+          "stop": 80,
+          "answers": {
+            "left": {"object": "Large pitcher", "status": "GRASPING"},
+            "right": {"object": "Small cup", "status": "GRASPING"}
+          }
+        }
+      ],
+      "reference_camera": "exo_cam_3",
+      "source_assets": {
+        "ego": {
+          "path": "taco/taco_empty__cup__kettle_20231019_038/chunk_02/lerobot/videos/observation.images.ego_cam/chunk-000/file-000.mp4",
+          "bytes": 12156182,
+          "sha256": "185583b44b8d6f17ff872a28f018d7dd152936fad1295e90b0bb63e3e9346952"
+        },
+        "reference": {
+          "path": "taco/taco_empty__cup__kettle_20231019_038/chunk_02/lerobot/videos/observation.images.exo_cam_3/chunk-000/file-000.mp4",
+          "bytes": 8238692,
+          "sha256": "717342741dd6806c927fc83aaca45e54ac3877dd79132c64e8626f0d051dd11e"
+        }
+      },
+      "strata": {"action": "empty", "scene": "two-container", "status_pattern": "dual-grasp"},
+      "selection_reason": "Locked prior accepted window; both hands have distinct, visible container grasps.",
+      "visual_review": {
+        "accepted": true,
+        "views": ["ego_cam", "exo_cam_3"],
+        "frames_reviewed": 80,
+        "note": "All frames reviewed; left fingers hold the pitcher and right fingers hold the cup throughout the labeled window."
+      }
+    },
+    {
+      "sample_index": 2,
+      "candidate_ordinal": 60912,
+      "source_chunk": "taco/taco_hit__hammer__box_20231031_188/chunk_04",
+      "episode_index": 12,
+      "episode_source_start_frame": 2018,
+      "window_start_frame": 40,
+      "window_num_frames": 80,
+      "objects": ["Green handled tool", "Red tray"],
+      "answer_spans": [
+        {
+          "start": 0,
+          "stop": 80,
+          "answers": {
+            "left": {"object": "Red tray", "status": "GRASPING"},
+            "right": {"object": "Green handled tool", "status": "GRASPING"}
+          }
+        }
+      ],
+      "reference_camera": "exo_cam_0",
+      "source_assets": {
+        "ego": {
+          "path": "taco/taco_hit__hammer__box_20231031_188/chunk_04/lerobot/videos/observation.images.ego_cam/chunk-000/file-000.mp4",
+          "bytes": 8338735,
+          "sha256": "99b41cca9bfc3a6d0281532664848f9b87346ee7aaee4bb57fe512d0fd32d278"
+        },
+        "reference": {
+          "path": "taco/taco_hit__hammer__box_20231031_188/chunk_04/lerobot/videos/observation.images.exo_cam_0/chunk-000/file-000.mp4",
+          "bytes": 6648730,
+          "sha256": "899f496d7bd961dc1986ece51c2cc5d56bcd21e30903c86f23d16cac7ccbfa84"
+        }
+      },
+      "strata": {"action": "hit", "scene": "tool-tray", "status_pattern": "dual-grasp"},
+      "selection_reason": "Locked prior accepted window; auxiliary view resolves the tray-holding hand and tool-holding hand.",
+      "visual_review": {
+        "accepted": true,
+        "views": ["ego_cam", "exo_cam_0"],
+        "frames_reviewed": 80,
+        "note": "All frames reviewed; both hand-object grasps remain formed and visible across the complete window."
+      }
+    },
+    {
+      "sample_index": 3,
+      "candidate_ordinal": 702,
+      "source_chunk": "taco/taco_brush__brush__cup_20231026_001/chunk_00",
+      "episode_index": 2,
+      "episode_source_start_frame": 512,
+      "window_start_frame": 0,
+      "window_num_frames": 80,
+      "objects": ["Brush", "Cup"],
+      "answer_spans": [
+        {
+          "start": 0,
+          "stop": 45,
+          "answers": {
+            "left": {"object": "Cup", "status": "NOT GRASPING"},
+            "right": {"object": "Brush", "status": "NOT GRASPING"}
+          }
+        },
+        {
+          "start": 45,
+          "stop": 80,
+          "answers": {
+            "left": {"object": "Cup", "status": "GRASPING"},
+            "right": {"object": "Brush", "status": "GRASPING"}
+          }
+        }
+      ],
+      "reference_camera": "exo_cam_0",
+      "source_assets": {
+        "ego": {
+          "path": "taco/taco_brush__brush__cup_20231026_001/chunk_00/lerobot/videos/observation.images.ego_cam/chunk-000/file-000.mp4",
+          "bytes": 12675528,
+          "sha256": "e946dc5abfa220b40b2e3c72b18d27e583fcf907bd6733ef61a1cc353a9cbf11"
+        },
+        "reference": {
+          "path": "taco/taco_brush__brush__cup_20231026_001/chunk_00/lerobot/videos/observation.images.exo_cam_0/chunk-000/file-000.mp4",
+          "bytes": 9056187,
+          "sha256": "62a82acbc5e8a4f9fdf35b8d35c7f121d7144249c48b4aedf39a5faf38fb9b7c"
+        }
+      },
+      "strata": {"action": "brush", "scene": "green-floor", "status_pattern": "dual-open-to-dual-grasp"},
+      "selection_reason": "Correction scan; both hands visibly approach their distinct objects and form grasps during the window.",
+      "visual_review": {
+        "accepted": true,
+        "views": ["ego_cam", "exo_cam_0"],
+        "frames_reviewed": 80,
+        "note": "The synchronized views show open hands approaching the cup and brush, followed by visible finger closure around both objects."
+      }
+    },
+    {
+      "sample_index": 4,
+      "candidate_ordinal": 35582,
+      "source_chunk": "taco/taco_dust__brush__bowl_20230927_028/chunk_00",
+      "episode_index": 2,
+      "episode_source_start_frame": 634,
+      "window_start_frame": 60,
+      "window_num_frames": 80,
+      "objects": ["Brush", "Bowl"],
+      "answer_spans": [
+        {
+          "start": 0,
+          "stop": 80,
+          "answers": {
+            "left": {"object": "Bowl", "status": "GRASPING"},
+            "right": {"object": "Brush", "status": "GRASPING"}
+          }
+        }
+      ],
+      "reference_camera": "exo_cam_1",
+      "source_assets": {
+        "ego": {
+          "path": "taco/taco_dust__brush__bowl_20230927_028/chunk_00/lerobot/videos/observation.images.ego_cam/chunk-000/file-000.mp4",
+          "bytes": 17857505,
+          "sha256": "290583db1ffc05d6c9b2a8b843ec79900ee3f6beb93132dc8374c6885bce1589"
+        },
+        "reference": {
+          "path": "taco/taco_dust__brush__bowl_20230927_028/chunk_00/lerobot/videos/observation.images.exo_cam_1/chunk-000/file-000.mp4",
+          "bytes": 11282195,
+          "sha256": "95fb877c0344b4e7cc733c432d6e201df69971ed573af3b25c189ccdcf742904"
+        }
+      },
+      "strata": {"action": "dust", "scene": "blue-floor", "status_pattern": "dual-grasp"},
+      "selection_reason": "Correction scan; the selected auxiliary angle resolves the brush and bowl grasps despite ego-view occlusion.",
+      "visual_review": {
+        "accepted": true,
+        "views": ["ego_cam", "exo_cam_1"],
+        "frames_reviewed": 80,
+        "note": "Across the selected window, the left fingers remain formed around the bowl and the right fingers remain formed around the brush."
+      }
+    },
+    {
+      "sample_index": 5,
+      "candidate_ordinal": 62422,
+      "source_chunk": "taco/taco_measure__ruler__cup_20231104_101/chunk_00",
+      "episode_index": 2,
+      "episode_source_start_frame": 400,
+      "window_start_frame": 0,
+      "window_num_frames": 80,
+      "objects": ["Ruler", "Cup"],
+      "answer_spans": [
+        {
+          "start": 0,
+          "stop": 55,
+          "answers": {
+            "left": {"object": "Cup", "status": "NOT GRASPING"},
+            "right": {"object": "Ruler", "status": "NOT GRASPING"}
+          }
+        },
+        {
+          "start": 55,
+          "stop": 80,
+          "answers": {
+            "left": {"object": "Ruler", "status": "GRASPING"},
+            "right": {"object": "Ruler", "status": "NOT GRASPING"}
+          }
+        }
+      ],
+      "reference_camera": "exo_cam_0",
+      "source_assets": {
+        "ego": {
+          "path": "taco/taco_measure__ruler__cup_20231104_101/chunk_00/lerobot/videos/observation.images.ego_cam/chunk-000/file-000.mp4",
+          "bytes": 12088380,
+          "sha256": "0fd3fa302845f47b61c3174f009b5afb94166f030d1e7f9f3ae71fde190f98e6"
+        },
+        "reference": {
+          "path": "taco/taco_measure__ruler__cup_20231104_101/chunk_00/lerobot/videos/observation.images.exo_cam_0/chunk-000/file-000.mp4",
+          "bytes": 6989358,
+          "sha256": "627fec997af1b89fa86b2a83ee7073b62013ddeca5da385092988e910ad76651"
+        }
+      },
+      "strata": {"action": "measure", "scene": "orange-floor", "status_pattern": "dual-open-to-left-grasp-right-open"},
+      "selection_reason": "Correction review; tracing each arm from the shoulder through the crossing shows the anatomical left hand grasping the ruler while the open right hand remains near the ruler.",
+      "visual_review": {
+        "accepted": true,
+        "views": ["ego_cam", "exo_cam_0"],
+        "frames_reviewed": 80,
+        "note": "Frames 0-54 show open hands near the cup and ruler. From frame 55, shoulder-to-hand tracing through the arm crossing shows the anatomical left hand pinching the ruler; the anatomical right hand stays open near that ruler, and the cup is separate."
+      }
+    },
+    {
+      "sample_index": 6,
+      "candidate_ordinal": 64982,
+      "source_chunk": "taco/taco_pour_in_some__bowl__kettle_20231019_005/chunk_00",
+      "episode_index": 2,
+      "episode_source_start_frame": 418,
+      "window_start_frame": 90,
+      "window_num_frames": 80,
+      "objects": ["Bowl", "Kettle"],
+      "answer_spans": [
+        {
+          "start": 0,
+          "stop": 80,
+          "answers": {
+            "left": {"object": "Bowl", "status": "GRASPING"},
+            "right": {"object": "Kettle", "status": "GRASPING"}
+          }
+        }
+      ],
+      "reference_camera": "exo_cam_0",
+      "source_assets": {
+        "ego": {
+          "path": "taco/taco_pour_in_some__bowl__kettle_20231019_005/chunk_00/lerobot/videos/observation.images.ego_cam/chunk-000/file-000.mp4",
+          "bytes": 12848393,
+          "sha256": "581216d34d9a36d2a998d9f4068b7ebff5048d3486f8203666f21274e3a7d33b"
+        },
+        "reference": {
+          "path": "taco/taco_pour_in_some__bowl__kettle_20231019_005/chunk_00/lerobot/videos/observation.images.exo_cam_0/chunk-000/file-000.mp4",
+          "bytes": 7211406,
+          "sha256": "922503e41dff8cc225939d9ec1fae9fa33960cade870bc3c3e93bf33dfeb7e16"
+        }
+      },
+      "strata": {"action": "pour_in_some", "scene": "yellow-floor", "status_pattern": "dual-grasp"},
+      "selection_reason": "Correction review; shoulder-to-hand tracing in the auxiliary view identifies the anatomical left hand on the bowl and the anatomical right hand on the kettle handle.",
+      "visual_review": {
+        "accepted": true,
+        "views": ["ego_cam", "exo_cam_0"],
+        "frames_reviewed": 80,
+        "note": "Across all 80 frames, the anatomical left hand remains closed around the bowl and the anatomical right hand remains closed around the kettle handle."
+      }
+    },
+    {
+      "sample_index": 7,
+      "candidate_ordinal": 53422,
+      "source_chunk": "taco/taco_empty__bowl__cup_20230930_124/chunk_00",
+      "episode_index": 2,
+      "episode_source_start_frame": 340,
+      "window_start_frame": 40,
+      "window_num_frames": 80,
+      "objects": ["Bowl", "Cup"],
+      "answer_spans": [
+        {
+          "start": 0,
+          "stop": 80,
+          "answers": {
+            "left": {"object": "Cup", "status": "NOT GRASPING"},
+            "right": {"object": "Bowl", "status": "GRASPING"}
+          }
+        }
+      ],
+      "reference_camera": "exo_cam_3",
+      "source_assets": {
+        "ego": {
+          "path": "taco/taco_empty__bowl__cup_20230930_124/chunk_00/lerobot/videos/observation.images.ego_cam/chunk-000/file-000.mp4",
+          "bytes": 8570343,
+          "sha256": "ecbd0fba2f9670d287015c885bd0dc9e0487e39115b1e61e58e8a9f909a3341b"
+        },
+        "reference": {
+          "path": "taco/taco_empty__bowl__cup_20230930_124/chunk_00/lerobot/videos/observation.images.exo_cam_3/chunk-000/file-000.mp4",
+          "bytes": 5271267,
+          "sha256": "1db598d49ffd6a5e9b090b8b3f053ee23978e0bd8ce5e62ee63acd6ca7a7cc7e"
+        }
+      },
+      "strata": {"action": "empty", "scene": "dark-wall", "status_pattern": "left-open-right-grasp"},
+      "selection_reason": "Correction scan; this second empty action uses a distinct chunk, object pair, and asymmetric status trajectory.",
+      "visual_review": {
+        "accepted": true,
+        "views": ["ego_cam", "exo_cam_3"],
+        "frames_reviewed": 80,
+        "note": "The right fingers remain formed around the bowl while the left hand stays open against or near the cup."
+      }
+    }
+  ]
+}

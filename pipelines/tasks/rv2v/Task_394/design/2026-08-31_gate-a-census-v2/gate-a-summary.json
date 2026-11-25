@@ -1,0 +1,27 @@
+{
+  "schema_version": "rv2v-gate-a-source-bundle/1",
+  "task": {
+    "id": "Task_394",
+    "name": "synchronized_stereo_rgb_to_disparity_visualization"
+  },
+  "source_id": "dsec",
+  "inventory_sha256": "5ddfdaaf9c654b91b07d03d629da88968d3f9be2989430e432565ccb58ec9eb0",
+  "census_sha256": "8cd12263933bf8af5e42e23e679f6c73bbc22e0008a2c0f3f3fa6aabd17cd744",
+  "adapter_contract_sha256": "5ea96bfc26904b6d96808f7ee1e5f94d0eb38e01d5871d046b91c5b99868567e",
+  "summary": {
+    "sequence_count": 41,
+    "disparity_frame_count": 26384,
+    "candidate_count": 862,
+    "remainder_frame_count": 524,
+    "archive_bytes": 237393282254,
+    "split_candidate_counts": {
+      "train": 701,
+      "validation": 84,
+      "test": 77
+    }
+  },
+  "full_expected_units": 862,
+  "formal_validation_status": "not-started",
+  "final_status": "not-authorized",
+  "gate_a_bundle_sha256": "315c2965957cc91c0080413678ef577d02fb02d2d56a429a881c39d7c42ae35d"
+}

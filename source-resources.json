@@ -1,0 +1,395 @@
+{
+  "schema": "omni-source-resources/1",
+  "frozen_full_source_manifest_sha256": "1b2130f78b012499963259951a6b32f30e2a1d407ae810d10ec122a9a75c9cfc",
+  "archives": [
+    {
+      "id": "full",
+      "sha256": "920430bc251456d535f581701c8479900b32ae7cf6f08962d6b17d8722b3d051",
+      "bytes": 170636327,
+      "uri": "s3://omni-reason-1/releases/v1.0.0/code/1b2130f78b01/omni-reason-source-1b2130f78b01.tar.gz"
+    },
+    {
+      "id": "results",
+      "sha256": "7501e371db7ab06a3660bf98557be84f162b72b008333b24c39f365807908378",
+      "bytes": 7985336,
+      "uri": "s3://omni-reason-1/releases/v1.0.0/results/1b2130f78b01/omni-reason-paper-results-1b2130f78b01.tar.gz"
+    }
+  ],
+  "files": [
+    {
+      "path": "pipelines/tasks/rv2v/Task_277/_release_vendor/root-audit/2026-08-24_task277-multisource-gate-a/2026-08-24_task277-combined-census.json",
+      "bytes": 3099155,
+      "sha256": "d0f4d6a63a7631203b591803054fcd739941f35d63aba646fc326b977f67e9d7",
+      "group": "tasks",
+      "members": {
+        "full": "omni-reason/pipelines/tasks/rv2v/Task_277/versions/7c0f90022f19/_release_vendor/root-audit/2026-08-24_task277-multisource-gate-a/2026-08-24_task277-combined-census.json"
+      }
+    },
+    {
+      "path": "pipelines/tasks/rv2v/Task_277/_release_vendor/root-audit/2026-08-24_task277-multisource-gate-a/2026-08-24_task277-m3ed-census.json",
+      "bytes": 2439105,
+      "sha256": "97edd7e5a629fc9944772af4cedf412dd34e5c3d5d2b80c35320b17686a515e8",
+      "group": "tasks",
+      "members": {
+        "full": "omni-reason/pipelines/tasks/rv2v/Task_277/versions/7c0f90022f19/_release_vendor/root-audit/2026-08-24_task277-multisource-gate-a/2026-08-24_task277-m3ed-census.json"
+      }
+    },
+    {
+      "path": "pipelines/tasks/rv2v/Task_283/config/source_roster.v1.json",
+      "bytes": 5793173,
+      "sha256": "d34d3357775fa5441b36539eb43596b336387e12f62b2c1caf357f9b6eba4d3e",
+      "group": "tasks",
+      "members": {
+        "full": "omni-reason/pipelines/tasks/rv2v/Task_283/versions/07a78fe13865/config/source_roster.v1.json"
+      }
+    },
+    {
+      "path": "pipelines/tasks/rv2v/Task_284/config/source_roster.v1.json",
+      "bytes": 6344557,
+      "sha256": "b97d9d5f64661f2eb0ec23fb9f129ee1e0cc095e7231f98018eaadf024cc1ce3",
+      "group": "tasks",
+      "members": {
+        "full": "omni-reason/pipelines/tasks/rv2v/Task_284/versions/a433920de85f/config/source_roster.v1.json"
+      }
+    },
+    {
+      "path": "pipelines/tasks/rv2v/Task_337/config/source_inventory.json",
+      "bytes": 17593704,
+      "sha256": "bcc050d2355ebe2048af6a8a460f349a9f4ce2a86bb840e0e7c069894ae67718",
+      "group": "tasks",
+      "members": {
+        "full": "omni-reason/pipelines/tasks/rv2v/Task_337/versions/d942238f8895/config/source_inventory.json"
+      }
+    },
+    {
+      "path": "pipelines/tasks/rv2v/Task_530/config/expanded/candidates.json",
+      "bytes": 6470985,
+      "sha256": "70f5a10f03ea5bb4d62e153954dc3b01e152dc7e42817ae580ab9ce45e34485f",
+      "group": "tasks",
+      "members": {
+        "full": "omni-reason/pipelines/tasks/rv2v/Task_530/versions/fe4b9d0c2d60/config/expanded/candidates.json"
+      }
+    },
+    {
+      "path": "pipelines/tasks/rv2v/Task_588/config/candidates.json",
+      "bytes": 2261677,
+      "sha256": "c29ce46c26e0a45649d088e5cfa274f3dc008899f0923a07b89d3ce41b3f2f89",
+      "group": "tasks",
+      "members": {
+        "full": "omni-reason/pipelines/tasks/rv2v/Task_588/versions/c8cada12cbc2/config/candidates.json"
+      }
+    },
+    {
+      "path": "pipelines/tasks/rv2v/Task_589/config/candidates.json",
+      "bytes": 2203788,
+      "sha256": "5d1e5fcc8775972a98ecce7a7b5005e63e6aa4c07a49c505dc4a3038738bf060",
+      "group": "tasks",
+      "members": {
+        "full": "omni-reason/pipelines/tasks/rv2v/Task_589/versions/369cf162512c/config/candidates.json"
+      }
+    },
+    {
+      "path": "pipelines/tasks/tv2v/Task_151/verification/source_inventory.json.gz",
+      "bytes": 11509576,
+      "sha256": "5d7ef09c5673e1dbfbed84d72c7678d15b79fc37841ba4db7bfa90c22e5fd1fb",
+      "group": "tasks",
+      "members": {
+        "full": "omni-reason/pipelines/tasks/tv2v/Task_151/versions/42696d384276/verification/source_inventory.json.gz"
+      }
+    },
+    {
+      "path": "pipelines/tasks/tv2v/Task_152/verification/source_inventory.json.gz",
+      "bytes": 12106999,
+      "sha256": "68026c7c9dec82bc6a25302f06cf59515bd8b00317ced6598145138752b48991",
+      "group": "tasks",
+      "members": {
+        "full": "omni-reason/pipelines/tasks/tv2v/Task_152/versions/90373945bd49/verification/source_inventory.json.gz"
+      }
+    },
+    {
+      "path": "pipelines/tasks/tv2v/Task_153/verification/source_inventory.json.gz",
+      "bytes": 15583454,
+      "sha256": "53bddf4f0c1bb4663038a3fb29226bbd3cb68fe48fc38d8bcc3d68c74c14dbce",
+      "group": "tasks",
+      "members": {
+        "full": "omni-reason/pipelines/tasks/tv2v/Task_153/versions/cd0f6c2de885/verification/source_inventory.json.gz"
+      }
+    },
+    {
+      "path": "pipelines/tasks/tv2v/Task_154/verification/source_inventory.json.gz",
+      "bytes": 5098077,
+      "sha256": "70e8c44bf6743e04e0745865a49894fc9d71c5c477bb67093da4c59c6e33ce82",
+      "group": "tasks",
+      "members": {
+        "full": "omni-reason/pipelines/tasks/tv2v/Task_154/versions/4cad05683500/verification/source_inventory.json.gz"
+      }
+    },
+    {
+      "path": "pipelines/tasks/tv2v/Task_279/verification/upstream-full-plan-v08.json",
+      "bytes": 27308945,
+      "sha256": "4a8eb77a8283a4ca9b60d5575b764050aeb2f4be9d8ae86d271f163948f78687",
+      "group": "tasks",
+      "members": {
+        "full": "omni-reason/pipelines/tasks/tv2v/Task_279/versions/4febc70c1c0b/verification/upstream-full-plan-v08.json"
+      }
+    },
+    {
+      "path": "pipelines/tasks/tv2v/Task_279/verification/upstream-raw-transfer-plan-v08.json",
+      "bytes": 11723102,
+      "sha256": "32ca74ac0faa89f64c09faf5df7c618ec6ceffd40ba9b811506f87869d6f584a",
+      "group": "tasks",
+      "members": {
+        "full": "omni-reason/pipelines/tasks/tv2v/Task_279/versions/4febc70c1c0b/verification/upstream-raw-transfer-plan-v08.json"
+      }
+    },
+    {
+      "path": "pipelines/tasks/tv2v/Task_289/manifests/selected_manifest_v2.json",
+      "bytes": 15207025,
+      "sha256": "b6cdc726380105a55032373e31a8d3850db6e3980878bbcc74e9cfe357709c93",
+      "group": "tasks",
+      "members": {
+        "full": "omni-reason/pipelines/tasks/tv2v/Task_289/versions/7fec72c6705b/manifests/selected_manifest_v2.json"
+      }
+    },
+    {
+      "path": "pipelines/tasks/tv2v/Task_289/manifests/selected_manifest_v3.json",
+      "bytes": 17506392,
+      "sha256": "b10c8a07f15bd1ac6521b14fead0abde9eba64aa97f7678ce9691898480efb49",
+      "group": "tasks",
+      "members": {
+        "full": "omni-reason/pipelines/tasks/tv2v/Task_289/versions/7fec72c6705b/manifests/selected_manifest_v3.json"
+      }
+    },
+    {
+      "path": "pipelines/tasks/tv2v/Task_309/eval/2026-08-25_annotation-source-audit-v5.json",
+      "bytes": 7323492,
+      "sha256": "8e817c1ca144060c61b05624453f17f2eb5f46916552ac3f0fc67dab6a372e91",
+      "group": "tasks",
+      "members": {
+        "full": "omni-reason/pipelines/tasks/tv2v/Task_309/versions/1fbad2601dd4/eval/2026-08-25_annotation-source-audit-v5.json"
+      }
+    },
+    {
+      "path": "pipelines/tasks/tv2v/Task_349/verification/source_inventory.json.gz",
+      "bytes": 42977858,
+      "sha256": "8a1500eb81fed1a380e8fc70df5777c1b71bb98bb0f00dd5529fd0cda811885b",
+      "group": "tasks",
+      "members": {
+        "full": "omni-reason/pipelines/tasks/tv2v/Task_349/versions/50b8bdc54534/verification/source_inventory.json.gz"
+      }
+    },
+    {
+      "path": "pipelines/tasks/tv2v/Task_36/verification/kaist_full_tar_index_v2.tsv.gz",
+      "bytes": 3740569,
+      "sha256": "b19670754627f2633e0d7481646672fafa7132f7a513ced6b9e5403d3967cf63",
+      "group": "tasks",
+      "members": {
+        "full": "omni-reason/pipelines/tasks/tv2v/Task_36/versions/9ffa182811c2/verification/kaist_full_tar_index_v2.tsv.gz"
+      }
+    },
+    {
+      "path": "pipelines/tasks/tv2v/Task_37/config/chronomagic_full_audit.json",
+      "bytes": 3760484,
+      "sha256": "1441dbb355b25b11866b5869af20467caa42f93bf9a1aba9945d9846279a770d",
+      "group": "tasks",
+      "members": {
+        "full": "omni-reason/pipelines/tasks/tv2v/Task_37/versions/337918b566ad/config/chronomagic_full_audit.json"
+      }
+    },
+    {
+      "path": "pipelines/tasks/tv2v/Task_37/config/chronomagic_materialized_frame_audit.json",
+      "bytes": 5093872,
+      "sha256": "66c34b14815872625723472bebf9fae07f7429ea7ad1e2dd0645e12645f5faf2",
+      "group": "tasks",
+      "members": {
+        "full": "omni-reason/pipelines/tasks/tv2v/Task_37/versions/337918b566ad/config/chronomagic_materialized_frame_audit.json"
+      }
+    },
+    {
+      "path": "pipelines/tasks/tv2v/Task_37/config/pot_slot_continuity_audit.json",
+      "bytes": 5924900,
+      "sha256": "cdae7182a8ba020c2e98366c4d70237d2b1771fc920eb09bc0a135714a1b8e0e",
+      "group": "tasks",
+      "members": {
+        "full": "omni-reason/pipelines/tasks/tv2v/Task_37/versions/337918b566ad/config/pot_slot_continuity_audit.json"
+      }
+    },
+    {
+      "path": "pipelines/tasks/tv2v/Task_37/config/semantic_growth_repair_audit.json",
+      "bytes": 3738908,
+      "sha256": "89340200995f59544d66410ca62df082e3bf49a71bc29ee20da6481fdc988674",
+      "group": "tasks",
+      "members": {
+        "full": "omni-reason/pipelines/tasks/tv2v/Task_37/versions/337918b566ad/config/semantic_growth_repair_audit.json"
+      }
+    },
+    {
+      "path": "pipelines/tasks/tv2v/Task_37/config/sources.json",
+      "bytes": 55002102,
+      "sha256": "7ee19b8901c8aad20f931ea4c7e53f646782e77578abeefb09ee37c2ceac7a34",
+      "group": "tasks",
+      "members": {
+        "full": "omni-reason/pipelines/tasks/tv2v/Task_37/versions/337918b566ad/config/sources.json"
+      }
+    },
+    {
+      "path": "pipelines/tasks/tv2v/Task_37/config/visible_input_repair_audit.json",
+      "bytes": 16270210,
+      "sha256": "6eb1f37f15fef6e9ef05d8b2a0244960ef7a3e9c8d3e409a7009a50b8a98e5af",
+      "group": "tasks",
+      "members": {
+        "full": "omni-reason/pipelines/tasks/tv2v/Task_37/versions/337918b566ad/config/visible_input_repair_audit.json"
+      }
+    },
+    {
+      "path": "pipelines/tasks/tv2v/Task_374/config/frozen-census.json",
+      "bytes": 3631241,
+      "sha256": "7cd744c0cd57473b681179301934c19545e87112ac8d953815142b3ab5a05ac5",
+      "group": "tasks",
+      "members": {
+        "full": "omni-reason/pipelines/tasks/tv2v/Task_374/versions/be8234054475/config/frozen-census.json"
+      }
+    },
+    {
+      "path": "pipelines/tasks/tv2v/Task_396/config/frozen-census.json",
+      "bytes": 3631241,
+      "sha256": "7cd744c0cd57473b681179301934c19545e87112ac8d953815142b3ab5a05ac5",
+      "group": "tasks",
+      "members": {
+        "full": "omni-reason/pipelines/tasks/tv2v/Task_396/versions/95626b780fe2/config/frozen-census.json"
+      }
+    },
+    {
+      "path": "pipelines/tasks/tv2v/Task_40/verification/2026-07-25_task40-shot-continuity-v3-ledger.jsonl",
+      "bytes": 11642125,
+      "sha256": "9565784eab9fb6eb5a4a1416a1360191fec15ce33e86d945395fbe3de7699903",
+      "group": "tasks",
+      "members": {
+        "full": "omni-reason/pipelines/tasks/tv2v/Task_40/versions/8b17eb2dd33f/verification/2026-07-25_task40-shot-continuity-v3-ledger.jsonl"
+      }
+    },
+    {
+      "path": "pipelines/tasks/tv2v/Task_433/source_manifests/kit_bindings.json",
+      "bytes": 19050149,
+      "sha256": "ea637381d6ac6033388fd00058eafa15d6b1e58c80a8f99cb96290a344d5e8e4",
+      "group": "tasks",
+      "members": {
+        "full": "omni-reason/pipelines/tasks/tv2v/Task_433/versions/174e9b9900c4/source_manifests/kit_bindings.json"
+      }
+    },
+    {
+      "path": "pipelines/tasks/tv2v/Task_444/verification/gate_b_source_inventory.json.gz",
+      "bytes": 11361353,
+      "sha256": "88716f7e26cf8ab2b3f505156b2bc387e02e3bc5907a5d39de31ee49ed091a3c",
+      "group": "tasks",
+      "members": {
+        "full": "omni-reason/pipelines/tasks/tv2v/Task_444/versions/54330fb7e968/verification/gate_b_source_inventory.json.gz"
+      }
+    },
+    {
+      "path": "pipelines/tasks/tv2v/Task_445/source_manifests/2026-09-03_refvideo6m-weather-inventory.json.gz",
+      "bytes": 6448324,
+      "sha256": "5df1f0297bd837ff6877ea8225b105c4156cd8f49f3bd30884e1f03ebc4c249a",
+      "group": "tasks",
+      "members": {
+        "full": "omni-reason/pipelines/tasks/tv2v/Task_445/versions/f18ad18edd06/source_manifests/2026-09-03_refvideo6m-weather-inventory.json.gz"
+      }
+    },
+    {
+      "path": "pipelines/tasks/tv2v/Task_474/manifests/full_source_roster_v2.json",
+      "bytes": 10496098,
+      "sha256": "9e42218c1386174ae3d34cde66c48931f97f3e15c6ed1a6121d83f6f7b974ba4",
+      "group": "tasks",
+      "members": {
+        "full": "omni-reason/pipelines/tasks/tv2v/Task_474/versions/008e28dcc23b/manifests/full_source_roster_v2.json"
+      }
+    },
+    {
+      "path": "pipelines/tasks/tv2v/Task_475/source_manifests/2026-09-11_boreas_9f_inventory.json.gz",
+      "bytes": 6657877,
+      "sha256": "498d554e8a82618a4049d0378efe0e4ca674725f8d53119cce063a2cf3811c1f",
+      "group": "tasks",
+      "members": {
+        "full": "omni-reason/pipelines/tasks/tv2v/Task_475/versions/7197b48f2ece/source_manifests/2026-09-11_boreas_9f_inventory.json.gz"
+      }
+    },
+    {
+      "path": "pipelines/tasks/tv2v/Task_477/verification/full_census.csv",
+      "bytes": 2302701,
+      "sha256": "0d3ceaea1ca108a18d0b34f5eef649a1c033ce7389f1f437530c773dd5fbf4fa",
+      "group": "tasks",
+      "members": {
+        "full": "omni-reason/pipelines/tasks/tv2v/Task_477/versions/d1cfc275d63d/verification/full_census.csv"
+      }
+    },
+    {
+      "path": "pipelines/tasks/tv2v/Task_674/source_inventory.json",
+      "bytes": 12284402,
+      "sha256": "4eed48d5302b02ca37709ce4a2738cc18629a2547094386d49aa4272b805ddb5",
+      "group": "tasks",
+      "members": {
+        "full": "omni-reason/pipelines/tasks/tv2v/Task_674/versions/6db3b55838df/source_inventory.json"
+      }
+    },
+    {
+      "path": "paper/results/data/closed-mini-source-bindings.json",
+      "bytes": 2731407,
+      "sha256": "507bca3c3380eadc4bb783b9c99556023592e984be04cbfd130cef3f021d7605",
+      "group": "results",
+      "members": {
+        "full": "omni-reason/results/paper/data/closed-mini-source-bindings.json",
+        "results": "paper/data/closed-mini-source-bindings.json"
+      }
+    },
+    {
+      "path": "paper/results/data/external-per-video.json",
+      "bytes": 5298248,
+      "sha256": "38051cdc2250417cefa484b97789afdc32bb4d9665d76964f987741f5f632f38",
+      "group": "results",
+      "members": {
+        "full": "omni-reason/results/paper/data/external-per-video.json",
+        "results": "paper/data/external-per-video.json"
+      }
+    },
+    {
+      "path": "paper/results/data/raw-judgments.csv",
+      "bytes": 2142953,
+      "sha256": "93a7a883c4fcb1854854698402bff95441840e1ca49ddf505f5b4a23b4045361",
+      "group": "results",
+      "members": {
+        "full": "omni-reason/results/paper/data/raw-judgments.csv",
+        "results": "paper/data/raw-judgments.csv"
+      }
+    },
+    {
+      "path": "paper/results/data/training-psnr-per-sample.csv",
+      "bytes": 7692680,
+      "sha256": "3b7511a128b64ed8734bcdbb614ca8f3a630774aa5affbbb3d84c898753416bb",
+      "group": "results",
+      "members": {
+        "full": "omni-reason/results/paper/data/training-psnr-per-sample.csv",
+        "results": "paper/data/training-psnr-per-sample.csv"
+      }
+    },
+    {
+      "path": "paper/results/data/training-samples.csv",
+      "bytes": 5173009,
+      "sha256": "5eb28720efaddb16b95d0ba23e8fb37f03896a463ee2f8cfec1c2690bcbbb577",
+      "group": "results",
+      "members": {
+        "full": "omni-reason/results/paper/data/training-samples.csv",
+        "results": "paper/data/training-samples.csv"
+      }
+    },
+    {
+      "path": "paper/results/data/validation-per-draw.csv",
+      "bytes": 8610041,
+      "sha256": "17174670fef804bf48b59ef87fd3d336b264606d8b44f9334b6a7095e193e356",
+      "group": "results",
+      "members": {
+        "full": "omni-reason/results/paper/data/validation-per-draw.csv",
+        "results": "paper/data/validation-per-draw.csv"
+      }
+    }
+  ]
+}

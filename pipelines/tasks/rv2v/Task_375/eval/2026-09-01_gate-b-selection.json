@@ -1,0 +1,97 @@
+{
+  "schema": "task375-gate-b-selection/4",
+  "source_manifest": "source_manifests/2026-09-01_vima-data.json",
+  "source_candidate_units": 150000,
+  "expected_full_units": 149451,
+  "selection_policy": "eight risk-weighted fresh-replay-eligible trajectories: all three families, every observed action count from one through seven, the pick retry boundary, the initially-satisfied rearrange boundary, and long odd/even rearrange cases",
+  "records": [
+    {
+      "family": "follow_order",
+      "trajectory_id": "000000",
+      "population_ordinal": 0,
+      "eligible_population_ordinal": 0,
+      "sample_id": "Task_375_prompt_conditioned_robot_subgoal_progress_visualization_000000000",
+      "oracle_action_count": 2,
+      "expected_restore_action_index": null,
+      "strata": ["follow_order", "two_action", "population_start"],
+      "selection_reason": "Covers the fixed two-action imitation family and its population start."
+    },
+    {
+      "family": "pick_in_order_then_restore",
+      "trajectory_id": "000000",
+      "population_ordinal": 50000,
+      "eligible_population_ordinal": 49966,
+      "sample_id": "Task_375_prompt_conditioned_robot_subgoal_progress_visualization_000050000",
+      "oracle_action_count": 3,
+      "expected_restore_action_index": null,
+      "strata": ["pick_in_order_then_restore", "three_action", "restore", "population_start"],
+      "selection_reason": "Covers the fixed three-action ordered-placement and restore family."
+    },
+    {
+      "family": "pick_in_order_then_restore",
+      "trajectory_id": "000146",
+      "population_ordinal": 50146,
+      "eligible_population_ordinal": 50109,
+      "sample_id": "Task_375_prompt_conditioned_robot_subgoal_progress_visualization_000050146",
+      "oracle_action_count": 4,
+      "expected_restore_action_index": null,
+      "strata": ["pick_in_order_then_restore", "four_action", "repeated_oracle_attempt", "semantic_stage_hold"],
+      "selection_reason": "Covers a fresh-replay-eligible repeated oracle attempt and verifies that a retry does not create a fake fourth subgoal."
+    },
+    {
+      "family": "rearrange_then_restore",
+      "trajectory_id": "000000",
+      "population_ordinal": 100000,
+      "eligible_population_ordinal": 99571,
+      "sample_id": "Task_375_prompt_conditioned_robot_subgoal_progress_visualization_000100000",
+      "oracle_action_count": 4,
+      "expected_restore_action_index": 2,
+      "strata": ["rearrange_then_restore", "four_action", "even_action_count", "multi_object_restore"],
+      "selection_reason": "Covers the four-action rearrange/restore case and the family population start."
+    },
+    {
+      "family": "rearrange_then_restore",
+      "trajectory_id": "000004",
+      "population_ordinal": 100004,
+      "eligible_population_ordinal": 99575,
+      "sample_id": "Task_375_prompt_conditioned_robot_subgoal_progress_visualization_000100004",
+      "oracle_action_count": 6,
+      "expected_restore_action_index": 3,
+      "strata": ["rearrange_then_restore", "six_action", "even_action_count", "multi_object_restore"],
+      "selection_reason": "Covers the longest even released sequence and three-object restoration."
+    },
+    {
+      "family": "rearrange_then_restore",
+      "trajectory_id": "000280",
+      "population_ordinal": 100280,
+      "eligible_population_ordinal": 99850,
+      "sample_id": "Task_375_prompt_conditioned_robot_subgoal_progress_visualization_000100280",
+      "oracle_action_count": 5,
+      "expected_restore_action_index": 3,
+      "strata": ["rearrange_then_restore", "five_action", "odd_action_count", "repeated_oracle_attempt"],
+      "selection_reason": "Covers a five-action replay in which the restore boundary cannot be inferred by halving the action count."
+    },
+    {
+      "family": "rearrange_then_restore",
+      "trajectory_id": "000610",
+      "population_ordinal": 100610,
+      "eligible_population_ordinal": 100180,
+      "sample_id": "Task_375_prompt_conditioned_robot_subgoal_progress_visualization_000100610",
+      "oracle_action_count": 7,
+      "expected_restore_action_index": 3,
+      "strata": ["rearrange_then_restore", "seven_action", "odd_action_count", "repeated_oracle_attempt"],
+      "selection_reason": "Covers the longest released seven-action replay and its replay-derived restore boundary."
+    },
+    {
+      "family": "rearrange_then_restore",
+      "trajectory_id": "007604",
+      "population_ordinal": 107604,
+      "eligible_population_ordinal": 107148,
+      "sample_id": "Task_375_prompt_conditioned_robot_subgoal_progress_visualization_000107604",
+      "oracle_action_count": 1,
+      "expected_restore_action_index": 0,
+      "strata": ["rearrange_then_restore", "one_action", "initial_arrangement_satisfied", "restore_boundary_zero"],
+      "selection_reason": "Covers the rare one-action case where reset already satisfies the arrangement and the only released action restores the layout."
+    }
+  ]
+}

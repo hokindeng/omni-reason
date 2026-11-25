@@ -1,0 +1,12 @@
+# Formal Gate B Validation environment: CPython 3.12.13, macOS arm64.
+# Regenerate only as a deliberate reproducibility change and bind the new digest in the run manifest.
+boto3==1.43.59
+botocore==1.43.59
+h5py==3.16.0
+hickle==5.0.3
+jmespath==1.1.0
+numpy==2.5.1
+python-dateutil==2.9.0.post0
+s3transfer==0.19.2
+six==1.17.0
+urllib3==2.7.0

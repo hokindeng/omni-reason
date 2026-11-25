@@ -1,0 +1,2 @@
+# Python standard library only.
+# Runtime system dependencies: ffmpeg and ffprobe.

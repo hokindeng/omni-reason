@@ -1,0 +1,62 @@
+{
+  "schema_version": "task305-tartanair-population-receipt/2",
+  "task_id": "Task_305",
+  "source_family": "tartanair_v2",
+  "manifest_sha256": "2d8c1f2e8821b1245842a70c8587bec6304e4abb0ff80924e70f059ea5b1fff3",
+  "population_sha256": "d8ac2495cee1496d9ba106bfe96bd3be733e44775ca23c6a4e2dde7952c07e42",
+  "population_census_file_sha256": "731621d88e101361c272a53686a16c64ce6f61ebff4db2284a58794702aa9a82",
+  "archive_count": 148,
+  "eligible_count": 1122,
+  "excluded_count": 0,
+  "detector_sha256": [
+    "011f8f66c8250c9654da29859674b30ee66c6339d1cbace7ca476591269b251f"
+  ],
+  "gate_b_cohort": [
+    {
+      "difficulty": "Data_easy",
+      "logical_id": "Downtown/Data_easy/P004/lcam_front",
+      "risk_stratum": "privacy_candidates"
+    },
+    {
+      "difficulty": "Data_easy",
+      "logical_id": "RetroOffice/Data_easy/P003/lcam_front",
+      "risk_stratum": "minimum_planar_span"
+    },
+    {
+      "difficulty": "Data_easy",
+      "logical_id": "TerrainBlending/Data_easy/P000/lcam_front",
+      "risk_stratum": "maximum_planar_path_length"
+    },
+    {
+      "difficulty": "Data_easy",
+      "logical_id": "GreatMarsh/Data_easy/P000/lcam_front",
+      "risk_stratum": "maximum_archive_bytes"
+    },
+    {
+      "difficulty": "Data_hard",
+      "logical_id": "OldTownWinter/Data_hard/P002/lcam_front",
+      "risk_stratum": "privacy_candidates"
+    },
+    {
+      "difficulty": "Data_hard",
+      "logical_id": "ArchVizTinyHouseDay/Data_hard/P000/lcam_front",
+      "risk_stratum": "minimum_planar_span"
+    },
+    {
+      "difficulty": "Data_hard",
+      "logical_id": "BrushifyMoon/Data_hard/P002/lcam_front",
+      "risk_stratum": "maximum_planar_path_length"
+    },
+    {
+      "difficulty": "Data_hard",
+      "logical_id": "ForestEnv/Data_hard/P000/lcam_front",
+      "risk_stratum": "maximum_archive_bytes"
+    }
+  ],
+  "privacy_human_review": null,
+  "engineering_publication_audit": {
+    "record_path": "eval/2026-09-14_agent-publication-audit.json",
+    "record_sha256": "580d00e137eab98fc119888d2eedf8d4064f0d847031f2abf8dfa9eb6a2c6da8"
+  },
+  "status": "PASS"
+}

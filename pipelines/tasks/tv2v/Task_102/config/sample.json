@@ -1,0 +1,57 @@
+{
+  "pipeline_version": "1.1.0",
+  "raw_s3_prefix": "s3://__OMNI_TV2V_BUCKET__/raw/taxonomy/Task_102_near_field_obstacle_warning_data-pipeline/",
+  "source_archives": [
+    {
+      "sequence": "freiburg3_cabinet",
+      "key": "rgbd_dataset_freiburg3_cabinet.tgz",
+      "bytes": 507027217,
+      "sha256": "2689527652c3443b373c2c016125210baba32192566cce76a1d5f04f7c0ba1d4",
+      "version_id": "SskMbQRVgSBbDMKUHy.9XsoupezoS56t"
+    },
+    {
+      "sequence": "freiburg3_structure_notexture_near",
+      "key": "rgbd_dataset_freiburg3_structure_notexture_near.tgz",
+      "bytes": 432202427,
+      "sha256": "8de8aec62a63f4dab25a2e976e9de147293f14cfd6d19fc1a62464323d3725d1",
+      "version_id": "gZpAC0oNP6Ow7Ubi0lIpXT6GRVz83NHe"
+    }
+  ],
+  "fps": 10,
+  "frames_per_sample": 120,
+  "window_stride_frames": 15,
+  "per_source_cap": 16,
+  "grid_step_s": 0.1,
+  "grid_origin": "first-rgb",
+  "max_grid_to_rgb_delta_s": 0.05,
+  "max_association_delta_s": 0.02,
+  "future_horizon_s": 0.8,
+  "future_relative_to": "rgb",
+  "warning_distance_m": 1.2,
+  "depth_scale_units_per_m": 5000.0,
+  "opacity": 0.48,
+  "projection_rasterization": "bilinear-splat-2x2",
+  "minimum_splat_weight": 0.05,
+  "z_buffer_surface_tolerance_m": 0.02,
+  "intrinsics": {
+    "fx": 535.4,
+    "fy": 539.2,
+    "cx": 320.1,
+    "cy": 247.6
+  },
+  "risk_anchors_m_rgb": [
+    {
+      "distance_m": 0.6,
+      "rgb": [255, 0, 0]
+    },
+    {
+      "distance_m": 0.9,
+      "rgb": [255, 255, 0]
+    },
+    {
+      "distance_m": 1.2,
+      "rgb": [0, 255, 0]
+    }
+  ],
+  "prompt": "Using the current RGB video, visualize scene regions that will be within 1.2 m after 0.8 seconds as a green-to-yellow-to-red future occupancy overlay reprojected into the current view; green is farther, yellow intermediate, and red closest."
+}

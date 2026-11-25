@@ -1,0 +1,6865 @@
+{
+  "schema_version": "task10-candidate-plan/1.0",
+  "workflow": "engineering-workflow/2.0.4",
+  "task": "Task_10_sports_analysis",
+  "status": "gate_a_approved_preimplementation_plan_not_eligible_manifest",
+  "candidate_count": 856,
+  "candidate_list_sha256": "9da273945c0c006cf959e64b9e064869046dc7a8095a205d4d4a7a5fd1f2a049",
+  "distribution": {
+    "skillcorner/matches": 10,
+    "soccertrack/top_view": 360,
+    "soccertrack/wide_view": 396,
+    "sportsmot/train": 45,
+    "sportsmot/val": 45
+  },
+  "candidates": [
+    {
+      "source": "skillcorner",
+      "split": "matches",
+      "unit_id": "1886347",
+      "window_start": null,
+      "window_end": null,
+      "candidate_plan_index": 0
+    },
+    {
+      "source": "skillcorner",
+      "split": "matches",
+      "unit_id": "1899585",
+      "window_start": null,
+      "window_end": null,
+      "candidate_plan_index": 1
+    },
+    {
+      "source": "skillcorner",
+      "split": "matches",
+      "unit_id": "1925299",
+      "window_start": null,
+      "window_end": null,
+      "candidate_plan_index": 2
+    },
+    {
+      "source": "skillcorner",
+      "split": "matches",
+      "unit_id": "1953632",
+      "window_start": null,
+      "window_end": null,
+      "candidate_plan_index": 3
+    },
+    {
+      "source": "skillcorner",
+      "split": "matches",
+      "unit_id": "1996435",
+      "window_start": null,
+      "window_end": null,
+      "candidate_plan_index": 4
+    },
+    {
+      "source": "skillcorner",
+      "split": "matches",
+      "unit_id": "2006229",
+      "window_start": null,
+      "window_end": null,
+      "candidate_plan_index": 5
+    },
+    {
+      "source": "skillcorner",
+      "split": "matches",
+      "unit_id": "2011166",
+      "window_start": null,
+      "window_end": null,
+      "candidate_plan_index": 6
+    },
+    {
+      "source": "skillcorner",
+      "split": "matches",
+      "unit_id": "2013725",
+      "window_start": null,
+      "window_end": null,
+      "candidate_plan_index": 7
+    },
+    {
+      "source": "skillcorner",
+      "split": "matches",
+      "unit_id": "2015213",
+      "window_start": null,
+      "window_end": null,
+      "candidate_plan_index": 8
+    },
+    {
+      "source": "skillcorner",
+      "split": "matches",
+      "unit_id": "2017461",
+      "window_start": null,
+      "window_end": null,
+      "candidate_plan_index": 9
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_0000_0030",
+      "window_start": 1,
+      "window_end": 120,
+      "candidate_plan_index": 10
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_0000_0030",
+      "window_start": 121,
+      "window_end": 240,
+      "candidate_plan_index": 11
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_0000_0030",
+      "window_start": 241,
+      "window_end": 360,
+      "candidate_plan_index": 12
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_0000_0030",
+      "window_start": 361,
+      "window_end": 480,
+      "candidate_plan_index": 13
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_0000_0030",
+      "window_start": 481,
+      "window_end": 600,
+      "candidate_plan_index": 14
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_0000_0030",
+      "window_start": 601,
+      "window_end": 720,
+      "candidate_plan_index": 15
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_0030_0060",
+      "window_start": 1,
+      "window_end": 120,
+      "candidate_plan_index": 16
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_0030_0060",
+      "window_start": 121,
+      "window_end": 240,
+      "candidate_plan_index": 17
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_0030_0060",
+      "window_start": 241,
+      "window_end": 360,
+      "candidate_plan_index": 18
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_0030_0060",
+      "window_start": 361,
+      "window_end": 480,
+      "candidate_plan_index": 19
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_0030_0060",
+      "window_start": 481,
+      "window_end": 600,
+      "candidate_plan_index": 20
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_0030_0060",
+      "window_start": 601,
+      "window_end": 720,
+      "candidate_plan_index": 21
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_0060_0090",
+      "window_start": 1,
+      "window_end": 120,
+      "candidate_plan_index": 22
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_0060_0090",
+      "window_start": 121,
+      "window_end": 240,
+      "candidate_plan_index": 23
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_0060_0090",
+      "window_start": 241,
+      "window_end": 360,
+      "candidate_plan_index": 24
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_0060_0090",
+      "window_start": 361,
+      "window_end": 480,
+      "candidate_plan_index": 25
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_0060_0090",
+      "window_start": 481,
+      "window_end": 600,
+      "candidate_plan_index": 26
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_0060_0090",
+      "window_start": 601,
+      "window_end": 720,
+      "candidate_plan_index": 27
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_0090_0120",
+      "window_start": 1,
+      "window_end": 120,
+      "candidate_plan_index": 28
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_0090_0120",
+      "window_start": 121,
+      "window_end": 240,
+      "candidate_plan_index": 29
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_0090_0120",
+      "window_start": 241,
+      "window_end": 360,
+      "candidate_plan_index": 30
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_0090_0120",
+      "window_start": 361,
+      "window_end": 480,
+      "candidate_plan_index": 31
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_0090_0120",
+      "window_start": 481,
+      "window_end": 600,
+      "candidate_plan_index": 32
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_0090_0120",
+      "window_start": 601,
+      "window_end": 720,
+      "candidate_plan_index": 33
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_0120_0150",
+      "window_start": 1,
+      "window_end": 120,
+      "candidate_plan_index": 34
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_0120_0150",
+      "window_start": 121,
+      "window_end": 240,
+      "candidate_plan_index": 35
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_0120_0150",
+      "window_start": 241,
+      "window_end": 360,
+      "candidate_plan_index": 36
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_0120_0150",
+      "window_start": 361,
+      "window_end": 480,
+      "candidate_plan_index": 37
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_0120_0150",
+      "window_start": 481,
+      "window_end": 600,
+      "candidate_plan_index": 38
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_0120_0150",
+      "window_start": 601,
+      "window_end": 720,
+      "candidate_plan_index": 39
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_0150_0180",
+      "window_start": 1,
+      "window_end": 120,
+      "candidate_plan_index": 40
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_0150_0180",
+      "window_start": 121,
+      "window_end": 240,
+      "candidate_plan_index": 41
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_0150_0180",
+      "window_start": 241,
+      "window_end": 360,
+      "candidate_plan_index": 42
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_0150_0180",
+      "window_start": 361,
+      "window_end": 480,
+      "candidate_plan_index": 43
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_0150_0180",
+      "window_start": 481,
+      "window_end": 600,
+      "candidate_plan_index": 44
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_0150_0180",
+      "window_start": 601,
+      "window_end": 720,
+      "candidate_plan_index": 45
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_0180_0210",
+      "window_start": 1,
+      "window_end": 120,
+      "candidate_plan_index": 46
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_0180_0210",
+      "window_start": 121,
+      "window_end": 240,
+      "candidate_plan_index": 47
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_0180_0210",
+      "window_start": 241,
+      "window_end": 360,
+      "candidate_plan_index": 48
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_0180_0210",
+      "window_start": 361,
+      "window_end": 480,
+      "candidate_plan_index": 49
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_0180_0210",
+      "window_start": 481,
+      "window_end": 600,
+      "candidate_plan_index": 50
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_0180_0210",
+      "window_start": 601,
+      "window_end": 720,
+      "candidate_plan_index": 51
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_0210_0240",
+      "window_start": 1,
+      "window_end": 120,
+      "candidate_plan_index": 52
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_0210_0240",
+      "window_start": 121,
+      "window_end": 240,
+      "candidate_plan_index": 53
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_0210_0240",
+      "window_start": 241,
+      "window_end": 360,
+      "candidate_plan_index": 54
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_0210_0240",
+      "window_start": 361,
+      "window_end": 480,
+      "candidate_plan_index": 55
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_0210_0240",
+      "window_start": 481,
+      "window_end": 600,
+      "candidate_plan_index": 56
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_0210_0240",
+      "window_start": 601,
+      "window_end": 720,
+      "candidate_plan_index": 57
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_0240_0270",
+      "window_start": 1,
+      "window_end": 120,
+      "candidate_plan_index": 58
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_0240_0270",
+      "window_start": 121,
+      "window_end": 240,
+      "candidate_plan_index": 59
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_0240_0270",
+      "window_start": 241,
+      "window_end": 360,
+      "candidate_plan_index": 60
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_0240_0270",
+      "window_start": 361,
+      "window_end": 480,
+      "candidate_plan_index": 61
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_0240_0270",
+      "window_start": 481,
+      "window_end": 600,
+      "candidate_plan_index": 62
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_0240_0270",
+      "window_start": 601,
+      "window_end": 720,
+      "candidate_plan_index": 63
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_0270_0300",
+      "window_start": 1,
+      "window_end": 120,
+      "candidate_plan_index": 64
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_0270_0300",
+      "window_start": 121,
+      "window_end": 240,
+      "candidate_plan_index": 65
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_0270_0300",
+      "window_start": 241,
+      "window_end": 360,
+      "candidate_plan_index": 66
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_0270_0300",
+      "window_start": 361,
+      "window_end": 480,
+      "candidate_plan_index": 67
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_0270_0300",
+      "window_start": 481,
+      "window_end": 600,
+      "candidate_plan_index": 68
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_0270_0300",
+      "window_start": 601,
+      "window_end": 720,
+      "candidate_plan_index": 69
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_0300_0330",
+      "window_start": 1,
+      "window_end": 120,
+      "candidate_plan_index": 70
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_0300_0330",
+      "window_start": 121,
+      "window_end": 240,
+      "candidate_plan_index": 71
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_0300_0330",
+      "window_start": 241,
+      "window_end": 360,
+      "candidate_plan_index": 72
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_0300_0330",
+      "window_start": 361,
+      "window_end": 480,
+      "candidate_plan_index": 73
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_0300_0330",
+      "window_start": 481,
+      "window_end": 600,
+      "candidate_plan_index": 74
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_0300_0330",
+      "window_start": 601,
+      "window_end": 720,
+      "candidate_plan_index": 75
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_0330_0360",
+      "window_start": 1,
+      "window_end": 120,
+      "candidate_plan_index": 76
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_0330_0360",
+      "window_start": 121,
+      "window_end": 240,
+      "candidate_plan_index": 77
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_0330_0360",
+      "window_start": 241,
+      "window_end": 360,
+      "candidate_plan_index": 78
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_0330_0360",
+      "window_start": 361,
+      "window_end": 480,
+      "candidate_plan_index": 79
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_0330_0360",
+      "window_start": 481,
+      "window_end": 600,
+      "candidate_plan_index": 80
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_0330_0360",
+      "window_start": 601,
+      "window_end": 720,
+      "candidate_plan_index": 81
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_0360_0390",
+      "window_start": 1,
+      "window_end": 120,
+      "candidate_plan_index": 82
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_0360_0390",
+      "window_start": 121,
+      "window_end": 240,
+      "candidate_plan_index": 83
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_0360_0390",
+      "window_start": 241,
+      "window_end": 360,
+      "candidate_plan_index": 84
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_0360_0390",
+      "window_start": 361,
+      "window_end": 480,
+      "candidate_plan_index": 85
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_0360_0390",
+      "window_start": 481,
+      "window_end": 600,
+      "candidate_plan_index": 86
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_0360_0390",
+      "window_start": 601,
+      "window_end": 720,
+      "candidate_plan_index": 87
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_0390_0420",
+      "window_start": 1,
+      "window_end": 120,
+      "candidate_plan_index": 88
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_0390_0420",
+      "window_start": 121,
+      "window_end": 240,
+      "candidate_plan_index": 89
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_0390_0420",
+      "window_start": 241,
+      "window_end": 360,
+      "candidate_plan_index": 90
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_0390_0420",
+      "window_start": 361,
+      "window_end": 480,
+      "candidate_plan_index": 91
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_0390_0420",
+      "window_start": 481,
+      "window_end": 600,
+      "candidate_plan_index": 92
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_0390_0420",
+      "window_start": 601,
+      "window_end": 720,
+      "candidate_plan_index": 93
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_0420_0450",
+      "window_start": 1,
+      "window_end": 120,
+      "candidate_plan_index": 94
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_0420_0450",
+      "window_start": 121,
+      "window_end": 240,
+      "candidate_plan_index": 95
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_0420_0450",
+      "window_start": 241,
+      "window_end": 360,
+      "candidate_plan_index": 96
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_0420_0450",
+      "window_start": 361,
+      "window_end": 480,
+      "candidate_plan_index": 97
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_0420_0450",
+      "window_start": 481,
+      "window_end": 600,
+      "candidate_plan_index": 98
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_0420_0450",
+      "window_start": 601,
+      "window_end": 720,
+      "candidate_plan_index": 99
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_0450_0480",
+      "window_start": 1,
+      "window_end": 120,
+      "candidate_plan_index": 100
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_0450_0480",
+      "window_start": 121,
+      "window_end": 240,
+      "candidate_plan_index": 101
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_0450_0480",
+      "window_start": 241,
+      "window_end": 360,
+      "candidate_plan_index": 102
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_0450_0480",
+      "window_start": 361,
+      "window_end": 480,
+      "candidate_plan_index": 103
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_0450_0480",
+      "window_start": 481,
+      "window_end": 600,
+      "candidate_plan_index": 104
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_0450_0480",
+      "window_start": 601,
+      "window_end": 720,
+      "candidate_plan_index": 105
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_0480_0510",
+      "window_start": 1,
+      "window_end": 120,
+      "candidate_plan_index": 106
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_0480_0510",
+      "window_start": 121,
+      "window_end": 240,
+      "candidate_plan_index": 107
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_0480_0510",
+      "window_start": 241,
+      "window_end": 360,
+      "candidate_plan_index": 108
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_0480_0510",
+      "window_start": 361,
+      "window_end": 480,
+      "candidate_plan_index": 109
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_0480_0510",
+      "window_start": 481,
+      "window_end": 600,
+      "candidate_plan_index": 110
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_0480_0510",
+      "window_start": 601,
+      "window_end": 720,
+      "candidate_plan_index": 111
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_0510_0540",
+      "window_start": 1,
+      "window_end": 120,
+      "candidate_plan_index": 112
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_0510_0540",
+      "window_start": 121,
+      "window_end": 240,
+      "candidate_plan_index": 113
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_0510_0540",
+      "window_start": 241,
+      "window_end": 360,
+      "candidate_plan_index": 114
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_0510_0540",
+      "window_start": 361,
+      "window_end": 480,
+      "candidate_plan_index": 115
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_0510_0540",
+      "window_start": 481,
+      "window_end": 600,
+      "candidate_plan_index": 116
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_0510_0540",
+      "window_start": 601,
+      "window_end": 720,
+      "candidate_plan_index": 117
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_0540_0570",
+      "window_start": 1,
+      "window_end": 120,
+      "candidate_plan_index": 118
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_0540_0570",
+      "window_start": 121,
+      "window_end": 240,
+      "candidate_plan_index": 119
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_0540_0570",
+      "window_start": 241,
+      "window_end": 360,
+      "candidate_plan_index": 120
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_0540_0570",
+      "window_start": 361,
+      "window_end": 480,
+      "candidate_plan_index": 121
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_0540_0570",
+      "window_start": 481,
+      "window_end": 600,
+      "candidate_plan_index": 122
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_0540_0570",
+      "window_start": 601,
+      "window_end": 720,
+      "candidate_plan_index": 123
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_0570_0600",
+      "window_start": 1,
+      "window_end": 120,
+      "candidate_plan_index": 124
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_0570_0600",
+      "window_start": 121,
+      "window_end": 240,
+      "candidate_plan_index": 125
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_0570_0600",
+      "window_start": 241,
+      "window_end": 360,
+      "candidate_plan_index": 126
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_0570_0600",
+      "window_start": 361,
+      "window_end": 480,
+      "candidate_plan_index": 127
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_0570_0600",
+      "window_start": 481,
+      "window_end": 600,
+      "candidate_plan_index": 128
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_0570_0600",
+      "window_start": 601,
+      "window_end": 720,
+      "candidate_plan_index": 129
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_0600_0630",
+      "window_start": 1,
+      "window_end": 120,
+      "candidate_plan_index": 130
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_0600_0630",
+      "window_start": 121,
+      "window_end": 240,
+      "candidate_plan_index": 131
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_0600_0630",
+      "window_start": 241,
+      "window_end": 360,
+      "candidate_plan_index": 132
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_0600_0630",
+      "window_start": 361,
+      "window_end": 480,
+      "candidate_plan_index": 133
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_0600_0630",
+      "window_start": 481,
+      "window_end": 600,
+      "candidate_plan_index": 134
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_0600_0630",
+      "window_start": 601,
+      "window_end": 720,
+      "candidate_plan_index": 135
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_0630_0660",
+      "window_start": 1,
+      "window_end": 120,
+      "candidate_plan_index": 136
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_0630_0660",
+      "window_start": 121,
+      "window_end": 240,
+      "candidate_plan_index": 137
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_0630_0660",
+      "window_start": 241,
+      "window_end": 360,
+      "candidate_plan_index": 138
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_0630_0660",
+      "window_start": 361,
+      "window_end": 480,
+      "candidate_plan_index": 139
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_0630_0660",
+      "window_start": 481,
+      "window_end": 600,
+      "candidate_plan_index": 140
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_0630_0660",
+      "window_start": 601,
+      "window_end": 720,
+      "candidate_plan_index": 141
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_0660_0690",
+      "window_start": 1,
+      "window_end": 120,
+      "candidate_plan_index": 142
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_0660_0690",
+      "window_start": 121,
+      "window_end": 240,
+      "candidate_plan_index": 143
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_0660_0690",
+      "window_start": 241,
+      "window_end": 360,
+      "candidate_plan_index": 144
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_0660_0690",
+      "window_start": 361,
+      "window_end": 480,
+      "candidate_plan_index": 145
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_0660_0690",
+      "window_start": 481,
+      "window_end": 600,
+      "candidate_plan_index": 146
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_0660_0690",
+      "window_start": 601,
+      "window_end": 720,
+      "candidate_plan_index": 147
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_0690_0720",
+      "window_start": 1,
+      "window_end": 120,
+      "candidate_plan_index": 148
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_0690_0720",
+      "window_start": 121,
+      "window_end": 240,
+      "candidate_plan_index": 149
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_0690_0720",
+      "window_start": 241,
+      "window_end": 360,
+      "candidate_plan_index": 150
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_0690_0720",
+      "window_start": 361,
+      "window_end": 480,
+      "candidate_plan_index": 151
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_0690_0720",
+      "window_start": 481,
+      "window_end": 600,
+      "candidate_plan_index": 152
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_0690_0720",
+      "window_start": 601,
+      "window_end": 720,
+      "candidate_plan_index": 153
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_0720_0750",
+      "window_start": 1,
+      "window_end": 120,
+      "candidate_plan_index": 154
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_0720_0750",
+      "window_start": 121,
+      "window_end": 240,
+      "candidate_plan_index": 155
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_0720_0750",
+      "window_start": 241,
+      "window_end": 360,
+      "candidate_plan_index": 156
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_0720_0750",
+      "window_start": 361,
+      "window_end": 480,
+      "candidate_plan_index": 157
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_0720_0750",
+      "window_start": 481,
+      "window_end": 600,
+      "candidate_plan_index": 158
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_0720_0750",
+      "window_start": 601,
+      "window_end": 720,
+      "candidate_plan_index": 159
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_0750_0780",
+      "window_start": 1,
+      "window_end": 120,
+      "candidate_plan_index": 160
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_0750_0780",
+      "window_start": 121,
+      "window_end": 240,
+      "candidate_plan_index": 161
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_0750_0780",
+      "window_start": 241,
+      "window_end": 360,
+      "candidate_plan_index": 162
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_0750_0780",
+      "window_start": 361,
+      "window_end": 480,
+      "candidate_plan_index": 163
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_0750_0780",
+      "window_start": 481,
+      "window_end": 600,
+      "candidate_plan_index": 164
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_0750_0780",
+      "window_start": 601,
+      "window_end": 720,
+      "candidate_plan_index": 165
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_0780_0810",
+      "window_start": 1,
+      "window_end": 120,
+      "candidate_plan_index": 166
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_0780_0810",
+      "window_start": 121,
+      "window_end": 240,
+      "candidate_plan_index": 167
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_0780_0810",
+      "window_start": 241,
+      "window_end": 360,
+      "candidate_plan_index": 168
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_0780_0810",
+      "window_start": 361,
+      "window_end": 480,
+      "candidate_plan_index": 169
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_0780_0810",
+      "window_start": 481,
+      "window_end": 600,
+      "candidate_plan_index": 170
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_0780_0810",
+      "window_start": 601,
+      "window_end": 720,
+      "candidate_plan_index": 171
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_0810_0840",
+      "window_start": 1,
+      "window_end": 120,
+      "candidate_plan_index": 172
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_0810_0840",
+      "window_start": 121,
+      "window_end": 240,
+      "candidate_plan_index": 173
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_0810_0840",
+      "window_start": 241,
+      "window_end": 360,
+      "candidate_plan_index": 174
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_0810_0840",
+      "window_start": 361,
+      "window_end": 480,
+      "candidate_plan_index": 175
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_0810_0840",
+      "window_start": 481,
+      "window_end": 600,
+      "candidate_plan_index": 176
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_0810_0840",
+      "window_start": 601,
+      "window_end": 720,
+      "candidate_plan_index": 177
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_0840_0870",
+      "window_start": 1,
+      "window_end": 120,
+      "candidate_plan_index": 178
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_0840_0870",
+      "window_start": 121,
+      "window_end": 240,
+      "candidate_plan_index": 179
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_0840_0870",
+      "window_start": 241,
+      "window_end": 360,
+      "candidate_plan_index": 180
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_0840_0870",
+      "window_start": 361,
+      "window_end": 480,
+      "candidate_plan_index": 181
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_0840_0870",
+      "window_start": 481,
+      "window_end": 600,
+      "candidate_plan_index": 182
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_0840_0870",
+      "window_start": 601,
+      "window_end": 720,
+      "candidate_plan_index": 183
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_0870_0900",
+      "window_start": 1,
+      "window_end": 120,
+      "candidate_plan_index": 184
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_0870_0900",
+      "window_start": 121,
+      "window_end": 240,
+      "candidate_plan_index": 185
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_0870_0900",
+      "window_start": 241,
+      "window_end": 360,
+      "candidate_plan_index": 186
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_0870_0900",
+      "window_start": 361,
+      "window_end": 480,
+      "candidate_plan_index": 187
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_0870_0900",
+      "window_start": 481,
+      "window_end": 600,
+      "candidate_plan_index": 188
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_0870_0900",
+      "window_start": 601,
+      "window_end": 720,
+      "candidate_plan_index": 189
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_0900_0930",
+      "window_start": 1,
+      "window_end": 120,
+      "candidate_plan_index": 190
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_0900_0930",
+      "window_start": 121,
+      "window_end": 240,
+      "candidate_plan_index": 191
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_0900_0930",
+      "window_start": 241,
+      "window_end": 360,
+      "candidate_plan_index": 192
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_0900_0930",
+      "window_start": 361,
+      "window_end": 480,
+      "candidate_plan_index": 193
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_0900_0930",
+      "window_start": 481,
+      "window_end": 600,
+      "candidate_plan_index": 194
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_0900_0930",
+      "window_start": 601,
+      "window_end": 720,
+      "candidate_plan_index": 195
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_0930_0960",
+      "window_start": 1,
+      "window_end": 120,
+      "candidate_plan_index": 196
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_0930_0960",
+      "window_start": 121,
+      "window_end": 240,
+      "candidate_plan_index": 197
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_0930_0960",
+      "window_start": 241,
+      "window_end": 360,
+      "candidate_plan_index": 198
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_0930_0960",
+      "window_start": 361,
+      "window_end": 480,
+      "candidate_plan_index": 199
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_0930_0960",
+      "window_start": 481,
+      "window_end": 600,
+      "candidate_plan_index": 200
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_0930_0960",
+      "window_start": 601,
+      "window_end": 720,
+      "candidate_plan_index": 201
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_0960_0990",
+      "window_start": 1,
+      "window_end": 120,
+      "candidate_plan_index": 202
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_0960_0990",
+      "window_start": 121,
+      "window_end": 240,
+      "candidate_plan_index": 203
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_0960_0990",
+      "window_start": 241,
+      "window_end": 360,
+      "candidate_plan_index": 204
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_0960_0990",
+      "window_start": 361,
+      "window_end": 480,
+      "candidate_plan_index": 205
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_0960_0990",
+      "window_start": 481,
+      "window_end": 600,
+      "candidate_plan_index": 206
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_0960_0990",
+      "window_start": 601,
+      "window_end": 720,
+      "candidate_plan_index": 207
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_0990_1020",
+      "window_start": 1,
+      "window_end": 120,
+      "candidate_plan_index": 208
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_0990_1020",
+      "window_start": 121,
+      "window_end": 240,
+      "candidate_plan_index": 209
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_0990_1020",
+      "window_start": 241,
+      "window_end": 360,
+      "candidate_plan_index": 210
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_0990_1020",
+      "window_start": 361,
+      "window_end": 480,
+      "candidate_plan_index": 211
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_0990_1020",
+      "window_start": 481,
+      "window_end": 600,
+      "candidate_plan_index": 212
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_0990_1020",
+      "window_start": 601,
+      "window_end": 720,
+      "candidate_plan_index": 213
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_1020_1050",
+      "window_start": 1,
+      "window_end": 120,
+      "candidate_plan_index": 214
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_1020_1050",
+      "window_start": 121,
+      "window_end": 240,
+      "candidate_plan_index": 215
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_1020_1050",
+      "window_start": 241,
+      "window_end": 360,
+      "candidate_plan_index": 216
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_1020_1050",
+      "window_start": 361,
+      "window_end": 480,
+      "candidate_plan_index": 217
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_1020_1050",
+      "window_start": 481,
+      "window_end": 600,
+      "candidate_plan_index": 218
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_1020_1050",
+      "window_start": 601,
+      "window_end": 720,
+      "candidate_plan_index": 219
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_1050_1080",
+      "window_start": 1,
+      "window_end": 120,
+      "candidate_plan_index": 220
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_1050_1080",
+      "window_start": 121,
+      "window_end": 240,
+      "candidate_plan_index": 221
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_1050_1080",
+      "window_start": 241,
+      "window_end": 360,
+      "candidate_plan_index": 222
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_1050_1080",
+      "window_start": 361,
+      "window_end": 480,
+      "candidate_plan_index": 223
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_1050_1080",
+      "window_start": 481,
+      "window_end": 600,
+      "candidate_plan_index": 224
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_1050_1080",
+      "window_start": 601,
+      "window_end": 720,
+      "candidate_plan_index": 225
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_1080_1110",
+      "window_start": 1,
+      "window_end": 120,
+      "candidate_plan_index": 226
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_1080_1110",
+      "window_start": 121,
+      "window_end": 240,
+      "candidate_plan_index": 227
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_1080_1110",
+      "window_start": 241,
+      "window_end": 360,
+      "candidate_plan_index": 228
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_1080_1110",
+      "window_start": 361,
+      "window_end": 480,
+      "candidate_plan_index": 229
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_1080_1110",
+      "window_start": 481,
+      "window_end": 600,
+      "candidate_plan_index": 230
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_1080_1110",
+      "window_start": 601,
+      "window_end": 720,
+      "candidate_plan_index": 231
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_1110_1140",
+      "window_start": 1,
+      "window_end": 120,
+      "candidate_plan_index": 232
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_1110_1140",
+      "window_start": 121,
+      "window_end": 240,
+      "candidate_plan_index": 233
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_1110_1140",
+      "window_start": 241,
+      "window_end": 360,
+      "candidate_plan_index": 234
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_1110_1140",
+      "window_start": 361,
+      "window_end": 480,
+      "candidate_plan_index": 235
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_1110_1140",
+      "window_start": 481,
+      "window_end": 600,
+      "candidate_plan_index": 236
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_1110_1140",
+      "window_start": 601,
+      "window_end": 720,
+      "candidate_plan_index": 237
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_1140_1170",
+      "window_start": 1,
+      "window_end": 120,
+      "candidate_plan_index": 238
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_1140_1170",
+      "window_start": 121,
+      "window_end": 240,
+      "candidate_plan_index": 239
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_1140_1170",
+      "window_start": 241,
+      "window_end": 360,
+      "candidate_plan_index": 240
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_1140_1170",
+      "window_start": 361,
+      "window_end": 480,
+      "candidate_plan_index": 241
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_1140_1170",
+      "window_start": 481,
+      "window_end": 600,
+      "candidate_plan_index": 242
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_1140_1170",
+      "window_start": 601,
+      "window_end": 720,
+      "candidate_plan_index": 243
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_1170_1200",
+      "window_start": 1,
+      "window_end": 120,
+      "candidate_plan_index": 244
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_1170_1200",
+      "window_start": 121,
+      "window_end": 240,
+      "candidate_plan_index": 245
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_1170_1200",
+      "window_start": 241,
+      "window_end": 360,
+      "candidate_plan_index": 246
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_1170_1200",
+      "window_start": 361,
+      "window_end": 480,
+      "candidate_plan_index": 247
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_1170_1200",
+      "window_start": 481,
+      "window_end": 600,
+      "candidate_plan_index": 248
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_1170_1200",
+      "window_start": 601,
+      "window_end": 720,
+      "candidate_plan_index": 249
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_1200_1230",
+      "window_start": 1,
+      "window_end": 120,
+      "candidate_plan_index": 250
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_1200_1230",
+      "window_start": 121,
+      "window_end": 240,
+      "candidate_plan_index": 251
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_1200_1230",
+      "window_start": 241,
+      "window_end": 360,
+      "candidate_plan_index": 252
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_1200_1230",
+      "window_start": 361,
+      "window_end": 480,
+      "candidate_plan_index": 253
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_1200_1230",
+      "window_start": 481,
+      "window_end": 600,
+      "candidate_plan_index": 254
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_1200_1230",
+      "window_start": 601,
+      "window_end": 720,
+      "candidate_plan_index": 255
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_1230_1260",
+      "window_start": 1,
+      "window_end": 120,
+      "candidate_plan_index": 256
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_1230_1260",
+      "window_start": 121,
+      "window_end": 240,
+      "candidate_plan_index": 257
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_1230_1260",
+      "window_start": 241,
+      "window_end": 360,
+      "candidate_plan_index": 258
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_1230_1260",
+      "window_start": 361,
+      "window_end": 480,
+      "candidate_plan_index": 259
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_1230_1260",
+      "window_start": 481,
+      "window_end": 600,
+      "candidate_plan_index": 260
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_1230_1260",
+      "window_start": 601,
+      "window_end": 720,
+      "candidate_plan_index": 261
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_1260_1290",
+      "window_start": 1,
+      "window_end": 120,
+      "candidate_plan_index": 262
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_1260_1290",
+      "window_start": 121,
+      "window_end": 240,
+      "candidate_plan_index": 263
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_1260_1290",
+      "window_start": 241,
+      "window_end": 360,
+      "candidate_plan_index": 264
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_1260_1290",
+      "window_start": 361,
+      "window_end": 480,
+      "candidate_plan_index": 265
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_1260_1290",
+      "window_start": 481,
+      "window_end": 600,
+      "candidate_plan_index": 266
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_1260_1290",
+      "window_start": 601,
+      "window_end": 720,
+      "candidate_plan_index": 267
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_1290_1320",
+      "window_start": 1,
+      "window_end": 120,
+      "candidate_plan_index": 268
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_1290_1320",
+      "window_start": 121,
+      "window_end": 240,
+      "candidate_plan_index": 269
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_1290_1320",
+      "window_start": 241,
+      "window_end": 360,
+      "candidate_plan_index": 270
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_1290_1320",
+      "window_start": 361,
+      "window_end": 480,
+      "candidate_plan_index": 271
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_1290_1320",
+      "window_start": 481,
+      "window_end": 600,
+      "candidate_plan_index": 272
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_1290_1320",
+      "window_start": 601,
+      "window_end": 720,
+      "candidate_plan_index": 273
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_1320_1350",
+      "window_start": 1,
+      "window_end": 120,
+      "candidate_plan_index": 274
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_1320_1350",
+      "window_start": 121,
+      "window_end": 240,
+      "candidate_plan_index": 275
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_1320_1350",
+      "window_start": 241,
+      "window_end": 360,
+      "candidate_plan_index": 276
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_1320_1350",
+      "window_start": 361,
+      "window_end": 480,
+      "candidate_plan_index": 277
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_1320_1350",
+      "window_start": 481,
+      "window_end": 600,
+      "candidate_plan_index": 278
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_1320_1350",
+      "window_start": 601,
+      "window_end": 720,
+      "candidate_plan_index": 279
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_1350_1380",
+      "window_start": 1,
+      "window_end": 120,
+      "candidate_plan_index": 280
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_1350_1380",
+      "window_start": 121,
+      "window_end": 240,
+      "candidate_plan_index": 281
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_1350_1380",
+      "window_start": 241,
+      "window_end": 360,
+      "candidate_plan_index": 282
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_1350_1380",
+      "window_start": 361,
+      "window_end": 480,
+      "candidate_plan_index": 283
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_1350_1380",
+      "window_start": 481,
+      "window_end": 600,
+      "candidate_plan_index": 284
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_1350_1380",
+      "window_start": 601,
+      "window_end": 720,
+      "candidate_plan_index": 285
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_1380_1410",
+      "window_start": 1,
+      "window_end": 120,
+      "candidate_plan_index": 286
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_1380_1410",
+      "window_start": 121,
+      "window_end": 240,
+      "candidate_plan_index": 287
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_1380_1410",
+      "window_start": 241,
+      "window_end": 360,
+      "candidate_plan_index": 288
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_1380_1410",
+      "window_start": 361,
+      "window_end": 480,
+      "candidate_plan_index": 289
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_1380_1410",
+      "window_start": 481,
+      "window_end": 600,
+      "candidate_plan_index": 290
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_1380_1410",
+      "window_start": 601,
+      "window_end": 720,
+      "candidate_plan_index": 291
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_1410_1440",
+      "window_start": 1,
+      "window_end": 120,
+      "candidate_plan_index": 292
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_1410_1440",
+      "window_start": 121,
+      "window_end": 240,
+      "candidate_plan_index": 293
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_1410_1440",
+      "window_start": 241,
+      "window_end": 360,
+      "candidate_plan_index": 294
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_1410_1440",
+      "window_start": 361,
+      "window_end": 480,
+      "candidate_plan_index": 295
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_1410_1440",
+      "window_start": 481,
+      "window_end": 600,
+      "candidate_plan_index": 296
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_1410_1440",
+      "window_start": 601,
+      "window_end": 720,
+      "candidate_plan_index": 297
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_1440_1470",
+      "window_start": 1,
+      "window_end": 120,
+      "candidate_plan_index": 298
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_1440_1470",
+      "window_start": 121,
+      "window_end": 240,
+      "candidate_plan_index": 299
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_1440_1470",
+      "window_start": 241,
+      "window_end": 360,
+      "candidate_plan_index": 300
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_1440_1470",
+      "window_start": 361,
+      "window_end": 480,
+      "candidate_plan_index": 301
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_1440_1470",
+      "window_start": 481,
+      "window_end": 600,
+      "candidate_plan_index": 302
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_1440_1470",
+      "window_start": 601,
+      "window_end": 720,
+      "candidate_plan_index": 303
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_1470_1500",
+      "window_start": 1,
+      "window_end": 120,
+      "candidate_plan_index": 304
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_1470_1500",
+      "window_start": 121,
+      "window_end": 240,
+      "candidate_plan_index": 305
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_1470_1500",
+      "window_start": 241,
+      "window_end": 360,
+      "candidate_plan_index": 306
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_1470_1500",
+      "window_start": 361,
+      "window_end": 480,
+      "candidate_plan_index": 307
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_1470_1500",
+      "window_start": 481,
+      "window_end": 600,
+      "candidate_plan_index": 308
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_1470_1500",
+      "window_start": 601,
+      "window_end": 720,
+      "candidate_plan_index": 309
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_1500_1530",
+      "window_start": 1,
+      "window_end": 120,
+      "candidate_plan_index": 310
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_1500_1530",
+      "window_start": 121,
+      "window_end": 240,
+      "candidate_plan_index": 311
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_1500_1530",
+      "window_start": 241,
+      "window_end": 360,
+      "candidate_plan_index": 312
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_1500_1530",
+      "window_start": 361,
+      "window_end": 480,
+      "candidate_plan_index": 313
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_1500_1530",
+      "window_start": 481,
+      "window_end": 600,
+      "candidate_plan_index": 314
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_1500_1530",
+      "window_start": 601,
+      "window_end": 720,
+      "candidate_plan_index": 315
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_1530_1560",
+      "window_start": 1,
+      "window_end": 120,
+      "candidate_plan_index": 316
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_1530_1560",
+      "window_start": 121,
+      "window_end": 240,
+      "candidate_plan_index": 317
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_1530_1560",
+      "window_start": 241,
+      "window_end": 360,
+      "candidate_plan_index": 318
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_1530_1560",
+      "window_start": 361,
+      "window_end": 480,
+      "candidate_plan_index": 319
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_1530_1560",
+      "window_start": 481,
+      "window_end": 600,
+      "candidate_plan_index": 320
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_1530_1560",
+      "window_start": 601,
+      "window_end": 720,
+      "candidate_plan_index": 321
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_1560_1590",
+      "window_start": 1,
+      "window_end": 120,
+      "candidate_plan_index": 322
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_1560_1590",
+      "window_start": 121,
+      "window_end": 240,
+      "candidate_plan_index": 323
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_1560_1590",
+      "window_start": 241,
+      "window_end": 360,
+      "candidate_plan_index": 324
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_1560_1590",
+      "window_start": 361,
+      "window_end": 480,
+      "candidate_plan_index": 325
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_1560_1590",
+      "window_start": 481,
+      "window_end": 600,
+      "candidate_plan_index": 326
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_1560_1590",
+      "window_start": 601,
+      "window_end": 720,
+      "candidate_plan_index": 327
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_1590_1620",
+      "window_start": 1,
+      "window_end": 120,
+      "candidate_plan_index": 328
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_1590_1620",
+      "window_start": 121,
+      "window_end": 240,
+      "candidate_plan_index": 329
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_1590_1620",
+      "window_start": 241,
+      "window_end": 360,
+      "candidate_plan_index": 330
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_1590_1620",
+      "window_start": 361,
+      "window_end": 480,
+      "candidate_plan_index": 331
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_1590_1620",
+      "window_start": 481,
+      "window_end": 600,
+      "candidate_plan_index": 332
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_1590_1620",
+      "window_start": 601,
+      "window_end": 720,
+      "candidate_plan_index": 333
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_1620_1650",
+      "window_start": 1,
+      "window_end": 120,
+      "candidate_plan_index": 334
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_1620_1650",
+      "window_start": 121,
+      "window_end": 240,
+      "candidate_plan_index": 335
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_1620_1650",
+      "window_start": 241,
+      "window_end": 360,
+      "candidate_plan_index": 336
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_1620_1650",
+      "window_start": 361,
+      "window_end": 480,
+      "candidate_plan_index": 337
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_1620_1650",
+      "window_start": 481,
+      "window_end": 600,
+      "candidate_plan_index": 338
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_1620_1650",
+      "window_start": 601,
+      "window_end": 720,
+      "candidate_plan_index": 339
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_1650_1680",
+      "window_start": 1,
+      "window_end": 120,
+      "candidate_plan_index": 340
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_1650_1680",
+      "window_start": 121,
+      "window_end": 240,
+      "candidate_plan_index": 341
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_1650_1680",
+      "window_start": 241,
+      "window_end": 360,
+      "candidate_plan_index": 342
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_1650_1680",
+      "window_start": 361,
+      "window_end": 480,
+      "candidate_plan_index": 343
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_1650_1680",
+      "window_start": 481,
+      "window_end": 600,
+      "candidate_plan_index": 344
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_1650_1680",
+      "window_start": 601,
+      "window_end": 720,
+      "candidate_plan_index": 345
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_1680_1710",
+      "window_start": 1,
+      "window_end": 120,
+      "candidate_plan_index": 346
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_1680_1710",
+      "window_start": 121,
+      "window_end": 240,
+      "candidate_plan_index": 347
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_1680_1710",
+      "window_start": 241,
+      "window_end": 360,
+      "candidate_plan_index": 348
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_1680_1710",
+      "window_start": 361,
+      "window_end": 480,
+      "candidate_plan_index": 349
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_1680_1710",
+      "window_start": 481,
+      "window_end": 600,
+      "candidate_plan_index": 350
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_1680_1710",
+      "window_start": 601,
+      "window_end": 720,
+      "candidate_plan_index": 351
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_1710_1740",
+      "window_start": 1,
+      "window_end": 120,
+      "candidate_plan_index": 352
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_1710_1740",
+      "window_start": 121,
+      "window_end": 240,
+      "candidate_plan_index": 353
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_1710_1740",
+      "window_start": 241,
+      "window_end": 360,
+      "candidate_plan_index": 354
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_1710_1740",
+      "window_start": 361,
+      "window_end": 480,
+      "candidate_plan_index": 355
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_1710_1740",
+      "window_start": 481,
+      "window_end": 600,
+      "candidate_plan_index": 356
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_1710_1740",
+      "window_start": 601,
+      "window_end": 720,
+      "candidate_plan_index": 357
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_1740_1770",
+      "window_start": 1,
+      "window_end": 120,
+      "candidate_plan_index": 358
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_1740_1770",
+      "window_start": 121,
+      "window_end": 240,
+      "candidate_plan_index": 359
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_1740_1770",
+      "window_start": 241,
+      "window_end": 360,
+      "candidate_plan_index": 360
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_1740_1770",
+      "window_start": 361,
+      "window_end": 480,
+      "candidate_plan_index": 361
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_1740_1770",
+      "window_start": 481,
+      "window_end": 600,
+      "candidate_plan_index": 362
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_1740_1770",
+      "window_start": 601,
+      "window_end": 720,
+      "candidate_plan_index": 363
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_1770_1800",
+      "window_start": 1,
+      "window_end": 120,
+      "candidate_plan_index": 364
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_1770_1800",
+      "window_start": 121,
+      "window_end": 240,
+      "candidate_plan_index": 365
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_1770_1800",
+      "window_start": 241,
+      "window_end": 360,
+      "candidate_plan_index": 366
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_1770_1800",
+      "window_start": 361,
+      "window_end": 480,
+      "candidate_plan_index": 367
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_1770_1800",
+      "window_start": 481,
+      "window_end": 600,
+      "candidate_plan_index": 368
+    },
+    {
+      "source": "soccertrack",
+      "split": "top_view",
+      "unit_id": "D_20220220_1_1770_1800",
+      "window_start": 601,
+      "window_end": 720,
+      "candidate_plan_index": 369
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20200220_1_0000_0030",
+      "window_start": 1,
+      "window_end": 120,
+      "candidate_plan_index": 370
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20200220_1_0000_0030",
+      "window_start": 121,
+      "window_end": 240,
+      "candidate_plan_index": 371
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20200220_1_0000_0030",
+      "window_start": 241,
+      "window_end": 360,
+      "candidate_plan_index": 372
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20200220_1_0000_0030",
+      "window_start": 361,
+      "window_end": 480,
+      "candidate_plan_index": 373
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20200220_1_0000_0030",
+      "window_start": 481,
+      "window_end": 600,
+      "candidate_plan_index": 374
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20200220_1_0000_0030",
+      "window_start": 601,
+      "window_end": 720,
+      "candidate_plan_index": 375
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20200220_1_0030_0060",
+      "window_start": 1,
+      "window_end": 120,
+      "candidate_plan_index": 376
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20200220_1_0030_0060",
+      "window_start": 121,
+      "window_end": 240,
+      "candidate_plan_index": 377
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20200220_1_0030_0060",
+      "window_start": 241,
+      "window_end": 360,
+      "candidate_plan_index": 378
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20200220_1_0030_0060",
+      "window_start": 361,
+      "window_end": 480,
+      "candidate_plan_index": 379
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20200220_1_0030_0060",
+      "window_start": 481,
+      "window_end": 600,
+      "candidate_plan_index": 380
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20200220_1_0030_0060",
+      "window_start": 601,
+      "window_end": 720,
+      "candidate_plan_index": 381
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20200220_1_0060_0090",
+      "window_start": 1,
+      "window_end": 120,
+      "candidate_plan_index": 382
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20200220_1_0060_0090",
+      "window_start": 121,
+      "window_end": 240,
+      "candidate_plan_index": 383
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20200220_1_0060_0090",
+      "window_start": 241,
+      "window_end": 360,
+      "candidate_plan_index": 384
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20200220_1_0060_0090",
+      "window_start": 361,
+      "window_end": 480,
+      "candidate_plan_index": 385
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20200220_1_0060_0090",
+      "window_start": 481,
+      "window_end": 600,
+      "candidate_plan_index": 386
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20200220_1_0060_0090",
+      "window_start": 601,
+      "window_end": 720,
+      "candidate_plan_index": 387
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20200220_1_0090_0120",
+      "window_start": 1,
+      "window_end": 120,
+      "candidate_plan_index": 388
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20200220_1_0090_0120",
+      "window_start": 121,
+      "window_end": 240,
+      "candidate_plan_index": 389
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20200220_1_0090_0120",
+      "window_start": 241,
+      "window_end": 360,
+      "candidate_plan_index": 390
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20200220_1_0090_0120",
+      "window_start": 361,
+      "window_end": 480,
+      "candidate_plan_index": 391
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20200220_1_0090_0120",
+      "window_start": 481,
+      "window_end": 600,
+      "candidate_plan_index": 392
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20200220_1_0090_0120",
+      "window_start": 601,
+      "window_end": 720,
+      "candidate_plan_index": 393
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20200220_1_0120_0150",
+      "window_start": 1,
+      "window_end": 120,
+      "candidate_plan_index": 394
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20200220_1_0120_0150",
+      "window_start": 121,
+      "window_end": 240,
+      "candidate_plan_index": 395
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20200220_1_0120_0150",
+      "window_start": 241,
+      "window_end": 360,
+      "candidate_plan_index": 396
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20200220_1_0120_0150",
+      "window_start": 361,
+      "window_end": 480,
+      "candidate_plan_index": 397
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20200220_1_0120_0150",
+      "window_start": 481,
+      "window_end": 600,
+      "candidate_plan_index": 398
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20200220_1_0120_0150",
+      "window_start": 601,
+      "window_end": 720,
+      "candidate_plan_index": 399
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20200220_1_0150_0180",
+      "window_start": 1,
+      "window_end": 120,
+      "candidate_plan_index": 400
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20200220_1_0150_0180",
+      "window_start": 121,
+      "window_end": 240,
+      "candidate_plan_index": 401
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20200220_1_0150_0180",
+      "window_start": 241,
+      "window_end": 360,
+      "candidate_plan_index": 402
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20200220_1_0150_0180",
+      "window_start": 361,
+      "window_end": 480,
+      "candidate_plan_index": 403
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20200220_1_0150_0180",
+      "window_start": 481,
+      "window_end": 600,
+      "candidate_plan_index": 404
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20200220_1_0150_0180",
+      "window_start": 601,
+      "window_end": 720,
+      "candidate_plan_index": 405
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20200220_1_0180_0210",
+      "window_start": 1,
+      "window_end": 120,
+      "candidate_plan_index": 406
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20200220_1_0180_0210",
+      "window_start": 121,
+      "window_end": 240,
+      "candidate_plan_index": 407
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20200220_1_0180_0210",
+      "window_start": 241,
+      "window_end": 360,
+      "candidate_plan_index": 408
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20200220_1_0180_0210",
+      "window_start": 361,
+      "window_end": 480,
+      "candidate_plan_index": 409
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20200220_1_0180_0210",
+      "window_start": 481,
+      "window_end": 600,
+      "candidate_plan_index": 410
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20200220_1_0180_0210",
+      "window_start": 601,
+      "window_end": 720,
+      "candidate_plan_index": 411
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20200220_1_0210_0240",
+      "window_start": 1,
+      "window_end": 120,
+      "candidate_plan_index": 412
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20200220_1_0210_0240",
+      "window_start": 121,
+      "window_end": 240,
+      "candidate_plan_index": 413
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20200220_1_0210_0240",
+      "window_start": 241,
+      "window_end": 360,
+      "candidate_plan_index": 414
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20200220_1_0210_0240",
+      "window_start": 361,
+      "window_end": 480,
+      "candidate_plan_index": 415
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20200220_1_0210_0240",
+      "window_start": 481,
+      "window_end": 600,
+      "candidate_plan_index": 416
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20200220_1_0210_0240",
+      "window_start": 601,
+      "window_end": 720,
+      "candidate_plan_index": 417
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20200220_1_0240_0270",
+      "window_start": 1,
+      "window_end": 120,
+      "candidate_plan_index": 418
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20200220_1_0240_0270",
+      "window_start": 121,
+      "window_end": 240,
+      "candidate_plan_index": 419
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20200220_1_0240_0270",
+      "window_start": 241,
+      "window_end": 360,
+      "candidate_plan_index": 420
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20200220_1_0240_0270",
+      "window_start": 361,
+      "window_end": 480,
+      "candidate_plan_index": 421
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20200220_1_0240_0270",
+      "window_start": 481,
+      "window_end": 600,
+      "candidate_plan_index": 422
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20200220_1_0240_0270",
+      "window_start": 601,
+      "window_end": 720,
+      "candidate_plan_index": 423
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20200220_1_0270_0300",
+      "window_start": 1,
+      "window_end": 120,
+      "candidate_plan_index": 424
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20200220_1_0270_0300",
+      "window_start": 121,
+      "window_end": 240,
+      "candidate_plan_index": 425
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20200220_1_0270_0300",
+      "window_start": 241,
+      "window_end": 360,
+      "candidate_plan_index": 426
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20200220_1_0270_0300",
+      "window_start": 361,
+      "window_end": 480,
+      "candidate_plan_index": 427
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20200220_1_0270_0300",
+      "window_start": 481,
+      "window_end": 600,
+      "candidate_plan_index": 428
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20200220_1_0270_0300",
+      "window_start": 601,
+      "window_end": 720,
+      "candidate_plan_index": 429
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20200220_1_0300_0330",
+      "window_start": 1,
+      "window_end": 120,
+      "candidate_plan_index": 430
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20200220_1_0300_0330",
+      "window_start": 121,
+      "window_end": 240,
+      "candidate_plan_index": 431
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20200220_1_0300_0330",
+      "window_start": 241,
+      "window_end": 360,
+      "candidate_plan_index": 432
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20200220_1_0300_0330",
+      "window_start": 361,
+      "window_end": 480,
+      "candidate_plan_index": 433
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20200220_1_0300_0330",
+      "window_start": 481,
+      "window_end": 600,
+      "candidate_plan_index": 434
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20200220_1_0300_0330",
+      "window_start": 601,
+      "window_end": 720,
+      "candidate_plan_index": 435
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20200220_1_0330_0360",
+      "window_start": 1,
+      "window_end": 120,
+      "candidate_plan_index": 436
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20200220_1_0330_0360",
+      "window_start": 121,
+      "window_end": 240,
+      "candidate_plan_index": 437
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20200220_1_0330_0360",
+      "window_start": 241,
+      "window_end": 360,
+      "candidate_plan_index": 438
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20200220_1_0330_0360",
+      "window_start": 361,
+      "window_end": 480,
+      "candidate_plan_index": 439
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20200220_1_0330_0360",
+      "window_start": 481,
+      "window_end": 600,
+      "candidate_plan_index": 440
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20200220_1_0330_0360",
+      "window_start": 601,
+      "window_end": 720,
+      "candidate_plan_index": 441
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20200220_1_0360_0390",
+      "window_start": 1,
+      "window_end": 120,
+      "candidate_plan_index": 442
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20200220_1_0360_0390",
+      "window_start": 121,
+      "window_end": 240,
+      "candidate_plan_index": 443
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20200220_1_0360_0390",
+      "window_start": 241,
+      "window_end": 360,
+      "candidate_plan_index": 444
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20200220_1_0360_0390",
+      "window_start": 361,
+      "window_end": 480,
+      "candidate_plan_index": 445
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20200220_1_0360_0390",
+      "window_start": 481,
+      "window_end": 600,
+      "candidate_plan_index": 446
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20200220_1_0360_0390",
+      "window_start": 601,
+      "window_end": 720,
+      "candidate_plan_index": 447
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20200220_1_0390_0420",
+      "window_start": 1,
+      "window_end": 120,
+      "candidate_plan_index": 448
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20200220_1_0390_0420",
+      "window_start": 121,
+      "window_end": 240,
+      "candidate_plan_index": 449
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20200220_1_0390_0420",
+      "window_start": 241,
+      "window_end": 360,
+      "candidate_plan_index": 450
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20200220_1_0390_0420",
+      "window_start": 361,
+      "window_end": 480,
+      "candidate_plan_index": 451
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20200220_1_0390_0420",
+      "window_start": 481,
+      "window_end": 600,
+      "candidate_plan_index": 452
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20200220_1_0390_0420",
+      "window_start": 601,
+      "window_end": 720,
+      "candidate_plan_index": 453
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20200220_1_0420_0450",
+      "window_start": 1,
+      "window_end": 120,
+      "candidate_plan_index": 454
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20200220_1_0420_0450",
+      "window_start": 121,
+      "window_end": 240,
+      "candidate_plan_index": 455
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20200220_1_0420_0450",
+      "window_start": 241,
+      "window_end": 360,
+      "candidate_plan_index": 456
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20200220_1_0420_0450",
+      "window_start": 361,
+      "window_end": 480,
+      "candidate_plan_index": 457
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20200220_1_0420_0450",
+      "window_start": 481,
+      "window_end": 600,
+      "candidate_plan_index": 458
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20200220_1_0420_0450",
+      "window_start": 601,
+      "window_end": 720,
+      "candidate_plan_index": 459
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20200220_1_0450_0480",
+      "window_start": 1,
+      "window_end": 120,
+      "candidate_plan_index": 460
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20200220_1_0450_0480",
+      "window_start": 121,
+      "window_end": 240,
+      "candidate_plan_index": 461
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20200220_1_0450_0480",
+      "window_start": 241,
+      "window_end": 360,
+      "candidate_plan_index": 462
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20200220_1_0450_0480",
+      "window_start": 361,
+      "window_end": 480,
+      "candidate_plan_index": 463
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20200220_1_0450_0480",
+      "window_start": 481,
+      "window_end": 600,
+      "candidate_plan_index": 464
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20200220_1_0450_0480",
+      "window_start": 601,
+      "window_end": 720,
+      "candidate_plan_index": 465
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20200220_1_0480_0510",
+      "window_start": 1,
+      "window_end": 120,
+      "candidate_plan_index": 466
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20200220_1_0480_0510",
+      "window_start": 121,
+      "window_end": 240,
+      "candidate_plan_index": 467
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20200220_1_0480_0510",
+      "window_start": 241,
+      "window_end": 360,
+      "candidate_plan_index": 468
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20200220_1_0480_0510",
+      "window_start": 361,
+      "window_end": 480,
+      "candidate_plan_index": 469
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20200220_1_0480_0510",
+      "window_start": 481,
+      "window_end": 600,
+      "candidate_plan_index": 470
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20200220_1_0480_0510",
+      "window_start": 601,
+      "window_end": 720,
+      "candidate_plan_index": 471
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20200220_1_0510_0540",
+      "window_start": 1,
+      "window_end": 120,
+      "candidate_plan_index": 472
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20200220_1_0510_0540",
+      "window_start": 121,
+      "window_end": 240,
+      "candidate_plan_index": 473
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20200220_1_0510_0540",
+      "window_start": 241,
+      "window_end": 360,
+      "candidate_plan_index": 474
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20200220_1_0510_0540",
+      "window_start": 361,
+      "window_end": 480,
+      "candidate_plan_index": 475
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20200220_1_0510_0540",
+      "window_start": 481,
+      "window_end": 600,
+      "candidate_plan_index": 476
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20200220_1_0510_0540",
+      "window_start": 601,
+      "window_end": 720,
+      "candidate_plan_index": 477
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20200220_1_0540_0570",
+      "window_start": 1,
+      "window_end": 120,
+      "candidate_plan_index": 478
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20200220_1_0540_0570",
+      "window_start": 121,
+      "window_end": 240,
+      "candidate_plan_index": 479
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20200220_1_0540_0570",
+      "window_start": 241,
+      "window_end": 360,
+      "candidate_plan_index": 480
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20200220_1_0540_0570",
+      "window_start": 361,
+      "window_end": 480,
+      "candidate_plan_index": 481
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20200220_1_0540_0570",
+      "window_start": 481,
+      "window_end": 600,
+      "candidate_plan_index": 482
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20200220_1_0540_0570",
+      "window_start": 601,
+      "window_end": 720,
+      "candidate_plan_index": 483
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20200220_1_0570_0600",
+      "window_start": 1,
+      "window_end": 120,
+      "candidate_plan_index": 484
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20200220_1_0570_0600",
+      "window_start": 121,
+      "window_end": 240,
+      "candidate_plan_index": 485
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20200220_1_0570_0600",
+      "window_start": 241,
+      "window_end": 360,
+      "candidate_plan_index": 486
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20200220_1_0570_0600",
+      "window_start": 361,
+      "window_end": 480,
+      "candidate_plan_index": 487
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20200220_1_0570_0600",
+      "window_start": 481,
+      "window_end": 600,
+      "candidate_plan_index": 488
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20200220_1_0570_0600",
+      "window_start": 601,
+      "window_end": 720,
+      "candidate_plan_index": 489
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20200220_1_0600_0630",
+      "window_start": 1,
+      "window_end": 120,
+      "candidate_plan_index": 490
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20200220_1_0600_0630",
+      "window_start": 121,
+      "window_end": 240,
+      "candidate_plan_index": 491
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20200220_1_0600_0630",
+      "window_start": 241,
+      "window_end": 360,
+      "candidate_plan_index": 492
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20200220_1_0600_0630",
+      "window_start": 361,
+      "window_end": 480,
+      "candidate_plan_index": 493
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20200220_1_0600_0630",
+      "window_start": 481,
+      "window_end": 600,
+      "candidate_plan_index": 494
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20200220_1_0600_0630",
+      "window_start": 601,
+      "window_end": 720,
+      "candidate_plan_index": 495
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20200220_1_0630_0660",
+      "window_start": 1,
+      "window_end": 120,
+      "candidate_plan_index": 496
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20200220_1_0630_0660",
+      "window_start": 121,
+      "window_end": 240,
+      "candidate_plan_index": 497
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20200220_1_0630_0660",
+      "window_start": 241,
+      "window_end": 360,
+      "candidate_plan_index": 498
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20200220_1_0630_0660",
+      "window_start": 361,
+      "window_end": 480,
+      "candidate_plan_index": 499
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20200220_1_0630_0660",
+      "window_start": 481,
+      "window_end": 600,
+      "candidate_plan_index": 500
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20200220_1_0630_0660",
+      "window_start": 601,
+      "window_end": 720,
+      "candidate_plan_index": 501
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20200220_1_0660_0690",
+      "window_start": 1,
+      "window_end": 120,
+      "candidate_plan_index": 502
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20200220_1_0660_0690",
+      "window_start": 121,
+      "window_end": 240,
+      "candidate_plan_index": 503
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20200220_1_0660_0690",
+      "window_start": 241,
+      "window_end": 360,
+      "candidate_plan_index": 504
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20200220_1_0660_0690",
+      "window_start": 361,
+      "window_end": 480,
+      "candidate_plan_index": 505
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20200220_1_0660_0690",
+      "window_start": 481,
+      "window_end": 600,
+      "candidate_plan_index": 506
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20200220_1_0660_0690",
+      "window_start": 601,
+      "window_end": 720,
+      "candidate_plan_index": 507
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20200220_1_0690_0720",
+      "window_start": 1,
+      "window_end": 120,
+      "candidate_plan_index": 508
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20200220_1_0690_0720",
+      "window_start": 121,
+      "window_end": 240,
+      "candidate_plan_index": 509
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20200220_1_0690_0720",
+      "window_start": 241,
+      "window_end": 360,
+      "candidate_plan_index": 510
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20200220_1_0690_0720",
+      "window_start": 361,
+      "window_end": 480,
+      "candidate_plan_index": 511
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20200220_1_0690_0720",
+      "window_start": 481,
+      "window_end": 600,
+      "candidate_plan_index": 512
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20200220_1_0690_0720",
+      "window_start": 601,
+      "window_end": 720,
+      "candidate_plan_index": 513
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20200220_1_0720_0750",
+      "window_start": 1,
+      "window_end": 120,
+      "candidate_plan_index": 514
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20200220_1_0720_0750",
+      "window_start": 121,
+      "window_end": 240,
+      "candidate_plan_index": 515
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20200220_1_0720_0750",
+      "window_start": 241,
+      "window_end": 360,
+      "candidate_plan_index": 516
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20200220_1_0720_0750",
+      "window_start": 361,
+      "window_end": 480,
+      "candidate_plan_index": 517
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20200220_1_0720_0750",
+      "window_start": 481,
+      "window_end": 600,
+      "candidate_plan_index": 518
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20200220_1_0720_0750",
+      "window_start": 601,
+      "window_end": 720,
+      "candidate_plan_index": 519
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20200220_1_0750_0780",
+      "window_start": 1,
+      "window_end": 120,
+      "candidate_plan_index": 520
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20200220_1_0750_0780",
+      "window_start": 121,
+      "window_end": 240,
+      "candidate_plan_index": 521
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20200220_1_0750_0780",
+      "window_start": 241,
+      "window_end": 360,
+      "candidate_plan_index": 522
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20200220_1_0750_0780",
+      "window_start": 361,
+      "window_end": 480,
+      "candidate_plan_index": 523
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20200220_1_0750_0780",
+      "window_start": 481,
+      "window_end": 600,
+      "candidate_plan_index": 524
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20200220_1_0750_0780",
+      "window_start": 601,
+      "window_end": 720,
+      "candidate_plan_index": 525
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20200220_1_0780_0810",
+      "window_start": 1,
+      "window_end": 120,
+      "candidate_plan_index": 526
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20200220_1_0780_0810",
+      "window_start": 121,
+      "window_end": 240,
+      "candidate_plan_index": 527
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20200220_1_0780_0810",
+      "window_start": 241,
+      "window_end": 360,
+      "candidate_plan_index": 528
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20200220_1_0780_0810",
+      "window_start": 361,
+      "window_end": 480,
+      "candidate_plan_index": 529
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20200220_1_0780_0810",
+      "window_start": 481,
+      "window_end": 600,
+      "candidate_plan_index": 530
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20200220_1_0780_0810",
+      "window_start": 601,
+      "window_end": 720,
+      "candidate_plan_index": 531
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20200220_1_0810_0840",
+      "window_start": 1,
+      "window_end": 120,
+      "candidate_plan_index": 532
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20200220_1_0810_0840",
+      "window_start": 121,
+      "window_end": 240,
+      "candidate_plan_index": 533
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20200220_1_0810_0840",
+      "window_start": 241,
+      "window_end": 360,
+      "candidate_plan_index": 534
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20200220_1_0810_0840",
+      "window_start": 361,
+      "window_end": 480,
+      "candidate_plan_index": 535
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20200220_1_0810_0840",
+      "window_start": 481,
+      "window_end": 600,
+      "candidate_plan_index": 536
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20200220_1_0810_0840",
+      "window_start": 601,
+      "window_end": 720,
+      "candidate_plan_index": 537
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20200220_1_0840_0870",
+      "window_start": 1,
+      "window_end": 120,
+      "candidate_plan_index": 538
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20200220_1_0840_0870",
+      "window_start": 121,
+      "window_end": 240,
+      "candidate_plan_index": 539
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20200220_1_0840_0870",
+      "window_start": 241,
+      "window_end": 360,
+      "candidate_plan_index": 540
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20200220_1_0840_0870",
+      "window_start": 361,
+      "window_end": 480,
+      "candidate_plan_index": 541
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20200220_1_0840_0870",
+      "window_start": 481,
+      "window_end": 600,
+      "candidate_plan_index": 542
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20200220_1_0840_0870",
+      "window_start": 601,
+      "window_end": 720,
+      "candidate_plan_index": 543
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20200220_1_0870_0900",
+      "window_start": 1,
+      "window_end": 120,
+      "candidate_plan_index": 544
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20200220_1_0870_0900",
+      "window_start": 121,
+      "window_end": 240,
+      "candidate_plan_index": 545
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20200220_1_0870_0900",
+      "window_start": 241,
+      "window_end": 360,
+      "candidate_plan_index": 546
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20200220_1_0870_0900",
+      "window_start": 361,
+      "window_end": 480,
+      "candidate_plan_index": 547
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20200220_1_0870_0900",
+      "window_start": 481,
+      "window_end": 600,
+      "candidate_plan_index": 548
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20200220_1_0870_0900",
+      "window_start": 601,
+      "window_end": 720,
+      "candidate_plan_index": 549
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20220220_1_0900_0930",
+      "window_start": 1,
+      "window_end": 120,
+      "candidate_plan_index": 550
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20220220_1_0900_0930",
+      "window_start": 121,
+      "window_end": 240,
+      "candidate_plan_index": 551
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20220220_1_0900_0930",
+      "window_start": 241,
+      "window_end": 360,
+      "candidate_plan_index": 552
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20220220_1_0900_0930",
+      "window_start": 361,
+      "window_end": 480,
+      "candidate_plan_index": 553
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20220220_1_0900_0930",
+      "window_start": 481,
+      "window_end": 600,
+      "candidate_plan_index": 554
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20220220_1_0900_0930",
+      "window_start": 601,
+      "window_end": 720,
+      "candidate_plan_index": 555
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20220220_1_0930_0960",
+      "window_start": 1,
+      "window_end": 120,
+      "candidate_plan_index": 556
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20220220_1_0930_0960",
+      "window_start": 121,
+      "window_end": 240,
+      "candidate_plan_index": 557
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20220220_1_0930_0960",
+      "window_start": 241,
+      "window_end": 360,
+      "candidate_plan_index": 558
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20220220_1_0930_0960",
+      "window_start": 361,
+      "window_end": 480,
+      "candidate_plan_index": 559
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20220220_1_0930_0960",
+      "window_start": 481,
+      "window_end": 600,
+      "candidate_plan_index": 560
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20220220_1_0930_0960",
+      "window_start": 601,
+      "window_end": 720,
+      "candidate_plan_index": 561
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20220220_1_0960_0990",
+      "window_start": 1,
+      "window_end": 120,
+      "candidate_plan_index": 562
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20220220_1_0960_0990",
+      "window_start": 121,
+      "window_end": 240,
+      "candidate_plan_index": 563
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20220220_1_0960_0990",
+      "window_start": 241,
+      "window_end": 360,
+      "candidate_plan_index": 564
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20220220_1_0960_0990",
+      "window_start": 361,
+      "window_end": 480,
+      "candidate_plan_index": 565
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20220220_1_0960_0990",
+      "window_start": 481,
+      "window_end": 600,
+      "candidate_plan_index": 566
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20220220_1_0960_0990",
+      "window_start": 601,
+      "window_end": 720,
+      "candidate_plan_index": 567
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20220220_1_0990_1020",
+      "window_start": 1,
+      "window_end": 120,
+      "candidate_plan_index": 568
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20220220_1_0990_1020",
+      "window_start": 121,
+      "window_end": 240,
+      "candidate_plan_index": 569
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20220220_1_0990_1020",
+      "window_start": 241,
+      "window_end": 360,
+      "candidate_plan_index": 570
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20220220_1_0990_1020",
+      "window_start": 361,
+      "window_end": 480,
+      "candidate_plan_index": 571
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20220220_1_0990_1020",
+      "window_start": 481,
+      "window_end": 600,
+      "candidate_plan_index": 572
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20220220_1_0990_1020",
+      "window_start": 601,
+      "window_end": 720,
+      "candidate_plan_index": 573
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20220220_1_1020_1050",
+      "window_start": 1,
+      "window_end": 120,
+      "candidate_plan_index": 574
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20220220_1_1020_1050",
+      "window_start": 121,
+      "window_end": 240,
+      "candidate_plan_index": 575
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20220220_1_1020_1050",
+      "window_start": 241,
+      "window_end": 360,
+      "candidate_plan_index": 576
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20220220_1_1020_1050",
+      "window_start": 361,
+      "window_end": 480,
+      "candidate_plan_index": 577
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20220220_1_1020_1050",
+      "window_start": 481,
+      "window_end": 600,
+      "candidate_plan_index": 578
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20220220_1_1020_1050",
+      "window_start": 601,
+      "window_end": 720,
+      "candidate_plan_index": 579
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20220220_1_1050_1080",
+      "window_start": 1,
+      "window_end": 120,
+      "candidate_plan_index": 580
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20220220_1_1050_1080",
+      "window_start": 121,
+      "window_end": 240,
+      "candidate_plan_index": 581
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20220220_1_1050_1080",
+      "window_start": 241,
+      "window_end": 360,
+      "candidate_plan_index": 582
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20220220_1_1050_1080",
+      "window_start": 361,
+      "window_end": 480,
+      "candidate_plan_index": 583
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20220220_1_1050_1080",
+      "window_start": 481,
+      "window_end": 600,
+      "candidate_plan_index": 584
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20220220_1_1050_1080",
+      "window_start": 601,
+      "window_end": 720,
+      "candidate_plan_index": 585
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20220220_1_1080_1110",
+      "window_start": 1,
+      "window_end": 120,
+      "candidate_plan_index": 586
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20220220_1_1080_1110",
+      "window_start": 121,
+      "window_end": 240,
+      "candidate_plan_index": 587
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20220220_1_1080_1110",
+      "window_start": 241,
+      "window_end": 360,
+      "candidate_plan_index": 588
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20220220_1_1080_1110",
+      "window_start": 361,
+      "window_end": 480,
+      "candidate_plan_index": 589
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20220220_1_1080_1110",
+      "window_start": 481,
+      "window_end": 600,
+      "candidate_plan_index": 590
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20220220_1_1080_1110",
+      "window_start": 601,
+      "window_end": 720,
+      "candidate_plan_index": 591
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20220220_1_1110_1140",
+      "window_start": 1,
+      "window_end": 120,
+      "candidate_plan_index": 592
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20220220_1_1110_1140",
+      "window_start": 121,
+      "window_end": 240,
+      "candidate_plan_index": 593
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20220220_1_1110_1140",
+      "window_start": 241,
+      "window_end": 360,
+      "candidate_plan_index": 594
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20220220_1_1110_1140",
+      "window_start": 361,
+      "window_end": 480,
+      "candidate_plan_index": 595
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20220220_1_1110_1140",
+      "window_start": 481,
+      "window_end": 600,
+      "candidate_plan_index": 596
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20220220_1_1110_1140",
+      "window_start": 601,
+      "window_end": 720,
+      "candidate_plan_index": 597
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20220220_1_1140_1170",
+      "window_start": 1,
+      "window_end": 120,
+      "candidate_plan_index": 598
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20220220_1_1140_1170",
+      "window_start": 121,
+      "window_end": 240,
+      "candidate_plan_index": 599
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20220220_1_1140_1170",
+      "window_start": 241,
+      "window_end": 360,
+      "candidate_plan_index": 600
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20220220_1_1140_1170",
+      "window_start": 361,
+      "window_end": 480,
+      "candidate_plan_index": 601
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20220220_1_1140_1170",
+      "window_start": 481,
+      "window_end": 600,
+      "candidate_plan_index": 602
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20220220_1_1140_1170",
+      "window_start": 601,
+      "window_end": 720,
+      "candidate_plan_index": 603
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20220220_1_1170_1200",
+      "window_start": 1,
+      "window_end": 120,
+      "candidate_plan_index": 604
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20220220_1_1170_1200",
+      "window_start": 121,
+      "window_end": 240,
+      "candidate_plan_index": 605
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20220220_1_1170_1200",
+      "window_start": 241,
+      "window_end": 360,
+      "candidate_plan_index": 606
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20220220_1_1170_1200",
+      "window_start": 361,
+      "window_end": 480,
+      "candidate_plan_index": 607
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20220220_1_1170_1200",
+      "window_start": 481,
+      "window_end": 600,
+      "candidate_plan_index": 608
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20220220_1_1170_1200",
+      "window_start": 601,
+      "window_end": 720,
+      "candidate_plan_index": 609
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20220220_1_1200_1230",
+      "window_start": 1,
+      "window_end": 120,
+      "candidate_plan_index": 610
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20220220_1_1200_1230",
+      "window_start": 121,
+      "window_end": 240,
+      "candidate_plan_index": 611
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20220220_1_1200_1230",
+      "window_start": 241,
+      "window_end": 360,
+      "candidate_plan_index": 612
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20220220_1_1200_1230",
+      "window_start": 361,
+      "window_end": 480,
+      "candidate_plan_index": 613
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20220220_1_1200_1230",
+      "window_start": 481,
+      "window_end": 600,
+      "candidate_plan_index": 614
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20220220_1_1200_1230",
+      "window_start": 601,
+      "window_end": 720,
+      "candidate_plan_index": 615
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20220220_1_1230_1260",
+      "window_start": 1,
+      "window_end": 120,
+      "candidate_plan_index": 616
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20220220_1_1230_1260",
+      "window_start": 121,
+      "window_end": 240,
+      "candidate_plan_index": 617
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20220220_1_1230_1260",
+      "window_start": 241,
+      "window_end": 360,
+      "candidate_plan_index": 618
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20220220_1_1230_1260",
+      "window_start": 361,
+      "window_end": 480,
+      "candidate_plan_index": 619
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20220220_1_1230_1260",
+      "window_start": 481,
+      "window_end": 600,
+      "candidate_plan_index": 620
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20220220_1_1230_1260",
+      "window_start": 601,
+      "window_end": 720,
+      "candidate_plan_index": 621
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20220220_1_1260_1290",
+      "window_start": 1,
+      "window_end": 120,
+      "candidate_plan_index": 622
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20220220_1_1260_1290",
+      "window_start": 121,
+      "window_end": 240,
+      "candidate_plan_index": 623
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20220220_1_1260_1290",
+      "window_start": 241,
+      "window_end": 360,
+      "candidate_plan_index": 624
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20220220_1_1260_1290",
+      "window_start": 361,
+      "window_end": 480,
+      "candidate_plan_index": 625
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20220220_1_1260_1290",
+      "window_start": 481,
+      "window_end": 600,
+      "candidate_plan_index": 626
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20220220_1_1260_1290",
+      "window_start": 601,
+      "window_end": 720,
+      "candidate_plan_index": 627
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20220220_1_1290_1320",
+      "window_start": 1,
+      "window_end": 120,
+      "candidate_plan_index": 628
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20220220_1_1290_1320",
+      "window_start": 121,
+      "window_end": 240,
+      "candidate_plan_index": 629
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20220220_1_1290_1320",
+      "window_start": 241,
+      "window_end": 360,
+      "candidate_plan_index": 630
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20220220_1_1290_1320",
+      "window_start": 361,
+      "window_end": 480,
+      "candidate_plan_index": 631
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20220220_1_1290_1320",
+      "window_start": 481,
+      "window_end": 600,
+      "candidate_plan_index": 632
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20220220_1_1290_1320",
+      "window_start": 601,
+      "window_end": 720,
+      "candidate_plan_index": 633
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20220220_1_1320_1350",
+      "window_start": 1,
+      "window_end": 120,
+      "candidate_plan_index": 634
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20220220_1_1320_1350",
+      "window_start": 121,
+      "window_end": 240,
+      "candidate_plan_index": 635
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20220220_1_1320_1350",
+      "window_start": 241,
+      "window_end": 360,
+      "candidate_plan_index": 636
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20220220_1_1320_1350",
+      "window_start": 361,
+      "window_end": 480,
+      "candidate_plan_index": 637
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20220220_1_1320_1350",
+      "window_start": 481,
+      "window_end": 600,
+      "candidate_plan_index": 638
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20220220_1_1320_1350",
+      "window_start": 601,
+      "window_end": 720,
+      "candidate_plan_index": 639
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20220220_1_1350_1380",
+      "window_start": 1,
+      "window_end": 120,
+      "candidate_plan_index": 640
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20220220_1_1350_1380",
+      "window_start": 121,
+      "window_end": 240,
+      "candidate_plan_index": 641
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20220220_1_1350_1380",
+      "window_start": 241,
+      "window_end": 360,
+      "candidate_plan_index": 642
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20220220_1_1350_1380",
+      "window_start": 361,
+      "window_end": 480,
+      "candidate_plan_index": 643
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20220220_1_1350_1380",
+      "window_start": 481,
+      "window_end": 600,
+      "candidate_plan_index": 644
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20220220_1_1350_1380",
+      "window_start": 601,
+      "window_end": 720,
+      "candidate_plan_index": 645
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20220220_1_1380_1410",
+      "window_start": 1,
+      "window_end": 120,
+      "candidate_plan_index": 646
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20220220_1_1380_1410",
+      "window_start": 121,
+      "window_end": 240,
+      "candidate_plan_index": 647
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20220220_1_1380_1410",
+      "window_start": 241,
+      "window_end": 360,
+      "candidate_plan_index": 648
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20220220_1_1380_1410",
+      "window_start": 361,
+      "window_end": 480,
+      "candidate_plan_index": 649
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20220220_1_1380_1410",
+      "window_start": 481,
+      "window_end": 600,
+      "candidate_plan_index": 650
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20220220_1_1380_1410",
+      "window_start": 601,
+      "window_end": 720,
+      "candidate_plan_index": 651
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20220220_1_1410_1440",
+      "window_start": 1,
+      "window_end": 120,
+      "candidate_plan_index": 652
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20220220_1_1410_1440",
+      "window_start": 121,
+      "window_end": 240,
+      "candidate_plan_index": 653
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20220220_1_1410_1440",
+      "window_start": 241,
+      "window_end": 360,
+      "candidate_plan_index": 654
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20220220_1_1410_1440",
+      "window_start": 361,
+      "window_end": 480,
+      "candidate_plan_index": 655
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20220220_1_1410_1440",
+      "window_start": 481,
+      "window_end": 600,
+      "candidate_plan_index": 656
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20220220_1_1410_1440",
+      "window_start": 601,
+      "window_end": 720,
+      "candidate_plan_index": 657
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20220220_1_1440_1470",
+      "window_start": 1,
+      "window_end": 120,
+      "candidate_plan_index": 658
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20220220_1_1440_1470",
+      "window_start": 121,
+      "window_end": 240,
+      "candidate_plan_index": 659
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20220220_1_1440_1470",
+      "window_start": 241,
+      "window_end": 360,
+      "candidate_plan_index": 660
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20220220_1_1440_1470",
+      "window_start": 361,
+      "window_end": 480,
+      "candidate_plan_index": 661
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20220220_1_1440_1470",
+      "window_start": 481,
+      "window_end": 600,
+      "candidate_plan_index": 662
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20220220_1_1440_1470",
+      "window_start": 601,
+      "window_end": 720,
+      "candidate_plan_index": 663
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20220220_1_1470_1500",
+      "window_start": 1,
+      "window_end": 120,
+      "candidate_plan_index": 664
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20220220_1_1470_1500",
+      "window_start": 121,
+      "window_end": 240,
+      "candidate_plan_index": 665
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20220220_1_1470_1500",
+      "window_start": 241,
+      "window_end": 360,
+      "candidate_plan_index": 666
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20220220_1_1470_1500",
+      "window_start": 361,
+      "window_end": 480,
+      "candidate_plan_index": 667
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20220220_1_1470_1500",
+      "window_start": 481,
+      "window_end": 600,
+      "candidate_plan_index": 668
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20220220_1_1470_1500",
+      "window_start": 601,
+      "window_end": 720,
+      "candidate_plan_index": 669
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20220220_1_1500_1530",
+      "window_start": 1,
+      "window_end": 120,
+      "candidate_plan_index": 670
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20220220_1_1500_1530",
+      "window_start": 121,
+      "window_end": 240,
+      "candidate_plan_index": 671
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20220220_1_1500_1530",
+      "window_start": 241,
+      "window_end": 360,
+      "candidate_plan_index": 672
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20220220_1_1500_1530",
+      "window_start": 361,
+      "window_end": 480,
+      "candidate_plan_index": 673
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20220220_1_1500_1530",
+      "window_start": 481,
+      "window_end": 600,
+      "candidate_plan_index": 674
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20220220_1_1500_1530",
+      "window_start": 601,
+      "window_end": 720,
+      "candidate_plan_index": 675
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20220220_1_1530_1560",
+      "window_start": 1,
+      "window_end": 120,
+      "candidate_plan_index": 676
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20220220_1_1530_1560",
+      "window_start": 121,
+      "window_end": 240,
+      "candidate_plan_index": 677
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20220220_1_1530_1560",
+      "window_start": 241,
+      "window_end": 360,
+      "candidate_plan_index": 678
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20220220_1_1530_1560",
+      "window_start": 361,
+      "window_end": 480,
+      "candidate_plan_index": 679
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20220220_1_1530_1560",
+      "window_start": 481,
+      "window_end": 600,
+      "candidate_plan_index": 680
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20220220_1_1530_1560",
+      "window_start": 601,
+      "window_end": 720,
+      "candidate_plan_index": 681
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20220220_1_1560_1590",
+      "window_start": 1,
+      "window_end": 120,
+      "candidate_plan_index": 682
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20220220_1_1560_1590",
+      "window_start": 121,
+      "window_end": 240,
+      "candidate_plan_index": 683
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20220220_1_1560_1590",
+      "window_start": 241,
+      "window_end": 360,
+      "candidate_plan_index": 684
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20220220_1_1560_1590",
+      "window_start": 361,
+      "window_end": 480,
+      "candidate_plan_index": 685
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20220220_1_1560_1590",
+      "window_start": 481,
+      "window_end": 600,
+      "candidate_plan_index": 686
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20220220_1_1560_1590",
+      "window_start": 601,
+      "window_end": 720,
+      "candidate_plan_index": 687
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20220220_1_1590_1620",
+      "window_start": 1,
+      "window_end": 120,
+      "candidate_plan_index": 688
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20220220_1_1590_1620",
+      "window_start": 121,
+      "window_end": 240,
+      "candidate_plan_index": 689
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20220220_1_1590_1620",
+      "window_start": 241,
+      "window_end": 360,
+      "candidate_plan_index": 690
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20220220_1_1590_1620",
+      "window_start": 361,
+      "window_end": 480,
+      "candidate_plan_index": 691
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20220220_1_1590_1620",
+      "window_start": 481,
+      "window_end": 600,
+      "candidate_plan_index": 692
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20220220_1_1590_1620",
+      "window_start": 601,
+      "window_end": 720,
+      "candidate_plan_index": 693
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20220220_1_1620_1650",
+      "window_start": 1,
+      "window_end": 120,
+      "candidate_plan_index": 694
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20220220_1_1620_1650",
+      "window_start": 121,
+      "window_end": 240,
+      "candidate_plan_index": 695
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20220220_1_1620_1650",
+      "window_start": 241,
+      "window_end": 360,
+      "candidate_plan_index": 696
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20220220_1_1620_1650",
+      "window_start": 361,
+      "window_end": 480,
+      "candidate_plan_index": 697
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20220220_1_1620_1650",
+      "window_start": 481,
+      "window_end": 600,
+      "candidate_plan_index": 698
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20220220_1_1620_1650",
+      "window_start": 601,
+      "window_end": 720,
+      "candidate_plan_index": 699
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20220220_1_1650_1680",
+      "window_start": 1,
+      "window_end": 120,
+      "candidate_plan_index": 700
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20220220_1_1650_1680",
+      "window_start": 121,
+      "window_end": 240,
+      "candidate_plan_index": 701
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20220220_1_1650_1680",
+      "window_start": 241,
+      "window_end": 360,
+      "candidate_plan_index": 702
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20220220_1_1650_1680",
+      "window_start": 361,
+      "window_end": 480,
+      "candidate_plan_index": 703
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20220220_1_1650_1680",
+      "window_start": 481,
+      "window_end": 600,
+      "candidate_plan_index": 704
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20220220_1_1650_1680",
+      "window_start": 601,
+      "window_end": 720,
+      "candidate_plan_index": 705
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20220220_1_1680_1710",
+      "window_start": 1,
+      "window_end": 120,
+      "candidate_plan_index": 706
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20220220_1_1680_1710",
+      "window_start": 121,
+      "window_end": 240,
+      "candidate_plan_index": 707
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20220220_1_1680_1710",
+      "window_start": 241,
+      "window_end": 360,
+      "candidate_plan_index": 708
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20220220_1_1680_1710",
+      "window_start": 361,
+      "window_end": 480,
+      "candidate_plan_index": 709
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20220220_1_1680_1710",
+      "window_start": 481,
+      "window_end": 600,
+      "candidate_plan_index": 710
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20220220_1_1680_1710",
+      "window_start": 601,
+      "window_end": 720,
+      "candidate_plan_index": 711
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20220220_1_1710_1740",
+      "window_start": 1,
+      "window_end": 120,
+      "candidate_plan_index": 712
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20220220_1_1710_1740",
+      "window_start": 121,
+      "window_end": 240,
+      "candidate_plan_index": 713
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20220220_1_1710_1740",
+      "window_start": 241,
+      "window_end": 360,
+      "candidate_plan_index": 714
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20220220_1_1710_1740",
+      "window_start": 361,
+      "window_end": 480,
+      "candidate_plan_index": 715
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20220220_1_1710_1740",
+      "window_start": 481,
+      "window_end": 600,
+      "candidate_plan_index": 716
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20220220_1_1710_1740",
+      "window_start": 601,
+      "window_end": 720,
+      "candidate_plan_index": 717
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20220220_1_1740_1770",
+      "window_start": 1,
+      "window_end": 120,
+      "candidate_plan_index": 718
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20220220_1_1740_1770",
+      "window_start": 121,
+      "window_end": 240,
+      "candidate_plan_index": 719
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20220220_1_1740_1770",
+      "window_start": 241,
+      "window_end": 360,
+      "candidate_plan_index": 720
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20220220_1_1740_1770",
+      "window_start": 361,
+      "window_end": 480,
+      "candidate_plan_index": 721
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20220220_1_1740_1770",
+      "window_start": 481,
+      "window_end": 600,
+      "candidate_plan_index": 722
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20220220_1_1740_1770",
+      "window_start": 601,
+      "window_end": 720,
+      "candidate_plan_index": 723
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20220220_1_1770_1800",
+      "window_start": 1,
+      "window_end": 120,
+      "candidate_plan_index": 724
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20220220_1_1770_1800",
+      "window_start": 121,
+      "window_end": 240,
+      "candidate_plan_index": 725
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20220220_1_1770_1800",
+      "window_start": 241,
+      "window_end": 360,
+      "candidate_plan_index": 726
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20220220_1_1770_1800",
+      "window_start": 361,
+      "window_end": 480,
+      "candidate_plan_index": 727
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20220220_1_1770_1800",
+      "window_start": 481,
+      "window_end": 600,
+      "candidate_plan_index": 728
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20220220_1_1770_1800",
+      "window_start": 601,
+      "window_end": 720,
+      "candidate_plan_index": 729
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20220220_1_1800_1830",
+      "window_start": 1,
+      "window_end": 120,
+      "candidate_plan_index": 730
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20220220_1_1800_1830",
+      "window_start": 121,
+      "window_end": 240,
+      "candidate_plan_index": 731
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20220220_1_1800_1830",
+      "window_start": 241,
+      "window_end": 360,
+      "candidate_plan_index": 732
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20220220_1_1800_1830",
+      "window_start": 361,
+      "window_end": 480,
+      "candidate_plan_index": 733
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20220220_1_1800_1830",
+      "window_start": 481,
+      "window_end": 600,
+      "candidate_plan_index": 734
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20220220_1_1800_1830",
+      "window_start": 601,
+      "window_end": 720,
+      "candidate_plan_index": 735
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20220220_1_1830_1860",
+      "window_start": 1,
+      "window_end": 120,
+      "candidate_plan_index": 736
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20220220_1_1830_1860",
+      "window_start": 121,
+      "window_end": 240,
+      "candidate_plan_index": 737
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20220220_1_1830_1860",
+      "window_start": 241,
+      "window_end": 360,
+      "candidate_plan_index": 738
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20220220_1_1830_1860",
+      "window_start": 361,
+      "window_end": 480,
+      "candidate_plan_index": 739
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20220220_1_1830_1860",
+      "window_start": 481,
+      "window_end": 600,
+      "candidate_plan_index": 740
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20220220_1_1830_1860",
+      "window_start": 601,
+      "window_end": 720,
+      "candidate_plan_index": 741
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20220220_1_1860_1890",
+      "window_start": 1,
+      "window_end": 120,
+      "candidate_plan_index": 742
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20220220_1_1860_1890",
+      "window_start": 121,
+      "window_end": 240,
+      "candidate_plan_index": 743
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20220220_1_1860_1890",
+      "window_start": 241,
+      "window_end": 360,
+      "candidate_plan_index": 744
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20220220_1_1860_1890",
+      "window_start": 361,
+      "window_end": 480,
+      "candidate_plan_index": 745
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20220220_1_1860_1890",
+      "window_start": 481,
+      "window_end": 600,
+      "candidate_plan_index": 746
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20220220_1_1860_1890",
+      "window_start": 601,
+      "window_end": 720,
+      "candidate_plan_index": 747
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20220220_1_1890_1920",
+      "window_start": 1,
+      "window_end": 120,
+      "candidate_plan_index": 748
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20220220_1_1890_1920",
+      "window_start": 121,
+      "window_end": 240,
+      "candidate_plan_index": 749
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20220220_1_1890_1920",
+      "window_start": 241,
+      "window_end": 360,
+      "candidate_plan_index": 750
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20220220_1_1890_1920",
+      "window_start": 361,
+      "window_end": 480,
+      "candidate_plan_index": 751
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20220220_1_1890_1920",
+      "window_start": 481,
+      "window_end": 600,
+      "candidate_plan_index": 752
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20220220_1_1890_1920",
+      "window_start": 601,
+      "window_end": 720,
+      "candidate_plan_index": 753
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20220220_1_1920_1950",
+      "window_start": 1,
+      "window_end": 120,
+      "candidate_plan_index": 754
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20220220_1_1920_1950",
+      "window_start": 121,
+      "window_end": 240,
+      "candidate_plan_index": 755
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20220220_1_1920_1950",
+      "window_start": 241,
+      "window_end": 360,
+      "candidate_plan_index": 756
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20220220_1_1920_1950",
+      "window_start": 361,
+      "window_end": 480,
+      "candidate_plan_index": 757
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20220220_1_1920_1950",
+      "window_start": 481,
+      "window_end": 600,
+      "candidate_plan_index": 758
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20220220_1_1920_1950",
+      "window_start": 601,
+      "window_end": 720,
+      "candidate_plan_index": 759
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20220220_1_1950_1980",
+      "window_start": 1,
+      "window_end": 120,
+      "candidate_plan_index": 760
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20220220_1_1950_1980",
+      "window_start": 121,
+      "window_end": 240,
+      "candidate_plan_index": 761
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20220220_1_1950_1980",
+      "window_start": 241,
+      "window_end": 360,
+      "candidate_plan_index": 762
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20220220_1_1950_1980",
+      "window_start": 361,
+      "window_end": 480,
+      "candidate_plan_index": 763
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20220220_1_1950_1980",
+      "window_start": 481,
+      "window_end": 600,
+      "candidate_plan_index": 764
+    },
+    {
+      "source": "soccertrack",
+      "split": "wide_view",
+      "unit_id": "F_20220220_1_1950_1980",
+      "window_start": 601,
+      "window_end": 720,
+      "candidate_plan_index": 765
+    },
+    {
+      "source": "sportsmot",
+      "split": "train",
+      "unit_id": "v_-6Os86HzwCs_c001",
+      "window_start": 1,
+      "window_end": 120,
+      "candidate_plan_index": 766
+    },
+    {
+      "source": "sportsmot",
+      "split": "train",
+      "unit_id": "v_-6Os86HzwCs_c003",
+      "window_start": 1,
+      "window_end": 120,
+      "candidate_plan_index": 767
+    },
+    {
+      "source": "sportsmot",
+      "split": "train",
+      "unit_id": "v_-6Os86HzwCs_c007",
+      "window_start": 1,
+      "window_end": 120,
+      "candidate_plan_index": 768
+    },
+    {
+      "source": "sportsmot",
+      "split": "train",
+      "unit_id": "v_-6Os86HzwCs_c009",
+      "window_start": 1,
+      "window_end": 120,
+      "candidate_plan_index": 769
+    },
+    {
+      "source": "sportsmot",
+      "split": "train",
+      "unit_id": "v_1LwtoLPw2TU_c006",
+      "window_start": 1,
+      "window_end": 120,
+      "candidate_plan_index": 770
+    },
+    {
+      "source": "sportsmot",
+      "split": "train",
+      "unit_id": "v_1LwtoLPw2TU_c012",
+      "window_start": 1,
+      "window_end": 120,
+      "candidate_plan_index": 771
+    },
+    {
+      "source": "sportsmot",
+      "split": "train",
+      "unit_id": "v_1LwtoLPw2TU_c014",
+      "window_start": 1,
+      "window_end": 120,
+      "candidate_plan_index": 772
+    },
+    {
+      "source": "sportsmot",
+      "split": "train",
+      "unit_id": "v_1LwtoLPw2TU_c016",
+      "window_start": 1,
+      "window_end": 120,
+      "candidate_plan_index": 773
+    },
+    {
+      "source": "sportsmot",
+      "split": "train",
+      "unit_id": "v_1yHWGw8DH4A_c029",
+      "window_start": 1,
+      "window_end": 120,
+      "candidate_plan_index": 774
+    },
+    {
+      "source": "sportsmot",
+      "split": "train",
+      "unit_id": "v_1yHWGw8DH4A_c047",
+      "window_start": 1,
+      "window_end": 120,
+      "candidate_plan_index": 775
+    },
+    {
+      "source": "sportsmot",
+      "split": "train",
+      "unit_id": "v_1yHWGw8DH4A_c077",
+      "window_start": 1,
+      "window_end": 120,
+      "candidate_plan_index": 776
+    },
+    {
+      "source": "sportsmot",
+      "split": "train",
+      "unit_id": "v_1yHWGw8DH4A_c601",
+      "window_start": 1,
+      "window_end": 120,
+      "candidate_plan_index": 777
+    },
+    {
+      "source": "sportsmot",
+      "split": "train",
+      "unit_id": "v_1yHWGw8DH4A_c609",
+      "window_start": 1,
+      "window_end": 120,
+      "candidate_plan_index": 778
+    },
+    {
+      "source": "sportsmot",
+      "split": "train",
+      "unit_id": "v_1yHWGw8DH4A_c610",
+      "window_start": 1,
+      "window_end": 120,
+      "candidate_plan_index": 779
+    },
+    {
+      "source": "sportsmot",
+      "split": "train",
+      "unit_id": "v_2j7kLB-vEEk_c001",
+      "window_start": 1,
+      "window_end": 120,
+      "candidate_plan_index": 780
+    },
+    {
+      "source": "sportsmot",
+      "split": "train",
+      "unit_id": "v_2j7kLB-vEEk_c002",
+      "window_start": 1,
+      "window_end": 120,
+      "candidate_plan_index": 781
+    },
+    {
+      "source": "sportsmot",
+      "split": "train",
+      "unit_id": "v_2j7kLB-vEEk_c005",
+      "window_start": 1,
+      "window_end": 120,
+      "candidate_plan_index": 782
+    },
+    {
+      "source": "sportsmot",
+      "split": "train",
+      "unit_id": "v_2j7kLB-vEEk_c007",
+      "window_start": 1,
+      "window_end": 120,
+      "candidate_plan_index": 783
+    },
+    {
+      "source": "sportsmot",
+      "split": "train",
+      "unit_id": "v_2j7kLB-vEEk_c009",
+      "window_start": 1,
+      "window_end": 120,
+      "candidate_plan_index": 784
+    },
+    {
+      "source": "sportsmot",
+      "split": "train",
+      "unit_id": "v_2j7kLB-vEEk_c010",
+      "window_start": 1,
+      "window_end": 120,
+      "candidate_plan_index": 785
+    },
+    {
+      "source": "sportsmot",
+      "split": "train",
+      "unit_id": "v_4LXTUim5anY_c002",
+      "window_start": 1,
+      "window_end": 120,
+      "candidate_plan_index": 786
+    },
+    {
+      "source": "sportsmot",
+      "split": "train",
+      "unit_id": "v_4LXTUim5anY_c003",
+      "window_start": 1,
+      "window_end": 120,
+      "candidate_plan_index": 787
+    },
+    {
+      "source": "sportsmot",
+      "split": "train",
+      "unit_id": "v_4LXTUim5anY_c010",
+      "window_start": 1,
+      "window_end": 120,
+      "candidate_plan_index": 788
+    },
+    {
+      "source": "sportsmot",
+      "split": "train",
+      "unit_id": "v_4LXTUim5anY_c012",
+      "window_start": 1,
+      "window_end": 120,
+      "candidate_plan_index": 789
+    },
+    {
+      "source": "sportsmot",
+      "split": "train",
+      "unit_id": "v_4LXTUim5anY_c013",
+      "window_start": 1,
+      "window_end": 120,
+      "candidate_plan_index": 790
+    },
+    {
+      "source": "sportsmot",
+      "split": "train",
+      "unit_id": "v_ApPxnw_Jffg_c001",
+      "window_start": 1,
+      "window_end": 120,
+      "candidate_plan_index": 791
+    },
+    {
+      "source": "sportsmot",
+      "split": "train",
+      "unit_id": "v_ApPxnw_Jffg_c002",
+      "window_start": 1,
+      "window_end": 120,
+      "candidate_plan_index": 792
+    },
+    {
+      "source": "sportsmot",
+      "split": "train",
+      "unit_id": "v_ApPxnw_Jffg_c009",
+      "window_start": 1,
+      "window_end": 120,
+      "candidate_plan_index": 793
+    },
+    {
+      "source": "sportsmot",
+      "split": "train",
+      "unit_id": "v_ApPxnw_Jffg_c015",
+      "window_start": 1,
+      "window_end": 120,
+      "candidate_plan_index": 794
+    },
+    {
+      "source": "sportsmot",
+      "split": "train",
+      "unit_id": "v_ApPxnw_Jffg_c016",
+      "window_start": 1,
+      "window_end": 120,
+      "candidate_plan_index": 795
+    },
+    {
+      "source": "sportsmot",
+      "split": "train",
+      "unit_id": "v_CW0mQbgYIF4_c004",
+      "window_start": 1,
+      "window_end": 120,
+      "candidate_plan_index": 796
+    },
+    {
+      "source": "sportsmot",
+      "split": "train",
+      "unit_id": "v_CW0mQbgYIF4_c005",
+      "window_start": 1,
+      "window_end": 120,
+      "candidate_plan_index": 797
+    },
+    {
+      "source": "sportsmot",
+      "split": "train",
+      "unit_id": "v_CW0mQbgYIF4_c006",
+      "window_start": 1,
+      "window_end": 120,
+      "candidate_plan_index": 798
+    },
+    {
+      "source": "sportsmot",
+      "split": "train",
+      "unit_id": "v_Dk3EpDDa3o0_c002",
+      "window_start": 1,
+      "window_end": 120,
+      "candidate_plan_index": 799
+    },
+    {
+      "source": "sportsmot",
+      "split": "train",
+      "unit_id": "v_Dk3EpDDa3o0_c007",
+      "window_start": 1,
+      "window_end": 120,
+      "candidate_plan_index": 800
+    },
+    {
+      "source": "sportsmot",
+      "split": "train",
+      "unit_id": "v_HdiyOtliFiw_c003",
+      "window_start": 1,
+      "window_end": 120,
+      "candidate_plan_index": 801
+    },
+    {
+      "source": "sportsmot",
+      "split": "train",
+      "unit_id": "v_HdiyOtliFiw_c004",
+      "window_start": 1,
+      "window_end": 120,
+      "candidate_plan_index": 802
+    },
+    {
+      "source": "sportsmot",
+      "split": "train",
+      "unit_id": "v_HdiyOtliFiw_c008",
+      "window_start": 1,
+      "window_end": 120,
+      "candidate_plan_index": 803
+    },
+    {
+      "source": "sportsmot",
+      "split": "train",
+      "unit_id": "v_HdiyOtliFiw_c010",
+      "window_start": 1,
+      "window_end": 120,
+      "candidate_plan_index": 804
+    },
+    {
+      "source": "sportsmot",
+      "split": "train",
+      "unit_id": "v_HdiyOtliFiw_c602",
+      "window_start": 1,
+      "window_end": 120,
+      "candidate_plan_index": 805
+    },
+    {
+      "source": "sportsmot",
+      "split": "train",
+      "unit_id": "v_dChHNGIfm4Y_c003",
+      "window_start": 1,
+      "window_end": 120,
+      "candidate_plan_index": 806
+    },
+    {
+      "source": "sportsmot",
+      "split": "train",
+      "unit_id": "v_gQNyhv8y0QY_c003",
+      "window_start": 1,
+      "window_end": 120,
+      "candidate_plan_index": 807
+    },
+    {
+      "source": "sportsmot",
+      "split": "train",
+      "unit_id": "v_gQNyhv8y0QY_c012",
+      "window_start": 1,
+      "window_end": 120,
+      "candidate_plan_index": 808
+    },
+    {
+      "source": "sportsmot",
+      "split": "train",
+      "unit_id": "v_gQNyhv8y0QY_c013",
+      "window_start": 1,
+      "window_end": 120,
+      "candidate_plan_index": 809
+    },
+    {
+      "source": "sportsmot",
+      "split": "train",
+      "unit_id": "v_iIxMOsCGH58_c013",
+      "window_start": 1,
+      "window_end": 120,
+      "candidate_plan_index": 810
+    },
+    {
+      "source": "sportsmot",
+      "split": "val",
+      "unit_id": "v_00HRwkvvjtQ_c001",
+      "window_start": 1,
+      "window_end": 120,
+      "candidate_plan_index": 811
+    },
+    {
+      "source": "sportsmot",
+      "split": "val",
+      "unit_id": "v_00HRwkvvjtQ_c003",
+      "window_start": 1,
+      "window_end": 120,
+      "candidate_plan_index": 812
+    },
+    {
+      "source": "sportsmot",
+      "split": "val",
+      "unit_id": "v_00HRwkvvjtQ_c005",
+      "window_start": 1,
+      "window_end": 120,
+      "candidate_plan_index": 813
+    },
+    {
+      "source": "sportsmot",
+      "split": "val",
+      "unit_id": "v_00HRwkvvjtQ_c007",
+      "window_start": 1,
+      "window_end": 120,
+      "candidate_plan_index": 814
+    },
+    {
+      "source": "sportsmot",
+      "split": "val",
+      "unit_id": "v_00HRwkvvjtQ_c008",
+      "window_start": 1,
+      "window_end": 120,
+      "candidate_plan_index": 815
+    },
+    {
+      "source": "sportsmot",
+      "split": "val",
+      "unit_id": "v_00HRwkvvjtQ_c011",
+      "window_start": 1,
+      "window_end": 120,
+      "candidate_plan_index": 816
+    },
+    {
+      "source": "sportsmot",
+      "split": "val",
+      "unit_id": "v_0kUtTtmLaJA_c004",
+      "window_start": 1,
+      "window_end": 120,
+      "candidate_plan_index": 817
+    },
+    {
+      "source": "sportsmot",
+      "split": "val",
+      "unit_id": "v_0kUtTtmLaJA_c005",
+      "window_start": 1,
+      "window_end": 120,
+      "candidate_plan_index": 818
+    },
+    {
+      "source": "sportsmot",
+      "split": "val",
+      "unit_id": "v_0kUtTtmLaJA_c006",
+      "window_start": 1,
+      "window_end": 120,
+      "candidate_plan_index": 819
+    },
+    {
+      "source": "sportsmot",
+      "split": "val",
+      "unit_id": "v_0kUtTtmLaJA_c007",
+      "window_start": 1,
+      "window_end": 120,
+      "candidate_plan_index": 820
+    },
+    {
+      "source": "sportsmot",
+      "split": "val",
+      "unit_id": "v_0kUtTtmLaJA_c008",
+      "window_start": 1,
+      "window_end": 120,
+      "candidate_plan_index": 821
+    },
+    {
+      "source": "sportsmot",
+      "split": "val",
+      "unit_id": "v_0kUtTtmLaJA_c010",
+      "window_start": 1,
+      "window_end": 120,
+      "candidate_plan_index": 822
+    },
+    {
+      "source": "sportsmot",
+      "split": "val",
+      "unit_id": "v_2QhNRucNC7E_c017",
+      "window_start": 1,
+      "window_end": 120,
+      "candidate_plan_index": 823
+    },
+    {
+      "source": "sportsmot",
+      "split": "val",
+      "unit_id": "v_4-EmEtrturE_c009",
+      "window_start": 1,
+      "window_end": 120,
+      "candidate_plan_index": 824
+    },
+    {
+      "source": "sportsmot",
+      "split": "val",
+      "unit_id": "v_4r8QL_wglzQ_c001",
+      "window_start": 1,
+      "window_end": 120,
+      "candidate_plan_index": 825
+    },
+    {
+      "source": "sportsmot",
+      "split": "val",
+      "unit_id": "v_5ekaksddqrc_c001",
+      "window_start": 1,
+      "window_end": 120,
+      "candidate_plan_index": 826
+    },
+    {
+      "source": "sportsmot",
+      "split": "val",
+      "unit_id": "v_5ekaksddqrc_c002",
+      "window_start": 1,
+      "window_end": 120,
+      "candidate_plan_index": 827
+    },
+    {
+      "source": "sportsmot",
+      "split": "val",
+      "unit_id": "v_5ekaksddqrc_c003",
+      "window_start": 1,
+      "window_end": 120,
+      "candidate_plan_index": 828
+    },
+    {
+      "source": "sportsmot",
+      "split": "val",
+      "unit_id": "v_5ekaksddqrc_c004",
+      "window_start": 1,
+      "window_end": 120,
+      "candidate_plan_index": 829
+    },
+    {
+      "source": "sportsmot",
+      "split": "val",
+      "unit_id": "v_5ekaksddqrc_c005",
+      "window_start": 1,
+      "window_end": 120,
+      "candidate_plan_index": 830
+    },
+    {
+      "source": "sportsmot",
+      "split": "val",
+      "unit_id": "v_9MHDmAMxO5I_c002",
+      "window_start": 1,
+      "window_end": 120,
+      "candidate_plan_index": 831
+    },
+    {
+      "source": "sportsmot",
+      "split": "val",
+      "unit_id": "v_9MHDmAMxO5I_c003",
+      "window_start": 1,
+      "window_end": 120,
+      "candidate_plan_index": 832
+    },
+    {
+      "source": "sportsmot",
+      "split": "val",
+      "unit_id": "v_9MHDmAMxO5I_c004",
+      "window_start": 1,
+      "window_end": 120,
+      "candidate_plan_index": 833
+    },
+    {
+      "source": "sportsmot",
+      "split": "val",
+      "unit_id": "v_9MHDmAMxO5I_c006",
+      "window_start": 1,
+      "window_end": 120,
+      "candidate_plan_index": 834
+    },
+    {
+      "source": "sportsmot",
+      "split": "val",
+      "unit_id": "v_9MHDmAMxO5I_c009",
+      "window_start": 1,
+      "window_end": 120,
+      "candidate_plan_index": 835
+    },
+    {
+      "source": "sportsmot",
+      "split": "val",
+      "unit_id": "v_BgwzTUxJaeU_c008",
+      "window_start": 1,
+      "window_end": 120,
+      "candidate_plan_index": 836
+    },
+    {
+      "source": "sportsmot",
+      "split": "val",
+      "unit_id": "v_BgwzTUxJaeU_c012",
+      "window_start": 1,
+      "window_end": 120,
+      "candidate_plan_index": 837
+    },
+    {
+      "source": "sportsmot",
+      "split": "val",
+      "unit_id": "v_BgwzTUxJaeU_c014",
+      "window_start": 1,
+      "window_end": 120,
+      "candidate_plan_index": 838
+    },
+    {
+      "source": "sportsmot",
+      "split": "val",
+      "unit_id": "v_G-vNjfx1GGc_c004",
+      "window_start": 1,
+      "window_end": 120,
+      "candidate_plan_index": 839
+    },
+    {
+      "source": "sportsmot",
+      "split": "val",
+      "unit_id": "v_G-vNjfx1GGc_c008",
+      "window_start": 1,
+      "window_end": 120,
+      "candidate_plan_index": 840
+    },
+    {
+      "source": "sportsmot",
+      "split": "val",
+      "unit_id": "v_G-vNjfx1GGc_c600",
+      "window_start": 1,
+      "window_end": 120,
+      "candidate_plan_index": 841
+    },
+    {
+      "source": "sportsmot",
+      "split": "val",
+      "unit_id": "v_G-vNjfx1GGc_c601",
+      "window_start": 1,
+      "window_end": 120,
+      "candidate_plan_index": 842
+    },
+    {
+      "source": "sportsmot",
+      "split": "val",
+      "unit_id": "v_ITo3sCnpw_k_c007",
+      "window_start": 1,
+      "window_end": 120,
+      "candidate_plan_index": 843
+    },
+    {
+      "source": "sportsmot",
+      "split": "val",
+      "unit_id": "v_ITo3sCnpw_k_c010",
+      "window_start": 1,
+      "window_end": 120,
+      "candidate_plan_index": 844
+    },
+    {
+      "source": "sportsmot",
+      "split": "val",
+      "unit_id": "v_ITo3sCnpw_k_c011",
+      "window_start": 1,
+      "window_end": 120,
+      "candidate_plan_index": 845
+    },
+    {
+      "source": "sportsmot",
+      "split": "val",
+      "unit_id": "v_ITo3sCnpw_k_c012",
+      "window_start": 1,
+      "window_end": 120,
+      "candidate_plan_index": 846
+    },
+    {
+      "source": "sportsmot",
+      "split": "val",
+      "unit_id": "v_cC2mHWqMcjk_c007",
+      "window_start": 1,
+      "window_end": 120,
+      "candidate_plan_index": 847
+    },
+    {
+      "source": "sportsmot",
+      "split": "val",
+      "unit_id": "v_cC2mHWqMcjk_c008",
+      "window_start": 1,
+      "window_end": 120,
+      "candidate_plan_index": 848
+    },
+    {
+      "source": "sportsmot",
+      "split": "val",
+      "unit_id": "v_cC2mHWqMcjk_c009",
+      "window_start": 1,
+      "window_end": 120,
+      "candidate_plan_index": 849
+    },
+    {
+      "source": "sportsmot",
+      "split": "val",
+      "unit_id": "v_dw7LOz17Omg_c053",
+      "window_start": 1,
+      "window_end": 120,
+      "candidate_plan_index": 850
+    },
+    {
+      "source": "sportsmot",
+      "split": "val",
+      "unit_id": "v_dw7LOz17Omg_c067",
+      "window_start": 1,
+      "window_end": 120,
+      "candidate_plan_index": 851
+    },
+    {
+      "source": "sportsmot",
+      "split": "val",
+      "unit_id": "v_i2_L4qquVg0_c006",
+      "window_start": 1,
+      "window_end": 120,
+      "candidate_plan_index": 852
+    },
+    {
+      "source": "sportsmot",
+      "split": "val",
+      "unit_id": "v_i2_L4qquVg0_c007",
+      "window_start": 1,
+      "window_end": 120,
+      "candidate_plan_index": 853
+    },
+    {
+      "source": "sportsmot",
+      "split": "val",
+      "unit_id": "v_i2_L4qquVg0_c009",
+      "window_start": 1,
+      "window_end": 120,
+      "candidate_plan_index": 854
+    },
+    {
+      "source": "sportsmot",
+      "split": "val",
+      "unit_id": "v_i2_L4qquVg0_c010",
+      "window_start": 1,
+      "window_end": 120,
+      "candidate_plan_index": 855
+    }
+  ]
+}

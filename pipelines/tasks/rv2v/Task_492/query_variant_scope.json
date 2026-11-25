@@ -1,0 +1,727 @@
+{
+  "schema": "task492-query-variant-scope/1",
+  "maximum_sets": 2,
+  "base_query_scope_digest": "5782f8323851d2b283a08ad4809b1156187693c57f0d704a8840265fe7befe9e",
+  "contract": {
+    "version": "multi-object-query-sets-v2",
+    "default_sets": 2,
+    "maximum_sets": 2,
+    "multi_object_algorithm_sha256": "8eac27d0b2f9e9f832332aee61c61aeb85defb45fb3013b89945cbcdfea941e2",
+    "minimum_objects_per_set": 2,
+    "maximum_points_per_object": 8,
+    "query_count": 16,
+    "coordinate_space": [
+      640,
+      360
+    ],
+    "same_publisher_ids_between_sets": 0,
+    "minimum_cross_set_initial_distance_pixels": 24,
+    "trajectory_far_distance_pixels": 20,
+    "minimum_far_fraction_of_each_points_visible_frames": 0.7,
+    "within_set_initial_separation_pixels": 8,
+    "minimum_visible_queries_per_frame": 8,
+    "pair_preference": "each set spans multiple annotated moving subjects; a second set uses different object composition and must pass all separation checks",
+    "fallback": "keep one complete multi-object set; exclude single-subject windows; never split body parts",
+    "split_grouping": "all variants retain original source_group_id and official split",
+    "scope": "verified manual moving-subject regions only; outside scope is not a quality failure",
+    "overlapping_subject_regions": "exclude multiply assigned points from alternative sets",
+    "whole_subject_coverage": "multi-start farthest-point spread across 2 to 4 objects, with visibility coverage tie-breaks"
+  },
+  "algorithm_sha256": "69dcaceb4a6bc5ba1bbb623b7b959bdb57077e537b2abe6e6582374b58603ff3",
+  "base_window_count": 11,
+  "sample_count": 8,
+  "windows": [
+    {
+      "sample_id": "Task_492_synthetic_rgb_to_long_term_point_track_visualization_000000009",
+      "split": "train",
+      "sequence": "ani",
+      "start": 648,
+      "decision": {
+        "accepted": false,
+        "variants": [],
+        "reason": "no_complete_spread_multi_object_set",
+        "subject_pool_counts": {
+          "rabbit": 369
+        },
+        "requested_sets": 2,
+        "variant_count": 0,
+        "manual_region_annotation_sha256": "cc20ff10b815d607a09a48895a8d76e9cb8169c108ddb9fdacb2955dc26c2368",
+        "pair_checks": []
+      }
+    },
+    {
+      "sample_id": "Task_492_synthetic_rgb_to_long_term_point_track_visualization_000000018",
+      "split": "train",
+      "sequence": "ani",
+      "start": 1377,
+      "decision": {
+        "accepted": false,
+        "variants": [],
+        "reason": "no_complete_spread_multi_object_set",
+        "subject_pool_counts": {
+          "rabbit": 328
+        },
+        "requested_sets": 2,
+        "variant_count": 0,
+        "manual_region_annotation_sha256": "cc20ff10b815d607a09a48895a8d76e9cb8169c108ddb9fdacb2955dc26c2368",
+        "pair_checks": []
+      }
+    },
+    {
+      "sample_id": "Task_492_synthetic_rgb_to_long_term_point_track_visualization_000002673",
+      "split": "val",
+      "sequence": "r1_new_f",
+      "start": 972,
+      "decision": {
+        "accepted": false,
+        "variants": [],
+        "reason": "no_complete_spread_multi_object_set",
+        "subject_pool_counts": {
+          "robot": 427
+        },
+        "requested_sets": 2,
+        "variant_count": 0,
+        "manual_region_annotation_sha256": "3d0ac36d581973263212978bb4dc21ac51f2281df5717de81359e58bdb9ee98d",
+        "pair_checks": []
+      }
+    },
+    {
+      "sample_id": "Task_492_synthetic_rgb_to_long_term_point_track_visualization_000002679",
+      "split": "val",
+      "sequence": "scene_d78_3rd",
+      "start": 0,
+      "decision": {
+        "accepted": true,
+        "variants": [
+          {
+            "object_names": [
+              "woman",
+              "rock-creature"
+            ],
+            "object_counts": {
+              "woman": 8,
+              "rock-creature": 8
+            },
+            "selected_publisher_ids": [
+              22466,
+              9429,
+              9604,
+              12221,
+              17116,
+              10720,
+              23176,
+              17669,
+              13054,
+              9670,
+              10561,
+              12703,
+              20324,
+              12115,
+              17114,
+              18058
+            ],
+            "layout": {
+              "occupied_4x3_cells": 5,
+              "bbox_diagonal_pixels": 356.1022403124635,
+              "bbox_width_pixels": 222.33333333333331,
+              "bbox_height_pixels": 278.16666666666663,
+              "minimum_point_distance_pixels": 14.613540144521956,
+              "minimum_visible_queries": 13
+            },
+            "variant_index": 1,
+            "selection_focus": "woman + rock-creature",
+            "minimum_visible_queries": 13,
+            "selected_visible_fraction": 0.9506172839506173,
+            "per_point_visible_frames": [
+              64,
+              81,
+              81,
+              79,
+              73,
+              75,
+              65,
+              81,
+              81,
+              81,
+              81,
+              70,
+              77,
+              81,
+              81,
+              81
+            ]
+          }
+        ],
+        "variant_count": 1,
+        "reason": "one_balanced_multi_object_set",
+        "pair_checks": [],
+        "subject_pool_counts": {
+          "woman": 4589,
+          "rock-creature": 696
+        },
+        "requested_sets": 2,
+        "manual_region_annotation_sha256": "6a8287d380edd89fdcdc173d368a59b9abc1a3b171afe55f458b15e2870370dc"
+      }
+    },
+    {
+      "sample_id": "Task_492_synthetic_rgb_to_long_term_point_track_visualization_000002875",
+      "split": "test",
+      "sequence": "ani2",
+      "start": 0,
+      "decision": {
+        "accepted": true,
+        "variants": [
+          {
+            "object_names": [
+              "spotted-animal",
+              "white-soled-shoe",
+              "floating-yellow-cup"
+            ],
+            "object_counts": {
+              "spotted-animal": 5,
+              "white-soled-shoe": 5,
+              "floating-yellow-cup": 6
+            },
+            "selected_publisher_ids": [
+              2478,
+              303,
+              131,
+              3037,
+              3564,
+              5230,
+              5027,
+              5162,
+              5179,
+              5168,
+              5731,
+              5663,
+              5716,
+              5526,
+              5647,
+              5639
+            ],
+            "layout": {
+              "occupied_4x3_cells": 5,
+              "bbox_diagonal_pixels": 421.155131838358,
+              "bbox_width_pixels": 364.16666666666663,
+              "bbox_height_pixels": 211.55208333333331,
+              "minimum_point_distance_pixels": 14.432072693214275,
+              "minimum_visible_queries": 9
+            },
+            "variant_index": 1,
+            "selection_focus": "spotted-animal + white-soled-shoe + floating-yellow-cup",
+            "minimum_visible_queries": 9,
+            "selected_visible_fraction": 0.878858024691358,
+            "per_point_visible_frames": [
+              58,
+              81,
+              79,
+              76,
+              58,
+              67,
+              67,
+              74,
+              73,
+              65,
+              58,
+              81,
+              78,
+              78,
+              67,
+              79
+            ]
+          }
+        ],
+        "variant_count": 1,
+        "reason": "one_balanced_multi_object_set",
+        "pair_checks": [],
+        "subject_pool_counts": {
+          "spotted-animal": 652,
+          "white-soled-shoe": 150,
+          "floating-yellow-cup": 128
+        },
+        "requested_sets": 2,
+        "manual_region_annotation_sha256": "f9ff026cadd16a0e034e2366931b5ec6278709fedb13cc698375021553f8f754"
+      }
+    },
+    {
+      "sample_id": "Task_492_synthetic_rgb_to_long_term_point_track_visualization_000002905",
+      "split": "test",
+      "sequence": "cab_e_3rd",
+      "start": 0,
+      "decision": {
+        "accepted": true,
+        "variants": [
+          {
+            "object_names": [
+              "armored-character",
+              "dark-character"
+            ],
+            "object_counts": {
+              "armored-character": 8,
+              "dark-character": 8
+            },
+            "selected_publisher_ids": [
+              28655,
+              17949,
+              18551,
+              19365,
+              18831,
+              24055,
+              19424,
+              22175,
+              25288,
+              17049,
+              17090,
+              18104,
+              28561,
+              28878,
+              19333,
+              19623
+            ],
+            "layout": {
+              "occupied_4x3_cells": 5,
+              "bbox_diagonal_pixels": 267.1930221976448,
+              "bbox_width_pixels": 195.0,
+              "bbox_height_pixels": 182.66666666666666,
+              "minimum_point_distance_pixels": 26.355607668114118,
+              "minimum_visible_queries": 13
+            },
+            "variant_index": 1,
+            "selection_focus": "armored-character + dark-character",
+            "minimum_visible_queries": 13,
+            "selected_visible_fraction": 0.9691358024691358,
+            "per_point_visible_frames": [
+              71,
+              81,
+              81,
+              68,
+              80,
+              81,
+              70,
+              77,
+              81,
+              81,
+              81,
+              81,
+              81,
+              80,
+              81,
+              81
+            ]
+          }
+        ],
+        "variant_count": 1,
+        "reason": "one_balanced_multi_object_set",
+        "pair_checks": [],
+        "subject_pool_counts": {
+          "armored-character": 1132,
+          "dark-character": 6506
+        },
+        "requested_sets": 2,
+        "manual_region_annotation_sha256": "4b2f096c11eb8acee53fe624cd2ae34f4fcf2eafd8e721d25c57da729aabda0d"
+      }
+    },
+    {
+      "sample_id": "Task_492_synthetic_rgb_to_long_term_point_track_visualization_000002984",
+      "split": "test",
+      "sequence": "dancingroom1_3rd",
+      "start": 3402,
+      "decision": {
+        "accepted": true,
+        "variants": [
+          {
+            "object_names": [
+              "person-2",
+              "person-3",
+              "person-4"
+            ],
+            "object_counts": {
+              "person-2": 5,
+              "person-3": 5,
+              "person-4": 6
+            },
+            "selected_publisher_ids": [
+              19991,
+              18973,
+              16486,
+              22892,
+              24706,
+              25525,
+              17976,
+              22835,
+              19127,
+              24545,
+              19014,
+              26153,
+              25310,
+              16006,
+              18554,
+              16245
+            ],
+            "layout": {
+              "occupied_4x3_cells": 4,
+              "bbox_diagonal_pixels": 302.22600079337235,
+              "bbox_width_pixels": 250.33333333333326,
+              "bbox_height_pixels": 169.33333333333334,
+              "minimum_point_distance_pixels": 17.53884577476839,
+              "minimum_visible_queries": 8
+            },
+            "variant_index": 1,
+            "selection_focus": "person-2 + person-3 + person-4",
+            "minimum_visible_queries": 8,
+            "selected_visible_fraction": 0.8063271604938271,
+            "per_point_visible_frames": [
+              64,
+              57,
+              63,
+              69,
+              60,
+              67,
+              76,
+              58,
+              63,
+              61,
+              61,
+              74,
+              61,
+              68,
+              68,
+              75
+            ]
+          }
+        ],
+        "variant_count": 1,
+        "reason": "one_balanced_multi_object_set",
+        "pair_checks": [],
+        "subject_pool_counts": {
+          "person-1": 4,
+          "person-2": 63,
+          "person-3": 162,
+          "person-4": 564
+        },
+        "requested_sets": 2,
+        "manual_region_annotation_sha256": "243c60602f938bddd022b4c5e84b8608969e1bbcd47fefb97ab00c7024a06e1c"
+      }
+    },
+    {
+      "sample_id": "Task_492_synthetic_rgb_to_long_term_point_track_visualization_000002993",
+      "split": "test",
+      "sequence": "dancingroom1_3rd",
+      "start": 4131,
+      "decision": {
+        "accepted": true,
+        "variants": [
+          {
+            "object_names": [
+              "person-left",
+              "person-middle-left",
+              "person-middle-right",
+              "person-right"
+            ],
+            "object_counts": {
+              "person-left": 4,
+              "person-middle-left": 4,
+              "person-middle-right": 4,
+              "person-right": 4
+            },
+            "selected_publisher_ids": [
+              20728,
+              16573,
+              14697,
+              22704,
+              21041,
+              16147,
+              23834,
+              16357,
+              21623,
+              21707,
+              18343,
+              13765,
+              17875,
+              19953,
+              16128,
+              22040
+            ],
+            "layout": {
+              "occupied_4x3_cells": 5,
+              "bbox_diagonal_pixels": 428.01106553712157,
+              "bbox_width_pixels": 377.16666666666663,
+              "bbox_height_pixels": 202.33333333333334,
+              "minimum_point_distance_pixels": 10.132798779760273,
+              "minimum_visible_queries": 8
+            },
+            "variant_index": 1,
+            "selection_focus": "person-left + person-middle-left + person-middle-right + person-right",
+            "minimum_visible_queries": 8,
+            "selected_visible_fraction": 0.8202160493827161,
+            "per_point_visible_frames": [
+              58,
+              75,
+              57,
+              73,
+              64,
+              80,
+              61,
+              76,
+              69,
+              63,
+              57,
+              62,
+              62,
+              67,
+              72,
+              67
+            ]
+          }
+        ],
+        "variant_count": 1,
+        "reason": "one_balanced_multi_object_set",
+        "pair_checks": [],
+        "subject_pool_counts": {
+          "person-left": 136,
+          "person-middle-left": 218,
+          "person-middle-right": 83,
+          "person-right": 125
+        },
+        "requested_sets": 2,
+        "manual_region_annotation_sha256": "243c60602f938bddd022b4c5e84b8608969e1bbcd47fefb97ab00c7024a06e1c"
+      }
+    },
+    {
+      "sample_id": "Task_492_synthetic_rgb_to_long_term_point_track_visualization_000003111",
+      "split": "test",
+      "sequence": "seminar_g110_0315_3rd",
+      "start": 486,
+      "decision": {
+        "accepted": true,
+        "variants": [
+          {
+            "object_names": [
+              "person-1",
+              "person-2"
+            ],
+            "object_counts": {
+              "person-1": 8,
+              "person-2": 8
+            },
+            "selected_publisher_ids": [
+              22242,
+              20692,
+              22228,
+              26307,
+              30306,
+              30762,
+              22868,
+              20772,
+              25866,
+              20624,
+              24945,
+              29671,
+              25258,
+              35557,
+              22399,
+              21642
+            ],
+            "layout": {
+              "occupied_4x3_cells": 5,
+              "bbox_diagonal_pixels": 357.95711900329474,
+              "bbox_width_pixels": 163.33333333333337,
+              "bbox_height_pixels": 318.5208333333333,
+              "minimum_point_distance_pixels": 31.627278134898408,
+              "minimum_visible_queries": 15
+            },
+            "variant_index": 1,
+            "selection_focus": "person-1 + person-2",
+            "minimum_visible_queries": 15,
+            "selected_visible_fraction": 0.9868827160493827,
+            "per_point_visible_frames": [
+              81,
+              81,
+              81,
+              79,
+              81,
+              68,
+              81,
+              81,
+              81,
+              81,
+              81,
+              81,
+              79,
+              81,
+              81,
+              81
+            ]
+          }
+        ],
+        "variant_count": 1,
+        "reason": "one_balanced_multi_object_set",
+        "pair_checks": [],
+        "subject_pool_counts": {
+          "person-1": 186,
+          "person-2": 517
+        },
+        "requested_sets": 2,
+        "manual_region_annotation_sha256": "651e77c531709eb4f9850800c813ff261df2e93428374c1c8212c8fb835a5666"
+      }
+    },
+    {
+      "sample_id": "Task_492_synthetic_rgb_to_long_term_point_track_visualization_000003117",
+      "split": "test",
+      "sequence": "seminar_g110_0315_3rd",
+      "start": 972,
+      "decision": {
+        "accepted": true,
+        "variants": [
+          {
+            "object_names": [
+              "person-left",
+              "person-right"
+            ],
+            "object_counts": {
+              "person-left": 8,
+              "person-right": 8
+            },
+            "selected_publisher_ids": [
+              34052,
+              20681,
+              32157,
+              20968,
+              31886,
+              28197,
+              25976,
+              23295,
+              25668,
+              22237,
+              26189,
+              34853,
+              32993,
+              32567,
+              21777,
+              25018
+            ],
+            "layout": {
+              "occupied_4x3_cells": 3,
+              "bbox_diagonal_pixels": 333.8159839059704,
+              "bbox_width_pixels": 249.0,
+              "bbox_height_pixels": 222.33333333333331,
+              "minimum_point_distance_pixels": 18.633899812498274,
+              "minimum_visible_queries": 15
+            },
+            "variant_index": 1,
+            "selection_focus": "person-left + person-right",
+            "minimum_visible_queries": 15,
+            "selected_visible_fraction": 0.9814814814814815,
+            "per_point_visible_frames": [
+              81,
+              81,
+              81,
+              81,
+              59,
+              81,
+              79,
+              81,
+              81,
+              81,
+              81,
+              81,
+              81,
+              81,
+              81,
+              81
+            ]
+          }
+        ],
+        "variant_count": 1,
+        "reason": "one_balanced_multi_object_set",
+        "pair_checks": [],
+        "subject_pool_counts": {
+          "person-left": 411,
+          "person-right": 483
+        },
+        "requested_sets": 2,
+        "manual_region_annotation_sha256": "651e77c531709eb4f9850800c813ff261df2e93428374c1c8212c8fb835a5666"
+      }
+    },
+    {
+      "sample_id": "Task_492_synthetic_rgb_to_long_term_point_track_visualization_000003123",
+      "split": "test",
+      "sequence": "seminar_g110_0315_3rd",
+      "start": 1458,
+      "decision": {
+        "accepted": true,
+        "variants": [
+          {
+            "object_names": [
+              "person-left",
+              "person-right"
+            ],
+            "object_counts": {
+              "person-left": 8,
+              "person-right": 8
+            },
+            "selected_publisher_ids": [
+              34699,
+              20641,
+              31542,
+              30372,
+              22786,
+              32769,
+              25173,
+              21186,
+              29589,
+              20624,
+              22992,
+              23162,
+              28593,
+              22399,
+              28788,
+              34793
+            ],
+            "layout": {
+              "occupied_4x3_cells": 7,
+              "bbox_diagonal_pixels": 603.5944474102164,
+              "bbox_width_pixels": 530.5,
+              "bbox_height_pixels": 287.91666666666663,
+              "minimum_point_distance_pixels": 36.675472427465444,
+              "minimum_visible_queries": 11
+            },
+            "variant_index": 1,
+            "selection_focus": "person-left + person-right",
+            "minimum_visible_queries": 11,
+            "selected_visible_fraction": 0.9236111111111112,
+            "per_point_visible_frames": [
+              59,
+              81,
+              81,
+              61,
+              81,
+              59,
+              71,
+              79,
+              81,
+              81,
+              81,
+              81,
+              81,
+              81,
+              58,
+              81
+            ]
+          }
+        ],
+        "variant_count": 1,
+        "reason": "one_balanced_multi_object_set",
+        "pair_checks": [],
+        "subject_pool_counts": {
+          "person-left": 622,
+          "person-right": 446
+        },
+        "requested_sets": 2,
+        "manual_region_annotation_sha256": "651e77c531709eb4f9850800c813ff261df2e93428374c1c8212c8fb835a5666"
+      }
+    }
+  ],
+  "scope_digest": "7087627f8796bce84c550e28e089ef4b0035579f6ada165f43090523b18022cf"
+}

@@ -1,0 +1,4 @@
+{
+  "version": "4",
+  "python_modules": ["cv2", "PIL", "numpy", "math", "statistics", "json", "pathlib", "itertools", "collections", "re", "subprocess"]
+}

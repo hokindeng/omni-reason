@@ -1,0 +1,641 @@
+{
+  "schema_version": "task37-zero-exception-visible-input-filter/1.0.0",
+  "status": "PASS",
+  "policy": "Every effective Input must contain a human-visible sprout, root, crown, or seedling; no pre-emergence exception is allowed.",
+  "historical_base_count": 1000,
+  "excluded_count": 70,
+  "effective_base_count": 930,
+  "excluded_records_sha256": "dce009617e73812e43b486f3ab18b7c4ea67eef2cf78336034d87d16fea8c1c9",
+  "excluded": [
+    {
+      "historical_index": 531,
+      "source_id": "inrae-id-02-doi-amfjtk-v1:ID-02:2022-03-15:INTEL10:visible-tray-0006-0027-0-114-68-192",
+      "release_id": "inrae-id-02-doi-amfjtk-v1",
+      "sequence_id": "ID-02:2022-03-15:INTEL10",
+      "input_visibility_lane": "pre_emergence_to_germination",
+      "target_stage": "germination_only",
+      "reason": "Input contains no human-visible sprout, root, crown, or seedling"
+    },
+    {
+      "historical_index": 541,
+      "source_id": "inrae-id-02-doi-amfjtk-v1:ID-02:2022-03-15:INTEL4:visible-tray-0016-0025-278-168-346-272",
+      "release_id": "inrae-id-02-doi-amfjtk-v1",
+      "sequence_id": "ID-02:2022-03-15:INTEL4",
+      "input_visibility_lane": "pre_emergence_to_germination",
+      "target_stage": "germination_only",
+      "reason": "Input contains no human-visible sprout, root, crown, or seedling"
+    },
+    {
+      "historical_index": 561,
+      "source_id": "inrae-id-02-doi-amfjtk-v1:ID-02:2022-03-15:INTEL6:visible-tray-0001-0028-3-158-47-249",
+      "release_id": "inrae-id-02-doi-amfjtk-v1",
+      "sequence_id": "ID-02:2022-03-15:INTEL6",
+      "input_visibility_lane": "pre_emergence_to_germination",
+      "target_stage": "germination_only",
+      "reason": "Input contains no human-visible sprout, root, crown, or seedling"
+    },
+    {
+      "historical_index": 562,
+      "source_id": "inrae-id-02-doi-amfjtk-v1:ID-02:2022-03-15:INTEL6:visible-tray-0002-0029-1-156-46-246",
+      "release_id": "inrae-id-02-doi-amfjtk-v1",
+      "sequence_id": "ID-02:2022-03-15:INTEL6",
+      "input_visibility_lane": "pre_emergence_to_germination",
+      "target_stage": "germination_only",
+      "reason": "Input contains no human-visible sprout, root, crown, or seedling"
+    },
+    {
+      "historical_index": 563,
+      "source_id": "inrae-id-02-doi-amfjtk-v1:ID-02:2022-03-15:INTEL6:visible-tray-0003-0024-2-142-47-221",
+      "release_id": "inrae-id-02-doi-amfjtk-v1",
+      "sequence_id": "ID-02:2022-03-15:INTEL6",
+      "input_visibility_lane": "pre_emergence_to_germination",
+      "target_stage": "germination_only",
+      "reason": "Input contains no human-visible sprout, root, crown, or seedling"
+    },
+    {
+      "historical_index": 564,
+      "source_id": "inrae-id-02-doi-amfjtk-v1:ID-02:2022-03-15:INTEL6:visible-tray-0005-0022-4-156-84-248",
+      "release_id": "inrae-id-02-doi-amfjtk-v1",
+      "sequence_id": "ID-02:2022-03-15:INTEL6",
+      "input_visibility_lane": "pre_emergence_to_germination",
+      "target_stage": "germination_only",
+      "reason": "Input contains no human-visible sprout, root, crown, or seedling"
+    },
+    {
+      "historical_index": 565,
+      "source_id": "inrae-id-02-doi-amfjtk-v1:ID-02:2022-03-15:INTEL6:visible-tray-0008-0030-1-154-46-246",
+      "release_id": "inrae-id-02-doi-amfjtk-v1",
+      "sequence_id": "ID-02:2022-03-15:INTEL6",
+      "input_visibility_lane": "pre_emergence_to_germination",
+      "target_stage": "germination_only",
+      "reason": "Input contains no human-visible sprout, root, crown, or seedling"
+    },
+    {
+      "historical_index": 600,
+      "source_id": "inrae-id-05-doi-amfjtk-v1:ID-05:2022-05-17:INTEL4:visible-tray-0000-0014-0-151-117-225",
+      "release_id": "inrae-id-05-doi-amfjtk-v1",
+      "sequence_id": "ID-05:2022-05-17:INTEL4",
+      "input_visibility_lane": "pre_emergence_to_germination",
+      "target_stage": "germination_only",
+      "reason": "Input contains no human-visible sprout, root, crown, or seedling"
+    },
+    {
+      "historical_index": 601,
+      "source_id": "inrae-id-05-doi-amfjtk-v1:ID-05:2022-05-17:INTEL4:visible-tray-0002-0011-0-217-62-288",
+      "release_id": "inrae-id-05-doi-amfjtk-v1",
+      "sequence_id": "ID-05:2022-05-17:INTEL4",
+      "input_visibility_lane": "pre_emergence_to_germination",
+      "target_stage": "germination_only",
+      "reason": "Input contains no human-visible sprout, root, crown, or seedling"
+    },
+    {
+      "historical_index": 602,
+      "source_id": "inrae-id-05-doi-amfjtk-v1:ID-05:2022-05-17:INTEL4:visible-tray-0007-0013-0-217-62-288",
+      "release_id": "inrae-id-05-doi-amfjtk-v1",
+      "sequence_id": "ID-05:2022-05-17:INTEL4",
+      "input_visibility_lane": "pre_emergence_to_germination",
+      "target_stage": "germination_only",
+      "reason": "Input contains no human-visible sprout, root, crown, or seedling"
+    },
+    {
+      "historical_index": 603,
+      "source_id": "inrae-id-05-doi-amfjtk-v1:ID-05:2022-05-17:INTEL4:visible-tray-0008-0012-0-201-116-263",
+      "release_id": "inrae-id-05-doi-amfjtk-v1",
+      "sequence_id": "ID-05:2022-05-17:INTEL4",
+      "input_visibility_lane": "pre_emergence_to_germination",
+      "target_stage": "germination_only",
+      "reason": "Input contains no human-visible sprout, root, crown, or seedling"
+    },
+    {
+      "historical_index": 605,
+      "source_id": "inrae-id-05-doi-amfjtk-v1:ID-05:2022-05-17:INTEL4:visible-tray-0010-0016-35-88-81-288",
+      "release_id": "inrae-id-05-doi-amfjtk-v1",
+      "sequence_id": "ID-05:2022-05-17:INTEL4",
+      "input_visibility_lane": "pre_emergence_to_germination",
+      "target_stage": "germination_only",
+      "reason": "Input contains no human-visible sprout, root, crown, or seedling"
+    },
+    {
+      "historical_index": 606,
+      "source_id": "inrae-id-05-doi-amfjtk-v1:ID-05:2022-05-17:INTEL5:visible-tray-0003-0013-1-140-44-228",
+      "release_id": "inrae-id-05-doi-amfjtk-v1",
+      "sequence_id": "ID-05:2022-05-17:INTEL5",
+      "input_visibility_lane": "pre_emergence_to_germination",
+      "target_stage": "germination_only",
+      "reason": "Input contains no human-visible sprout, root, crown, or seedling"
+    },
+    {
+      "historical_index": 607,
+      "source_id": "inrae-id-05-doi-amfjtk-v1:ID-05:2022-05-17:INTEL5:visible-tray-0004-0014-0-140-43-228",
+      "release_id": "inrae-id-05-doi-amfjtk-v1",
+      "sequence_id": "ID-05:2022-05-17:INTEL5",
+      "input_visibility_lane": "pre_emergence_to_germination",
+      "target_stage": "germination_only",
+      "reason": "Input contains no human-visible sprout, root, crown, or seedling"
+    },
+    {
+      "historical_index": 609,
+      "source_id": "inrae-id-05-doi-amfjtk-v1:ID-05:2022-05-17:INTEL9:visible-tray-0012-0017-346-15-396-186",
+      "release_id": "inrae-id-05-doi-amfjtk-v1",
+      "sequence_id": "ID-05:2022-05-17:INTEL9",
+      "input_visibility_lane": "pre_emergence_to_germination",
+      "target_stage": "germination_only",
+      "reason": "Input contains no human-visible sprout, root, crown, or seedling"
+    },
+    {
+      "historical_index": 701,
+      "source_id": "inrae-id-08-doi-amfjtk-v1:ID-08:2022-10-20:INTEL5:visible-tray-0000-0025-0-142-48-232",
+      "release_id": "inrae-id-08-doi-amfjtk-v1",
+      "sequence_id": "ID-08:2022-10-20:INTEL5",
+      "input_visibility_lane": "pre_emergence_to_germination",
+      "target_stage": "germination_only",
+      "reason": "Input contains no human-visible sprout, root, crown, or seedling"
+    },
+    {
+      "historical_index": 702,
+      "source_id": "inrae-id-08-doi-amfjtk-v1:ID-08:2022-10-20:INTEL5:visible-tray-0002-0023-0-140-48-231",
+      "release_id": "inrae-id-08-doi-amfjtk-v1",
+      "sequence_id": "ID-08:2022-10-20:INTEL5",
+      "input_visibility_lane": "pre_emergence_to_germination",
+      "target_stage": "germination_only",
+      "reason": "Input contains no human-visible sprout, root, crown, or seedling"
+    },
+    {
+      "historical_index": 703,
+      "source_id": "inrae-id-08-doi-amfjtk-v1:ID-08:2022-10-20:INTEL5:visible-tray-0009-0026-0-141-48-231",
+      "release_id": "inrae-id-08-doi-amfjtk-v1",
+      "sequence_id": "ID-08:2022-10-20:INTEL5",
+      "input_visibility_lane": "pre_emergence_to_germination",
+      "target_stage": "germination_only",
+      "reason": "Input contains no human-visible sprout, root, crown, or seedling"
+    },
+    {
+      "historical_index": 704,
+      "source_id": "inrae-id-08-doi-amfjtk-v1:ID-08:2022-10-20:INTEL5:visible-tray-0011-0017-0-117-50-184",
+      "release_id": "inrae-id-08-doi-amfjtk-v1",
+      "sequence_id": "ID-08:2022-10-20:INTEL5",
+      "input_visibility_lane": "pre_emergence_to_germination",
+      "target_stage": "germination_only",
+      "reason": "Input contains no human-visible sprout, root, crown, or seedling"
+    },
+    {
+      "historical_index": 707,
+      "source_id": "inrae-id-08-doi-amfjtk-v1:ID-08:2022-10-20:INTEL5:visible-tray-0014-0022-381-164-426-267",
+      "release_id": "inrae-id-08-doi-amfjtk-v1",
+      "sequence_id": "ID-08:2022-10-20:INTEL5",
+      "input_visibility_lane": "pre_emergence_to_germination",
+      "target_stage": "germination_only",
+      "reason": "Input contains no human-visible sprout, root, crown, or seedling"
+    },
+    {
+      "historical_index": 709,
+      "source_id": "inrae-id-08-doi-amfjtk-v1:ID-08:2022-10-20:INTEL6:visible-tray-0000-0022-0-125-96-191",
+      "release_id": "inrae-id-08-doi-amfjtk-v1",
+      "sequence_id": "ID-08:2022-10-20:INTEL6",
+      "input_visibility_lane": "pre_emergence_to_germination",
+      "target_stage": "germination_only",
+      "reason": "Input contains no human-visible sprout, root, crown, or seedling"
+    },
+    {
+      "historical_index": 710,
+      "source_id": "inrae-id-08-doi-amfjtk-v1:ID-08:2022-10-20:INTEL6:visible-tray-0001-0020-0-71-52-162",
+      "release_id": "inrae-id-08-doi-amfjtk-v1",
+      "sequence_id": "ID-08:2022-10-20:INTEL6",
+      "input_visibility_lane": "pre_emergence_to_germination",
+      "target_stage": "germination_only",
+      "reason": "Input contains no human-visible sprout, root, crown, or seedling"
+    },
+    {
+      "historical_index": 711,
+      "source_id": "inrae-id-08-doi-amfjtk-v1:ID-08:2022-10-20:INTEL6:visible-tray-0002-0018-0-154-52-246",
+      "release_id": "inrae-id-08-doi-amfjtk-v1",
+      "sequence_id": "ID-08:2022-10-20:INTEL6",
+      "input_visibility_lane": "pre_emergence_to_germination",
+      "target_stage": "germination_only",
+      "reason": "Input contains no human-visible sprout, root, crown, or seedling"
+    },
+    {
+      "historical_index": 712,
+      "source_id": "inrae-id-08-doi-amfjtk-v1:ID-08:2022-10-20:INTEL6:visible-tray-0003-0021-0-93-52-174",
+      "release_id": "inrae-id-08-doi-amfjtk-v1",
+      "sequence_id": "ID-08:2022-10-20:INTEL6",
+      "input_visibility_lane": "pre_emergence_to_germination",
+      "target_stage": "germination_only",
+      "reason": "Input contains no human-visible sprout, root, crown, or seedling"
+    },
+    {
+      "historical_index": 713,
+      "source_id": "inrae-id-08-doi-amfjtk-v1:ID-08:2022-10-20:INTEL6:visible-tray-0004-0024-0-154-52-246",
+      "release_id": "inrae-id-08-doi-amfjtk-v1",
+      "sequence_id": "ID-08:2022-10-20:INTEL6",
+      "input_visibility_lane": "pre_emergence_to_germination",
+      "target_stage": "germination_only",
+      "reason": "Input contains no human-visible sprout, root, crown, or seedling"
+    },
+    {
+      "historical_index": 714,
+      "source_id": "inrae-id-08-doi-amfjtk-v1:ID-08:2022-10-20:INTEL6:visible-tray-0005-0023-0-124-52-191",
+      "release_id": "inrae-id-08-doi-amfjtk-v1",
+      "sequence_id": "ID-08:2022-10-20:INTEL6",
+      "input_visibility_lane": "pre_emergence_to_germination",
+      "target_stage": "germination_only",
+      "reason": "Input contains no human-visible sprout, root, crown, or seedling"
+    },
+    {
+      "historical_index": 737,
+      "source_id": "inrae-id-08-doi-amfjtk-v1:ID-08:2022-10-26:INTEL8:visible-tray-0005-0026-13-89-81-161",
+      "release_id": "inrae-id-08-doi-amfjtk-v1",
+      "sequence_id": "ID-08:2022-10-26:INTEL8",
+      "input_visibility_lane": "pre_emergence_to_germination",
+      "target_stage": "germination_only",
+      "reason": "Input contains no human-visible sprout, root, crown, or seedling"
+    },
+    {
+      "historical_index": 771,
+      "source_id": "inrae-id-09-doi-amfjtk-v1:ID-09:2022-11-08:INTEL5:visible-tray-0000-0023-0-59-49-231",
+      "release_id": "inrae-id-09-doi-amfjtk-v1",
+      "sequence_id": "ID-09:2022-11-08:INTEL5",
+      "input_visibility_lane": "pre_emergence_to_germination",
+      "target_stage": "germination_only",
+      "reason": "Input contains no human-visible sprout, root, crown, or seedling"
+    },
+    {
+      "historical_index": 772,
+      "source_id": "inrae-id-09-doi-amfjtk-v1:ID-09:2022-11-08:INTEL5:visible-tray-0003-0020-0-59-49-232",
+      "release_id": "inrae-id-09-doi-amfjtk-v1",
+      "sequence_id": "ID-09:2022-11-08:INTEL5",
+      "input_visibility_lane": "pre_emergence_to_germination",
+      "target_stage": "germination_only",
+      "reason": "Input contains no human-visible sprout, root, crown, or seedling"
+    },
+    {
+      "historical_index": 773,
+      "source_id": "inrae-id-09-doi-amfjtk-v1:ID-09:2022-11-08:INTEL5:visible-tray-0004-0031-0-59-50-150",
+      "release_id": "inrae-id-09-doi-amfjtk-v1",
+      "sequence_id": "ID-09:2022-11-08:INTEL5",
+      "input_visibility_lane": "pre_emergence_to_germination",
+      "target_stage": "germination_only",
+      "reason": "Input contains no human-visible sprout, root, crown, or seedling"
+    },
+    {
+      "historical_index": 774,
+      "source_id": "inrae-id-09-doi-amfjtk-v1:ID-09:2022-11-08:INTEL5:visible-tray-0005-0019-0-59-49-231",
+      "release_id": "inrae-id-09-doi-amfjtk-v1",
+      "sequence_id": "ID-09:2022-11-08:INTEL5",
+      "input_visibility_lane": "pre_emergence_to_germination",
+      "target_stage": "germination_only",
+      "reason": "Input contains no human-visible sprout, root, crown, or seedling"
+    },
+    {
+      "historical_index": 775,
+      "source_id": "inrae-id-09-doi-amfjtk-v1:ID-09:2022-11-08:INTEL5:visible-tray-0006-0032-0-141-49-232",
+      "release_id": "inrae-id-09-doi-amfjtk-v1",
+      "sequence_id": "ID-09:2022-11-08:INTEL5",
+      "input_visibility_lane": "pre_emergence_to_germination",
+      "target_stage": "germination_only",
+      "reason": "Input contains no human-visible sprout, root, crown, or seedling"
+    },
+    {
+      "historical_index": 776,
+      "source_id": "inrae-id-09-doi-amfjtk-v1:ID-09:2022-11-08:INTEL5:visible-tray-0007-0022-0-152-49-252",
+      "release_id": "inrae-id-09-doi-amfjtk-v1",
+      "sequence_id": "ID-09:2022-11-08:INTEL5",
+      "input_visibility_lane": "pre_emergence_to_germination",
+      "target_stage": "germination_only",
+      "reason": "Input contains no human-visible sprout, root, crown, or seedling"
+    },
+    {
+      "historical_index": 777,
+      "source_id": "inrae-id-09-doi-amfjtk-v1:ID-09:2022-11-08:INTEL5:visible-tray-0008-0025-0-59-49-232",
+      "release_id": "inrae-id-09-doi-amfjtk-v1",
+      "sequence_id": "ID-09:2022-11-08:INTEL5",
+      "input_visibility_lane": "pre_emergence_to_germination",
+      "target_stage": "germination_only",
+      "reason": "Input contains no human-visible sprout, root, crown, or seedling"
+    },
+    {
+      "historical_index": 778,
+      "source_id": "inrae-id-09-doi-amfjtk-v1:ID-09:2022-11-08:INTEL5:visible-tray-0009-0026-0-142-90-232",
+      "release_id": "inrae-id-09-doi-amfjtk-v1",
+      "sequence_id": "ID-09:2022-11-08:INTEL5",
+      "input_visibility_lane": "pre_emergence_to_germination",
+      "target_stage": "germination_only",
+      "reason": "Input contains no human-visible sprout, root, crown, or seedling"
+    },
+    {
+      "historical_index": 779,
+      "source_id": "inrae-id-09-doi-amfjtk-v1:ID-09:2022-11-08:INTEL5:visible-tray-0010-0015-0-59-49-149",
+      "release_id": "inrae-id-09-doi-amfjtk-v1",
+      "sequence_id": "ID-09:2022-11-08:INTEL5",
+      "input_visibility_lane": "pre_emergence_to_germination",
+      "target_stage": "germination_only",
+      "reason": "Input contains no human-visible sprout, root, crown, or seedling"
+    },
+    {
+      "historical_index": 780,
+      "source_id": "inrae-id-09-doi-amfjtk-v1:ID-09:2022-11-08:INTEL5:visible-tray-0011-0021-0-59-49-231",
+      "release_id": "inrae-id-09-doi-amfjtk-v1",
+      "sequence_id": "ID-09:2022-11-08:INTEL5",
+      "input_visibility_lane": "pre_emergence_to_germination",
+      "target_stage": "germination_only",
+      "reason": "Input contains no human-visible sprout, root, crown, or seedling"
+    },
+    {
+      "historical_index": 788,
+      "source_id": "inrae-id-09-doi-amfjtk-v1:ID-09:2022-11-08:INTEL6:visible-tray-0005-0021-0-148-54-240",
+      "release_id": "inrae-id-09-doi-amfjtk-v1",
+      "sequence_id": "ID-09:2022-11-08:INTEL6",
+      "input_visibility_lane": "pre_emergence_to_germination",
+      "target_stage": "germination_only",
+      "reason": "Input contains no human-visible sprout, root, crown, or seedling"
+    },
+    {
+      "historical_index": 804,
+      "source_id": "inrae-id-09-doi-amfjtk-v1:ID-09:2022-11-08:INTEL8:visible-tray-0005-0033-13-35-78-226",
+      "release_id": "inrae-id-09-doi-amfjtk-v1",
+      "sequence_id": "ID-09:2022-11-08:INTEL8",
+      "input_visibility_lane": "pre_emergence_to_germination",
+      "target_stage": "germination_only",
+      "reason": "Input contains no human-visible sprout, root, crown, or seedling"
+    },
+    {
+      "historical_index": 819,
+      "source_id": "inrae-id-10-doi-amfjtk-v1:ID-10:2022-12-01:INTEL10:visible-tray-0000-0012-0-45-52-190",
+      "release_id": "inrae-id-10-doi-amfjtk-v1",
+      "sequence_id": "ID-10:2022-12-01:INTEL10",
+      "input_visibility_lane": "pre_emergence_to_germination",
+      "target_stage": "germination_only",
+      "reason": "Input contains no human-visible sprout, root, crown, or seedling"
+    },
+    {
+      "historical_index": 820,
+      "source_id": "inrae-id-10-doi-amfjtk-v1:ID-10:2022-12-01:INTEL10:visible-tray-0001-0014-0-44-52-171",
+      "release_id": "inrae-id-10-doi-amfjtk-v1",
+      "sequence_id": "ID-10:2022-12-01:INTEL10",
+      "input_visibility_lane": "pre_emergence_to_germination",
+      "target_stage": "germination_only",
+      "reason": "Input contains no human-visible sprout, root, crown, or seedling"
+    },
+    {
+      "historical_index": 822,
+      "source_id": "inrae-id-10-doi-amfjtk-v1:ID-10:2022-12-01:INTEL4:visible-tray-0000-0012-0-170-98-263",
+      "release_id": "inrae-id-10-doi-amfjtk-v1",
+      "sequence_id": "ID-10:2022-12-01:INTEL4",
+      "input_visibility_lane": "pre_emergence_to_germination",
+      "target_stage": "germination_only",
+      "reason": "Input contains no human-visible sprout, root, crown, or seedling"
+    },
+    {
+      "historical_index": 824,
+      "source_id": "inrae-id-10-doi-amfjtk-v1:ID-10:2022-12-01:INTEL5:visible-tray-0007-0016-336-156-405-258",
+      "release_id": "inrae-id-10-doi-amfjtk-v1",
+      "sequence_id": "ID-10:2022-12-01:INTEL5",
+      "input_visibility_lane": "pre_emergence_to_germination",
+      "target_stage": "germination_only",
+      "reason": "Input contains no human-visible sprout, root, crown, or seedling"
+    },
+    {
+      "historical_index": 825,
+      "source_id": "inrae-id-10-doi-amfjtk-v1:ID-10:2022-12-01:INTEL5:visible-tray-0008-0014-147-188-216-258",
+      "release_id": "inrae-id-10-doi-amfjtk-v1",
+      "sequence_id": "ID-10:2022-12-01:INTEL5",
+      "input_visibility_lane": "pre_emergence_to_germination",
+      "target_stage": "germination_only",
+      "reason": "Input contains no human-visible sprout, root, crown, or seedling"
+    },
+    {
+      "historical_index": 827,
+      "source_id": "inrae-id-10-doi-amfjtk-v1:ID-10:2022-12-01:INTEL6:visible-tray-0003-0012-0-146-41-238",
+      "release_id": "inrae-id-10-doi-amfjtk-v1",
+      "sequence_id": "ID-10:2022-12-01:INTEL6",
+      "input_visibility_lane": "pre_emergence_to_germination",
+      "target_stage": "germination_only",
+      "reason": "Input contains no human-visible sprout, root, crown, or seedling"
+    },
+    {
+      "historical_index": 828,
+      "source_id": "inrae-id-10-doi-amfjtk-v1:ID-10:2022-12-01:INTEL6:visible-tray-0005-0013-0-146-41-237",
+      "release_id": "inrae-id-10-doi-amfjtk-v1",
+      "sequence_id": "ID-10:2022-12-01:INTEL6",
+      "input_visibility_lane": "pre_emergence_to_germination",
+      "target_stage": "germination_only",
+      "reason": "Input contains no human-visible sprout, root, crown, or seedling"
+    },
+    {
+      "historical_index": 831,
+      "source_id": "inrae-id-10-doi-amfjtk-v1:ID-10:2022-12-01:INTEL8:visible-tray-0001-0013-19-14-84-82",
+      "release_id": "inrae-id-10-doi-amfjtk-v1",
+      "sequence_id": "ID-10:2022-12-01:INTEL8",
+      "input_visibility_lane": "pre_emergence_to_germination",
+      "target_stage": "germination_only",
+      "reason": "Input contains no human-visible sprout, root, crown, or seedling"
+    },
+    {
+      "historical_index": 832,
+      "source_id": "inrae-id-10-doi-amfjtk-v1:ID-10:2022-12-01:INTEL8:visible-tray-0007-0012-13-15-78-83",
+      "release_id": "inrae-id-10-doi-amfjtk-v1",
+      "sequence_id": "ID-10:2022-12-01:INTEL8",
+      "input_visibility_lane": "pre_emergence_to_germination",
+      "target_stage": "germination_only",
+      "reason": "Input contains no human-visible sprout, root, crown, or seedling"
+    },
+    {
+      "historical_index": 834,
+      "source_id": "inrae-id-11-doi-amfjtk-v1:ID-11:2022-12-13:INTEL4:visible-tray-0002-0011-0-164-54-268",
+      "release_id": "inrae-id-11-doi-amfjtk-v1",
+      "sequence_id": "ID-11:2022-12-13:INTEL4",
+      "input_visibility_lane": "pre_emergence_to_germination",
+      "target_stage": "germination_only",
+      "reason": "Input contains no human-visible sprout, root, crown, or seedling"
+    },
+    {
+      "historical_index": 835,
+      "source_id": "inrae-id-11-doi-amfjtk-v1:ID-11:2022-12-13:INTEL4:visible-tray-0005-0012-0-166-100-269",
+      "release_id": "inrae-id-11-doi-amfjtk-v1",
+      "sequence_id": "ID-11:2022-12-13:INTEL4",
+      "input_visibility_lane": "pre_emergence_to_germination",
+      "target_stage": "germination_only",
+      "reason": "Input contains no human-visible sprout, root, crown, or seedling"
+    },
+    {
+      "historical_index": 838,
+      "source_id": "inrae-id-11-doi-amfjtk-v1:ID-11:2022-12-13:INTEL6:visible-tray-0001-0012-1-140-46-242",
+      "release_id": "inrae-id-11-doi-amfjtk-v1",
+      "sequence_id": "ID-11:2022-12-13:INTEL6",
+      "input_visibility_lane": "pre_emergence_to_germination",
+      "target_stage": "germination_only",
+      "reason": "Input contains no human-visible sprout, root, crown, or seedling"
+    },
+    {
+      "historical_index": 839,
+      "source_id": "inrae-id-11-doi-amfjtk-v1:ID-11:2022-12-13:INTEL6:visible-tray-0004-0015-1-46-82-115",
+      "release_id": "inrae-id-11-doi-amfjtk-v1",
+      "sequence_id": "ID-11:2022-12-13:INTEL6",
+      "input_visibility_lane": "pre_emergence_to_germination",
+      "target_stage": "germination_only",
+      "reason": "Input contains no human-visible sprout, root, crown, or seedling"
+    },
+    {
+      "historical_index": 840,
+      "source_id": "inrae-id-11-doi-amfjtk-v1:ID-11:2022-12-13:INTEL6:visible-tray-0005-0013-1-46-81-116",
+      "release_id": "inrae-id-11-doi-amfjtk-v1",
+      "sequence_id": "ID-11:2022-12-13:INTEL6",
+      "input_visibility_lane": "pre_emergence_to_germination",
+      "target_stage": "germination_only",
+      "reason": "Input contains no human-visible sprout, root, crown, or seedling"
+    },
+    {
+      "historical_index": 842,
+      "source_id": "inrae-id-11-doi-amfjtk-v1:ID-11:2022-12-13:INTEL8:visible-tray-0000-0014-19-17-84-85",
+      "release_id": "inrae-id-11-doi-amfjtk-v1",
+      "sequence_id": "ID-11:2022-12-13:INTEL8",
+      "input_visibility_lane": "pre_emergence_to_germination",
+      "target_stage": "germination_only",
+      "reason": "Input contains no human-visible sprout, root, crown, or seedling"
+    },
+    {
+      "historical_index": 865,
+      "source_id": "commons-growing-grass-5d-v1:commons-growing-grass-5d-fixed-camera:decoded-pair-0000",
+      "release_id": "commons-growing-grass-5d-v1",
+      "sequence_id": "commons-growing-grass-5d-fixed-camera",
+      "input_visibility_lane": "pre_emergence_to_germination",
+      "target_stage": "germination_only",
+      "reason": "Input contains no human-visible sprout, root, crown, or seedling"
+    },
+    {
+      "historical_index": 872,
+      "source_id": "commons-mung-bean-germination-10d-v1:commons-mung-bean-10d-fixed-camera:decoded-pair-0000",
+      "release_id": "commons-mung-bean-germination-10d-v1",
+      "sequence_id": "commons-mung-bean-10d-fixed-camera",
+      "input_visibility_lane": "pre_emergence_to_germination",
+      "target_stage": "germination_only",
+      "reason": "Input contains no human-visible sprout, root, crown, or seedling"
+    },
+    {
+      "historical_index": 873,
+      "source_id": "commons-mung-bean-germination-10d-v1:commons-mung-bean-10d-fixed-camera:decoded-pair-0001",
+      "release_id": "commons-mung-bean-germination-10d-v1",
+      "sequence_id": "commons-mung-bean-10d-fixed-camera",
+      "input_visibility_lane": "pre_emergence_to_germination",
+      "target_stage": "germination_only",
+      "reason": "Input contains no human-visible sprout, root, crown, or seedling"
+    },
+    {
+      "historical_index": 874,
+      "source_id": "commons-mung-bean-germination-10d-v1:commons-mung-bean-10d-fixed-camera:decoded-pair-0002",
+      "release_id": "commons-mung-bean-germination-10d-v1",
+      "sequence_id": "commons-mung-bean-10d-fixed-camera",
+      "input_visibility_lane": "pre_emergence_to_germination",
+      "target_stage": "germination_only",
+      "reason": "Input contains no human-visible sprout, root, crown, or seedling"
+    },
+    {
+      "historical_index": 875,
+      "source_id": "commons-mung-bean-germination-10d-v1:commons-mung-bean-10d-fixed-camera:decoded-pair-0003",
+      "release_id": "commons-mung-bean-germination-10d-v1",
+      "sequence_id": "commons-mung-bean-10d-fixed-camera",
+      "input_visibility_lane": "pre_emergence_to_germination",
+      "target_stage": "germination_only",
+      "reason": "Input contains no human-visible sprout, root, crown, or seedling"
+    },
+    {
+      "historical_index": 876,
+      "source_id": "commons-mung-bean-germination-10d-v1:commons-mung-bean-10d-fixed-camera:decoded-pair-0004",
+      "release_id": "commons-mung-bean-germination-10d-v1",
+      "sequence_id": "commons-mung-bean-10d-fixed-camera",
+      "input_visibility_lane": "pre_emergence_to_germination",
+      "target_stage": "germination_only",
+      "reason": "Input contains no human-visible sprout, root, crown, or seedling"
+    },
+    {
+      "historical_index": 877,
+      "source_id": "commons-mung-bean-germination-10d-v1:commons-mung-bean-10d-fixed-camera:decoded-pair-0005",
+      "release_id": "commons-mung-bean-germination-10d-v1",
+      "sequence_id": "commons-mung-bean-10d-fixed-camera",
+      "input_visibility_lane": "pre_emergence_to_germination",
+      "target_stage": "germination_only",
+      "reason": "Input contains no human-visible sprout, root, crown, or seedling"
+    },
+    {
+      "historical_index": 878,
+      "source_id": "commons-mung-bean-germination-10d-v1:commons-mung-bean-10d-fixed-camera:decoded-pair-0006",
+      "release_id": "commons-mung-bean-germination-10d-v1",
+      "sequence_id": "commons-mung-bean-10d-fixed-camera",
+      "input_visibility_lane": "pre_emergence_to_germination",
+      "target_stage": "germination_only",
+      "reason": "Input contains no human-visible sprout, root, crown, or seedling"
+    },
+    {
+      "historical_index": 879,
+      "source_id": "commons-mung-bean-germination-10d-v1:commons-mung-bean-10d-fixed-camera:decoded-pair-0007",
+      "release_id": "commons-mung-bean-germination-10d-v1",
+      "sequence_id": "commons-mung-bean-10d-fixed-camera",
+      "input_visibility_lane": "pre_emergence_to_germination",
+      "target_stage": "germination_only",
+      "reason": "Input contains no human-visible sprout, root, crown, or seedling"
+    },
+    {
+      "historical_index": 880,
+      "source_id": "commons-mung-bean-germination-10d-v1:commons-mung-bean-10d-fixed-camera:decoded-pair-0008",
+      "release_id": "commons-mung-bean-germination-10d-v1",
+      "sequence_id": "commons-mung-bean-10d-fixed-camera",
+      "input_visibility_lane": "pre_emergence_to_germination",
+      "target_stage": "germination_only",
+      "reason": "Input contains no human-visible sprout, root, crown, or seedling"
+    },
+    {
+      "historical_index": 881,
+      "source_id": "commons-mung-bean-germination-10d-v1:commons-mung-bean-10d-fixed-camera:decoded-pair-0009",
+      "release_id": "commons-mung-bean-germination-10d-v1",
+      "sequence_id": "commons-mung-bean-10d-fixed-camera",
+      "input_visibility_lane": "pre_emergence_to_germination",
+      "target_stage": "germination_only",
+      "reason": "Input contains no human-visible sprout, root, crown, or seedling"
+    },
+    {
+      "historical_index": 882,
+      "source_id": "commons-mung-bean-germination-10d-v1:commons-mung-bean-10d-fixed-camera:decoded-pair-0010",
+      "release_id": "commons-mung-bean-germination-10d-v1",
+      "sequence_id": "commons-mung-bean-10d-fixed-camera",
+      "input_visibility_lane": "pre_emergence_to_germination",
+      "target_stage": "germination_only",
+      "reason": "Input contains no human-visible sprout, root, crown, or seedling"
+    },
+    {
+      "historical_index": 883,
+      "source_id": "commons-mung-bean-germination-10d-v1:commons-mung-bean-10d-fixed-camera:decoded-pair-0011",
+      "release_id": "commons-mung-bean-germination-10d-v1",
+      "sequence_id": "commons-mung-bean-10d-fixed-camera",
+      "input_visibility_lane": "pre_emergence_to_germination",
+      "target_stage": "germination_only",
+      "reason": "Input contains no human-visible sprout, root, crown, or seedling"
+    },
+    {
+      "historical_index": 884,
+      "source_id": "commons-mung-bean-germination-10d-v1:commons-mung-bean-10d-fixed-camera:decoded-pair-0012",
+      "release_id": "commons-mung-bean-germination-10d-v1",
+      "sequence_id": "commons-mung-bean-10d-fixed-camera",
+      "input_visibility_lane": "pre_emergence_to_germination",
+      "target_stage": "germination_only",
+      "reason": "Input contains no human-visible sprout, root, crown, or seedling"
+    },
+    {
+      "historical_index": 885,
+      "source_id": "commons-mung-bean-germination-10d-v1:commons-mung-bean-10d-fixed-camera:decoded-pair-0013",
+      "release_id": "commons-mung-bean-germination-10d-v1",
+      "sequence_id": "commons-mung-bean-10d-fixed-camera",
+      "input_visibility_lane": "pre_emergence_to_germination",
+      "target_stage": "germination_only",
+      "reason": "Input contains no human-visible sprout, root, crown, or seedling"
+    },
+    {
+      "historical_index": 886,
+      "source_id": "commons-mung-bean-germination-10d-v1:commons-mung-bean-10d-fixed-camera:decoded-pair-0014",
+      "release_id": "commons-mung-bean-germination-10d-v1",
+      "sequence_id": "commons-mung-bean-10d-fixed-camera",
+      "input_visibility_lane": "pre_emergence_to_germination",
+      "target_stage": "germination_only",
+      "reason": "Input contains no human-visible sprout, root, crown, or seedling"
+    }
+  ]
+}

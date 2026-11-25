@@ -1,0 +1,1 @@
+# Gate B local audit uses Python 3.11+ and ffprobe from FFmpeg.

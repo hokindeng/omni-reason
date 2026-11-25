@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="164" height="30" viewBox="0 0 164 30" role="img" aria-label="结果: 查看成果">
+  <title>结果: 查看成果</title>
+  <clipPath id="round"><rect width="164" height="30" rx="5"/></clipPath>
+  <g clip-path="url(#round)"><path fill="#303a49" d="M0 0h64v30H0z"/><path fill="#0f9488" d="M64 0h100v30H64z"/></g>
+  <g fill="white" font-family="Arial,Helvetica,&#39;PingFang SC&#39;,sans-serif" font-size="12" text-anchor="middle">
+    <text x="32" y="20">结果</text><text x="114" y="20" font-weight="600">查看成果</text>
+  </g>
+</svg>

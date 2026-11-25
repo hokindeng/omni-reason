@@ -1,0 +1,41 @@
+{
+  "schema_version": "task36-static-motion-exclusions/1",
+  "audit_path": "verification/2026-07-30_static-motion-audit-v2.json",
+  "audit_sha256": "836317eed6bb3489bf52bfdf817710fc89e472161c8072908d2ce6903035826c",
+  "definition": {
+    "classification": "static only when both visible Input and thermal Target have maximum 99th-percentile dense optical-flow magnitude at or below the threshold against the first frame across every source frame",
+    "flow_p99_threshold_px": 0.5,
+    "audit_frame_geometry": "160x120",
+    "source": "frozen raw paired JPEG frames before video encoding or review redaction"
+  },
+  "pre_filter_candidate_count": 1668,
+  "excluded_static_count": 3,
+  "emitted_dynamic_count": 1665,
+  "exclusions": [
+    {
+      "pre_filter_candidate_index": 9,
+      "dataset": "FLIR_ADAS_v2",
+      "source_id": "FkqCGijjAKpABetZZ:run-0000:window-0003",
+      "frame_count": 46,
+      "input_max_flow_p99_px": 0.41760626435279846,
+      "target_max_flow_p99_px": 0.35991060733795166
+    },
+    {
+      "pre_filter_candidate_index": 66,
+      "dataset": "KAIST_Multispectral_CVPR15",
+      "source_id": "set00/V000:run-0000:window-0000",
+      "frame_count": 60,
+      "input_max_flow_p99_px": 0.2996991276741028,
+      "target_max_flow_p99_px": 0.17482174932956696
+    },
+    {
+      "pre_filter_candidate_index": 1185,
+      "dataset": "KAIST_Multispectral_CVPR15",
+      "source_id": "set07/V001:run-0000:window-0014",
+      "frame_count": 60,
+      "input_max_flow_p99_px": 0.3843565583229065,
+      "target_max_flow_p99_px": 0.35861214995384216
+    }
+  ],
+  "canonical_id_policy": "Exclude the three source identities before assigning continuous zero-based Task_36 sample IDs."
+}

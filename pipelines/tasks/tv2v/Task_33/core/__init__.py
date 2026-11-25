@@ -1,0 +1,31 @@
+from .base import (
+    METADATA_SCHEMA_CURRENT,
+    METADATA_SCHEMA_LEGACY,
+    REQUIRED_FILES,
+    TaskSample,
+    ValidationError,
+    assert_clean_worktree,
+    compute_sample_fingerprint,
+    resolve_clean_commit,
+    sample_fingerprint,
+    validate_metadata,
+    validate_metadata_set,
+    validate_sample,
+    write_sample,
+)
+
+__all__ = [
+    "METADATA_SCHEMA_CURRENT",
+    "METADATA_SCHEMA_LEGACY",
+    "REQUIRED_FILES",
+    "TaskSample",
+    "ValidationError",
+    "assert_clean_worktree",
+    "compute_sample_fingerprint",
+    "resolve_clean_commit",
+    "sample_fingerprint",
+    "validate_metadata",
+    "validate_metadata_set",
+    "validate_sample",
+    "write_sample",
+]

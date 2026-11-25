@@ -1,0 +1,12 @@
+{
+  "schema": "task588-source-freeze/1",
+  "files": {
+    "candidates.json": "c29ce46c26e0a45649d088e5cfa274f3dc008899f0923a07b89d3ce41b3f2f89",
+    "source-inventory.json": "971309df6ba4c3f269539ab1b4dee385b96cc85137753ed93511f92dda73b9d1",
+    "selection.json": "56495b51a2b03cd5b63c6895bc17f2d912eb2b567222977b83ada55309c9769b",
+    "census.json": "f3e2425410281691ed423612ecc42137809cc5053bc9c1439bfe3cb983d05186"
+  },
+  "candidate_count": 4149,
+  "source_trajectory_count": 76,
+  "source_environment_count": 62
+}

@@ -1,0 +1,82 @@
+{
+  "schema": "omni-model-examples/2",
+  "model": "Omni-Reason-1",
+  "configuration": {
+    "frames": 25,
+    "height": 256,
+    "width": 448,
+    "fps": 24,
+    "steps": 50,
+    "cfg_scale": 1.5,
+    "seed": 42,
+    "input_window": "First 25 frames at 24 fps; aspect-preserving resize and center crop"
+  },
+  "cases": [
+    {
+      "task_key": "tv2v:Task_264",
+      "source_sample_id": "Task_264_robot_masked_action_visualization_000001843",
+      "benchmark_sample_id": "000001",
+      "input_sha256": "6ac60a272dccbc83b6d33de6af617e53c151d07909cf2dd9523418d057eac708",
+      "prompt": "Highlight the complete visible physical robot in green, including the robot arm body, gripper, joints, and physically attached cables. Preserve the original scene, camera view, timing, and every non-robot pixel. Do not highlight furniture, printed robot images, reflections, shadows, screens, rails, pillows, drawers, or unrelated objects. Do not infer or complete robot geometry that is invisible or outside the frame.",
+      "references": [],
+      "target_used_as_condition": false,
+      "output": {
+        "path": "tv2v-task-264-cuda.mp4",
+        "bytes": 26563,
+        "sha256": "527f5ca7c1e07357619e0f24aa3c384b48e42da09e9df48636f0a3f4b0898c0c"
+      },
+      "preview": {
+        "path": "tv2v-task-264-cuda.jpg",
+        "bytes": 289492,
+        "sha256": "461a7133f2a2b6204e610fe81c63fdf013a31281debdabc0424e2ec3de68efb2"
+      },
+      "selected_frame_indices": [
+        0,
+        8,
+        16,
+        24
+      ],
+      "visual_observation": "The selected frames show the requested green overlay on the visible robot while retaining the surrounding scene; mask boundaries differ from the dataset target.",
+      "environment": {
+        "python": "3.13.17",
+        "torch": "2.11.0+cu130",
+        "cuda": "13.0",
+        "gpu": "NVIDIA L40S"
+      }
+    },
+    {
+      "task_key": "custom:reference-colorization",
+      "origin_task_key": "tv2v:Task_405",
+      "source_sample_id": "big-buck-bunny-3498-3578-colorization",
+      "benchmark_sample_id": null,
+      "input_sha256": "36063d2c106087ce6178ee8d5f80afb38fd44c4702b48b407136ecc276226032",
+      "prompt": "Colorize the entire grayscale video using the provided RGB image of its first frame as the color reference. Keep the colors of people, objects, and the scene consistent with the reference and stable over time. Preserve all motion, camera movement, structure, frame timing, and resolution. Return the complete color video.",
+      "references": [
+        {
+          "path": "reference.png",
+          "bytes": 3378555,
+          "sha256": "87458dd40eaa4335f3f770f018062344edb46839769cc0ffc7d75c7b0b119fca"
+        }
+      ],
+      "target_used_as_condition": false,
+      "output": {
+        "path": "custom-colorization-cuda.mp4",
+        "bytes": 39632,
+        "sha256": "4614a8a44995329bf5750450f850d416018737b90a23d26af09bac3cf6e8a223"
+      },
+      "preview": {
+        "path": "custom-colorization-cuda.jpg",
+        "bytes": 249829,
+        "sha256": "537322489f66bee718d13fab455301f040efbd490ff89fa35e5bf5d5b801aaa3"
+      },
+      "selected_frame_indices": [
+        0,
+        12,
+        24
+      ],
+      "visual_observation": "Green landscape and blue distance follow the reference; motion remains recognizable and fine details can change. This custom example is not a Benchmark score.",
+      "model_revision": "c6323c7dea5c407df74fc3c2e1ef708e9470636d"
+    }
+  ],
+  "scope": "These media illustrate actual model behavior at the stated settings. Targets are comparison media, never generation inputs. Selected-frame observations are not new benchmark scores. Use model/README.md for the current component-model commands."
+}

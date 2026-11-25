@@ -1,0 +1,76 @@
+{
+  "schema_version": "task37-source-release-audit/1",
+  "status": "frozen",
+  "task": {
+    "id": "Task_37",
+    "name": "crop_growth_intervention"
+  },
+  "upstream": {
+    "dataset": "Horti-M3-Tomato",
+    "record_url": "https://zenodo.org/records/17217565",
+    "doi": "10.5281/zenodo.17217565",
+    "archive_filename": "2023-2025 Tomato dataset.zip",
+    "archive_bytes": 28284894698,
+    "archive_md5": "7f1f5e84b5ab0846efefb507dee14c79",
+    "archive_sha256": "90441f141826ea383b6d9dcdd9d82f4dd3e7227ba9cd2b37ac2ad3e000c0cdf6",
+    "license": "CC-BY-4.0"
+  },
+  "audited_archive_counts": {
+    "zip_entries": 8437,
+    "files": 8291,
+    "jpeg_captures": 7856,
+    "camera_year_sequences": 21,
+    "camera_year_sequences_by_year": {
+      "2023": 7,
+      "2024": 9,
+      "2025": 5
+    },
+    "jpeg_captures_by_year": {
+      "2023": 2232,
+      "2024": 3393,
+      "2025": 2231
+    }
+  },
+  "initial_horti_only_plan": {
+    "year": 2023,
+    "camera_zones": 7,
+    "samples": 7,
+    "selected_jpeg_captures": 336,
+    "planting_date": "2023-05-01",
+    "derived_first_fertilization_date": "2023-05-16",
+    "input_date_range": [
+      "2023-05-10",
+      "2023-05-15"
+    ],
+    "excluded_boundary_date": "2023-05-16",
+    "target_date_range": [
+      "2023-05-17",
+      "2023-05-22"
+    ],
+    "treatment_codes": [
+      "CK",
+      "T1",
+      "T2",
+      "T3",
+      "T4",
+      "T5",
+      "T6"
+    ]
+  },
+  "capacity_note": "The complete archive has 7,856 JPEG captures. The active v4.3 cohort retains 17 identity-clean Horti 24+24 samples / 816 JPEGs after Raw ingest, decode/hash audit, repeated-frame exclusion, S3 VersionId binding, semantic-growth audit, and pot/plant-region continuity audit. It is one strong source subset of the 1,000-sample Task 37 cohort.",
+  "raw_ingest": {
+    "completed_date": "2026-08-05",
+    "prefix": "s3://__OMNI_TV2V_BUCKET__/raw/taxonomy/Task_37_crop_growth_intervention_data-pipeline/horti-m3-tomato/zenodo-17217565-v1/",
+    "pre_card_current_objects": 340,
+    "pre_card_current_bytes": 29687463824,
+    "delete_markers": 0,
+    "archive_s3_full_stream_sha256_verified": true
+  },
+  "active_frozen_inventory": {
+    "path": "config/sources.json",
+    "sha256": "ccf38f139a298f4f97e30a884008a85419d01a548ee3c47e545232f7e5b66dbd",
+    "horti_expected_count": 17,
+    "horti_selected_jpeg_captures": 816,
+    "horti_repeated_frame_exclusions": 3
+  }
+}

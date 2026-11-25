@@ -1,0 +1,114 @@
+{
+  "task_name": "synthetic_room_camera_history_to_immediate_future_video",
+  "version": "1.0.0",
+  "eligible_count": 140000,
+  "inventory": {
+    "uri": "s3://__OMNI_TV2V_BUCKET__/raw/taxonomy/Task_495_synthetic_room_camera_history_to_immediate_future_video_data-pipeline/_audit/a8cd33242430333afa141eff18851f0004814f4456931abeeb0a56d01550951e/inventory.json.gz",
+    "version_id": "B.4EEoq7sc.qUeIJw3aSeNH1PkqVRhAI",
+    "sha256": "a8cd33242430333afa141eff18851f0004814f4456931abeeb0a56d01550951e",
+    "bytes": 76216434,
+    "exact_version_readback": "PASS"
+  },
+  "raw_objects": {
+    "mujoco_room/circle/features.txt": {
+      "bytes": 77,
+      "created": true,
+      "exact_version_readback": "PASS",
+      "sha256": "e5aa250c40524db102a057763cf78faaa6dda0b2142df7d4b214889675670d9b",
+      "uri": "s3://__OMNI_TV2V_BUCKET__/raw/taxonomy/Task_495_synthetic_room_camera_history_to_immediate_future_video_data-pipeline/mujoco_room/circle/features.txt",
+      "version_id": "Hsy0fMKO24YY0hMmRUcNd30Euj1.7qtT"
+    },
+    "mujoco_room/spiral/features.txt": {
+      "bytes": 77,
+      "created": true,
+      "exact_version_readback": "PASS",
+      "sha256": "382582fe04dea42e5c76d17f689b91535dbfc34bfb58c38a7b21e52a91aa00aa",
+      "uri": "s3://__OMNI_TV2V_BUCKET__/raw/taxonomy/Task_495_synthetic_room_camera_history_to_immediate_future_video_data-pipeline/mujoco_room/spiral/features.txt",
+      "version_id": "ylH4dqSt17U2l_BOPqg_uVbfwpkBC5s5"
+    },
+    "LICENSE": {
+      "bytes": 11361,
+      "created": true,
+      "exact_version_readback": "PASS",
+      "sha256": "4e8000354efbbec1e8e887f899b3ce3bb23c0c2b5d500cae50f3108180162d6d",
+      "uri": "s3://__OMNI_TV2V_BUCKET__/raw/taxonomy/Task_495_synthetic_room_camera_history_to_immediate_future_video_data-pipeline/LICENSE",
+      "version_id": "3pD1__48aUhhmIhPefOnlrtxciKaDoay"
+    },
+    "mujoco_room/circle/test.tfrecord": {
+      "bytes": 7886476095,
+      "created": true,
+      "exact_version_readback": "PASS",
+      "sha256": "f0a2132c10163c58941660e29bbf8b974f55fc45a239c212bdccc3cd62c26065",
+      "uri": "s3://__OMNI_TV2V_BUCKET__/raw/taxonomy/Task_495_synthetic_room_camera_history_to_immediate_future_video_data-pipeline/mujoco_room/circle/test.tfrecord",
+      "version_id": "tv09jVdvqeXgxVTmhB0YzS1AzHrP30u2"
+    },
+    "mujoco_room/spiral/test.tfrecord": {
+      "bytes": 7972412425,
+      "created": true,
+      "exact_version_readback": "PASS",
+      "sha256": "76a68cf5051fc39dee6f58eda2e1b0c768caa12c51c48058f21a141812514352",
+      "uri": "s3://__OMNI_TV2V_BUCKET__/raw/taxonomy/Task_495_synthetic_room_camera_history_to_immediate_future_video_data-pipeline/mujoco_room/spiral/test.tfrecord",
+      "version_id": "bnFn2YsRSSx.mrCuNGLPMyH4nv3NztvA"
+    },
+    "mujoco_room/circle/train.tfrecord": {
+      "bytes": 19709530464,
+      "created": true,
+      "exact_version_readback": "PASS",
+      "sha256": "3f6584a2659362af860770cb8ec99880b92deae44a1347f135f43b80812bf555",
+      "uri": "s3://__OMNI_TV2V_BUCKET__/raw/taxonomy/Task_495_synthetic_room_camera_history_to_immediate_future_video_data-pipeline/mujoco_room/circle/train.tfrecord",
+      "version_id": "e.GltqUu.nSVuEgmxTGpAcYMtMSxjl7u"
+    },
+    "mujoco_room/spiral/train.tfrecord": {
+      "bytes": 19950949056,
+      "created": true,
+      "exact_version_readback": "PASS",
+      "sha256": "11fd7db841cd9c2baebf1ec304b113de5fa3cc5779eb150ba7d24796729badbe",
+      "uri": "s3://__OMNI_TV2V_BUCKET__/raw/taxonomy/Task_495_synthetic_room_camera_history_to_immediate_future_video_data-pipeline/mujoco_room/spiral/train.tfrecord",
+      "version_id": "kmZx9vB1Pgi3BTT2JMLLqLj887OmcmdL"
+    }
+  },
+  "prompt": "Continue the camera motion through the same synthetic room for the next 81 recorded observations, preserving object geometry, colors, and viewpoint continuity.\n",
+  "source_revision": "345a1a53aa7bb47691834ded4319b6fe975adac8",
+  "native_shape": [
+    256,
+    32,
+    32,
+    3
+  ],
+  "input_interval": [
+    0,
+    81
+  ],
+  "target_interval": [
+    81,
+    162
+  ],
+  "unused_tail": 94,
+  "canvas": [
+    64,
+    64
+  ],
+  "spatial_mapping": "exact 2x nearest RGB pixel repetition",
+  "presentation_fps": 10,
+  "source_fps": null,
+  "source_dt": null,
+  "qc": {
+    "minimum_half_median_rgb_motion": 0.25,
+    "minimum_half_median_frame_contrast": 5,
+    "minimum_horizontal_neighbor_mae": 1,
+    "codec_mean_rgb_mae_max": 3,
+    "codec_max_frame_rgb_mae_max": 5
+  },
+  "deduplication": "exclude every cross-official-split initial-frame group; keep lexically first valid exact-RGB trajectory within split",
+  "codec": {
+    "version": "7.0.2-static",
+    "encoder": "libx264",
+    "crf": 12,
+    "preset": "medium",
+    "threads": 1,
+    "pixel_format": "yuv420p",
+    "ffmpeg_sha256": "e7e7fb30477f717e6f55f9180a70386c62677ef8a4d4d1a5d948f4098aa3eb99",
+    "ffprobe_sha256": "4f231a1960d83e403d08f7971e271707bec278a9ae18e21b8b5b03186668450d",
+    "archive_sha256": "abda8d77ce8309141f83ab8edf0596834087c52467f6badf376a6a2a4c87cf67"
+  }
+}

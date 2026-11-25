@@ -1,0 +1,7 @@
+boto3==1.42.97
+nimblephysics==0.10.52.1
+numpy==2.0.2
+Pillow==11.3.0
+imageio-ffmpeg==0.6.0
+remotezip==0.12.6
+torch==2.8.0

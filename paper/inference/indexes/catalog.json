@@ -1,0 +1,1562 @@
+{
+  "schema": "omni-inference-catalog/1",
+  "groups": [
+    {
+      "schema": "omni-inference-release/1",
+      "group": "external/vbench/ltx-2.3-base",
+      "samples": 6220,
+      "asset_bytes": 6965293082,
+      "shards": [
+        {
+          "path": "shards/361bc508af37-shard-000000.tar",
+          "uri": "s3://omni-reason-1/releases/v1.0.0/inference/external/vbench/ltx-2.3-base/shards/361bc508af37-shard-000000.tar",
+          "sha256": "361bc508af37c4a0161ebd980faa5e21a767b45dc8261639835e327c6a570f03",
+          "bytes": 1073059840,
+          "samples": 1066
+        },
+        {
+          "path": "shards/a4d2eb7faa3d-shard-000001.tar",
+          "uri": "s3://omni-reason-1/releases/v1.0.0/inference/external/vbench/ltx-2.3-base/shards/a4d2eb7faa3d-shard-000001.tar",
+          "sha256": "a4d2eb7faa3d2b1b74b59e82693af414a9f517efe196dde38499ebdea92c4e13",
+          "bytes": 1070417920,
+          "samples": 685
+        },
+        {
+          "path": "shards/382782461b39-shard-000002.tar",
+          "uri": "s3://omni-reason-1/releases/v1.0.0/inference/external/vbench/ltx-2.3-base/shards/382782461b39-shard-000002.tar",
+          "sha256": "382782461b3911f6b4b849b505b513c462672325bae800af009e373703b6db40",
+          "bytes": 1074145280,
+          "samples": 1048
+        },
+        {
+          "path": "shards/4799ef68d306-shard-000003.tar",
+          "uri": "s3://omni-reason-1/releases/v1.0.0/inference/external/vbench/ltx-2.3-base/shards/4799ef68d306-shard-000003.tar",
+          "sha256": "4799ef68d306a865d64efda1ef489ec79cc1e568dd8a363db23a37899feeb64a",
+          "bytes": 1074411520,
+          "samples": 1082
+        },
+        {
+          "path": "shards/5dec2b4f8a2c-shard-000004.tar",
+          "uri": "s3://omni-reason-1/releases/v1.0.0/inference/external/vbench/ltx-2.3-base/shards/5dec2b4f8a2c-shard-000004.tar",
+          "sha256": "5dec2b4f8a2c175a8587febd5ad89367d73bcc7babaeee0e4eb859550fe617a1",
+          "bytes": 1073868800,
+          "samples": 857
+        },
+        {
+          "path": "shards/8faba2d75ad3-shard-000005.tar",
+          "uri": "s3://omni-reason-1/releases/v1.0.0/inference/external/vbench/ltx-2.3-base/shards/8faba2d75ad3-shard-000005.tar",
+          "sha256": "8faba2d75ad3a39f9dd2c206c308261857a91444fe5e414d4db5cf133f606d5c",
+          "bytes": 1074216960,
+          "samples": 886
+        },
+        {
+          "path": "shards/3db482051a46-shard-000006.tar",
+          "uri": "s3://omni-reason-1/releases/v1.0.0/inference/external/vbench/ltx-2.3-base/shards/3db482051a46-shard-000006.tar",
+          "sha256": "3db482051a460d0cc86aa7f9194973f200f8f68c6fc7dbf127aa38099014056e",
+          "bytes": 529991680,
+          "samples": 596
+        }
+      ],
+      "sample_index": "samples.jsonl",
+      "benchmark_mini_samples": null,
+      "common_inference_samples": null,
+      "generation_rerun": false
+    },
+    {
+      "schema": "omni-inference-release/1",
+      "group": "external/vbench/omni-reason-1",
+      "samples": 6220,
+      "asset_bytes": 5391655753,
+      "shards": [
+        {
+          "path": "shards/77ec096d0af3-shard-000000.tar",
+          "uri": "s3://omni-reason-1/releases/v1.0.0/inference/external/vbench/omni-reason-1/shards/77ec096d0af3-shard-000000.tar",
+          "sha256": "77ec096d0af312fb1b70772a96acaf2c911f0104058e5064169fd108c8f681a9",
+          "bytes": 1074513920,
+          "samples": 1436
+        },
+        {
+          "path": "shards/75e4e1b5391f-shard-000001.tar",
+          "uri": "s3://omni-reason-1/releases/v1.0.0/inference/external/vbench/omni-reason-1/shards/75e4e1b5391f-shard-000001.tar",
+          "sha256": "75e4e1b5391fa1c05e52331d8fb4df001d4ef24978acae6278b226596b435cfb",
+          "bytes": 1074554880,
+          "samples": 1182
+        },
+        {
+          "path": "shards/fafb9124ac0e-shard-000002.tar",
+          "uri": "s3://omni-reason-1/releases/v1.0.0/inference/external/vbench/omni-reason-1/shards/fafb9124ac0e-shard-000002.tar",
+          "sha256": "fafb9124ac0e6796a818f03dc5274073466ea828236bd54fcc0b50135a164c74",
+          "bytes": 1073848320,
+          "samples": 1195
+        },
+        {
+          "path": "shards/18cd12199d02-shard-000003.tar",
+          "uri": "s3://omni-reason-1/releases/v1.0.0/inference/external/vbench/omni-reason-1/shards/18cd12199d02-shard-000003.tar",
+          "sha256": "18cd12199d020399438b17d8fcdc72f0b57888d50460176b3d7ff970a675c49f",
+          "bytes": 1074206720,
+          "samples": 1091
+        },
+        {
+          "path": "shards/e8af71d3ed86-shard-000004.tar",
+          "uri": "s3://omni-reason-1/releases/v1.0.0/inference/external/vbench/omni-reason-1/shards/e8af71d3ed86-shard-000004.tar",
+          "sha256": "e8af71d3ed8686419c31531b099d4180bb4bb7e85109e02c49c6a389a3ec6d6e",
+          "bytes": 1073346560,
+          "samples": 1297
+        },
+        {
+          "path": "shards/823eda3be370-shard-000005.tar",
+          "uri": "s3://omni-reason-1/releases/v1.0.0/inference/external/vbench/omni-reason-1/shards/823eda3be370-shard-000005.tar",
+          "sha256": "823eda3be370e99eaa9f86ca6a0e16bf8b003aab6fdc05e93c3ea1fd0b97f341",
+          "bytes": 25968640,
+          "samples": 19
+        }
+      ],
+      "sample_index": "samples.jsonl",
+      "benchmark_mini_samples": null,
+      "common_inference_samples": null,
+      "generation_rerun": false
+    },
+    {
+      "schema": "omni-inference-release/1",
+      "group": "external/v2vbench/ltx-2.3-base",
+      "samples": 150,
+      "asset_bytes": 80433358,
+      "shards": [
+        {
+          "path": "shards/30e6e404324b-shard-000000.tar",
+          "uri": "s3://omni-reason-1/releases/v1.0.0/inference/external/v2vbench/ltx-2.3-base/shards/30e6e404324b-shard-000000.tar",
+          "sha256": "30e6e404324ba4733b6a392df74540f61360dbb019019e3e5eca489edd25ac9a",
+          "bytes": 80558080,
+          "samples": 150
+        }
+      ],
+      "sample_index": "samples.jsonl",
+      "benchmark_mini_samples": null,
+      "common_inference_samples": null,
+      "generation_rerun": false
+    },
+    {
+      "schema": "omni-inference-release/1",
+      "group": "external/v2vbench/omni-reason-1",
+      "samples": 150,
+      "asset_bytes": 66995812,
+      "shards": [
+        {
+          "path": "shards/d8b8ef47c4fe-shard-000000.tar",
+          "uri": "s3://omni-reason-1/releases/v1.0.0/inference/external/v2vbench/omni-reason-1/shards/d8b8ef47c4fe-shard-000000.tar",
+          "sha256": "d8b8ef47c4fe67faa88cd37656cc66b86287291e4e9e20fe6cf632db2c1d0af7",
+          "bytes": 67123200,
+          "samples": 150
+        }
+      ],
+      "sample_index": "samples.jsonl",
+      "benchmark_mini_samples": null,
+      "common_inference_samples": null,
+      "generation_rerun": false
+    },
+    {
+      "schema": "omni-inference-release/1",
+      "group": "external/vace/ltx-2.3-base",
+      "samples": 240,
+      "asset_bytes": 151037793,
+      "shards": [
+        {
+          "path": "shards/6c932dd785c9-shard-000000.tar",
+          "uri": "s3://omni-reason-1/releases/v1.0.0/inference/external/vace/ltx-2.3-base/shards/6c932dd785c9-shard-000000.tar",
+          "sha256": "6c932dd785c9e363b271773201b65f3e92ba01502306b389c4e58a5cd8c38071",
+          "bytes": 151224320,
+          "samples": 240
+        }
+      ],
+      "sample_index": "samples.jsonl",
+      "benchmark_mini_samples": null,
+      "common_inference_samples": null,
+      "generation_rerun": false
+    },
+    {
+      "schema": "omni-inference-release/1",
+      "group": "external/vace/omni-reason-1",
+      "samples": 240,
+      "asset_bytes": 345782642,
+      "shards": [
+        {
+          "path": "shards/39bcd13da500-shard-000000.tar",
+          "uri": "s3://omni-reason-1/releases/v1.0.0/inference/external/vace/omni-reason-1/shards/39bcd13da500-shard-000000.tar",
+          "sha256": "39bcd13da50090f46c5b03ffce0932ea57671df84f95aad460adad6d1b3576c2",
+          "bytes": 345968640,
+          "samples": 240
+        }
+      ],
+      "sample_index": "samples.jsonl",
+      "benchmark_mini_samples": null,
+      "common_inference_samples": null,
+      "generation_rerun": false
+    },
+    {
+      "schema": "omni-inference-release/1",
+      "group": "full/main/cosmos3-nano-v2v",
+      "samples": 850,
+      "asset_bytes": 2734683003,
+      "shards": [
+        {
+          "path": "shards/f35187ecd409-shard-000000.tar",
+          "uri": "s3://omni-reason-1/releases/v1.0.0/inference/full/main/cosmos3-nano-v2v/shards/f35187ecd409-shard-000000.tar",
+          "sha256": "f35187ecd409c12f166c4bcc4e47ee88f2fdbb7f864c4cace99f2977b74046b6",
+          "bytes": 1062348800,
+          "samples": 342
+        },
+        {
+          "path": "shards/35ef763e93a4-shard-000001.tar",
+          "uri": "s3://omni-reason-1/releases/v1.0.0/inference/full/main/cosmos3-nano-v2v/shards/35ef763e93a4-shard-000001.tar",
+          "sha256": "35ef763e93a44090b9ba888be712ba9f8af3d3cf5a7f34c173a7d4fd60ae6b94",
+          "bytes": 1068840960,
+          "samples": 316
+        },
+        {
+          "path": "shards/ffd58a0af93d-shard-000002.tar",
+          "uri": "s3://omni-reason-1/releases/v1.0.0/inference/full/main/cosmos3-nano-v2v/shards/ffd58a0af93d-shard-000002.tar",
+          "sha256": "ffd58a0af93d10141de55c3ac35d8f570c0fcc7e9c3510e7d7944f6a12879002",
+          "bytes": 604160000,
+          "samples": 192
+        }
+      ],
+      "sample_index": "samples.jsonl",
+      "benchmark_mini_samples": null,
+      "common_inference_samples": null,
+      "generation_rerun": false
+    },
+    {
+      "schema": "omni-inference-release/1",
+      "group": "full/main/cosmos3-super-v2v",
+      "samples": 850,
+      "asset_bytes": 2762844751,
+      "shards": [
+        {
+          "path": "shards/00e89a25d702-shard-000000.tar",
+          "uri": "s3://omni-reason-1/releases/v1.0.0/inference/full/main/cosmos3-super-v2v/shards/00e89a25d702-shard-000000.tar",
+          "sha256": "00e89a25d7020cf54167f04e236063ce3ecd8582cfcb1f3877a68db2bf8685c7",
+          "bytes": 1063936000,
+          "samples": 342
+        },
+        {
+          "path": "shards/cd2bb4e9c843-shard-000001.tar",
+          "uri": "s3://omni-reason-1/releases/v1.0.0/inference/full/main/cosmos3-super-v2v/shards/cd2bb4e9c843-shard-000001.tar",
+          "sha256": "cd2bb4e9c843f54e851138aba4161bf069427ae32d59a080f96b78573e1f0ab2",
+          "bytes": 1071257600,
+          "samples": 317
+        },
+        {
+          "path": "shards/2697bab79853-shard-000002.tar",
+          "uri": "s3://omni-reason-1/releases/v1.0.0/inference/full/main/cosmos3-super-v2v/shards/2697bab79853-shard-000002.tar",
+          "sha256": "2697bab79853770c50966549d8aa2ef7f92c9ea81a038377de9d76c351bbc82f",
+          "bytes": 628316160,
+          "samples": 191
+        }
+      ],
+      "sample_index": "samples.jsonl",
+      "benchmark_mini_samples": null,
+      "common_inference_samples": null,
+      "generation_rerun": false
+    },
+    {
+      "schema": "omni-inference-release/1",
+      "group": "full/main/hy-omniweaving-v2v",
+      "samples": 850,
+      "asset_bytes": 1273003609,
+      "shards": [
+        {
+          "path": "shards/c3c8f296bf3c-shard-000000.tar",
+          "uri": "s3://omni-reason-1/releases/v1.0.0/inference/full/main/hy-omniweaving-v2v/shards/c3c8f296bf3c-shard-000000.tar",
+          "sha256": "c3c8f296bf3c98f675c4ce9e89c3418149de7209d38c8611c8545ddb5fffe440",
+          "bytes": 1070192640,
+          "samples": 709
+        },
+        {
+          "path": "shards/b3113614fcce-shard-000001.tar",
+          "uri": "s3://omni-reason-1/releases/v1.0.0/inference/full/main/hy-omniweaving-v2v/shards/b3113614fcce-shard-000001.tar",
+          "sha256": "b3113614fcce811bec6d0e923c4cb86e11c0309acf7f10d2a79262d4f1828649",
+          "bytes": 203479040,
+          "samples": 141
+        }
+      ],
+      "sample_index": "samples.jsonl",
+      "benchmark_mini_samples": null,
+      "common_inference_samples": null,
+      "generation_rerun": false
+    },
+    {
+      "schema": "omni-inference-release/1",
+      "group": "full/main/ltx-2.3-dev-v2v",
+      "samples": 850,
+      "asset_bytes": 3843278772,
+      "shards": [
+        {
+          "path": "shards/ff0b224774be-shard-000000.tar",
+          "uri": "s3://omni-reason-1/releases/v1.0.0/inference/full/main/ltx-2.3-dev-v2v/shards/ff0b224774be-shard-000000.tar",
+          "sha256": "ff0b224774beb276c54f7b86027963e06dfe2fa554db67ea4e5c244d307b2949",
+          "bytes": 1069649920,
+          "samples": 289
+        },
+        {
+          "path": "shards/001f427c5e18-shard-000001.tar",
+          "uri": "s3://omni-reason-1/releases/v1.0.0/inference/full/main/ltx-2.3-dev-v2v/shards/001f427c5e18-shard-000001.tar",
+          "sha256": "001f427c5e1865e8d411fd9b4b3dcd6a8f66924152534fcf6be9b6c94eb47fa3",
+          "bytes": 1071482880,
+          "samples": 169
+        },
+        {
+          "path": "shards/e5ee9a9f15d6-shard-000002.tar",
+          "uri": "s3://omni-reason-1/releases/v1.0.0/inference/full/main/ltx-2.3-dev-v2v/shards/e5ee9a9f15d6-shard-000002.tar",
+          "sha256": "e5ee9a9f15d6c29bd9490519b3ed35f3692e922c4787014fa581cca34073da9a",
+          "bytes": 1066270720,
+          "samples": 252
+        },
+        {
+          "path": "shards/438c4ef6d66b-shard-000003.tar",
+          "uri": "s3://omni-reason-1/releases/v1.0.0/inference/full/main/ltx-2.3-dev-v2v/shards/438c4ef6d66b-shard-000003.tar",
+          "sha256": "438c4ef6d66b6a64c9340ff53ebc01bae35313122245609c2128905e49c850cb",
+          "bytes": 636549120,
+          "samples": 140
+        }
+      ],
+      "sample_index": "samples.jsonl",
+      "benchmark_mini_samples": null,
+      "common_inference_samples": null,
+      "generation_rerun": false
+    },
+    {
+      "schema": "omni-inference-release/1",
+      "group": "full/main/ltx-2.3-extend-local",
+      "samples": 850,
+      "asset_bytes": 1117497471,
+      "shards": [
+        {
+          "path": "shards/b88cd67c11e4-shard-000000.tar",
+          "uri": "s3://omni-reason-1/releases/v1.0.0/inference/full/main/ltx-2.3-extend-local/shards/b88cd67c11e4-shard-000000.tar",
+          "sha256": "b88cd67c11e4657f5a2877a980bee79016afa5b3f5db25786d7b01d58313233f",
+          "bytes": 1073868800,
+          "samples": 794
+        },
+        {
+          "path": "shards/e801b75d04aa-shard-000001.tar",
+          "uri": "s3://omni-reason-1/releases/v1.0.0/inference/full/main/ltx-2.3-extend-local/shards/e801b75d04aa-shard-000001.tar",
+          "sha256": "e801b75d04aaa596b69c85e239592f4f9c6b896cd9ab89c48e943fd0bb10d05e",
+          "bytes": 44288000,
+          "samples": 56
+        }
+      ],
+      "sample_index": "samples.jsonl",
+      "benchmark_mini_samples": null,
+      "common_inference_samples": null,
+      "generation_rerun": false
+    },
+    {
+      "schema": "omni-inference-release/1",
+      "group": "full/main/minimax-h3-local",
+      "samples": 850,
+      "asset_bytes": 1814959715,
+      "shards": [
+        {
+          "path": "shards/8f18efadaba8-shard-000000.tar",
+          "uri": "s3://omni-reason-1/releases/v1.0.0/inference/full/main/minimax-h3-local/shards/8f18efadaba8-shard-000000.tar",
+          "sha256": "8f18efadaba899912b7ad65fcedc74e53164c2415c787c38229b6c4151f1e563",
+          "bytes": 1073735680,
+          "samples": 460
+        },
+        {
+          "path": "shards/1ecad8a9891b-shard-000001.tar",
+          "uri": "s3://omni-reason-1/releases/v1.0.0/inference/full/main/minimax-h3-local/shards/1ecad8a9891b-shard-000001.tar",
+          "sha256": "1ecad8a9891b0764ec08d86cddf6d0392780c8f9bdd21502078c7cf68075502e",
+          "bytes": 741898240,
+          "samples": 390
+        }
+      ],
+      "sample_index": "samples.jsonl",
+      "benchmark_mini_samples": null,
+      "common_inference_samples": null,
+      "generation_rerun": false
+    },
+    {
+      "schema": "omni-inference-release/1",
+      "group": "full/main/wan-vace-14b-v2v",
+      "samples": 850,
+      "asset_bytes": 1309193568,
+      "shards": [
+        {
+          "path": "shards/9364a44fbf68-shard-000000.tar",
+          "uri": "s3://omni-reason-1/releases/v1.0.0/inference/full/main/wan-vace-14b-v2v/shards/9364a44fbf68-shard-000000.tar",
+          "sha256": "9364a44fbf6823de8c58bf71d662e214c13c09831abe6919941a5e077dcecf05",
+          "bytes": 1071042560,
+          "samples": 714
+        },
+        {
+          "path": "shards/ccf02921e2a9-shard-000001.tar",
+          "uri": "s3://omni-reason-1/releases/v1.0.0/inference/full/main/wan-vace-14b-v2v/shards/ccf02921e2a9-shard-000001.tar",
+          "sha256": "ccf02921e2a9fe9a9266dbf7a021212761b3d2e44e7d53a7767b23a16a670a59",
+          "bytes": 238807040,
+          "samples": 136
+        }
+      ],
+      "sample_index": "samples.jsonl",
+      "benchmark_mini_samples": null,
+      "common_inference_samples": null,
+      "generation_rerun": false
+    },
+    {
+      "schema": "omni-inference-release/1",
+      "group": "mini-additional/gemini-omni-flash-video-edit",
+      "samples": 12,
+      "asset_bytes": 17294791,
+      "shards": [
+        {
+          "path": "shards/dd699bca8017-shard-000000.tar",
+          "uri": "s3://omni-reason-1/releases/v1.0.0/inference/mini-additional/gemini-omni-flash-video-edit/shards/dd699bca8017-shard-000000.tar",
+          "sha256": "dd699bca8017569ec276308480fc2bacf826675ce85751af36e94652b18a8d13",
+          "bytes": 17305600,
+          "samples": 12
+        }
+      ],
+      "sample_index": "samples.jsonl",
+      "benchmark_mini_samples": null,
+      "common_inference_samples": null,
+      "generation_rerun": false
+    },
+    {
+      "schema": "omni-inference-release/1",
+      "group": "mini-additional/grok-imagine-video-extend",
+      "samples": 29,
+      "asset_bytes": 119532956,
+      "shards": [
+        {
+          "path": "shards/2e3c84ad608e-shard-000000.tar",
+          "uri": "s3://omni-reason-1/releases/v1.0.0/inference/mini-additional/grok-imagine-video-extend/shards/2e3c84ad608e-shard-000000.tar",
+          "sha256": "2e3c84ad608ec6f97959841213cc946ab7bf2b13d93234fd56fd09f36e2d24cd",
+          "bytes": 119562240,
+          "samples": 29
+        }
+      ],
+      "sample_index": "samples.jsonl",
+      "benchmark_mini_samples": null,
+      "common_inference_samples": null,
+      "generation_rerun": false
+    },
+    {
+      "schema": "omni-inference-release/1",
+      "group": "mini-additional/kling-o3-standard-video-edit",
+      "samples": 29,
+      "asset_bytes": 168828771,
+      "shards": [
+        {
+          "path": "shards/db321cda9ab4-shard-000000.tar",
+          "uri": "s3://omni-reason-1/releases/v1.0.0/inference/mini-additional/kling-o3-standard-video-edit/shards/db321cda9ab4-shard-000000.tar",
+          "sha256": "db321cda9ab4088ba884ee36166e6f771e7035b9af3f8d5c7b35e9c8ddc740e7",
+          "bytes": 168857600,
+          "samples": 29
+        }
+      ],
+      "sample_index": "samples.jsonl",
+      "benchmark_mini_samples": null,
+      "common_inference_samples": null,
+      "generation_rerun": false
+    },
+    {
+      "schema": "omni-inference-release/1",
+      "group": "mini-additional/seedance-2.5-v2v",
+      "samples": 13,
+      "asset_bytes": 32240319,
+      "shards": [
+        {
+          "path": "shards/1e7e47defa23-shard-000000.tar",
+          "uri": "s3://omni-reason-1/releases/v1.0.0/inference/mini-additional/seedance-2.5-v2v/shards/1e7e47defa23-shard-000000.tar",
+          "sha256": "1e7e47defa233a63c11c94da0458643397b522f135fb09b39661576cdca73ae1",
+          "bytes": 32256000,
+          "samples": 13
+        }
+      ],
+      "sample_index": "samples.jsonl",
+      "benchmark_mini_samples": null,
+      "common_inference_samples": null,
+      "generation_rerun": false
+    },
+    {
+      "schema": "omni-inference-release/1",
+      "group": "mini/cosmos3-nano-v2v",
+      "samples": 141,
+      "asset_bytes": 376440109,
+      "shards": [
+        {
+          "path": "shards/d09c409c5994-shard-000000.tar",
+          "uri": "s3://omni-reason-1/releases/v1.0.0/inference/mini/cosmos3-nano-v2v/shards/d09c409c5994-shard-000000.tar",
+          "sha256": "d09c409c5994616e088c79b35d54091ac2f50cce1d07e46da0243080ee4acecb",
+          "bytes": 376555520,
+          "samples": 141
+        }
+      ],
+      "sample_index": "samples.jsonl",
+      "benchmark_mini_samples": 170,
+      "common_inference_samples": 141,
+      "generation_rerun": false
+    },
+    {
+      "schema": "omni-inference-release/1",
+      "group": "mini/cosmos3-super-v2v",
+      "samples": 141,
+      "asset_bytes": 374196038,
+      "shards": [
+        {
+          "path": "shards/9cd4ba62c329-shard-000000.tar",
+          "uri": "s3://omni-reason-1/releases/v1.0.0/inference/mini/cosmos3-super-v2v/shards/9cd4ba62c329-shard-000000.tar",
+          "sha256": "9cd4ba62c329a80f92d5455f3d9f569a2bad1f97cc56a0c48845e51cc650f9c0",
+          "bytes": 374312960,
+          "samples": 141
+        }
+      ],
+      "sample_index": "samples.jsonl",
+      "benchmark_mini_samples": 170,
+      "common_inference_samples": 141,
+      "generation_rerun": false
+    },
+    {
+      "schema": "omni-inference-release/1",
+      "group": "mini/gemini-omni-flash-video-edit",
+      "samples": 141,
+      "asset_bytes": 219049757,
+      "shards": [
+        {
+          "path": "shards/ebf6cb5ce72f-shard-000000.tar",
+          "uri": "s3://omni-reason-1/releases/v1.0.0/inference/mini/gemini-omni-flash-video-edit/shards/ebf6cb5ce72f-shard-000000.tar",
+          "sha256": "ebf6cb5ce72f9fdab2725e2ca8f109a64a1f5fa97e751733bba1d7e41dcf2d25",
+          "bytes": 219166720,
+          "samples": 141
+        }
+      ],
+      "sample_index": "samples.jsonl",
+      "benchmark_mini_samples": 170,
+      "common_inference_samples": 141,
+      "generation_rerun": false
+    },
+    {
+      "schema": "omni-inference-release/1",
+      "group": "mini/grok-imagine-video-extend",
+      "samples": 141,
+      "asset_bytes": 463123021,
+      "shards": [
+        {
+          "path": "shards/fde3745c3c98-shard-000000.tar",
+          "uri": "s3://omni-reason-1/releases/v1.0.0/inference/mini/grok-imagine-video-extend/shards/fde3745c3c98-shard-000000.tar",
+          "sha256": "fde3745c3c98d01784fabb557ee06c175554d7ef8200fd50734b0e2e926a1103",
+          "bytes": 463237120,
+          "samples": 141
+        }
+      ],
+      "sample_index": "samples.jsonl",
+      "benchmark_mini_samples": 170,
+      "common_inference_samples": 141,
+      "generation_rerun": false
+    },
+    {
+      "schema": "omni-inference-release/1",
+      "group": "mini/hy-omniweaving-v2v",
+      "samples": 141,
+      "asset_bytes": 174170783,
+      "shards": [
+        {
+          "path": "shards/b8d08c33cf31-shard-000000.tar",
+          "uri": "s3://omni-reason-1/releases/v1.0.0/inference/mini/hy-omniweaving-v2v/shards/b8d08c33cf31-shard-000000.tar",
+          "sha256": "b8d08c33cf31e4f3b044a1ac6095cd14091ad8e3ff61313069766d3ea57320e8",
+          "bytes": 174284800,
+          "samples": 141
+        }
+      ],
+      "sample_index": "samples.jsonl",
+      "benchmark_mini_samples": 170,
+      "common_inference_samples": 141,
+      "generation_rerun": false
+    },
+    {
+      "schema": "omni-inference-release/1",
+      "group": "mini/kling-o3-standard-video-edit",
+      "samples": 141,
+      "asset_bytes": 515720329,
+      "shards": [
+        {
+          "path": "shards/11cc309d2341-shard-000000.tar",
+          "uri": "s3://omni-reason-1/releases/v1.0.0/inference/mini/kling-o3-standard-video-edit/shards/11cc309d2341-shard-000000.tar",
+          "sha256": "11cc309d23413ecbda2829df39317e395e078a7abbe29554d74781637bd95cda",
+          "bytes": 515840000,
+          "samples": 141
+        }
+      ],
+      "sample_index": "samples.jsonl",
+      "benchmark_mini_samples": 170,
+      "common_inference_samples": 141,
+      "generation_rerun": false
+    },
+    {
+      "schema": "omni-inference-release/1",
+      "group": "mini/ltx-2.3-base",
+      "samples": 141,
+      "asset_bytes": 49336723,
+      "shards": [
+        {
+          "path": "shards/034ccf69162c-shard-000000.tar",
+          "uri": "s3://omni-reason-1/releases/v1.0.0/inference/mini/ltx-2.3-base/shards/034ccf69162c-shard-000000.tar",
+          "sha256": "034ccf69162c57ae239975c4f0296227b9c4f490faa59066ad72190d90314b2e",
+          "bytes": 49448960,
+          "samples": 141
+        }
+      ],
+      "sample_index": "samples.jsonl",
+      "benchmark_mini_samples": 170,
+      "common_inference_samples": 141,
+      "generation_rerun": false
+    },
+    {
+      "schema": "omni-inference-release/1",
+      "group": "mini/ltx-2.3-dev-v2v",
+      "samples": 141,
+      "asset_bytes": 553838448,
+      "shards": [
+        {
+          "path": "shards/a4289a68da53-shard-000000.tar",
+          "uri": "s3://omni-reason-1/releases/v1.0.0/inference/mini/ltx-2.3-dev-v2v/shards/a4289a68da53-shard-000000.tar",
+          "sha256": "a4289a68da53b9e202e2fe5009c590dd56f81f71964034d4f8c69d6448337c3d",
+          "bytes": 553953280,
+          "samples": 141
+        }
+      ],
+      "sample_index": "samples.jsonl",
+      "benchmark_mini_samples": 170,
+      "common_inference_samples": 141,
+      "generation_rerun": false
+    },
+    {
+      "schema": "omni-inference-release/1",
+      "group": "mini/ltx-2.3-extend-local",
+      "samples": 141,
+      "asset_bytes": 169302574,
+      "shards": [
+        {
+          "path": "shards/e18944f34511-shard-000000.tar",
+          "uri": "s3://omni-reason-1/releases/v1.0.0/inference/mini/ltx-2.3-extend-local/shards/e18944f34511-shard-000000.tar",
+          "sha256": "e18944f345117472373a784c78d3c474b4aa1e009dce4aa70a3829f77144858a",
+          "bytes": 169420800,
+          "samples": 141
+        }
+      ],
+      "sample_index": "samples.jsonl",
+      "benchmark_mini_samples": 170,
+      "common_inference_samples": 141,
+      "generation_rerun": false
+    },
+    {
+      "schema": "omni-inference-release/1",
+      "group": "mini/minimax-h3-local",
+      "samples": 141,
+      "asset_bytes": 254844870,
+      "shards": [
+        {
+          "path": "shards/6d896ef37ad4-shard-000000.tar",
+          "uri": "s3://omni-reason-1/releases/v1.0.0/inference/mini/minimax-h3-local/shards/6d896ef37ad4-shard-000000.tar",
+          "sha256": "6d896ef37ad428f77eb0061865db86cf9380c2c2e7547a6d851a8a39d4c60fb1",
+          "bytes": 254955520,
+          "samples": 141
+        }
+      ],
+      "sample_index": "samples.jsonl",
+      "benchmark_mini_samples": 170,
+      "common_inference_samples": 141,
+      "generation_rerun": false
+    },
+    {
+      "schema": "omni-inference-release/1",
+      "group": "mini/omni-reason-1",
+      "samples": 141,
+      "asset_bytes": 52993370,
+      "shards": [
+        {
+          "path": "shards/a4ce2fe5c349-shard-000000.tar",
+          "uri": "s3://omni-reason-1/releases/v1.0.0/inference/mini/omni-reason-1/shards/a4ce2fe5c349-shard-000000.tar",
+          "sha256": "a4ce2fe5c349ceb9f298dda5c5875c57bbd57aef6a8556bed9257e1b8cd4bafa",
+          "bytes": 53104640,
+          "samples": 141
+        }
+      ],
+      "sample_index": "samples.jsonl",
+      "benchmark_mini_samples": 170,
+      "common_inference_samples": 141,
+      "generation_rerun": false
+    },
+    {
+      "schema": "omni-inference-release/1",
+      "group": "mini/seedance-2.5-v2v",
+      "samples": 141,
+      "asset_bytes": 145682925,
+      "shards": [
+        {
+          "path": "shards/c42a35c8c799-shard-000000.tar",
+          "uri": "s3://omni-reason-1/releases/v1.0.0/inference/mini/seedance-2.5-v2v/shards/c42a35c8c799-shard-000000.tar",
+          "sha256": "c42a35c8c799b46bc14f5a69568dc605e192708a8116b5d82b9f4e300d7c03c9",
+          "bytes": 145797120,
+          "samples": 141
+        }
+      ],
+      "sample_index": "samples.jsonl",
+      "benchmark_mini_samples": 170,
+      "common_inference_samples": 141,
+      "generation_rerun": false
+    },
+    {
+      "schema": "omni-inference-release/1",
+      "group": "mini/wan-vace-14b-v2v",
+      "samples": 141,
+      "asset_bytes": 185182032,
+      "shards": [
+        {
+          "path": "shards/40c01c29b197-shard-000000.tar",
+          "uri": "s3://omni-reason-1/releases/v1.0.0/inference/mini/wan-vace-14b-v2v/shards/40c01c29b197-shard-000000.tar",
+          "sha256": "40c01c29b19767b6237b403ff32f2e23b62448efa33ecaf15306c1c27adf82ab",
+          "bytes": 185292800,
+          "samples": 141
+        }
+      ],
+      "sample_index": "samples.jsonl",
+      "benchmark_mini_samples": 170,
+      "common_inference_samples": 141,
+      "generation_rerun": false
+    },
+    {
+      "schema": "omni-inference-release/1",
+      "group": "progression/training-main/a-original-002000",
+      "samples": 850,
+      "asset_bytes": 348808625,
+      "shards": [
+        {
+          "path": "shards/a27c0e63034d-shard-000000.tar",
+          "uri": "s3://omni-reason-1/releases/v1.0.0/inference/progression/training-main/a-original-002000/shards/a27c0e63034d-shard-000000.tar",
+          "sha256": "a27c0e63034d52a42394e28ff0d4164a3bcbdcdb0336db71e7f37e6806f057a6",
+          "bytes": 349470720,
+          "samples": 850
+        }
+      ],
+      "sample_index": "samples.jsonl",
+      "benchmark_mini_samples": null,
+      "common_inference_samples": null,
+      "generation_rerun": false
+    },
+    {
+      "schema": "omni-inference-release/1",
+      "group": "progression/training-main/a-original-004000",
+      "samples": 850,
+      "asset_bytes": 350202358,
+      "shards": [
+        {
+          "path": "shards/e00002ad1a8a-shard-000000.tar",
+          "uri": "s3://omni-reason-1/releases/v1.0.0/inference/progression/training-main/a-original-004000/shards/e00002ad1a8a-shard-000000.tar",
+          "sha256": "e00002ad1a8a218d9e9b80fb73c4797284b9c1fd463fc20a9214009ef81cca21",
+          "bytes": 350863360,
+          "samples": 850
+        }
+      ],
+      "sample_index": "samples.jsonl",
+      "benchmark_mini_samples": null,
+      "common_inference_samples": null,
+      "generation_rerun": false
+    },
+    {
+      "schema": "omni-inference-release/1",
+      "group": "progression/training-main/a-original-010000",
+      "samples": 850,
+      "asset_bytes": 352195889,
+      "shards": [
+        {
+          "path": "shards/09dbeae11797-shard-000000.tar",
+          "uri": "s3://omni-reason-1/releases/v1.0.0/inference/progression/training-main/a-original-010000/shards/09dbeae11797-shard-000000.tar",
+          "sha256": "09dbeae117971ac18884e17da65c1eabcd2164b5c1f41b427afe4fb70b2910cc",
+          "bytes": 352860160,
+          "samples": 850
+        }
+      ],
+      "sample_index": "samples.jsonl",
+      "benchmark_mini_samples": null,
+      "common_inference_samples": null,
+      "generation_rerun": false
+    },
+    {
+      "schema": "omni-inference-release/1",
+      "group": "progression/training-main/initial100-004000",
+      "samples": 850,
+      "asset_bytes": 370991365,
+      "shards": [
+        {
+          "path": "shards/c0bac9736972-shard-000000.tar",
+          "uri": "s3://omni-reason-1/releases/v1.0.0/inference/progression/training-main/initial100-004000/shards/c0bac9736972-shard-000000.tar",
+          "sha256": "c0bac973697250389d90e7902f63897c4dcebdcad3f9ea582bbe381e871cc651",
+          "bytes": 371640320,
+          "samples": 850
+        }
+      ],
+      "sample_index": "samples.jsonl",
+      "benchmark_mini_samples": null,
+      "common_inference_samples": null,
+      "generation_rerun": false
+    },
+    {
+      "schema": "omni-inference-release/1",
+      "group": "progression/training-main/initial100-008000",
+      "samples": 850,
+      "asset_bytes": 329958796,
+      "shards": [
+        {
+          "path": "shards/b7c9ae72fb9d-shard-000000.tar",
+          "uri": "s3://omni-reason-1/releases/v1.0.0/inference/progression/training-main/initial100-008000/shards/b7c9ae72fb9d-shard-000000.tar",
+          "sha256": "b7c9ae72fb9d0ef2ddeec2b71981b4c4306a856c376ca1da9f3163636dd68e3f",
+          "bytes": 330618880,
+          "samples": 850
+        }
+      ],
+      "sample_index": "samples.jsonl",
+      "benchmark_mini_samples": null,
+      "common_inference_samples": null,
+      "generation_rerun": false
+    },
+    {
+      "schema": "omni-inference-release/1",
+      "group": "progression/training-main/initial100-010000",
+      "samples": 850,
+      "asset_bytes": 336877548,
+      "shards": [
+        {
+          "path": "shards/8f4eb8da61c3-shard-000000.tar",
+          "uri": "s3://omni-reason-1/releases/v1.0.0/inference/progression/training-main/initial100-010000/shards/8f4eb8da61c3-shard-000000.tar",
+          "sha256": "8f4eb8da61c37f074e44808f404eaf7e024f3f787a2e1a50d704dd54b5d85382",
+          "bytes": 337530880,
+          "samples": 850
+        }
+      ],
+      "sample_index": "samples.jsonl",
+      "benchmark_mini_samples": null,
+      "common_inference_samples": null,
+      "generation_rerun": false
+    },
+    {
+      "schema": "omni-inference-release/1",
+      "group": "progression/training-main/initial100-012000",
+      "samples": 850,
+      "asset_bytes": 342714437,
+      "shards": [
+        {
+          "path": "shards/534d33b9b5d9-shard-000000.tar",
+          "uri": "s3://omni-reason-1/releases/v1.0.0/inference/progression/training-main/initial100-012000/shards/534d33b9b5d9-shard-000000.tar",
+          "sha256": "534d33b9b5d9701ab8800a2ca211bfbdd1cf3ff8ff8c95369b4615400ff857e2",
+          "bytes": 343357440,
+          "samples": 850
+        }
+      ],
+      "sample_index": "samples.jsonl",
+      "benchmark_mini_samples": null,
+      "common_inference_samples": null,
+      "generation_rerun": false
+    },
+    {
+      "schema": "omni-inference-release/1",
+      "group": "progression/training-main/initial100-020000",
+      "samples": 850,
+      "asset_bytes": 337510811,
+      "shards": [
+        {
+          "path": "shards/23f53226f3bc-shard-000000.tar",
+          "uri": "s3://omni-reason-1/releases/v1.0.0/inference/progression/training-main/initial100-020000/shards/23f53226f3bc-shard-000000.tar",
+          "sha256": "23f53226f3bcf1de0cbe0d89f009078de7e24b1531f5942d2d3a893915beb34f",
+          "bytes": 338165760,
+          "samples": 850
+        }
+      ],
+      "sample_index": "samples.jsonl",
+      "benchmark_mini_samples": null,
+      "common_inference_samples": null,
+      "generation_rerun": false
+    },
+    {
+      "schema": "omni-inference-release/1",
+      "group": "progression/training-main/initial100-032000",
+      "samples": 850,
+      "asset_bytes": 332914966,
+      "shards": [
+        {
+          "path": "shards/8a7a9fbce784-shard-000000.tar",
+          "uri": "s3://omni-reason-1/releases/v1.0.0/inference/progression/training-main/initial100-032000/shards/8a7a9fbce784-shard-000000.tar",
+          "sha256": "8a7a9fbce78478f55ff5ad46212d7063b4109e0298796828e9caff0cef2f84b1",
+          "bytes": 333568000,
+          "samples": 850
+        }
+      ],
+      "sample_index": "samples.jsonl",
+      "benchmark_mini_samples": null,
+      "common_inference_samples": null,
+      "generation_rerun": false
+    },
+    {
+      "schema": "omni-inference-release/1",
+      "group": "progression/training-main/k170-008000",
+      "samples": 850,
+      "asset_bytes": 358927592,
+      "shards": [
+        {
+          "path": "shards/f956a9f2cd0c-shard-000000.tar",
+          "uri": "s3://omni-reason-1/releases/v1.0.0/inference/progression/training-main/k170-008000/shards/f956a9f2cd0c-shard-000000.tar",
+          "sha256": "f956a9f2cd0c2639c24c38086355d4439c434c6cd34b0d5dc55352ed3508f40b",
+          "bytes": 359587840,
+          "samples": 850
+        }
+      ],
+      "sample_index": "samples.jsonl",
+      "benchmark_mini_samples": null,
+      "common_inference_samples": null,
+      "generation_rerun": false
+    },
+    {
+      "schema": "omni-inference-release/1",
+      "group": "progression/training-main/k170-020000",
+      "samples": 850,
+      "asset_bytes": 348981527,
+      "shards": [
+        {
+          "path": "shards/50f57f2f3b4f-shard-000000.tar",
+          "uri": "s3://omni-reason-1/releases/v1.0.0/inference/progression/training-main/k170-020000/shards/50f57f2f3b4f-shard-000000.tar",
+          "sha256": "50f57f2f3b4f54b1c7cd535a0bceced35be6ee6499b17641748c31df14f27688",
+          "bytes": 349634560,
+          "samples": 850
+        }
+      ],
+      "sample_index": "samples.jsonl",
+      "benchmark_mini_samples": null,
+      "common_inference_samples": null,
+      "generation_rerun": false
+    },
+    {
+      "schema": "omni-inference-release/1",
+      "group": "progression/training-main/k170-032000",
+      "samples": 850,
+      "asset_bytes": 344449288,
+      "shards": [
+        {
+          "path": "shards/bb01d26e4852-shard-000000.tar",
+          "uri": "s3://omni-reason-1/releases/v1.0.0/inference/progression/training-main/k170-032000/shards/bb01d26e4852-shard-000000.tar",
+          "sha256": "bb01d26e48523b0a8d6574409e65828e20dab3fa8acf7780dc30afe64bedf234",
+          "bytes": 345108480,
+          "samples": 850
+        }
+      ],
+      "sample_index": "samples.jsonl",
+      "benchmark_mini_samples": null,
+      "common_inference_samples": null,
+      "generation_rerun": false
+    },
+    {
+      "schema": "omni-inference-release/1",
+      "group": "progression/training-main/k170-040000",
+      "samples": 850,
+      "asset_bytes": 347368089,
+      "shards": [
+        {
+          "path": "shards/48c0b0cc07ee-shard-000000.tar",
+          "uri": "s3://omni-reason-1/releases/v1.0.0/inference/progression/training-main/k170-040000/shards/48c0b0cc07ee-shard-000000.tar",
+          "sha256": "48c0b0cc07ee8749a32ba83a620fca539f1ceb0c1ba8a5f944e186fefb001305",
+          "bytes": 348026880,
+          "samples": 850
+        }
+      ],
+      "sample_index": "samples.jsonl",
+      "benchmark_mini_samples": null,
+      "common_inference_samples": null,
+      "generation_rerun": false
+    },
+    {
+      "schema": "omni-inference-release/1",
+      "group": "progression/training-main/k170-060000",
+      "samples": 850,
+      "asset_bytes": 354457357,
+      "shards": [
+        {
+          "path": "shards/339d268c408d-shard-000000.tar",
+          "uri": "s3://omni-reason-1/releases/v1.0.0/inference/progression/training-main/k170-060000/shards/339d268c408d-shard-000000.tar",
+          "sha256": "339d268c408da6cb257e4137c2f252159b0abfd281a197f053d50769fb2c5740",
+          "bytes": 355112960,
+          "samples": 850
+        }
+      ],
+      "sample_index": "samples.jsonl",
+      "benchmark_mini_samples": null,
+      "common_inference_samples": null,
+      "generation_rerun": false
+    },
+    {
+      "schema": "omni-inference-release/1",
+      "group": "progression/training-main/k170-064000",
+      "samples": 850,
+      "asset_bytes": 356287093,
+      "shards": [
+        {
+          "path": "shards/c0bdda2841d5-shard-000000.tar",
+          "uri": "s3://omni-reason-1/releases/v1.0.0/inference/progression/training-main/k170-064000/shards/c0bdda2841d5-shard-000000.tar",
+          "sha256": "c0bdda2841d5fe3621f66ae66a2ff121998466437b493906a0c418a0d54c588b",
+          "bytes": 356945920,
+          "samples": 850
+        }
+      ],
+      "sample_index": "samples.jsonl",
+      "benchmark_mini_samples": null,
+      "common_inference_samples": null,
+      "generation_rerun": false
+    },
+    {
+      "schema": "omni-inference-release/1",
+      "group": "progression/training-main/k170-096000",
+      "samples": 850,
+      "asset_bytes": 356787407,
+      "shards": [
+        {
+          "path": "shards/df4025110457-shard-000000.tar",
+          "uri": "s3://omni-reason-1/releases/v1.0.0/inference/progression/training-main/k170-096000/shards/df4025110457-shard-000000.tar",
+          "sha256": "df402511045750a632a8d84374b4b5f1456f8245c1c0707c6aeada2bc5f20bb0",
+          "bytes": 357447680,
+          "samples": 850
+        }
+      ],
+      "sample_index": "samples.jsonl",
+      "benchmark_mini_samples": null,
+      "common_inference_samples": null,
+      "generation_rerun": false
+    },
+    {
+      "schema": "omni-inference-release/1",
+      "group": "progression/training-main/k170-128000",
+      "samples": 850,
+      "asset_bytes": 354477787,
+      "shards": [
+        {
+          "path": "shards/3521af59e702-shard-000000.tar",
+          "uri": "s3://omni-reason-1/releases/v1.0.0/inference/progression/training-main/k170-128000/shards/3521af59e702-shard-000000.tar",
+          "sha256": "3521af59e7020f5e7fea85a9531f5a475942aea3aa1b0cda93d5c400041abb6b",
+          "bytes": 355123200,
+          "samples": 850
+        }
+      ],
+      "sample_index": "samples.jsonl",
+      "benchmark_mini_samples": null,
+      "common_inference_samples": null,
+      "generation_rerun": false
+    },
+    {
+      "schema": "omni-inference-release/1",
+      "group": "progression/training-transfer/a-original-002000",
+      "samples": 827,
+      "asset_bytes": 342806387,
+      "shards": [
+        {
+          "path": "shards/5fc2bda5a3e1-shard-000000.tar",
+          "uri": "s3://omni-reason-1/releases/v1.0.0/inference/progression/training-transfer/a-original-002000/shards/5fc2bda5a3e1-shard-000000.tar",
+          "sha256": "5fc2bda5a3e19096a802c586acdfab8bc417a9f30dcfedbf73dde9b0815d07a4",
+          "bytes": 343459840,
+          "samples": 827
+        }
+      ],
+      "sample_index": "samples.jsonl",
+      "benchmark_mini_samples": null,
+      "common_inference_samples": null,
+      "generation_rerun": false
+    },
+    {
+      "schema": "omni-inference-release/1",
+      "group": "progression/training-transfer/a-original-004000",
+      "samples": 827,
+      "asset_bytes": 341302702,
+      "shards": [
+        {
+          "path": "shards/e1dabb932492-shard-000000.tar",
+          "uri": "s3://omni-reason-1/releases/v1.0.0/inference/progression/training-transfer/a-original-004000/shards/e1dabb932492-shard-000000.tar",
+          "sha256": "e1dabb9324920cf7e6b525bab816a1a5667ba728935d1437fbb250d3f9c0f0eb",
+          "bytes": 341944320,
+          "samples": 827
+        }
+      ],
+      "sample_index": "samples.jsonl",
+      "benchmark_mini_samples": null,
+      "common_inference_samples": null,
+      "generation_rerun": false
+    },
+    {
+      "schema": "omni-inference-release/1",
+      "group": "progression/training-transfer/a-original-010000",
+      "samples": 827,
+      "asset_bytes": 324884668,
+      "shards": [
+        {
+          "path": "shards/3f5038415d40-shard-000000.tar",
+          "uri": "s3://omni-reason-1/releases/v1.0.0/inference/progression/training-transfer/a-original-010000/shards/3f5038415d40-shard-000000.tar",
+          "sha256": "3f5038415d40e901778b1b64aa1d0557c12362da646afbdc3c1a62ee4e3d1515",
+          "bytes": 325529600,
+          "samples": 827
+        }
+      ],
+      "sample_index": "samples.jsonl",
+      "benchmark_mini_samples": null,
+      "common_inference_samples": null,
+      "generation_rerun": false
+    },
+    {
+      "schema": "omni-inference-release/1",
+      "group": "progression/training-transfer/initial100-032000",
+      "samples": 827,
+      "asset_bytes": 337530347,
+      "shards": [
+        {
+          "path": "shards/a44eb7369e37-shard-000000.tar",
+          "uri": "s3://omni-reason-1/releases/v1.0.0/inference/progression/training-transfer/initial100-032000/shards/a44eb7369e37-shard-000000.tar",
+          "sha256": "a44eb7369e378f4ec0c16e13aef2beaec9d5ee7361b1c09e3917be44d17311e0",
+          "bytes": 338176000,
+          "samples": 827
+        }
+      ],
+      "sample_index": "samples.jsonl",
+      "benchmark_mini_samples": null,
+      "common_inference_samples": null,
+      "generation_rerun": false
+    },
+    {
+      "schema": "omni-inference-release/1",
+      "group": "progression/training-transfer/k170-008000",
+      "samples": 827,
+      "asset_bytes": 368654355,
+      "shards": [
+        {
+          "path": "shards/43e8454f01dd-shard-000000.tar",
+          "uri": "s3://omni-reason-1/releases/v1.0.0/inference/progression/training-transfer/k170-008000/shards/43e8454f01dd-shard-000000.tar",
+          "sha256": "43e8454f01ddf03e8017b0dc2a58ca9faae233f9a7889e46cb92b864dc6688f9",
+          "bytes": 369295360,
+          "samples": 827
+        }
+      ],
+      "sample_index": "samples.jsonl",
+      "benchmark_mini_samples": null,
+      "common_inference_samples": null,
+      "generation_rerun": false
+    },
+    {
+      "schema": "omni-inference-release/1",
+      "group": "progression/training-transfer/k170-020000",
+      "samples": 827,
+      "asset_bytes": 344612894,
+      "shards": [
+        {
+          "path": "shards/45e51ca949ac-shard-000000.tar",
+          "uri": "s3://omni-reason-1/releases/v1.0.0/inference/progression/training-transfer/k170-020000/shards/45e51ca949ac-shard-000000.tar",
+          "sha256": "45e51ca949ace67c96aadfdcf19cade95e18a5c83c0313bbf59758c014e4d6a8",
+          "bytes": 345251840,
+          "samples": 827
+        }
+      ],
+      "sample_index": "samples.jsonl",
+      "benchmark_mini_samples": null,
+      "common_inference_samples": null,
+      "generation_rerun": false
+    },
+    {
+      "schema": "omni-inference-release/1",
+      "group": "progression/training-transfer/k170-032000",
+      "samples": 827,
+      "asset_bytes": 345369361,
+      "shards": [
+        {
+          "path": "shards/bdbf8b27f9e1-shard-000000.tar",
+          "uri": "s3://omni-reason-1/releases/v1.0.0/inference/progression/training-transfer/k170-032000/shards/bdbf8b27f9e1-shard-000000.tar",
+          "sha256": "bdbf8b27f9e11e4deb09707445baa5e39ac85cf43292a0ecdbec271a85005700",
+          "bytes": 346009600,
+          "samples": 827
+        }
+      ],
+      "sample_index": "samples.jsonl",
+      "benchmark_mini_samples": null,
+      "common_inference_samples": null,
+      "generation_rerun": false
+    },
+    {
+      "schema": "omni-inference-release/1",
+      "group": "progression/training-transfer/k170-040000",
+      "samples": 827,
+      "asset_bytes": 346266022,
+      "shards": [
+        {
+          "path": "shards/0e5e45d53652-shard-000000.tar",
+          "uri": "s3://omni-reason-1/releases/v1.0.0/inference/progression/training-transfer/k170-040000/shards/0e5e45d53652-shard-000000.tar",
+          "sha256": "0e5e45d5365218beac70bbde7631c7d681cf28acde553c66ee0cfa5a8ea70145",
+          "bytes": 346900480,
+          "samples": 827
+        }
+      ],
+      "sample_index": "samples.jsonl",
+      "benchmark_mini_samples": null,
+      "common_inference_samples": null,
+      "generation_rerun": false
+    },
+    {
+      "schema": "omni-inference-release/1",
+      "group": "progression/training-transfer/k170-060000",
+      "samples": 827,
+      "asset_bytes": 339812213,
+      "shards": [
+        {
+          "path": "shards/c0146877d69c-shard-000000.tar",
+          "uri": "s3://omni-reason-1/releases/v1.0.0/inference/progression/training-transfer/k170-060000/shards/c0146877d69c-shard-000000.tar",
+          "sha256": "c0146877d69c3d63904f7ca2fe5004289486d6831aafb81a654e214570e192ab",
+          "bytes": 340459520,
+          "samples": 827
+        }
+      ],
+      "sample_index": "samples.jsonl",
+      "benchmark_mini_samples": null,
+      "common_inference_samples": null,
+      "generation_rerun": false
+    },
+    {
+      "schema": "omni-inference-release/1",
+      "group": "progression/training-transfer/k170-064000",
+      "samples": 827,
+      "asset_bytes": 344073259,
+      "shards": [
+        {
+          "path": "shards/21144a225d70-shard-000000.tar",
+          "uri": "s3://omni-reason-1/releases/v1.0.0/inference/progression/training-transfer/k170-064000/shards/21144a225d70-shard-000000.tar",
+          "sha256": "21144a225d70f3c85ecfb7e43b630157bc37e33c6c590bfcd700708e06ee095a",
+          "bytes": 344719360,
+          "samples": 827
+        }
+      ],
+      "sample_index": "samples.jsonl",
+      "benchmark_mini_samples": null,
+      "common_inference_samples": null,
+      "generation_rerun": false
+    },
+    {
+      "schema": "omni-inference-release/1",
+      "group": "progression/training-transfer/k170-096000",
+      "samples": 827,
+      "asset_bytes": 351948887,
+      "shards": [
+        {
+          "path": "shards/f33591683c9d-shard-000000.tar",
+          "uri": "s3://omni-reason-1/releases/v1.0.0/inference/progression/training-transfer/k170-096000/shards/f33591683c9d-shard-000000.tar",
+          "sha256": "f33591683c9d0d3c6eff34527f51c8d936de9e7aac166708cddc484e3e2a1f11",
+          "bytes": 352593920,
+          "samples": 827
+        }
+      ],
+      "sample_index": "samples.jsonl",
+      "benchmark_mini_samples": null,
+      "common_inference_samples": null,
+      "generation_rerun": false
+    },
+    {
+      "schema": "omni-inference-release/1",
+      "group": "progression/training-transfer/k170-128000",
+      "samples": 827,
+      "asset_bytes": 342675104,
+      "shards": [
+        {
+          "path": "shards/72f89c6bb634-shard-000000.tar",
+          "uri": "s3://omni-reason-1/releases/v1.0.0/inference/progression/training-transfer/k170-128000/shards/72f89c6bb634-shard-000000.tar",
+          "sha256": "72f89c6bb6348c07d1cea52697f24f49442aa7b2fc91de39284ddf8f27adbcae",
+          "bytes": 343316480,
+          "samples": 827
+        }
+      ],
+      "sample_index": "samples.jsonl",
+      "benchmark_mini_samples": null,
+      "common_inference_samples": null,
+      "generation_rerun": false
+    },
+    {
+      "schema": "omni-inference-release/1",
+      "group": "scaling/data-main/0",
+      "samples": 850,
+      "asset_bytes": 310594140,
+      "shards": [
+        {
+          "path": "shards/aca898cec9dd-shard-000000.tar",
+          "uri": "s3://omni-reason-1/releases/v1.0.0/inference/scaling/data-main/0/shards/aca898cec9dd-shard-000000.tar",
+          "sha256": "aca898cec9dde4023e1559de037466411c6e91c8c6f6ebce4dd7a0a89f6e25e7",
+          "bytes": 311255040,
+          "samples": 850
+        }
+      ],
+      "sample_index": "samples.jsonl",
+      "benchmark_mini_samples": null,
+      "common_inference_samples": null,
+      "generation_rerun": false
+    },
+    {
+      "schema": "omni-inference-release/1",
+      "group": "scaling/data-main/100000",
+      "samples": 850,
+      "asset_bytes": 392324578,
+      "shards": [
+        {
+          "path": "shards/d758eb65d88a-shard-000000.tar",
+          "uri": "s3://omni-reason-1/releases/v1.0.0/inference/scaling/data-main/100000/shards/d758eb65d88a-shard-000000.tar",
+          "sha256": "d758eb65d88aabb9344fb45c24a020ad1c112916f2214f7d9dd456dff4fca47f",
+          "bytes": 392980480,
+          "samples": 850
+        }
+      ],
+      "sample_index": "samples.jsonl",
+      "benchmark_mini_samples": null,
+      "common_inference_samples": null,
+      "generation_rerun": false
+    },
+    {
+      "schema": "omni-inference-release/1",
+      "group": "scaling/data-main/200000",
+      "samples": 850,
+      "asset_bytes": 331512901,
+      "shards": [
+        {
+          "path": "shards/eeb259a81aeb-shard-000000.tar",
+          "uri": "s3://omni-reason-1/releases/v1.0.0/inference/scaling/data-main/200000/shards/eeb259a81aeb-shard-000000.tar",
+          "sha256": "eeb259a81aebf3a1170756a4185484436537d3fbb42827264b910da86f3c002f",
+          "bytes": 332175360,
+          "samples": 850
+        }
+      ],
+      "sample_index": "samples.jsonl",
+      "benchmark_mini_samples": null,
+      "common_inference_samples": null,
+      "generation_rerun": false
+    },
+    {
+      "schema": "omni-inference-release/1",
+      "group": "scaling/data-main/400000",
+      "samples": 850,
+      "asset_bytes": 352584684,
+      "shards": [
+        {
+          "path": "shards/063fe75c0166-shard-000000.tar",
+          "uri": "s3://omni-reason-1/releases/v1.0.0/inference/scaling/data-main/400000/shards/063fe75c0166-shard-000000.tar",
+          "sha256": "063fe75c01669bd908fab3dd9a6a49ceae8a37bac66787389df6901ecac42918",
+          "bytes": 353239040,
+          "samples": 850
+        }
+      ],
+      "sample_index": "samples.jsonl",
+      "benchmark_mini_samples": null,
+      "common_inference_samples": null,
+      "generation_rerun": false
+    },
+    {
+      "schema": "omni-inference-release/1",
+      "group": "scaling/data-main/50000",
+      "samples": 850,
+      "asset_bytes": 441972103,
+      "shards": [
+        {
+          "path": "shards/f4912ae0e4b7-shard-000000.tar",
+          "uri": "s3://omni-reason-1/releases/v1.0.0/inference/scaling/data-main/50000/shards/f4912ae0e4b7-shard-000000.tar",
+          "sha256": "f4912ae0e4b7d1f4a2d0ecb566e96470e0786bc41ea411f4cddb83efc736fe87",
+          "bytes": 442624000,
+          "samples": 850
+        }
+      ],
+      "sample_index": "samples.jsonl",
+      "benchmark_mini_samples": null,
+      "common_inference_samples": null,
+      "generation_rerun": false
+    },
+    {
+      "schema": "omni-inference-release/1",
+      "group": "scaling/data-transfer/0",
+      "samples": 827,
+      "asset_bytes": 285533503,
+      "shards": [
+        {
+          "path": "shards/9b068e390f10-shard-000000.tar",
+          "uri": "s3://omni-reason-1/releases/v1.0.0/inference/scaling/data-transfer/0/shards/9b068e390f10-shard-000000.tar",
+          "sha256": "9b068e390f10f92918fb87a20d83ecc33aa56c57011b38d63893b1f1a9871bc9",
+          "bytes": 286177280,
+          "samples": 827
+        }
+      ],
+      "sample_index": "samples.jsonl",
+      "benchmark_mini_samples": null,
+      "common_inference_samples": null,
+      "generation_rerun": false
+    },
+    {
+      "schema": "omni-inference-release/1",
+      "group": "scaling/data-transfer/100000",
+      "samples": 827,
+      "asset_bytes": 372768697,
+      "shards": [
+        {
+          "path": "shards/a23c56d3ce75-shard-000000.tar",
+          "uri": "s3://omni-reason-1/releases/v1.0.0/inference/scaling/data-transfer/100000/shards/a23c56d3ce75-shard-000000.tar",
+          "sha256": "a23c56d3ce75874eb5e5512af6e4194ac01f92ff62bf40f9a3fed86605fa74f2",
+          "bytes": 373411840,
+          "samples": 827
+        }
+      ],
+      "sample_index": "samples.jsonl",
+      "benchmark_mini_samples": null,
+      "common_inference_samples": null,
+      "generation_rerun": false
+    },
+    {
+      "schema": "omni-inference-release/1",
+      "group": "scaling/data-transfer/200000",
+      "samples": 827,
+      "asset_bytes": 318404461,
+      "shards": [
+        {
+          "path": "shards/dd239d2650de-shard-000000.tar",
+          "uri": "s3://omni-reason-1/releases/v1.0.0/inference/scaling/data-transfer/200000/shards/dd239d2650de-shard-000000.tar",
+          "sha256": "dd239d2650de70d2c2d17e573f14e11abd3561ac25497603ddcefcc403bef996",
+          "bytes": 319047680,
+          "samples": 827
+        }
+      ],
+      "sample_index": "samples.jsonl",
+      "benchmark_mini_samples": null,
+      "common_inference_samples": null,
+      "generation_rerun": false
+    },
+    {
+      "schema": "omni-inference-release/1",
+      "group": "scaling/data-transfer/400000",
+      "samples": 827,
+      "asset_bytes": 330156126,
+      "shards": [
+        {
+          "path": "shards/7ba07d841822-shard-000000.tar",
+          "uri": "s3://omni-reason-1/releases/v1.0.0/inference/scaling/data-transfer/400000/shards/7ba07d841822-shard-000000.tar",
+          "sha256": "7ba07d841822f56606fdfa454a69ecc8929e83b3fbba1afaf9e1ab08306213e4",
+          "bytes": 330792960,
+          "samples": 827
+        }
+      ],
+      "sample_index": "samples.jsonl",
+      "benchmark_mini_samples": null,
+      "common_inference_samples": null,
+      "generation_rerun": false
+    },
+    {
+      "schema": "omni-inference-release/1",
+      "group": "scaling/data-transfer/50000",
+      "samples": 827,
+      "asset_bytes": 404156504,
+      "shards": [
+        {
+          "path": "shards/3fe73d5b1074-shard-000000.tar",
+          "uri": "s3://omni-reason-1/releases/v1.0.0/inference/scaling/data-transfer/50000/shards/3fe73d5b1074-shard-000000.tar",
+          "sha256": "3fe73d5b1074696805b0296f2be7ea0e0fc9a3692c923e5cd73fbcd5c11f44f8",
+          "bytes": 404797440,
+          "samples": 827
+        }
+      ],
+      "sample_index": "samples.jsonl",
+      "benchmark_mini_samples": null,
+      "common_inference_samples": null,
+      "generation_rerun": false
+    },
+    {
+      "schema": "omni-inference-release/1",
+      "group": "full/main/omni-reason-1",
+      "samples": 850,
+      "asset_bytes": 352195889,
+      "shards": [
+        {
+          "path": "shards/09dbeae11797-shard-000000.tar",
+          "uri": "s3://omni-reason-1/releases/v1.0.0/inference/progression/training-main/a-original-010000/shards/09dbeae11797-shard-000000.tar",
+          "sha256": "09dbeae117971ac18884e17da65c1eabcd2164b5c1f41b427afe4fb70b2910cc",
+          "bytes": 352860160,
+          "samples": 850
+        }
+      ],
+      "sample_index": "samples.jsonl",
+      "benchmark_mini_samples": null,
+      "common_inference_samples": null,
+      "generation_rerun": false,
+      "shared_outputs": "inference/progression/training-main/a-original-010000"
+    },
+    {
+      "schema": "omni-inference-release/1",
+      "group": "full/main/ltx-2.3-base",
+      "samples": 850,
+      "asset_bytes": 310594140,
+      "shards": [
+        {
+          "path": "shards/aca898cec9dd-shard-000000.tar",
+          "uri": "s3://omni-reason-1/releases/v1.0.0/inference/scaling/data-main/0/shards/aca898cec9dd-shard-000000.tar",
+          "sha256": "aca898cec9dde4023e1559de037466411c6e91c8c6f6ebce4dd7a0a89f6e25e7",
+          "bytes": 311255040,
+          "samples": 850
+        }
+      ],
+      "sample_index": "samples.jsonl",
+      "benchmark_mini_samples": null,
+      "common_inference_samples": null,
+      "generation_rerun": false,
+      "shared_outputs": "inference/scaling/data-main/0"
+    },
+    {
+      "schema": "omni-inference-release/1",
+      "group": "full/transfer/omni-reason-1",
+      "samples": 827,
+      "asset_bytes": 324884668,
+      "shards": [
+        {
+          "path": "shards/3f5038415d40-shard-000000.tar",
+          "uri": "s3://omni-reason-1/releases/v1.0.0/inference/progression/training-transfer/a-original-010000/shards/3f5038415d40-shard-000000.tar",
+          "sha256": "3f5038415d40e901778b1b64aa1d0557c12362da646afbdc3c1a62ee4e3d1515",
+          "bytes": 325529600,
+          "samples": 827
+        }
+      ],
+      "sample_index": "samples.jsonl",
+      "benchmark_mini_samples": null,
+      "common_inference_samples": null,
+      "generation_rerun": false,
+      "shared_outputs": "inference/progression/training-transfer/a-original-010000"
+    },
+    {
+      "schema": "omni-inference-release/1",
+      "group": "full/transfer/ltx-2.3-base",
+      "samples": 827,
+      "asset_bytes": 285533503,
+      "shards": [
+        {
+          "path": "shards/9b068e390f10-shard-000000.tar",
+          "uri": "s3://omni-reason-1/releases/v1.0.0/inference/scaling/data-transfer/0/shards/9b068e390f10-shard-000000.tar",
+          "sha256": "9b068e390f10f92918fb87a20d83ecc33aa56c57011b38d63893b1f1a9871bc9",
+          "bytes": 286177280,
+          "samples": 827
+        }
+      ],
+      "sample_index": "samples.jsonl",
+      "benchmark_mini_samples": null,
+      "common_inference_samples": null,
+      "generation_rerun": false,
+      "shared_outputs": "inference/scaling/data-transfer/0"
+    }
+  ],
+  "paper_bound_outputs": 39356,
+  "external_outputs": 13220,
+  "unique_original_outputs": 52576,
+  "mini_models": 13,
+  "mini_samples_per_model": 141,
+  "benchmark_mini_samples": 170,
+  "additional_closed_outputs": 83,
+  "shard_count": 91,
+  "stored_video_copies_include_mini_convenience_views": true,
+  "unavailable_record_count": 115,
+  "full_transfer_generated_samples_per_model": 827,
+  "full_transfer_benchmark_samples": 849
+}

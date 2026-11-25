@@ -1,0 +1,30 @@
+Omni-Reason-1 component model
+
+Project-owned contributions are offered under Apache-2.0 to the extent permitted
+by the applicable upstream terms. This does not replace the conditions governing
+the LTX-derived model components or the Gemma text encoder.
+
+The generation transformer is the Omni-Reason fine-tuned LTX-derived model.
+The video VAE and text-conditioning connectors are extracted from the base model.
+Their packaging, component names and serialized configuration were adapted for
+the OmniReasonPipeline interface. These components remain subject to the LTX-2
+Community License Agreement, including its use restrictions and attachments.
+See licenses/LICENSE-LTX.txt. Do not represent this combined model as exclusively
+Apache-2.0-licensed weights.
+
+Gemma is provided under and subject to the Gemma Terms of Use found at
+ai.google.dev/gemma/terms.
+
+The text_encoder contains the Gemma 3 language-model component; unused vision
+components were omitted. The tokenizer was repackaged separately. The retained
+model tensors preserve their effective bfloat16 runtime values. Gemma and its
+derivatives are subject to the Gemma Terms of Use and its incorporated prohibited
+use policy. You must comply with those restrictions when using or redistributing
+these components. See licenses/LICENSE-GEMMA.txt and
+licenses/GEMMA-PROHIBITED-USE.txt.
+
+Training exports modify the transformer again; export.json identifies the run,
+update and exact checkpoint. Frozen components keep their original terms.
+Retain the applicable agreements, attribution and modification notices when
+sharing the model or a derivative. Source media and example inputs keep their
+respective source conditions; the model licenses do not relicense those inputs.

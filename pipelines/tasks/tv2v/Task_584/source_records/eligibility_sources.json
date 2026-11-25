@@ -1,0 +1,33 @@
+{
+  "schema_version": "task584-eligibility-sources/1",
+  "policy": "Intersect paired val/test front-side clips with the Task 22 full How2Sign audit based on official manually re-aligned English annotations; exclude every reason-coded missing or malformed primary clip.",
+  "expected": {
+    "val_annotations": 1741,
+    "test_annotations": 2357,
+    "val_eligible_pairs": 676,
+    "test_eligible_pairs": 1024,
+    "eligible_pairs": 1700
+  },
+  "objects": {
+    "val_annotations": {
+      "uri": "s3://__OMNI_TV2V_BUCKET__/raw/taxonomy/Task_8_sign_language_recognition_subtitling/How2Sign/text/csv_1Vpag7VPfdTCCJSao8Pz14rlPfekRMggI?versionId=LU3By5wMY10h69p1zlbIj0LM3dL4mpv_",
+      "sha256": "1bf5d57ce90d61571776d06a179335d99648d8c94fc22b327d2abb328d26137c",
+      "bytes": 311419
+    },
+    "test_annotations": {
+      "uri": "s3://__OMNI_TV2V_BUCKET__/raw/taxonomy/Task_8_sign_language_recognition_subtitling/How2Sign/text/csv_1AgwBZW26kFHS4CWNMQTCMPGkBPkH3qCu?versionId=4o5QZA1IVa50zzpMHt50XUIwFlqgTGUY",
+      "sha256": "d1799dcbf100eda822eeb1a0e6e754d82b12b2a57756bd47073c4e4b8a02ae4d",
+      "bytes": 423682
+    },
+    "missing_exclusions": {
+      "uri": "s3://__OMNI_TV2V_BUCKET__/raw/taxonomy/Task_22_speech_to_sign/How2Sign/RECOVERY_EXCLUSIONS.jsonl?versionId=IohhhxEIUdpif.qY9KCeNx4.irAuEb3N",
+      "sha256": "946c32c3147f896d1e93cf46deaace9b5a971a06423ba166bf15296a6e674f18",
+      "bytes": 51308
+    },
+    "media_exclusions": {
+      "uri": "s3://__OMNI_TV2V_BUCKET__/raw/taxonomy/Task_22_speech_to_sign/How2Sign/MEDIA_EXCLUSIONS.geometry-v1.jsonl?versionId=_ZiojLGE7XABPE.nTS3f.FEW0OLQalds",
+      "sha256": "b527315b0aef64064edcd050215beb69819c4749a9aa594ba6b73cc9f468a5f3",
+      "bytes": 5286180
+    }
+  }
+}

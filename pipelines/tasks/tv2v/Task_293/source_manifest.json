@@ -1,0 +1,213 @@
+{
+  "schema_version": "task293-source-manifest/1",
+  "task": {
+    "id": "Task_293",
+    "name": "action_conditioned_multiview_robot_world_rollout",
+    "modality": "v2v"
+  },
+  "scope": "reviewed-bounded-eight-candidate-gate-b-source",
+  "formal_ready": true,
+  "formal_blockers": [],
+  "source": {
+    "dataset": "AgiBotWorld-Beta",
+    "repository": "agibot-world/AgiBotWorld-Beta",
+    "data_revision": "2252b3fdc88dc67fa5d5e4b771e1b86f5e71c278",
+    "code_repository": "OpenDriveLab/AgiBot-World",
+    "code_revision": "98f136ea6b345db1a08451a2f543d67c1789a809",
+    "license": "CC BY-NC-SA 4.0",
+    "gated_access_verified": true,
+    "gated_access_evidence_sha256": "02be8aaea3a0d3427ea11d082fba74f1ae92d6a78e4bde8620bb873790c6f19b",
+    "privacy_status": "approved",
+    "privacy_evidence_sha256": "4b065c1661726e7cafff3e1b538ce6d2611b31b9119e918e76a89e8af928becd",
+    "task_catalog_upstream_file": {
+      "relative_path": "publisher/README.md",
+      "size_bytes": 14952,
+      "sha256": "2d45e2e989bf444613af7477f7df2fc09e88bb8b047104187fc0d6d675f27685",
+      "container_uri": "s3://__OMNI_TV2V_BUCKET__/raw/taxonomy/Task_293_action_conditioned_multiview_robot_world_rollout_data-pipeline/agibot-world/2252b3fdc88dc67fa5d5e4b771e1b86f5e71c278/publisher/README.md",
+      "container_sha256": "2d45e2e989bf444613af7477f7df2fc09e88bb8b047104187fc0d6d675f27685",
+      "member_name": "publisher/README.md"
+    },
+    "task_catalog_export_file": {
+      "relative_path": "publisher/gripper-eligibility-export-v1.json",
+      "size_bytes": 501,
+      "sha256": "3bb5ad363bda4042f6b4c2de60c5b9c8121be194469cd1b57e53df5352ef31cf",
+      "container_uri": "s3://__OMNI_TV2V_BUCKET__/raw/taxonomy/Task_293_action_conditioned_multiview_robot_world_rollout_data-pipeline/agibot-world/2252b3fdc88dc67fa5d5e4b771e1b86f5e71c278/publisher/gripper-eligibility-export-v1.json",
+      "container_sha256": "3bb5ad363bda4042f6b4c2de60c5b9c8121be194469cd1b57e53df5352ef31cf",
+      "member_name": "publisher/gripper-eligibility-export-v1.json"
+    }
+  },
+  "episode_count": 1,
+  "episodes": [
+    {
+      "episode_id": "690835",
+      "task_id": "465",
+      "task_catalog_record_sha256": "a1efe7324243aa985445dfc676d3473290591b4ca00152e1b6c499a961ca6286",
+      "task_info_file": {
+        "relative_path": "task_info/task_465.json",
+        "size_bytes": 1598507,
+        "sha256": "b36065eaa704f38156efa70f1f679e5779898e1912828bc951c5705893f74d3b",
+        "container_uri": "s3://__OMNI_TV2V_BUCKET__/raw/taxonomy/Task_293_action_conditioned_multiview_robot_world_rollout_data-pipeline/agibot-world/2252b3fdc88dc67fa5d5e4b771e1b86f5e71c278/task_info/task_465.json",
+        "container_sha256": "b36065eaa704f38156efa70f1f679e5779898e1912828bc951c5705893f74d3b",
+        "member_name": "task_info/task_465.json"
+      },
+      "task_info_record_pointer": "/0",
+      "task_info_record_sha256": "b0ee7a010337c40a7468b87ae67b5920f13b4317ffe58380f18f369120aa3aae",
+      "source_uri": "s3://__OMNI_TV2V_BUCKET__/raw/taxonomy/Task_293_action_conditioned_multiview_robot_world_rollout_data-pipeline/agibot-world/2252b3fdc88dc67fa5d5e4b771e1b86f5e71c278/episodes/465/690835",
+      "split": "publisher-task-465-bounded-gate-b",
+      "catalog_end_effector": "grippers",
+      "frame_count": 3603,
+      "cameras": {
+        "head": {
+          "file": {
+            "relative_path": "episodes/465/690835/head_color.mp4",
+            "size_bytes": 47835945,
+            "sha256": "91e7f5f7cce02e13a4fe53787808ac4d33be0482406bd0115963275cd46e208e",
+            "container_uri": "s3://__OMNI_TV2V_BUCKET__/raw/taxonomy/Task_293_action_conditioned_multiview_robot_world_rollout_data-pipeline/agibot-world/2252b3fdc88dc67fa5d5e4b771e1b86f5e71c278/episodes/465/690835/head_color.mp4",
+            "container_sha256": "91e7f5f7cce02e13a4fe53787808ac4d33be0482406bd0115963275cd46e208e",
+            "member_name": "episodes/465/690835/head_color.mp4"
+          },
+          "fps": 30.0,
+          "frame_count": 3603,
+          "width": 640,
+          "height": 480
+        },
+        "left_wrist": {
+          "file": {
+            "relative_path": "episodes/465/690835/hand_left_color.mp4",
+            "size_bytes": 29103079,
+            "sha256": "67bac6d58e138533a72f2219e442401e3fe0849118ae0c1b30e28e5d0f8d2d82",
+            "container_uri": "s3://__OMNI_TV2V_BUCKET__/raw/taxonomy/Task_293_action_conditioned_multiview_robot_world_rollout_data-pipeline/agibot-world/2252b3fdc88dc67fa5d5e4b771e1b86f5e71c278/episodes/465/690835/hand_left_color.mp4",
+            "container_sha256": "67bac6d58e138533a72f2219e442401e3fe0849118ae0c1b30e28e5d0f8d2d82",
+            "member_name": "episodes/465/690835/hand_left_color.mp4"
+          },
+          "fps": 30.0,
+          "frame_count": 3603,
+          "width": 640,
+          "height": 480
+        },
+        "right_wrist": {
+          "file": {
+            "relative_path": "episodes/465/690835/hand_right_color.mp4",
+            "size_bytes": 31269137,
+            "sha256": "5b59d5f0037bbbab5300d3280054c8acc3983203736d32ea5b9fb87530905e2a",
+            "container_uri": "s3://__OMNI_TV2V_BUCKET__/raw/taxonomy/Task_293_action_conditioned_multiview_robot_world_rollout_data-pipeline/agibot-world/2252b3fdc88dc67fa5d5e4b771e1b86f5e71c278/episodes/465/690835/hand_right_color.mp4",
+            "container_sha256": "5b59d5f0037bbbab5300d3280054c8acc3983203736d32ea5b9fb87530905e2a",
+            "member_name": "episodes/465/690835/hand_right_color.mp4"
+          },
+          "fps": 30.0,
+          "frame_count": 3603,
+          "width": 640,
+          "height": 480
+        }
+      },
+      "proprio": {
+        "file": {
+          "relative_path": "episodes/465/690835/proprio_stats.h5",
+          "size_bytes": 3434216,
+          "sha256": "d322adc1a2ae1ea9a62cc08ab5c69ccc6821f122dd89356f930a3c8dbb895fe3",
+          "container_uri": "s3://__OMNI_TV2V_BUCKET__/raw/taxonomy/Task_293_action_conditioned_multiview_robot_world_rollout_data-pipeline/agibot-world/2252b3fdc88dc67fa5d5e4b771e1b86f5e71c278/episodes/465/690835/proprio_stats.h5",
+          "container_sha256": "d322adc1a2ae1ea9a62cc08ab5c69ccc6821f122dd89356f930a3c8dbb895fe3",
+          "member_name": "episodes/465/690835/proprio_stats.h5"
+        },
+        "timestamp_dataset": "/timestamp",
+        "timestamp_dtype": "int64",
+        "timestamp_unit": "ns",
+        "state_dataset": "/state/joint/position",
+        "state_dtype": "float64",
+        "action_dataset": "/action/joint/position",
+        "action_dtype": "float64",
+        "action_index_dataset": "/action/joint/index",
+        "action_index_dtype": "int64",
+        "action_index_mode": "frame-aligned-released-trajectory",
+        "action_timestamp_mode": "frame-timestamp",
+        "action_semantics": "released-joint-position-action-equals-state",
+        "state_action_relationship_evidence_sha256": "53937ca46ab88ec6df686d41cba2762a6fd30fd2218834d83243896e519f0c17",
+        "state_feature_order": [
+          "left_joint_0",
+          "left_joint_1",
+          "left_joint_2",
+          "left_joint_3",
+          "left_joint_4",
+          "left_joint_5",
+          "left_joint_6",
+          "right_joint_0",
+          "right_joint_1",
+          "right_joint_2",
+          "right_joint_3",
+          "right_joint_4",
+          "right_joint_5",
+          "right_joint_6"
+        ],
+        "state_units": [
+          "rad",
+          "rad",
+          "rad",
+          "rad",
+          "rad",
+          "rad",
+          "rad",
+          "rad",
+          "rad",
+          "rad",
+          "rad",
+          "rad",
+          "rad",
+          "rad"
+        ],
+        "action_feature_order": [
+          "left_joint_0",
+          "left_joint_1",
+          "left_joint_2",
+          "left_joint_3",
+          "left_joint_4",
+          "left_joint_5",
+          "left_joint_6",
+          "right_joint_0",
+          "right_joint_1",
+          "right_joint_2",
+          "right_joint_3",
+          "right_joint_4",
+          "right_joint_5",
+          "right_joint_6"
+        ],
+        "action_units": [
+          "rad",
+          "rad",
+          "rad",
+          "rad",
+          "rad",
+          "rad",
+          "rad",
+          "rad",
+          "rad",
+          "rad",
+          "rad",
+          "rad",
+          "rad",
+          "rad"
+        ],
+        "unconditioned_state_datasets": [
+          {
+            "name": "head",
+            "dataset": "/state/head/position",
+            "dtype": "float64",
+            "max_delta": 0.0001
+          },
+          {
+            "name": "robot",
+            "dataset": "/state/robot/position",
+            "dtype": "float64",
+            "max_delta": 0.0001
+          },
+          {
+            "name": "waist",
+            "dataset": "/state/waist/position",
+            "dtype": "float64",
+            "max_delta": 0.0001
+          }
+        ]
+      }
+    }
+  ],
+  "source_manifest_sha256": "521584e5bc5a8c51b02d244d1e3f72039759e9d04c7f9a40585ca659b6479ad0"
+}

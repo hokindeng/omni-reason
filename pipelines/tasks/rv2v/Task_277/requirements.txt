@@ -1,0 +1,6 @@
+numpy==2.2.6
+opencv-python-headless==4.11.0.86
+h5py==3.13.0
+hdf5plugin==5.1.0
+fsspec==2026.4.0
+aiohttp==3.14.3

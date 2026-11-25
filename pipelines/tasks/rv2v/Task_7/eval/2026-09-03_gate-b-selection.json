@@ -1,0 +1,545 @@
+{
+  "schema_version": "rv2v-task7-validation-selection/1",
+  "task": "Task_7_reference_guided_global_style_transfer",
+  "source_inventory_sha256": "a38a67981b46fc14b599113a6e60b9a199b196d9045cc5d910fac278cb7b13f2",
+  "accepted_identity_sha256": "7aebf2dfc7fd5357c0acc52a814d3e571a6907703b3f63fec6f125e73b22e917",
+  "source_full_unit_count": 79338,
+  "formal_validation_sample_count": 8,
+  "selection_policy": "Eight deterministic non-overlapping risk roles over the complete audited roster; includes canonical endpoints, payload and Reference byte tails, the unique short duration, and validation/test split representatives.",
+  "samples": [
+    {
+      "sample_id": "Task_7_reference_guided_global_style_transfer_000000000",
+      "canonical_ordinal": 0,
+      "source_sample_id": "00b9628692e57995c5769e8fb2936b96",
+      "split": "train",
+      "leakage_component_id": "bedb88b33a2cc10d3f0de4379e4d2f2b17c3cd210bb1c92bc9ee0aa39c005577",
+      "instruction": "Turn the video into a doodle sketch style version.",
+      "strata": [
+        "canonical:first",
+        "frames:81",
+        "orientation:portrait",
+        "split:train"
+      ],
+      "selection_reason": "First accepted candidate in canonical source order.",
+      "archive": {
+        "bucket": "tv2v-data",
+        "shard": 167,
+        "key": "raw/taxonomy/RefVideo6M/revision_156c2cff5e537a788f1c6aaccfe08235093aec66/videos/167.zip",
+        "version_id": "NTIGJkV9oevr9LoznFnvOz2q3R5lnUiz",
+        "etag": "033812b586646e0ec7cda6aa6e9f7071-28",
+        "bytes": 3754708199
+      },
+      "members": {
+        "prompt": {
+          "path": "00/b9/62/00b9628692e57995c5769e8fb2936b96_prompt.txt",
+          "bytes": 371,
+          "crc32": "85e98d46"
+        },
+        "input": {
+          "path": "00/b9/62/00b9628692e57995c5769e8fb2936b96_src_video.mp4",
+          "bytes": 743620,
+          "crc32": "e4b7fdb7"
+        },
+        "target": {
+          "path": "00/b9/62/00b9628692e57995c5769e8fb2936b96_tgt_video.mp4",
+          "bytes": 2190397,
+          "crc32": "6e8a5f8d"
+        },
+        "reference": {
+          "path": "00/b9/62/00b9628692e57995c5769e8fb2936b96_img_ref.jpeg",
+          "bytes": 159136,
+          "crc32": "51df12ea"
+        }
+      },
+      "input": {
+        "bytes": 743620,
+        "sha256": "31c798e6d173f322e7d65275e6b6d942b9740eb61e6ed079da801c81ffa2d395",
+        "width": 720,
+        "height": 1248,
+        "average_rate": "10/1",
+        "frame_count": 81
+      },
+      "target": {
+        "bytes": 2190397,
+        "sha256": "de18d6bedcc79af7931a9cf8f8277e0fe126e681efe8076d83f1a2d8463b63a8",
+        "width": 720,
+        "height": 1248,
+        "average_rate": "10/1",
+        "frame_count": 81
+      },
+      "reference": {
+        "bytes": 159136,
+        "sha256": "26d0c6bc427b5b5c00365c8c2aa91cad0237a434edf24bb941ecf12acd2a42d8",
+        "width": 720,
+        "height": 864
+      }
+    },
+    {
+      "sample_id": "Task_7_reference_guided_global_style_transfer_000008093",
+      "canonical_ordinal": 8093,
+      "source_sample_id": "1a5aef8110d1333848ec1936936fa9fe",
+      "split": "train",
+      "leakage_component_id": "f5709753461266296a70f80c1655e894d05667ec720490d76e4fe721a743dbec",
+      "instruction": "Transfer this video into junji ito style.",
+      "strata": [
+        "frames:81",
+        "orientation:landscape",
+        "payload:maximum",
+        "split:train"
+      ],
+      "selection_reason": "Maximum complete source payload bytes.",
+      "archive": {
+        "bucket": "tv2v-data",
+        "shard": 200,
+        "key": "raw/taxonomy/RefVideo6M/revision_156c2cff5e537a788f1c6aaccfe08235093aec66/videos/200.zip",
+        "version_id": "ImQ9.wtJznneeQbke3cZ3uVltr1zNirp",
+        "etag": "e8717a2c6199060aae6799fc0b7ef94c-30",
+        "bytes": 3999135068
+      },
+      "members": {
+        "prompt": {
+          "path": "1a/5a/ef/1a5aef8110d1333848ec1936936fa9fe_prompt.txt",
+          "bytes": 362,
+          "crc32": "044a41fc"
+        },
+        "input": {
+          "path": "1a/5a/ef/1a5aef8110d1333848ec1936936fa9fe_src_video.mp4",
+          "bytes": 15571972,
+          "crc32": "142ae41f"
+        },
+        "target": {
+          "path": "1a/5a/ef/1a5aef8110d1333848ec1936936fa9fe_tgt_video.mp4",
+          "bytes": 11325728,
+          "crc32": "f524378b"
+        },
+        "reference": {
+          "path": "1a/5a/ef/1a5aef8110d1333848ec1936936fa9fe_img_ref.jpeg",
+          "bytes": 367959,
+          "crc32": "1c778c86"
+        }
+      },
+      "input": {
+        "bytes": 15571972,
+        "sha256": "371ea21b9def4e1fe8e29b7208271d722480d46d234a430dfda97094d440422a",
+        "width": 1248,
+        "height": 720,
+        "average_rate": "10/1",
+        "frame_count": 81
+      },
+      "target": {
+        "bytes": 11325728,
+        "sha256": "e8682c976d8ec072dba230f9679e0d9847767ddb573481a21382a5a9a8cab7bd",
+        "width": 1248,
+        "height": 720,
+        "average_rate": "10/1",
+        "frame_count": 81
+      },
+      "reference": {
+        "bytes": 367959,
+        "sha256": "51d11292fe38cc6083c0e03d8db737537a00781a91d9d358bec487d8776b6403",
+        "width": 720,
+        "height": 765
+      }
+    },
+    {
+      "sample_id": "Task_7_reference_guided_global_style_transfer_000026018",
+      "canonical_ordinal": 26018,
+      "source_sample_id": "538a714bd8e8bfce1f65e6921f476e9c",
+      "split": "test",
+      "leakage_component_id": "3deddb2164477ce48336374e264bddb0e75aaadf08adeee5b8b797a6ee9a0505",
+      "instruction": "Add lichtenstein style to this video.",
+      "strata": [
+        "frames:81",
+        "orientation:landscape",
+        "split:test"
+      ],
+      "selection_reason": "Test-split sample nearest the global p95 payload.",
+      "archive": {
+        "bucket": "tv2v-data",
+        "shard": 275,
+        "key": "raw/taxonomy/RefVideo6M/revision_156c2cff5e537a788f1c6aaccfe08235093aec66/videos/275.zip",
+        "version_id": "J6uectS1sxKQ8tK3VfH4xL44B55r.4fF",
+        "etag": "9e52bc8815a1d767d2d1a67762948819-28",
+        "bytes": 3725493339
+      },
+      "members": {
+        "prompt": {
+          "path": "53/8a/71/538a714bd8e8bfce1f65e6921f476e9c_prompt.txt",
+          "bytes": 358,
+          "crc32": "0a9b2ec9"
+        },
+        "input": {
+          "path": "53/8a/71/538a714bd8e8bfce1f65e6921f476e9c_src_video.mp4",
+          "bytes": 555006,
+          "crc32": "cc76d556"
+        },
+        "target": {
+          "path": "53/8a/71/538a714bd8e8bfce1f65e6921f476e9c_tgt_video.mp4",
+          "bytes": 8901551,
+          "crc32": "eb84ed21"
+        },
+        "reference": {
+          "path": "53/8a/71/538a714bd8e8bfce1f65e6921f476e9c_img_ref.jpeg",
+          "bytes": 320813,
+          "crc32": "4e1ddca5"
+        }
+      },
+      "input": {
+        "bytes": 555006,
+        "sha256": "5e4b56354531ca11c6ced7cec5be10f9ad991ebff5b5e0929cd7e5711e76534d",
+        "width": 1248,
+        "height": 720,
+        "average_rate": "10/1",
+        "frame_count": 81
+      },
+      "target": {
+        "bytes": 8901551,
+        "sha256": "959890db59156c705569d990d81dd9ef7a76ee09b25a8dfe045b5ca90c299997",
+        "width": 1248,
+        "height": 720,
+        "average_rate": "10/1",
+        "frame_count": 81
+      },
+      "reference": {
+        "bytes": 320813,
+        "sha256": "78d33dd518425e3f7ef242aa64b051d5a74edadde71890fe1e9d5909f25f017f",
+        "width": 864,
+        "height": 720
+      }
+    },
+    {
+      "sample_id": "Task_7_reference_guided_global_style_transfer_000033993",
+      "canonical_ordinal": 33993,
+      "source_sample_id": "6d77e672684a4544ff7e65fa894d0a0a",
+      "split": "train",
+      "leakage_component_id": "9d21b3e0b1c881f7cf09030877adee8fc16e002e390fb66c9129ef837b3b113c",
+      "instruction": "Reproduce this video in yamada akihiro style.",
+      "strata": [
+        "frames:81",
+        "orientation:landscape",
+        "reference:maximum",
+        "split:train"
+      ],
+      "selection_reason": "Maximum publisher Reference-image bytes.",
+      "archive": {
+        "bucket": "tv2v-data",
+        "shard": 309,
+        "key": "raw/taxonomy/RefVideo6M/revision_156c2cff5e537a788f1c6aaccfe08235093aec66/videos/309.zip",
+        "version_id": "8lDK0t_0K43.cIwn9GJvgrWwdlrWg1Gm",
+        "etag": "ac08046421b74a8193904631139ef504-30",
+        "bytes": 4007920205
+      },
+      "members": {
+        "prompt": {
+          "path": "6d/77/e6/6d77e672684a4544ff7e65fa894d0a0a_prompt.txt",
+          "bytes": 366,
+          "crc32": "6c243d0c"
+        },
+        "input": {
+          "path": "6d/77/e6/6d77e672684a4544ff7e65fa894d0a0a_src_video.mp4",
+          "bytes": 1277000,
+          "crc32": "105e5355"
+        },
+        "target": {
+          "path": "6d/77/e6/6d77e672684a4544ff7e65fa894d0a0a_tgt_video.mp4",
+          "bytes": 9288677,
+          "crc32": "3b122803"
+        },
+        "reference": {
+          "path": "6d/77/e6/6d77e672684a4544ff7e65fa894d0a0a_img_ref.jpeg",
+          "bytes": 930326,
+          "crc32": "e0c68f92"
+        }
+      },
+      "input": {
+        "bytes": 1277000,
+        "sha256": "e1bba75b1e5324e77ad2c2e66b7a4ed885eec4a58b4dfc41f82c7e9db74260ff",
+        "width": 1248,
+        "height": 720,
+        "average_rate": "10/1",
+        "frame_count": 81
+      },
+      "target": {
+        "bytes": 9288677,
+        "sha256": "26b4a3b43d6bb36f7e4372992f0bacfd8727eb84e3e5ff39d6ebc52aec820cbb",
+        "width": 1248,
+        "height": 720,
+        "average_rate": "10/1",
+        "frame_count": 81
+      },
+      "reference": {
+        "bytes": 930326,
+        "sha256": "9636b1c23777a76833813ac8f20a2578dc35e857ff753751d0fe773f96b7740b",
+        "width": 1800,
+        "height": 720
+      }
+    },
+    {
+      "sample_id": "Task_7_reference_guided_global_style_transfer_000052056",
+      "canonical_ordinal": 52056,
+      "source_sample_id": "a8b31771aba84a446ec6eadf54a70126",
+      "split": "train",
+      "leakage_component_id": "263b9a745fb65ffbb549d38683d3583abb5ddee1c0d52f4b7abf82fe2c289bcc",
+      "instruction": "Apply vienna secession styling to this video.",
+      "strata": [
+        "duration:short-tail",
+        "frames:35",
+        "orientation:landscape",
+        "split:train"
+      ],
+      "selection_reason": "Unique decoded 35-frame duration tail.",
+      "archive": {
+        "bucket": "tv2v-data",
+        "shard": 386,
+        "key": "raw/taxonomy/RefVideo6M/revision_156c2cff5e537a788f1c6aaccfe08235093aec66/videos/386.zip",
+        "version_id": "SbQJg9R7aMgQOBLwPbDs1ig1dxxMK.lT",
+        "etag": "75c334d50a94c33b7db3c915c1262e29-30",
+        "bytes": 4011674471
+      },
+      "members": {
+        "prompt": {
+          "path": "a8/b3/17/a8b31771aba84a446ec6eadf54a70126_prompt.txt",
+          "bytes": 366,
+          "crc32": "5c1e1f68"
+        },
+        "input": {
+          "path": "a8/b3/17/a8b31771aba84a446ec6eadf54a70126_src_video.mp4",
+          "bytes": 468588,
+          "crc32": "efe02a4a"
+        },
+        "target": {
+          "path": "a8/b3/17/a8b31771aba84a446ec6eadf54a70126_tgt_video.mp4",
+          "bytes": 4853973,
+          "crc32": "59958c15"
+        },
+        "reference": {
+          "path": "a8/b3/17/a8b31771aba84a446ec6eadf54a70126_img_ref.jpeg",
+          "bytes": 521080,
+          "crc32": "6b8e9f69"
+        }
+      },
+      "input": {
+        "bytes": 468588,
+        "sha256": "24c30f5f41a8338037c12b00b2c471d26fbd7879c71e8d627660cb1e4099a8c3",
+        "width": 1248,
+        "height": 720,
+        "average_rate": "10/1",
+        "frame_count": 35
+      },
+      "target": {
+        "bytes": 4853973,
+        "sha256": "1391b2328717787a5de1e8884a382c2f51b5f0e991b96cc3ddd55690ca13d6cf",
+        "width": 1248,
+        "height": 720,
+        "average_rate": "10/1",
+        "frame_count": 35
+      },
+      "reference": {
+        "bytes": 521080,
+        "sha256": "5d612a42aad6d2a6a86eaeda55df83de79adf3d09b77e3de1e329481dec5413d",
+        "width": 720,
+        "height": 1160
+      }
+    },
+    {
+      "sample_id": "Task_7_reference_guided_global_style_transfer_000071612",
+      "canonical_ordinal": 71612,
+      "source_sample_id": "e748b53b6af7adbc105e6ac17e3c6429",
+      "split": "validation",
+      "leakage_component_id": "c7bf50ea4666db3ad80783efb6b5de18dc7670145f07b856ff29068f20b755f9",
+      "instruction": "Make this traditional Chinese ink painting style.",
+      "strata": [
+        "frames:81",
+        "orientation:landscape",
+        "split:validation"
+      ],
+      "selection_reason": "Validation-split sample nearest the global median payload.",
+      "archive": {
+        "bucket": "tv2v-data",
+        "shard": 468,
+        "key": "raw/taxonomy/RefVideo6M/revision_156c2cff5e537a788f1c6aaccfe08235093aec66/videos/468.zip",
+        "version_id": "87JYlunvy56_mngbF.poPrjTaIkE0XKD",
+        "etag": "769e5ab902d8664d5753ac7fc55f9fcc-30",
+        "bytes": 3977121170
+      },
+      "members": {
+        "prompt": {
+          "path": "e7/48/b5/e748b53b6af7adbc105e6ac17e3c6429_prompt.txt",
+          "bytes": 370,
+          "crc32": "dc7d1583"
+        },
+        "input": {
+          "path": "e7/48/b5/e748b53b6af7adbc105e6ac17e3c6429_src_video.mp4",
+          "bytes": 499475,
+          "crc32": "8feba76b"
+        },
+        "target": {
+          "path": "e7/48/b5/e748b53b6af7adbc105e6ac17e3c6429_tgt_video.mp4",
+          "bytes": 3187323,
+          "crc32": "de6a40c4"
+        },
+        "reference": {
+          "path": "e7/48/b5/e748b53b6af7adbc105e6ac17e3c6429_img_ref.jpeg",
+          "bytes": 108475,
+          "crc32": "ca77bc6a"
+        }
+      },
+      "input": {
+        "bytes": 499475,
+        "sha256": "3cfa656319d597b8ad7b4094a51e1d855a9fa6b4d2d33aa91c43b25b96dadcf9",
+        "width": 1248,
+        "height": 720,
+        "average_rate": "10/1",
+        "frame_count": 81
+      },
+      "target": {
+        "bytes": 3187323,
+        "sha256": "d892142dcb46c620857b2d5ef18bbaa5b73d8dd5c1878607736e2f0db29a4117",
+        "width": 1248,
+        "height": 720,
+        "average_rate": "10/1",
+        "frame_count": 81
+      },
+      "reference": {
+        "bytes": 108475,
+        "sha256": "aa0cccad9c11b1c3d1ba937ca750501c21632771c5bb96e4d702bf9f759062f2",
+        "width": 720,
+        "height": 758
+      }
+    },
+    {
+      "sample_id": "Task_7_reference_guided_global_style_transfer_000075305",
+      "canonical_ordinal": 75305,
+      "source_sample_id": "f319a7fe113f8f0e55381b02194f5a8d",
+      "split": "train",
+      "leakage_component_id": "90a90721442fcecf8c76c07cff31c8e168d4b70b72cc8c381744c756e78e2bd6",
+      "instruction": "Adjust the visual style to isometric perspective.",
+      "strata": [
+        "frames:81",
+        "orientation:landscape",
+        "payload:minimum",
+        "split:train"
+      ],
+      "selection_reason": "Minimum complete source payload bytes.",
+      "archive": {
+        "bucket": "tv2v-data",
+        "shard": 484,
+        "key": "raw/taxonomy/RefVideo6M/revision_156c2cff5e537a788f1c6aaccfe08235093aec66/videos/484.zip",
+        "version_id": "NmCb7LASSPY3_zMfsskAI34DyfFJqqyY",
+        "etag": "ac7f87ff23845eb87689fc077d116d17-29",
+        "bytes": 3880428141
+      },
+      "members": {
+        "prompt": {
+          "path": "f3/19/a7/f319a7fe113f8f0e55381b02194f5a8d_prompt.txt",
+          "bytes": 370,
+          "crc32": "328e74b6"
+        },
+        "input": {
+          "path": "f3/19/a7/f319a7fe113f8f0e55381b02194f5a8d_src_video.mp4",
+          "bytes": 48023,
+          "crc32": "661e3af6"
+        },
+        "target": {
+          "path": "f3/19/a7/f319a7fe113f8f0e55381b02194f5a8d_tgt_video.mp4",
+          "bytes": 189406,
+          "crc32": "7fcb7123"
+        },
+        "reference": {
+          "path": "f3/19/a7/f319a7fe113f8f0e55381b02194f5a8d_img_ref.jpeg",
+          "bytes": 53668,
+          "crc32": "65eec335"
+        }
+      },
+      "input": {
+        "bytes": 48023,
+        "sha256": "822e53f3c701f60479fd71e91349a3b565a733f84c538ca58af59592d4b4fd01",
+        "width": 1248,
+        "height": 720,
+        "average_rate": "10/1",
+        "frame_count": 81
+      },
+      "target": {
+        "bytes": 189406,
+        "sha256": "8fe8464aa8a3501349ea750c4d3a9df8d4cd3a4b78b99a5ca555b7ac67e3ba3a",
+        "width": 1248,
+        "height": 720,
+        "average_rate": "10/1",
+        "frame_count": 81
+      },
+      "reference": {
+        "bytes": 53668,
+        "sha256": "961adb7bb8bdb383744d8e613c5f211a026044885e31ab974720bb9ca95e1c99",
+        "width": 900,
+        "height": 720
+      }
+    },
+    {
+      "sample_id": "Task_7_reference_guided_global_style_transfer_000079337",
+      "canonical_ordinal": 79337,
+      "source_sample_id": "ffd62ed00c4432545efbffdea6a7eda8",
+      "split": "train",
+      "leakage_component_id": "d59bce31d473454ebdd5220712d1bf9a3cab54106963dfd5f056bf72866dca97",
+      "instruction": "Make this video look like fauvism.",
+      "strata": [
+        "canonical:last",
+        "frames:81",
+        "orientation:portrait",
+        "split:train"
+      ],
+      "selection_reason": "Last accepted candidate in canonical source order.",
+      "archive": {
+        "bucket": "tv2v-data",
+        "shard": 500,
+        "key": "raw/taxonomy/RefVideo6M/revision_156c2cff5e537a788f1c6aaccfe08235093aec66/videos/500.zip",
+        "version_id": "OKyCDUoKob7QAhEn8aFaTmh7AWruaakC",
+        "etag": "be5fd31049a8c72e9cccde47eacb026c-30",
+        "bytes": 3896929595
+      },
+      "members": {
+        "prompt": {
+          "path": "ff/d6/2e/ffd62ed00c4432545efbffdea6a7eda8_prompt.txt",
+          "bytes": 355,
+          "crc32": "9969aafd"
+        },
+        "input": {
+          "path": "ff/d6/2e/ffd62ed00c4432545efbffdea6a7eda8_src_video.mp4",
+          "bytes": 308919,
+          "crc32": "caa66326"
+        },
+        "target": {
+          "path": "ff/d6/2e/ffd62ed00c4432545efbffdea6a7eda8_tgt_video.mp4",
+          "bytes": 849312,
+          "crc32": "a6051258"
+        },
+        "reference": {
+          "path": "ff/d6/2e/ffd62ed00c4432545efbffdea6a7eda8_img_ref.jpeg",
+          "bytes": 318186,
+          "crc32": "30c6ebde"
+        }
+      },
+      "input": {
+        "bytes": 308919,
+        "sha256": "8a1ef64d6a4097fc456e1e5e3dbcb78c17128b6c7d7ecce8b9e0a10d2d767ddc",
+        "width": 720,
+        "height": 1248,
+        "average_rate": "10/1",
+        "frame_count": 81
+      },
+      "target": {
+        "bytes": 849312,
+        "sha256": "500da0b67e714fe05807db4d08c911d54d3e555f23c8e5326309ebd7917bd2d0",
+        "width": 720,
+        "height": 1248,
+        "average_rate": "10/1",
+        "frame_count": 81
+      },
+      "reference": {
+        "bytes": 318186,
+        "sha256": "2cf33f47ebafb0d07c25074d1062911f2c9294fd1ff85d01e9f2a0394b579a84",
+        "width": 720,
+        "height": 744
+      }
+    }
+  ]
+}

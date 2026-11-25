@@ -1,0 +1,462 @@
+{
+  "schema": "omni-hardware-scaling/1",
+  "release": "1.0.0",
+  "experiment_id": "hardware-scaling",
+  "model_identity": {
+    "model": "Omni-Reason-1",
+    "release": "v1.0.0",
+    "format": "diffusers-components",
+    "hf_repository": "Omni-Reason/Omni-Reason-1",
+    "hf_runtime_commit": "f579ba14a8875677d98482814e73c6df3a6c6207",
+    "runtime_asset_count": 27,
+    "runtime_asset_bytes": 56040245137,
+    "example_input_files": 3,
+    "s3_model_prefix": "s3://omni-reason-1/releases/v1.0.0/models/omni-reason-1/"
+  },
+  "model_asset_manifest_sha256": "61442f555f99e821a5252185a59fe88afd9378dbfbed976db5ff16c179fd8c96",
+  "input_identity": {
+    "robot-25": {
+      "case": {
+        "id": "robot-25",
+        "prompt": "Highlight the complete visible physical robot in green, including the robot arm body, gripper, joints, and physically attached cables. Preserve the original scene, camera view, timing, and every non-robot pixel. Do not highlight furniture, printed robot images, reflections, shadows, screens, rails, pillows, drawers, or unrelated objects. Do not infer or complete robot geometry that is invisible or outside the frame.",
+        "frames": 25,
+        "height": 256,
+        "width": 448,
+        "fps": 24,
+        "seed": 42,
+        "steps": 50,
+        "cfg": 1.5
+      },
+      "media_sha256": {
+        "examples/robot/input.mp4": "6ac60a272dccbc83b6d33de6af617e53c151d07909cf2dd9523418d057eac708"
+      },
+      "batch_sha256": "1e2af4338457b2e578384525913aac01e077ba452b8700c21eff5872a4c09e24",
+      "shape": [
+        4,
+        8,
+        14
+      ],
+      "tensors": {
+        "tokens": {
+          "shape": [
+            1,
+            1008,
+            128
+          ],
+          "dtype": "torch.float32",
+          "sha256": "6fa230436097359b8bf5a6d22d64ace3537444d892ebcc6f96e0cd87176b1001"
+        },
+        "positions": {
+          "shape": [
+            1,
+            3,
+            1008,
+            2
+          ],
+          "dtype": "torch.float32",
+          "sha256": "879648c83c0312d2d8627bc9b717598e3a9260a14b5cb940aceca90a21800cb0"
+        },
+        "denoise_mask": {
+          "shape": [
+            1,
+            1008
+          ],
+          "dtype": "torch.float32",
+          "sha256": "b12777d56b4201300a46f3999279bf9175c93513beb2d498eb7fcfd1acf9ed8e"
+        },
+        "roles": {
+          "shape": [
+            1,
+            1008
+          ],
+          "dtype": "torch.int64",
+          "sha256": "d9a9bc9e9f3f14d7b2e03502c38ebe0fadef0630cd1fbe6a9fe0acc95f85ad56"
+        },
+        "role_position_ids": {
+          "shape": [
+            1,
+            1008
+          ],
+          "dtype": "torch.int64",
+          "sha256": "782972264d2f448a7741cb6afbc10275ffde7e1d3f5f9005fd45543a7c2b81b5"
+        },
+        "alignments": {
+          "shape": [
+            1,
+            1008
+          ],
+          "dtype": "torch.int64",
+          "sha256": "79ace0a4dbf4c70b6cadd142ffaea4b0a4912da2668281dec49397493c4b04d3"
+        },
+        "modality_ids": {
+          "shape": [
+            1,
+            1008
+          ],
+          "dtype": "torch.int64",
+          "sha256": "36bcf7653f2a6d4c7ae6d883e12133dd3280c93283629d1e1e5cd0688eaf95db"
+        },
+        "attention_mask": {
+          "shape": [
+            1,
+            1,
+            1008,
+            1008
+          ],
+          "dtype": "torch.bool",
+          "sha256": "3103ac18cfe2dfd38f5f36b6b64107e1cc52bace4a3a7d04c3ac3b07c7164e60"
+        },
+        "valid_token_mask": {
+          "shape": [
+            1,
+            1008
+          ],
+          "dtype": "torch.bool",
+          "sha256": "378150703e7babaf72be919a72b140071efc50018dbe591b669708f3a3942ead"
+        },
+        "context": {
+          "shape": [
+            1,
+            1024,
+            4096
+          ],
+          "dtype": "torch.float32",
+          "sha256": "a7f393980a785ff6e4fc45f8ca862c9d76e9025ca6b06d4a3a04ec87ec8cf245"
+        },
+        "bound_min": {
+          "shape": [
+            1,
+            1008
+          ],
+          "dtype": "torch.int64",
+          "sha256": "782972264d2f448a7741cb6afbc10275ffde7e1d3f5f9005fd45543a7c2b81b5"
+        },
+        "bound_max": {
+          "shape": [
+            1,
+            1008
+          ],
+          "dtype": "torch.int64",
+          "sha256": "10fb31838b14f6718b03c7c2f4f7b12b6b1158ce6398f6f434b250f10b9a1b71"
+        }
+      }
+    },
+    "colorization-49": {
+      "case": {
+        "id": "colorization-49",
+        "prompt": "Colorize the entire grayscale video using the provided RGB image of its first frame as the color reference. Keep the colors of people, objects, and the scene consistent with the reference and stable over time. Preserve all motion, camera movement, structure, frame timing, and resolution. Return the complete color video.",
+        "frames": 49,
+        "height": 256,
+        "width": 448,
+        "fps": 24,
+        "seed": 42,
+        "steps": 50,
+        "cfg": 1.5
+      },
+      "media_sha256": {
+        "examples/colorization-bbb/input.mp4": "36063d2c106087ce6178ee8d5f80afb38fd44c4702b48b407136ecc276226032",
+        "examples/colorization-bbb/reference.png": "87458dd40eaa4335f3f770f018062344edb46839769cc0ffc7d75c7b0b119fca"
+      },
+      "batch_sha256": "8ea3992f848e49bd26aa9669e4c21e9dbb62aa9f44c492a819de36e90d97b778",
+      "shape": [
+        7,
+        8,
+        14
+      ],
+      "tensors": {
+        "tokens": {
+          "shape": [
+            1,
+            2704,
+            128
+          ],
+          "dtype": "torch.float32",
+          "sha256": "78ae7968b3bd316c6d5703fe4252e2b293943a619956c0284a3fa0fc02077d31"
+        },
+        "positions": {
+          "shape": [
+            1,
+            3,
+            2704,
+            2
+          ],
+          "dtype": "torch.float32",
+          "sha256": "8e9786dd8648b3c33b6bfd38059ffe1ea4f617ef858b0c8a95f657c811664c51"
+        },
+        "denoise_mask": {
+          "shape": [
+            1,
+            2704
+          ],
+          "dtype": "torch.float32",
+          "sha256": "0afac3b3defc9e43720ddc23841ff697430a4963d0a2411d7caea9aa8a21c0cb"
+        },
+        "roles": {
+          "shape": [
+            1,
+            2704
+          ],
+          "dtype": "torch.int64",
+          "sha256": "2dac8d6e93cc1a3056f3fc9f8f765a57a3e6b503b1384280466cc288836878df"
+        },
+        "role_position_ids": {
+          "shape": [
+            1,
+            2704
+          ],
+          "dtype": "torch.int64",
+          "sha256": "6886a87ad33eb2b022540e68eba9f4ccfd1ca13612193260ba98279701b25823"
+        },
+        "alignments": {
+          "shape": [
+            1,
+            2704
+          ],
+          "dtype": "torch.int64",
+          "sha256": "1c88e7b4ccb11e728366839b804a84ac2572c2c248291d31d35463f7067215ae"
+        },
+        "modality_ids": {
+          "shape": [
+            1,
+            2704
+          ],
+          "dtype": "torch.int64",
+          "sha256": "949d89b5fb9e2c20e80759ac5a1b743ecc2e22be8457d3962ce5281b1588e730"
+        },
+        "attention_mask": {
+          "shape": [
+            1,
+            1,
+            2704,
+            2704
+          ],
+          "dtype": "torch.bool",
+          "sha256": "e9302141abdc8ac4c4145a8f03b10efd40fa22c08dcedc453e9e4f3ef30c537d"
+        },
+        "valid_token_mask": {
+          "shape": [
+            1,
+            2704
+          ],
+          "dtype": "torch.bool",
+          "sha256": "24a6018839be6e9a83db01e85d75c30c7e88cb42f0460514f384e3fd092f10e2"
+        },
+        "context": {
+          "shape": [
+            1,
+            1024,
+            4096
+          ],
+          "dtype": "torch.float32",
+          "sha256": "abafd893bb99204cf6353b58d345a3f6271c4ffeb458c53f8b20837b82150c52"
+        },
+        "bound_min": {
+          "shape": [
+            1,
+            2704
+          ],
+          "dtype": "torch.int64",
+          "sha256": "6886a87ad33eb2b022540e68eba9f4ccfd1ca13612193260ba98279701b25823"
+        },
+        "bound_max": {
+          "shape": [
+            1,
+            2704
+          ],
+          "dtype": "torch.int64",
+          "sha256": "a79e5fbe1fb40a10cb0911450fabb67e45503be340349d9a17148016b4479036"
+        }
+      }
+    },
+    "robot-97": {
+      "case": {
+        "id": "robot-97",
+        "prompt": "Highlight the complete visible physical robot in green, including the robot arm body, gripper, joints, and physically attached cables. Preserve the original scene, camera view, timing, and every non-robot pixel. Do not highlight furniture, printed robot images, reflections, shadows, screens, rails, pillows, drawers, or unrelated objects. Do not infer or complete robot geometry that is invisible or outside the frame.",
+        "frames": 97,
+        "height": 256,
+        "width": 448,
+        "fps": 24,
+        "seed": 42,
+        "steps": 50,
+        "cfg": 1.5
+      },
+      "media_sha256": {
+        "examples/robot/input.mp4": "6ac60a272dccbc83b6d33de6af617e53c151d07909cf2dd9523418d057eac708"
+      },
+      "batch_sha256": "084e478877d4d77a11a06f490735f68041f0420cec155b14b2c853d7fd303eb3",
+      "shape": [
+        13,
+        8,
+        14
+      ],
+      "tensors": {
+        "tokens": {
+          "shape": [
+            1,
+            3696,
+            128
+          ],
+          "dtype": "torch.float32",
+          "sha256": "ab6289c1c8728de90f3a1cb902d45447f580460d19b1471694034388bb0081d9"
+        },
+        "positions": {
+          "shape": [
+            1,
+            3,
+            3696,
+            2
+          ],
+          "dtype": "torch.float32",
+          "sha256": "f9075a1e8ef5b9624cb55b2567741273398180aaa51012aace01048efa93f58b"
+        },
+        "denoise_mask": {
+          "shape": [
+            1,
+            3696
+          ],
+          "dtype": "torch.float32",
+          "sha256": "d8ba694975223ee33bf2a39e2e0c483fb6f77bdcb7639a34304e3069e39e6c51"
+        },
+        "roles": {
+          "shape": [
+            1,
+            3696
+          ],
+          "dtype": "torch.int64",
+          "sha256": "744af900b6c83956e920fa9cad7d7d079b8c7a619a257eecdc4cd0c6bc5a1de5"
+        },
+        "role_position_ids": {
+          "shape": [
+            1,
+            3696
+          ],
+          "dtype": "torch.int64",
+          "sha256": "a1604828838c8016daaea5f7b34cec20ac3b5b64599b534f5ce0351626087d7f"
+        },
+        "alignments": {
+          "shape": [
+            1,
+            3696
+          ],
+          "dtype": "torch.int64",
+          "sha256": "5e5b915d3ba75c3e855eadccfb1f0b237c2b676731dd3cb670362abd1767f00b"
+        },
+        "modality_ids": {
+          "shape": [
+            1,
+            3696
+          ],
+          "dtype": "torch.int64",
+          "sha256": "098c8e01a9ee130758369e0838a6e13aa3dc86cced93f0b3a69af054480d021e"
+        },
+        "attention_mask": {
+          "shape": [
+            1,
+            1,
+            3696,
+            3696
+          ],
+          "dtype": "torch.bool",
+          "sha256": "3466e794758ef5c474debcb2953c61e8b4ff492b625bd23539072c95adc1e35b"
+        },
+        "valid_token_mask": {
+          "shape": [
+            1,
+            3696
+          ],
+          "dtype": "torch.bool",
+          "sha256": "b648711ddc6c8c2befa6a14d932dd20b8176ebc9d12ac0a1363f3059787ec999"
+        },
+        "context": {
+          "shape": [
+            1,
+            1024,
+            4096
+          ],
+          "dtype": "torch.float32",
+          "sha256": "a7f393980a785ff6e4fc45f8ca862c9d76e9025ca6b06d4a3a04ec87ec8cf245"
+        },
+        "bound_min": {
+          "shape": [
+            1,
+            3696
+          ],
+          "dtype": "torch.int64",
+          "sha256": "a1604828838c8016daaea5f7b34cec20ac3b5b64599b534f5ce0351626087d7f"
+        },
+        "bound_max": {
+          "shape": [
+            1,
+            3696
+          ],
+          "dtype": "torch.int64",
+          "sha256": "454410d1c92a761b620225963f9352800dfc3ff7eedc631e36ab33f92da067aa"
+        }
+      }
+    }
+  },
+  "noise_identity_check": {
+    "exact": true,
+    "environments": [
+      {
+        "torch": "2.14.0+cpu",
+        "noise": {
+          "robot-25": "4bad78a138b4c59a7e6887f501aed0dfd049fbfd4743d4a259dd29c22e681878",
+          "colorization-49": "d748c3c65448493fbeeb3ecf93552cdcb49abf0ef42fd53bcfff98bf2649b3cf",
+          "robot-97": "22d97874e82d729b8f1999c5f050199bf2d6dcf570eebf7acb5fab45b9b5a944"
+        }
+      },
+      {
+        "torch": "2.11.0+cu130",
+        "noise": {
+          "robot-25": "4bad78a138b4c59a7e6887f501aed0dfd049fbfd4743d4a259dd29c22e681878",
+          "colorization-49": "d748c3c65448493fbeeb3ecf93552cdcb49abf0ef42fd53bcfff98bf2649b3cf",
+          "robot-97": "22d97874e82d729b8f1999c5f050199bf2d6dcf570eebf7acb5fab45b9b5a944"
+        }
+      }
+    ]
+  },
+  "configuration": {
+    "steps": 50,
+    "cfg": 1.5,
+    "precision": "bfloat16",
+    "resolution": [
+      256,
+      448
+    ],
+    "seed": 42,
+    "trainium_host": "trn2.48xlarge",
+    "chips_per_host": 16,
+    "hbm_gib_per_chip": 96,
+    "tp": 4,
+    "trainium_torch": "2.14.0+cpu",
+    "neuron_runtime": "2.35.33.0-d2725ccb8",
+    "neuron_compiler": "2.28.7631.0+8f7b0cf5",
+    "torch_neuronx": "2.14.3.0.282+dc70ffa",
+    "cuda_gpu": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+    "cuda_torch": "2.11.0+cu130",
+    "cuda_version": "13.0"
+  },
+  "timing_contract": "Accelerator-synchronized request-compute construction and model sampling; maximum rank for Trainium; excludes CPU encoding, VAE decoding, loading and queueing. Initial invocations are retained; warm statistics exclude them.",
+  "concurrency_contract": "Earliest warm start to latest warm completion across five synchronized rounds; includes between-round synchronization/recording; excludes initial invocation and codecs.",
+  "historical_host_rate_usd_hour": 35.7608,
+  "historical_rate_date": "2026-11-16",
+  "historical_implementation_files": {
+    "cfg_benchmark.py": "de1c9525c7b9a0a254161d11c03e1601862147295e7e398bad2e872f7adfd431",
+    "compute.py": "742b695e087d6c06cd1f0a56f09e8494f629cdfb3c0a0ac1fafcbf20f8ba9f9a",
+    "cfg_parallel.py": "eb71f2f9fe29f717d283ed02b56cf961fc85ca79569592d6cfa11bdbf28d5197",
+    "sequence_parallel.py": "2aa5934dcdb309c9b0c3265cdf8b9c418db0879a2d414d2b56ca15573e26d555"
+  },
+  "limitations": [
+    "No new task-success evaluation",
+    "GPU is a single-deployment reference, not a GPU scaling curve",
+    "CP outputs are not pixel-exact to one chip",
+    "Runtime allocator counters are not whole-device peak-memory measurements"
+  ],
+  "input_files": {
+    "measurements.csv": "9fb082dcd3755b147e07e49295af635431cf8c4624c3ba14bfcc6aa51856b382",
+    "quality.csv": "3da79c77bdf18d92b67b377f48f0cd4bd432e0d0a71a1b9e16cac9e9b6f7403c",
+    "raw-reports.json": "045665d3d77353ad6d19f9201da7bd44c45cd67eb558ea542da8bc88a485c75b"
+  },
+  "quality_contract": "Full 97-frame RGB MAE in [0,1]; divide the retained raw [-1,1] decoder-pixel MAE by two."
+}

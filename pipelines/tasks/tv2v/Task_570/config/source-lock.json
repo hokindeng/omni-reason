@@ -1,0 +1,39 @@
+{
+  "dataset": "REDS",
+  "source_uri": "https://seungjunnah.github.io/Datasets/reds.html",
+  "license": "CC BY 4.0",
+  "archives": [
+    {
+      "name": "train_sharp.zip",
+      "bucket": "__OMNI_TV2V_BUCKET__",
+      "key": "raw/taxonomy/Task_9_old_film_restoration_data-pipeline/REDS/train_sharp.zip",
+      "version_id": "3AMNRLQ2MyVPSVWUgWxRnPU0wp3qi2kx",
+      "bytes": 34261573976,
+      "sha256": "620294c1c3f23ed26c5ea228633770469c0b28e57d31eb41dc77deb401c6681b"
+    },
+    {
+      "name": "train_blur.zip",
+      "bucket": "__OMNI_TV2V_BUCKET__",
+      "key": "raw/taxonomy/Task_9_old_film_restoration_data-pipeline/REDS/train_blur.zip",
+      "version_id": "FWLk9tHyyO2bE87ObJUu0zsgO5xMDxE9",
+      "bytes": 28287365503,
+      "sha256": "415c360c0d71d2d89af099b3c64e76bca7e1d8317750f8e056e02ebaab957bb8"
+    },
+    {
+      "name": "val_sharp.zip",
+      "bucket": "__OMNI_TV2V_BUCKET__",
+      "key": "raw/taxonomy/Task_9_old_film_restoration_data-pipeline/REDS/val_sharp.zip",
+      "version_id": "o53CyIEWVRMJGYRYW5nz9daeUgFW0FLa",
+      "bytes": 4273865704,
+      "sha256": "53f6ce4791ed3cfca747ff8982ba29b6e8b7cc1927eed742458f45ed93a1a279"
+    },
+    {
+      "name": "val_blur.zip",
+      "bucket": "__OMNI_TV2V_BUCKET__",
+      "key": "raw/taxonomy/Task_9_old_film_restoration_data-pipeline/REDS/val_blur.zip",
+      "version_id": "3QR0T5MVRwYsbN.WFjiy7tihcq3Ogul5",
+      "bytes": 3541630366,
+      "sha256": "23bf86ec4c0ac836ad286507484825a68dd903f3834ceef49fb16f2070c57b77"
+    }
+  ]
+}

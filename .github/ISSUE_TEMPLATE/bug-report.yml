@@ -1,0 +1,18 @@
+name: Bug report
+description: Report a reproducible problem with code, documentation or downloads.
+title: "[Bug] "
+body:
+  - type: textarea
+    id: command
+    attributes:
+      label: Command and environment
+      description: "Include the repository revision, Python/FFmpeg versions and command. Remove credentials."
+    validations:
+      required: true
+  - type: textarea
+    id: behavior
+    attributes:
+      label: Expected and actual behavior
+      description: "Include the error and a minimal example when possible."
+    validations:
+      required: true

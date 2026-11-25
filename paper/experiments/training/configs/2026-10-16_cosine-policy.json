@@ -1,0 +1,11 @@
+{
+  "final_lr": 9e-07,
+  "final_step": 10000,
+  "kind": "anchored_floor_cosine",
+  "min_lr_ratio": 0.6923076923076923,
+  "no_rewarm": true,
+  "start_lr": 1.2999999999999998e-06,
+  "start_step": 4000,
+  "used_lr_formula": "start_lr * [9/13 + (4/13)*0.5*(1+cos(pi*clamp((attempt-1-4000)/5999,0,1)))]",
+  "user_authorized": true
+}

@@ -1,0 +1,394 @@
+{
+  "schema_version": "tv2v-source-registry/0.1-draft",
+  "status": "frozen-preflight-no-s3-write",
+  "audit_date": "2026-07-26",
+  "repository_base": "a3f21f21a8392f926a7939b8ba343ae2559e9251",
+  "workflow": "engineering-workflow/2.0.4",
+  "task": {
+    "task_id": "Task_1_medical_segmentation",
+    "legacy_profile_count": 26,
+    "physical_source_family_count": 21,
+    "sample_id_pattern": "Task_1_medical_segmentation_{index:09d}",
+    "first_sample_id": "Task_1_medical_segmentation_000000000",
+    "raw_prefix": "s3://__OMNI_TV2V_BUCKET__/raw/taxonomy/Task_1_medical_segmentation_data-pipeline/",
+    "final_prefix": "s3://__OMNI_TV2V_BUCKET__/final/taxonomy/Task_1_lits_liver_tumor_segmentation/",
+    "excluded_legacy_profiles": [
+      {
+        "profile_id": "M-005",
+        "reason": "depth task, not medical semantic segmentation"
+      },
+      {
+        "profile_id": "M-021",
+        "reason": "duplicate HCC multi-structure profile excluded by the historical final selection"
+      },
+      {
+        "profile_id": "M-078",
+        "reason": "cell-mitosis time-lapse video generation, not medical semantic segmentation"
+      },
+      {
+        "profile_id": "M-130",
+        "reason": "cardiac-cycle video prediction, not medical semantic segmentation; its native CAMUS data remains the source for M-085"
+      }
+    ]
+  },
+  "source_families": [
+    {
+      "source_id": "cvc300",
+      "dataset_name": "CVC-300",
+      "legacy_profiles": ["M-003"],
+      "selected_source_uri": "s3://__OMNI_LEGACY_DATA_BUCKET__/M-003/raw/CVC-300/",
+      "destination_prefix": "sources/cvc300/",
+      "objects": 120,
+      "bytes": 16660712,
+      "state": "present-pairing-audited",
+      "copy_policy": "reference_only",
+      "canonical_pointer_key": "sources/cvc300/SOURCE_POINTER.json",
+      "copy_policy_reason": "no primary-source redistribution license was located during the 2026-07-26 terms audit"
+    },
+    {
+      "source_id": "ctc_fluo_n2dl_hela",
+      "dataset_name": "Cell Tracking Challenge Fluo-N2DL-HeLa",
+      "legacy_profiles": ["M-012"],
+      "selected_source_uri": "s3://__OMNI_TV2V_BUCKET__/raw/M-78_ctc_2d/Fluo-N2DL-HeLa/train/",
+      "destination_prefix": "sources/ctc_fluo_n2dl_hela/",
+      "objects": 774,
+      "bytes": 222075823,
+      "state": "present-native-source",
+      "copy_policy": "reference_only",
+      "canonical_pointer_key": "sources/ctc_fluo_n2dl_hela/SOURCE_POINTER.json",
+      "copy_policy_reason": "Cell Tracking Challenge conditions prohibit cloning datasets or their parts",
+      "evidence": {
+        "observed_frame_shape": [700, 1100],
+        "observed_sequences": ["01", "02"],
+        "observed_frames_per_sequence": 92,
+        "classification": "content matches Fluo-N2DL-HeLa",
+        "legacy_subset_match": "all 220 objects under s3://__OMNI_LEGACY_DATA_BUCKET__/M-012/raw/ match the native collection by normalized relative key, size, and ETag"
+      },
+      "excluded_candidate": {
+        "uri": "s3://__OMNI_LEGACY_DATA_BUCKET__/M-012/raw/",
+        "objects": 220,
+        "bytes": 185091210,
+        "reason": "exact derived subset of the selected native CTC training collection"
+      }
+    },
+    {
+      "source_id": "phc_c2dh_u373",
+      "dataset_name": "Cell Tracking Challenge PhC-C2DH-U373",
+      "legacy_profiles": ["M-014"],
+      "selected_source_uri": "s3://__OMNI_LEGACY_DATA_BUCKET__/M-014/raw/",
+      "destination_prefix": "sources/phc_c2dh_u373/",
+      "objects": 988,
+      "bytes": 47236610,
+      "state": "present-cleanup-rule-required",
+      "exclude_globs": ["**/._*"],
+      "copy_policy": "reference_only",
+      "canonical_pointer_key": "sources/phc_c2dh_u373/SOURCE_POINTER.json",
+      "copy_policy_reason": "Cell Tracking Challenge conditions prohibit cloning datasets or their parts"
+    },
+    {
+      "source_id": "hcc_tace_seg",
+      "dataset_name": "HCC-TACE-Seg",
+      "legacy_profiles": ["M-018", "M-019", "M-020"],
+      "selected_source_uri": "s3://__OMNI_LEGACY_DATA_BUCKET__/M-018-021/raw/",
+      "destination_prefix": "sources/hcc_tace_seg/",
+      "objects": 629,
+      "bytes": 12397916076,
+      "state": "present-case-pairing-audit-pending",
+      "excluded_candidate": {
+        "uri": "s3://__OMNI_LEGACY_DATA_BUCKET__/M-018/raw/",
+        "objects": 446,
+        "bytes": 8828465173,
+        "reason": "partial duplicate; image cases start at HCC_042 while labels start at HCC_001"
+      }
+    },
+    {
+      "source_id": "lits_msd_task03",
+      "dataset_name": "LiTS / Medical Segmentation Decathlon Task03_Liver",
+      "legacy_profiles": ["M-028"],
+      "selected_source_uri": "s3://__OMNI_TV2V_BUCKET__/raw/taxonomy/Task_1_lits_liver_tumor_segmentation_data-pipeline/",
+      "destination_prefix": "sources/lits_msd_task03/",
+      "objects": 262,
+      "bytes": 19725918880,
+      "state": "present-previously-audited"
+    },
+    {
+      "source_id": "totalsegmentator_v2",
+      "dataset_name": "TotalSegmentator v2 public CT dataset",
+      "legacy_profiles": ["M-029", "M-030", "M-032", "M-033"],
+      "selected_source_uri": "s3://__OMNI_LEGACY_DATA_BUCKET__/_extracted/15_TotalSeg/",
+      "destination_prefix": "sources/totalsegmentator_v2/",
+      "objects": 144905,
+      "bytes": 32316744771,
+      "state": "present-in-legacy-extracted-prefix",
+      "copy_policy": "reference_only",
+      "canonical_pointer_key": "sources/totalsegmentator_v2/SOURCE_POINTER.json",
+      "copy_policy_reason": "the official TotalSegmentator v2 Zenodo record displays no license value",
+      "evidence": {
+        "layout": "<case_id>/ct.nii.gz plus <case_id>/segmentations/<structure>.nii.gz"
+      }
+    },
+    {
+      "source_id": "msd_task02_heart",
+      "dataset_name": "Medical Segmentation Decathlon Task02_Heart",
+      "legacy_profiles": ["M-034"],
+      "selected_source_uri": "s3://__OMNI_LEGACY_DATA_BUCKET__/M-034/raw/",
+      "destination_prefix": "sources/msd_task02_heart/",
+      "objects": 4542,
+      "bytes": 265189535,
+      "state": "present-audit-pending"
+    },
+    {
+      "source_id": "msd_task04_hippocampus",
+      "dataset_name": "Medical Segmentation Decathlon Task04_Hippocampus",
+      "legacy_profiles": ["M-035"],
+      "selected_source_uri": "s3://__OMNI_LEGACY_DATA_BUCKET__/M-035/raw/",
+      "destination_prefix": "sources/msd_task04_hippocampus/",
+      "objects": 18540,
+      "bytes": 30544922,
+      "state": "present-audit-pending"
+    },
+    {
+      "source_id": "msd_task09_spleen",
+      "dataset_name": "Medical Segmentation Decathlon Task09_Spleen",
+      "legacy_profiles": ["M-036"],
+      "selected_source_uri": "s3://__OMNI_LEGACY_DATA_BUCKET__/M-036/raw/",
+      "destination_prefix": "sources/msd_task09_spleen/",
+      "objects": 7300,
+      "bytes": 1100811961,
+      "state": "present-audit-pending"
+    },
+    {
+      "source_id": "amos22",
+      "dataset_name": "AMOS 2022",
+      "legacy_profiles": ["M-037"],
+      "selected_source_uri": "s3://__OMNI_LEGACY_DATA_BUCKET__/_extracted/21_AMOS/amos22/amos22/",
+      "destination_prefix": "sources/amos22/",
+      "objects": 964,
+      "bytes": 24256877462,
+      "state": "present-in-legacy-extracted-prefix",
+      "exclude_globs": [".DS_Store", "**/.DS_Store"],
+      "evidence": {
+        "layout": "official imagesTr/labelsTr, imagesVa/labelsVa, and imagesTs split tree",
+        "license": "bundled dataset.json declares CC-BY-SA 4.0",
+        "excluded_candidate": {
+          "uri": "s3://__OMNI_LEGACY_DATA_BUCKET__/_extracted/21_AMOS/amos22/imagesTr and labelsTr",
+          "objects": 480,
+          "reason": "duplicate training subset outside the selected official split tree"
+        }
+      }
+    },
+    {
+      "source_id": "brats",
+      "dataset_name": "BraTS",
+      "legacy_profiles": ["M-061"],
+      "selected_source_uri": "s3://__OMNI_LEGACY_DATA_BUCKET__/M-061_BraTS/raw/",
+      "destination_prefix": "sources/brats/",
+      "objects": 6255,
+      "bytes": 13376078538,
+      "state": "present-version-and-label-audit-pending",
+      "exclude_globs": [".DS_Store", "**/.DS_Store"],
+      "copy_policy": "reference_only",
+      "canonical_pointer_key": "sources/brats/SOURCE_POINTER.json",
+      "copy_policy_reason": "local Apache-2.0 metadata conflicts with official BraTS registered-use conditions and exact source lineage remains unresolved"
+    },
+    {
+      "source_id": "camus",
+      "dataset_name": "CAMUS cardiac ultrasound",
+      "legacy_profiles": ["M-085"],
+      "selected_source_uri": "s3://__OMNI_LEGACY_DATA_BUCKET__/M-130/CAMUS/database_nifti/",
+      "destination_prefix": "sources/camus/",
+      "objects": 7502,
+      "bytes": 3833404872,
+      "state": "present-native-source",
+      "exclude_globs": [".DS_Store", "**/.DS_Store"],
+      "evidence": {
+        "representative_case": "patient0100 2CH ED",
+        "derived_image_match": "native image transposed and linearly resized to 256x256 has correlation 0.999883 and mean absolute error 0.537 against all three legacy derived image copies",
+        "derived_mask_iou": {
+          "left_atrium_label_3": 0.964837,
+          "left_ventricle_label_1": 0.988848,
+          "left_ventricle_epicardium_label_2": 0.967009
+        },
+        "disposition": "native CAMUS database_nifti contains the source image and class labels needed to reproduce the legacy M-085 segmentation semantics without retaining the derived NumPy export",
+        "supporting_non_profile_source": "M-130 locates the native CAMUS tree but is excluded from Task_1 because its own task is cardiac-cycle video prediction",
+        "excluded_cache": "the parent CAMUS prefix also contains 7,512 Hugging Face cache metadata objects and unrelated split/notebook material"
+      },
+      "excluded_candidate": {
+        "uri": "s3://__OMNI_LEGACY_DATA_BUCKET__/M-085_CAMUS/raw/",
+        "objects": 12000,
+        "bytes": 1574400000,
+        "reason": "task-specific derived NumPy export; retain only if native CAMUS cannot reproduce an accepted profile"
+      }
+    },
+    {
+      "source_id": "emidec",
+      "dataset_name": "EMIDEC",
+      "legacy_profiles": ["M-089"],
+      "selected_source_uri": "s3://__OMNI_LEGACY_DATA_BUCKET__/M-089_EMIDEC/raw/",
+      "destination_prefix": "sources/emidec/",
+      "objects": 2952,
+      "bytes": 387302400,
+      "state": "present-audit-pending"
+    },
+    {
+      "source_id": "promise12",
+      "dataset_name": "PROMISE12",
+      "legacy_profiles": ["M-091"],
+      "selected_source_uri": "s3://__OMNI_LEGACY_DATA_BUCKET__/M-091_Promise09/raw/",
+      "destination_prefix": "sources/promise12/",
+      "objects": 264,
+      "bytes": 34636800,
+      "state": "present-prefix-name-correction-pending"
+    },
+    {
+      "source_id": "crossmoda2022",
+      "dataset_name": "CrossMoDA 2022",
+      "legacy_profiles": ["M-095"],
+      "selected_source_uri": "s3://__OMNI_LEGACY_DATA_BUCKET__/M-095_CrossMoDA2022/raw/",
+      "destination_prefix": "sources/crossmoda2022/",
+      "objects": 2262,
+      "bytes": 296774400,
+      "state": "present-audit-pending"
+    },
+    {
+      "source_id": "msd_task05_prostate",
+      "dataset_name": "Medical Segmentation Decathlon Task05_Prostate",
+      "legacy_profiles": ["M-096"],
+      "selected_source_uri": "s3://__OMNI_LEGACY_DATA_BUCKET__/M-096_MSD_Task05/raw/",
+      "destination_prefix": "sources/msd_task05_prostate/",
+      "objects": 2698,
+      "bytes": 353977600,
+      "state": "present-audit-pending"
+    },
+    {
+      "source_id": "msd_task06_lung",
+      "dataset_name": "Medical Segmentation Decathlon Task06_Lung",
+      "legacy_profiles": ["M-097"],
+      "selected_source_uri": "s3://__OMNI_LEGACY_DATA_BUCKET__/M-097_MSD_Task06/raw/",
+      "destination_prefix": "sources/msd_task06_lung/",
+      "objects": 1502,
+      "bytes": 197062400,
+      "state": "present-audit-pending"
+    },
+    {
+      "source_id": "msd_task07_pancreas",
+      "dataset_name": "Medical Segmentation Decathlon Task07_Pancreas",
+      "legacy_profiles": ["M-098"],
+      "selected_source_uri": "s3://__OMNI_LEGACY_DATA_BUCKET__/M-098_MSD_Task07/raw/",
+      "destination_prefix": "sources/msd_task07_pancreas/",
+      "objects": 1704,
+      "bytes": 223564800,
+      "state": "present-audit-pending"
+    },
+    {
+      "source_id": "msd_task10_colon",
+      "dataset_name": "Medical Segmentation Decathlon Task10_Colon",
+      "legacy_profiles": ["M-099"],
+      "selected_source_uri": "s3://__OMNI_LEGACY_DATA_BUCKET__/M-099_MSD_Task10/raw/",
+      "destination_prefix": "sources/msd_task10_colon/",
+      "objects": 1514,
+      "bytes": 198636800,
+      "state": "present-audit-pending"
+    },
+    {
+      "source_id": "kits23",
+      "dataset_name": "KiTS23",
+      "legacy_profiles": ["M-110"],
+      "selected_source_uri": "s3://__OMNI_LEGACY_DATA_BUCKET__/_extracted/M-110_KiTS23/",
+      "destination_prefix": "sources/kits23/",
+      "objects": 978,
+      "bytes": 42258525279,
+      "state": "present-audit-pending"
+    },
+    {
+      "source_id": "flare22",
+      "dataset_name": "FLARE 2022 labeled training set",
+      "legacy_profiles": ["M-111"],
+      "selected_source_uri": "s3://__OMNI_LEGACY_DATA_BUCKET__/_extracted/M-111_FLARE22/",
+      "destination_prefix": "sources/flare22/",
+      "objects": 100,
+      "bytes": 1496957610,
+      "state": "present-in-legacy-extracted-prefix",
+      "copy_policy": "reference_only",
+      "canonical_pointer_key": "sources/flare22/SOURCE_POINTER.json",
+      "copy_policy_reason": "the official Zenodo record displays no license and describes an upstream research-purpose-only component",
+      "evidence": {
+        "layout": "FLARE22Train/images paired with FLARE22Train/labels by numeric case ID",
+        "expected_pairs": 50
+      }
+    }
+  ],
+  "unresolved_decisions": [],
+  "owner_decisions": [
+    {
+      "id": "final-prefix-task-name-mismatch",
+      "decision_date": "2026-07-26",
+      "decision": "Retain the legacy LiTS-named Final parent for Task_1_medical_segmentation sample IDs and document the intentional mismatch in every lifecycle artifact."
+    },
+    {
+      "id": "task1-review-mode",
+      "decision_date": "2026-07-26",
+      "decision": "Task_1 is owner-managed without an independent reviewer; record owner checkpoints without claiming independent approval."
+    },
+    {
+      "id": "segmentation-only-profile-scope",
+      "decision_date": "2026-07-26",
+      "decision": "Restrict Task_1 to semantic-segmentation profiles. Exclude M-078 cell-mitosis generation and M-130 heartbeat-cycle prediction; retain M-130 only as provenance for the native CAMUS source used by M-085."
+    }
+  ],
+  "terms_audit": {
+    "audit_date": "2026-07-26",
+    "status": "safe-raw-disposition-classified",
+    "record": "2026-07-26_source-terms-audit.md",
+    "physical_copy_source_count": 15,
+    "reference_only_source_count": 6,
+    "reference_only_source_ids": [
+      "cvc300",
+      "ctc_fluo_n2dl_hela",
+      "phc_c2dh_u373",
+      "totalsegmentator_v2",
+      "brats",
+      "flare22"
+    ],
+    "note": "This is an engineering intake classification, not legal or commercial-use clearance."
+  },
+  "raw_copy_dry_run": {
+    "audit_date": "2026-07-26",
+    "status": "PASS",
+    "summary": "verification/2026-07-26_raw-copy-dry-run-summary.json",
+    "listed_objects": 206755,
+    "listed_bytes": 153036898251,
+    "selected_objects": 206257,
+    "selected_bytes": 153034731451,
+    "excluded_objects": 498,
+    "excluded_bytes": 2166800,
+    "copy_objects": 53610,
+    "copy_bytes": 105561006959,
+    "reference_only_objects": 152647,
+    "reference_only_bytes": 47473724492,
+    "destination_existing_objects": 0,
+    "destination_collisions": 0,
+    "manifest_uncompressed_sha256": "d2fc87714c292849ab592bdf2a3b7eb0a3aa5d72f50f8bfc8e4b1445a6491027"
+  },
+  "source_pairing_audit": {
+    "audit_date": "2026-07-26",
+    "status": "PASS",
+    "summary": "verification/2026-07-26_source-pairing-audit.json",
+    "source_count": 21,
+    "blockers": [],
+    "manifest_uncompressed_sha256": "d2fc87714c292849ab592bdf2a3b7eb0a3aa5d72f50f8bfc8e4b1445a6491027",
+    "explicit_adapter_exclusion": "BraTS2021_00026 has no FLAIR volume; 1,250 other BraTS cases have the required FLAIR plus segmentation pair"
+  },
+  "source_header_audit": {
+    "audit_date": "2026-07-26",
+    "status": "PASS",
+    "summary": "verification/2026-07-26_source-header-audit.json",
+    "source_count": 21,
+    "sampled_input_headers": 63,
+    "zero_byte_objects": 0,
+    "suspicious_path_or_sampled_header_matches": 0,
+    "blockers": [],
+    "manifest_uncompressed_sha256": "d2fc87714c292849ab592bdf2a3b7eb0a3aa5d72f50f8bfc8e4b1445a6491027",
+    "sample_metadata_privacy_rule": "use an explicit provenance/technical allowlist; do not propagate source demographics, institution, pathology, or free-text header fields"
+  }
+}

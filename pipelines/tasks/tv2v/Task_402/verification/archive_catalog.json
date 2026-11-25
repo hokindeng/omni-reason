@@ -1,0 +1,815 @@
+{
+  "schema_version": "task402-coinve-archive-catalog/1",
+  "dataset": "FireCRT/CoinVE-200K",
+  "revision": "7989adca1088928414242c57dd62ce485f740889",
+  "archives": [
+    {
+      "role": "input",
+      "path": "src_videos/src_video_000.tar",
+      "bytes": 21475287040,
+      "lfs_sha256": "092c23af0a6b9248007a15516e49818effc8d9e1e98e0fc57898ca1955ebc030",
+      "xet_hash": "68f4e677474e1b3f61b98939932e78d81f928dd57b29357d55045c37ac2bda97"
+    },
+    {
+      "role": "input",
+      "path": "src_videos/src_video_001.tar",
+      "bytes": 21475471360,
+      "lfs_sha256": "9eb0291d9486526a3471d3526381fd0747338e733c333f79561f91cd7fe406d3",
+      "xet_hash": "18d88121ac59222d8a690e197e541d3d483c46df938fff3d6f03ee1242b87786"
+    },
+    {
+      "role": "input",
+      "path": "src_videos/src_video_002.tar",
+      "bytes": 21475594240,
+      "lfs_sha256": "c5905f93cccc716f243b13b12694a19cc0a46504a2dd8e413e46e38d0fd96320",
+      "xet_hash": "b4422d19630b109b13450599f51eb3ecac0075a595322a63c67eb1fa71784cab"
+    },
+    {
+      "role": "input",
+      "path": "src_videos/src_video_003.tar",
+      "bytes": 21475717120,
+      "lfs_sha256": "63ca875bd1a7095f57af3aac01046fcd544c877875012479baf3ff2810fd4270",
+      "xet_hash": "1378ec89e422f577479feb02d2d36d8179b02a542b87c3038017c7e6a5e257b0"
+    },
+    {
+      "role": "input",
+      "path": "src_videos/src_video_004.tar",
+      "bytes": 21475809280,
+      "lfs_sha256": "b8613d9c495b1c7da7392d77ec90ff4e1b027d993ea2df0a33675b86f6add4ce",
+      "xet_hash": "3d697dcb5d6ecc4291d241ba58dd588eb2e4464c4f9a1d7ffeb610c0bdd157e8"
+    },
+    {
+      "role": "input",
+      "path": "src_videos/src_video_005.tar",
+      "bytes": 21475901440,
+      "lfs_sha256": "4662b9ae2b7a53ef95eaa86667a7f0e64d7c15f789633f359dc60362586f99d9",
+      "xet_hash": "83fb3595f40cf1bd27e8d037787835b43a06e978d0423410d417d5c48f566b9b"
+    },
+    {
+      "role": "input",
+      "path": "src_videos/src_video_006.tar",
+      "bytes": 21475983360,
+      "lfs_sha256": "544f9df6996cc2d029f5db968df095750cd5739431a7c453159764bea88576b6",
+      "xet_hash": "74868be0a6808b3424f57d4a5568a7b470a690c0f77205909dfcb4dcfd73b594"
+    },
+    {
+      "role": "input",
+      "path": "src_videos/src_video_007.tar",
+      "bytes": 21476065280,
+      "lfs_sha256": "273baec33ec80da1b23b93fd06c870f3c4962c759e362a57505c6f6bc24ae035",
+      "xet_hash": "adc249bf14141298a03b97b44949312a63341da0c095c2b92e9fd2654e28fdb1"
+    },
+    {
+      "role": "input",
+      "path": "src_videos/src_video_008.tar",
+      "bytes": 21476157440,
+      "lfs_sha256": "5d68eb383392fa8699c25a328c2079c0e019de309493decb0386f0dc01d5583b",
+      "xet_hash": "dbc245b098e45d0d3804c568b1647e7d124c1f46a2dd7fce639d1afaf3d0a9c1"
+    },
+    {
+      "role": "input",
+      "path": "src_videos/src_video_009.tar",
+      "bytes": 21476229120,
+      "lfs_sha256": "dddbc06fba9a1d9c6edfa44fd486415a7bd6c415635cfe30672faeba31b6b21d",
+      "xet_hash": "9df2a5133f9fe573c1eba35f88c125876077ced1a7f5d1904c509fdb2d550da2"
+    },
+    {
+      "role": "input",
+      "path": "src_videos/src_video_010.tar",
+      "bytes": 21476300800,
+      "lfs_sha256": "18fc52a0985a6c9ea423db8de228ead48e4f0485707d91a4b277b7122b52ef88",
+      "xet_hash": "f9a0643f871057a2ea3fc419fcadb182e917174796c1fb53ec89dbce00c3270a"
+    },
+    {
+      "role": "input",
+      "path": "src_videos/src_video_011.tar",
+      "bytes": 21476382720,
+      "lfs_sha256": "ea859c753cddfbf8fcbf0e121c13b76c846aa378b483dec2a2a0561063f157c0",
+      "xet_hash": "e4426733fc75d1304f4a1aed811f8733d84b735e18b9d0629bd45cb7af193fa2"
+    },
+    {
+      "role": "input",
+      "path": "src_videos/src_video_012.tar",
+      "bytes": 21476433920,
+      "lfs_sha256": "8ad1f551f83e25703596ee2e66590cedb44fd46dc7ab4c62a9e86eaa69ba2cb5",
+      "xet_hash": "4d744cb8be9324c49572ccfeeadcf9834d1593a226b19994f826422442e4525c"
+    },
+    {
+      "role": "input",
+      "path": "src_videos/src_video_013.tar",
+      "bytes": 21476536320,
+      "lfs_sha256": "66f141a008b8a2953a79a03b509ebbe953682b75c30083395d3dc5a3ea2901c2",
+      "xet_hash": "a44e7afb2303210e3591acd1327fd8fd5cbf4d2d80348ca8ccc9223766c5ecb0"
+    },
+    {
+      "role": "input",
+      "path": "src_videos/src_video_014.tar",
+      "bytes": 21476608000,
+      "lfs_sha256": "4871e207ba733138bf3822352cf346ea8cd27dc1aa46b1d99e907ab0ebb00d01",
+      "xet_hash": "b9390e1a9af2a460991f8f0473977068ff0482cc0e5c18de40fdc27c956769db"
+    },
+    {
+      "role": "input",
+      "path": "src_videos/src_video_015.tar",
+      "bytes": 21476689920,
+      "lfs_sha256": "d8ce8f98875b15a99728ff1356696fadd6b0dd6e3716981be00a82c4f84606e7",
+      "xet_hash": "da6a11822f5762962694400e79da3c28e284b1ee7930194d0fe4afec687428ed"
+    },
+    {
+      "role": "input",
+      "path": "src_videos/src_video_016.tar",
+      "bytes": 21476751360,
+      "lfs_sha256": "06db5d5ba913be76da6da15ca9538fae83e58fd59e5296bad3e633350a3b1625",
+      "xet_hash": "026bfe2533e66a267d724f085afb867cb0d04109e71544e25ee655fab5b8921d"
+    },
+    {
+      "role": "input",
+      "path": "src_videos/src_video_017.tar",
+      "bytes": 21476833280,
+      "lfs_sha256": "45dd33f335e1611ba5ea0cc947225ad3de7bf272ab63941f3ae48b8fd0cf24fe",
+      "xet_hash": "d50aa14aff7a95e218eb3e99ff77fb5c7959a73584261682c58f79346e7fe115"
+    },
+    {
+      "role": "input",
+      "path": "src_videos/src_video_018.tar",
+      "bytes": 21476904960,
+      "lfs_sha256": "ccd2eca734bf9abab025b6736e6c1e4693d535cea30f680d54e375d5d2c2af3b",
+      "xet_hash": "40bdd4dddb5c0bf62a3dc1a2361b745128336dd08a5bc06015ae56b61b37ddc2"
+    },
+    {
+      "role": "input",
+      "path": "src_videos/src_video_019.tar",
+      "bytes": 21476986880,
+      "lfs_sha256": "0ad507c6300db019167b5e255b830ae6be058ba1580f9d3d1148a9d8fade8e87",
+      "xet_hash": "fee160dbf8315181c264ab968bb96c6bb0c40df5fa2d8a0c54a95f84f5b7fdec"
+    },
+    {
+      "role": "input",
+      "path": "src_videos/src_video_020.tar",
+      "bytes": 21477068800,
+      "lfs_sha256": "cbf8d6a942b2327c8a8676c8eee4f22375be853a3e72ea2cdbb257f07fd1d553",
+      "xet_hash": "f11814e258d30c24a16a2da0cfc48acc424bdffa306f57a4b93ca0496ee9ed19"
+    },
+    {
+      "role": "input",
+      "path": "src_videos/src_video_021.tar",
+      "bytes": 21477150720,
+      "lfs_sha256": "062b71d285731a20ecdd9d85b4e916437551ceb5a2dfd1e3940f47ccdf0c0ce8",
+      "xet_hash": "4b48b74f5579ea8bff7bafe548226184c81377629c621889a413254f9942aada"
+    },
+    {
+      "role": "input",
+      "path": "src_videos/src_video_022.tar",
+      "bytes": 21477222400,
+      "lfs_sha256": "9c019488576c3e8752091e32364e92c2977663dc3c326069deaeea0da2a01322",
+      "xet_hash": "21d0ae26f27ad0bcf4359ca8f33456fcd72eb160b53e93093c55ff38c62b603c"
+    },
+    {
+      "role": "input",
+      "path": "src_videos/src_video_023.tar",
+      "bytes": 21477314560,
+      "lfs_sha256": "9199d856547fc5755e202a323d9a8fafc7a356d95e087f91cfa970d56845c38c",
+      "xet_hash": "d1fe31b1031aee77bf6812a5d83f0e7764414224f21d6d522c19b3e327c27503"
+    },
+    {
+      "role": "input",
+      "path": "src_videos/src_video_024.tar",
+      "bytes": 21477386240,
+      "lfs_sha256": "082a704d05a2f68495dfde78b805ee1892aa1060f70630d3192101315b1828da",
+      "xet_hash": "af840c6decf6fd5e9691d03035570a9057bd437af3c217d7c12c0610a199b76d"
+    },
+    {
+      "role": "input",
+      "path": "src_videos/src_video_025.tar",
+      "bytes": 21477478400,
+      "lfs_sha256": "1325853489e7756b992271c1390f8be98756f8857203b426b06187cbe3182a23",
+      "xet_hash": "4356af170ba151aebb10e59d6dd0ce1318378ce6861ab50e74857035013d9e74"
+    },
+    {
+      "role": "input",
+      "path": "src_videos/src_video_026.tar",
+      "bytes": 21477560320,
+      "lfs_sha256": "3259531b07e8385c8c5d11f8cae2b7e25cf5d94b34613e461ebcfcea2440d707",
+      "xet_hash": "950ce680c8cd5b3a134170586c90f2bf1f63fa591d8ca24fbfc6733aa3596f49"
+    },
+    {
+      "role": "input",
+      "path": "src_videos/src_video_027.tar",
+      "bytes": 21477652480,
+      "lfs_sha256": "6eb969475e10fe4305beabcab481abc1c711557346258df0a6b47d60329a6467",
+      "xet_hash": "5fd158b8b31ce300b1485ae7b3188b2eba675f5e1e275c3408bfc719de65672e"
+    },
+    {
+      "role": "input",
+      "path": "src_videos/src_video_028.tar",
+      "bytes": 21477765120,
+      "lfs_sha256": "4aa1fa18f421a8cb5a9b23d4fb267f5d09153321968d3d53bd61308c6196adc8",
+      "xet_hash": "8cd2895e1dc8934f2209ff63816e1d92f9b805b816d490a64f5dbbcfdb214d80"
+    },
+    {
+      "role": "input",
+      "path": "src_videos/src_video_029.tar",
+      "bytes": 21477847040,
+      "lfs_sha256": "37fd87ea8f313d22ddc7b53d1b56b137f7edba20e4a24e2877f774d851feeeba",
+      "xet_hash": "f9123f33a5989533354ee73a2575104ad4dee0ceaccbb1d22b9ea4e1db05a96d"
+    },
+    {
+      "role": "input",
+      "path": "src_videos/src_video_030.tar",
+      "bytes": 21477949440,
+      "lfs_sha256": "1e8cafdac8d6bb55eadbda706798d9eb0ebf99f0edb38a784453aa49dc962594",
+      "xet_hash": "391c590d34b548653f3aaa9aa0f20a698d1ceaffb652834b75a8aa188110a1dd"
+    },
+    {
+      "role": "input",
+      "path": "src_videos/src_video_031.tar",
+      "bytes": 21478051840,
+      "lfs_sha256": "527eb3c40e67887bfa90dfa7ebecede2bedbeea2d040faec9bcfb63a9acd7ee3",
+      "xet_hash": "9815d350c3d9e5d425724ecc229ad86470349ced3225a827de937cb1ee8f380e"
+    },
+    {
+      "role": "input",
+      "path": "src_videos/src_video_032.tar",
+      "bytes": 21478154240,
+      "lfs_sha256": "c53b1b6e272b42c9bf168e28a5bd8a43ce39c918f0ff18cd95c1304bd9051a89",
+      "xet_hash": "1ece3a47dc01f93e164789cc203988c9a9dda941c3a3c2938e36324e549f983c"
+    },
+    {
+      "role": "input",
+      "path": "src_videos/src_video_033.tar",
+      "bytes": 21478277120,
+      "lfs_sha256": "6298d9763fb33ab0e46135322bf31cfb0e99f216f315a6f517a744589b38391a",
+      "xet_hash": "75f3b64d27619de5c80cde797f22be41f70f1bccb1d9873209cc43ea435692c6"
+    },
+    {
+      "role": "input",
+      "path": "src_videos/src_video_034.tar",
+      "bytes": 21478379520,
+      "lfs_sha256": "eeeba3c0a32fdc70358d3b9fa04e0bb5ad0a26eee6bedd8e1e53147f963f1a19",
+      "xet_hash": "c879cf597d42733ac909bfff34df3b328c7805a891e4727264f5b08dcc6e201b"
+    },
+    {
+      "role": "input",
+      "path": "src_videos/src_video_035.tar",
+      "bytes": 21478492160,
+      "lfs_sha256": "68f46f12b915d96ea3ebe0e86d96e871e560599bd54f7aa76e0ef33fa4d4b94f",
+      "xet_hash": "f980fc04fdd1ff4f421acf61b61b44d9e1ef452836326a7f695ea13a11d8f5aa"
+    },
+    {
+      "role": "input",
+      "path": "src_videos/src_video_036.tar",
+      "bytes": 21478625280,
+      "lfs_sha256": "03b40307e506f18752098d3c4507949e7aefda7d743de0326ea14656ddb62ea2",
+      "xet_hash": "b85a064500adf713890394a2a25da0088c01b748f62c22a6de69619b26473165"
+    },
+    {
+      "role": "input",
+      "path": "src_videos/src_video_037.tar",
+      "bytes": 21478737920,
+      "lfs_sha256": "9b28fe9a61c70470d2d597161f69b185ee1283946cdc1fcf0fa86f7b570cb80f",
+      "xet_hash": "6a93fced101e3f07e05e53214a7657cdc29b8099d506c422cda8296334a96b5a"
+    },
+    {
+      "role": "input",
+      "path": "src_videos/src_video_038.tar",
+      "bytes": 21478860800,
+      "lfs_sha256": "c051c9c6b062a6857777fb4991ef947f6e9221843eedaca9042786f88c361437",
+      "xet_hash": "834443e70994aa69017efedffd225ab4f6fea63b78b33111c71c0f2c914344f9"
+    },
+    {
+      "role": "input",
+      "path": "src_videos/src_video_039.tar",
+      "bytes": 21478993920,
+      "lfs_sha256": "d6a222cb60ed839b52adacb8265fa1f8594a6c813b7c08e8c4d1cf90be532759",
+      "xet_hash": "5b22b258143f83e53deb8cd0fbbcce3d4431f08b700319434fa62f994782023f"
+    },
+    {
+      "role": "input",
+      "path": "src_videos/src_video_040.tar",
+      "bytes": 21479127040,
+      "lfs_sha256": "1ad920d8c7c14c2685e4e1cfb2e0a50c9437fe36738a6aa194a7e4ca21ec3cac",
+      "xet_hash": "e661f61787890b49d0f7262013ec53b0b45693d9290864526b1e149ab2ed9796"
+    },
+    {
+      "role": "input",
+      "path": "src_videos/src_video_041.tar",
+      "bytes": 21479280640,
+      "lfs_sha256": "03a7de3104654575318c2deb21c0b41718336e50e01706dbb2983a9348470942",
+      "xet_hash": "e8e094afa4c04a6879c0a9a50ff6b2c2ea984ca2d6ccbe5ee3e197e1bcf93fae"
+    },
+    {
+      "role": "input",
+      "path": "src_videos/src_video_042.tar",
+      "bytes": 21479424000,
+      "lfs_sha256": "55eea2260e02036f7f028202ce1beb3a6c2507d14480e6b1e98927e290feb16a",
+      "xet_hash": "86a247bc46e87a6d7d288c86cbb4c8f8e3014788f937a54bf2819c10c850ba20"
+    },
+    {
+      "role": "input",
+      "path": "src_videos/src_video_043.tar",
+      "bytes": 21479567360,
+      "lfs_sha256": "43d95c6492bbea216f2bb7b6f80ff00bd695129d53c214fb7b5447ee7141a442",
+      "xet_hash": "53ed4142443b6a7944758077b419116ced0c51c2f1220061142ea9ca644d0c94"
+    },
+    {
+      "role": "input",
+      "path": "src_videos/src_video_044.tar",
+      "bytes": 21479751680,
+      "lfs_sha256": "cf33c8dc3a1e5a1b369de3e3079a29f6c1861c8697c3aee450ffbd63293f0e28",
+      "xet_hash": "c1faf4bd3490c60baaa1640faae254b479a831fe598b188a530369f7396d2436"
+    },
+    {
+      "role": "input",
+      "path": "src_videos/src_video_045.tar",
+      "bytes": 21479884800,
+      "lfs_sha256": "32ddc94be49e33abbfaac23d3435acac2bf9c65dda0c397b1a9d799474d3c029",
+      "xet_hash": "4d0b27ca3b144d55c952b374187866328814ad8d5e15aeca221ebe0d8a2086c6"
+    },
+    {
+      "role": "input",
+      "path": "src_videos/src_video_046.tar",
+      "bytes": 21480058880,
+      "lfs_sha256": "85b950b53dc1ccbb898acc0e849ce56e6aaa7a94b63b2ea6c8a0509f4cfd557e",
+      "xet_hash": "dda87d36d6b67bbef4aaf5a5ab8f09b61cf5d0a09dceebb4c0db73ecb0bad061"
+    },
+    {
+      "role": "input",
+      "path": "src_videos/src_video_047.tar",
+      "bytes": 21480253440,
+      "lfs_sha256": "83fa6414d992859cc6e9e9d5de841f0bfb64f503ef1f8cfb8ed1421addc74456",
+      "xet_hash": "6b2469ba65383837ceb8c0f758ca89d154390504ccd81ff8ef1cf9f651d86d82"
+    },
+    {
+      "role": "input",
+      "path": "src_videos/src_video_048.tar",
+      "bytes": 21480468480,
+      "lfs_sha256": "3673ca6f1704927f9ca8ba622a575d7b2447ac39ebd5ba636353a4f11be4ca2d",
+      "xet_hash": "35873ffbf1a6ebb00d18f4d6efe1702f4c620ebbf7aaf0de8bf0142eb9031789"
+    },
+    {
+      "role": "input",
+      "path": "src_videos/src_video_049.tar",
+      "bytes": 21480642560,
+      "lfs_sha256": "bd7d5c4146d618c35c28c8376c4f85eeeca6b06a445c905b42b3eb17951dfa12",
+      "xet_hash": "ff465b1b49ca2ea184ae9c2544de5feef82708979dc7a5c4a1762db1962db4eb"
+    },
+    {
+      "role": "input",
+      "path": "src_videos/src_video_050.tar",
+      "bytes": 21480867840,
+      "lfs_sha256": "2516c8f70cb3bf09d54e5779fbc4447636fa12e0982d741cade32daa34b2b199",
+      "xet_hash": "a6555344524634aa36f67172d6d21fd3e3a1fc7aee8aa1f40157f96aaf6258c0"
+    },
+    {
+      "role": "input",
+      "path": "src_videos/src_video_051.tar",
+      "bytes": 21481113600,
+      "lfs_sha256": "4ae4db3d5553a3de6e19d7ff4e5a0f89958f131e24cb40a7031b077b7a1a0a07",
+      "xet_hash": "b94d3ef61d1076f7ae64c3186165a80959b396ab1d350731da38b3d9ddce9a82"
+    },
+    {
+      "role": "input",
+      "path": "src_videos/src_video_052.tar",
+      "bytes": 21481338880,
+      "lfs_sha256": "170f48961da002bd4a1efb0e9581fe6eeab2d147f3f614f17876b5299395d7ea",
+      "xet_hash": "46e191d3e75c39dfea30bec8e99372e8de1f698397509d25ecd4df6a1f3ba891"
+    },
+    {
+      "role": "input",
+      "path": "src_videos/src_video_053.tar",
+      "bytes": 21481594880,
+      "lfs_sha256": "e8e9b90a5ab4fcc8e791d0c4519f9bdf78e5fca400490d2668821bb14a63e631",
+      "xet_hash": "0ff7b6615b9967e1120ab29ed95b7c0d858057d2a12cad36855872705cba52c4"
+    },
+    {
+      "role": "input",
+      "path": "src_videos/src_video_054.tar",
+      "bytes": 21481861120,
+      "lfs_sha256": "21aaf36947e7734c57a73a7f47bc4c99fa310e83addb8978f8fbb7aba35fc667",
+      "xet_hash": "643474a2d858707188b8e9a083c8f3ac1c927057374ad0137ba38ca3904db435"
+    },
+    {
+      "role": "input",
+      "path": "src_videos/src_video_055.tar",
+      "bytes": 21482117120,
+      "lfs_sha256": "40b1914aaa08485294e9d4f9ff2905b29b0244672f08aa07063ba6a1485ee6a9",
+      "xet_hash": "6afe32c15aec1d5a63c1305cd90dda8c2a4919f1f93095e33d5061dd2e3fc135"
+    },
+    {
+      "role": "input",
+      "path": "src_videos/src_video_056.tar",
+      "bytes": 21482485760,
+      "lfs_sha256": "c02f999d22b88336950a279103a679f6854b45eab5e688befc5c40c39c5c8a63",
+      "xet_hash": "6e57617af2ebffff1b0066e7fc27fbfbfcfd3ffb022f16652d6e060fc23349aa"
+    },
+    {
+      "role": "input",
+      "path": "src_videos/src_video_057.tar",
+      "bytes": 21482803200,
+      "lfs_sha256": "4832828d2d50bb93e4a949022d71e150ed1925a4f25e0bff4062b594652436a3",
+      "xet_hash": "436fb031d7d03a3558c9c6f2f9d482b3c83105ebfbb70dce6bb57310b335fd6c"
+    },
+    {
+      "role": "input",
+      "path": "src_videos/src_video_058.tar",
+      "bytes": 21483192320,
+      "lfs_sha256": "17c5d53c0e74adf966c9bb966d863299bf54fa0d9240e1303c96eaae021dce8b",
+      "xet_hash": "aed46c7fa2a8a9a575e6b134640e99e5a2614560b114457420f7f09b1f91c5f1"
+    },
+    {
+      "role": "input",
+      "path": "src_videos/src_video_059.tar",
+      "bytes": 21483581440,
+      "lfs_sha256": "2966a5fba772b93f4592d3059112d9ce6eb923df66b072034aa3ead6c45462b5",
+      "xet_hash": "47dd1ad9068ed737c9f143f36e8343299ec44dbafc57096abe4dfb99798fd44c"
+    },
+    {
+      "role": "input",
+      "path": "src_videos/src_video_060.tar",
+      "bytes": 21484021760,
+      "lfs_sha256": "dfc09b415468593babbea3d35d173fe05d255a543d58ab93115b1488e70f2eb0",
+      "xet_hash": "15acf55283e4032d596791d22526a3187af004c10dbfe5b0e8ee13c119ccafc7"
+    },
+    {
+      "role": "input",
+      "path": "src_videos/src_video_061.tar",
+      "bytes": 21484523520,
+      "lfs_sha256": "acb550d80cb435e653f233f6cc4051507fef146145e69db0bbbe222eee65d709",
+      "xet_hash": "4ba52d247228a116bbb254d62199c7745dfc609ee9aa04d7e649d3d3b9389d0e"
+    },
+    {
+      "role": "input",
+      "path": "src_videos/src_video_062.tar",
+      "bytes": 21485076480,
+      "lfs_sha256": "1b9d09b4f12ea38da896b28e29fda5a630e2d44808dd08b0e64a6bd0231aaa16",
+      "xet_hash": "b3d7671ebcf151bea8e7565baee29743d6be24a512cd97850f818429712d9ca9"
+    },
+    {
+      "role": "input",
+      "path": "src_videos/src_video_063.tar",
+      "bytes": 21485762560,
+      "lfs_sha256": "86665eb18cc8800f474192815f36b876caed780f79215e12c40b6e25f8d9a5b6",
+      "xet_hash": "da1592e1ce0236a255f091ff1c384654178c805e1fa50fabda686e6ad61e3b9b"
+    },
+    {
+      "role": "input",
+      "path": "src_videos/src_video_064.tar",
+      "bytes": 21486489600,
+      "lfs_sha256": "8a2e9bd00886dfe847672977813a16d9984b7924382d0961a06b89f129f3f719",
+      "xet_hash": "ad3f3a64b32b621991c0c7b3eba351e90a106592e2bba056e5c5125724047474"
+    },
+    {
+      "role": "input",
+      "path": "src_videos/src_video_065.tar",
+      "bytes": 21487380480,
+      "lfs_sha256": "5de45c573bd7a9109d0c9381d12a12ac02a794e14f73962471f0e8c1aab616d0",
+      "xet_hash": "5aa239d65647ed01f5d3873e0eae64dffc520762fc86d2de1124f086ddafce52"
+    },
+    {
+      "role": "input",
+      "path": "src_videos/src_video_066.tar",
+      "bytes": 21488568320,
+      "lfs_sha256": "d7f41664475ce181e7666e94bf5a4207d08f602b2c1c003ada91fbdca8213bad",
+      "xet_hash": "b8b3c2fa6943a90a4c0d423a07d4d8824cc6616f266f2c6e3f888b49fc02cbef"
+    },
+    {
+      "role": "input",
+      "path": "src_videos/src_video_067.tar",
+      "bytes": 21490196480,
+      "lfs_sha256": "c8f0eae78952a5e7b6281113f1efbd82cf964adf81196ce0390402e48a71df5d",
+      "xet_hash": "bc48bfb3b014ca0da08bc581676f326059d8698545b4be44425460a7fb73c11b"
+    },
+    {
+      "role": "input",
+      "path": "src_videos/src_video_068.tar",
+      "bytes": 21493145600,
+      "lfs_sha256": "6a50878ce9f58d99498bd91a8c1315251d54d9d6a2021978f1be62e2c8efeb81",
+      "xet_hash": "22b38433b44953989f49de54e08e4b700d829e2cacd8302a56653698229c1811"
+    },
+    {
+      "role": "input",
+      "path": "src_videos/src_video_069.tar",
+      "bytes": 8209838080,
+      "lfs_sha256": "6351b8e790076d623b31410c8e594ea3f68138482baea60c275a9b17001048ee",
+      "xet_hash": "b618ea2324e9c52f8f112cad0f9f6077b3ffba997fc4ddcb34c541bae8d6a668"
+    },
+    {
+      "role": "input",
+      "path": "src_videos/src_video_070.tar",
+      "bytes": 21476280320,
+      "lfs_sha256": "a0e719a87bbc933743da1b86433c9731c3cf9aa276237b1aac90bcff989940e1",
+      "xet_hash": "2ff47edbb98898bcfb83db00a8a5c6e9a486d721ee0c5ad478aa850347adabfb"
+    },
+    {
+      "role": "input",
+      "path": "src_videos/src_video_071.tar",
+      "bytes": 21477990400,
+      "lfs_sha256": "92d3d5f2b4d0d8bcc49ca0f0114ee3b92742cbf77d55620790803db30dec6d76",
+      "xet_hash": "0cc1c6945dd60d0f82290a24ab29df43338dbc398597a2472e50b8f3b5c8c74e"
+    },
+    {
+      "role": "input",
+      "path": "src_videos/src_video_072.tar",
+      "bytes": 21481267200,
+      "lfs_sha256": "2e51d77352142bdb1f41411e5cc6ce0a41b9165c9a3a4e1f584c04da31c6aace",
+      "xet_hash": "3ab483b164792551759b80ccb9669ff69a66a86f330915deb125cba74fe6ef4b"
+    },
+    {
+      "role": "input",
+      "path": "src_videos/src_video_073.tar",
+      "bytes": 5556981760,
+      "lfs_sha256": "27457b9b94674d2cb612bd9cfbc3331be8c167ebcc25282ebd5730a54acc0bc6",
+      "xet_hash": "a9d2660063d746785ddfba5cbf6cbd3c8fb129be6d1bb8650274378af40fc0a5"
+    },
+    {
+      "role": "target",
+      "path": "tgt_videos/tgt_video_000.tar",
+      "bytes": 21476536320,
+      "lfs_sha256": "0151b2ba6747b98292f5e35be586dbfbc3eefd2ecbdd26b729b43992ed1595a6",
+      "xet_hash": "dc63fc90fc11d35159e989e8db6a2aaafebe53b44ce4881ac2248e0e4a950a82"
+    },
+    {
+      "role": "target",
+      "path": "tgt_videos/tgt_video_001.tar",
+      "bytes": 21477314560,
+      "lfs_sha256": "13d9d7778b9c1ce321b7765ae2bf3214abef3cacb78545b78f07b82782806e18",
+      "xet_hash": "454c05c716af1d8cb2fa11c0adca9775e641ea96b431872ea12987acaf3fd33d"
+    },
+    {
+      "role": "target",
+      "path": "tgt_videos/tgt_video_002.tar",
+      "bytes": 21477744640,
+      "lfs_sha256": "bccd4d9f67cf325c98bd12b0de65220e0cca25b36669eefafcd5b75ef04e4e83",
+      "xet_hash": "532f342cdea32cf8daa38b50a5efbc52424af48e6d7ed05112bad7b87a348cd9"
+    },
+    {
+      "role": "target",
+      "path": "tgt_videos/tgt_video_003.tar",
+      "bytes": 21478113280,
+      "lfs_sha256": "0246592bc29f89edec59a91d6139bd18bed835aa331034a6e4f5db4f5ccbf73a",
+      "xet_hash": "37edaef210b1b8514840e909011da9ad4241706a5c7936081c6d4990f0ab12ce"
+    },
+    {
+      "role": "target",
+      "path": "tgt_videos/tgt_video_004.tar",
+      "bytes": 21478144000,
+      "lfs_sha256": "fa7bbfbb9bf0ca4f167bad525d4cfe6aaf85def631978b581f1a22ac57ac9303",
+      "xet_hash": "b9e27817959eb6032f92ca182fcaa55379b06d92f2f635c60927d16a5ef992cb"
+    },
+    {
+      "role": "target",
+      "path": "tgt_videos/tgt_video_005.tar",
+      "bytes": 21478758400,
+      "lfs_sha256": "5b8d8ba6f3bc82d2d45a07e2339f18802395b3b6947388edda3faac68ad42b5b",
+      "xet_hash": "0894ce9a068c93ec35768af46fc2a8c1400ac4bf00f1cc8450d86f21c44304a0"
+    },
+    {
+      "role": "target",
+      "path": "tgt_videos/tgt_video_006.tar",
+      "bytes": 21479065600,
+      "lfs_sha256": "91fecc1f61a44dd1118cea0ea9a5e429f62253cd6fcf3779fa9c95a70b9f8cf2",
+      "xet_hash": "def8b63c29b2f8bed7ab46cbf4d91d6535067a87c19db34712708a216cb935e9"
+    },
+    {
+      "role": "target",
+      "path": "tgt_videos/tgt_video_007.tar",
+      "bytes": 21479372800,
+      "lfs_sha256": "51d43bd1e9a74bd66eee794acb79c92a33b29a0206b1691d0208b77f1bca84c1",
+      "xet_hash": "80729a9a254eb3796c62961da13c423d43510174c7478c7c71703a97f950f639"
+    },
+    {
+      "role": "target",
+      "path": "tgt_videos/tgt_video_008.tar",
+      "bytes": 21479628800,
+      "lfs_sha256": "9c6c5ceca6c00f710981e2964a25116554a9626db74d91f2c382509b9d0297ac",
+      "xet_hash": "9d3fd362def2ed91a6ebcb7cabc2da76fe3e12295e1728c827a93f1bac62e910"
+    },
+    {
+      "role": "target",
+      "path": "tgt_videos/tgt_video_009.tar",
+      "bytes": 21479905280,
+      "lfs_sha256": "013ef3252c67cef438b9c57bc372d84ab668c2e8e8457ddf99ba11df1b93b462",
+      "xet_hash": "578433f0fa56457ac86db00e549385154f5d7ff02792cf716f781baea52afa8c"
+    },
+    {
+      "role": "target",
+      "path": "tgt_videos/tgt_video_010.tar",
+      "bytes": 21480151040,
+      "lfs_sha256": "9ea76d5323f9b1a315e0a174ef90c8e737d1e67c2582b139b6990096a9563935",
+      "xet_hash": "d36fe9bf725b9b6228b74def0e52d3be495ed20d31a700d1a04271200ae66931"
+    },
+    {
+      "role": "target",
+      "path": "tgt_videos/tgt_video_011.tar",
+      "bytes": 21480396800,
+      "lfs_sha256": "f6713fe51622c90b1b3ca95cbde3d3c4563ba576883700bed7917303918e901b",
+      "xet_hash": "6908a2ca400fa3bbdb737d7fdc0b53be82cc5f4f7fb7fb60f54cecc3f176c67b"
+    },
+    {
+      "role": "target",
+      "path": "tgt_videos/tgt_video_012.tar",
+      "bytes": 21480683520,
+      "lfs_sha256": "f177ab301a16c30c1991086162b886112c7ed960a705ecdccfce0e740c65689d",
+      "xet_hash": "91e0e1c9a90a175ce3192a96896dbb116095012d228d7110ae6853799cf347ef"
+    },
+    {
+      "role": "target",
+      "path": "tgt_videos/tgt_video_013.tar",
+      "bytes": 21480919040,
+      "lfs_sha256": "37e824b707e979c9794652fb2c57a4391487d5f334ba5b628b33b0602ae0341c",
+      "xet_hash": "77348e0497b4e7d152286c2c71367239f888be2a1cca08ce75a707d1f46c385c"
+    },
+    {
+      "role": "target",
+      "path": "tgt_videos/tgt_video_014.tar",
+      "bytes": 21481175040,
+      "lfs_sha256": "218a83c246abcba845471dfd082e89f99743ae85d558a63cbcf5a95bbc10d91f",
+      "xet_hash": "7969f428f96e58c51f3169e9b8882b8ebccbe65585d45a9679d16d60e92f4e53"
+    },
+    {
+      "role": "target",
+      "path": "tgt_videos/tgt_video_015.tar",
+      "bytes": 21481410560,
+      "lfs_sha256": "e2943ec56a84ebbaa02d32319522fe1c997696daa9188275641c149980fe3237",
+      "xet_hash": "14a45f27eb14a4f76fd1533aaebb69e04658122a04efcd4d66e59e2e2fb9a346"
+    },
+    {
+      "role": "target",
+      "path": "tgt_videos/tgt_video_016.tar",
+      "bytes": 21481687040,
+      "lfs_sha256": "ea8364ee725b05570420b82f76ec55a1b00224f811ad75c3c0a5fbe5b4e3ba43",
+      "xet_hash": "233fec17d9fe1eb14abb3505945075b849590a6d4534cedb390a950bd9055a73"
+    },
+    {
+      "role": "target",
+      "path": "tgt_videos/tgt_video_017.tar",
+      "bytes": 21481953280,
+      "lfs_sha256": "b8ee007b015877ba357ac2ce9b092775196ef5574bcbbdec593f9069c4366014",
+      "xet_hash": "741013df4426fa49f1db5311fc98f815595aed92673debee49a4407d9651ecf9"
+    },
+    {
+      "role": "target",
+      "path": "tgt_videos/tgt_video_018.tar",
+      "bytes": 21482219520,
+      "lfs_sha256": "d86595b3ce3c15b082233fa140ccc4aaf09126531be852e2079ab093b7b4a7bd",
+      "xet_hash": "d563cb7ff29163c9cbddb4e45a445065b87fdb583f08b5e560efbd2f8c54030d"
+    },
+    {
+      "role": "target",
+      "path": "tgt_videos/tgt_video_019.tar",
+      "bytes": 21482485760,
+      "lfs_sha256": "218a0d59a115b993d384441955b3873f509922e3fbb87c8c00ab18fdc4a59246",
+      "xet_hash": "42a5e0faa2512b827bff48f69e32de10f665045de0a0a81ed8612bf79698e65c"
+    },
+    {
+      "role": "target",
+      "path": "tgt_videos/tgt_video_020.tar",
+      "bytes": 21482762240,
+      "lfs_sha256": "8dec624a97ad80e18e94c5d148e9246c0b9af09c737629e888acfdc87a2ad0b5",
+      "xet_hash": "dbad1130773aad61af9c8c11974b66d4976f16ec503f333ddfbcb702e1e196ec"
+    },
+    {
+      "role": "target",
+      "path": "tgt_videos/tgt_video_021.tar",
+      "bytes": 21483059200,
+      "lfs_sha256": "47de6c64383d7b9c69120d065f4f86799d0eff711b1b114d6e6d14e9ff497f9f",
+      "xet_hash": "8083fa89ed67ab84e72febd4a51059fc3c121bd48aa85dbd844385c2a3e49f88"
+    },
+    {
+      "role": "target",
+      "path": "tgt_videos/tgt_video_022.tar",
+      "bytes": 21483264000,
+      "lfs_sha256": "fbdd3df211fc92694113c63383cdd0760b60b8d59b788d5b240bfa8d58f20108",
+      "xet_hash": "4098ce586be108b11969a739f60446b42f7ab216eacd732a7108844ed1c0027c"
+    },
+    {
+      "role": "target",
+      "path": "tgt_videos/tgt_video_023.tar",
+      "bytes": 21483192320,
+      "lfs_sha256": "71d1f754f8015c34329dcced8315cbb21e947759cf61f54a18fb7520f96cdf08",
+      "xet_hash": "b65f8381c1130b85a2e42f6bfc9948fa170abb5756549c896b0c630deb0d25ec"
+    },
+    {
+      "role": "target",
+      "path": "tgt_videos/tgt_video_024.tar",
+      "bytes": 21483939840,
+      "lfs_sha256": "27e7cd347b282033811f09842285904361bee43102ac0f9ee0ef509fad2a13b1",
+      "xet_hash": "af32443b7fffe6f44693c721d21dbd36b622a7625f8b8210fead6f133caf66f2"
+    },
+    {
+      "role": "target",
+      "path": "tgt_videos/tgt_video_025.tar",
+      "bytes": 21484257280,
+      "lfs_sha256": "caa7504033cf2822bb1e190972508a4df7300fcc3781f13bd32b3e48b90ac477",
+      "xet_hash": "1c0fe1437564d6afad5b275bab2d163a25fb32d8328994a6d45f099a0eef3a32"
+    },
+    {
+      "role": "target",
+      "path": "tgt_videos/tgt_video_026.tar",
+      "bytes": 21484605440,
+      "lfs_sha256": "379f6d31164180574c5e6d9f875232de4c8e2cc30a1d10bc896b257bfbd0cb32",
+      "xet_hash": "fac95007007d7e2ff8837cc9c1abadd02b64ce4e2c22e9a51d48219a815d5296"
+    },
+    {
+      "role": "target",
+      "path": "tgt_videos/tgt_video_027.tar",
+      "bytes": 21484974080,
+      "lfs_sha256": "f34e80949f5cf7174985c96c88eda8277bf2ec68a162587d13d75fd1f550280f",
+      "xet_hash": "43deeaeb07c7a22e8f5e117844766fca8abf0a158402d29e24e49536e59ef2ea"
+    },
+    {
+      "role": "target",
+      "path": "tgt_videos/tgt_video_028.tar",
+      "bytes": 21485342720,
+      "lfs_sha256": "0c8752299fc9c9593ee3eddfc6cbd9af9b43c24c62d9060fdfaf8306eb175976",
+      "xet_hash": "8772e28cef5e66980d2409101ccb1d4436782fad312b4297e68d3ec5ba2414c3"
+    },
+    {
+      "role": "target",
+      "path": "tgt_videos/tgt_video_029.tar",
+      "bytes": 21485762560,
+      "lfs_sha256": "ab32ec33aecbe8c47a9ce312e54dc7b92e5eac5b9c1e6da7525c9991e05f104e",
+      "xet_hash": "9a197ac1c6d60bd83847900ebb8ba1f225efd7f7c8c561b8baa3a304b3670996"
+    },
+    {
+      "role": "target",
+      "path": "tgt_videos/tgt_video_030.tar",
+      "bytes": 21486161920,
+      "lfs_sha256": "3f46ca717077c19034596dea4de5eaa7eceae994f5858905d36cf5914fc59c32",
+      "xet_hash": "1fd08bdb9c8d51866a624f6c7fdbe2d097615e95508ef85451cf7d0b3e5fda9e"
+    },
+    {
+      "role": "target",
+      "path": "tgt_videos/tgt_video_031.tar",
+      "bytes": 21486673920,
+      "lfs_sha256": "a1823de12f8af0fe3f7b484ecdf68c9c0589d05f659b9dae550da56bd674f1d2",
+      "xet_hash": "402cd7a307b2cadfcb4abd2f778720abbe6ebd6bca738af668987ee221bedce7"
+    },
+    {
+      "role": "target",
+      "path": "tgt_videos/tgt_video_032.tar",
+      "bytes": 21486786560,
+      "lfs_sha256": "efa075693d858f866fc8ec828700e746786f16a61292b15e12ef07e42118982c",
+      "xet_hash": "926f67820f6e7e56d022691b957596b87e23c1e72d423c16c656cb231b3794c7"
+    },
+    {
+      "role": "target",
+      "path": "tgt_videos/tgt_video_033.tar",
+      "bytes": 21487544320,
+      "lfs_sha256": "7ba3a5fd030cc1fc191d9b9164e5de26db8ba7c585af9e5557c53962036739a6",
+      "xet_hash": "4f1c2a938032324ace137ece196f71db21110c4266c262860b12c91baa347e99"
+    },
+    {
+      "role": "target",
+      "path": "tgt_videos/tgt_video_034.tar",
+      "bytes": 21488476160,
+      "lfs_sha256": "67c3a15af41bb5184927f78caa61d0428798431c2ae7a2f07da42ce6de3738b2",
+      "xet_hash": "b62a289df2c36696a47934db630badf42c831a2ab776054a7dad1073e84fa915"
+    },
+    {
+      "role": "target",
+      "path": "tgt_videos/tgt_video_035.tar",
+      "bytes": 21489315840,
+      "lfs_sha256": "254c9b3e4d70c41c4c2a8a916aeb7764cb90554aae83013b9cf88bd466ffceac",
+      "xet_hash": "851f6fe846b7a421afb329a3aadad12a3ab225347352558d2f7f101ba324e7e3"
+    },
+    {
+      "role": "target",
+      "path": "tgt_videos/tgt_video_036.tar",
+      "bytes": 21490247680,
+      "lfs_sha256": "01e2d8e1c92f5b199d1ad56c695a4cc0b1ab49bb77e642a21070f555e6d43211",
+      "xet_hash": "84c45cf08e05430e0606162b50d867666e2653f7ef3a4cf26682302a48450b82"
+    },
+    {
+      "role": "target",
+      "path": "tgt_videos/tgt_video_037.tar",
+      "bytes": 21491445760,
+      "lfs_sha256": "8f7012d2fcd8fbdcf70a078434c07394ae83d3d6b1b73799c526cbfca16a3163",
+      "xet_hash": "bbe4f7459fc72cc143f5a30a2a1b683d1be62fcae1b0d204df72d287bcce11f9"
+    },
+    {
+      "role": "target",
+      "path": "tgt_videos/tgt_video_038.tar",
+      "bytes": 21493043200,
+      "lfs_sha256": "2c9f0c9f2850ca5baaecc2965c7f68e41b2164047c0c2e80b5046db2bb2659e7",
+      "xet_hash": "30f01e53e686a0b71d9b84429524069272de5b26e2d126e4f7f92e7f7ebb8a10"
+    },
+    {
+      "role": "target",
+      "path": "tgt_videos/tgt_video_039.tar",
+      "bytes": 21495623680,
+      "lfs_sha256": "edd25069c9dd39c3bce0677ea7bdc0a0a8d3db82e7efbaaa5171ac357e4b9555",
+      "xet_hash": "75c80b35db34ca0f4ac4262f56938ec5996cfabecb8ecb569c3b3a2e06697138"
+    },
+    {
+      "role": "target",
+      "path": "tgt_videos/tgt_video_040.tar",
+      "bytes": 14115041280,
+      "lfs_sha256": "ab41b8bbaea07274e8fcfe28769ba2e8f05dc1bc163e5fad28323798264781cf",
+      "xet_hash": "9064b73f1eab256bb25782e450866bf3bcea239c7dda588d36bff448ed6f709e"
+    }
+  ],
+  "archive_count": 115,
+  "total_bytes": 2433739735040,
+  "catalog_sha256": "57ad999575787cda749230b03626466cc87ba02909f1b1de19eb56636a196e6b"
+}

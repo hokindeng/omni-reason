@@ -1,0 +1,134 @@
+{
+  "schema": "task504-frozen-config/1",
+  "status": "VALIDATION_QUALIFIED_FULL_AUDIT_PENDING",
+  "task": {
+    "id": "Task_504",
+    "name": "accident_driver_attention_prediction",
+    "modality": "v2v"
+  },
+  "workflow_release": "engineering-workflow/3.6.1",
+  "metadata_schema_version": "1.2",
+  "formal_generation_enabled": true,
+  "render": {
+    "task_id": "Task_504",
+    "task_name": "accident_driver_attention_prediction",
+    "version": "0.3.0",
+    "fps": 30,
+    "pre_abnormal_frames": 90,
+    "normal_gap_before_hazard_frames": 30,
+    "width": 1584,
+    "height": 660,
+    "colormap": "transparent-yellow-red-v1",
+    "alpha_numerator": 55,
+    "alpha_denominator": 100,
+    "upstream_filter_size_px": 50,
+    "attention_authority": "publisher-native-maps-no-additional-blur",
+    "crf": 18,
+    "preset": "medium",
+    "threads": 1,
+    "blank_frame_std_threshold": 1.0,
+    "frozen_frame_limit": 30,
+    "min_frame_psnr": 30.0,
+    "max_frame_mean_error": 4.0
+  },
+  "source_selection": {
+    "uri": "s3://__OMNI_TV2V_BUCKET__/raw/taxonomy/Task_504_accident_driver_attention_prediction_data-pipeline/selections/f95fa48b306aa2f7a59c133c7b6d057314cd452e3488db86e8c4fdfe3a0aebb6/selection.json",
+    "version_id": "xT_gwqnRLpZBfJ6KH9Kvz7FROxCojwI3",
+    "sha256": "f95fa48b306aa2f7a59c133c7b6d057314cd452e3488db86e8c4fdfe3a0aebb6",
+    "bytes": 1944411,
+    "readback": "PASS",
+    "created": true
+  },
+  "source_qualification": {
+    "uri": "s3://__OMNI_TV2V_BUCKET__/raw/taxonomy/Task_504_accident_driver_attention_prediction_data-pipeline/qualification/b18dc83437965e2faaf094ad7ff241ebd2078138b2b369c1ff76e0ed87afa84a/2026-09-09_owner-agent-source-review-v1.json",
+    "version_id": "1dxODIUmMlwsv3PfN6eGDNKsBOY_KI5a",
+    "sha256": "b18dc83437965e2faaf094ad7ff241ebd2078138b2b369c1ff76e0ed87afa84a",
+    "bytes": 4019,
+    "readback": "PASS",
+    "created": true
+  },
+  "source_population_plan": {
+    "uri": "s3://__OMNI_TV2V_BUCKET__/raw/taxonomy/Task_504_accident_driver_attention_prediction_data-pipeline/qualification/600ab259423f38c0767bb2c112a99f783e879e21e6d9d5fae45d88e47d548a4e/2026-09-09_source-population-plan-v1.json",
+    "version_id": "lb.WYAZ.0gWiJYx0bjnVQzu5KMh4.hRB",
+    "sha256": "600ab259423f38c0767bb2c112a99f783e879e21e6d9d5fae45d88e47d548a4e",
+    "bytes": 106355,
+    "readback": "PASS",
+    "created": true
+  },
+  "runtime": {
+    "schema": "task504-runtime-bundle/1",
+    "platform": "Linux x86_64",
+    "python": "3.12",
+    "ffmpeg_version": "ffmpeg version n8.1.2-34-g9b6c8969e0-20260812 Copyright (c) 2000-2026 the FFmpeg developers",
+    "provenance": "Existing approved EC2 runtime; exact binaries mirrored with the verbatim bundled GPLv3 license. No claim of a new runtime license or commercial clearance.",
+    "upstream_source": "https://github.com/FFmpeg/FFmpeg",
+    "files": {
+      "ffmpeg": {
+        "uri": "s3://__OMNI_TV2V_BUCKET__/raw/taxonomy/Task_504_accident_driver_attention_prediction_data-pipeline/runtime/d2e52fa5f57d2efb62e7f37c42fe8c284b6e31bf09ae523dd1144471b7198377/ffmpeg",
+        "sha256": "d2e52fa5f57d2efb62e7f37c42fe8c284b6e31bf09ae523dd1144471b7198377",
+        "bytes": 145144456,
+        "version_id": "PO4qOUXSUO7PJALW6AGCwH2zpHfaUVh4",
+        "readback": "PASS",
+        "created": true
+      },
+      "ffprobe": {
+        "uri": "s3://__OMNI_TV2V_BUCKET__/raw/taxonomy/Task_504_accident_driver_attention_prediction_data-pipeline/runtime/a07b5c801eb55eeca0920ca942a272df0f6e058d88b028013997ef06f2aabfbe/ffprobe",
+        "sha256": "a07b5c801eb55eeca0920ca942a272df0f6e058d88b028013997ef06f2aabfbe",
+        "bytes": 144931336,
+        "version_id": "vGoBmLXI6EOgz3Y.Erae3b7aNjqtTWh6",
+        "readback": "PASS",
+        "created": true
+      },
+      "LICENSE.txt": {
+        "uri": "s3://__OMNI_TV2V_BUCKET__/raw/taxonomy/Task_504_accident_driver_attention_prediction_data-pipeline/runtime/8ceb4b9ee5adedde47b31e975c1d90c73ad27b6b165a1dcd80c7c545eb65b903/LICENSE.txt",
+        "sha256": "8ceb4b9ee5adedde47b31e975c1d90c73ad27b6b165a1dcd80c7c545eb65b903",
+        "bytes": 35147,
+        "version_id": "qnirmAstPkph0Q5Qvc3Rv4CKEj61fRl8",
+        "readback": "PASS",
+        "created": true
+      }
+    }
+  },
+  "source": {
+    "dataset": "DADA-2000",
+    "repository_commit": "fa043ff71914ca629ef089639edb5dacdb64e7a7",
+    "raw_prefix": "s3://__OMNI_TV2V_BUCKET__/raw/taxonomy/Task_504_accident_driver_attention_prediction_data-pipeline/",
+    "gt_authority": "publisher_native_maps",
+    "filter_size_px": 50,
+    "gaussian_sigma_px": null,
+    "additional_blur": false,
+    "fps_authority": "publisher-declared 30 fps",
+    "frame_index_policy": "one-based image filenames; H/I/J used verbatim in the same source-frame namespace; physical annotation precision not independently relabeled",
+    "index_eligible_clips": 1949,
+    "quarantined_annotation_count_mismatches": 13
+  },
+  "population": {
+    "hazard_start": "H-90, requiring H>=91",
+    "hazard_end": "J inclusive",
+    "normal_window": [
+      1,
+      90
+    ],
+    "normal_eligibility": "90 <= H-121 plus source qualification; no-collision is not normal",
+    "normal_fraction_target": 0.1,
+    "normal_count_rule": "(qualified_hazard_count+4)//9",
+    "normal_order": "checked controls 1/004 and 3/001 first, then SHA256(Task_504/normal-v1|clip), then clip",
+    "index_hazard_candidates": 1151,
+    "index_normal_pool": 386,
+    "index_expected_units": 1279,
+    "full_payload_audit_complete": false
+  },
+  "split": {
+    "policy": "train-only-v1",
+    "group_by": "source clip, with all release sources assigned train",
+    "held_out_independence_claimed": false,
+    "official_lists_accepted": false
+  },
+  "review": {
+    "gate_b_samples": 8,
+    "gate_c_samples": 8,
+    "human_evaluator_login": "human-reviewer",
+    "owner_result": "PENDING",
+    "evaluator_result": "PENDING"
+  }
+}

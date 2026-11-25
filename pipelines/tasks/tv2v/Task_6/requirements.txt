@@ -1,0 +1,5 @@
+numpy>=1.26
+opencv-python-headless>=4.9
+boto3>=1.34
+pycocotools>=2.0.8
+# system: ffmpeg; RAR5-capable unrar 6.x (not unrar-free); aria2/p7zip are downloader-only

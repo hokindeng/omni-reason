@@ -1,0 +1,43 @@
+{
+  "schema": "task341-droid-raw-timestamp-pilot-summary/1",
+  "status": "PASS",
+  "source": "gs://gresearch/robotics/droid_raw/1.0.1",
+  "pilot_episode_indices": [0, 1, 2],
+  "formal_episode_indices": [0, 1, 2, 3, 4, 7, 8, 10],
+  "alignment_rule": "for each exterior2 estimated_capture timestamp t, use latest control_start <= t and latest robot read_end <= t",
+  "alignment_is_causal_no_future": true,
+  "old_fixed_k_plus_1_rgb_rule_rejected": true,
+  "old_rule_noncausal_pairs": 2023,
+  "old_rule_total_pairs": 2023,
+  "aggregate_camera_after_command_ms": {
+    "min": 0.0,
+    "p50": 20.0,
+    "p95": 33.0,
+    "max": 71.0
+  },
+  "aggregate_camera_after_measurement_ms": {
+    "min": 0.0,
+    "p50": 12.0,
+    "p95": 28.0,
+    "max": 74.0
+  },
+  "rlds_raw_low_dim_max_abs_difference_limit": 0.000002,
+  "mp4_rlds_checks": [
+    {
+      "episode_index": 0,
+      "frame_count": 166,
+      "sampled_same_index_gray_correlations": [0.999815, 0.999819, 0.999820]
+    },
+    {
+      "episode_index": 1,
+      "frame_count": 238,
+      "sampled_same_index_gray_correlations": [0.999846, 0.999856, 0.999848]
+    },
+    {
+      "episode_index": 2,
+      "frame_count": 142,
+      "sampled_same_index_gray_correlations": [0.999830, 0.999837, 0.999805]
+    }
+  ],
+  "full_local_pilot_report_sha256": "03e23834868a3b42b47fc5ad2b60ee0ac645aeefa957015f85b19c3aa8965843"
+}

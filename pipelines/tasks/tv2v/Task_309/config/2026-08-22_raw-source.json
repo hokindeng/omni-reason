@@ -1,0 +1,237 @@
+{
+  "aws": {
+    "account": "__OMNI_AWS_ACCOUNT__",
+    "bucket": "__OMNI_TV2V_BUCKET__",
+    "bucket_versioning": "Enabled",
+    "prefix": "s3://__OMNI_TV2V_BUCKET__/raw/taxonomy/Task_309_video_object_relation_annotation_data-pipeline/",
+    "region": "us-east-2"
+  },
+  "complete_inventory_object_count": 11,
+  "dataset": "VidOR",
+  "object_count": 11,
+  "objects": [
+    {
+      "bytes": 150728902,
+      "checksum_sha256": null,
+      "etag": "85f39fdd81a780bbb9b975cca8f219a2",
+      "full_stream_readback_sha256": "3c4024dfa09c4cbfb3a5cd91768f6fc1ec06c851b1101ebcbc66a7cb9a6d1325",
+      "full_stream_readback_status": "PASS",
+      "is_latest": true,
+      "key": "raw/taxonomy/Task_309_video_object_relation_annotation_data-pipeline/training-annotation.zip",
+      "metadata_sha256": "3c4024dfa09c4cbfb3a5cd91768f6fc1ec06c851b1101ebcbc66a7cb9a6d1325",
+      "server_side_encryption": "AES256",
+      "status": "SKIPPED_EXACT",
+      "tags": {
+        "Owner": "task-owner",
+        "Stage": "Raw",
+        "Task": "Task_309"
+      },
+      "version_id": "YmWnP84sjP5gUkLHWYg5vVYtOzD.vNIW"
+    },
+    {
+      "bytes": 3602231715,
+      "checksum_sha256": null,
+      "etag": "eec7a718c05a16e388d6ee23102370d3",
+      "full_stream_readback_sha256": "384aef16ab5be7691a3cee3fd5e43757dd85803e1928371f44bab9bf29030dc1",
+      "full_stream_readback_status": "PASS",
+      "is_latest": true,
+      "key": "raw/taxonomy/Task_309_video_object_relation_annotation_data-pipeline/training-video-part1.zip",
+      "metadata_sha256": "384aef16ab5be7691a3cee3fd5e43757dd85803e1928371f44bab9bf29030dc1",
+      "server_side_encryption": "AES256",
+      "status": "SKIPPED_EXACT",
+      "tags": {
+        "Owner": "task-owner",
+        "Stage": "Raw",
+        "Task": "Task_309"
+      },
+      "version_id": "X21lcY2gqGq1ZzE55u3ilywiMsVfsT.V"
+    },
+    {
+      "bytes": 3635852964,
+      "checksum_sha256": null,
+      "etag": "40ab82dccd9084c855452f4a2886137a",
+      "full_stream_readback_sha256": "c69dc59a0b8fe58df4de729fbfb815605f50b72b32f90712e756a45a8c1e21a3",
+      "full_stream_readback_status": "PASS",
+      "is_latest": true,
+      "key": "raw/taxonomy/Task_309_video_object_relation_annotation_data-pipeline/training-video-part2.zip",
+      "metadata_sha256": "c69dc59a0b8fe58df4de729fbfb815605f50b72b32f90712e756a45a8c1e21a3",
+      "server_side_encryption": "AES256",
+      "status": "SKIPPED_EXACT",
+      "tags": {
+        "Owner": "task-owner",
+        "Stage": "Raw",
+        "Task": "Task_309"
+      },
+      "version_id": "2iJJrBEAf8H5C5.J..n2MlNETgjkoXb9"
+    },
+    {
+      "bytes": 3493516581,
+      "checksum_sha256": null,
+      "etag": "bdea6aa584913600fe5da95902fd938a",
+      "full_stream_readback_sha256": "959eda0e269de1bf79827d22f615a90c66cc59ec369ff64cae63837cd1ec743f",
+      "full_stream_readback_status": "PASS",
+      "is_latest": true,
+      "key": "raw/taxonomy/Task_309_video_object_relation_annotation_data-pipeline/training-video-part3.zip",
+      "metadata_sha256": "959eda0e269de1bf79827d22f615a90c66cc59ec369ff64cae63837cd1ec743f",
+      "server_side_encryption": "AES256",
+      "status": "SKIPPED_EXACT",
+      "tags": {
+        "Owner": "task-owner",
+        "Stage": "Raw",
+        "Task": "Task_309"
+      },
+      "version_id": "vlGIfWaixxd_h5YknaUVYQzTlKtCWRlP"
+    },
+    {
+      "bytes": 3606226538,
+      "checksum_sha256": null,
+      "etag": "a8dd511d36da4057a9b52f461065126f",
+      "full_stream_readback_sha256": "8b1ea2f402b3929b237ff35e0f03e316e4dc816f6c600ebdf946edafd08a2a17",
+      "full_stream_readback_status": "PASS",
+      "is_latest": true,
+      "key": "raw/taxonomy/Task_309_video_object_relation_annotation_data-pipeline/training-video-part4.zip",
+      "metadata_sha256": "8b1ea2f402b3929b237ff35e0f03e316e4dc816f6c600ebdf946edafd08a2a17",
+      "server_side_encryption": "AES256",
+      "status": "SKIPPED_EXACT",
+      "tags": {
+        "Owner": "task-owner",
+        "Stage": "Raw",
+        "Task": "Task_309"
+      },
+      "version_id": "Qt0wXfVdrmecwcKOzRl7BnnVlpXMHBUq"
+    },
+    {
+      "bytes": 3416530361,
+      "checksum_sha256": null,
+      "etag": "b2daedc2aa5d118e71946ea2614901df",
+      "full_stream_readback_sha256": "94206199a24214390c1a5602249c75d20912512a8869c1e405dd3ca7a69755c3",
+      "full_stream_readback_status": "PASS",
+      "is_latest": true,
+      "key": "raw/taxonomy/Task_309_video_object_relation_annotation_data-pipeline/training-video-part5.zip",
+      "metadata_sha256": "94206199a24214390c1a5602249c75d20912512a8869c1e405dd3ca7a69755c3",
+      "server_side_encryption": "AES256",
+      "status": "SKIPPED_EXACT",
+      "tags": {
+        "Owner": "task-owner",
+        "Stage": "Raw",
+        "Task": "Task_309"
+      },
+      "version_id": "K2ZFpEXAQ48YuXIDEsyEZ1aPaMDdoJph"
+    },
+    {
+      "bytes": 3693821332,
+      "checksum_sha256": null,
+      "etag": "bfa77115ce69256063f22e59f87b90d2",
+      "full_stream_readback_sha256": "8a5776e5bdf14533db25e43be795210637b6b4d6abdb67efa84cf312562d7c91",
+      "full_stream_readback_status": "PASS",
+      "is_latest": true,
+      "key": "raw/taxonomy/Task_309_video_object_relation_annotation_data-pipeline/training-video-part6.zip",
+      "metadata_sha256": "8a5776e5bdf14533db25e43be795210637b6b4d6abdb67efa84cf312562d7c91",
+      "server_side_encryption": "AES256",
+      "status": "SKIPPED_EXACT",
+      "tags": {
+        "Owner": "task-owner",
+        "Stage": "Raw",
+        "Task": "Task_309"
+      },
+      "version_id": "iP2dW42qN3SxqC.Kj82G2Y9JEZNO5zaG"
+    },
+    {
+      "bytes": 3481183960,
+      "checksum_sha256": null,
+      "etag": "b4ff9a77d2629d372115e4fe8a9398b4",
+      "full_stream_readback_sha256": "1cff42b9cfcb254050ed4c2490f1eab8e2595a383d9a347ad4f4802b9b4eaee0",
+      "full_stream_readback_status": "PASS",
+      "is_latest": true,
+      "key": "raw/taxonomy/Task_309_video_object_relation_annotation_data-pipeline/training-video-part7.zip",
+      "metadata_sha256": "1cff42b9cfcb254050ed4c2490f1eab8e2595a383d9a347ad4f4802b9b4eaee0",
+      "server_side_encryption": "AES256",
+      "status": "SKIPPED_EXACT",
+      "tags": {
+        "Owner": "task-owner",
+        "Stage": "Raw",
+        "Task": "Task_309"
+      },
+      "version_id": "FjSG41kvmkbS9p_F0eDElH.cMj2qt0eE"
+    },
+    {
+      "bytes": 993667473,
+      "checksum_sha256": null,
+      "etag": "e222802b0ce37aec1c3f14e81ea7e2c0",
+      "full_stream_readback_sha256": "fbd6ee0a1ee7e8b92ad07b2a486ed7c60b74567625ea34d1ea9b9010b68dfa9b",
+      "full_stream_readback_status": "PASS",
+      "is_latest": true,
+      "key": "raw/taxonomy/Task_309_video_object_relation_annotation_data-pipeline/training-video-part8.zip",
+      "metadata_sha256": "fbd6ee0a1ee7e8b92ad07b2a486ed7c60b74567625ea34d1ea9b9010b68dfa9b",
+      "server_side_encryption": "AES256",
+      "status": "SKIPPED_EXACT",
+      "tags": {
+        "Owner": "task-owner",
+        "Stage": "Raw",
+        "Task": "Task_309"
+      },
+      "version_id": "atwvYXO.nNB87gCV2TAsSOmBzLhTShcn"
+    },
+    {
+      "bytes": 17212872,
+      "checksum_sha256": null,
+      "etag": "96c6870910e8d4fb3836878215432c1f",
+      "full_stream_readback_sha256": "65a06594c7735d8a0c384144ec2acb2227f715ccac2d03a6dee4a507de201516",
+      "full_stream_readback_status": "PASS",
+      "is_latest": true,
+      "key": "raw/taxonomy/Task_309_video_object_relation_annotation_data-pipeline/validation-annotation.zip",
+      "metadata_sha256": "65a06594c7735d8a0c384144ec2acb2227f715ccac2d03a6dee4a507de201516",
+      "server_side_encryption": "AES256",
+      "status": "SKIPPED_EXACT",
+      "tags": {
+        "Owner": "task-owner",
+        "Stage": "Raw",
+        "Task": "Task_309"
+      },
+      "version_id": "qeQABFNZrz5TXqrlZ8GXL3i0no3iiTiV"
+    },
+    {
+      "bytes": 3056763915,
+      "checksum_sha256": null,
+      "etag": "b5386d83faeed98b8342ed31be737900",
+      "full_stream_readback_sha256": "40dd102b43ecd2ed70f2dc38ee08258315e25919d2f1fb8f43bb235740a83a25",
+      "full_stream_readback_status": "PASS",
+      "is_latest": true,
+      "key": "raw/taxonomy/Task_309_video_object_relation_annotation_data-pipeline/validation-video.zip",
+      "metadata_sha256": "40dd102b43ecd2ed70f2dc38ee08258315e25919d2f1fb8f43bb235740a83a25",
+      "server_side_encryption": "AES256",
+      "status": "SKIPPED_EXACT",
+      "tags": {
+        "Owner": "task-owner",
+        "Stage": "Raw",
+        "Task": "Task_309"
+      },
+      "version_id": "g3_aLVOltjx.u1EB3q1Eg09yxSVpmoVu"
+    }
+  ],
+  "observed_at_utc": "2026-08-22T13:59:08.859167Z",
+  "publisher": {
+    "declared_license_tag": "cc-by-sa-4.0",
+    "distribution_repository": "shangxd/vidor",
+    "page": "https://xdshang.github.io/docs/vidor.html",
+    "revision": "ada7e5ceebdeccea3840c98a41e67bf74804b77e"
+  },
+  "receipt_sha256": "64ebdff3e895e8b94089218e07011d7e08d59dab6a25afbc8a602ca8789bd4ef",
+  "schema": "task309-raw-source-receipt/1",
+  "scope_complete": true,
+  "selected_objects": [
+    "training-annotation.zip",
+    "training-video-part1.zip",
+    "training-video-part2.zip",
+    "training-video-part3.zip",
+    "training-video-part4.zip",
+    "training-video-part5.zip",
+    "training-video-part6.zip",
+    "training-video-part7.zip",
+    "training-video-part8.zip",
+    "validation-annotation.zip",
+    "validation-video.zip"
+  ],
+  "status": "PASS",
+  "total_bytes": 29147736613
+}

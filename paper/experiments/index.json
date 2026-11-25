@@ -1,0 +1,777 @@
+{
+  "schema": "omni-paper-release-index/1",
+  "hardware_scaling": {
+    "experiment_id": "hardware-scaling",
+    "configuration": "hardware-scaling/config.json",
+    "download_manifest": "hardware-scaling/download.json",
+    "guide": "hardware-scaling/README.md"
+  },
+  "model_ids": [
+    {
+      "id": "ours",
+      "label": "Omni-Reason-1",
+      "release_id": "omni-reason-1"
+    },
+    {
+      "id": "ltx-native-v2v-base",
+      "label": "LTX-2.3 Base",
+      "scope": "Pretrained initialization in the unified V2V pipeline",
+      "release_id": "ltx-2.3-base"
+    },
+    {
+      "id": "minimax-h3-local",
+      "label": "MiniMax H3",
+      "release_id": "minimax-h3-local"
+    },
+    {
+      "id": "cosmos3-super-v2v",
+      "label": "Cosmos3 Super",
+      "release_id": "cosmos3-super-v2v"
+    },
+    {
+      "id": "hy-omniweaving-v2v",
+      "label": "HY-OmniWeaving",
+      "release_id": "hy-omniweaving-v2v"
+    },
+    {
+      "id": "cosmos3-nano-v2v",
+      "label": "Cosmos3 Nano",
+      "release_id": "cosmos3-nano-v2v"
+    },
+    {
+      "id": "wan-vace-14b-v2v",
+      "label": "Wan VACE 14B",
+      "release_id": "wan-vace-14b-v2v"
+    },
+    {
+      "id": "ltx-2.3-dev-v2v",
+      "label": "LTX-2.3 Dev",
+      "release_id": "ltx-2.3-dev-v2v"
+    },
+    {
+      "id": "ltx-2.3-extend-local",
+      "label": "LTX-2.3 Extend",
+      "release_id": "ltx-2.3-extend-local"
+    },
+    {
+      "id": "kling-o3-standard-video-edit",
+      "label": "Kling O3 Standard",
+      "release_id": "kling-o3-standard-video-edit"
+    },
+    {
+      "id": "seedance-2.5-v2v",
+      "label": "Seedance 2.5",
+      "release_id": "seedance-2.5-v2v"
+    },
+    {
+      "id": "gemini-omni-flash-video-edit",
+      "label": "Gemini Omni Flash 1.0",
+      "release_id": "gemini-omni-flash-video-edit"
+    },
+    {
+      "id": "grok-imagine-video-extend",
+      "label": "Grok Imagine (Extend)",
+      "release_id": "grok-imagine-video-extend"
+    }
+  ],
+  "views": {
+    "full/main": {
+      "models": [
+        "omni-reason-1",
+        "ltx-native-v2v-base",
+        "minimax-h3-local",
+        "cosmos3-super-v2v",
+        "hy-omniweaving-v2v",
+        "cosmos3-nano-v2v",
+        "wan-vace-14b-v2v",
+        "ltx-2.3-dev-v2v",
+        "ltx-2.3-extend-local"
+      ],
+      "tasks": 170,
+      "nominal_samples": 850
+    },
+    "full/transfer": {
+      "models": [
+        "omni-reason-1",
+        "ltx-native-v2v-base"
+      ],
+      "tasks": 170,
+      "actual_source_samples": 849,
+      "generated_ours": 827,
+      "unsupported_ours": 22
+    },
+    "mini": {
+      "models": [
+        "omni-reason-1",
+        "ltx-native-v2v-base",
+        "minimax-h3-local",
+        "cosmos3-super-v2v",
+        "hy-omniweaving-v2v",
+        "cosmos3-nano-v2v",
+        "wan-vace-14b-v2v",
+        "ltx-2.3-dev-v2v",
+        "ltx-2.3-extend-local",
+        "kling-o3-standard-video-edit",
+        "seedance-2.5-v2v",
+        "gemini-omni-flash-video-edit",
+        "grok-imagine-video-extend"
+      ],
+      "samples": 141,
+      "benchmark_samples": 170,
+      "scope": "common inference/results comparison only"
+    }
+  },
+  "runs": [
+    {
+      "experiment_id": "training/main/a-original-010000",
+      "kind": "training",
+      "point": "a-original-010000",
+      "split": "main",
+      "run_id": "2d681eb6c067402b87ab9ee25f9fee61",
+      "checkpoint_sha256": "f296afbb091522f8c157855360035260982db5e95b31f6269efae8c1d0934347",
+      "inference_protocol_sha256": null,
+      "judge_commit": "895d88d4c8de54bd2c640ff6af9f0f2df569df76",
+      "original_manifest_sha256": "a99efa70b8d9a58206f3110bb00edc707c34ee87328ee4ddfc10a46fd68455c2",
+      "inference_group": "progression/training-main/a-original-010000"
+    },
+    {
+      "experiment_id": "training/main/initial100-032000",
+      "kind": "training",
+      "point": "initial100-032000",
+      "split": "main",
+      "run_id": "3ba510d981a94e869e2375cdf36e2783",
+      "checkpoint_sha256": "86865926da8c2c616478e9b29f1770f8ae44e02141389169283c5364685b8267",
+      "inference_protocol_sha256": null,
+      "judge_commit": "895d88d4c8de54bd2c640ff6af9f0f2df569df76",
+      "original_manifest_sha256": "1ed46694b4bb2eadca75fa1c2ec8372162fa646982b4f165029e23dc5a204b51",
+      "inference_group": "progression/training-main/initial100-032000"
+    },
+    {
+      "experiment_id": "training/main/k170-008000",
+      "kind": "training",
+      "point": "k170-008000",
+      "split": "main",
+      "run_id": "211f832afeca405bb53b661a7c017177",
+      "checkpoint_sha256": "a2206e02ca5b4714bc28b0000e03b1493c31f3db5e9623bfd05616a42380274c",
+      "inference_protocol_sha256": null,
+      "judge_commit": "895d88d4c8de54bd2c640ff6af9f0f2df569df76",
+      "original_manifest_sha256": "8710a7ac1ba59b65261ddc7cd5ca121aff5679dc6278f861839d8ee0a7da1199",
+      "inference_group": "progression/training-main/k170-008000"
+    },
+    {
+      "experiment_id": "training/main/k170-020000",
+      "kind": "training",
+      "point": "k170-020000",
+      "split": "main",
+      "run_id": "bc48efb4b20b42129ad4e2c4b2315e57",
+      "checkpoint_sha256": "d080c1fbaf89154d0130887100cd79dfda2b988e111ca0535b48c7013877c670",
+      "inference_protocol_sha256": null,
+      "judge_commit": "895d88d4c8de54bd2c640ff6af9f0f2df569df76",
+      "original_manifest_sha256": "81f7c93580152cd9ca1ecbcb4704ea28c347a64f7135dfb6497e31651952a566",
+      "inference_group": "progression/training-main/k170-020000"
+    },
+    {
+      "experiment_id": "training/main/k170-032000",
+      "kind": "training",
+      "point": "k170-032000",
+      "split": "main",
+      "run_id": "890fb908b2604cecabec92332ab85525",
+      "checkpoint_sha256": "b1b6b93bcdf8972579fcfd4502b5c49f2152300b77b8760f5fe603a8337ddba1",
+      "inference_protocol_sha256": null,
+      "judge_commit": "895d88d4c8de54bd2c640ff6af9f0f2df569df76",
+      "original_manifest_sha256": "9deeb9a8ca0477e7bf51837496e07eae39d762ca1edd8a13b5c99653993384e5",
+      "inference_group": "progression/training-main/k170-032000"
+    },
+    {
+      "experiment_id": "training/main/k170-040000",
+      "kind": "training",
+      "point": "k170-040000",
+      "split": "main",
+      "run_id": "0099e14c34214c58bd15dd86ff5b2978",
+      "checkpoint_sha256": "c47a715861c6c5f689cd2f20009d2b8d72ce664559c34c169529ecd77cfdd1df",
+      "inference_protocol_sha256": null,
+      "judge_commit": "895d88d4c8de54bd2c640ff6af9f0f2df569df76",
+      "original_manifest_sha256": "086c67eecc4efc81f721bc45f1feddf3932627c8a00aadf3c26d58c0ac31432c",
+      "inference_group": "progression/training-main/k170-040000"
+    },
+    {
+      "experiment_id": "training/main/k170-060000",
+      "kind": "training",
+      "point": "k170-060000",
+      "split": "main",
+      "run_id": "fef958ac47784d3e88592a273229bf8d",
+      "checkpoint_sha256": "29928f64c9e4f7c58a237b0163752a70eed726fa6f56a0a47ba0eac40ca417e5",
+      "inference_protocol_sha256": null,
+      "judge_commit": "895d88d4c8de54bd2c640ff6af9f0f2df569df76",
+      "original_manifest_sha256": "d9fbe8fc558b6a257d9a7f9381b0179b7eda3217a07aedb7c497c470c68723ca",
+      "inference_group": "progression/training-main/k170-060000"
+    },
+    {
+      "experiment_id": "training/main/a-original-002000",
+      "kind": "training",
+      "point": "a-original-002000",
+      "split": "main",
+      "run_id": "7b15b40e8e8c441fbcac8816abd9895b",
+      "checkpoint_sha256": "2377fefb622a78080b6e04e1b8b3406478db7dde4b05be3072b225ddaf6e2288",
+      "inference_protocol_sha256": null,
+      "judge_commit": "895d88d4c8de54bd2c640ff6af9f0f2df569df76",
+      "original_manifest_sha256": "4daa10856290fc331ae8aa98c7b69a1270c7ac760ab25f9dc24e2f4317d8294d",
+      "inference_group": "progression/training-main/a-original-002000"
+    },
+    {
+      "experiment_id": "training/main/a-original-004000",
+      "kind": "training",
+      "point": "a-original-004000",
+      "split": "main",
+      "run_id": "f60a2c00496c4f088818088b73c8dbcf",
+      "checkpoint_sha256": "413ecb13ca49d3fd398fcfad16517ef3bfb8afec15c2935b06123ab2ed812926",
+      "inference_protocol_sha256": null,
+      "judge_commit": "895d88d4c8de54bd2c640ff6af9f0f2df569df76",
+      "original_manifest_sha256": "3d7b27eb3a27ed85a10757611587c1ed4fcbe0c5ce7468e07e80aa2c69cb0c15",
+      "inference_group": "progression/training-main/a-original-004000"
+    },
+    {
+      "experiment_id": "training/main/initial100-004000",
+      "kind": "training",
+      "point": "initial100-004000",
+      "split": "main",
+      "run_id": "980fbcbc77c64ab6abb3b03c0e06638e",
+      "checkpoint_sha256": "d00186717405b0be4f9696c201288537c87f8b95bef7cebb88b0c648fdba743d",
+      "inference_protocol_sha256": null,
+      "judge_commit": "895d88d4c8de54bd2c640ff6af9f0f2df569df76",
+      "original_manifest_sha256": "a20249645c8aab58c17d5b1963afa549f7aa7c3a60f8e8b20af60e06d99ba19b",
+      "inference_group": "progression/training-main/initial100-004000"
+    },
+    {
+      "experiment_id": "training/main/initial100-008000",
+      "kind": "training",
+      "point": "initial100-008000",
+      "split": "main",
+      "run_id": "6c85386a65804af6bb66970d0426d5c9",
+      "checkpoint_sha256": "6eba1d19b14bc763c6f1796f6c8bf9f7aa67966297c5e5357621f3df25cf1ed3",
+      "inference_protocol_sha256": null,
+      "judge_commit": "895d88d4c8de54bd2c640ff6af9f0f2df569df76",
+      "original_manifest_sha256": "a79c3dc72b10e6b000d7164746ff8d018b4a498f8015c5ce32d31466358085a1",
+      "inference_group": "progression/training-main/initial100-008000"
+    },
+    {
+      "experiment_id": "training/main/initial100-010000",
+      "kind": "training",
+      "point": "initial100-010000",
+      "split": "main",
+      "run_id": "6cc9b61d65994c519eceec5a1f7071e2",
+      "checkpoint_sha256": "fbdbb7ccf49e860e566e8b19a32065b0bb298868dbe6f49bbea498a695765dce",
+      "inference_protocol_sha256": null,
+      "judge_commit": "895d88d4c8de54bd2c640ff6af9f0f2df569df76",
+      "original_manifest_sha256": "38796d95c908eccf07132a45d4c93138412f32abb7dc6701c43a5371d90f4207",
+      "inference_group": "progression/training-main/initial100-010000"
+    },
+    {
+      "experiment_id": "training/main/initial100-012000",
+      "kind": "training",
+      "point": "initial100-012000",
+      "split": "main",
+      "run_id": "e63f081099d74a1db1065d44fe9db565",
+      "checkpoint_sha256": "0db6936da30ba075b828182bb20b8f57e0368ead8c68d4761b33bb224fe6f924",
+      "inference_protocol_sha256": null,
+      "judge_commit": "895d88d4c8de54bd2c640ff6af9f0f2df569df76",
+      "original_manifest_sha256": "edb5035d4eadde0b49b99232c4e6c52445a9a66c0a909abecdeb9afc40600766",
+      "inference_group": "progression/training-main/initial100-012000"
+    },
+    {
+      "experiment_id": "training/main/initial100-020000",
+      "kind": "training",
+      "point": "initial100-020000",
+      "split": "main",
+      "run_id": "9cda8884e6634156aac4fca8730d6679",
+      "checkpoint_sha256": "1826999d021302ec789aa8cd80779dc986456a25627b518cc5ea3c149ee62f67",
+      "inference_protocol_sha256": null,
+      "judge_commit": "895d88d4c8de54bd2c640ff6af9f0f2df569df76",
+      "original_manifest_sha256": "5cea8dc983700fa8e513bb25938a4e3f759a6a6990ec08b0850a946a21526048",
+      "inference_group": "progression/training-main/initial100-020000"
+    },
+    {
+      "experiment_id": "training/main/k170-064000",
+      "kind": "training",
+      "point": "k170-064000",
+      "split": "main",
+      "run_id": "1b577c5008d846b8bc2d27f69a85f44b",
+      "checkpoint_sha256": "0aa4fbad295977bc2c812573da0bc5d1f49ee6f42928b99d349b4fff83f04fc0",
+      "inference_protocol_sha256": null,
+      "judge_commit": "895d88d4c8de54bd2c640ff6af9f0f2df569df76",
+      "original_manifest_sha256": "ca20bf706fdfa8ee40f2f0ed47ac40abf5035f3acbadd860917328e4bba6040c",
+      "inference_group": "progression/training-main/k170-064000"
+    },
+    {
+      "experiment_id": "training/main/k170-096000",
+      "kind": "training",
+      "point": "k170-096000",
+      "split": "main",
+      "run_id": "c4738592f7b24cbeb0d79b6fab97445b",
+      "checkpoint_sha256": "f65b5bba7f2924b3cf50c893bac3630026c8070b5b69ed74763b9e61db697194",
+      "inference_protocol_sha256": null,
+      "judge_commit": "895d88d4c8de54bd2c640ff6af9f0f2df569df76",
+      "original_manifest_sha256": "ac65c298fd630bbc1244bee1f66db61591a623ef6fdd692277ef9d0d2584b112",
+      "inference_group": "progression/training-main/k170-096000"
+    },
+    {
+      "experiment_id": "training/main/k170-128000",
+      "kind": "training",
+      "point": "k170-128000",
+      "split": "main",
+      "run_id": "76a15b057c9b469bb080e1e23567188e",
+      "checkpoint_sha256": "d55913bb11671d18e846b30ca8b0aff92b3342e337cbe0db7061f288d3b53fae",
+      "inference_protocol_sha256": null,
+      "judge_commit": "895d88d4c8de54bd2c640ff6af9f0f2df569df76",
+      "original_manifest_sha256": "4d0a7e59dd39858b4f19f6e053af0350f71b64af719752dcd75b14884d63ca6c",
+      "inference_group": "progression/training-main/k170-128000"
+    },
+    {
+      "experiment_id": "training/additional/a-original-002000",
+      "kind": "training",
+      "point": "a-original-002000",
+      "split": "additional",
+      "run_id": "e84e118f4bcd4a18abf8e58885a879e2",
+      "checkpoint_sha256": "2377fefb622a78080b6e04e1b8b3406478db7dde4b05be3072b225ddaf6e2288",
+      "inference_protocol_sha256": null,
+      "judge_commit": "895d88d4c8de54bd2c640ff6af9f0f2df569df76",
+      "original_manifest_sha256": "2ec7be8265bb734f202e6af2d6fd8438afb0e32a03ad890ea2b8abfa9520ff24",
+      "inference_group": "progression/training-transfer/a-original-002000"
+    },
+    {
+      "experiment_id": "training/additional/a-original-004000",
+      "kind": "training",
+      "point": "a-original-004000",
+      "split": "additional",
+      "run_id": "e59ff3a67ac642ba8c3e3931c7d9bbf9",
+      "checkpoint_sha256": "413ecb13ca49d3fd398fcfad16517ef3bfb8afec15c2935b06123ab2ed812926",
+      "inference_protocol_sha256": null,
+      "judge_commit": "895d88d4c8de54bd2c640ff6af9f0f2df569df76",
+      "original_manifest_sha256": "52eef8408cfd3b50cd2d36cd8a1ffa94644e249df1d71d6bfaf3e40ae9d5e20b",
+      "inference_group": "progression/training-transfer/a-original-004000"
+    },
+    {
+      "experiment_id": "training/additional/a-original-010000",
+      "kind": "training",
+      "point": "a-original-010000",
+      "split": "additional",
+      "run_id": "c8570edc1d944510b67963f092b26a03",
+      "checkpoint_sha256": "f296afbb091522f8c157855360035260982db5e95b31f6269efae8c1d0934347",
+      "inference_protocol_sha256": null,
+      "judge_commit": "895d88d4c8de54bd2c640ff6af9f0f2df569df76",
+      "original_manifest_sha256": "8eae9edc299e6381e54c184cb9f409eac76de8c9795dd1a5a5f3fbfcf1eab0bc",
+      "inference_group": "progression/training-transfer/a-original-010000"
+    },
+    {
+      "experiment_id": "training/additional/initial100-032000",
+      "kind": "training",
+      "point": "initial100-032000",
+      "split": "additional",
+      "run_id": "c786b0d8fa834a958e10f8e78f0cb661",
+      "checkpoint_sha256": "86865926da8c2c616478e9b29f1770f8ae44e02141389169283c5364685b8267",
+      "inference_protocol_sha256": null,
+      "judge_commit": "895d88d4c8de54bd2c640ff6af9f0f2df569df76",
+      "original_manifest_sha256": "99cb3fc24bf2220a948efab2f05c1ca234b5f35df02fdce393a01d1c5a38c2d8",
+      "inference_group": "progression/training-transfer/initial100-032000"
+    },
+    {
+      "experiment_id": "training/additional/k170-008000",
+      "kind": "training",
+      "point": "k170-008000",
+      "split": "additional",
+      "run_id": "412140a75a784a27aadd6d2985870dd7",
+      "checkpoint_sha256": "a2206e02ca5b4714bc28b0000e03b1493c31f3db5e9623bfd05616a42380274c",
+      "inference_protocol_sha256": null,
+      "judge_commit": "895d88d4c8de54bd2c640ff6af9f0f2df569df76",
+      "original_manifest_sha256": "cd3e3de4c21425a3891e5f403afc43b8d715a56176c64281668b29fc39a59cfe",
+      "inference_group": "progression/training-transfer/k170-008000"
+    },
+    {
+      "experiment_id": "training/additional/k170-020000",
+      "kind": "training",
+      "point": "k170-020000",
+      "split": "additional",
+      "run_id": "43ed9209f7194b56823b574445a6cccc",
+      "checkpoint_sha256": "d080c1fbaf89154d0130887100cd79dfda2b988e111ca0535b48c7013877c670",
+      "inference_protocol_sha256": null,
+      "judge_commit": "895d88d4c8de54bd2c640ff6af9f0f2df569df76",
+      "original_manifest_sha256": "001bbe530313d8c4eb65b7e3572791b6d9ab6eef97f703b63ecd139ddba77930",
+      "inference_group": "progression/training-transfer/k170-020000"
+    },
+    {
+      "experiment_id": "training/additional/k170-032000",
+      "kind": "training",
+      "point": "k170-032000",
+      "split": "additional",
+      "run_id": "ce3f4adbbf05406794f740f5b09e0715",
+      "checkpoint_sha256": "b1b6b93bcdf8972579fcfd4502b5c49f2152300b77b8760f5fe603a8337ddba1",
+      "inference_protocol_sha256": null,
+      "judge_commit": "895d88d4c8de54bd2c640ff6af9f0f2df569df76",
+      "original_manifest_sha256": "3f3f6fc4fb6dcebd04894a1481db282f81acf6a652de4bfd49647bf992926481",
+      "inference_group": "progression/training-transfer/k170-032000"
+    },
+    {
+      "experiment_id": "training/additional/k170-040000",
+      "kind": "training",
+      "point": "k170-040000",
+      "split": "additional",
+      "run_id": "0ce00cc702ce4af3aaee5d6cc262d45f",
+      "checkpoint_sha256": "c47a715861c6c5f689cd2f20009d2b8d72ce664559c34c169529ecd77cfdd1df",
+      "inference_protocol_sha256": null,
+      "judge_commit": "895d88d4c8de54bd2c640ff6af9f0f2df569df76",
+      "original_manifest_sha256": "30249e4739370d8fa21e10e95dd0be9d718e1d8adfd0ed5743a8788722308b8f",
+      "inference_group": "progression/training-transfer/k170-040000"
+    },
+    {
+      "experiment_id": "training/additional/k170-060000",
+      "kind": "training",
+      "point": "k170-060000",
+      "split": "additional",
+      "run_id": "99282d38558743cf96ee282e69a9199c",
+      "checkpoint_sha256": "29928f64c9e4f7c58a237b0163752a70eed726fa6f56a0a47ba0eac40ca417e5",
+      "inference_protocol_sha256": null,
+      "judge_commit": "895d88d4c8de54bd2c640ff6af9f0f2df569df76",
+      "original_manifest_sha256": "ed1fb32940dc89400e58cf2bc3dd530434982656602607bc382400999562d304",
+      "inference_group": "progression/training-transfer/k170-060000"
+    },
+    {
+      "experiment_id": "training/additional/k170-064000",
+      "kind": "training",
+      "point": "k170-064000",
+      "split": "additional",
+      "run_id": "b367b219c6af4969be74e95b4c7cd433",
+      "checkpoint_sha256": "0aa4fbad295977bc2c812573da0bc5d1f49ee6f42928b99d349b4fff83f04fc0",
+      "inference_protocol_sha256": null,
+      "judge_commit": "895d88d4c8de54bd2c640ff6af9f0f2df569df76",
+      "original_manifest_sha256": "f51f58bf6c2623ebeb1792a152827d3b87b9ff28594d00804b00c608af2b141a",
+      "inference_group": "progression/training-transfer/k170-064000"
+    },
+    {
+      "experiment_id": "training/additional/k170-096000",
+      "kind": "training",
+      "point": "k170-096000",
+      "split": "additional",
+      "run_id": "9e56aa236bb048028ee43712ad832881",
+      "checkpoint_sha256": "f65b5bba7f2924b3cf50c893bac3630026c8070b5b69ed74763b9e61db697194",
+      "inference_protocol_sha256": null,
+      "judge_commit": "895d88d4c8de54bd2c640ff6af9f0f2df569df76",
+      "original_manifest_sha256": "1b525721a0b1c3301c9b80bedc49ce8875a52df96d79661c09126c72a277156b",
+      "inference_group": "progression/training-transfer/k170-096000"
+    },
+    {
+      "experiment_id": "training/additional/k170-128000",
+      "kind": "training",
+      "point": "k170-128000",
+      "split": "additional",
+      "run_id": "cd2a30f999134ff4bc69da08d9630183",
+      "checkpoint_sha256": "d55913bb11671d18e846b30ca8b0aff92b3342e337cbe0db7061f288d3b53fae",
+      "inference_protocol_sha256": null,
+      "judge_commit": "895d88d4c8de54bd2c640ff6af9f0f2df569df76",
+      "original_manifest_sha256": "16bd3425fdc5a78760868dbe45093506443a0f087f32e51ef2d8cf0276fcd2e3",
+      "inference_group": "progression/training-transfer/k170-128000"
+    },
+    {
+      "experiment_id": "data-scale/additional/0",
+      "kind": "data-scale",
+      "point": "0",
+      "split": "additional",
+      "run_id": "301d296212a9474f89b42168633ee0be",
+      "checkpoint_sha256": "e5203d4e16987e04bacdd6f0e2f62eef1126c8184c15dd9999a5678d5a0c72b6",
+      "inference_protocol_sha256": "97fb6a5bb7441311aba3096dc4a3a14f28fcf6988da709f7e7c6029e9dca8673",
+      "judge_commit": "895d88d4c8de54bd2c640ff6af9f0f2df569df76",
+      "original_manifest_sha256": "41f0026a018b00d18702724a9d7023e18484fbbce0a11c385f656e0549ab23c4",
+      "inference_group": "scaling/data-transfer/0"
+    },
+    {
+      "experiment_id": "data-scale/main/0",
+      "kind": "data-scale",
+      "point": "0",
+      "split": "main",
+      "run_id": "4783345d6c2a4deeb1aa558b4adaa536",
+      "checkpoint_sha256": "e5203d4e16987e04bacdd6f0e2f62eef1126c8184c15dd9999a5678d5a0c72b6",
+      "inference_protocol_sha256": "97fb6a5bb7441311aba3096dc4a3a14f28fcf6988da709f7e7c6029e9dca8673",
+      "judge_commit": "895d88d4c8de54bd2c640ff6af9f0f2df569df76",
+      "original_manifest_sha256": "e889a0ca0693ce6fe0efcafcbaf7d793408029033639d86f61ac03559874081f",
+      "inference_group": "scaling/data-main/0"
+    },
+    {
+      "experiment_id": "data-scale/additional/100000",
+      "kind": "data-scale",
+      "point": "100000",
+      "split": "additional",
+      "run_id": "4d2e4116ccad4c8c9821f1700448c7e5",
+      "checkpoint_sha256": "501b9645e648a34ff12894a61c9d3b4940be3fda85dc2e0bc3ee24f6e1b36084",
+      "inference_protocol_sha256": "97fb6a5bb7441311aba3096dc4a3a14f28fcf6988da709f7e7c6029e9dca8673",
+      "judge_commit": "895d88d4c8de54bd2c640ff6af9f0f2df569df76",
+      "original_manifest_sha256": "3d1a5530d24b9aa6912389d3c1a0f8ba0690e9a2684ada8e0df843cb660733a2",
+      "inference_group": "scaling/data-transfer/100000"
+    },
+    {
+      "experiment_id": "data-scale/main/100000",
+      "kind": "data-scale",
+      "point": "100000",
+      "split": "main",
+      "run_id": "03436ef25ebd4e7aaf2e068be6fd59c2",
+      "checkpoint_sha256": "501b9645e648a34ff12894a61c9d3b4940be3fda85dc2e0bc3ee24f6e1b36084",
+      "inference_protocol_sha256": "97fb6a5bb7441311aba3096dc4a3a14f28fcf6988da709f7e7c6029e9dca8673",
+      "judge_commit": "895d88d4c8de54bd2c640ff6af9f0f2df569df76",
+      "original_manifest_sha256": "24874d11e652e5398391312b293cbeeea5947e209e2d502dd1380914cf94d866",
+      "inference_group": "scaling/data-main/100000"
+    },
+    {
+      "experiment_id": "data-scale/additional/200000",
+      "kind": "data-scale",
+      "point": "200000",
+      "split": "additional",
+      "run_id": "7204f6572e69464792ddd997a9a8fe37",
+      "checkpoint_sha256": "8b1d672a98328ac55ab3b778221b5555a4ec1ab13ad3479b479bc045b371d20a",
+      "inference_protocol_sha256": "97fb6a5bb7441311aba3096dc4a3a14f28fcf6988da709f7e7c6029e9dca8673",
+      "judge_commit": "895d88d4c8de54bd2c640ff6af9f0f2df569df76",
+      "original_manifest_sha256": "0bceecf971258eb8a292c5de387065023f37886af847d491f99ead3afbdb2a83",
+      "inference_group": "scaling/data-transfer/200000"
+    },
+    {
+      "experiment_id": "data-scale/main/200000",
+      "kind": "data-scale",
+      "point": "200000",
+      "split": "main",
+      "run_id": "a10d0a5d8075445184560237ab4834ce",
+      "checkpoint_sha256": "8b1d672a98328ac55ab3b778221b5555a4ec1ab13ad3479b479bc045b371d20a",
+      "inference_protocol_sha256": "97fb6a5bb7441311aba3096dc4a3a14f28fcf6988da709f7e7c6029e9dca8673",
+      "judge_commit": "895d88d4c8de54bd2c640ff6af9f0f2df569df76",
+      "original_manifest_sha256": "76c1c6499dbcf6eb665334b29096c5c3f4de235762dd0684d51d2f89418337e5",
+      "inference_group": "scaling/data-main/200000"
+    },
+    {
+      "experiment_id": "data-scale/additional/50000",
+      "kind": "data-scale",
+      "point": "50000",
+      "split": "additional",
+      "run_id": "d2b13153485a4c6e8418431d3a36468e",
+      "checkpoint_sha256": "da13a3d0d1aa24adaad6d59c3f9f95d41cd32b2102a90a621ecfc078ccb53212",
+      "inference_protocol_sha256": "97fb6a5bb7441311aba3096dc4a3a14f28fcf6988da709f7e7c6029e9dca8673",
+      "judge_commit": "895d88d4c8de54bd2c640ff6af9f0f2df569df76",
+      "original_manifest_sha256": "b38289984155964480d9968429cbcec42159eac9465aff324d3a5e8473572e6e",
+      "inference_group": "scaling/data-transfer/50000"
+    },
+    {
+      "experiment_id": "data-scale/main/50000",
+      "kind": "data-scale",
+      "point": "50000",
+      "split": "main",
+      "run_id": "2192f9d6d868493781b2be19c998bc1b",
+      "checkpoint_sha256": "da13a3d0d1aa24adaad6d59c3f9f95d41cd32b2102a90a621ecfc078ccb53212",
+      "inference_protocol_sha256": "97fb6a5bb7441311aba3096dc4a3a14f28fcf6988da709f7e7c6029e9dca8673",
+      "judge_commit": "895d88d4c8de54bd2c640ff6af9f0f2df569df76",
+      "original_manifest_sha256": "d7b397e36d0f01114e0bfdb641172956b4596d72867d453cfc3a1a68b80a5468",
+      "inference_group": "scaling/data-main/50000"
+    },
+    {
+      "experiment_id": "data-scale/additional/400000",
+      "kind": "data-scale",
+      "point": "400000",
+      "split": "additional",
+      "run_id": "eb87fe515977495d91c9d36293574093",
+      "checkpoint_sha256": "0191d8c7dfc0f0a124d03555221438fb2300b7cd44a8b559adc2f266935a6427",
+      "inference_protocol_sha256": "97fb6a5bb7441311aba3096dc4a3a14f28fcf6988da709f7e7c6029e9dca8673",
+      "judge_commit": "895d88d4c8de54bd2c640ff6af9f0f2df569df76",
+      "original_manifest_sha256": "e595b1d6b6c520058a73f7886525f58a226765569ced48e949ddcbfe2fdfbbfe",
+      "inference_group": "scaling/data-transfer/400000"
+    },
+    {
+      "experiment_id": "data-scale/main/400000",
+      "kind": "data-scale",
+      "point": "400000",
+      "split": "main",
+      "run_id": "b2880ab6f1164018ac61385f3fe2f00b",
+      "checkpoint_sha256": "0191d8c7dfc0f0a124d03555221438fb2300b7cd44a8b559adc2f266935a6427",
+      "inference_protocol_sha256": "97fb6a5bb7441311aba3096dc4a3a14f28fcf6988da709f7e7c6029e9dca8673",
+      "judge_commit": "895d88d4c8de54bd2c640ff6af9f0f2df569df76",
+      "original_manifest_sha256": "fbc764830eba281f20df59cf65abc072fb3a4a51d23bb6c5ce018b5fe9df3288",
+      "inference_group": "scaling/data-main/400000"
+    },
+    {
+      "experiment_id": "main/minimax-h3-local",
+      "kind": "baseline",
+      "point": null,
+      "split": "main",
+      "run_id": "f79b725f12784e53a2725d6c4e5c1be2",
+      "checkpoint_sha256": null,
+      "inference_protocol_sha256": null,
+      "judge_commit": "895d88d4c8de54bd2c640ff6af9f0f2df569df76",
+      "original_manifest_sha256": null,
+      "inference_group": "full/main/minimax-h3-local"
+    },
+    {
+      "experiment_id": "main/cosmos3-super-v2v",
+      "kind": "baseline",
+      "point": null,
+      "split": "main",
+      "run_id": "97a6704d6a234eb0bae9b8a43905187a",
+      "checkpoint_sha256": null,
+      "inference_protocol_sha256": null,
+      "judge_commit": "895d88d4c8de54bd2c640ff6af9f0f2df569df76",
+      "original_manifest_sha256": null,
+      "inference_group": "full/main/cosmos3-super-v2v"
+    },
+    {
+      "experiment_id": "main/hy-omniweaving-v2v",
+      "kind": "baseline",
+      "point": null,
+      "split": "main",
+      "run_id": "37ccfe78df22450e8f24e213d4f8439e",
+      "checkpoint_sha256": null,
+      "inference_protocol_sha256": null,
+      "judge_commit": "895d88d4c8de54bd2c640ff6af9f0f2df569df76",
+      "original_manifest_sha256": null,
+      "inference_group": "full/main/hy-omniweaving-v2v"
+    },
+    {
+      "experiment_id": "main/cosmos3-nano-v2v",
+      "kind": "baseline",
+      "point": null,
+      "split": "main",
+      "run_id": "847220c484bb49a39129b6f1e3c5ca88",
+      "checkpoint_sha256": null,
+      "inference_protocol_sha256": null,
+      "judge_commit": "895d88d4c8de54bd2c640ff6af9f0f2df569df76",
+      "original_manifest_sha256": null,
+      "inference_group": "full/main/cosmos3-nano-v2v"
+    },
+    {
+      "experiment_id": "main/wan-vace-14b-v2v",
+      "kind": "baseline",
+      "point": null,
+      "split": "main",
+      "run_id": "1dd5f515ab994867a92287b3c0fb9801",
+      "checkpoint_sha256": null,
+      "inference_protocol_sha256": null,
+      "judge_commit": "895d88d4c8de54bd2c640ff6af9f0f2df569df76",
+      "original_manifest_sha256": null,
+      "inference_group": "full/main/wan-vace-14b-v2v"
+    },
+    {
+      "experiment_id": "main/ltx-2.3-dev-v2v",
+      "kind": "baseline",
+      "point": null,
+      "split": "main",
+      "run_id": "3193f5ee19c7414cbf30c3109c09d718",
+      "checkpoint_sha256": null,
+      "inference_protocol_sha256": null,
+      "judge_commit": "895d88d4c8de54bd2c640ff6af9f0f2df569df76",
+      "original_manifest_sha256": null,
+      "inference_group": "full/main/ltx-2.3-dev-v2v"
+    },
+    {
+      "experiment_id": "main/ltx-2.3-extend-local",
+      "kind": "baseline",
+      "point": null,
+      "split": "main",
+      "run_id": "c8b44d763e6b4ddc941e756c4bfc85cc",
+      "checkpoint_sha256": null,
+      "inference_protocol_sha256": null,
+      "judge_commit": "895d88d4c8de54bd2c640ff6af9f0f2df569df76",
+      "original_manifest_sha256": null,
+      "inference_group": "full/main/ltx-2.3-extend-local"
+    },
+    {
+      "experiment_id": "closed-mini/old100/kling-o3-standard-video-edit",
+      "kind": "closed-mini",
+      "point": null,
+      "split": "mini",
+      "run_id": "000e8622730941f78c5ddaa7ffcb6c1d",
+      "checkpoint_sha256": null,
+      "inference_protocol_sha256": null,
+      "judge_commit": "895d88d4c8de54bd2c640ff6af9f0f2df569df76",
+      "original_manifest_sha256": null,
+      "inference_group": "mini/kling-o3-standard-video-edit"
+    },
+    {
+      "experiment_id": "closed-mini/old100/seedance-2.5-v2v",
+      "kind": "closed-mini",
+      "point": null,
+      "split": "mini",
+      "run_id": "889d54d135b84008a7f659694236a0e1",
+      "checkpoint_sha256": null,
+      "inference_protocol_sha256": null,
+      "judge_commit": "895d88d4c8de54bd2c640ff6af9f0f2df569df76",
+      "original_manifest_sha256": null,
+      "inference_group": "mini/seedance-2.5-v2v"
+    },
+    {
+      "experiment_id": "closed-mini/old100/gemini-omni-flash-video-edit",
+      "kind": "closed-mini",
+      "point": null,
+      "split": "mini",
+      "run_id": "cc073f8b468343d299dcf9599c9e0b6f",
+      "checkpoint_sha256": null,
+      "inference_protocol_sha256": null,
+      "judge_commit": "895d88d4c8de54bd2c640ff6af9f0f2df569df76",
+      "original_manifest_sha256": null,
+      "inference_group": "mini/gemini-omni-flash-video-edit"
+    },
+    {
+      "experiment_id": "closed-mini/old100/grok-imagine-video-extend",
+      "kind": "closed-mini",
+      "point": null,
+      "split": "mini",
+      "run_id": "7377d897c0324fca959d55aa1c3b68d5",
+      "checkpoint_sha256": null,
+      "inference_protocol_sha256": null,
+      "judge_commit": "895d88d4c8de54bd2c640ff6af9f0f2df569df76",
+      "original_manifest_sha256": null,
+      "inference_group": "mini/grok-imagine-video-extend"
+    },
+    {
+      "experiment_id": "closed-mini/added70/kling-o3-standard-video-edit",
+      "kind": "closed-mini",
+      "point": null,
+      "split": "mini",
+      "run_id": "e0603cf5e2fd4bfd86ca37c0940590a7",
+      "checkpoint_sha256": null,
+      "inference_protocol_sha256": null,
+      "judge_commit": "895d88d4c8de54bd2c640ff6af9f0f2df569df76",
+      "original_manifest_sha256": null,
+      "inference_group": "mini/kling-o3-standard-video-edit"
+    },
+    {
+      "experiment_id": "closed-mini/added70/seedance-2.5-v2v",
+      "kind": "closed-mini",
+      "point": null,
+      "split": "mini",
+      "run_id": "7f3fe16881b6409da197f25d8306426e",
+      "checkpoint_sha256": null,
+      "inference_protocol_sha256": null,
+      "judge_commit": "895d88d4c8de54bd2c640ff6af9f0f2df569df76",
+      "original_manifest_sha256": null,
+      "inference_group": "mini/seedance-2.5-v2v"
+    },
+    {
+      "experiment_id": "closed-mini/added70/gemini-omni-flash-video-edit",
+      "kind": "closed-mini",
+      "point": null,
+      "split": "mini",
+      "run_id": "3f5c9fff96544d77b6a16df7fff1d684",
+      "checkpoint_sha256": null,
+      "inference_protocol_sha256": null,
+      "judge_commit": "895d88d4c8de54bd2c640ff6af9f0f2df569df76",
+      "original_manifest_sha256": null,
+      "inference_group": "mini/gemini-omni-flash-video-edit"
+    },
+    {
+      "experiment_id": "closed-mini/added70/grok-imagine-video-extend",
+      "kind": "closed-mini",
+      "point": null,
+      "split": "mini",
+      "run_id": "a1ce72d2d3ea46d29fa23f49de9eec15",
+      "checkpoint_sha256": null,
+      "inference_protocol_sha256": null,
+      "judge_commit": "895d88d4c8de54bd2c640ff6af9f0f2df569df76",
+      "original_manifest_sha256": null,
+      "inference_group": "mini/grok-imagine-video-extend"
+    }
+  ],
+  "final_checkpoint_sha256": "f296afbb091522f8c157855360035260982db5e95b31f6269efae8c1d0934347",
+  "inference_root": "s3://omni-reason-1/releases/v1.0.0/inference/",
+  "input_scope": "Frozen paper model/experiment bindings; current document revision and publication status are not experiment identities."
+}

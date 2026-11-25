@@ -1,0 +1,429 @@
+{
+  "schema_version": "task552-gate-b-plan/1",
+  "dataset_revision": "6895fb676592f7bdb8d1b227c091c365a792c5f4",
+  "selection_note": "Eight reviewed rides. Every option set is manually curated as one nearby same-country city, one visually plausible foreign city, and one far foreign control.",
+  "places": [
+    {
+      "city": "Oakland",
+      "country": "United States",
+      "latitude": 37.8044,
+      "longitude": -122.2712
+    },
+    {
+      "city": "Berkeley",
+      "country": "United States",
+      "latitude": 37.8715,
+      "longitude": -122.273
+    },
+    {
+      "city": "San Leandro",
+      "country": "United States",
+      "latitude": 37.7249,
+      "longitude": -122.1561
+    },
+    {
+      "city": "Hayward",
+      "country": "United States",
+      "latitude": 37.6688,
+      "longitude": -122.0808
+    },
+    {
+      "city": "Palo Alto",
+      "country": "United States",
+      "latitude": 37.4419,
+      "longitude": -122.143
+    },
+    {
+      "city": "Menlo Park",
+      "country": "United States",
+      "latitude": 37.453,
+      "longitude": -122.1817
+    },
+    {
+      "city": "Antipolo",
+      "country": "Philippines",
+      "latitude": 14.5863,
+      "longitude": 121.175
+    },
+    {
+      "city": "Valenzuela",
+      "country": "Philippines",
+      "latitude": 14.7011,
+      "longitude": 120.983
+    },
+    {
+      "city": "Caloocan",
+      "country": "Philippines",
+      "latitude": 14.6507,
+      "longitude": 120.9676
+    },
+    {
+      "city": "Marilao",
+      "country": "Philippines",
+      "latitude": 14.7578,
+      "longitude": 120.9481
+    },
+    {
+      "city": "Carmona",
+      "country": "Philippines",
+      "latitude": 14.3132,
+      "longitude": 121.0576
+    },
+    {
+      "city": "Binan",
+      "country": "Philippines",
+      "latitude": 14.3036,
+      "longitude": 121.0781
+    },
+    {
+      "city": "Wellington",
+      "country": "New Zealand",
+      "latitude": -41.2866,
+      "longitude": 174.7756
+    },
+    {
+      "city": "Bengaluru",
+      "country": "India",
+      "latitude": 12.9716,
+      "longitude": 77.5946
+    },
+    {
+      "city": "Panama City",
+      "country": "Panama",
+      "latitude": 8.9824,
+      "longitude": -79.5199
+    },
+    {
+      "city": "Port Louis",
+      "country": "Mauritius",
+      "latitude": -20.1609,
+      "longitude": 57.5012
+    },
+    {
+      "city": "Singapore",
+      "country": "Singapore",
+      "latitude": 1.3521,
+      "longitude": 103.8198
+    },
+    {
+      "city": "Wuhan",
+      "country": "China",
+      "latitude": 30.5928,
+      "longitude": 114.3055
+    },
+    {
+      "city": "Kon Tum",
+      "country": "Vietnam",
+      "latitude": 14.3545,
+      "longitude": 108.0076
+    },
+    {
+      "city": "Lagos",
+      "country": "Nigeria",
+      "latitude": 6.5244,
+      "longitude": 3.3792
+    },
+    {
+      "city": "Santiago",
+      "country": "Chile",
+      "latitude": -33.4489,
+      "longitude": -70.6693
+    },
+    {
+      "city": "Auckland",
+      "country": "New Zealand",
+      "latitude": -36.8509,
+      "longitude": 174.7645
+    },
+    {
+      "city": "Chandler",
+      "country": "United States",
+      "latitude": 33.3062,
+      "longitude": -111.8413
+    },
+    {
+      "city": "Phoenix",
+      "country": "United States",
+      "latitude": 33.4484,
+      "longitude": -112.074
+    },
+    {
+      "city": "Helsinki",
+      "country": "Finland",
+      "latitude": 60.1699,
+      "longitude": 24.9384
+    },
+    {
+      "city": "Vancouver",
+      "country": "Canada",
+      "latitude": 49.2827,
+      "longitude": -123.1207
+    },
+    {
+      "city": "Nairobi",
+      "country": "Kenya",
+      "latitude": -1.2921,
+      "longitude": 36.8219
+    },
+    {
+      "city": "Quezon City",
+      "country": "Philippines",
+      "latitude": 14.676,
+      "longitude": 121.0437
+    },
+    {
+      "city": "Bandung",
+      "country": "Indonesia",
+      "latitude": -6.9175,
+      "longitude": 107.6191
+    },
+    {
+      "city": "Reykjavik",
+      "country": "Iceland",
+      "latitude": 64.1466,
+      "longitude": -21.9426
+    },
+    {
+      "city": "Ho Chi Minh City",
+      "country": "Vietnam",
+      "latitude": 10.8231,
+      "longitude": 106.6297
+    },
+    {
+      "city": "Oslo",
+      "country": "Norway",
+      "latitude": 59.9139,
+      "longitude": 10.7522
+    },
+    {
+      "city": "Hobart",
+      "country": "Australia",
+      "latitude": -42.8821,
+      "longitude": 147.3272
+    },
+    {
+      "city": "Hyderabad",
+      "country": "India",
+      "latitude": 17.385,
+      "longitude": 78.4867
+    },
+    {
+      "city": "Colombo",
+      "country": "Sri Lanka",
+      "latitude": 6.9271,
+      "longitude": 79.8612
+    },
+    {
+      "city": "Colon",
+      "country": "Panama",
+      "latitude": 9.3592,
+      "longitude": -79.9
+    },
+    {
+      "city": "San Jose",
+      "country": "Costa Rica",
+      "latitude": 9.9281,
+      "longitude": -84.0907
+    },
+    {
+      "city": "Ulaanbaatar",
+      "country": "Mongolia",
+      "latitude": 47.8864,
+      "longitude": 106.9057
+    },
+    {
+      "city": "Curepipe",
+      "country": "Mauritius",
+      "latitude": -20.3162,
+      "longitude": 57.5166
+    },
+    {
+      "city": "Durban",
+      "country": "South Africa",
+      "latitude": -29.8587,
+      "longitude": 31.0218
+    },
+    {
+      "city": "Toronto",
+      "country": "Canada",
+      "latitude": 43.6532,
+      "longitude": -79.3832
+    },
+    {
+      "city": "Hermosillo",
+      "country": "Mexico",
+      "latitude": 29.0729,
+      "longitude": -110.9559
+    }
+  ],
+  "candidates": [
+    {
+      "ride_id": 124539,
+      "canonical_city": "Chandler",
+      "canonical_country": "United States",
+      "source_city": "Chandler",
+      "source_country": "United States",
+      "distractors": {
+        "near_same_country": {
+          "city": "Phoenix",
+          "country": "United States"
+        },
+        "similar_foreign": {
+          "city": "Hermosillo",
+          "country": "Mexico"
+        },
+        "far_foreign": {
+          "city": "Helsinki",
+          "country": "Finland"
+        }
+      }
+    },
+    {
+      "ride_id": 124546,
+      "canonical_city": "Berkeley",
+      "canonical_country": "United States",
+      "source_city": "Berkeley",
+      "source_country": "United States",
+      "distractors": {
+        "near_same_country": {
+          "city": "Oakland",
+          "country": "United States"
+        },
+        "similar_foreign": {
+          "city": "Vancouver",
+          "country": "Canada"
+        },
+        "far_foreign": {
+          "city": "Nairobi",
+          "country": "Kenya"
+        }
+      }
+    },
+    {
+      "ride_id": 144242,
+      "canonical_city": "Antipolo",
+      "canonical_country": "Philippines",
+      "source_city": "Antipolo City",
+      "source_country": "Philippines",
+      "distractors": {
+        "near_same_country": {
+          "city": "Quezon City",
+          "country": "Philippines"
+        },
+        "similar_foreign": {
+          "city": "Bandung",
+          "country": "Indonesia"
+        },
+        "far_foreign": {
+          "city": "Reykjavik",
+          "country": "Iceland"
+        }
+      }
+    },
+    {
+      "ride_id": 105820,
+      "canonical_city": "Valenzuela",
+      "canonical_country": "Philippines",
+      "source_city": "Valenzuela",
+      "source_country": "Philippines",
+      "distractors": {
+        "near_same_country": {
+          "city": "Caloocan",
+          "country": "Philippines"
+        },
+        "similar_foreign": {
+          "city": "Ho Chi Minh City",
+          "country": "Vietnam"
+        },
+        "far_foreign": {
+          "city": "Oslo",
+          "country": "Norway"
+        }
+      }
+    },
+    {
+      "ride_id": 103277,
+      "canonical_city": "Wellington",
+      "canonical_country": "New Zealand",
+      "source_city": "Wellington",
+      "source_country": "New Zealand",
+      "distractors": {
+        "near_same_country": {
+          "city": "Auckland",
+          "country": "New Zealand"
+        },
+        "similar_foreign": {
+          "city": "Hobart",
+          "country": "Australia"
+        },
+        "far_foreign": {
+          "city": "Lagos",
+          "country": "Nigeria"
+        }
+      }
+    },
+    {
+      "ride_id": 111902,
+      "canonical_city": "Bengaluru",
+      "canonical_country": "India",
+      "source_city": "Bengaluru",
+      "source_country": "India",
+      "distractors": {
+        "near_same_country": {
+          "city": "Hyderabad",
+          "country": "India"
+        },
+        "similar_foreign": {
+          "city": "Colombo",
+          "country": "Sri Lanka"
+        },
+        "far_foreign": {
+          "city": "Helsinki",
+          "country": "Finland"
+        }
+      }
+    },
+    {
+      "ride_id": 106503,
+      "canonical_city": "Panama City",
+      "canonical_country": "Panama",
+      "source_city": "Panama City",
+      "source_country": "Panama",
+      "distractors": {
+        "near_same_country": {
+          "city": "Colon",
+          "country": "Panama"
+        },
+        "similar_foreign": {
+          "city": "San Jose",
+          "country": "Costa Rica"
+        },
+        "far_foreign": {
+          "city": "Ulaanbaatar",
+          "country": "Mongolia"
+        }
+      }
+    },
+    {
+      "ride_id": 144244,
+      "canonical_city": "Port Louis",
+      "canonical_country": "Mauritius",
+      "source_city": "Port Louis",
+      "source_country": "Mauritius",
+      "distractors": {
+        "near_same_country": {
+          "city": "Curepipe",
+          "country": "Mauritius"
+        },
+        "similar_foreign": {
+          "city": "Durban",
+          "country": "South Africa"
+        },
+        "far_foreign": {
+          "city": "Toronto",
+          "country": "Canada"
+        }
+      }
+    }
+  ]
+}

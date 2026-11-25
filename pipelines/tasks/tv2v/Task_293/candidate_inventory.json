@@ -1,0 +1,136 @@
+{
+  "schema_version": "task293-candidate-inventory/1",
+  "task": {
+    "id": "Task_293",
+    "name": "action_conditioned_multiview_robot_world_rollout",
+    "modality": "v2v"
+  },
+  "scope": "reviewed-bounded-eight-candidate-gate-b-frontier",
+  "source_manifest_sha256": "521584e5bc5a8c51b02d244d1e3f72039759e9d04c7f9a40585ca659b6479ad0",
+  "formal_ready": true,
+  "formal_blockers": [],
+  "candidate_count": 8,
+  "candidates": [
+    {
+      "index": 0,
+      "sample_id": "Task_293_action_conditioned_multiview_robot_world_rollout_000000000",
+      "episode_id": "690835",
+      "boundary_frame": 179,
+      "split": "publisher-task-465-bounded-gate-b",
+      "selection_stratum": "early",
+      "instruction_source": {
+        "kind": "action_config",
+        "text_pointer": "/label_info/action_config/0/action_text",
+        "start_pointer": "/label_info/action_config/0/start_frame",
+        "end_pointer": "/label_info/action_config/0/end_frame",
+        "end_semantics": "exclusive"
+      }
+    },
+    {
+      "index": 1,
+      "sample_id": "Task_293_action_conditioned_multiview_robot_world_rollout_000000001",
+      "episode_id": "690835",
+      "boundary_frame": 450,
+      "split": "publisher-task-465-bounded-gate-b",
+      "selection_stratum": "early",
+      "instruction_source": {
+        "kind": "action_config",
+        "text_pointer": "/label_info/action_config/0/action_text",
+        "start_pointer": "/label_info/action_config/0/start_frame",
+        "end_pointer": "/label_info/action_config/0/end_frame",
+        "end_semantics": "exclusive"
+      }
+    },
+    {
+      "index": 2,
+      "sample_id": "Task_293_action_conditioned_multiview_robot_world_rollout_000000002",
+      "episode_id": "690835",
+      "boundary_frame": 1000,
+      "split": "publisher-task-465-bounded-gate-b",
+      "selection_stratum": "interior",
+      "instruction_source": {
+        "kind": "action_config",
+        "text_pointer": "/label_info/action_config/2/action_text",
+        "start_pointer": "/label_info/action_config/2/start_frame",
+        "end_pointer": "/label_info/action_config/2/end_frame",
+        "end_semantics": "exclusive"
+      }
+    },
+    {
+      "index": 3,
+      "sample_id": "Task_293_action_conditioned_multiview_robot_world_rollout_000000003",
+      "episode_id": "690835",
+      "boundary_frame": 1400,
+      "split": "publisher-task-465-bounded-gate-b",
+      "selection_stratum": "interior",
+      "instruction_source": {
+        "kind": "action_config",
+        "text_pointer": "/label_info/action_config/3/action_text",
+        "start_pointer": "/label_info/action_config/3/start_frame",
+        "end_pointer": "/label_info/action_config/3/end_frame",
+        "end_semantics": "exclusive"
+      }
+    },
+    {
+      "index": 4,
+      "sample_id": "Task_293_action_conditioned_multiview_robot_world_rollout_000000004",
+      "episode_id": "690835",
+      "boundary_frame": 2091,
+      "split": "publisher-task-465-bounded-gate-b",
+      "selection_stratum": "interior",
+      "instruction_source": {
+        "kind": "action_config",
+        "text_pointer": "/label_info/action_config/5/action_text",
+        "start_pointer": "/label_info/action_config/5/start_frame",
+        "end_pointer": "/label_info/action_config/5/end_frame",
+        "end_semantics": "exclusive"
+      }
+    },
+    {
+      "index": 5,
+      "sample_id": "Task_293_action_conditioned_multiview_robot_world_rollout_000000005",
+      "episode_id": "690835",
+      "boundary_frame": 2585,
+      "split": "publisher-task-465-bounded-gate-b",
+      "selection_stratum": "interior",
+      "instruction_source": {
+        "kind": "action_config",
+        "text_pointer": "/label_info/action_config/7/action_text",
+        "start_pointer": "/label_info/action_config/7/start_frame",
+        "end_pointer": "/label_info/action_config/7/end_frame",
+        "end_semantics": "exclusive"
+      }
+    },
+    {
+      "index": 6,
+      "sample_id": "Task_293_action_conditioned_multiview_robot_world_rollout_000000006",
+      "episode_id": "690835",
+      "boundary_frame": 3078,
+      "split": "publisher-task-465-bounded-gate-b",
+      "selection_stratum": "late",
+      "instruction_source": {
+        "kind": "action_config",
+        "text_pointer": "/label_info/action_config/8/action_text",
+        "start_pointer": "/label_info/action_config/8/start_frame",
+        "end_pointer": "/label_info/action_config/8/end_frame",
+        "end_semantics": "exclusive"
+      }
+    },
+    {
+      "index": 7,
+      "sample_id": "Task_293_action_conditioned_multiview_robot_world_rollout_000000007",
+      "episode_id": "690835",
+      "boundary_frame": 3250,
+      "split": "publisher-task-465-bounded-gate-b",
+      "selection_stratum": "late",
+      "instruction_source": {
+        "kind": "action_config",
+        "text_pointer": "/label_info/action_config/8/action_text",
+        "start_pointer": "/label_info/action_config/8/start_frame",
+        "end_pointer": "/label_info/action_config/8/end_frame",
+        "end_semantics": "exclusive"
+      }
+    }
+  ],
+  "candidate_inventory_sha256": "42e46040777c6c28d912222d68fa275d42a49443820b3f9905597989b76ab2b7"
+}

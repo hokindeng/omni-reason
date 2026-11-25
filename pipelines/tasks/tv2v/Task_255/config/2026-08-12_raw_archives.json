@@ -1,0 +1,85 @@
+{
+  "schema": "task255-raw-archive-inventory/1",
+  "bucket": "__OMNI_TV2V_BUCKET__",
+  "region": "us-east-2",
+  "base_key": "raw/taxonomy/Task_255_vehicle_motion_state_annotation_data-pipeline/official/v1.0-trainval/archives/",
+  "archives": [
+    {
+      "name": "v1.0-trainval_meta.tgz",
+      "mode": "metadata",
+      "bytes": 461678030,
+      "sha256": "db48746b10e3544d5ef619eaa3d687e3960626fe1b4422ed856711da5aa7325b",
+      "version_id": "xzWP4ym4K4iE_EiBhiJnZLJ.hbiHQkm6"
+    },
+    {
+      "name": "v1.0-trainval01_blobs_camera.tgz",
+      "mode": "camera_front",
+      "bytes": 17590765342,
+      "sha256": "71e529dd764fd3176b62fc2e069eff85c7f3f60440033a5ac7a1558994938393",
+      "version_id": "LpbZ2kkF.PQ80_OTuJAHoujZ3Z_xj9dz"
+    },
+    {
+      "name": "v1.0-trainval02_blobs_camera.tgz",
+      "mode": "camera_front",
+      "bytes": 16512734591,
+      "sha256": "e9f624295316a8d73ce01fe38333af741927ccb67e7d85c58f1162ff4a9d9cbb",
+      "version_id": "WWPgKoknalyxkE48Gal10jG7eN48GuNp"
+    },
+    {
+      "name": "v1.0-trainval03_blobs_camera.tgz",
+      "mode": "camera_front",
+      "bytes": 16599534206,
+      "sha256": "15af91f64049109f5f9a55a2b361a168f10e5331a8dca86d6bce257e2555eddd",
+      "version_id": "ucxg7DC.nXE3uoubCuBlEPPKiMnJv5ey"
+    },
+    {
+      "name": "v1.0-trainval04_blobs_camera.tgz",
+      "mode": "camera_front",
+      "bytes": 17820165067,
+      "sha256": "c2a1374fd72b45395946294a134458a1c843b926fa89021a08fe87655c61c9e3",
+      "version_id": "AEPHDlYfUqE21RFuxTRUSOkbJtAFApST"
+    },
+    {
+      "name": "v1.0-trainval05_blobs_camera.tgz",
+      "mode": "camera_front",
+      "bytes": 14852318156,
+      "sha256": "7258ce4fe0fd9436878448ccd6734c8170d1115dd5dee06db231d83ac2d8ee9b",
+      "version_id": "e.m.zMGB1soip40cTlf4maajJV5kEsZX"
+    },
+    {
+      "name": "v1.0-trainval06_blobs_camera.tgz",
+      "mode": "camera_front",
+      "bytes": 14477516576,
+      "sha256": "0425fa5b7e924977a100ea2b42391c98bf79b3bd4b9a70a7ef81defb45e77527",
+      "version_id": "624XCUXL_qAhqTwU_zAGiJRmR9fmgdPy"
+    },
+    {
+      "name": "v1.0-trainval07_blobs_camera.tgz",
+      "mode": "camera_front",
+      "bytes": 16065659931,
+      "sha256": "9ba043bd1041795840aac85097b91deb169c84d340b3a32bf51d81143b44cbb7",
+      "version_id": "KTpoelvEw8bvkhle4fi_LIoXtZUHHAtG"
+    },
+    {
+      "name": "v1.0-trainval08_blobs_camera.tgz",
+      "mode": "camera_front",
+      "bytes": 16743348010,
+      "sha256": "9cd40fc6c07a610a4ab297f8c489037ca11aa63a886da35b831cac9d0aba908d",
+      "version_id": "bfst82gCVMH7J3mhGCbTiqdsn1f0a6og"
+    },
+    {
+      "name": "v1.0-trainval09_blobs_camera.tgz",
+      "mode": "camera_front",
+      "bytes": 19302674331,
+      "sha256": "c2b87e49b37ac57dd7b1a83dd5f6b609c2b8227eadc9185c3e2a6e90dc98fc1a",
+      "version_id": "nlBMIUp1MNukTwopkxCkoSWvIdrOCgvm"
+    },
+    {
+      "name": "v1.0-trainval10_blobs_camera.tgz",
+      "mode": "camera_front",
+      "bytes": 27323394106,
+      "sha256": "1038a6204633067310b894da3793bca0a39f758fee039d22cf91a34757cbc89a",
+      "version_id": "l4lh..3l2xB85mgG6zZCopgyvAQdtNhj"
+    }
+  ]
+}

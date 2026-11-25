@@ -1,0 +1,3950 @@
+[
+  {
+    "split": "train",
+    "date": "2023-03-01",
+    "complete": false,
+    "abi": {
+      "prefix": "ABI-L1b-RadC/2023/060/",
+      "count": 288,
+      "bytes": 1352559310,
+      "first_key": "ABI-L1b-RadC/2023/060/00/OR_ABI-L1b-RadC-M6C13_G16_s20230600001174_e20230600003559_c20230600004022.nc",
+      "last_key": "ABI-L1b-RadC/2023/060/23/OR_ABI-L1b-RadC-M6C13_G16_s20230602356175_e20230602358560_c20230602359037.nc",
+      "missing_slots": [],
+      "unexpected_slots": [],
+      "duplicate_slots": []
+    },
+    "glm": {
+      "prefix": "GLM-L2-LCFA/2023/060/",
+      "count": 3965,
+      "bytes": 1541987362,
+      "first_key": "GLM-L2-LCFA/2023/060/00/OR_GLM-L2-LCFA_G16_s20230600000000_e20230600000200_c20230600000227.nc",
+      "last_key": "GLM-L2-LCFA/2023/060/23/OR_GLM-L2-LCFA_G16_s20230602359400_e20230610000000_c20230610000017.nc",
+      "missing_start_count": 355,
+      "missing_start_first": "2023-03-01T05:56:00+00:00",
+      "unexpected_start_count": 0,
+      "unexpected_start_first": null
+    },
+    "inventory_digest": "381420c520c788593d25dff01f1d2640b07bb6ec9e4dd592e4c8142ea33d8404"
+  },
+  {
+    "split": "train",
+    "date": "2023-03-02",
+    "complete": true,
+    "abi": {
+      "prefix": "ABI-L1b-RadC/2023/061/",
+      "count": 288,
+      "bytes": 1363585134,
+      "first_key": "ABI-L1b-RadC/2023/061/00/OR_ABI-L1b-RadC-M6C13_G16_s20230610001175_e20230610003560_c20230610004049.nc",
+      "last_key": "ABI-L1b-RadC/2023/061/23/OR_ABI-L1b-RadC-M6C13_G16_s20230612356175_e20230612358560_c20230612358597.nc",
+      "missing_slots": [],
+      "unexpected_slots": [],
+      "duplicate_slots": []
+    },
+    "glm": {
+      "prefix": "GLM-L2-LCFA/2023/061/",
+      "count": 4320,
+      "bytes": 1895250613,
+      "first_key": "GLM-L2-LCFA/2023/061/00/OR_GLM-L2-LCFA_G16_s20230610000000_e20230610000200_c20230610000212.nc",
+      "last_key": "GLM-L2-LCFA/2023/061/23/OR_GLM-L2-LCFA_G16_s20230612359400_e20230620000000_c20230620000020.nc",
+      "missing_start_count": 0,
+      "missing_start_first": null,
+      "unexpected_start_count": 0,
+      "unexpected_start_first": null
+    },
+    "inventory_digest": "8b168bea0e63e879badecb65d4b62dea398df36f438efe1fd9c813ae9b79e7e8"
+  },
+  {
+    "split": "train",
+    "date": "2023-03-03",
+    "complete": false,
+    "abi": {
+      "prefix": "ABI-L1b-RadC/2023/062/",
+      "count": 288,
+      "bytes": 1339092500,
+      "first_key": "ABI-L1b-RadC/2023/062/00/OR_ABI-L1b-RadC-M6C13_G16_s20230620001175_e20230620003562_c20230620004007.nc",
+      "last_key": "ABI-L1b-RadC/2023/062/23/OR_ABI-L1b-RadC-M6C13_G16_s20230622356176_e20230622358561_c20230622359046.nc",
+      "missing_slots": [],
+      "unexpected_slots": [],
+      "duplicate_slots": []
+    },
+    "glm": {
+      "prefix": "GLM-L2-LCFA/2023/062/",
+      "count": 4310,
+      "bytes": 1463119493,
+      "first_key": "GLM-L2-LCFA/2023/062/00/OR_GLM-L2-LCFA_G16_s20230620000000_e20230620000200_c20230620000217.nc",
+      "last_key": "GLM-L2-LCFA/2023/062/23/OR_GLM-L2-LCFA_G16_s20230622359400_e20230630000000_c20230630000015.nc",
+      "missing_start_count": 10,
+      "missing_start_first": "2023-03-03T17:10:00+00:00",
+      "unexpected_start_count": 0,
+      "unexpected_start_first": null
+    },
+    "inventory_digest": "833965802914ba65159a3fa3fc79801caafe75f57b23b7cac01adcf7860c6c66"
+  },
+  {
+    "split": "train",
+    "date": "2023-03-04",
+    "complete": false,
+    "abi": {
+      "prefix": "ABI-L1b-RadC/2023/063/",
+      "count": 283,
+      "bytes": 1311807536,
+      "first_key": "ABI-L1b-RadC/2023/063/00/OR_ABI-L1b-RadC-M6C13_G16_s20230630001176_e20230630003563_c20230630003599.nc",
+      "last_key": "ABI-L1b-RadC/2023/063/23/OR_ABI-L1b-RadC-M6C13_G16_s20230632356170_e20230632358557_c20230632359018.nc",
+      "missing_slots": [
+        134,
+        135,
+        192,
+        193,
+        205
+      ],
+      "unexpected_slots": [],
+      "duplicate_slots": []
+    },
+    "glm": {
+      "prefix": "GLM-L2-LCFA/2023/063/",
+      "count": 4303,
+      "bytes": 1303253716,
+      "first_key": "GLM-L2-LCFA/2023/063/00/OR_GLM-L2-LCFA_G16_s20230630000000_e20230630000200_c20230630000214.nc",
+      "last_key": "GLM-L2-LCFA/2023/063/23/OR_GLM-L2-LCFA_G16_s20230632359400_e20230640000000_c20230640000017.nc",
+      "missing_start_count": 17,
+      "missing_start_first": "2023-03-04T17:08:00+00:00",
+      "unexpected_start_count": 0,
+      "unexpected_start_first": null
+    },
+    "inventory_digest": "b985be96447291793d35d9b7bb9019bc2140b3200a74310c91c3cea5e2931cc8"
+  },
+  {
+    "split": "train",
+    "date": "2023-03-05",
+    "complete": false,
+    "abi": {
+      "prefix": "ABI-L1b-RadC/2023/064/",
+      "count": 287,
+      "bytes": 1340803800,
+      "first_key": "ABI-L1b-RadC/2023/064/00/OR_ABI-L1b-RadC-M6C13_G16_s20230640001170_e20230640003557_c20230640004036.nc",
+      "last_key": "ABI-L1b-RadC/2023/064/23/OR_ABI-L1b-RadC-M6C13_G16_s20230642356170_e20230642358558_c20230642359053.nc",
+      "missing_slots": [
+        205
+      ],
+      "unexpected_slots": [],
+      "duplicate_slots": []
+    },
+    "glm": {
+      "prefix": "GLM-L2-LCFA/2023/064/",
+      "count": 4302,
+      "bytes": 1216241031,
+      "first_key": "GLM-L2-LCFA/2023/064/00/OR_GLM-L2-LCFA_G16_s20230640000000_e20230640000200_c20230640000216.nc",
+      "last_key": "GLM-L2-LCFA/2023/064/23/OR_GLM-L2-LCFA_G16_s20230642359400_e20230650000000_c20230650000024.nc",
+      "missing_start_count": 18,
+      "missing_start_first": "2023-03-05T17:07:20+00:00",
+      "unexpected_start_count": 0,
+      "unexpected_start_first": null
+    },
+    "inventory_digest": "a40a9ad03163a31626da3ab5ccbf381432e360a25b8a847877b6c05ab9497f59"
+  },
+  {
+    "split": "train",
+    "date": "2023-03-06",
+    "complete": false,
+    "abi": {
+      "prefix": "ABI-L1b-RadC/2023/065/",
+      "count": 287,
+      "bytes": 1355493500,
+      "first_key": "ABI-L1b-RadC/2023/065/00/OR_ABI-L1b-RadC-M6C13_G16_s20230650001170_e20230650003563_c20230650003595.nc",
+      "last_key": "ABI-L1b-RadC/2023/065/23/OR_ABI-L1b-RadC-M6C13_G16_s20230652356171_e20230652358556_c20230652359025.nc",
+      "missing_slots": [
+        205
+      ],
+      "unexpected_slots": [],
+      "duplicate_slots": []
+    },
+    "glm": {
+      "prefix": "GLM-L2-LCFA/2023/065/",
+      "count": 4305,
+      "bytes": 1441286280,
+      "first_key": "GLM-L2-LCFA/2023/065/00/OR_GLM-L2-LCFA_G16_s20230650000000_e20230650000200_c20230650000219.nc",
+      "last_key": "GLM-L2-LCFA/2023/065/23/OR_GLM-L2-LCFA_G16_s20230652359400_e20230660000000_c20230660000021.nc",
+      "missing_start_count": 15,
+      "missing_start_first": "2023-03-06T17:08:00+00:00",
+      "unexpected_start_count": 0,
+      "unexpected_start_first": null
+    },
+    "inventory_digest": "3ca24b921d562b9dbbf05cd00272734f4bd195aad1175975b72a1ff19a2843d0"
+  },
+  {
+    "split": "train",
+    "date": "2023-03-07",
+    "complete": false,
+    "abi": {
+      "prefix": "ABI-L1b-RadC/2023/066/",
+      "count": 288,
+      "bytes": 1359808779,
+      "first_key": "ABI-L1b-RadC/2023/066/00/OR_ABI-L1b-RadC-M6C13_G16_s20230660001171_e20230660003557_c20230660004005.nc",
+      "last_key": "ABI-L1b-RadC/2023/066/23/OR_ABI-L1b-RadC-M6C13_G16_s20230662356171_e20230662358558_c20230662359012.nc",
+      "missing_slots": [],
+      "unexpected_slots": [],
+      "duplicate_slots": []
+    },
+    "glm": {
+      "prefix": "GLM-L2-LCFA/2023/066/",
+      "count": 4319,
+      "bytes": 2061083873,
+      "first_key": "GLM-L2-LCFA/2023/066/00/OR_GLM-L2-LCFA_G16_s20230660000000_e20230660000200_c20230660000223.nc",
+      "last_key": "GLM-L2-LCFA/2023/066/23/OR_GLM-L2-LCFA_G16_s20230662359400_e20230670000000_c20230670000022.nc",
+      "missing_start_count": 1,
+      "missing_start_first": "2023-03-07T18:59:40+00:00",
+      "unexpected_start_count": 0,
+      "unexpected_start_first": null
+    },
+    "inventory_digest": "eac5cd5e7af7fa01bde205451b290e7e4a291fad3502de991e3257f8c16a0504"
+  },
+  {
+    "split": "train",
+    "date": "2023-03-08",
+    "complete": false,
+    "abi": {
+      "prefix": "ABI-L1b-RadC/2023/067/",
+      "count": 277,
+      "bytes": 1348567521,
+      "first_key": "ABI-L1b-RadC/2023/067/00/OR_ABI-L1b-RadC-M6C13_G16_s20230670001171_e20230670003558_c20230670003599.nc",
+      "last_key": "ABI-L1b-RadC/2023/067/23/OR_ABI-L1b-RadC-M6C13_G16_s20230672356171_e20230672358558_c20230672358584.nc",
+      "missing_slots": [
+        197,
+        198,
+        199,
+        200,
+        201,
+        202,
+        203,
+        204,
+        205,
+        206,
+        207
+      ],
+      "unexpected_slots": [],
+      "duplicate_slots": []
+    },
+    "glm": {
+      "prefix": "GLM-L2-LCFA/2023/067/",
+      "count": 4111,
+      "bytes": 1219636314,
+      "first_key": "GLM-L2-LCFA/2023/067/00/OR_GLM-L2-LCFA_G16_s20230670000000_e20230670000200_c20230670000223.nc",
+      "last_key": "GLM-L2-LCFA/2023/067/23/OR_GLM-L2-LCFA_G16_s20230672359400_e20230680000000_c20230680000024.nc",
+      "missing_start_count": 209,
+      "missing_start_first": "2023-03-08T05:48:00+00:00",
+      "unexpected_start_count": 0,
+      "unexpected_start_first": null
+    },
+    "inventory_digest": "8fb2ebc3e8e8a49204f6fbade8dbe44094b329402840bfe182544c0c272d15a1"
+  },
+  {
+    "split": "train",
+    "date": "2023-03-09",
+    "complete": true,
+    "abi": {
+      "prefix": "ABI-L1b-RadC/2023/068/",
+      "count": 288,
+      "bytes": 1429066077,
+      "first_key": "ABI-L1b-RadC/2023/068/00/OR_ABI-L1b-RadC-M6C13_G16_s20230680001171_e20230680003560_c20230680004035.nc",
+      "last_key": "ABI-L1b-RadC/2023/068/23/OR_ABI-L1b-RadC-M6C13_G16_s20230682356172_e20230682358556_c20230682359039.nc",
+      "missing_slots": [],
+      "unexpected_slots": [],
+      "duplicate_slots": []
+    },
+    "glm": {
+      "prefix": "GLM-L2-LCFA/2023/068/",
+      "count": 4320,
+      "bytes": 1432339051,
+      "first_key": "GLM-L2-LCFA/2023/068/00/OR_GLM-L2-LCFA_G16_s20230680000000_e20230680000200_c20230680000218.nc",
+      "last_key": "GLM-L2-LCFA/2023/068/23/OR_GLM-L2-LCFA_G16_s20230682359400_e20230690000000_c20230690000020.nc",
+      "missing_start_count": 0,
+      "missing_start_first": null,
+      "unexpected_start_count": 0,
+      "unexpected_start_first": null
+    },
+    "inventory_digest": "d87ddf6211f9067a61aafc73c6603d914c978f08c7aa16e9bf80e3e32b215222"
+  },
+  {
+    "split": "train",
+    "date": "2023-03-10",
+    "complete": true,
+    "abi": {
+      "prefix": "ABI-L1b-RadC/2023/069/",
+      "count": 288,
+      "bytes": 1391545647,
+      "first_key": "ABI-L1b-RadC/2023/069/00/OR_ABI-L1b-RadC-M6C13_G16_s20230690001172_e20230690003557_c20230690004007.nc",
+      "last_key": "ABI-L1b-RadC/2023/069/23/OR_ABI-L1b-RadC-M6C13_G16_s20230692356172_e20230692358558_c20230692359002.nc",
+      "missing_slots": [],
+      "unexpected_slots": [],
+      "duplicate_slots": []
+    },
+    "glm": {
+      "prefix": "GLM-L2-LCFA/2023/069/",
+      "count": 4320,
+      "bytes": 1260489679,
+      "first_key": "GLM-L2-LCFA/2023/069/00/OR_GLM-L2-LCFA_G16_s20230690000000_e20230690000200_c20230690000214.nc",
+      "last_key": "GLM-L2-LCFA/2023/069/23/OR_GLM-L2-LCFA_G16_s20230692359400_e20230700000000_c20230700000022.nc",
+      "missing_start_count": 0,
+      "missing_start_first": null,
+      "unexpected_start_count": 0,
+      "unexpected_start_first": null
+    },
+    "inventory_digest": "87321ede7f68c6fc8c6d7e222a18800b956fe2b6f5257ea6ebb744ec3e027765"
+  },
+  {
+    "split": "train",
+    "date": "2023-03-11",
+    "complete": true,
+    "abi": {
+      "prefix": "ABI-L1b-RadC/2023/070/",
+      "count": 288,
+      "bytes": 1365687593,
+      "first_key": "ABI-L1b-RadC/2023/070/00/OR_ABI-L1b-RadC-M6C13_G16_s20230700001172_e20230700003560_c20230700004045.nc",
+      "last_key": "ABI-L1b-RadC/2023/070/23/OR_ABI-L1b-RadC-M6C13_G16_s20230702356172_e20230702358558_c20230702359035.nc",
+      "missing_slots": [],
+      "unexpected_slots": [],
+      "duplicate_slots": []
+    },
+    "glm": {
+      "prefix": "GLM-L2-LCFA/2023/070/",
+      "count": 4320,
+      "bytes": 1258060121,
+      "first_key": "GLM-L2-LCFA/2023/070/00/OR_GLM-L2-LCFA_G16_s20230700000000_e20230700000200_c20230700000216.nc",
+      "last_key": "GLM-L2-LCFA/2023/070/23/OR_GLM-L2-LCFA_G16_s20230702359400_e20230710000000_c20230710000019.nc",
+      "missing_start_count": 0,
+      "missing_start_first": null,
+      "unexpected_start_count": 0,
+      "unexpected_start_first": null
+    },
+    "inventory_digest": "a7f50cdbcc3863b4dee5166d5b2f4fc5d4bf110721897c972b3ea59b97091238"
+  },
+  {
+    "split": "train",
+    "date": "2023-03-12",
+    "complete": true,
+    "abi": {
+      "prefix": "ABI-L1b-RadC/2023/071/",
+      "count": 288,
+      "bytes": 1332872820,
+      "first_key": "ABI-L1b-RadC/2023/071/00/OR_ABI-L1b-RadC-M6C13_G16_s20230710001172_e20230710003560_c20230710004038.nc",
+      "last_key": "ABI-L1b-RadC/2023/071/23/OR_ABI-L1b-RadC-M6C13_G16_s20230712356173_e20230712358561_c20230712359036.nc",
+      "missing_slots": [],
+      "unexpected_slots": [],
+      "duplicate_slots": []
+    },
+    "glm": {
+      "prefix": "GLM-L2-LCFA/2023/071/",
+      "count": 4320,
+      "bytes": 1431978564,
+      "first_key": "GLM-L2-LCFA/2023/071/00/OR_GLM-L2-LCFA_G16_s20230710000000_e20230710000200_c20230710000221.nc",
+      "last_key": "GLM-L2-LCFA/2023/071/23/OR_GLM-L2-LCFA_G16_s20230712359400_e20230720000000_c20230720000020.nc",
+      "missing_start_count": 0,
+      "missing_start_first": null,
+      "unexpected_start_count": 0,
+      "unexpected_start_first": null
+    },
+    "inventory_digest": "fd80bc497c8e9dae61f5ea91f3b675059ba668fdb3c78ea37075cb1bb5462a96"
+  },
+  {
+    "split": "train",
+    "date": "2023-03-13",
+    "complete": true,
+    "abi": {
+      "prefix": "ABI-L1b-RadC/2023/072/",
+      "count": 288,
+      "bytes": 1321267240,
+      "first_key": "ABI-L1b-RadC/2023/072/00/OR_ABI-L1b-RadC-M6C13_G16_s20230720001173_e20230720003560_c20230720004029.nc",
+      "last_key": "ABI-L1b-RadC/2023/072/23/OR_ABI-L1b-RadC-M6C13_G16_s20230722356173_e20230722358558_c20230722359036.nc",
+      "missing_slots": [],
+      "unexpected_slots": [],
+      "duplicate_slots": []
+    },
+    "glm": {
+      "prefix": "GLM-L2-LCFA/2023/072/",
+      "count": 4320,
+      "bytes": 1721853250,
+      "first_key": "GLM-L2-LCFA/2023/072/00/OR_GLM-L2-LCFA_G16_s20230720000000_e20230720000200_c20230720000213.nc",
+      "last_key": "GLM-L2-LCFA/2023/072/23/OR_GLM-L2-LCFA_G16_s20230722359400_e20230730000000_c20230730000021.nc",
+      "missing_start_count": 0,
+      "missing_start_first": null,
+      "unexpected_start_count": 0,
+      "unexpected_start_first": null
+    },
+    "inventory_digest": "b17a493db723bf8ec68740e52210e41f5ee7c2d0c988800d51700b91e11a1b0e"
+  },
+  {
+    "split": "train",
+    "date": "2023-03-14",
+    "complete": true,
+    "abi": {
+      "prefix": "ABI-L1b-RadC/2023/073/",
+      "count": 288,
+      "bytes": 1362882627,
+      "first_key": "ABI-L1b-RadC/2023/073/00/OR_ABI-L1b-RadC-M6C13_G16_s20230730001173_e20230730003558_c20230730004064.nc",
+      "last_key": "ABI-L1b-RadC/2023/073/23/OR_ABI-L1b-RadC-M6C13_G16_s20230732356174_e20230732358558_c20230732359050.nc",
+      "missing_slots": [],
+      "unexpected_slots": [],
+      "duplicate_slots": []
+    },
+    "glm": {
+      "prefix": "GLM-L2-LCFA/2023/073/",
+      "count": 4320,
+      "bytes": 2183980315,
+      "first_key": "GLM-L2-LCFA/2023/073/00/OR_GLM-L2-LCFA_G16_s20230730000000_e20230730000200_c20230730000216.nc",
+      "last_key": "GLM-L2-LCFA/2023/073/23/OR_GLM-L2-LCFA_G16_s20230732359400_e20230740000000_c20230740000022.nc",
+      "missing_start_count": 0,
+      "missing_start_first": null,
+      "unexpected_start_count": 0,
+      "unexpected_start_first": null
+    },
+    "inventory_digest": "f535580cf575bf7ec35667e813b69e45afd0e34424e1f5a7896f8f93bd7c39fc"
+  },
+  {
+    "split": "train",
+    "date": "2023-03-15",
+    "complete": false,
+    "abi": {
+      "prefix": "ABI-L1b-RadC/2023/074/",
+      "count": 288,
+      "bytes": 1405920154,
+      "first_key": "ABI-L1b-RadC/2023/074/00/OR_ABI-L1b-RadC-M6C13_G16_s20230740001174_e20230740003559_c20230740004029.nc",
+      "last_key": "ABI-L1b-RadC/2023/074/23/OR_ABI-L1b-RadC-M6C13_G16_s20230742356174_e20230742358562_c20230742359048.nc",
+      "missing_slots": [],
+      "unexpected_slots": [],
+      "duplicate_slots": []
+    },
+    "glm": {
+      "prefix": "GLM-L2-LCFA/2023/074/",
+      "count": 4319,
+      "bytes": 1879429548,
+      "first_key": "GLM-L2-LCFA/2023/074/00/OR_GLM-L2-LCFA_G16_s20230740000000_e20230740000200_c20230740000219.nc",
+      "last_key": "GLM-L2-LCFA/2023/074/23/OR_GLM-L2-LCFA_G16_s20230742359400_e20230750000000_c20230750000019.nc",
+      "missing_start_count": 1,
+      "missing_start_first": "2023-03-15T14:03:40+00:00",
+      "unexpected_start_count": 0,
+      "unexpected_start_first": null
+    },
+    "inventory_digest": "ea1494e791241d394ba51e07d30d59f0c8f92c021e09a9fecb3dda0f55267e59"
+  },
+  {
+    "split": "train",
+    "date": "2023-03-16",
+    "complete": true,
+    "abi": {
+      "prefix": "ABI-L1b-RadC/2023/075/",
+      "count": 288,
+      "bytes": 1417638166,
+      "first_key": "ABI-L1b-RadC/2023/075/00/OR_ABI-L1b-RadC-M6C13_G16_s20230750001174_e20230750003563_c20230750004042.nc",
+      "last_key": "ABI-L1b-RadC/2023/075/23/OR_ABI-L1b-RadC-M6C13_G16_s20230752356174_e20230752358560_c20230752359001.nc",
+      "missing_slots": [],
+      "unexpected_slots": [],
+      "duplicate_slots": []
+    },
+    "glm": {
+      "prefix": "GLM-L2-LCFA/2023/075/",
+      "count": 4320,
+      "bytes": 1239123312,
+      "first_key": "GLM-L2-LCFA/2023/075/00/OR_GLM-L2-LCFA_G16_s20230750000000_e20230750000200_c20230750000219.nc",
+      "last_key": "GLM-L2-LCFA/2023/075/23/OR_GLM-L2-LCFA_G16_s20230752359400_e20230760000000_c20230760000022.nc",
+      "missing_start_count": 0,
+      "missing_start_first": null,
+      "unexpected_start_count": 0,
+      "unexpected_start_first": null
+    },
+    "inventory_digest": "7ccdf82e60cd1ef4377e615f920b1176bee8103417422118fc410ad72290012d"
+  },
+  {
+    "split": "train",
+    "date": "2023-03-17",
+    "complete": true,
+    "abi": {
+      "prefix": "ABI-L1b-RadC/2023/076/",
+      "count": 288,
+      "bytes": 1375400244,
+      "first_key": "ABI-L1b-RadC/2023/076/00/OR_ABI-L1b-RadC-M6C13_G16_s20230760001174_e20230760003559_c20230760004023.nc",
+      "last_key": "ABI-L1b-RadC/2023/076/23/OR_ABI-L1b-RadC-M6C13_G16_s20230762356175_e20230762358561_c20230762359034.nc",
+      "missing_slots": [],
+      "unexpected_slots": [],
+      "duplicate_slots": []
+    },
+    "glm": {
+      "prefix": "GLM-L2-LCFA/2023/076/",
+      "count": 4320,
+      "bytes": 1711628619,
+      "first_key": "GLM-L2-LCFA/2023/076/00/OR_GLM-L2-LCFA_G16_s20230760000000_e20230760000200_c20230760000219.nc",
+      "last_key": "GLM-L2-LCFA/2023/076/23/OR_GLM-L2-LCFA_G16_s20230762359400_e20230770000000_c20230770000018.nc",
+      "missing_start_count": 0,
+      "missing_start_first": null,
+      "unexpected_start_count": 0,
+      "unexpected_start_first": null
+    },
+    "inventory_digest": "2ae519b2add185d54a315e390607a3725e8690a8601bc63c1fb1d8df522ff22e"
+  },
+  {
+    "split": "train",
+    "date": "2023-03-18",
+    "complete": false,
+    "abi": {
+      "prefix": "ABI-L1b-RadC/2023/077/",
+      "count": 286,
+      "bytes": 1392891474,
+      "first_key": "ABI-L1b-RadC/2023/077/00/OR_ABI-L1b-RadC-M6C13_G16_s20230770001175_e20230770003560_c20230770004044.nc",
+      "last_key": "ABI-L1b-RadC/2023/077/23/OR_ABI-L1b-RadC-M6C13_G16_s20230772356170_e20230772358557_c20230772358583.nc",
+      "missing_slots": [
+        134,
+        135
+      ],
+      "unexpected_slots": [],
+      "duplicate_slots": []
+    },
+    "glm": {
+      "prefix": "GLM-L2-LCFA/2023/077/",
+      "count": 4320,
+      "bytes": 2017680506,
+      "first_key": "GLM-L2-LCFA/2023/077/00/OR_GLM-L2-LCFA_G16_s20230770000000_e20230770000200_c20230770000214.nc",
+      "last_key": "GLM-L2-LCFA/2023/077/23/OR_GLM-L2-LCFA_G16_s20230772359400_e20230780000000_c20230780000019.nc",
+      "missing_start_count": 0,
+      "missing_start_first": null,
+      "unexpected_start_count": 0,
+      "unexpected_start_first": null
+    },
+    "inventory_digest": "89dc35681156d228ac201d20744c056843d066978e05c572295a18dd41de1a8a"
+  },
+  {
+    "split": "train",
+    "date": "2023-03-19",
+    "complete": true,
+    "abi": {
+      "prefix": "ABI-L1b-RadC/2023/078/",
+      "count": 288,
+      "bytes": 1411437529,
+      "first_key": "ABI-L1b-RadC/2023/078/00/OR_ABI-L1b-RadC-M6C13_G16_s20230780001170_e20230780003556_c20230780004047.nc",
+      "last_key": "ABI-L1b-RadC/2023/078/23/OR_ABI-L1b-RadC-M6C13_G16_s20230782356170_e20230782358557_c20230782359003.nc",
+      "missing_slots": [],
+      "unexpected_slots": [],
+      "duplicate_slots": []
+    },
+    "glm": {
+      "prefix": "GLM-L2-LCFA/2023/078/",
+      "count": 4320,
+      "bytes": 1869548086,
+      "first_key": "GLM-L2-LCFA/2023/078/00/OR_GLM-L2-LCFA_G16_s20230780000000_e20230780000200_c20230780000216.nc",
+      "last_key": "GLM-L2-LCFA/2023/078/23/OR_GLM-L2-LCFA_G16_s20230782359400_e20230790000000_c20230790000023.nc",
+      "missing_start_count": 0,
+      "missing_start_first": null,
+      "unexpected_start_count": 0,
+      "unexpected_start_first": null
+    },
+    "inventory_digest": "9fe3736bced9c24e326fe1a321343dc228296b802a133ea97b8ea1c6995c08bf"
+  },
+  {
+    "split": "train",
+    "date": "2023-03-20",
+    "complete": false,
+    "abi": {
+      "prefix": "ABI-L1b-RadC/2023/079/",
+      "count": 280,
+      "bytes": 1357964503,
+      "first_key": "ABI-L1b-RadC/2023/079/00/OR_ABI-L1b-RadC-M6C13_G16_s20230790001170_e20230790003561_c20230790004003.nc",
+      "last_key": "ABI-L1b-RadC/2023/079/23/OR_ABI-L1b-RadC-M6C13_G16_s20230792356164_e20230792358551_c20230792358579.nc",
+      "missing_slots": [
+        186,
+        187,
+        188,
+        189,
+        204,
+        205,
+        206,
+        207
+      ],
+      "unexpected_slots": [],
+      "duplicate_slots": []
+    },
+    "glm": {
+      "prefix": "GLM-L2-LCFA/2023/079/",
+      "count": 4320,
+      "bytes": 1301498680,
+      "first_key": "GLM-L2-LCFA/2023/079/00/OR_GLM-L2-LCFA_G16_s20230790000000_e20230790000200_c20230790000218.nc",
+      "last_key": "GLM-L2-LCFA/2023/079/23/OR_GLM-L2-LCFA_G16_s20230792359400_e20230800000000_c20230800000019.nc",
+      "missing_start_count": 0,
+      "missing_start_first": null,
+      "unexpected_start_count": 0,
+      "unexpected_start_first": null
+    },
+    "inventory_digest": "863b362710445f3994172d9ff1ad1cd8ab9a34cccfa7b9e93da1ace991447b65"
+  },
+  {
+    "split": "train",
+    "date": "2023-03-21",
+    "complete": false,
+    "abi": {
+      "prefix": "ABI-L1b-RadC/2023/080/",
+      "count": 288,
+      "bytes": 1385147824,
+      "first_key": "ABI-L1b-RadC/2023/080/00/OR_ABI-L1b-RadC-M6C13_G16_s20230800001164_e20230800003552_c20230800004002.nc",
+      "last_key": "ABI-L1b-RadC/2023/080/23/OR_ABI-L1b-RadC-M6C13_G16_s20230802356164_e20230802358552_c20230802358598.nc",
+      "missing_slots": [],
+      "unexpected_slots": [],
+      "duplicate_slots": []
+    },
+    "glm": {
+      "prefix": "GLM-L2-LCFA/2023/080/",
+      "count": 4316,
+      "bytes": 1397601764,
+      "first_key": "GLM-L2-LCFA/2023/080/00/OR_GLM-L2-LCFA_G16_s20230800000000_e20230800000200_c20230800000213.nc",
+      "last_key": "GLM-L2-LCFA/2023/080/23/OR_GLM-L2-LCFA_G16_s20230802359400_e20230810000000_c20230810000014.nc",
+      "missing_start_count": 4,
+      "missing_start_first": "2023-03-21T14:43:20+00:00",
+      "unexpected_start_count": 0,
+      "unexpected_start_first": null
+    },
+    "inventory_digest": "4911232f1bd9087d084854987a28d756f5dfd608b8cde0fe937a730f60b4b69b"
+  },
+  {
+    "split": "train",
+    "date": "2023-03-22",
+    "complete": true,
+    "abi": {
+      "prefix": "ABI-L1b-RadC/2023/081/",
+      "count": 288,
+      "bytes": 1377446330,
+      "first_key": "ABI-L1b-RadC/2023/081/00/OR_ABI-L1b-RadC-M6C13_G16_s20230810001164_e20230810003552_c20230810003592.nc",
+      "last_key": "ABI-L1b-RadC/2023/081/23/OR_ABI-L1b-RadC-M6C13_G16_s20230812356165_e20230812358552_c20230812358594.nc",
+      "missing_slots": [],
+      "unexpected_slots": [],
+      "duplicate_slots": []
+    },
+    "glm": {
+      "prefix": "GLM-L2-LCFA/2023/081/",
+      "count": 4320,
+      "bytes": 1163333562,
+      "first_key": "GLM-L2-LCFA/2023/081/00/OR_GLM-L2-LCFA_G16_s20230810000000_e20230810000200_c20230810000213.nc",
+      "last_key": "GLM-L2-LCFA/2023/081/23/OR_GLM-L2-LCFA_G16_s20230812359400_e20230820000000_c20230820000021.nc",
+      "missing_start_count": 0,
+      "missing_start_first": null,
+      "unexpected_start_count": 0,
+      "unexpected_start_first": null
+    },
+    "inventory_digest": "c6d6fa4fa4ce9cf9588d73cdf4cdc243ebb5c300b7848a4566b23df6c099e1d2"
+  },
+  {
+    "split": "train",
+    "date": "2023-03-23",
+    "complete": true,
+    "abi": {
+      "prefix": "ABI-L1b-RadC/2023/082/",
+      "count": 288,
+      "bytes": 1366382774,
+      "first_key": "ABI-L1b-RadC/2023/082/00/OR_ABI-L1b-RadC-M6C13_G16_s20230820001165_e20230820003554_c20230820004042.nc",
+      "last_key": "ABI-L1b-RadC/2023/082/23/OR_ABI-L1b-RadC-M6C13_G16_s20230822356165_e20230822358554_c20230822359009.nc",
+      "missing_slots": [],
+      "unexpected_slots": [],
+      "duplicate_slots": []
+    },
+    "glm": {
+      "prefix": "GLM-L2-LCFA/2023/082/",
+      "count": 4320,
+      "bytes": 1286983156,
+      "first_key": "GLM-L2-LCFA/2023/082/00/OR_GLM-L2-LCFA_G16_s20230820000000_e20230820000200_c20230820000218.nc",
+      "last_key": "GLM-L2-LCFA/2023/082/23/OR_GLM-L2-LCFA_G16_s20230822359400_e20230830000000_c20230830000020.nc",
+      "missing_start_count": 0,
+      "missing_start_first": null,
+      "unexpected_start_count": 0,
+      "unexpected_start_first": null
+    },
+    "inventory_digest": "6597a1f21bd99782d77bbbd0504aa40488e6808a4f66b39b390c850b4f1dfa35"
+  },
+  {
+    "split": "train",
+    "date": "2023-03-24",
+    "complete": true,
+    "abi": {
+      "prefix": "ABI-L1b-RadC/2023/083/",
+      "count": 288,
+      "bytes": 1331308709,
+      "first_key": "ABI-L1b-RadC/2023/083/00/OR_ABI-L1b-RadC-M6C13_G16_s20230830001165_e20230830003552_c20230830004034.nc",
+      "last_key": "ABI-L1b-RadC/2023/083/23/OR_ABI-L1b-RadC-M6C13_G16_s20230832356166_e20230832358554_c20230832359017.nc",
+      "missing_slots": [],
+      "unexpected_slots": [],
+      "duplicate_slots": []
+    },
+    "glm": {
+      "prefix": "GLM-L2-LCFA/2023/083/",
+      "count": 4320,
+      "bytes": 1681809333,
+      "first_key": "GLM-L2-LCFA/2023/083/00/OR_GLM-L2-LCFA_G16_s20230830000000_e20230830000200_c20230830000219.nc",
+      "last_key": "GLM-L2-LCFA/2023/083/23/OR_GLM-L2-LCFA_G16_s20230832359400_e20230840000000_c20230840000021.nc",
+      "missing_start_count": 0,
+      "missing_start_first": null,
+      "unexpected_start_count": 0,
+      "unexpected_start_first": null
+    },
+    "inventory_digest": "cf9604e8e52ec242b116bc6f373e55cf4dae921c45d46ff9e5f401bdc5764f66"
+  },
+  {
+    "split": "train",
+    "date": "2023-03-25",
+    "complete": true,
+    "abi": {
+      "prefix": "ABI-L1b-RadC/2023/084/",
+      "count": 288,
+      "bytes": 1318339944,
+      "first_key": "ABI-L1b-RadC/2023/084/00/OR_ABI-L1b-RadC-M6C13_G16_s20230840001166_e20230840003554_c20230840004030.nc",
+      "last_key": "ABI-L1b-RadC/2023/084/23/OR_ABI-L1b-RadC-M6C13_G16_s20230842356166_e20230842358551_c20230842359011.nc",
+      "missing_slots": [],
+      "unexpected_slots": [],
+      "duplicate_slots": []
+    },
+    "glm": {
+      "prefix": "GLM-L2-LCFA/2023/084/",
+      "count": 4320,
+      "bytes": 1523059648,
+      "first_key": "GLM-L2-LCFA/2023/084/00/OR_GLM-L2-LCFA_G16_s20230840000000_e20230840000200_c20230840000222.nc",
+      "last_key": "GLM-L2-LCFA/2023/084/23/OR_GLM-L2-LCFA_G16_s20230842359400_e20230850000000_c20230850000020.nc",
+      "missing_start_count": 0,
+      "missing_start_first": null,
+      "unexpected_start_count": 0,
+      "unexpected_start_first": null
+    },
+    "inventory_digest": "333c73ba3fb3d2d0aad05a16d663b7d2426a741cdaa997a0839bd8e7f2830daa"
+  },
+  {
+    "split": "train",
+    "date": "2023-03-26",
+    "complete": true,
+    "abi": {
+      "prefix": "ABI-L1b-RadC/2023/085/",
+      "count": 288,
+      "bytes": 1335490877,
+      "first_key": "ABI-L1b-RadC/2023/085/00/OR_ABI-L1b-RadC-M6C13_G16_s20230850001166_e20230850003550_c20230850004048.nc",
+      "last_key": "ABI-L1b-RadC/2023/085/23/OR_ABI-L1b-RadC-M6C13_G16_s20230852356167_e20230852358551_c20230852359037.nc",
+      "missing_slots": [],
+      "unexpected_slots": [],
+      "duplicate_slots": []
+    },
+    "glm": {
+      "prefix": "GLM-L2-LCFA/2023/085/",
+      "count": 4320,
+      "bytes": 2027078221,
+      "first_key": "GLM-L2-LCFA/2023/085/00/OR_GLM-L2-LCFA_G16_s20230850000000_e20230850000200_c20230850000212.nc",
+      "last_key": "GLM-L2-LCFA/2023/085/23/OR_GLM-L2-LCFA_G16_s20230852359400_e20230860000000_c20230860000016.nc",
+      "missing_start_count": 0,
+      "missing_start_first": null,
+      "unexpected_start_count": 0,
+      "unexpected_start_first": null
+    },
+    "inventory_digest": "0647b545cd770e8925baf04d16fc1ba759c04302a0d7c56ca1896f0452d0c877"
+  },
+  {
+    "split": "train",
+    "date": "2023-03-27",
+    "complete": true,
+    "abi": {
+      "prefix": "ABI-L1b-RadC/2023/086/",
+      "count": 288,
+      "bytes": 1358393121,
+      "first_key": "ABI-L1b-RadC/2023/086/00/OR_ABI-L1b-RadC-M6C13_G16_s20230860001167_e20230860003555_c20230860004003.nc",
+      "last_key": "ABI-L1b-RadC/2023/086/23/OR_ABI-L1b-RadC-M6C13_G16_s20230862356167_e20230862358555_c20230862359001.nc",
+      "missing_slots": [],
+      "unexpected_slots": [],
+      "duplicate_slots": []
+    },
+    "glm": {
+      "prefix": "GLM-L2-LCFA/2023/086/",
+      "count": 4320,
+      "bytes": 1838909568,
+      "first_key": "GLM-L2-LCFA/2023/086/00/OR_GLM-L2-LCFA_G16_s20230860000000_e20230860000200_c20230860000217.nc",
+      "last_key": "GLM-L2-LCFA/2023/086/23/OR_GLM-L2-LCFA_G16_s20230862359400_e20230870000000_c20230870000023.nc",
+      "missing_start_count": 0,
+      "missing_start_first": null,
+      "unexpected_start_count": 0,
+      "unexpected_start_first": null
+    },
+    "inventory_digest": "b0fbbe52b13eca12d03d1a7f6c4e5d7fffd25036ab64021e26cc1e9e3f4820bc"
+  },
+  {
+    "split": "train",
+    "date": "2023-03-28",
+    "complete": true,
+    "abi": {
+      "prefix": "ABI-L1b-RadC/2023/087/",
+      "count": 288,
+      "bytes": 1355597261,
+      "first_key": "ABI-L1b-RadC/2023/087/00/OR_ABI-L1b-RadC-M6C13_G16_s20230870001167_e20230870003556_c20230870004014.nc",
+      "last_key": "ABI-L1b-RadC/2023/087/23/OR_ABI-L1b-RadC-M6C13_G16_s20230872356167_e20230872358552_c20230872359024.nc",
+      "missing_slots": [],
+      "unexpected_slots": [],
+      "duplicate_slots": []
+    },
+    "glm": {
+      "prefix": "GLM-L2-LCFA/2023/087/",
+      "count": 4320,
+      "bytes": 1470658158,
+      "first_key": "GLM-L2-LCFA/2023/087/00/OR_GLM-L2-LCFA_G16_s20230870000000_e20230870000200_c20230870000217.nc",
+      "last_key": "GLM-L2-LCFA/2023/087/23/OR_GLM-L2-LCFA_G16_s20230872359400_e20230880000000_c20230880000014.nc",
+      "missing_start_count": 0,
+      "missing_start_first": null,
+      "unexpected_start_count": 0,
+      "unexpected_start_first": null
+    },
+    "inventory_digest": "f1e7596a8d8803a62297910cbf2bfcfae5795f76a3b73f5f19425bb5fe64183d"
+  },
+  {
+    "split": "train",
+    "date": "2023-03-29",
+    "complete": true,
+    "abi": {
+      "prefix": "ABI-L1b-RadC/2023/088/",
+      "count": 288,
+      "bytes": 1386769713,
+      "first_key": "ABI-L1b-RadC/2023/088/00/OR_ABI-L1b-RadC-M6C13_G16_s20230880001167_e20230880003554_c20230880004028.nc",
+      "last_key": "ABI-L1b-RadC/2023/088/23/OR_ABI-L1b-RadC-M6C13_G16_s20230882356168_e20230882358554_c20230882359037.nc",
+      "missing_slots": [],
+      "unexpected_slots": [],
+      "duplicate_slots": []
+    },
+    "glm": {
+      "prefix": "GLM-L2-LCFA/2023/088/",
+      "count": 4320,
+      "bytes": 1534115097,
+      "first_key": "GLM-L2-LCFA/2023/088/00/OR_GLM-L2-LCFA_G16_s20230880000000_e20230880000200_c20230880000213.nc",
+      "last_key": "GLM-L2-LCFA/2023/088/23/OR_GLM-L2-LCFA_G16_s20230882359400_e20230890000000_c20230890000021.nc",
+      "missing_start_count": 0,
+      "missing_start_first": null,
+      "unexpected_start_count": 0,
+      "unexpected_start_first": null
+    },
+    "inventory_digest": "226210f0025ab214880a5066db8ba835c27a1a4cfe722509cc349daf7c8dc766"
+  },
+  {
+    "split": "train",
+    "date": "2023-03-30",
+    "complete": true,
+    "abi": {
+      "prefix": "ABI-L1b-RadC/2023/089/",
+      "count": 288,
+      "bytes": 1387119831,
+      "first_key": "ABI-L1b-RadC/2023/089/00/OR_ABI-L1b-RadC-M6C13_G16_s20230890001168_e20230890003553_c20230890003586.nc",
+      "last_key": "ABI-L1b-RadC/2023/089/23/OR_ABI-L1b-RadC-M6C13_G16_s20230892356168_e20230892358552_c20230892359032.nc",
+      "missing_slots": [],
+      "unexpected_slots": [],
+      "duplicate_slots": []
+    },
+    "glm": {
+      "prefix": "GLM-L2-LCFA/2023/089/",
+      "count": 4320,
+      "bytes": 1591931605,
+      "first_key": "GLM-L2-LCFA/2023/089/00/OR_GLM-L2-LCFA_G16_s20230890000000_e20230890000200_c20230890000223.nc",
+      "last_key": "GLM-L2-LCFA/2023/089/23/OR_GLM-L2-LCFA_G16_s20230892359400_e20230900000000_c20230900000020.nc",
+      "missing_start_count": 0,
+      "missing_start_first": null,
+      "unexpected_start_count": 0,
+      "unexpected_start_first": null
+    },
+    "inventory_digest": "9a3fb24fc94003806a871b547ce7c2481441b39117523efe34849c5caa7b55e0"
+  },
+  {
+    "split": "train",
+    "date": "2023-03-31",
+    "complete": true,
+    "abi": {
+      "prefix": "ABI-L1b-RadC/2023/090/",
+      "count": 288,
+      "bytes": 1401601201,
+      "first_key": "ABI-L1b-RadC/2023/090/00/OR_ABI-L1b-RadC-M6C13_G16_s20230900001168_e20230900003552_c20230900004009.nc",
+      "last_key": "ABI-L1b-RadC/2023/090/23/OR_ABI-L1b-RadC-M6C13_G16_s20230902356168_e20230902358553_c20230902359032.nc",
+      "missing_slots": [],
+      "unexpected_slots": [],
+      "duplicate_slots": []
+    },
+    "glm": {
+      "prefix": "GLM-L2-LCFA/2023/090/",
+      "count": 4320,
+      "bytes": 1695356881,
+      "first_key": "GLM-L2-LCFA/2023/090/00/OR_GLM-L2-LCFA_G16_s20230900000000_e20230900000200_c20230900000220.nc",
+      "last_key": "GLM-L2-LCFA/2023/090/23/OR_GLM-L2-LCFA_G16_s20230902359400_e20230910000000_c20230910000023.nc",
+      "missing_start_count": 0,
+      "missing_start_first": null,
+      "unexpected_start_count": 0,
+      "unexpected_start_first": null
+    },
+    "inventory_digest": "ba15af86814ad6e7841244170d3163802950b7de085d0e3debd418719f4b3002"
+  },
+  {
+    "split": "train",
+    "date": "2023-04-01",
+    "complete": false,
+    "abi": {
+      "prefix": "ABI-L1b-RadC/2023/091/",
+      "count": 286,
+      "bytes": 1365892284,
+      "first_key": "ABI-L1b-RadC/2023/091/00/OR_ABI-L1b-RadC-M6C13_G16_s20230910001168_e20230910003560_c20230910004021.nc",
+      "last_key": "ABI-L1b-RadC/2023/091/23/OR_ABI-L1b-RadC-M6C13_G16_s20230912356170_e20230912358555_c20230912359004.nc",
+      "missing_slots": [
+        132,
+        133
+      ],
+      "unexpected_slots": [],
+      "duplicate_slots": []
+    },
+    "glm": {
+      "prefix": "GLM-L2-LCFA/2023/091/",
+      "count": 4319,
+      "bytes": 1521718358,
+      "first_key": "GLM-L2-LCFA/2023/091/00/OR_GLM-L2-LCFA_G16_s20230910000000_e20230910000200_c20230910000218.nc",
+      "last_key": "GLM-L2-LCFA/2023/091/23/OR_GLM-L2-LCFA_G16_s20230912359400_e20230920000000_c20230920000017.nc",
+      "missing_start_count": 1,
+      "missing_start_first": "2023-04-01T22:04:40+00:00",
+      "unexpected_start_count": 0,
+      "unexpected_start_first": null
+    },
+    "inventory_digest": "21340b26006a6846c4b668cebb14e27175a8495b3355934170df0db5e81ef1c3"
+  },
+  {
+    "split": "train",
+    "date": "2023-04-02",
+    "complete": true,
+    "abi": {
+      "prefix": "ABI-L1b-RadC/2023/092/",
+      "count": 288,
+      "bytes": 1360928068,
+      "first_key": "ABI-L1b-RadC/2023/092/00/OR_ABI-L1b-RadC-M6C13_G16_s20230920001170_e20230920003557_c20230920003588.nc",
+      "last_key": "ABI-L1b-RadC/2023/092/23/OR_ABI-L1b-RadC-M6C13_G16_s20230922356170_e20230922358557_c20230922359012.nc",
+      "missing_slots": [],
+      "unexpected_slots": [],
+      "duplicate_slots": []
+    },
+    "glm": {
+      "prefix": "GLM-L2-LCFA/2023/092/",
+      "count": 4320,
+      "bytes": 1345315909,
+      "first_key": "GLM-L2-LCFA/2023/092/00/OR_GLM-L2-LCFA_G16_s20230920000000_e20230920000200_c20230920000217.nc",
+      "last_key": "GLM-L2-LCFA/2023/092/23/OR_GLM-L2-LCFA_G16_s20230922359400_e20230930000000_c20230930000022.nc",
+      "missing_start_count": 0,
+      "missing_start_first": null,
+      "unexpected_start_count": 0,
+      "unexpected_start_first": null
+    },
+    "inventory_digest": "b0020fcc66b655905c9fa6d14ecf13a3d7a21fd0c842b12607deb809fd1354d0"
+  },
+  {
+    "split": "train",
+    "date": "2023-04-03",
+    "complete": true,
+    "abi": {
+      "prefix": "ABI-L1b-RadC/2023/093/",
+      "count": 288,
+      "bytes": 1356799857,
+      "first_key": "ABI-L1b-RadC/2023/093/00/OR_ABI-L1b-RadC-M6C13_G16_s20230930001170_e20230930003559_c20230930003599.nc",
+      "last_key": "ABI-L1b-RadC/2023/093/23/OR_ABI-L1b-RadC-M6C13_G16_s20230932356170_e20230932358556_c20230932358589.nc",
+      "missing_slots": [],
+      "unexpected_slots": [],
+      "duplicate_slots": []
+    },
+    "glm": {
+      "prefix": "GLM-L2-LCFA/2023/093/",
+      "count": 4320,
+      "bytes": 1290863046,
+      "first_key": "GLM-L2-LCFA/2023/093/00/OR_GLM-L2-LCFA_G16_s20230930000000_e20230930000200_c20230930000220.nc",
+      "last_key": "GLM-L2-LCFA/2023/093/23/OR_GLM-L2-LCFA_G16_s20230932359400_e20230940000000_c20230940000020.nc",
+      "missing_start_count": 0,
+      "missing_start_first": null,
+      "unexpected_start_count": 0,
+      "unexpected_start_first": null
+    },
+    "inventory_digest": "f6e7375ca01201b67af13a9732ccfc9a9c41ccfd9fcf3c24bff8578d84b35427"
+  },
+  {
+    "split": "train",
+    "date": "2023-04-04",
+    "complete": true,
+    "abi": {
+      "prefix": "ABI-L1b-RadC/2023/094/",
+      "count": 288,
+      "bytes": 1384353143,
+      "first_key": "ABI-L1b-RadC/2023/094/00/OR_ABI-L1b-RadC-M6C13_G16_s20230940001170_e20230940003558_c20230940004009.nc",
+      "last_key": "ABI-L1b-RadC/2023/094/23/OR_ABI-L1b-RadC-M6C13_G16_s20230942356171_e20230942358557_c20230942359023.nc",
+      "missing_slots": [],
+      "unexpected_slots": [],
+      "duplicate_slots": []
+    },
+    "glm": {
+      "prefix": "GLM-L2-LCFA/2023/094/",
+      "count": 4320,
+      "bytes": 1636186772,
+      "first_key": "GLM-L2-LCFA/2023/094/00/OR_GLM-L2-LCFA_G16_s20230940000000_e20230940000200_c20230940000222.nc",
+      "last_key": "GLM-L2-LCFA/2023/094/23/OR_GLM-L2-LCFA_G16_s20230942359400_e20230950000000_c20230950000018.nc",
+      "missing_start_count": 0,
+      "missing_start_first": null,
+      "unexpected_start_count": 0,
+      "unexpected_start_first": null
+    },
+    "inventory_digest": "e79ea17ffbb3c1eef84c3a7c920824114e860d7fc145cb85e4e664ac5d7fac72"
+  },
+  {
+    "split": "train",
+    "date": "2023-04-05",
+    "complete": true,
+    "abi": {
+      "prefix": "ABI-L1b-RadC/2023/095/",
+      "count": 288,
+      "bytes": 1382185544,
+      "first_key": "ABI-L1b-RadC/2023/095/00/OR_ABI-L1b-RadC-M6C13_G16_s20230950001171_e20230950003558_c20230950004033.nc",
+      "last_key": "ABI-L1b-RadC/2023/095/23/OR_ABI-L1b-RadC-M6C13_G16_s20230952356171_e20230952358557_c20230952358592.nc",
+      "missing_slots": [],
+      "unexpected_slots": [],
+      "duplicate_slots": []
+    },
+    "glm": {
+      "prefix": "GLM-L2-LCFA/2023/095/",
+      "count": 4320,
+      "bytes": 1833264852,
+      "first_key": "GLM-L2-LCFA/2023/095/00/OR_GLM-L2-LCFA_G16_s20230950000000_e20230950000200_c20230950000213.nc",
+      "last_key": "GLM-L2-LCFA/2023/095/23/OR_GLM-L2-LCFA_G16_s20230952359400_e20230960000000_c20230960000018.nc",
+      "missing_start_count": 0,
+      "missing_start_first": null,
+      "unexpected_start_count": 0,
+      "unexpected_start_first": null
+    },
+    "inventory_digest": "252ebd706144861fb233561314eae7551bd17b5b4f0b3831499a92a5b464bb13"
+  },
+  {
+    "split": "train",
+    "date": "2023-04-06",
+    "complete": true,
+    "abi": {
+      "prefix": "ABI-L1b-RadC/2023/096/",
+      "count": 288,
+      "bytes": 1389442324,
+      "first_key": "ABI-L1b-RadC/2023/096/00/OR_ABI-L1b-RadC-M6C13_G16_s20230960001171_e20230960003557_c20230960003593.nc",
+      "last_key": "ABI-L1b-RadC/2023/096/23/OR_ABI-L1b-RadC-M6C13_G16_s20230962356171_e20230962358557_c20230962358594.nc",
+      "missing_slots": [],
+      "unexpected_slots": [],
+      "duplicate_slots": []
+    },
+    "glm": {
+      "prefix": "GLM-L2-LCFA/2023/096/",
+      "count": 4320,
+      "bytes": 2063625012,
+      "first_key": "GLM-L2-LCFA/2023/096/00/OR_GLM-L2-LCFA_G16_s20230960000000_e20230960000200_c20230960000213.nc",
+      "last_key": "GLM-L2-LCFA/2023/096/23/OR_GLM-L2-LCFA_G16_s20230962359400_e20230970000000_c20230970000020.nc",
+      "missing_start_count": 0,
+      "missing_start_first": null,
+      "unexpected_start_count": 0,
+      "unexpected_start_first": null
+    },
+    "inventory_digest": "8801eeaf307feed0d0b0d75f62194788518169336ed700e340c3ac509853bd1c"
+  },
+  {
+    "split": "train",
+    "date": "2023-04-07",
+    "complete": true,
+    "abi": {
+      "prefix": "ABI-L1b-RadC/2023/097/",
+      "count": 288,
+      "bytes": 1378952565,
+      "first_key": "ABI-L1b-RadC/2023/097/00/OR_ABI-L1b-RadC-M6C13_G16_s20230970001171_e20230970003558_c20230970003596.nc",
+      "last_key": "ABI-L1b-RadC/2023/097/23/OR_ABI-L1b-RadC-M6C13_G16_s20230972356171_e20230972358557_c20230972358599.nc",
+      "missing_slots": [],
+      "unexpected_slots": [],
+      "duplicate_slots": []
+    },
+    "glm": {
+      "prefix": "GLM-L2-LCFA/2023/097/",
+      "count": 4320,
+      "bytes": 1809804416,
+      "first_key": "GLM-L2-LCFA/2023/097/00/OR_GLM-L2-LCFA_G16_s20230970000000_e20230970000200_c20230970000225.nc",
+      "last_key": "GLM-L2-LCFA/2023/097/23/OR_GLM-L2-LCFA_G16_s20230972359400_e20230980000000_c20230980000018.nc",
+      "missing_start_count": 0,
+      "missing_start_first": null,
+      "unexpected_start_count": 0,
+      "unexpected_start_first": null
+    },
+    "inventory_digest": "1655102b180256c1482f0f133b1bbe24da53d25690dd644a6043f41fe1ecb3f8"
+  },
+  {
+    "split": "train",
+    "date": "2023-04-08",
+    "complete": false,
+    "abi": {
+      "prefix": "ABI-L1b-RadC/2023/098/",
+      "count": 233,
+      "bytes": 1064859495,
+      "first_key": "ABI-L1b-RadC/2023/098/00/OR_ABI-L1b-RadC-M6C13_G16_s20230980001171_e20230980003560_c20230980004013.nc",
+      "last_key": "ABI-L1b-RadC/2023/098/23/OR_ABI-L1b-RadC-M6C13_G16_s20230982356172_e20230982358558_c20230982359047.nc",
+      "missing_slots": [
+        65,
+        68,
+        69,
+        73,
+        74,
+        79,
+        80,
+        81,
+        82,
+        85,
+        86,
+        90,
+        92,
+        94,
+        99,
+        106,
+        110,
+        111,
+        112,
+        113,
+        114,
+        115,
+        116,
+        117,
+        118,
+        119,
+        120,
+        121,
+        122,
+        123,
+        124,
+        125,
+        126,
+        127,
+        128,
+        129,
+        130,
+        131,
+        132,
+        133,
+        134,
+        135,
+        136,
+        137,
+        138,
+        139,
+        140,
+        141,
+        142,
+        143,
+        144,
+        145,
+        146,
+        147,
+        148
+      ],
+      "unexpected_slots": [],
+      "duplicate_slots": []
+    },
+    "glm": {
+      "prefix": "GLM-L2-LCFA/2023/098/",
+      "count": 3853,
+      "bytes": 1061406466,
+      "first_key": "GLM-L2-LCFA/2023/098/00/OR_GLM-L2-LCFA_G16_s20230980000000_e20230980000200_c20230980000220.nc",
+      "last_key": "GLM-L2-LCFA/2023/098/23/OR_GLM-L2-LCFA_G16_s20230982359400_e20230990000000_c20230990000019.nc",
+      "missing_start_count": 467,
+      "missing_start_first": "2023-04-08T04:46:20+00:00",
+      "unexpected_start_count": 0,
+      "unexpected_start_first": null
+    },
+    "inventory_digest": "9f00ae68dcb0cda8051cd5b61a9e9bed47ccead317ae049f84419e540e846fac"
+  },
+  {
+    "split": "train",
+    "date": "2023-04-09",
+    "complete": false,
+    "abi": {
+      "prefix": "ABI-L1b-RadC/2023/099/",
+      "count": 288,
+      "bytes": 1359745115,
+      "first_key": "ABI-L1b-RadC/2023/099/00/OR_ABI-L1b-RadC-M6C13_G16_s20230990001172_e20230990003561_c20230990004010.nc",
+      "last_key": "ABI-L1b-RadC/2023/099/23/OR_ABI-L1b-RadC-M6C13_G16_s20230992356172_e20230992358558_c20230992359012.nc",
+      "missing_slots": [],
+      "unexpected_slots": [],
+      "duplicate_slots": []
+    },
+    "glm": {
+      "prefix": "GLM-L2-LCFA/2023/099/",
+      "count": 4318,
+      "bytes": 1130444678,
+      "first_key": "GLM-L2-LCFA/2023/099/00/OR_GLM-L2-LCFA_G16_s20230990000000_e20230990000200_c20230990000223.nc",
+      "last_key": "GLM-L2-LCFA/2023/099/23/OR_GLM-L2-LCFA_G16_s20230992359400_e20231000000000_c20231000000018.nc",
+      "missing_start_count": 2,
+      "missing_start_first": "2023-04-09T23:46:20+00:00",
+      "unexpected_start_count": 0,
+      "unexpected_start_first": null
+    },
+    "inventory_digest": "a26c2762ed0e07ae2e5d6187a4f8179ada00468105f2e015a5acd3bfd22b63a7"
+  },
+  {
+    "split": "train",
+    "date": "2023-04-10",
+    "complete": true,
+    "abi": {
+      "prefix": "ABI-L1b-RadC/2023/100/",
+      "count": 288,
+      "bytes": 1388993972,
+      "first_key": "ABI-L1b-RadC/2023/100/00/OR_ABI-L1b-RadC-M6C13_G16_s20231000001172_e20231000003560_c20231000004049.nc",
+      "last_key": "ABI-L1b-RadC/2023/100/23/OR_ABI-L1b-RadC-M6C13_G16_s20231002356172_e20231002358557_c20231002359021.nc",
+      "missing_slots": [],
+      "unexpected_slots": [],
+      "duplicate_slots": []
+    },
+    "glm": {
+      "prefix": "GLM-L2-LCFA/2023/100/",
+      "count": 4320,
+      "bytes": 1230942681,
+      "first_key": "GLM-L2-LCFA/2023/100/00/OR_GLM-L2-LCFA_G16_s20231000000000_e20231000000200_c20231000000213.nc",
+      "last_key": "GLM-L2-LCFA/2023/100/23/OR_GLM-L2-LCFA_G16_s20231002359400_e20231010000000_c20231010000020.nc",
+      "missing_start_count": 0,
+      "missing_start_first": null,
+      "unexpected_start_count": 0,
+      "unexpected_start_first": null
+    },
+    "inventory_digest": "8d20ceac37fc3ff8e142f8ae7ca2b406997fcc1edb96925082feaf80b5218440"
+  },
+  {
+    "split": "train",
+    "date": "2023-04-11",
+    "complete": true,
+    "abi": {
+      "prefix": "ABI-L1b-RadC/2023/101/",
+      "count": 288,
+      "bytes": 1387405537,
+      "first_key": "ABI-L1b-RadC/2023/101/00/OR_ABI-L1b-RadC-M6C13_G16_s20231010001172_e20231010003560_c20231010004062.nc",
+      "last_key": "ABI-L1b-RadC/2023/101/23/OR_ABI-L1b-RadC-M6C13_G16_s20231012356173_e20231012358557_c20231012358587.nc",
+      "missing_slots": [],
+      "unexpected_slots": [],
+      "duplicate_slots": []
+    },
+    "glm": {
+      "prefix": "GLM-L2-LCFA/2023/101/",
+      "count": 4320,
+      "bytes": 1224574416,
+      "first_key": "GLM-L2-LCFA/2023/101/00/OR_GLM-L2-LCFA_G16_s20231010000000_e20231010000200_c20231010000216.nc",
+      "last_key": "GLM-L2-LCFA/2023/101/23/OR_GLM-L2-LCFA_G16_s20231012359400_e20231020000000_c20231020000023.nc",
+      "missing_start_count": 0,
+      "missing_start_first": null,
+      "unexpected_start_count": 0,
+      "unexpected_start_first": null
+    },
+    "inventory_digest": "c7d8d6cbda5cd75470b2f3a48e3557204874d95fb00cf1063dfbad475fa3e07e"
+  },
+  {
+    "split": "train",
+    "date": "2023-04-12",
+    "complete": true,
+    "abi": {
+      "prefix": "ABI-L1b-RadC/2023/102/",
+      "count": 288,
+      "bytes": 1396285616,
+      "first_key": "ABI-L1b-RadC/2023/102/00/OR_ABI-L1b-RadC-M6C13_G16_s20231020001173_e20231020003557_c20231020004013.nc",
+      "last_key": "ABI-L1b-RadC/2023/102/23/OR_ABI-L1b-RadC-M6C13_G16_s20231022356173_e20231022358560_c20231022359008.nc",
+      "missing_slots": [],
+      "unexpected_slots": [],
+      "duplicate_slots": []
+    },
+    "glm": {
+      "prefix": "GLM-L2-LCFA/2023/102/",
+      "count": 4320,
+      "bytes": 1436855767,
+      "first_key": "GLM-L2-LCFA/2023/102/00/OR_GLM-L2-LCFA_G16_s20231020000000_e20231020000200_c20231020000218.nc",
+      "last_key": "GLM-L2-LCFA/2023/102/23/OR_GLM-L2-LCFA_G16_s20231022359400_e20231030000000_c20231030000022.nc",
+      "missing_start_count": 0,
+      "missing_start_first": null,
+      "unexpected_start_count": 0,
+      "unexpected_start_first": null
+    },
+    "inventory_digest": "f1ff3d17f43d30d8caa7d516d26debe9f6354871049d5d1868f96f5249889c4f"
+  },
+  {
+    "split": "train",
+    "date": "2023-04-13",
+    "complete": true,
+    "abi": {
+      "prefix": "ABI-L1b-RadC/2023/103/",
+      "count": 288,
+      "bytes": 1369643317,
+      "first_key": "ABI-L1b-RadC/2023/103/00/OR_ABI-L1b-RadC-M6C13_G16_s20231030001173_e20231030003559_c20231030004011.nc",
+      "last_key": "ABI-L1b-RadC/2023/103/23/OR_ABI-L1b-RadC-M6C13_G16_s20231032356173_e20231032358557_c20231032358599.nc",
+      "missing_slots": [],
+      "unexpected_slots": [],
+      "duplicate_slots": []
+    },
+    "glm": {
+      "prefix": "GLM-L2-LCFA/2023/103/",
+      "count": 4320,
+      "bytes": 1948339363,
+      "first_key": "GLM-L2-LCFA/2023/103/00/OR_GLM-L2-LCFA_G16_s20231030000000_e20231030000200_c20231030000219.nc",
+      "last_key": "GLM-L2-LCFA/2023/103/23/OR_GLM-L2-LCFA_G16_s20231032359400_e20231040000000_c20231040000024.nc",
+      "missing_start_count": 0,
+      "missing_start_first": null,
+      "unexpected_start_count": 0,
+      "unexpected_start_first": null
+    },
+    "inventory_digest": "e2195fadabb5001abda6b6c85a1e7e2bab5381193129867406a0c4a2ee8f1c6d"
+  },
+  {
+    "split": "train",
+    "date": "2023-04-14",
+    "complete": true,
+    "abi": {
+      "prefix": "ABI-L1b-RadC/2023/104/",
+      "count": 288,
+      "bytes": 1396787483,
+      "first_key": "ABI-L1b-RadC/2023/104/00/OR_ABI-L1b-RadC-M6C13_G16_s20231040001173_e20231040003559_c20231040004063.nc",
+      "last_key": "ABI-L1b-RadC/2023/104/23/OR_ABI-L1b-RadC-M6C13_G16_s20231042356173_e20231042358560_c20231042359014.nc",
+      "missing_slots": [],
+      "unexpected_slots": [],
+      "duplicate_slots": []
+    },
+    "glm": {
+      "prefix": "GLM-L2-LCFA/2023/104/",
+      "count": 4320,
+      "bytes": 1572358880,
+      "first_key": "GLM-L2-LCFA/2023/104/00/OR_GLM-L2-LCFA_G16_s20231040000000_e20231040000200_c20231040000218.nc",
+      "last_key": "GLM-L2-LCFA/2023/104/23/OR_GLM-L2-LCFA_G16_s20231042359400_e20231050000000_c20231050000022.nc",
+      "missing_start_count": 0,
+      "missing_start_first": null,
+      "unexpected_start_count": 0,
+      "unexpected_start_first": null
+    },
+    "inventory_digest": "6514cce825b440f4209f4e4cac0cf315ba692d5d6df5f931c1985c4975022a79"
+  },
+  {
+    "split": "train",
+    "date": "2023-04-15",
+    "complete": false,
+    "abi": {
+      "prefix": "ABI-L1b-RadC/2023/105/",
+      "count": 286,
+      "bytes": 1411988930,
+      "first_key": "ABI-L1b-RadC/2023/105/00/OR_ABI-L1b-RadC-M6C13_G16_s20231050001173_e20231050003560_c20231050004011.nc",
+      "last_key": "ABI-L1b-RadC/2023/105/23/OR_ABI-L1b-RadC-M6C13_G16_s20231052356170_e20231052358554_c20231052359033.nc",
+      "missing_slots": [
+        132,
+        133
+      ],
+      "unexpected_slots": [],
+      "duplicate_slots": []
+    },
+    "glm": {
+      "prefix": "GLM-L2-LCFA/2023/105/",
+      "count": 4320,
+      "bytes": 2341198527,
+      "first_key": "GLM-L2-LCFA/2023/105/00/OR_GLM-L2-LCFA_G16_s20231050000000_e20231050000200_c20231050000215.nc",
+      "last_key": "GLM-L2-LCFA/2023/105/23/OR_GLM-L2-LCFA_G16_s20231052359400_e20231060000000_c20231060000021.nc",
+      "missing_start_count": 0,
+      "missing_start_first": null,
+      "unexpected_start_count": 0,
+      "unexpected_start_first": null
+    },
+    "inventory_digest": "aa95ec630bf7fe4e5b087bec7365b16e78919a65b96c435bc6688bb585447640"
+  },
+  {
+    "split": "train",
+    "date": "2023-04-16",
+    "complete": true,
+    "abi": {
+      "prefix": "ABI-L1b-RadC/2023/106/",
+      "count": 288,
+      "bytes": 1393191991,
+      "first_key": "ABI-L1b-RadC/2023/106/00/OR_ABI-L1b-RadC-M6C13_G16_s20231060001170_e20231060003557_c20231060004039.nc",
+      "last_key": "ABI-L1b-RadC/2023/106/23/OR_ABI-L1b-RadC-M6C13_G16_s20231062356170_e20231062358555_c20231062359027.nc",
+      "missing_slots": [],
+      "unexpected_slots": [],
+      "duplicate_slots": []
+    },
+    "glm": {
+      "prefix": "GLM-L2-LCFA/2023/106/",
+      "count": 4320,
+      "bytes": 2956084464,
+      "first_key": "GLM-L2-LCFA/2023/106/00/OR_GLM-L2-LCFA_G16_s20231060000000_e20231060000200_c20231060000220.nc",
+      "last_key": "GLM-L2-LCFA/2023/106/23/OR_GLM-L2-LCFA_G16_s20231062359400_e20231070000000_c20231070000026.nc",
+      "missing_start_count": 0,
+      "missing_start_first": null,
+      "unexpected_start_count": 0,
+      "unexpected_start_first": null
+    },
+    "inventory_digest": "eef1845037bf73b81f9ae78ae7be39e21bed93670f32e25c70cbb95c8bdcb331"
+  },
+  {
+    "split": "train",
+    "date": "2023-04-17",
+    "complete": true,
+    "abi": {
+      "prefix": "ABI-L1b-RadC/2023/107/",
+      "count": 288,
+      "bytes": 1378911059,
+      "first_key": "ABI-L1b-RadC/2023/107/00/OR_ABI-L1b-RadC-M6C13_G16_s20231070001170_e20231070003556_c20231070004036.nc",
+      "last_key": "ABI-L1b-RadC/2023/107/23/OR_ABI-L1b-RadC-M6C13_G16_s20231072356170_e20231072358559_c20231072359010.nc",
+      "missing_slots": [],
+      "unexpected_slots": [],
+      "duplicate_slots": []
+    },
+    "glm": {
+      "prefix": "GLM-L2-LCFA/2023/107/",
+      "count": 4320,
+      "bytes": 2252850142,
+      "first_key": "GLM-L2-LCFA/2023/107/00/OR_GLM-L2-LCFA_G16_s20231070000000_e20231070000200_c20231070000223.nc",
+      "last_key": "GLM-L2-LCFA/2023/107/23/OR_GLM-L2-LCFA_G16_s20231072359400_e20231080000000_c20231080000017.nc",
+      "missing_start_count": 0,
+      "missing_start_first": null,
+      "unexpected_start_count": 0,
+      "unexpected_start_first": null
+    },
+    "inventory_digest": "e2df90c8d6df19c8feaee093450afd2d09e9f9c9512dd31a1508bb4f157c9529"
+  },
+  {
+    "split": "train",
+    "date": "2023-04-18",
+    "complete": true,
+    "abi": {
+      "prefix": "ABI-L1b-RadC/2023/108/",
+      "count": 288,
+      "bytes": 1388358516,
+      "first_key": "ABI-L1b-RadC/2023/108/00/OR_ABI-L1b-RadC-M6C13_G16_s20231080001170_e20231080003558_c20231080004013.nc",
+      "last_key": "ABI-L1b-RadC/2023/108/23/OR_ABI-L1b-RadC-M6C13_G16_s20231082356171_e20231082358559_c20231082359027.nc",
+      "missing_slots": [],
+      "unexpected_slots": [],
+      "duplicate_slots": []
+    },
+    "glm": {
+      "prefix": "GLM-L2-LCFA/2023/108/",
+      "count": 4320,
+      "bytes": 1486187674,
+      "first_key": "GLM-L2-LCFA/2023/108/00/OR_GLM-L2-LCFA_G16_s20231080000000_e20231080000200_c20231080000216.nc",
+      "last_key": "GLM-L2-LCFA/2023/108/23/OR_GLM-L2-LCFA_G16_s20231082359400_e20231090000000_c20231090000019.nc",
+      "missing_start_count": 0,
+      "missing_start_first": null,
+      "unexpected_start_count": 0,
+      "unexpected_start_first": null
+    },
+    "inventory_digest": "060235fd2d8ed226c9098b5524abe324fdf35126bbfb74f0bb58fe3d4cdebe4e"
+  },
+  {
+    "split": "train",
+    "date": "2023-04-19",
+    "complete": false,
+    "abi": {
+      "prefix": "ABI-L1b-RadC/2023/109/",
+      "count": 288,
+      "bytes": 1310654515,
+      "first_key": "ABI-L1b-RadC/2023/109/00/OR_ABI-L1b-RadC-M6C13_G16_s20231090001171_e20231090003560_c20231090004050.nc",
+      "last_key": "ABI-L1b-RadC/2023/109/23/OR_ABI-L1b-RadC-M6C13_G16_s20231092356171_e20231092358558_c20231092359032.nc",
+      "missing_slots": [],
+      "unexpected_slots": [],
+      "duplicate_slots": []
+    },
+    "glm": {
+      "prefix": "GLM-L2-LCFA/2023/109/",
+      "count": 4319,
+      "bytes": 1397296039,
+      "first_key": "GLM-L2-LCFA/2023/109/00/OR_GLM-L2-LCFA_G16_s20231090000000_e20231090000200_c20231090000219.nc",
+      "last_key": "GLM-L2-LCFA/2023/109/23/OR_GLM-L2-LCFA_G16_s20231092359400_e20231100000000_c20231100000019.nc",
+      "missing_start_count": 1,
+      "missing_start_first": "2023-04-19T15:48:20+00:00",
+      "unexpected_start_count": 0,
+      "unexpected_start_first": null
+    },
+    "inventory_digest": "a1d41a2644d2b354addce6bf425953e40a57143a2b4fe7e61e5203b6e17eea11"
+  },
+  {
+    "split": "train",
+    "date": "2023-04-20",
+    "complete": false,
+    "abi": {
+      "prefix": "ABI-L1b-RadC/2023/110/",
+      "count": 288,
+      "bytes": 1182215922,
+      "first_key": "ABI-L1b-RadC/2023/110/00/OR_ABI-L1b-RadC-M6C13_G16_s20231100001171_e20231100003557_c20231100004004.nc",
+      "last_key": "ABI-L1b-RadC/2023/110/23/OR_ABI-L1b-RadC-M6C13_G16_s20231102356171_e20231102358556_c20231102358597.nc",
+      "missing_slots": [],
+      "unexpected_slots": [],
+      "duplicate_slots": []
+    },
+    "glm": {
+      "prefix": "GLM-L2-LCFA/2023/110/",
+      "count": 4319,
+      "bytes": 2051313118,
+      "first_key": "GLM-L2-LCFA/2023/110/00/OR_GLM-L2-LCFA_G16_s20231100000000_e20231100000200_c20231100000216.nc",
+      "last_key": "GLM-L2-LCFA/2023/110/23/OR_GLM-L2-LCFA_G16_s20231102359400_e20231110000000_c20231110000021.nc",
+      "missing_start_count": 1,
+      "missing_start_first": "2023-04-20T17:34:00+00:00",
+      "unexpected_start_count": 0,
+      "unexpected_start_first": null
+    },
+    "inventory_digest": "899166329046d0ddcc3c0b07d9d3fbfb8eb6a83b1c3d8e38026d87b02d8c2812"
+  },
+  {
+    "split": "train",
+    "date": "2023-04-21",
+    "complete": true,
+    "abi": {
+      "prefix": "ABI-L1b-RadC/2023/111/",
+      "count": 288,
+      "bytes": 1182368833,
+      "first_key": "ABI-L1b-RadC/2023/111/00/OR_ABI-L1b-RadC-M6C13_G16_s20231110001171_e20231110003555_c20231110004005.nc",
+      "last_key": "ABI-L1b-RadC/2023/111/23/OR_ABI-L1b-RadC-M6C13_G16_s20231112356171_e20231112358556_c20231112359045.nc",
+      "missing_slots": [],
+      "unexpected_slots": [],
+      "duplicate_slots": []
+    },
+    "glm": {
+      "prefix": "GLM-L2-LCFA/2023/111/",
+      "count": 4320,
+      "bytes": 1838531263,
+      "first_key": "GLM-L2-LCFA/2023/111/00/OR_GLM-L2-LCFA_G16_s20231110000000_e20231110000200_c20231110000211.nc",
+      "last_key": "GLM-L2-LCFA/2023/111/23/OR_GLM-L2-LCFA_G16_s20231112359400_e20231120000000_c20231120000019.nc",
+      "missing_start_count": 0,
+      "missing_start_first": null,
+      "unexpected_start_count": 0,
+      "unexpected_start_first": null
+    },
+    "inventory_digest": "e0b8b63ffe4c4090c9c5bbf624bf5e6a985f3c2e6079c375d2f7665b3d8936ec"
+  },
+  {
+    "split": "train",
+    "date": "2023-04-22",
+    "complete": true,
+    "abi": {
+      "prefix": "ABI-L1b-RadC/2023/112/",
+      "count": 288,
+      "bytes": 1211131499,
+      "first_key": "ABI-L1b-RadC/2023/112/00/OR_ABI-L1b-RadC-M6C13_G16_s20231120001171_e20231120003559_c20231120004031.nc",
+      "last_key": "ABI-L1b-RadC/2023/112/23/OR_ABI-L1b-RadC-M6C13_G16_s20231122356171_e20231122358559_c20231122359012.nc",
+      "missing_slots": [],
+      "unexpected_slots": [],
+      "duplicate_slots": []
+    },
+    "glm": {
+      "prefix": "GLM-L2-LCFA/2023/112/",
+      "count": 4320,
+      "bytes": 1345307095,
+      "first_key": "GLM-L2-LCFA/2023/112/00/OR_GLM-L2-LCFA_G16_s20231120000000_e20231120000200_c20231120000218.nc",
+      "last_key": "GLM-L2-LCFA/2023/112/23/OR_GLM-L2-LCFA_G16_s20231122359400_e20231130000000_c20231130000017.nc",
+      "missing_start_count": 0,
+      "missing_start_first": null,
+      "unexpected_start_count": 0,
+      "unexpected_start_first": null
+    },
+    "inventory_digest": "6a8eb159a21a7f784ab9b3c9e759e5822d2f5fe7e60aa4b5d2ff849f912b8607"
+  },
+  {
+    "split": "train",
+    "date": "2023-04-23",
+    "complete": true,
+    "abi": {
+      "prefix": "ABI-L1b-RadC/2023/113/",
+      "count": 288,
+      "bytes": 1184758606,
+      "first_key": "ABI-L1b-RadC/2023/113/00/OR_ABI-L1b-RadC-M6C13_G16_s20231130001171_e20231130003561_c20231130004003.nc",
+      "last_key": "ABI-L1b-RadC/2023/113/23/OR_ABI-L1b-RadC-M6C13_G16_s20231132356171_e20231132358559_c20231132358587.nc",
+      "missing_slots": [],
+      "unexpected_slots": [],
+      "duplicate_slots": []
+    },
+    "glm": {
+      "prefix": "GLM-L2-LCFA/2023/113/",
+      "count": 4320,
+      "bytes": 1709046788,
+      "first_key": "GLM-L2-LCFA/2023/113/00/OR_GLM-L2-LCFA_G16_s20231130000000_e20231130000200_c20231130000222.nc",
+      "last_key": "GLM-L2-LCFA/2023/113/23/OR_GLM-L2-LCFA_G16_s20231132359400_e20231140000000_c20231140000021.nc",
+      "missing_start_count": 0,
+      "missing_start_first": null,
+      "unexpected_start_count": 0,
+      "unexpected_start_first": null
+    },
+    "inventory_digest": "0cf23b8f049f9692b5a92663922de162aeca8707bf5c91e8915347157ed6ad4d"
+  },
+  {
+    "split": "train",
+    "date": "2023-04-24",
+    "complete": false,
+    "abi": {
+      "prefix": "ABI-L1b-RadC/2023/114/",
+      "count": 283,
+      "bytes": 1180927917,
+      "first_key": "ABI-L1b-RadC/2023/114/00/OR_ABI-L1b-RadC-M6C13_G16_s20231140001171_e20231140003560_c20231140004005.nc",
+      "last_key": "ABI-L1b-RadC/2023/114/23/OR_ABI-L1b-RadC-M6C13_G16_s20231142356172_e20231142358558_c20231142359009.nc",
+      "missing_slots": [
+        249,
+        251,
+        252,
+        253,
+        255
+      ],
+      "unexpected_slots": [],
+      "duplicate_slots": []
+    },
+    "glm": {
+      "prefix": "GLM-L2-LCFA/2023/114/",
+      "count": 4210,
+      "bytes": 1508511643,
+      "first_key": "GLM-L2-LCFA/2023/114/00/OR_GLM-L2-LCFA_G16_s20231140000000_e20231140000200_c20231140000223.nc",
+      "last_key": "GLM-L2-LCFA/2023/114/23/OR_GLM-L2-LCFA_G16_s20231142359400_e20231150000000_c20231150000023.nc",
+      "missing_start_count": 110,
+      "missing_start_first": "2023-04-24T20:46:00+00:00",
+      "unexpected_start_count": 0,
+      "unexpected_start_first": null
+    },
+    "inventory_digest": "fbc2fd46e2c1fdd3e5046287e2acd8050c0ad6018a094f5b61dab267c6933a3e"
+  },
+  {
+    "split": "train",
+    "date": "2023-04-25",
+    "complete": true,
+    "abi": {
+      "prefix": "ABI-L1b-RadC/2023/115/",
+      "count": 288,
+      "bytes": 1224835421,
+      "first_key": "ABI-L1b-RadC/2023/115/00/OR_ABI-L1b-RadC-M6C13_G16_s20231150001172_e20231150003563_c20231150003599.nc",
+      "last_key": "ABI-L1b-RadC/2023/115/23/OR_ABI-L1b-RadC-M6C13_G16_s20231152356172_e20231152358556_c20231152359035.nc",
+      "missing_slots": [],
+      "unexpected_slots": [],
+      "duplicate_slots": []
+    },
+    "glm": {
+      "prefix": "GLM-L2-LCFA/2023/115/",
+      "count": 4320,
+      "bytes": 1365568772,
+      "first_key": "GLM-L2-LCFA/2023/115/00/OR_GLM-L2-LCFA_G16_s20231150000000_e20231150000200_c20231150000218.nc",
+      "last_key": "GLM-L2-LCFA/2023/115/23/OR_GLM-L2-LCFA_G16_s20231152359400_e20231160000000_c20231160000020.nc",
+      "missing_start_count": 0,
+      "missing_start_first": null,
+      "unexpected_start_count": 0,
+      "unexpected_start_first": null
+    },
+    "inventory_digest": "1c6b1c58f11973eaa6f5a6288766b79fb51023ab6f347a33b069325549c13551"
+  },
+  {
+    "split": "train",
+    "date": "2023-04-26",
+    "complete": true,
+    "abi": {
+      "prefix": "ABI-L1b-RadC/2023/116/",
+      "count": 288,
+      "bytes": 1220749721,
+      "first_key": "ABI-L1b-RadC/2023/116/00/OR_ABI-L1b-RadC-M6C13_G16_s20231160001172_e20231160003558_c20231160003598.nc",
+      "last_key": "ABI-L1b-RadC/2023/116/23/OR_ABI-L1b-RadC-M6C13_G16_s20231162356172_e20231162358557_c20231162358584.nc",
+      "missing_slots": [],
+      "unexpected_slots": [],
+      "duplicate_slots": []
+    },
+    "glm": {
+      "prefix": "GLM-L2-LCFA/2023/116/",
+      "count": 4320,
+      "bytes": 1406405224,
+      "first_key": "GLM-L2-LCFA/2023/116/00/OR_GLM-L2-LCFA_G16_s20231160000000_e20231160000200_c20231160000212.nc",
+      "last_key": "GLM-L2-LCFA/2023/116/23/OR_GLM-L2-LCFA_G16_s20231162359400_e20231170000000_c20231170000015.nc",
+      "missing_start_count": 0,
+      "missing_start_first": null,
+      "unexpected_start_count": 0,
+      "unexpected_start_first": null
+    },
+    "inventory_digest": "2c8bfbbd434a71e524a70a131802fc2075cdd1b90b281026ffdf4f7d05a6a118"
+  },
+  {
+    "split": "train",
+    "date": "2023-04-27",
+    "complete": true,
+    "abi": {
+      "prefix": "ABI-L1b-RadC/2023/117/",
+      "count": 288,
+      "bytes": 1220851225,
+      "first_key": "ABI-L1b-RadC/2023/117/00/OR_ABI-L1b-RadC-M6C13_G16_s20231170001172_e20231170003559_c20231170004040.nc",
+      "last_key": "ABI-L1b-RadC/2023/117/23/OR_ABI-L1b-RadC-M6C13_G16_s20231172356172_e20231172358557_c20231172359027.nc",
+      "missing_slots": [],
+      "unexpected_slots": [],
+      "duplicate_slots": []
+    },
+    "glm": {
+      "prefix": "GLM-L2-LCFA/2023/117/",
+      "count": 4320,
+      "bytes": 2112571500,
+      "first_key": "GLM-L2-LCFA/2023/117/00/OR_GLM-L2-LCFA_G16_s20231170000000_e20231170000200_c20231170000214.nc",
+      "last_key": "GLM-L2-LCFA/2023/117/23/OR_GLM-L2-LCFA_G16_s20231172359400_e20231180000000_c20231180000017.nc",
+      "missing_start_count": 0,
+      "missing_start_first": null,
+      "unexpected_start_count": 0,
+      "unexpected_start_first": null
+    },
+    "inventory_digest": "c67b2e4437d7f19a050fafb3e5b73d63701b6cd04f9bff7695e4ad72b0c28e40"
+  },
+  {
+    "split": "train",
+    "date": "2023-04-28",
+    "complete": true,
+    "abi": {
+      "prefix": "ABI-L1b-RadC/2023/118/",
+      "count": 288,
+      "bytes": 1196326484,
+      "first_key": "ABI-L1b-RadC/2023/118/00/OR_ABI-L1b-RadC-M6C13_G16_s20231180001172_e20231180003560_c20231180004000.nc",
+      "last_key": "ABI-L1b-RadC/2023/118/23/OR_ABI-L1b-RadC-M6C13_G16_s20231182356173_e20231182358557_c20231182358596.nc",
+      "missing_slots": [],
+      "unexpected_slots": [],
+      "duplicate_slots": []
+    },
+    "glm": {
+      "prefix": "GLM-L2-LCFA/2023/118/",
+      "count": 4320,
+      "bytes": 1879490240,
+      "first_key": "GLM-L2-LCFA/2023/118/00/OR_GLM-L2-LCFA_G16_s20231180000000_e20231180000200_c20231180000216.nc",
+      "last_key": "GLM-L2-LCFA/2023/118/23/OR_GLM-L2-LCFA_G16_s20231182359400_e20231190000000_c20231190000027.nc",
+      "missing_start_count": 0,
+      "missing_start_first": null,
+      "unexpected_start_count": 0,
+      "unexpected_start_first": null
+    },
+    "inventory_digest": "14fe277ef2a32041859a0ef91a143191bb68dd9f25e9d04db8d2afbe8670b660"
+  },
+  {
+    "split": "train",
+    "date": "2023-04-29",
+    "complete": true,
+    "abi": {
+      "prefix": "ABI-L1b-RadC/2023/119/",
+      "count": 288,
+      "bytes": 1205844367,
+      "first_key": "ABI-L1b-RadC/2023/119/00/OR_ABI-L1b-RadC-M6C13_G16_s20231190001173_e20231190003561_c20231190004057.nc",
+      "last_key": "ABI-L1b-RadC/2023/119/23/OR_ABI-L1b-RadC-M6C13_G16_s20231192356170_e20231192358558_c20231192359003.nc",
+      "missing_slots": [],
+      "unexpected_slots": [],
+      "duplicate_slots": []
+    },
+    "glm": {
+      "prefix": "GLM-L2-LCFA/2023/119/",
+      "count": 4320,
+      "bytes": 3045093822,
+      "first_key": "GLM-L2-LCFA/2023/119/00/OR_GLM-L2-LCFA_G16_s20231190000000_e20231190000200_c20231190000219.nc",
+      "last_key": "GLM-L2-LCFA/2023/119/23/OR_GLM-L2-LCFA_G16_s20231192359400_e20231200000000_c20231200000020.nc",
+      "missing_start_count": 0,
+      "missing_start_first": null,
+      "unexpected_start_count": 0,
+      "unexpected_start_first": null
+    },
+    "inventory_digest": "60e24ef0bebe5361a9a4ce786be80ca515666b015d328c5901b2da93b594a448"
+  },
+  {
+    "split": "train",
+    "date": "2023-04-30",
+    "complete": true,
+    "abi": {
+      "prefix": "ABI-L1b-RadC/2023/120/",
+      "count": 288,
+      "bytes": 1229223188,
+      "first_key": "ABI-L1b-RadC/2023/120/00/OR_ABI-L1b-RadC-M6C13_G16_s20231200001170_e20231200003556_c20231200003594.nc",
+      "last_key": "ABI-L1b-RadC/2023/120/23/OR_ABI-L1b-RadC-M6C13_G16_s20231202356170_e20231202358556_c20231202358597.nc",
+      "missing_slots": [],
+      "unexpected_slots": [],
+      "duplicate_slots": []
+    },
+    "glm": {
+      "prefix": "GLM-L2-LCFA/2023/120/",
+      "count": 4320,
+      "bytes": 2305381895,
+      "first_key": "GLM-L2-LCFA/2023/120/00/OR_GLM-L2-LCFA_G16_s20231200000000_e20231200000200_c20231200000213.nc",
+      "last_key": "GLM-L2-LCFA/2023/120/23/OR_GLM-L2-LCFA_G16_s20231202359400_e20231210000000_c20231210000015.nc",
+      "missing_start_count": 0,
+      "missing_start_first": null,
+      "unexpected_start_count": 0,
+      "unexpected_start_first": null
+    },
+    "inventory_digest": "61e1d8f14c16011eb3b38f39605d9258e83845067d99ab28bea65dff9128ce49"
+  },
+  {
+    "split": "train",
+    "date": "2023-05-01",
+    "complete": false,
+    "abi": {
+      "prefix": "ABI-L1b-RadC/2023/121/",
+      "count": 287,
+      "bytes": 1182562945,
+      "first_key": "ABI-L1b-RadC/2023/121/00/OR_ABI-L1b-RadC-M6C13_G16_s20231210001170_e20231210003557_c20231210004043.nc",
+      "last_key": "ABI-L1b-RadC/2023/121/23/OR_ABI-L1b-RadC-M6C13_G16_s20231212356171_e20231212358558_c20231212359006.nc",
+      "missing_slots": [
+        244
+      ],
+      "unexpected_slots": [],
+      "duplicate_slots": []
+    },
+    "glm": {
+      "prefix": "GLM-L2-LCFA/2023/121/",
+      "count": 4280,
+      "bytes": 1608064151,
+      "first_key": "GLM-L2-LCFA/2023/121/00/OR_GLM-L2-LCFA_G16_s20231210000000_e20231210000200_c20231210000216.nc",
+      "last_key": "GLM-L2-LCFA/2023/121/23/OR_GLM-L2-LCFA_G16_s20231212359400_e20231220000000_c20231220000023.nc",
+      "missing_start_count": 40,
+      "missing_start_first": "2023-05-01T20:22:40+00:00",
+      "unexpected_start_count": 0,
+      "unexpected_start_first": null
+    },
+    "inventory_digest": "a6135f527279bb22ccc632c5b177fa9d8a4e6ba3b91981b278b80ea942890212"
+  },
+  {
+    "split": "train",
+    "date": "2023-05-02",
+    "complete": false,
+    "abi": {
+      "prefix": "ABI-L1b-RadC/2023/122/",
+      "count": 256,
+      "bytes": 1054644261,
+      "first_key": "ABI-L1b-RadC/2023/122/00/OR_ABI-L1b-RadC-M6C13_G16_s20231220001171_e20231220003558_c20231220004011.nc",
+      "last_key": "ABI-L1b-RadC/2023/122/23/OR_ABI-L1b-RadC-M6C13_G16_s20231222356171_e20231222358557_c20231222359048.nc",
+      "missing_slots": [
+        146,
+        147,
+        148,
+        149,
+        150,
+        151,
+        152,
+        153,
+        154,
+        155,
+        156,
+        157,
+        158,
+        159,
+        160,
+        161,
+        162,
+        163,
+        164,
+        165,
+        166,
+        167,
+        168,
+        169,
+        170,
+        171,
+        172,
+        173,
+        174,
+        175,
+        176,
+        177
+      ],
+      "unexpected_slots": [],
+      "duplicate_slots": []
+    },
+    "glm": {
+      "prefix": "GLM-L2-LCFA/2023/122/",
+      "count": 3845,
+      "bytes": 1141222196,
+      "first_key": "GLM-L2-LCFA/2023/122/00/OR_GLM-L2-LCFA_G16_s20231220000000_e20231220000200_c20231220000219.nc",
+      "last_key": "GLM-L2-LCFA/2023/122/23/OR_GLM-L2-LCFA_G16_s20231222359400_e20231230000000_c20231230000022.nc",
+      "missing_start_count": 475,
+      "missing_start_first": "2023-05-02T12:10:40+00:00",
+      "unexpected_start_count": 0,
+      "unexpected_start_first": null
+    },
+    "inventory_digest": "40f7c8761bc3bf414246c742048d566b8e594f1badf14eaecf36d4b72d253fc8"
+  },
+  {
+    "split": "train",
+    "date": "2023-05-03",
+    "complete": false,
+    "abi": {
+      "prefix": "ABI-L1b-RadC/2023/123/",
+      "count": 284,
+      "bytes": 1211434937,
+      "first_key": "ABI-L1b-RadC/2023/123/00/OR_ABI-L1b-RadC-M6C13_G16_s20231230001171_e20231230003560_c20231230003595.nc",
+      "last_key": "ABI-L1b-RadC/2023/123/23/OR_ABI-L1b-RadC-M6C13_G16_s20231232356170_e20231232358557_c20231232359041.nc",
+      "missing_slots": [
+        130,
+        131,
+        192,
+        193
+      ],
+      "unexpected_slots": [],
+      "duplicate_slots": []
+    },
+    "glm": {
+      "prefix": "GLM-L2-LCFA/2023/123/",
+      "count": 4320,
+      "bytes": 1277801473,
+      "first_key": "GLM-L2-LCFA/2023/123/00/OR_GLM-L2-LCFA_G16_s20231230000000_e20231230000200_c20231230000218.nc",
+      "last_key": "GLM-L2-LCFA/2023/123/23/OR_GLM-L2-LCFA_G16_s20231232359400_e20231240000000_c20231240000020.nc",
+      "missing_start_count": 0,
+      "missing_start_first": null,
+      "unexpected_start_count": 0,
+      "unexpected_start_first": null
+    },
+    "inventory_digest": "8d81ab5dfc3b22083c73c85b03b9f35931bc665e4e05646775fd42f1100d12a5"
+  },
+  {
+    "split": "train",
+    "date": "2023-05-04",
+    "complete": true,
+    "abi": {
+      "prefix": "ABI-L1b-RadC/2023/124/",
+      "count": 288,
+      "bytes": 1234107298,
+      "first_key": "ABI-L1b-RadC/2023/124/00/OR_ABI-L1b-RadC-M6C13_G16_s20231240001170_e20231240003556_c20231240004025.nc",
+      "last_key": "ABI-L1b-RadC/2023/124/23/OR_ABI-L1b-RadC-M6C13_G16_s20231242356170_e20231242358557_c20231242359036.nc",
+      "missing_slots": [],
+      "unexpected_slots": [],
+      "duplicate_slots": []
+    },
+    "glm": {
+      "prefix": "GLM-L2-LCFA/2023/124/",
+      "count": 4320,
+      "bytes": 1402063697,
+      "first_key": "GLM-L2-LCFA/2023/124/00/OR_GLM-L2-LCFA_G16_s20231240000000_e20231240000200_c20231240000217.nc",
+      "last_key": "GLM-L2-LCFA/2023/124/23/OR_GLM-L2-LCFA_G16_s20231242359400_e20231250000000_c20231250000017.nc",
+      "missing_start_count": 0,
+      "missing_start_first": null,
+      "unexpected_start_count": 0,
+      "unexpected_start_first": null
+    },
+    "inventory_digest": "6fa4adabc47af2868caa6303e134d45e8d8c0ec1f926106e29db393f610d0bc1"
+  },
+  {
+    "split": "train",
+    "date": "2023-05-05",
+    "complete": true,
+    "abi": {
+      "prefix": "ABI-L1b-RadC/2023/125/",
+      "count": 288,
+      "bytes": 1209861267,
+      "first_key": "ABI-L1b-RadC/2023/125/00/OR_ABI-L1b-RadC-M6C13_G16_s20231250001170_e20231250003555_c20231250004048.nc",
+      "last_key": "ABI-L1b-RadC/2023/125/23/OR_ABI-L1b-RadC-M6C13_G16_s20231252356171_e20231252358558_c20231252359011.nc",
+      "missing_slots": [],
+      "unexpected_slots": [],
+      "duplicate_slots": []
+    },
+    "glm": {
+      "prefix": "GLM-L2-LCFA/2023/125/",
+      "count": 4320,
+      "bytes": 1467684533,
+      "first_key": "GLM-L2-LCFA/2023/125/00/OR_GLM-L2-LCFA_G16_s20231250000000_e20231250000200_c20231250000212.nc",
+      "last_key": "GLM-L2-LCFA/2023/125/23/OR_GLM-L2-LCFA_G16_s20231252359400_e20231260000000_c20231260000019.nc",
+      "missing_start_count": 0,
+      "missing_start_first": null,
+      "unexpected_start_count": 0,
+      "unexpected_start_first": null
+    },
+    "inventory_digest": "333e7a025682505d9855db2e3ac25dfd8e2ed909836eb948f6cfd9f6d4188183"
+  },
+  {
+    "split": "train",
+    "date": "2023-05-06",
+    "complete": true,
+    "abi": {
+      "prefix": "ABI-L1b-RadC/2023/126/",
+      "count": 288,
+      "bytes": 1195877269,
+      "first_key": "ABI-L1b-RadC/2023/126/00/OR_ABI-L1b-RadC-M6C13_G16_s20231260001171_e20231260003560_c20231260004072.nc",
+      "last_key": "ABI-L1b-RadC/2023/126/23/OR_ABI-L1b-RadC-M6C13_G16_s20231262356171_e20231262358558_c20231262359018.nc",
+      "missing_slots": [],
+      "unexpected_slots": [],
+      "duplicate_slots": []
+    },
+    "glm": {
+      "prefix": "GLM-L2-LCFA/2023/126/",
+      "count": 4320,
+      "bytes": 1363089029,
+      "first_key": "GLM-L2-LCFA/2023/126/00/OR_GLM-L2-LCFA_G16_s20231260000000_e20231260000200_c20231260000217.nc",
+      "last_key": "GLM-L2-LCFA/2023/126/23/OR_GLM-L2-LCFA_G16_s20231262359400_e20231270000000_c20231270000023.nc",
+      "missing_start_count": 0,
+      "missing_start_first": null,
+      "unexpected_start_count": 0,
+      "unexpected_start_first": null
+    },
+    "inventory_digest": "6655143e0f33e4a5608b1a561b8b893b1ce12f2975cb4bc45de77625d804d6a3"
+  },
+  {
+    "split": "train",
+    "date": "2023-05-07",
+    "complete": true,
+    "abi": {
+      "prefix": "ABI-L1b-RadC/2023/127/",
+      "count": 288,
+      "bytes": 1199517678,
+      "first_key": "ABI-L1b-RadC/2023/127/00/OR_ABI-L1b-RadC-M6C13_G16_s20231270001171_e20231270003556_c20231270004045.nc",
+      "last_key": "ABI-L1b-RadC/2023/127/23/OR_ABI-L1b-RadC-M6C13_G16_s20231272356172_e20231272358556_c20231272359042.nc",
+      "missing_slots": [],
+      "unexpected_slots": [],
+      "duplicate_slots": []
+    },
+    "glm": {
+      "prefix": "GLM-L2-LCFA/2023/127/",
+      "count": 4320,
+      "bytes": 1579852089,
+      "first_key": "GLM-L2-LCFA/2023/127/00/OR_GLM-L2-LCFA_G16_s20231270000000_e20231270000200_c20231270000220.nc",
+      "last_key": "GLM-L2-LCFA/2023/127/23/OR_GLM-L2-LCFA_G16_s20231272359400_e20231280000000_c20231280000020.nc",
+      "missing_start_count": 0,
+      "missing_start_first": null,
+      "unexpected_start_count": 0,
+      "unexpected_start_first": null
+    },
+    "inventory_digest": "ef54ad7145323b68e9fba6bf45fbdb236fe3f4bde9c59f2bed7f9412c29096b1"
+  },
+  {
+    "split": "train",
+    "date": "2023-05-08",
+    "complete": true,
+    "abi": {
+      "prefix": "ABI-L1b-RadC/2023/128/",
+      "count": 288,
+      "bytes": 1212943082,
+      "first_key": "ABI-L1b-RadC/2023/128/00/OR_ABI-L1b-RadC-M6C13_G16_s20231280001172_e20231280003560_c20231280004036.nc",
+      "last_key": "ABI-L1b-RadC/2023/128/23/OR_ABI-L1b-RadC-M6C13_G16_s20231282356172_e20231282358557_c20231282358588.nc",
+      "missing_slots": [],
+      "unexpected_slots": [],
+      "duplicate_slots": []
+    },
+    "glm": {
+      "prefix": "GLM-L2-LCFA/2023/128/",
+      "count": 4320,
+      "bytes": 1624516383,
+      "first_key": "GLM-L2-LCFA/2023/128/00/OR_GLM-L2-LCFA_G16_s20231280000000_e20231280000200_c20231280000213.nc",
+      "last_key": "GLM-L2-LCFA/2023/128/23/OR_GLM-L2-LCFA_G16_s20231282359400_e20231290000000_c20231290000016.nc",
+      "missing_start_count": 0,
+      "missing_start_first": null,
+      "unexpected_start_count": 0,
+      "unexpected_start_first": null
+    },
+    "inventory_digest": "2a0030180624b8020ad92ce5c8638613b602b824873522493647732b0df940e0"
+  },
+  {
+    "split": "train",
+    "date": "2023-05-09",
+    "complete": true,
+    "abi": {
+      "prefix": "ABI-L1b-RadC/2023/129/",
+      "count": 288,
+      "bytes": 1192896524,
+      "first_key": "ABI-L1b-RadC/2023/129/00/OR_ABI-L1b-RadC-M6C13_G16_s20231290001172_e20231290003562_c20231290004010.nc",
+      "last_key": "ABI-L1b-RadC/2023/129/23/OR_ABI-L1b-RadC-M6C13_G16_s20231292356172_e20231292358559_c20231292359028.nc",
+      "missing_slots": [],
+      "unexpected_slots": [],
+      "duplicate_slots": []
+    },
+    "glm": {
+      "prefix": "GLM-L2-LCFA/2023/129/",
+      "count": 4320,
+      "bytes": 1716540788,
+      "first_key": "GLM-L2-LCFA/2023/129/00/OR_GLM-L2-LCFA_G16_s20231290000000_e20231290000200_c20231290000215.nc",
+      "last_key": "GLM-L2-LCFA/2023/129/23/OR_GLM-L2-LCFA_G16_s20231292359400_e20231300000000_c20231300000021.nc",
+      "missing_start_count": 0,
+      "missing_start_first": null,
+      "unexpected_start_count": 0,
+      "unexpected_start_first": null
+    },
+    "inventory_digest": "a7bd03a367832dbc1713dadf4def2ba33b3f51a47e470989b937f33a43d92485"
+  },
+  {
+    "split": "train",
+    "date": "2023-05-10",
+    "complete": true,
+    "abi": {
+      "prefix": "ABI-L1b-RadC/2023/130/",
+      "count": 288,
+      "bytes": 1193211064,
+      "first_key": "ABI-L1b-RadC/2023/130/00/OR_ABI-L1b-RadC-M6C13_G16_s20231300001172_e20231300003560_c20231300004007.nc",
+      "last_key": "ABI-L1b-RadC/2023/130/23/OR_ABI-L1b-RadC-M6C13_G16_s20231302356173_e20231302358558_c20231302359020.nc",
+      "missing_slots": [],
+      "unexpected_slots": [],
+      "duplicate_slots": []
+    },
+    "glm": {
+      "prefix": "GLM-L2-LCFA/2023/130/",
+      "count": 4320,
+      "bytes": 2056408651,
+      "first_key": "GLM-L2-LCFA/2023/130/00/OR_GLM-L2-LCFA_G16_s20231300000000_e20231300000200_c20231300000220.nc",
+      "last_key": "GLM-L2-LCFA/2023/130/23/OR_GLM-L2-LCFA_G16_s20231302359400_e20231310000000_c20231310000023.nc",
+      "missing_start_count": 0,
+      "missing_start_first": null,
+      "unexpected_start_count": 0,
+      "unexpected_start_first": null
+    },
+    "inventory_digest": "bb795964950468787364fc8ecb1efde7ec273742b3337e68bdc10e36e95055a9"
+  },
+  {
+    "split": "train",
+    "date": "2023-05-11",
+    "complete": true,
+    "abi": {
+      "prefix": "ABI-L1b-RadC/2023/131/",
+      "count": 288,
+      "bytes": 1202555158,
+      "first_key": "ABI-L1b-RadC/2023/131/00/OR_ABI-L1b-RadC-M6C13_G16_s20231310001173_e20231310003558_c20231310004012.nc",
+      "last_key": "ABI-L1b-RadC/2023/131/23/OR_ABI-L1b-RadC-M6C13_G16_s20231312356173_e20231312358560_c20231312359004.nc",
+      "missing_slots": [],
+      "unexpected_slots": [],
+      "duplicate_slots": []
+    },
+    "glm": {
+      "prefix": "GLM-L2-LCFA/2023/131/",
+      "count": 4320,
+      "bytes": 1644578612,
+      "first_key": "GLM-L2-LCFA/2023/131/00/OR_GLM-L2-LCFA_G16_s20231310000000_e20231310000200_c20231310000220.nc",
+      "last_key": "GLM-L2-LCFA/2023/131/23/OR_GLM-L2-LCFA_G16_s20231312359400_e20231320000000_c20231320000015.nc",
+      "missing_start_count": 0,
+      "missing_start_first": null,
+      "unexpected_start_count": 0,
+      "unexpected_start_first": null
+    },
+    "inventory_digest": "fc710a5cd263cff3ee22d11e853757ed063d0d1899501291f16ed793da13fac5"
+  },
+  {
+    "split": "train",
+    "date": "2023-05-12",
+    "complete": true,
+    "abi": {
+      "prefix": "ABI-L1b-RadC/2023/132/",
+      "count": 288,
+      "bytes": 1212265907,
+      "first_key": "ABI-L1b-RadC/2023/132/00/OR_ABI-L1b-RadC-M6C13_G16_s20231320001173_e20231320003558_c20231320004027.nc",
+      "last_key": "ABI-L1b-RadC/2023/132/23/OR_ABI-L1b-RadC-M6C13_G16_s20231322356174_e20231322358560_c20231322359030.nc",
+      "missing_slots": [],
+      "unexpected_slots": [],
+      "duplicate_slots": []
+    },
+    "glm": {
+      "prefix": "GLM-L2-LCFA/2023/132/",
+      "count": 4320,
+      "bytes": 1777455034,
+      "first_key": "GLM-L2-LCFA/2023/132/00/OR_GLM-L2-LCFA_G16_s20231320000000_e20231320000200_c20231320000212.nc",
+      "last_key": "GLM-L2-LCFA/2023/132/23/OR_GLM-L2-LCFA_G16_s20231322359400_e20231330000000_c20231330000016.nc",
+      "missing_start_count": 0,
+      "missing_start_first": null,
+      "unexpected_start_count": 0,
+      "unexpected_start_first": null
+    },
+    "inventory_digest": "397d15e897a1cdb00d7d5d105a8db1672aee7ce60613d7cfa42a88fec666f629"
+  },
+  {
+    "split": "train",
+    "date": "2023-05-13",
+    "complete": false,
+    "abi": {
+      "prefix": "ABI-L1b-RadC/2023/133/",
+      "count": 286,
+      "bytes": 1203075980,
+      "first_key": "ABI-L1b-RadC/2023/133/00/OR_ABI-L1b-RadC-M6C13_G16_s20231330001174_e20231330003562_c20231330004041.nc",
+      "last_key": "ABI-L1b-RadC/2023/133/23/OR_ABI-L1b-RadC-M6C13_G16_s20231332356170_e20231332358556_c20231332358588.nc",
+      "missing_slots": [
+        130,
+        131
+      ],
+      "unexpected_slots": [],
+      "duplicate_slots": []
+    },
+    "glm": {
+      "prefix": "GLM-L2-LCFA/2023/133/",
+      "count": 4320,
+      "bytes": 3002251122,
+      "first_key": "GLM-L2-LCFA/2023/133/00/OR_GLM-L2-LCFA_G16_s20231330000000_e20231330000200_c20231330000216.nc",
+      "last_key": "GLM-L2-LCFA/2023/133/23/OR_GLM-L2-LCFA_G16_s20231332359400_e20231340000000_c20231340000020.nc",
+      "missing_start_count": 0,
+      "missing_start_first": null,
+      "unexpected_start_count": 0,
+      "unexpected_start_first": null
+    },
+    "inventory_digest": "54fd96fadf7466c47d1d1e768407cf2e361952b397d18b4990749579d677e9a5"
+  },
+  {
+    "split": "train",
+    "date": "2023-05-14",
+    "complete": true,
+    "abi": {
+      "prefix": "ABI-L1b-RadC/2023/134/",
+      "count": 288,
+      "bytes": 1231033816,
+      "first_key": "ABI-L1b-RadC/2023/134/00/OR_ABI-L1b-RadC-M6C13_G16_s20231340001170_e20231340003555_c20231340004054.nc",
+      "last_key": "ABI-L1b-RadC/2023/134/23/OR_ABI-L1b-RadC-M6C13_G16_s20231342356170_e20231342358557_c20231342359018.nc",
+      "missing_slots": [],
+      "unexpected_slots": [],
+      "duplicate_slots": []
+    },
+    "glm": {
+      "prefix": "GLM-L2-LCFA/2023/134/",
+      "count": 4320,
+      "bytes": 2355881557,
+      "first_key": "GLM-L2-LCFA/2023/134/00/OR_GLM-L2-LCFA_G16_s20231340000000_e20231340000200_c20231340000219.nc",
+      "last_key": "GLM-L2-LCFA/2023/134/23/OR_GLM-L2-LCFA_G16_s20231342359400_e20231350000000_c20231350000017.nc",
+      "missing_start_count": 0,
+      "missing_start_first": null,
+      "unexpected_start_count": 0,
+      "unexpected_start_first": null
+    },
+    "inventory_digest": "e54a555366ce24d6d674d821c5792cc6638735939a96c7f6adf40e0c3e2a2b3c"
+  },
+  {
+    "split": "train",
+    "date": "2023-05-15",
+    "complete": true,
+    "abi": {
+      "prefix": "ABI-L1b-RadC/2023/135/",
+      "count": 288,
+      "bytes": 1243112283,
+      "first_key": "ABI-L1b-RadC/2023/135/00/OR_ABI-L1b-RadC-M6C13_G16_s20231350001170_e20231350003556_c20231350004007.nc",
+      "last_key": "ABI-L1b-RadC/2023/135/23/OR_ABI-L1b-RadC-M6C13_G16_s20231352356171_e20231352358555_c20231352358582.nc",
+      "missing_slots": [],
+      "unexpected_slots": [],
+      "duplicate_slots": []
+    },
+    "glm": {
+      "prefix": "GLM-L2-LCFA/2023/135/",
+      "count": 4320,
+      "bytes": 2002062452,
+      "first_key": "GLM-L2-LCFA/2023/135/00/OR_GLM-L2-LCFA_G16_s20231350000000_e20231350000200_c20231350000213.nc",
+      "last_key": "GLM-L2-LCFA/2023/135/23/OR_GLM-L2-LCFA_G16_s20231352359400_e20231360000000_c20231360000019.nc",
+      "missing_start_count": 0,
+      "missing_start_first": null,
+      "unexpected_start_count": 0,
+      "unexpected_start_first": null
+    },
+    "inventory_digest": "8caef405a945285c58d3f878dd848a592ecdff626498a4f2edd9a4ecf0f47e12"
+  },
+  {
+    "split": "train",
+    "date": "2023-05-16",
+    "complete": true,
+    "abi": {
+      "prefix": "ABI-L1b-RadC/2023/136/",
+      "count": 288,
+      "bytes": 1223831906,
+      "first_key": "ABI-L1b-RadC/2023/136/00/OR_ABI-L1b-RadC-M6C13_G16_s20231360001171_e20231360003558_c20231360004007.nc",
+      "last_key": "ABI-L1b-RadC/2023/136/23/OR_ABI-L1b-RadC-M6C13_G16_s20231362356171_e20231362358556_c20231362358589.nc",
+      "missing_slots": [],
+      "unexpected_slots": [],
+      "duplicate_slots": []
+    },
+    "glm": {
+      "prefix": "GLM-L2-LCFA/2023/136/",
+      "count": 4320,
+      "bytes": 1801309322,
+      "first_key": "GLM-L2-LCFA/2023/136/00/OR_GLM-L2-LCFA_G16_s20231360000000_e20231360000200_c20231360000216.nc",
+      "last_key": "GLM-L2-LCFA/2023/136/23/OR_GLM-L2-LCFA_G16_s20231362359400_e20231370000000_c20231370000022.nc",
+      "missing_start_count": 0,
+      "missing_start_first": null,
+      "unexpected_start_count": 0,
+      "unexpected_start_first": null
+    },
+    "inventory_digest": "4090f2eb28cb3440c4ca0ff23a87095052ce3c15b97379702b7c4d3913bc9ff8"
+  },
+  {
+    "split": "train",
+    "date": "2023-05-17",
+    "complete": true,
+    "abi": {
+      "prefix": "ABI-L1b-RadC/2023/137/",
+      "count": 288,
+      "bytes": 1204994981,
+      "first_key": "ABI-L1b-RadC/2023/137/00/OR_ABI-L1b-RadC-M6C13_G16_s20231370001171_e20231370003556_c20231370004002.nc",
+      "last_key": "ABI-L1b-RadC/2023/137/23/OR_ABI-L1b-RadC-M6C13_G16_s20231372356172_e20231372358556_c20231372358589.nc",
+      "missing_slots": [],
+      "unexpected_slots": [],
+      "duplicate_slots": []
+    },
+    "glm": {
+      "prefix": "GLM-L2-LCFA/2023/137/",
+      "count": 4320,
+      "bytes": 1414510694,
+      "first_key": "GLM-L2-LCFA/2023/137/00/OR_GLM-L2-LCFA_G16_s20231370000000_e20231370000200_c20231370000220.nc",
+      "last_key": "GLM-L2-LCFA/2023/137/23/OR_GLM-L2-LCFA_G16_s20231372359400_e20231380000000_c20231380000021.nc",
+      "missing_start_count": 0,
+      "missing_start_first": null,
+      "unexpected_start_count": 0,
+      "unexpected_start_first": null
+    },
+    "inventory_digest": "b7e6828d4e6beb5395b16926a6bb9e80914ac7026d96518839a0b152b3585703"
+  },
+  {
+    "split": "train",
+    "date": "2023-05-18",
+    "complete": true,
+    "abi": {
+      "prefix": "ABI-L1b-RadC/2023/138/",
+      "count": 288,
+      "bytes": 1189921530,
+      "first_key": "ABI-L1b-RadC/2023/138/00/OR_ABI-L1b-RadC-M6C13_G16_s20231380001172_e20231380003557_c20231380004036.nc",
+      "last_key": "ABI-L1b-RadC/2023/138/23/OR_ABI-L1b-RadC-M6C13_G16_s20231382356172_e20231382358559_c20231382358594.nc",
+      "missing_slots": [],
+      "unexpected_slots": [],
+      "duplicate_slots": []
+    },
+    "glm": {
+      "prefix": "GLM-L2-LCFA/2023/138/",
+      "count": 4320,
+      "bytes": 1358153797,
+      "first_key": "GLM-L2-LCFA/2023/138/00/OR_GLM-L2-LCFA_G16_s20231380000000_e20231380000200_c20231380000220.nc",
+      "last_key": "GLM-L2-LCFA/2023/138/23/OR_GLM-L2-LCFA_G16_s20231382359400_e20231390000000_c20231390000021.nc",
+      "missing_start_count": 0,
+      "missing_start_first": null,
+      "unexpected_start_count": 0,
+      "unexpected_start_first": null
+    },
+    "inventory_digest": "d15cea9fe8ddd61344aeabecc8503b47b5c6375dd941f208626870a62092d7af"
+  },
+  {
+    "split": "train",
+    "date": "2023-05-19",
+    "complete": true,
+    "abi": {
+      "prefix": "ABI-L1b-RadC/2023/139/",
+      "count": 288,
+      "bytes": 1205020558,
+      "first_key": "ABI-L1b-RadC/2023/139/00/OR_ABI-L1b-RadC-M6C13_G16_s20231390001172_e20231390003559_c20231390004014.nc",
+      "last_key": "ABI-L1b-RadC/2023/139/23/OR_ABI-L1b-RadC-M6C13_G16_s20231392356173_e20231392358560_c20231392359011.nc",
+      "missing_slots": [],
+      "unexpected_slots": [],
+      "duplicate_slots": []
+    },
+    "glm": {
+      "prefix": "GLM-L2-LCFA/2023/139/",
+      "count": 4320,
+      "bytes": 1552667061,
+      "first_key": "GLM-L2-LCFA/2023/139/00/OR_GLM-L2-LCFA_G16_s20231390000000_e20231390000200_c20231390000222.nc",
+      "last_key": "GLM-L2-LCFA/2023/139/23/OR_GLM-L2-LCFA_G16_s20231392359400_e20231400000000_c20231400000017.nc",
+      "missing_start_count": 0,
+      "missing_start_first": null,
+      "unexpected_start_count": 0,
+      "unexpected_start_first": null
+    },
+    "inventory_digest": "245c4dc6b7f06ddd5930d4abf2f24258ddcef6997b603a44021dd7c09315fb72"
+  },
+  {
+    "split": "train",
+    "date": "2023-05-20",
+    "complete": true,
+    "abi": {
+      "prefix": "ABI-L1b-RadC/2023/140/",
+      "count": 288,
+      "bytes": 1230943380,
+      "first_key": "ABI-L1b-RadC/2023/140/00/OR_ABI-L1b-RadC-M6C13_G16_s20231400001173_e20231400003562_c20231400003593.nc",
+      "last_key": "ABI-L1b-RadC/2023/140/23/OR_ABI-L1b-RadC-M6C13_G16_s20231402356173_e20231402358565_c20231402359018.nc",
+      "missing_slots": [],
+      "unexpected_slots": [],
+      "duplicate_slots": []
+    },
+    "glm": {
+      "prefix": "GLM-L2-LCFA/2023/140/",
+      "count": 4320,
+      "bytes": 1513092903,
+      "first_key": "GLM-L2-LCFA/2023/140/00/OR_GLM-L2-LCFA_G16_s20231400000000_e20231400000200_c20231400000213.nc",
+      "last_key": "GLM-L2-LCFA/2023/140/23/OR_GLM-L2-LCFA_G16_s20231402359400_e20231410000000_c20231410000020.nc",
+      "missing_start_count": 0,
+      "missing_start_first": null,
+      "unexpected_start_count": 0,
+      "unexpected_start_first": null
+    },
+    "inventory_digest": "0aa1dd109b41a93bb121497be23bb0d7d29554268297c8c8c2774beb043be48d"
+  },
+  {
+    "split": "train",
+    "date": "2023-05-21",
+    "complete": true,
+    "abi": {
+      "prefix": "ABI-L1b-RadC/2023/141/",
+      "count": 288,
+      "bytes": 1230740476,
+      "first_key": "ABI-L1b-RadC/2023/141/00/OR_ABI-L1b-RadC-M6C13_G16_s20231410001173_e20231410003559_c20231410003597.nc",
+      "last_key": "ABI-L1b-RadC/2023/141/23/OR_ABI-L1b-RadC-M6C13_G16_s20231412356174_e20231412358559_c20231412359000.nc",
+      "missing_slots": [],
+      "unexpected_slots": [],
+      "duplicate_slots": []
+    },
+    "glm": {
+      "prefix": "GLM-L2-LCFA/2023/141/",
+      "count": 4320,
+      "bytes": 1427352749,
+      "first_key": "GLM-L2-LCFA/2023/141/00/OR_GLM-L2-LCFA_G16_s20231410000000_e20231410000200_c20231410000218.nc",
+      "last_key": "GLM-L2-LCFA/2023/141/23/OR_GLM-L2-LCFA_G16_s20231412359400_e20231420000000_c20231420000021.nc",
+      "missing_start_count": 0,
+      "missing_start_first": null,
+      "unexpected_start_count": 0,
+      "unexpected_start_first": null
+    },
+    "inventory_digest": "83554ae292d648b6af97d1b0d1730e786392fe7ba4d6efcc712b939a41f8cb0c"
+  },
+  {
+    "split": "train",
+    "date": "2023-05-22",
+    "complete": true,
+    "abi": {
+      "prefix": "ABI-L1b-RadC/2023/142/",
+      "count": 288,
+      "bytes": 1226786896,
+      "first_key": "ABI-L1b-RadC/2023/142/00/OR_ABI-L1b-RadC-M6C13_G16_s20231420001174_e20231420003559_c20231420004026.nc",
+      "last_key": "ABI-L1b-RadC/2023/142/23/OR_ABI-L1b-RadC-M6C13_G16_s20231422356174_e20231422358560_c20231422358591.nc",
+      "missing_slots": [],
+      "unexpected_slots": [],
+      "duplicate_slots": []
+    },
+    "glm": {
+      "prefix": "GLM-L2-LCFA/2023/142/",
+      "count": 4320,
+      "bytes": 1397229555,
+      "first_key": "GLM-L2-LCFA/2023/142/00/OR_GLM-L2-LCFA_G16_s20231420000000_e20231420000200_c20231420000218.nc",
+      "last_key": "GLM-L2-LCFA/2023/142/23/OR_GLM-L2-LCFA_G16_s20231422359400_e20231430000000_c20231430000020.nc",
+      "missing_start_count": 0,
+      "missing_start_first": null,
+      "unexpected_start_count": 0,
+      "unexpected_start_first": null
+    },
+    "inventory_digest": "b7d2c638dd0a97397dc090146411ba40f34336b0c4fd7e37e72bc3222d2dfa0c"
+  },
+  {
+    "split": "train",
+    "date": "2023-05-23",
+    "complete": false,
+    "abi": {
+      "prefix": "ABI-L1b-RadC/2023/143/",
+      "count": 287,
+      "bytes": 1207070084,
+      "first_key": "ABI-L1b-RadC/2023/143/00/OR_ABI-L1b-RadC-M6C13_G16_s20231430001174_e20231430003564_c20231430004007.nc",
+      "last_key": "ABI-L1b-RadC/2023/143/23/OR_ABI-L1b-RadC-M6C13_G16_s20231432356175_e20231432358560_c20231432359003.nc",
+      "missing_slots": [
+        196
+      ],
+      "unexpected_slots": [],
+      "duplicate_slots": []
+    },
+    "glm": {
+      "prefix": "GLM-L2-LCFA/2023/143/",
+      "count": 4303,
+      "bytes": 1330470719,
+      "first_key": "GLM-L2-LCFA/2023/143/00/OR_GLM-L2-LCFA_G16_s20231430000000_e20231430000200_c20231430000217.nc",
+      "last_key": "GLM-L2-LCFA/2023/143/23/OR_GLM-L2-LCFA_G16_s20231432359400_e20231440000000_c20231440000016.nc",
+      "missing_start_count": 17,
+      "missing_start_first": "2023-05-23T16:21:00+00:00",
+      "unexpected_start_count": 0,
+      "unexpected_start_first": null
+    },
+    "inventory_digest": "f5d8b64074f0e15386ed8362e2247b306a747c0f066928fa09fc7e907b433006"
+  },
+  {
+    "split": "train",
+    "date": "2023-05-24",
+    "complete": false,
+    "abi": {
+      "prefix": "ABI-L1b-RadC/2023/144/",
+      "count": 286,
+      "bytes": 1216227736,
+      "first_key": "ABI-L1b-RadC/2023/144/00/OR_ABI-L1b-RadC-M6C13_G16_s20231440001175_e20231440003560_c20231440004001.nc",
+      "last_key": "ABI-L1b-RadC/2023/144/23/OR_ABI-L1b-RadC-M6C13_G16_s20231442356170_e20231442358554_c20231442359011.nc",
+      "missing_slots": [
+        130,
+        131
+      ],
+      "unexpected_slots": [],
+      "duplicate_slots": []
+    },
+    "glm": {
+      "prefix": "GLM-L2-LCFA/2023/144/",
+      "count": 4320,
+      "bytes": 2256713018,
+      "first_key": "GLM-L2-LCFA/2023/144/00/OR_GLM-L2-LCFA_G16_s20231440000000_e20231440000200_c20231440000213.nc",
+      "last_key": "GLM-L2-LCFA/2023/144/23/OR_GLM-L2-LCFA_G16_s20231442359400_e20231450000000_c20231450000022.nc",
+      "missing_start_count": 0,
+      "missing_start_first": null,
+      "unexpected_start_count": 0,
+      "unexpected_start_first": null
+    },
+    "inventory_digest": "23bd1819fdac015a7ed2c85fdd4a11504d7a23cb972c8e27d53a7d6741c1f07f"
+  },
+  {
+    "split": "train",
+    "date": "2023-05-25",
+    "complete": true,
+    "abi": {
+      "prefix": "ABI-L1b-RadC/2023/145/",
+      "count": 288,
+      "bytes": 1227309281,
+      "first_key": "ABI-L1b-RadC/2023/145/00/OR_ABI-L1b-RadC-M6C13_G16_s20231450001170_e20231450003554_c20231450004008.nc",
+      "last_key": "ABI-L1b-RadC/2023/145/23/OR_ABI-L1b-RadC-M6C13_G16_s20231452356171_e20231452358555_c20231452359021.nc",
+      "missing_slots": [],
+      "unexpected_slots": [],
+      "duplicate_slots": []
+    },
+    "glm": {
+      "prefix": "GLM-L2-LCFA/2023/145/",
+      "count": 4320,
+      "bytes": 2240635659,
+      "first_key": "GLM-L2-LCFA/2023/145/00/OR_GLM-L2-LCFA_G16_s20231450000000_e20231450000200_c20231450000220.nc",
+      "last_key": "GLM-L2-LCFA/2023/145/23/OR_GLM-L2-LCFA_G16_s20231452359400_e20231460000000_c20231460000018.nc",
+      "missing_start_count": 0,
+      "missing_start_first": null,
+      "unexpected_start_count": 0,
+      "unexpected_start_first": null
+    },
+    "inventory_digest": "b27d51393083ee5bfef9279d4b96678773135e7c28daff0d45df11820dd5e433"
+  },
+  {
+    "split": "train",
+    "date": "2023-05-26",
+    "complete": true,
+    "abi": {
+      "prefix": "ABI-L1b-RadC/2023/146/",
+      "count": 288,
+      "bytes": 1234589748,
+      "first_key": "ABI-L1b-RadC/2023/146/00/OR_ABI-L1b-RadC-M6C13_G16_s20231460001171_e20231460003556_c20231460003595.nc",
+      "last_key": "ABI-L1b-RadC/2023/146/23/OR_ABI-L1b-RadC-M6C13_G16_s20231462356172_e20231462358556_c20231462359003.nc",
+      "missing_slots": [],
+      "unexpected_slots": [],
+      "duplicate_slots": []
+    },
+    "glm": {
+      "prefix": "GLM-L2-LCFA/2023/146/",
+      "count": 4320,
+      "bytes": 2464228516,
+      "first_key": "GLM-L2-LCFA/2023/146/00/OR_GLM-L2-LCFA_G16_s20231460000000_e20231460000200_c20231460000216.nc",
+      "last_key": "GLM-L2-LCFA/2023/146/23/OR_GLM-L2-LCFA_G16_s20231462359400_e20231470000000_c20231470000022.nc",
+      "missing_start_count": 0,
+      "missing_start_first": null,
+      "unexpected_start_count": 0,
+      "unexpected_start_first": null
+    },
+    "inventory_digest": "2f1dd6ea66258a6d8c0ad39e69a6b74119186c3be559cce67aaecd14059e5352"
+  },
+  {
+    "split": "train",
+    "date": "2023-05-27",
+    "complete": true,
+    "abi": {
+      "prefix": "ABI-L1b-RadC/2023/147/",
+      "count": 288,
+      "bytes": 1244348197,
+      "first_key": "ABI-L1b-RadC/2023/147/00/OR_ABI-L1b-RadC-M6C13_G16_s20231470001172_e20231470003557_c20231470003598.nc",
+      "last_key": "ABI-L1b-RadC/2023/147/23/OR_ABI-L1b-RadC-M6C13_G16_s20231472356170_e20231472358555_c20231472359019.nc",
+      "missing_slots": [],
+      "unexpected_slots": [],
+      "duplicate_slots": []
+    },
+    "glm": {
+      "prefix": "GLM-L2-LCFA/2023/147/",
+      "count": 4320,
+      "bytes": 1785482418,
+      "first_key": "GLM-L2-LCFA/2023/147/00/OR_GLM-L2-LCFA_G16_s20231470000000_e20231470000200_c20231470000223.nc",
+      "last_key": "GLM-L2-LCFA/2023/147/23/OR_GLM-L2-LCFA_G16_s20231472359400_e20231480000000_c20231480000017.nc",
+      "missing_start_count": 0,
+      "missing_start_first": null,
+      "unexpected_start_count": 0,
+      "unexpected_start_first": null
+    },
+    "inventory_digest": "1a66aa62a10be3ef39c3c3817bdb976678e54381762491bbce358d7c9bcb8f05"
+  },
+  {
+    "split": "train",
+    "date": "2023-05-28",
+    "complete": true,
+    "abi": {
+      "prefix": "ABI-L1b-RadC/2023/148/",
+      "count": 288,
+      "bytes": 1242325689,
+      "first_key": "ABI-L1b-RadC/2023/148/00/OR_ABI-L1b-RadC-M6C13_G16_s20231480001170_e20231480003555_c20231480004029.nc",
+      "last_key": "ABI-L1b-RadC/2023/148/23/OR_ABI-L1b-RadC-M6C13_G16_s20231482356171_e20231482358556_c20231482359018.nc",
+      "missing_slots": [],
+      "unexpected_slots": [],
+      "duplicate_slots": []
+    },
+    "glm": {
+      "prefix": "GLM-L2-LCFA/2023/148/",
+      "count": 4320,
+      "bytes": 1957407291,
+      "first_key": "GLM-L2-LCFA/2023/148/00/OR_GLM-L2-LCFA_G16_s20231480000000_e20231480000200_c20231480000213.nc",
+      "last_key": "GLM-L2-LCFA/2023/148/23/OR_GLM-L2-LCFA_G16_s20231482359400_e20231490000000_c20231490000022.nc",
+      "missing_start_count": 0,
+      "missing_start_first": null,
+      "unexpected_start_count": 0,
+      "unexpected_start_first": null
+    },
+    "inventory_digest": "f15b8190257550740d7d794324a8eb9f4c65bb369b8b40224dd92eed2a706e7e"
+  },
+  {
+    "split": "train",
+    "date": "2023-05-29",
+    "complete": true,
+    "abi": {
+      "prefix": "ABI-L1b-RadC/2023/149/",
+      "count": 288,
+      "bytes": 1249865828,
+      "first_key": "ABI-L1b-RadC/2023/149/00/OR_ABI-L1b-RadC-M6C13_G16_s20231490001171_e20231490003556_c20231490004007.nc",
+      "last_key": "ABI-L1b-RadC/2023/149/23/OR_ABI-L1b-RadC-M6C13_G16_s20231492356172_e20231492358556_c20231492359001.nc",
+      "missing_slots": [],
+      "unexpected_slots": [],
+      "duplicate_slots": []
+    },
+    "glm": {
+      "prefix": "GLM-L2-LCFA/2023/149/",
+      "count": 4320,
+      "bytes": 1768384340,
+      "first_key": "GLM-L2-LCFA/2023/149/00/OR_GLM-L2-LCFA_G16_s20231490000000_e20231490000200_c20231490000220.nc",
+      "last_key": "GLM-L2-LCFA/2023/149/23/OR_GLM-L2-LCFA_G16_s20231492359400_e20231500000000_c20231500000021.nc",
+      "missing_start_count": 0,
+      "missing_start_first": null,
+      "unexpected_start_count": 0,
+      "unexpected_start_first": null
+    },
+    "inventory_digest": "80178c733ac2e4fe9caa352a9b7d0acdc72428ee963df6777a8848f2edbbfa51"
+  },
+  {
+    "split": "train",
+    "date": "2023-05-30",
+    "complete": false,
+    "abi": {
+      "prefix": "ABI-L1b-RadC/2023/150/",
+      "count": 285,
+      "bytes": 1229901513,
+      "first_key": "ABI-L1b-RadC/2023/150/00/OR_ABI-L1b-RadC-M6C13_G16_s20231500001172_e20231500003557_c20231500004012.nc",
+      "last_key": "ABI-L1b-RadC/2023/150/23/OR_ABI-L1b-RadC-M6C13_G16_s20231502356173_e20231502358558_c20231502359026.nc",
+      "missing_slots": [
+        200,
+        201,
+        202,
+        203
+      ],
+      "unexpected_slots": [],
+      "duplicate_slots": [
+        163
+      ]
+    },
+    "glm": {
+      "prefix": "GLM-L2-LCFA/2023/150/",
+      "count": 4265,
+      "bytes": 2112288869,
+      "first_key": "GLM-L2-LCFA/2023/150/00/OR_GLM-L2-LCFA_G16_s20231500000000_e20231500000200_c20231500000219.nc",
+      "last_key": "GLM-L2-LCFA/2023/150/23/OR_GLM-L2-LCFA_G16_s20231502359400_e20231510000000_c20231510000018.nc",
+      "missing_start_count": 55,
+      "missing_start_first": "2023-05-30T16:42:00+00:00",
+      "unexpected_start_count": 0,
+      "unexpected_start_first": null
+    },
+    "inventory_digest": "709475ef74ced1450362d59c36a0ee09336eac89285c3edb8f1e40aaa331d7ee"
+  },
+  {
+    "split": "train",
+    "date": "2023-05-31",
+    "complete": true,
+    "abi": {
+      "prefix": "ABI-L1b-RadC/2023/151/",
+      "count": 288,
+      "bytes": 1245279421,
+      "first_key": "ABI-L1b-RadC/2023/151/00/OR_ABI-L1b-RadC-M6C13_G16_s20231510001173_e20231510003557_c20231510004044.nc",
+      "last_key": "ABI-L1b-RadC/2023/151/23/OR_ABI-L1b-RadC-M6C13_G16_s20231512356174_e20231512358559_c20231512359029.nc",
+      "missing_slots": [],
+      "unexpected_slots": [],
+      "duplicate_slots": []
+    },
+    "glm": {
+      "prefix": "GLM-L2-LCFA/2023/151/",
+      "count": 4320,
+      "bytes": 1700735030,
+      "first_key": "GLM-L2-LCFA/2023/151/00/OR_GLM-L2-LCFA_G16_s20231510000000_e20231510000200_c20231510000212.nc",
+      "last_key": "GLM-L2-LCFA/2023/151/23/OR_GLM-L2-LCFA_G16_s20231512359400_e20231520000000_c20231520000013.nc",
+      "missing_start_count": 0,
+      "missing_start_first": null,
+      "unexpected_start_count": 0,
+      "unexpected_start_first": null
+    },
+    "inventory_digest": "d257a49763416b99f887bc4531d580c953b1116b22b90f8887e9548ff237eb7c"
+  },
+  {
+    "split": "train",
+    "date": "2023-06-01",
+    "complete": true,
+    "abi": {
+      "prefix": "ABI-L1b-RadC/2023/152/",
+      "count": 288,
+      "bytes": 1242742116,
+      "first_key": "ABI-L1b-RadC/2023/152/00/OR_ABI-L1b-RadC-M6C13_G16_s20231520001174_e20231520003558_c20231520004038.nc",
+      "last_key": "ABI-L1b-RadC/2023/152/23/OR_ABI-L1b-RadC-M6C13_G16_s20231522356175_e20231522358559_c20231522359009.nc",
+      "missing_slots": [],
+      "unexpected_slots": [],
+      "duplicate_slots": []
+    },
+    "glm": {
+      "prefix": "GLM-L2-LCFA/2023/152/",
+      "count": 4320,
+      "bytes": 1475010941,
+      "first_key": "GLM-L2-LCFA/2023/152/00/OR_GLM-L2-LCFA_G16_s20231520000000_e20231520000200_c20231520000212.nc",
+      "last_key": "GLM-L2-LCFA/2023/152/23/OR_GLM-L2-LCFA_G16_s20231522359400_e20231530000000_c20231530000019.nc",
+      "missing_start_count": 0,
+      "missing_start_first": null,
+      "unexpected_start_count": 0,
+      "unexpected_start_first": null
+    },
+    "inventory_digest": "47468de2e73efde2dfeaa1e131f5d0896879bcf6313b4b16b9ad715a56542da2"
+  },
+  {
+    "split": "train",
+    "date": "2023-06-02",
+    "complete": true,
+    "abi": {
+      "prefix": "ABI-L1b-RadC/2023/153/",
+      "count": 288,
+      "bytes": 1249399278,
+      "first_key": "ABI-L1b-RadC/2023/153/00/OR_ABI-L1b-RadC-M6C13_G16_s20231530001175_e20231530003559_c20231530004036.nc",
+      "last_key": "ABI-L1b-RadC/2023/153/23/OR_ABI-L1b-RadC-M6C13_G16_s20231532356176_e20231532358562_c20231532359022.nc",
+      "missing_slots": [],
+      "unexpected_slots": [],
+      "duplicate_slots": []
+    },
+    "glm": {
+      "prefix": "GLM-L2-LCFA/2023/153/",
+      "count": 4320,
+      "bytes": 1530232661,
+      "first_key": "GLM-L2-LCFA/2023/153/00/OR_GLM-L2-LCFA_G16_s20231530000000_e20231530000200_c20231530000215.nc",
+      "last_key": "GLM-L2-LCFA/2023/153/23/OR_GLM-L2-LCFA_G16_s20231532359400_e20231540000000_c20231540000015.nc",
+      "missing_start_count": 0,
+      "missing_start_first": null,
+      "unexpected_start_count": 0,
+      "unexpected_start_first": null
+    },
+    "inventory_digest": "48ce69070ba2862b1c6e5f7f55575dec749e9067733a0b5ae8dfeeeabfbf5495"
+  },
+  {
+    "split": "train",
+    "date": "2023-06-03",
+    "complete": true,
+    "abi": {
+      "prefix": "ABI-L1b-RadC/2023/154/",
+      "count": 288,
+      "bytes": 1232645785,
+      "first_key": "ABI-L1b-RadC/2023/154/00/OR_ABI-L1b-RadC-M6C13_G16_s20231540001176_e20231540003562_c20231540004044.nc",
+      "last_key": "ABI-L1b-RadC/2023/154/23/OR_ABI-L1b-RadC-M6C13_G16_s20231542356177_e20231542358562_c20231542359013.nc",
+      "missing_slots": [],
+      "unexpected_slots": [],
+      "duplicate_slots": []
+    },
+    "glm": {
+      "prefix": "GLM-L2-LCFA/2023/154/",
+      "count": 4320,
+      "bytes": 1708930552,
+      "first_key": "GLM-L2-LCFA/2023/154/00/OR_GLM-L2-LCFA_G16_s20231540000000_e20231540000200_c20231540000213.nc",
+      "last_key": "GLM-L2-LCFA/2023/154/23/OR_GLM-L2-LCFA_G16_s20231542359400_e20231550000000_c20231550000019.nc",
+      "missing_start_count": 0,
+      "missing_start_first": null,
+      "unexpected_start_count": 0,
+      "unexpected_start_first": null
+    },
+    "inventory_digest": "6a0c67eb4c2d1f0140fc34d625b903435a283ddd121e6afaa9954d037c01487a"
+  },
+  {
+    "split": "train",
+    "date": "2023-06-04",
+    "complete": true,
+    "abi": {
+      "prefix": "ABI-L1b-RadC/2023/155/",
+      "count": 288,
+      "bytes": 1205832310,
+      "first_key": "ABI-L1b-RadC/2023/155/00/OR_ABI-L1b-RadC-M6C13_G16_s20231550001177_e20231550003563_c20231550004036.nc",
+      "last_key": "ABI-L1b-RadC/2023/155/23/OR_ABI-L1b-RadC-M6C13_G16_s20231552356178_e20231552358562_c20231552359008.nc",
+      "missing_slots": [],
+      "unexpected_slots": [],
+      "duplicate_slots": []
+    },
+    "glm": {
+      "prefix": "GLM-L2-LCFA/2023/155/",
+      "count": 4320,
+      "bytes": 2468323472,
+      "first_key": "GLM-L2-LCFA/2023/155/00/OR_GLM-L2-LCFA_G16_s20231550000000_e20231550000200_c20231550000220.nc",
+      "last_key": "GLM-L2-LCFA/2023/155/23/OR_GLM-L2-LCFA_G16_s20231552359400_e20231560000000_c20231560000025.nc",
+      "missing_start_count": 0,
+      "missing_start_first": null,
+      "unexpected_start_count": 0,
+      "unexpected_start_first": null
+    },
+    "inventory_digest": "8e17b23bb61e5f570bf6a21d759fc1591c18b836a419236a78efd2970589bd0d"
+  },
+  {
+    "split": "train",
+    "date": "2023-06-05",
+    "complete": false,
+    "abi": {
+      "prefix": "ABI-L1b-RadC/2023/156/",
+      "count": 288,
+      "bytes": 1210235159,
+      "first_key": "ABI-L1b-RadC/2023/156/00/OR_ABI-L1b-RadC-M6C13_G16_s20231560001178_e20231560003563_c20231560004045.nc",
+      "last_key": "ABI-L1b-RadC/2023/156/23/OR_ABI-L1b-RadC-M6C13_G16_s20231562356179_e20231562358563_c20231562359010.nc",
+      "missing_slots": [],
+      "unexpected_slots": [],
+      "duplicate_slots": []
+    },
+    "glm": {
+      "prefix": "GLM-L2-LCFA/2023/156/",
+      "count": 4318,
+      "bytes": 2346554807,
+      "first_key": "GLM-L2-LCFA/2023/156/00/OR_GLM-L2-LCFA_G16_s20231560000000_e20231560000200_c20231560000223.nc",
+      "last_key": "GLM-L2-LCFA/2023/156/23/OR_GLM-L2-LCFA_G16_s20231562359400_e20231570000000_c20231570000014.nc",
+      "missing_start_count": 2,
+      "missing_start_first": "2023-06-05T19:19:40+00:00",
+      "unexpected_start_count": 0,
+      "unexpected_start_first": null
+    },
+    "inventory_digest": "cd1dc126e45b8daf3d055059412884c7eee8c6557da7fffa7631b03667592008"
+  },
+  {
+    "split": "train",
+    "date": "2023-06-06",
+    "complete": true,
+    "abi": {
+      "prefix": "ABI-L1b-RadC/2023/157/",
+      "count": 288,
+      "bytes": 1230414040,
+      "first_key": "ABI-L1b-RadC/2023/157/00/OR_ABI-L1b-RadC-M6C13_G16_s20231570001179_e20231570003564_c20231570004019.nc",
+      "last_key": "ABI-L1b-RadC/2023/157/23/OR_ABI-L1b-RadC-M6C13_G16_s20231572356180_e20231572358565_c20231572359033.nc",
+      "missing_slots": [],
+      "unexpected_slots": [],
+      "duplicate_slots": []
+    },
+    "glm": {
+      "prefix": "GLM-L2-LCFA/2023/157/",
+      "count": 4320,
+      "bytes": 1825534373,
+      "first_key": "GLM-L2-LCFA/2023/157/00/OR_GLM-L2-LCFA_G16_s20231570000000_e20231570000200_c20231570000213.nc",
+      "last_key": "GLM-L2-LCFA/2023/157/23/OR_GLM-L2-LCFA_G16_s20231572359400_e20231580000000_c20231580000017.nc",
+      "missing_start_count": 0,
+      "missing_start_first": null,
+      "unexpected_start_count": 0,
+      "unexpected_start_first": null
+    },
+    "inventory_digest": "61ca741c0f445a5986684223771df56d7dee0293c862767bba03ddba070b16be"
+  },
+  {
+    "split": "train",
+    "date": "2023-06-07",
+    "complete": true,
+    "abi": {
+      "prefix": "ABI-L1b-RadC/2023/158/",
+      "count": 288,
+      "bytes": 1236831143,
+      "first_key": "ABI-L1b-RadC/2023/158/00/OR_ABI-L1b-RadC-M6C13_G16_s20231580001180_e20231580003565_c20231580004025.nc",
+      "last_key": "ABI-L1b-RadC/2023/158/23/OR_ABI-L1b-RadC-M6C13_G16_s20231582356182_e20231582358566_c20231582359014.nc",
+      "missing_slots": [],
+      "unexpected_slots": [],
+      "duplicate_slots": []
+    },
+    "glm": {
+      "prefix": "GLM-L2-LCFA/2023/158/",
+      "count": 4320,
+      "bytes": 1927486804,
+      "first_key": "GLM-L2-LCFA/2023/158/00/OR_GLM-L2-LCFA_G16_s20231580000000_e20231580000200_c20231580000220.nc",
+      "last_key": "GLM-L2-LCFA/2023/158/23/OR_GLM-L2-LCFA_G16_s20231582359400_e20231590000000_c20231590000020.nc",
+      "missing_start_count": 0,
+      "missing_start_first": null,
+      "unexpected_start_count": 0,
+      "unexpected_start_first": null
+    },
+    "inventory_digest": "f2186d8c738e76d7c4d7e72f843fa72bfeb9becb097f2afa68a53274fb25fc23"
+  },
+  {
+    "split": "train",
+    "date": "2023-06-08",
+    "complete": true,
+    "abi": {
+      "prefix": "ABI-L1b-RadC/2023/159/",
+      "count": 288,
+      "bytes": 1230551852,
+      "first_key": "ABI-L1b-RadC/2023/159/00/OR_ABI-L1b-RadC-M6C13_G16_s20231590001182_e20231590003566_c20231590004046.nc",
+      "last_key": "ABI-L1b-RadC/2023/159/23/OR_ABI-L1b-RadC-M6C13_G16_s20231592356183_e20231592358567_c20231592359044.nc",
+      "missing_slots": [],
+      "unexpected_slots": [],
+      "duplicate_slots": []
+    },
+    "glm": {
+      "prefix": "GLM-L2-LCFA/2023/159/",
+      "count": 4320,
+      "bytes": 2016998188,
+      "first_key": "GLM-L2-LCFA/2023/159/00/OR_GLM-L2-LCFA_G16_s20231590000000_e20231590000200_c20231590000216.nc",
+      "last_key": "GLM-L2-LCFA/2023/159/23/OR_GLM-L2-LCFA_G16_s20231592359400_e20231600000000_c20231600000016.nc",
+      "missing_start_count": 0,
+      "missing_start_first": null,
+      "unexpected_start_count": 0,
+      "unexpected_start_first": null
+    },
+    "inventory_digest": "86ee96656f91ecb092270b763910f8656bae95c49acbc78cfff3fc098e3066eb"
+  },
+  {
+    "split": "train",
+    "date": "2023-06-09",
+    "complete": true,
+    "abi": {
+      "prefix": "ABI-L1b-RadC/2023/160/",
+      "count": 288,
+      "bytes": 1222544273,
+      "first_key": "ABI-L1b-RadC/2023/160/00/OR_ABI-L1b-RadC-M6C13_G16_s20231600001183_e20231600003568_c20231600004026.nc",
+      "last_key": "ABI-L1b-RadC/2023/160/23/OR_ABI-L1b-RadC-M6C13_G16_s20231602356184_e20231602358568_c20231602359042.nc",
+      "missing_slots": [],
+      "unexpected_slots": [],
+      "duplicate_slots": []
+    },
+    "glm": {
+      "prefix": "GLM-L2-LCFA/2023/160/",
+      "count": 4320,
+      "bytes": 1502491964,
+      "first_key": "GLM-L2-LCFA/2023/160/00/OR_GLM-L2-LCFA_G16_s20231600000000_e20231600000200_c20231600000213.nc",
+      "last_key": "GLM-L2-LCFA/2023/160/23/OR_GLM-L2-LCFA_G16_s20231602359400_e20231610000000_c20231610000018.nc",
+      "missing_start_count": 0,
+      "missing_start_first": null,
+      "unexpected_start_count": 0,
+      "unexpected_start_first": null
+    },
+    "inventory_digest": "45276b5bc3a4b50a62ec0771313af691e21a074c549934a38ad9cf5460bb0da3"
+  },
+  {
+    "split": "train",
+    "date": "2023-06-10",
+    "complete": false,
+    "abi": {
+      "prefix": "ABI-L1b-RadC/2023/161/",
+      "count": 286,
+      "bytes": 1196755197,
+      "first_key": "ABI-L1b-RadC/2023/161/00/OR_ABI-L1b-RadC-M6C13_G16_s20231610001184_e20231610003569_c20231610004020.nc",
+      "last_key": "ABI-L1b-RadC/2023/161/23/OR_ABI-L1b-RadC-M6C13_G16_s20231612356170_e20231612358557_c20231612359001.nc",
+      "missing_slots": [
+        132,
+        133
+      ],
+      "unexpected_slots": [],
+      "duplicate_slots": []
+    },
+    "glm": {
+      "prefix": "GLM-L2-LCFA/2023/161/",
+      "count": 4320,
+      "bytes": 1730132861,
+      "first_key": "GLM-L2-LCFA/2023/161/00/OR_GLM-L2-LCFA_G16_s20231610000000_e20231610000200_c20231610000217.nc",
+      "last_key": "GLM-L2-LCFA/2023/161/23/OR_GLM-L2-LCFA_G16_s20231612359400_e20231620000000_c20231620000018.nc",
+      "missing_start_count": 0,
+      "missing_start_first": null,
+      "unexpected_start_count": 0,
+      "unexpected_start_first": null
+    },
+    "inventory_digest": "5a056d9f5710d0f2043cc648be2bce49584730df8ab4607856a94beb36d4aa32"
+  },
+  {
+    "split": "train",
+    "date": "2023-06-11",
+    "complete": true,
+    "abi": {
+      "prefix": "ABI-L1b-RadC/2023/162/",
+      "count": 288,
+      "bytes": 1186508692,
+      "first_key": "ABI-L1b-RadC/2023/162/00/OR_ABI-L1b-RadC-M6C13_G16_s20231620001170_e20231620003556_c20231620004006.nc",
+      "last_key": "ABI-L1b-RadC/2023/162/23/OR_ABI-L1b-RadC-M6C13_G16_s20231622356172_e20231622358556_c20231622359027.nc",
+      "missing_slots": [],
+      "unexpected_slots": [],
+      "duplicate_slots": []
+    },
+    "glm": {
+      "prefix": "GLM-L2-LCFA/2023/162/",
+      "count": 4320,
+      "bytes": 1759383365,
+      "first_key": "GLM-L2-LCFA/2023/162/00/OR_GLM-L2-LCFA_G16_s20231620000000_e20231620000200_c20231620000222.nc",
+      "last_key": "GLM-L2-LCFA/2023/162/23/OR_GLM-L2-LCFA_G16_s20231622359400_e20231630000000_c20231630000015.nc",
+      "missing_start_count": 0,
+      "missing_start_first": null,
+      "unexpected_start_count": 0,
+      "unexpected_start_first": null
+    },
+    "inventory_digest": "10ff89bdb90df0ed902b1596043a1eef060127dd7e1f9fe085e13edb95a2d4ac"
+  },
+  {
+    "split": "train",
+    "date": "2023-06-12",
+    "complete": true,
+    "abi": {
+      "prefix": "ABI-L1b-RadC/2023/163/",
+      "count": 288,
+      "bytes": 1189959284,
+      "first_key": "ABI-L1b-RadC/2023/163/00/OR_ABI-L1b-RadC-M6C13_G16_s20231630001172_e20231630003556_c20231630004020.nc",
+      "last_key": "ABI-L1b-RadC/2023/163/23/OR_ABI-L1b-RadC-M6C13_G16_s20231632356173_e20231632358557_c20231632358596.nc",
+      "missing_slots": [],
+      "unexpected_slots": [],
+      "duplicate_slots": []
+    },
+    "glm": {
+      "prefix": "GLM-L2-LCFA/2023/163/",
+      "count": 4320,
+      "bytes": 2141928148,
+      "first_key": "GLM-L2-LCFA/2023/163/00/OR_GLM-L2-LCFA_G16_s20231630000000_e20231630000200_c20231630000213.nc",
+      "last_key": "GLM-L2-LCFA/2023/163/23/OR_GLM-L2-LCFA_G16_s20231632359400_e20231640000000_c20231640000021.nc",
+      "missing_start_count": 0,
+      "missing_start_first": null,
+      "unexpected_start_count": 0,
+      "unexpected_start_first": null
+    },
+    "inventory_digest": "590f473ea3e66adfb3f7515898b31dc3c1384d771a845a05b507ef44b9fb2889"
+  },
+  {
+    "split": "train",
+    "date": "2023-06-13",
+    "complete": true,
+    "abi": {
+      "prefix": "ABI-L1b-RadC/2023/164/",
+      "count": 288,
+      "bytes": 1203872942,
+      "first_key": "ABI-L1b-RadC/2023/164/00/OR_ABI-L1b-RadC-M6C13_G16_s20231640001173_e20231640003559_c20231640004041.nc",
+      "last_key": "ABI-L1b-RadC/2023/164/23/OR_ABI-L1b-RadC-M6C13_G16_s20231642356174_e20231642358559_c20231642359010.nc",
+      "missing_slots": [],
+      "unexpected_slots": [],
+      "duplicate_slots": []
+    },
+    "glm": {
+      "prefix": "GLM-L2-LCFA/2023/164/",
+      "count": 4320,
+      "bytes": 1909106721,
+      "first_key": "GLM-L2-LCFA/2023/164/00/OR_GLM-L2-LCFA_G16_s20231640000000_e20231640000200_c20231640000220.nc",
+      "last_key": "GLM-L2-LCFA/2023/164/23/OR_GLM-L2-LCFA_G16_s20231642359400_e20231650000000_c20231650000020.nc",
+      "missing_start_count": 0,
+      "missing_start_first": null,
+      "unexpected_start_count": 0,
+      "unexpected_start_first": null
+    },
+    "inventory_digest": "521f588e4e9248edb8edc2fbf24ff3aa26411d6aa4977a1ea11cdf107ec813c4"
+  },
+  {
+    "split": "train",
+    "date": "2023-06-14",
+    "complete": true,
+    "abi": {
+      "prefix": "ABI-L1b-RadC/2023/165/",
+      "count": 288,
+      "bytes": 1186764208,
+      "first_key": "ABI-L1b-RadC/2023/165/00/OR_ABI-L1b-RadC-M6C13_G16_s20231650001174_e20231650003559_c20231650004038.nc",
+      "last_key": "ABI-L1b-RadC/2023/165/23/OR_ABI-L1b-RadC-M6C13_G16_s20231652356176_e20231652358564_c20231652359003.nc",
+      "missing_slots": [],
+      "unexpected_slots": [],
+      "duplicate_slots": []
+    },
+    "glm": {
+      "prefix": "GLM-L2-LCFA/2023/165/",
+      "count": 4320,
+      "bytes": 2363747416,
+      "first_key": "GLM-L2-LCFA/2023/165/00/OR_GLM-L2-LCFA_G16_s20231650000000_e20231650000200_c20231650000220.nc",
+      "last_key": "GLM-L2-LCFA/2023/165/23/OR_GLM-L2-LCFA_G16_s20231652359400_e20231660000000_c20231660000015.nc",
+      "missing_start_count": 0,
+      "missing_start_first": null,
+      "unexpected_start_count": 0,
+      "unexpected_start_first": null
+    },
+    "inventory_digest": "9d7365333ab9abed44962c7797a093c0ccd0e6eda64ed1f33d64fab41c6972c0"
+  },
+  {
+    "split": "train",
+    "date": "2023-06-15",
+    "complete": true,
+    "abi": {
+      "prefix": "ABI-L1b-RadC/2023/166/",
+      "count": 288,
+      "bytes": 1193396960,
+      "first_key": "ABI-L1b-RadC/2023/166/00/OR_ABI-L1b-RadC-M6C13_G16_s20231660001176_e20231660003560_c20231660004018.nc",
+      "last_key": "ABI-L1b-RadC/2023/166/23/OR_ABI-L1b-RadC-M6C13_G16_s20231662356177_e20231662358562_c20231662359017.nc",
+      "missing_slots": [],
+      "unexpected_slots": [],
+      "duplicate_slots": []
+    },
+    "glm": {
+      "prefix": "GLM-L2-LCFA/2023/166/",
+      "count": 4320,
+      "bytes": 3106905706,
+      "first_key": "GLM-L2-LCFA/2023/166/00/OR_GLM-L2-LCFA_G16_s20231660000000_e20231660000200_c20231660000212.nc",
+      "last_key": "GLM-L2-LCFA/2023/166/23/OR_GLM-L2-LCFA_G16_s20231662359400_e20231670000000_c20231670000017.nc",
+      "missing_start_count": 0,
+      "missing_start_first": null,
+      "unexpected_start_count": 0,
+      "unexpected_start_first": null
+    },
+    "inventory_digest": "be30dfc06e6b32a61ee47d2020b7896e6ab74f6935c9e0ef6f62f14f79614d4b"
+  },
+  {
+    "split": "train",
+    "date": "2023-06-16",
+    "complete": false,
+    "abi": {
+      "prefix": "ABI-L1b-RadC/2023/167/",
+      "count": 288,
+      "bytes": 1210471748,
+      "first_key": "ABI-L1b-RadC/2023/167/00/OR_ABI-L1b-RadC-M6C13_G16_s20231670001177_e20231670003562_c20231670004009.nc",
+      "last_key": "ABI-L1b-RadC/2023/167/23/OR_ABI-L1b-RadC-M6C13_G16_s20231672356178_e20231672358565_c20231672359033.nc",
+      "missing_slots": [],
+      "unexpected_slots": [],
+      "duplicate_slots": []
+    },
+    "glm": {
+      "prefix": "GLM-L2-LCFA/2023/167/",
+      "count": 4319,
+      "bytes": 2588651597,
+      "first_key": "GLM-L2-LCFA/2023/167/00/OR_GLM-L2-LCFA_G16_s20231670000000_e20231670000200_c20231670000217.nc",
+      "last_key": "GLM-L2-LCFA/2023/167/23/OR_GLM-L2-LCFA_G16_s20231672359400_e20231680000000_c20231680000018.nc",
+      "missing_start_count": 1,
+      "missing_start_first": "2023-06-16T15:41:00+00:00",
+      "unexpected_start_count": 0,
+      "unexpected_start_first": null
+    },
+    "inventory_digest": "71b0a278e6454a3a59d83807392125602eacf702ec30a1c517620448d052745a"
+  },
+  {
+    "split": "train",
+    "date": "2023-06-17",
+    "complete": true,
+    "abi": {
+      "prefix": "ABI-L1b-RadC/2023/168/",
+      "count": 288,
+      "bytes": 1223982646,
+      "first_key": "ABI-L1b-RadC/2023/168/00/OR_ABI-L1b-RadC-M6C13_G16_s20231680001178_e20231680003564_c20231680004020.nc",
+      "last_key": "ABI-L1b-RadC/2023/168/23/OR_ABI-L1b-RadC-M6C13_G16_s20231682356180_e20231682358564_c20231682359040.nc",
+      "missing_slots": [],
+      "unexpected_slots": [],
+      "duplicate_slots": []
+    },
+    "glm": {
+      "prefix": "GLM-L2-LCFA/2023/168/",
+      "count": 4320,
+      "bytes": 2662504464,
+      "first_key": "GLM-L2-LCFA/2023/168/00/OR_GLM-L2-LCFA_G16_s20231680000000_e20231680000200_c20231680000217.nc",
+      "last_key": "GLM-L2-LCFA/2023/168/23/OR_GLM-L2-LCFA_G16_s20231682359400_e20231690000000_c20231690000025.nc",
+      "missing_start_count": 0,
+      "missing_start_first": null,
+      "unexpected_start_count": 0,
+      "unexpected_start_first": null
+    },
+    "inventory_digest": "e55c1dbc61deae5e8a38c79cde39b49aa2e420e5543964e703e1d6f6bbc59461"
+  },
+  {
+    "split": "train",
+    "date": "2023-06-18",
+    "complete": true,
+    "abi": {
+      "prefix": "ABI-L1b-RadC/2023/169/",
+      "count": 288,
+      "bytes": 1243662134,
+      "first_key": "ABI-L1b-RadC/2023/169/00/OR_ABI-L1b-RadC-M6C13_G16_s20231690001180_e20231690003565_c20231690003594.nc",
+      "last_key": "ABI-L1b-RadC/2023/169/23/OR_ABI-L1b-RadC-M6C13_G16_s20231692356181_e20231692358566_c20231692359040.nc",
+      "missing_slots": [],
+      "unexpected_slots": [],
+      "duplicate_slots": []
+    },
+    "glm": {
+      "prefix": "GLM-L2-LCFA/2023/169/",
+      "count": 4320,
+      "bytes": 2679655606,
+      "first_key": "GLM-L2-LCFA/2023/169/00/OR_GLM-L2-LCFA_G16_s20231690000000_e20231690000200_c20231690000216.nc",
+      "last_key": "GLM-L2-LCFA/2023/169/23/OR_GLM-L2-LCFA_G16_s20231692359400_e20231700000000_c20231700000013.nc",
+      "missing_start_count": 0,
+      "missing_start_first": null,
+      "unexpected_start_count": 0,
+      "unexpected_start_first": null
+    },
+    "inventory_digest": "4a188f07c99249e9bf1e6055ccf699f1fe8f08ca692fca7d7eff947662c8b437"
+  },
+  {
+    "split": "train",
+    "date": "2023-06-19",
+    "complete": true,
+    "abi": {
+      "prefix": "ABI-L1b-RadC/2023/170/",
+      "count": 288,
+      "bytes": 1222624336,
+      "first_key": "ABI-L1b-RadC/2023/170/00/OR_ABI-L1b-RadC-M6C13_G16_s20231700001181_e20231700003567_c20231700004042.nc",
+      "last_key": "ABI-L1b-RadC/2023/170/23/OR_ABI-L1b-RadC-M6C13_G16_s20231702356183_e20231702358567_c20231702359011.nc",
+      "missing_slots": [],
+      "unexpected_slots": [],
+      "duplicate_slots": []
+    },
+    "glm": {
+      "prefix": "GLM-L2-LCFA/2023/170/",
+      "count": 4320,
+      "bytes": 2086525135,
+      "first_key": "GLM-L2-LCFA/2023/170/00/OR_GLM-L2-LCFA_G16_s20231700000000_e20231700000200_c20231700000213.nc",
+      "last_key": "GLM-L2-LCFA/2023/170/23/OR_GLM-L2-LCFA_G16_s20231702359400_e20231710000000_c20231710000014.nc",
+      "missing_start_count": 0,
+      "missing_start_first": null,
+      "unexpected_start_count": 0,
+      "unexpected_start_first": null
+    },
+    "inventory_digest": "82577616fbfdbdc53dbb76613179922f7b38aa228d744e4a6fb8185309ab5957"
+  },
+  {
+    "split": "train",
+    "date": "2023-06-20",
+    "complete": false,
+    "abi": {
+      "prefix": "ABI-L1b-RadC/2023/171/",
+      "count": 286,
+      "bytes": 1193268624,
+      "first_key": "ABI-L1b-RadC/2023/171/00/OR_ABI-L1b-RadC-M6C13_G16_s20231710001183_e20231710003568_c20231710004043.nc",
+      "last_key": "ABI-L1b-RadC/2023/171/23/OR_ABI-L1b-RadC-M6C13_G16_s20231712356184_e20231712358568_c20231712359030.nc",
+      "missing_slots": [
+        194,
+        196
+      ],
+      "unexpected_slots": [],
+      "duplicate_slots": []
+    },
+    "glm": {
+      "prefix": "GLM-L2-LCFA/2023/171/",
+      "count": 4318,
+      "bytes": 2011144198,
+      "first_key": "GLM-L2-LCFA/2023/171/00/OR_GLM-L2-LCFA_G16_s20231710000000_e20231710000200_c20231710000213.nc",
+      "last_key": "GLM-L2-LCFA/2023/171/23/OR_GLM-L2-LCFA_G16_s20231712359400_e20231720000000_c20231720000014.nc",
+      "missing_start_count": 2,
+      "missing_start_first": "2023-06-20T16:13:20+00:00",
+      "unexpected_start_count": 0,
+      "unexpected_start_first": null
+    },
+    "inventory_digest": "430e105ce305972db123b0dc63176b75465d81c829d898bec2683e05248a4279"
+  },
+  {
+    "split": "train",
+    "date": "2023-06-21",
+    "complete": true,
+    "abi": {
+      "prefix": "ABI-L1b-RadC/2023/172/",
+      "count": 288,
+      "bytes": 1207027555,
+      "first_key": "ABI-L1b-RadC/2023/172/00/OR_ABI-L1b-RadC-M6C13_G16_s20231720001184_e20231720003569_c20231720004021.nc",
+      "last_key": "ABI-L1b-RadC/2023/172/23/OR_ABI-L1b-RadC-M6C13_G16_s20231722356185_e20231722358570_c20231722359043.nc",
+      "missing_slots": [],
+      "unexpected_slots": [],
+      "duplicate_slots": []
+    },
+    "glm": {
+      "prefix": "GLM-L2-LCFA/2023/172/",
+      "count": 4320,
+      "bytes": 3373192491,
+      "first_key": "GLM-L2-LCFA/2023/172/00/OR_GLM-L2-LCFA_G16_s20231720000000_e20231720000200_c20231720000213.nc",
+      "last_key": "GLM-L2-LCFA/2023/172/23/OR_GLM-L2-LCFA_G16_s20231722359400_e20231730000000_c20231730000016.nc",
+      "missing_start_count": 0,
+      "missing_start_first": null,
+      "unexpected_start_count": 0,
+      "unexpected_start_first": null
+    },
+    "inventory_digest": "ff7a168036bbdd0a756faa24b10e6c5ad3c311a85ce4c700ea2cb7266df53e93"
+  },
+  {
+    "split": "train",
+    "date": "2023-06-22",
+    "complete": true,
+    "abi": {
+      "prefix": "ABI-L1b-RadC/2023/173/",
+      "count": 288,
+      "bytes": 1228037096,
+      "first_key": "ABI-L1b-RadC/2023/173/00/OR_ABI-L1b-RadC-M6C13_G16_s20231730001185_e20231730003570_c20231730004037.nc",
+      "last_key": "ABI-L1b-RadC/2023/173/23/OR_ABI-L1b-RadC-M6C13_G16_s20231732356187_e20231732358571_c20231732359019.nc",
+      "missing_slots": [],
+      "unexpected_slots": [],
+      "duplicate_slots": []
+    },
+    "glm": {
+      "prefix": "GLM-L2-LCFA/2023/173/",
+      "count": 4320,
+      "bytes": 2999955464,
+      "first_key": "GLM-L2-LCFA/2023/173/00/OR_GLM-L2-LCFA_G16_s20231730000000_e20231730000200_c20231730000214.nc",
+      "last_key": "GLM-L2-LCFA/2023/173/23/OR_GLM-L2-LCFA_G16_s20231732359400_e20231740000000_c20231740000018.nc",
+      "missing_start_count": 0,
+      "missing_start_first": null,
+      "unexpected_start_count": 0,
+      "unexpected_start_first": null
+    },
+    "inventory_digest": "d596dc1a524135f9fe92ed88a5421cb254340d771c772ce7183705f65bfbd957"
+  },
+  {
+    "split": "train",
+    "date": "2023-06-23",
+    "complete": false,
+    "abi": {
+      "prefix": "ABI-L1b-RadC/2023/174/",
+      "count": 287,
+      "bytes": 1230898888,
+      "first_key": "ABI-L1b-RadC/2023/174/00/OR_ABI-L1b-RadC-M6C13_G16_s20231740001187_e20231740003571_c20231740004024.nc",
+      "last_key": "ABI-L1b-RadC/2023/174/23/OR_ABI-L1b-RadC-M6C13_G16_s20231742356188_e20231742358573_c20231742359028.nc",
+      "missing_slots": [
+        236
+      ],
+      "unexpected_slots": [],
+      "duplicate_slots": []
+    },
+    "glm": {
+      "prefix": "GLM-L2-LCFA/2023/174/",
+      "count": 4318,
+      "bytes": 2635253373,
+      "first_key": "GLM-L2-LCFA/2023/174/00/OR_GLM-L2-LCFA_G16_s20231740000000_e20231740000200_c20231740000216.nc",
+      "last_key": "GLM-L2-LCFA/2023/174/23/OR_GLM-L2-LCFA_G16_s20231742359400_e20231750000000_c20231750000018.nc",
+      "missing_start_count": 2,
+      "missing_start_first": "2023-06-23T19:39:40+00:00",
+      "unexpected_start_count": 0,
+      "unexpected_start_first": null
+    },
+    "inventory_digest": "0305e5ecdc66055835759312b78549a1dc2a3a8293e4f146b56e66d784360836"
+  },
+  {
+    "split": "train",
+    "date": "2023-06-24",
+    "complete": false,
+    "abi": {
+      "prefix": "ABI-L1b-RadC/2023/175/",
+      "count": 286,
+      "bytes": 1219941181,
+      "first_key": "ABI-L1b-RadC/2023/175/00/OR_ABI-L1b-RadC-M6C13_G16_s20231750001188_e20231750003573_c20231750004042.nc",
+      "last_key": "ABI-L1b-RadC/2023/175/23/OR_ABI-L1b-RadC-M6C13_G16_s20231752356170_e20231752358555_c20231752359016.nc",
+      "missing_slots": [
+        132,
+        133
+      ],
+      "unexpected_slots": [],
+      "duplicate_slots": []
+    },
+    "glm": {
+      "prefix": "GLM-L2-LCFA/2023/175/",
+      "count": 4320,
+      "bytes": 1972937858,
+      "first_key": "GLM-L2-LCFA/2023/175/00/OR_GLM-L2-LCFA_G16_s20231750000000_e20231750000200_c20231750000218.nc",
+      "last_key": "GLM-L2-LCFA/2023/175/23/OR_GLM-L2-LCFA_G16_s20231752359400_e20231760000000_c20231760000014.nc",
+      "missing_start_count": 0,
+      "missing_start_first": null,
+      "unexpected_start_count": 0,
+      "unexpected_start_first": null
+    },
+    "inventory_digest": "64e1e062742797628b50861c47004491afc9f597efcb0ecea6f86909c6ed88ce"
+  },
+  {
+    "split": "train",
+    "date": "2023-06-25",
+    "complete": true,
+    "abi": {
+      "prefix": "ABI-L1b-RadC/2023/176/",
+      "count": 288,
+      "bytes": 1206799733,
+      "first_key": "ABI-L1b-RadC/2023/176/00/OR_ABI-L1b-RadC-M6C13_G16_s20231760001170_e20231760003555_c20231760004024.nc",
+      "last_key": "ABI-L1b-RadC/2023/176/23/OR_ABI-L1b-RadC-M6C13_G16_s20231762356172_e20231762358556_c20231762359025.nc",
+      "missing_slots": [],
+      "unexpected_slots": [],
+      "duplicate_slots": []
+    },
+    "glm": {
+      "prefix": "GLM-L2-LCFA/2023/176/",
+      "count": 4320,
+      "bytes": 2102967887,
+      "first_key": "GLM-L2-LCFA/2023/176/00/OR_GLM-L2-LCFA_G16_s20231760000000_e20231760000200_c20231760000213.nc",
+      "last_key": "GLM-L2-LCFA/2023/176/23/OR_GLM-L2-LCFA_G16_s20231762359400_e20231770000000_c20231770000018.nc",
+      "missing_start_count": 0,
+      "missing_start_first": null,
+      "unexpected_start_count": 0,
+      "unexpected_start_first": null
+    },
+    "inventory_digest": "b63275fc33917a7adb3f659e647c6bce71b390b32df0f5cb6439d83cdb92a3b3"
+  },
+  {
+    "split": "train",
+    "date": "2023-06-26",
+    "complete": true,
+    "abi": {
+      "prefix": "ABI-L1b-RadC/2023/177/",
+      "count": 288,
+      "bytes": 1219267287,
+      "first_key": "ABI-L1b-RadC/2023/177/00/OR_ABI-L1b-RadC-M6C13_G16_s20231770001172_e20231770003557_c20231770004034.nc",
+      "last_key": "ABI-L1b-RadC/2023/177/23/OR_ABI-L1b-RadC-M6C13_G16_s20231772356173_e20231772358557_c20231772359027.nc",
+      "missing_slots": [],
+      "unexpected_slots": [],
+      "duplicate_slots": []
+    },
+    "glm": {
+      "prefix": "GLM-L2-LCFA/2023/177/",
+      "count": 4320,
+      "bytes": 2372829068,
+      "first_key": "GLM-L2-LCFA/2023/177/00/OR_GLM-L2-LCFA_G16_s20231770000000_e20231770000200_c20231770000324.nc",
+      "last_key": "GLM-L2-LCFA/2023/177/23/OR_GLM-L2-LCFA_G16_s20231772359400_e20231780000000_c20231780000022.nc",
+      "missing_start_count": 0,
+      "missing_start_first": null,
+      "unexpected_start_count": 0,
+      "unexpected_start_first": null
+    },
+    "inventory_digest": "1732ed15a901c5da739e6b30c39c7ef3b9d786d443db2e9993fac1110152c300"
+  },
+  {
+    "split": "train",
+    "date": "2023-06-27",
+    "complete": true,
+    "abi": {
+      "prefix": "ABI-L1b-RadC/2023/178/",
+      "count": 288,
+      "bytes": 1223827193,
+      "first_key": "ABI-L1b-RadC/2023/178/00/OR_ABI-L1b-RadC-M6C13_G16_s20231780001173_e20231780003558_c20231780004028.nc",
+      "last_key": "ABI-L1b-RadC/2023/178/23/OR_ABI-L1b-RadC-M6C13_G16_s20231782356175_e20231782358559_c20231782359025.nc",
+      "missing_slots": [],
+      "unexpected_slots": [],
+      "duplicate_slots": []
+    },
+    "glm": {
+      "prefix": "GLM-L2-LCFA/2023/178/",
+      "count": 4320,
+      "bytes": 2536931214,
+      "first_key": "GLM-L2-LCFA/2023/178/00/OR_GLM-L2-LCFA_G16_s20231780000000_e20231780000200_c20231780000220.nc",
+      "last_key": "GLM-L2-LCFA/2023/178/23/OR_GLM-L2-LCFA_G16_s20231782359400_e20231790000000_c20231790000012.nc",
+      "missing_start_count": 0,
+      "missing_start_first": null,
+      "unexpected_start_count": 0,
+      "unexpected_start_first": null
+    },
+    "inventory_digest": "eeacbf9476f6e1d6064f14d416f70642e22c081ea79cd5be0b8f0174adb83270"
+  },
+  {
+    "split": "train",
+    "date": "2023-06-28",
+    "complete": true,
+    "abi": {
+      "prefix": "ABI-L1b-RadC/2023/179/",
+      "count": 288,
+      "bytes": 1208266025,
+      "first_key": "ABI-L1b-RadC/2023/179/00/OR_ABI-L1b-RadC-M6C13_G16_s20231790001175_e20231790003559_c20231790004032.nc",
+      "last_key": "ABI-L1b-RadC/2023/179/23/OR_ABI-L1b-RadC-M6C13_G16_s20231792356176_e20231792358560_c20231792359024.nc",
+      "missing_slots": [],
+      "unexpected_slots": [],
+      "duplicate_slots": []
+    },
+    "glm": {
+      "prefix": "GLM-L2-LCFA/2023/179/",
+      "count": 4320,
+      "bytes": 2239645736,
+      "first_key": "GLM-L2-LCFA/2023/179/00/OR_GLM-L2-LCFA_G16_s20231790000000_e20231790000200_c20231790000213.nc",
+      "last_key": "GLM-L2-LCFA/2023/179/23/OR_GLM-L2-LCFA_G16_s20231792359400_e20231800000000_c20231800000020.nc",
+      "missing_start_count": 0,
+      "missing_start_first": null,
+      "unexpected_start_count": 0,
+      "unexpected_start_first": null
+    },
+    "inventory_digest": "582f26f0ad6f09db671ec306bbfa36366103e949a7f98645538d5dfa42c2a221"
+  },
+  {
+    "split": "train",
+    "date": "2023-06-29",
+    "complete": true,
+    "abi": {
+      "prefix": "ABI-L1b-RadC/2023/180/",
+      "count": 288,
+      "bytes": 1188670169,
+      "first_key": "ABI-L1b-RadC/2023/180/00/OR_ABI-L1b-RadC-M6C13_G16_s20231800001176_e20231800003562_c20231800004022.nc",
+      "last_key": "ABI-L1b-RadC/2023/180/23/OR_ABI-L1b-RadC-M6C13_G16_s20231802356177_e20231802358562_c20231802359035.nc",
+      "missing_slots": [],
+      "unexpected_slots": [],
+      "duplicate_slots": []
+    },
+    "glm": {
+      "prefix": "GLM-L2-LCFA/2023/180/",
+      "count": 4320,
+      "bytes": 1625335064,
+      "first_key": "GLM-L2-LCFA/2023/180/00/OR_GLM-L2-LCFA_G16_s20231800000000_e20231800000200_c20231800000218.nc",
+      "last_key": "GLM-L2-LCFA/2023/180/23/OR_GLM-L2-LCFA_G16_s20231802359400_e20231810000000_c20231810000017.nc",
+      "missing_start_count": 0,
+      "missing_start_first": null,
+      "unexpected_start_count": 0,
+      "unexpected_start_first": null
+    },
+    "inventory_digest": "e2d2bd4afc81221a5a85dbc3f1994275faf4e11fb8d928549ee14a7f51d1b549"
+  },
+  {
+    "split": "train",
+    "date": "2023-06-30",
+    "complete": false,
+    "abi": {
+      "prefix": "ABI-L1b-RadC/2023/181/",
+      "count": 288,
+      "bytes": 1209104926,
+      "first_key": "ABI-L1b-RadC/2023/181/00/OR_ABI-L1b-RadC-M6C13_G16_s20231810001177_e20231810003562_c20231810004038.nc",
+      "last_key": "ABI-L1b-RadC/2023/181/23/OR_ABI-L1b-RadC-M6C13_G16_s20231812356179_e20231812358563_c20231812359019.nc",
+      "missing_slots": [],
+      "unexpected_slots": [],
+      "duplicate_slots": []
+    },
+    "glm": {
+      "prefix": "GLM-L2-LCFA/2023/181/",
+      "count": 4318,
+      "bytes": 1929799444,
+      "first_key": "GLM-L2-LCFA/2023/181/00/OR_GLM-L2-LCFA_G16_s20231810000000_e20231810000200_c20231810000213.nc",
+      "last_key": "GLM-L2-LCFA/2023/181/23/OR_GLM-L2-LCFA_G16_s20231812359400_e20231820000000_c20231820000019.nc",
+      "missing_start_count": 2,
+      "missing_start_first": "2023-06-30T15:10:40+00:00",
+      "unexpected_start_count": 0,
+      "unexpected_start_first": null
+    },
+    "inventory_digest": "18c418a76fa8b17f556733f28760b08880ddbdfdf98324eed8a7f53ef1604dcf"
+  },
+  {
+    "split": "val",
+    "date": "2023-07-10",
+    "complete": true,
+    "abi": {
+      "prefix": "ABI-L1b-RadC/2023/191/",
+      "count": 288,
+      "bytes": 1184500635,
+      "first_key": "ABI-L1b-RadC/2023/191/00/OR_ABI-L1b-RadC-M6C13_G16_s20231910001171_e20231910003556_c20231910004018.nc",
+      "last_key": "ABI-L1b-RadC/2023/191/23/OR_ABI-L1b-RadC-M6C13_G16_s20231912356172_e20231912358557_c20231912359014.nc",
+      "missing_slots": [],
+      "unexpected_slots": [],
+      "duplicate_slots": []
+    },
+    "glm": {
+      "prefix": "GLM-L2-LCFA/2023/191/",
+      "count": 4320,
+      "bytes": 1797236119,
+      "first_key": "GLM-L2-LCFA/2023/191/00/OR_GLM-L2-LCFA_G16_s20231910000000_e20231910000200_c20231910000219.nc",
+      "last_key": "GLM-L2-LCFA/2023/191/23/OR_GLM-L2-LCFA_G16_s20231912359400_e20231920000000_c20231920000019.nc",
+      "missing_start_count": 0,
+      "missing_start_first": null,
+      "unexpected_start_count": 0,
+      "unexpected_start_first": null
+    },
+    "inventory_digest": "d7b091e771a090639ccb838c6bac8540b2ef3ece666d69d0eafb487b33310f6a"
+  },
+  {
+    "split": "val",
+    "date": "2023-07-11",
+    "complete": true,
+    "abi": {
+      "prefix": "ABI-L1b-RadC/2023/192/",
+      "count": 288,
+      "bytes": 1184842894,
+      "first_key": "ABI-L1b-RadC/2023/192/00/OR_ABI-L1b-RadC-M6C13_G16_s20231920001172_e20231920003557_c20231920004005.nc",
+      "last_key": "ABI-L1b-RadC/2023/192/23/OR_ABI-L1b-RadC-M6C13_G16_s20231922356173_e20231922358558_c20231922359027.nc",
+      "missing_slots": [],
+      "unexpected_slots": [],
+      "duplicate_slots": []
+    },
+    "glm": {
+      "prefix": "GLM-L2-LCFA/2023/192/",
+      "count": 4320,
+      "bytes": 2333207879,
+      "first_key": "GLM-L2-LCFA/2023/192/00/OR_GLM-L2-LCFA_G16_s20231920000000_e20231920000200_c20231920000216.nc",
+      "last_key": "GLM-L2-LCFA/2023/192/23/OR_GLM-L2-LCFA_G16_s20231922359400_e20231930000000_c20231930000017.nc",
+      "missing_start_count": 0,
+      "missing_start_first": null,
+      "unexpected_start_count": 0,
+      "unexpected_start_first": null
+    },
+    "inventory_digest": "d93b889274b84af9c7113dfc1521eea9ede88b33b32b90848501320cccab0e37"
+  },
+  {
+    "split": "val",
+    "date": "2023-07-12",
+    "complete": true,
+    "abi": {
+      "prefix": "ABI-L1b-RadC/2023/193/",
+      "count": 288,
+      "bytes": 1179878379,
+      "first_key": "ABI-L1b-RadC/2023/193/00/OR_ABI-L1b-RadC-M6C13_G16_s20231930001173_e20231930003558_c20231930004026.nc",
+      "last_key": "ABI-L1b-RadC/2023/193/23/OR_ABI-L1b-RadC-M6C13_G16_s20231932356174_e20231932358558_c20231932359030.nc",
+      "missing_slots": [],
+      "unexpected_slots": [],
+      "duplicate_slots": []
+    },
+    "glm": {
+      "prefix": "GLM-L2-LCFA/2023/193/",
+      "count": 4320,
+      "bytes": 2635170983,
+      "first_key": "GLM-L2-LCFA/2023/193/00/OR_GLM-L2-LCFA_G16_s20231930000000_e20231930000200_c20231930000220.nc",
+      "last_key": "GLM-L2-LCFA/2023/193/23/OR_GLM-L2-LCFA_G16_s20231932359400_e20231940000000_c20231940000018.nc",
+      "missing_start_count": 0,
+      "missing_start_first": null,
+      "unexpected_start_count": 0,
+      "unexpected_start_first": null
+    },
+    "inventory_digest": "e8998e8bb788a5ba9099708b0bb9c22a4d463b624d7cd7c6f49d98c30a01f2cb"
+  },
+  {
+    "split": "val",
+    "date": "2023-07-13",
+    "complete": true,
+    "abi": {
+      "prefix": "ABI-L1b-RadC/2023/194/",
+      "count": 288,
+      "bytes": 1173431451,
+      "first_key": "ABI-L1b-RadC/2023/194/00/OR_ABI-L1b-RadC-M6C13_G16_s20231940001174_e20231940003559_c20231940004036.nc",
+      "last_key": "ABI-L1b-RadC/2023/194/23/OR_ABI-L1b-RadC-M6C13_G16_s20231942356175_e20231942358559_c20231942359024.nc",
+      "missing_slots": [],
+      "unexpected_slots": [],
+      "duplicate_slots": []
+    },
+    "glm": {
+      "prefix": "GLM-L2-LCFA/2023/194/",
+      "count": 4320,
+      "bytes": 2084701622,
+      "first_key": "GLM-L2-LCFA/2023/194/00/OR_GLM-L2-LCFA_G16_s20231940000000_e20231940000200_c20231940000219.nc",
+      "last_key": "GLM-L2-LCFA/2023/194/23/OR_GLM-L2-LCFA_G16_s20231942359400_e20231950000000_c20231950000017.nc",
+      "missing_start_count": 0,
+      "missing_start_first": null,
+      "unexpected_start_count": 0,
+      "unexpected_start_first": null
+    },
+    "inventory_digest": "372e9529be48d11f3c3c302a8f2dba5544eb70967df479639fc4f58715d60dc9"
+  },
+  {
+    "split": "val",
+    "date": "2023-07-14",
+    "complete": true,
+    "abi": {
+      "prefix": "ABI-L1b-RadC/2023/195/",
+      "count": 288,
+      "bytes": 1176867042,
+      "first_key": "ABI-L1b-RadC/2023/195/00/OR_ABI-L1b-RadC-M6C13_G16_s20231950001175_e20231950003559_c20231950004009.nc",
+      "last_key": "ABI-L1b-RadC/2023/195/23/OR_ABI-L1b-RadC-M6C13_G16_s20231952356176_e20231952358560_c20231952359026.nc",
+      "missing_slots": [],
+      "unexpected_slots": [],
+      "duplicate_slots": []
+    },
+    "glm": {
+      "prefix": "GLM-L2-LCFA/2023/195/",
+      "count": 4320,
+      "bytes": 2666223529,
+      "first_key": "GLM-L2-LCFA/2023/195/00/OR_GLM-L2-LCFA_G16_s20231950000000_e20231950000200_c20231950000213.nc",
+      "last_key": "GLM-L2-LCFA/2023/195/23/OR_GLM-L2-LCFA_G16_s20231952359400_e20231960000000_c20231960000022.nc",
+      "missing_start_count": 0,
+      "missing_start_first": null,
+      "unexpected_start_count": 0,
+      "unexpected_start_first": null
+    },
+    "inventory_digest": "5e55439b7008795fbf2e9801d6c759ca93aba72315314ed130f14243358bf67f"
+  },
+  {
+    "split": "val",
+    "date": "2023-07-15",
+    "complete": true,
+    "abi": {
+      "prefix": "ABI-L1b-RadC/2023/196/",
+      "count": 288,
+      "bytes": 1200962042,
+      "first_key": "ABI-L1b-RadC/2023/196/00/OR_ABI-L1b-RadC-M6C13_G16_s20231960001176_e20231960003560_c20231960004035.nc",
+      "last_key": "ABI-L1b-RadC/2023/196/23/OR_ABI-L1b-RadC-M6C13_G16_s20231962356177_e20231962358561_c20231962359029.nc",
+      "missing_slots": [],
+      "unexpected_slots": [],
+      "duplicate_slots": []
+    },
+    "glm": {
+      "prefix": "GLM-L2-LCFA/2023/196/",
+      "count": 4320,
+      "bytes": 2202841490,
+      "first_key": "GLM-L2-LCFA/2023/196/00/OR_GLM-L2-LCFA_G16_s20231960000000_e20231960000200_c20231960000220.nc",
+      "last_key": "GLM-L2-LCFA/2023/196/23/OR_GLM-L2-LCFA_G16_s20231962359400_e20231970000000_c20231970000017.nc",
+      "missing_start_count": 0,
+      "missing_start_first": null,
+      "unexpected_start_count": 0,
+      "unexpected_start_first": null
+    },
+    "inventory_digest": "e163584567d1cdc9a0db26b33c8f681d9e0809a27c006057d6344bf1505ef4a6"
+  },
+  {
+    "split": "val",
+    "date": "2023-07-16",
+    "complete": true,
+    "abi": {
+      "prefix": "ABI-L1b-RadC/2023/197/",
+      "count": 288,
+      "bytes": 1212626670,
+      "first_key": "ABI-L1b-RadC/2023/197/00/OR_ABI-L1b-RadC-M6C13_G16_s20231970001177_e20231970003561_c20231970004026.nc",
+      "last_key": "ABI-L1b-RadC/2023/197/23/OR_ABI-L1b-RadC-M6C13_G16_s20231972356177_e20231972358562_c20231972359021.nc",
+      "missing_slots": [],
+      "unexpected_slots": [],
+      "duplicate_slots": []
+    },
+    "glm": {
+      "prefix": "GLM-L2-LCFA/2023/197/",
+      "count": 4320,
+      "bytes": 1968325703,
+      "first_key": "GLM-L2-LCFA/2023/197/00/OR_GLM-L2-LCFA_G16_s20231970000000_e20231970000200_c20231970000215.nc",
+      "last_key": "GLM-L2-LCFA/2023/197/23/OR_GLM-L2-LCFA_G16_s20231972359400_e20231980000000_c20231980000016.nc",
+      "missing_start_count": 0,
+      "missing_start_first": null,
+      "unexpected_start_count": 0,
+      "unexpected_start_first": null
+    },
+    "inventory_digest": "b7c9169ecd7c2ad30cab796c236045d082bf603485b3d7a8765c49f528557d92"
+  },
+  {
+    "split": "val",
+    "date": "2023-07-17",
+    "complete": true,
+    "abi": {
+      "prefix": "ABI-L1b-RadC/2023/198/",
+      "count": 288,
+      "bytes": 1231867014,
+      "first_key": "ABI-L1b-RadC/2023/198/00/OR_ABI-L1b-RadC-M6C13_G16_s20231980001177_e20231980003563_c20231980004009.nc",
+      "last_key": "ABI-L1b-RadC/2023/198/23/OR_ABI-L1b-RadC-M6C13_G16_s20231982356178_e20231982358563_c20231982359034.nc",
+      "missing_slots": [],
+      "unexpected_slots": [],
+      "duplicate_slots": []
+    },
+    "glm": {
+      "prefix": "GLM-L2-LCFA/2023/198/",
+      "count": 4320,
+      "bytes": 2056093612,
+      "first_key": "GLM-L2-LCFA/2023/198/00/OR_GLM-L2-LCFA_G16_s20231980000000_e20231980000200_c20231980000218.nc",
+      "last_key": "GLM-L2-LCFA/2023/198/23/OR_GLM-L2-LCFA_G16_s20231982359400_e20231990000000_c20231990000025.nc",
+      "missing_start_count": 0,
+      "missing_start_first": null,
+      "unexpected_start_count": 0,
+      "unexpected_start_first": null
+    },
+    "inventory_digest": "2729cfc014af1115ef9b2280bde76ea6d9428c3a949ee86e41a24298b6199e21"
+  },
+  {
+    "split": "val",
+    "date": "2023-07-18",
+    "complete": true,
+    "abi": {
+      "prefix": "ABI-L1b-RadC/2023/199/",
+      "count": 288,
+      "bytes": 1242461555,
+      "first_key": "ABI-L1b-RadC/2023/199/00/OR_ABI-L1b-RadC-M6C13_G16_s20231990001178_e20231990003564_c20231990004011.nc",
+      "last_key": "ABI-L1b-RadC/2023/199/23/OR_ABI-L1b-RadC-M6C13_G16_s20231992356179_e20231992358563_c20231992359036.nc",
+      "missing_slots": [],
+      "unexpected_slots": [],
+      "duplicate_slots": []
+    },
+    "glm": {
+      "prefix": "GLM-L2-LCFA/2023/199/",
+      "count": 4320,
+      "bytes": 2202080702,
+      "first_key": "GLM-L2-LCFA/2023/199/00/OR_GLM-L2-LCFA_G16_s20231990000000_e20231990000200_c20231990000219.nc",
+      "last_key": "GLM-L2-LCFA/2023/199/23/OR_GLM-L2-LCFA_G16_s20231992359400_e20232000000000_c20232000000017.nc",
+      "missing_start_count": 0,
+      "missing_start_first": null,
+      "unexpected_start_count": 0,
+      "unexpected_start_first": null
+    },
+    "inventory_digest": "e8d257030aa785a75a6cd3b8ccd619269be257074bcf85adc0ce17b610e43d95"
+  },
+  {
+    "split": "test",
+    "date": "2023-08-10",
+    "complete": true,
+    "abi": {
+      "prefix": "ABI-L1b-RadC/2023/222/",
+      "count": 288,
+      "bytes": 1203956326,
+      "first_key": "ABI-L1b-RadC/2023/222/00/OR_ABI-L1b-RadC-M6C13_G16_s20232220001171_e20232220003556_c20232220004013.nc",
+      "last_key": "ABI-L1b-RadC/2023/222/23/OR_ABI-L1b-RadC-M6C13_G16_s20232222356172_e20232222358557_c20232222359024.nc",
+      "missing_slots": [],
+      "unexpected_slots": [],
+      "duplicate_slots": []
+    },
+    "glm": {
+      "prefix": "GLM-L2-LCFA/2023/222/",
+      "count": 4320,
+      "bytes": 2314984999,
+      "first_key": "GLM-L2-LCFA/2023/222/00/OR_GLM-L2-LCFA_G16_s20232220000000_e20232220000200_c20232220000220.nc",
+      "last_key": "GLM-L2-LCFA/2023/222/23/OR_GLM-L2-LCFA_G16_s20232222359400_e20232230000000_c20232230000018.nc",
+      "missing_start_count": 0,
+      "missing_start_first": null,
+      "unexpected_start_count": 0,
+      "unexpected_start_first": null
+    },
+    "inventory_digest": "5abad4d92c637b558f06f3c1d138a7037d4b35c33d07c6305806eab5116b38b4"
+  },
+  {
+    "split": "test",
+    "date": "2023-08-11",
+    "complete": true,
+    "abi": {
+      "prefix": "ABI-L1b-RadC/2023/223/",
+      "count": 288,
+      "bytes": 1183954069,
+      "first_key": "ABI-L1b-RadC/2023/223/00/OR_ABI-L1b-RadC-M6C13_G16_s20232230001172_e20232230003556_c20232230004028.nc",
+      "last_key": "ABI-L1b-RadC/2023/223/23/OR_ABI-L1b-RadC-M6C13_G16_s20232232356172_e20232232358557_c20232232358591.nc",
+      "missing_slots": [],
+      "unexpected_slots": [],
+      "duplicate_slots": []
+    },
+    "glm": {
+      "prefix": "GLM-L2-LCFA/2023/223/",
+      "count": 4320,
+      "bytes": 2748791520,
+      "first_key": "GLM-L2-LCFA/2023/223/00/OR_GLM-L2-LCFA_G16_s20232230000000_e20232230000200_c20232230000216.nc",
+      "last_key": "GLM-L2-LCFA/2023/223/23/OR_GLM-L2-LCFA_G16_s20232232359400_e20232240000000_c20232240000025.nc",
+      "missing_start_count": 0,
+      "missing_start_first": null,
+      "unexpected_start_count": 0,
+      "unexpected_start_first": null
+    },
+    "inventory_digest": "0daf663a5a0c8bb3ef1811ccc022632a0ade299e12b49ff27741d6ebc934a9ad"
+  },
+  {
+    "split": "test",
+    "date": "2023-08-12",
+    "complete": true,
+    "abi": {
+      "prefix": "ABI-L1b-RadC/2023/224/",
+      "count": 288,
+      "bytes": 1209776248,
+      "first_key": "ABI-L1b-RadC/2023/224/00/OR_ABI-L1b-RadC-M6C13_G16_s20232240001172_e20232240003556_c20232240004019.nc",
+      "last_key": "ABI-L1b-RadC/2023/224/23/OR_ABI-L1b-RadC-M6C13_G16_s20232242356172_e20232242358557_c20232242359005.nc",
+      "missing_slots": [],
+      "unexpected_slots": [],
+      "duplicate_slots": []
+    },
+    "glm": {
+      "prefix": "GLM-L2-LCFA/2023/224/",
+      "count": 4320,
+      "bytes": 3520827893,
+      "first_key": "GLM-L2-LCFA/2023/224/00/OR_GLM-L2-LCFA_G16_s20232240000000_e20232240000200_c20232240000219.nc",
+      "last_key": "GLM-L2-LCFA/2023/224/23/OR_GLM-L2-LCFA_G16_s20232242359400_e20232250000000_c20232250000016.nc",
+      "missing_start_count": 0,
+      "missing_start_first": null,
+      "unexpected_start_count": 0,
+      "unexpected_start_first": null
+    },
+    "inventory_digest": "310a5703c3e406b6cdb7a0a5b2857e2f399fc18d8f85be4f2ea320c9d96c5b43"
+  },
+  {
+    "split": "test",
+    "date": "2023-08-13",
+    "complete": true,
+    "abi": {
+      "prefix": "ABI-L1b-RadC/2023/225/",
+      "count": 288,
+      "bytes": 1218208560,
+      "first_key": "ABI-L1b-RadC/2023/225/00/OR_ABI-L1b-RadC-M6C13_G16_s20232250001172_e20232250003558_c20232250004021.nc",
+      "last_key": "ABI-L1b-RadC/2023/225/23/OR_ABI-L1b-RadC-M6C13_G16_s20232252356173_e20232252358557_c20232252358595.nc",
+      "missing_slots": [],
+      "unexpected_slots": [],
+      "duplicate_slots": []
+    },
+    "glm": {
+      "prefix": "GLM-L2-LCFA/2023/225/",
+      "count": 4320,
+      "bytes": 2736324067,
+      "first_key": "GLM-L2-LCFA/2023/225/00/OR_GLM-L2-LCFA_G16_s20232250000000_e20232250000200_c20232250000213.nc",
+      "last_key": "GLM-L2-LCFA/2023/225/23/OR_GLM-L2-LCFA_G16_s20232252359400_e20232260000000_c20232260000020.nc",
+      "missing_start_count": 0,
+      "missing_start_first": null,
+      "unexpected_start_count": 0,
+      "unexpected_start_first": null
+    },
+    "inventory_digest": "e0b8597289fe4ecec4bfaa74c716182412c820a4ad912e1e49a4fe35e513611b"
+  },
+  {
+    "split": "test",
+    "date": "2023-08-14",
+    "complete": true,
+    "abi": {
+      "prefix": "ABI-L1b-RadC/2023/226/",
+      "count": 288,
+      "bytes": 1203503541,
+      "first_key": "ABI-L1b-RadC/2023/226/00/OR_ABI-L1b-RadC-M6C13_G16_s20232260001173_e20232260003557_c20232260004016.nc",
+      "last_key": "ABI-L1b-RadC/2023/226/23/OR_ABI-L1b-RadC-M6C13_G16_s20232262356173_e20232262358557_c20232262359029.nc",
+      "missing_slots": [],
+      "unexpected_slots": [],
+      "duplicate_slots": []
+    },
+    "glm": {
+      "prefix": "GLM-L2-LCFA/2023/226/",
+      "count": 4320,
+      "bytes": 2246846931,
+      "first_key": "GLM-L2-LCFA/2023/226/00/OR_GLM-L2-LCFA_G16_s20232260000000_e20232260000200_c20232260000220.nc",
+      "last_key": "GLM-L2-LCFA/2023/226/23/OR_GLM-L2-LCFA_G16_s20232262359400_e20232270000000_c20232270000020.nc",
+      "missing_start_count": 0,
+      "missing_start_first": null,
+      "unexpected_start_count": 0,
+      "unexpected_start_first": null
+    },
+    "inventory_digest": "8d9b53a719b97b50cb766b80a775bda4c56c2dd1e1871c2673639c05e79aefea"
+  },
+  {
+    "split": "test",
+    "date": "2023-08-15",
+    "complete": true,
+    "abi": {
+      "prefix": "ABI-L1b-RadC/2023/227/",
+      "count": 288,
+      "bytes": 1214625253,
+      "first_key": "ABI-L1b-RadC/2023/227/00/OR_ABI-L1b-RadC-M6C13_G16_s20232270001173_e20232270003558_c20232270004032.nc",
+      "last_key": "ABI-L1b-RadC/2023/227/23/OR_ABI-L1b-RadC-M6C13_G16_s20232272356173_e20232272358558_c20232272359029.nc",
+      "missing_slots": [],
+      "unexpected_slots": [],
+      "duplicate_slots": []
+    },
+    "glm": {
+      "prefix": "GLM-L2-LCFA/2023/227/",
+      "count": 4320,
+      "bytes": 2491364790,
+      "first_key": "GLM-L2-LCFA/2023/227/00/OR_GLM-L2-LCFA_G16_s20232270000000_e20232270000200_c20232270000217.nc",
+      "last_key": "GLM-L2-LCFA/2023/227/23/OR_GLM-L2-LCFA_G16_s20232272359400_e20232280000000_c20232280000020.nc",
+      "missing_start_count": 0,
+      "missing_start_first": null,
+      "unexpected_start_count": 0,
+      "unexpected_start_first": null
+    },
+    "inventory_digest": "08809f397a85e6ca008ce3da5ea8885b24f998582a293a69640fef553569e50a"
+  },
+  {
+    "split": "test",
+    "date": "2023-08-16",
+    "complete": true,
+    "abi": {
+      "prefix": "ABI-L1b-RadC/2023/228/",
+      "count": 288,
+      "bytes": 1207355455,
+      "first_key": "ABI-L1b-RadC/2023/228/00/OR_ABI-L1b-RadC-M6C13_G16_s20232280001173_e20232280003559_c20232280004028.nc",
+      "last_key": "ABI-L1b-RadC/2023/228/23/OR_ABI-L1b-RadC-M6C13_G16_s20232282356174_e20232282358558_c20232282359005.nc",
+      "missing_slots": [],
+      "unexpected_slots": [],
+      "duplicate_slots": []
+    },
+    "glm": {
+      "prefix": "GLM-L2-LCFA/2023/228/",
+      "count": 4320,
+      "bytes": 2040648368,
+      "first_key": "GLM-L2-LCFA/2023/228/00/OR_GLM-L2-LCFA_G16_s20232280000000_e20232280000200_c20232280000218.nc",
+      "last_key": "GLM-L2-LCFA/2023/228/23/OR_GLM-L2-LCFA_G16_s20232282359400_e20232290000000_c20232290000020.nc",
+      "missing_start_count": 0,
+      "missing_start_first": null,
+      "unexpected_start_count": 0,
+      "unexpected_start_first": null
+    },
+    "inventory_digest": "78e3f4d1148ddcda815adf49a773b9bde558822d8685c876a26d64e583059edb"
+  },
+  {
+    "split": "test",
+    "date": "2023-08-17",
+    "complete": true,
+    "abi": {
+      "prefix": "ABI-L1b-RadC/2023/229/",
+      "count": 288,
+      "bytes": 1204655188,
+      "first_key": "ABI-L1b-RadC/2023/229/00/OR_ABI-L1b-RadC-M6C13_G16_s20232290001174_e20232290003558_c20232290004035.nc",
+      "last_key": "ABI-L1b-RadC/2023/229/23/OR_ABI-L1b-RadC-M6C13_G16_s20232292356174_e20232292358558_c20232292359004.nc",
+      "missing_slots": [],
+      "unexpected_slots": [],
+      "duplicate_slots": []
+    },
+    "glm": {
+      "prefix": "GLM-L2-LCFA/2023/229/",
+      "count": 4320,
+      "bytes": 1899672463,
+      "first_key": "GLM-L2-LCFA/2023/229/00/OR_GLM-L2-LCFA_G16_s20232290000000_e20232290000200_c20232290000221.nc",
+      "last_key": "GLM-L2-LCFA/2023/229/23/OR_GLM-L2-LCFA_G16_s20232292359400_e20232300000000_c20232300000014.nc",
+      "missing_start_count": 0,
+      "missing_start_first": null,
+      "unexpected_start_count": 0,
+      "unexpected_start_first": null
+    },
+    "inventory_digest": "04564cf3028ee9c3b3e7064f067fb75178f50c45c5184200b750e96c8567a64a"
+  },
+  {
+    "split": "test",
+    "date": "2023-08-18",
+    "complete": true,
+    "abi": {
+      "prefix": "ABI-L1b-RadC/2023/230/",
+      "count": 288,
+      "bytes": 1200286113,
+      "first_key": "ABI-L1b-RadC/2023/230/00/OR_ABI-L1b-RadC-M6C13_G16_s20232300001174_e20232300003559_c20232300004030.nc",
+      "last_key": "ABI-L1b-RadC/2023/230/23/OR_ABI-L1b-RadC-M6C13_G16_s20232302356174_e20232302358559_c20232302359035.nc",
+      "missing_slots": [],
+      "unexpected_slots": [],
+      "duplicate_slots": []
+    },
+    "glm": {
+      "prefix": "GLM-L2-LCFA/2023/230/",
+      "count": 4320,
+      "bytes": 2356637817,
+      "first_key": "GLM-L2-LCFA/2023/230/00/OR_GLM-L2-LCFA_G16_s20232300000000_e20232300000200_c20232300000216.nc",
+      "last_key": "GLM-L2-LCFA/2023/230/23/OR_GLM-L2-LCFA_G16_s20232302359400_e20232310000000_c20232310000019.nc",
+      "missing_start_count": 0,
+      "missing_start_first": null,
+      "unexpected_start_count": 0,
+      "unexpected_start_first": null
+    },
+    "inventory_digest": "4d68fa4ae3e558201f64e052de36a82c8fb8569d4af107cb1332c11d78133850"
+  }
+]

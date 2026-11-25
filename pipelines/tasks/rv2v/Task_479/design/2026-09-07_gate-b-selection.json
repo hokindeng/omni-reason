@@ -1,0 +1,17 @@
+{
+  "schema": "task479-gate-b-selection/1",
+  "source_dataset": "MF2K",
+  "source_split": "test",
+  "source_metadata_sha256": "db24250208778c9e127aca739ae9d8540d4cd394424d6a3e5056ac77bf38f7df",
+  "cloud_source_snapshot_manifest_sha256": "e48d48aa839b078625ea19c82dc1e74610c032217bfd4f505157239859278485",
+  "samples": [
+    {"ordinal": 0, "test_index": 1, "pair_id": "08376_08475", "source_id": "08376", "reference_id": "08475", "source_crop_sha256": "e889961edb743d5d124d8a11f78f408276af3c533c89c489239d23583bc6312c", "reference_crop_sha256": "2c5e3fcaeb13f3e9efb2d8fb295521cc16c052c30ee274c914579e6d913fd3fe"},
+    {"ordinal": 1, "test_index": 3, "pair_id": "08377_08477", "source_id": "08377", "reference_id": "08477", "source_crop_sha256": "9c67a1d351e36fbf788dac0e239baea48fbb51fcb36ef2d6a05506613241aecb", "reference_crop_sha256": "7d4dce82bb4d0de7de505281b38639c475b4de02aa80a54057e1865caaaedcc5"},
+    {"ordinal": 2, "test_index": 4, "pair_id": "08378_08478", "source_id": "08378", "reference_id": "08478", "source_crop_sha256": "90c455a6c232f73ea51d96a6521f989b39a67f8348c0d086ec6ac3a1f3e13077", "reference_crop_sha256": "d15a8ed454c0f60d045c123d8e0b93196f6d6c78b3165f6c69be4425c32a165f"},
+    {"ordinal": 3, "test_index": 5, "pair_id": "08379_08479", "source_id": "08379", "reference_id": "08479", "source_crop_sha256": "5490be7dc8368a6a5d957246bb9b7d559fd407e2ecba73639601f0f17fc6d27f", "reference_crop_sha256": "703ed575e27edf1d683fa032afd97d83f078c64a1aa6da4ce63471262c6e58bb"},
+    {"ordinal": 4, "test_index": 9, "pair_id": "08383_08483", "source_id": "08383", "reference_id": "08483", "source_crop_sha256": "7b335fb324dd0d11d78a2163746e7da140341c3a6153598dcbf33f88cb74b479", "reference_crop_sha256": "c14ba458d24c0ee90d1c6d390c972efacb69156780d03f7ee6b0079b996de02a"},
+    {"ordinal": 5, "test_index": 10, "pair_id": "08384_08484", "source_id": "08384", "reference_id": "08484", "source_crop_sha256": "7d7a2bee43fdda88ed17e03f0528a032bdc8c93f23de819c9fbb8e9e9711531d", "reference_crop_sha256": "46b4c33162bf98b48635c307c5681b7573a75099a2096181c9a21bf25b123dc5"},
+    {"ordinal": 6, "test_index": 12, "pair_id": "08386_08486", "source_id": "08386", "reference_id": "08486", "source_crop_sha256": "2f6ba0b57d24bb10bff259dd3a6d49f7d011c8909b524afd9a454c9ca8d03d3c", "reference_crop_sha256": "7e15d8bccfc7908c79264bdbf5fb086ef5a65229a7c7b1c4cce45ad1ccf625a9"},
+    {"ordinal": 7, "test_index": 23, "pair_id": "08397_08497", "source_id": "08397", "reference_id": "08497", "source_crop_sha256": "5cd741505bea8441d89485ba76956ca891a1b6857c4a6038488b477eec3e6811", "reference_crop_sha256": "214e935cd59bce5c5db6d903de17131b35406b8849f234715bcee83c7a8710ae"}
+  ]
+}

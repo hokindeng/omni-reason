@@ -1,0 +1,295 @@
+{
+  "count": 12,
+  "policy": "2 per priority transition plus 1 per stable state; unique lifespans; includes official train/test and multi-transition cases",
+  "samples": [
+    {
+      "contains_priority_transition": false,
+      "contains_transition": false,
+      "deep_slice": "deep[start_frame-1:end_frame]",
+      "end_frame_1based_inclusive": 646,
+      "frame_count": 81,
+      "label_source": "official MAT deep[t]",
+      "sample_id": "task410_000015",
+      "source_lifespan_id": "Pos0_1_102",
+      "source_mat_path": "trainingdataset/timeseries/lstm_labeled_Pos0_1_102.mat",
+      "source_split": "training",
+      "start_frame_1based_inclusive": 566,
+      "states_present": [
+        "dead"
+      ],
+      "transitions_present": [],
+      "vid_slice": "vid[:, :, :, start_frame-1:end_frame]"
+    },
+    {
+      "contains_priority_transition": false,
+      "contains_transition": false,
+      "deep_slice": "deep[start_frame-1:end_frame]",
+      "end_frame_1based_inclusive": 620,
+      "frame_count": 81,
+      "label_source": "official MAT deep[t]",
+      "sample_id": "task410_000233",
+      "source_lifespan_id": "Pos0_1_216",
+      "source_mat_path": "trainingdataset/timeseries/lstm_labeled_Pos0_1_216.mat",
+      "source_split": "training",
+      "start_frame_1based_inclusive": 540,
+      "states_present": [
+        "large_bud"
+      ],
+      "transitions_present": [],
+      "vid_slice": "vid[:, :, :, start_frame-1:end_frame]"
+    },
+    {
+      "contains_priority_transition": false,
+      "contains_transition": false,
+      "deep_slice": "deep[start_frame-1:end_frame]",
+      "end_frame_1based_inclusive": 698,
+      "frame_count": 81,
+      "label_source": "official MAT deep[t]",
+      "sample_id": "task410_000390",
+      "source_lifespan_id": "Pos0_1_289",
+      "source_mat_path": "trainingdataset/timeseries/lstm_labeled_Pos0_1_289.mat",
+      "source_split": "training",
+      "start_frame_1based_inclusive": 618,
+      "states_present": [
+        "clog"
+      ],
+      "transitions_present": [],
+      "vid_slice": "vid[:, :, :, start_frame-1:end_frame]"
+    },
+    {
+      "contains_priority_transition": false,
+      "contains_transition": false,
+      "deep_slice": "deep[start_frame-1:end_frame]",
+      "end_frame_1based_inclusive": 519,
+      "frame_count": 81,
+      "label_source": "official MAT deep[t]",
+      "sample_id": "task410_000457",
+      "source_lifespan_id": "Pos0_1_47",
+      "source_mat_path": "trainingdataset/timeseries/lstm_labeled_Pos0_1_47.mat",
+      "source_split": "training",
+      "start_frame_1based_inclusive": 439,
+      "states_present": [
+        "unbudded"
+      ],
+      "transitions_present": [],
+      "vid_slice": "vid[:, :, :, start_frame-1:end_frame]"
+    },
+    {
+      "contains_priority_transition": false,
+      "contains_transition": false,
+      "deep_slice": "deep[start_frame-1:end_frame]",
+      "end_frame_1based_inclusive": 519,
+      "frame_count": 81,
+      "label_source": "official MAT deep[t]",
+      "sample_id": "task410_000525",
+      "source_lifespan_id": "Pos0_1_51",
+      "source_mat_path": "trainingdataset/timeseries/lstm_labeled_Pos0_1_51.mat",
+      "source_split": "training",
+      "start_frame_1based_inclusive": 439,
+      "states_present": [
+        "empty"
+      ],
+      "transitions_present": [],
+      "vid_slice": "vid[:, :, :, start_frame-1:end_frame]"
+    },
+    {
+      "contains_priority_transition": true,
+      "contains_transition": true,
+      "deep_slice": "deep[start_frame-1:end_frame]",
+      "end_frame_1based_inclusive": 440,
+      "frame_count": 81,
+      "label_source": "official MAT deep[t]",
+      "sample_id": "task410_001425",
+      "source_lifespan_id": "Pos3_3_126",
+      "source_mat_path": "trainingdataset/timeseries/lstm_labeled_Pos3_3_126.mat",
+      "source_split": "training",
+      "start_frame_1based_inclusive": 360,
+      "states_present": [
+        "unbudded",
+        "small_bud",
+        "large_bud"
+      ],
+      "transitions_present": [
+        "large_bud->small_bud",
+        "small_bud->large_bud",
+        "large_bud->unbudded",
+        "unbudded->small_bud",
+        "small_bud->large_bud",
+        "large_bud->unbudded",
+        "unbudded->small_bud",
+        "small_bud->large_bud",
+        "large_bud->small_bud",
+        "small_bud->large_bud",
+        "large_bud->small_bud",
+        "small_bud->unbudded",
+        "unbudded->small_bud",
+        "small_bud->large_bud",
+        "large_bud->unbudded",
+        "unbudded->small_bud",
+        "small_bud->large_bud",
+        "large_bud->unbudded"
+      ],
+      "vid_slice": "vid[:, :, :, start_frame-1:end_frame]"
+    },
+    {
+      "contains_priority_transition": true,
+      "contains_transition": true,
+      "deep_slice": "deep[start_frame-1:end_frame]",
+      "end_frame_1based_inclusive": 138,
+      "frame_count": 81,
+      "label_source": "official MAT deep[t]",
+      "sample_id": "task410_001856",
+      "source_lifespan_id": "Pos3_3_30",
+      "source_mat_path": "trainingdataset/timeseries/lstm_labeled_Pos3_3_30.mat",
+      "source_split": "training",
+      "start_frame_1based_inclusive": 58,
+      "states_present": [
+        "unbudded",
+        "small_bud",
+        "large_bud"
+      ],
+      "transitions_present": [
+        "small_bud->large_bud",
+        "large_bud->small_bud",
+        "small_bud->large_bud",
+        "large_bud->unbudded",
+        "unbudded->small_bud",
+        "small_bud->large_bud",
+        "large_bud->unbudded",
+        "unbudded->small_bud",
+        "small_bud->large_bud",
+        "large_bud->unbudded",
+        "unbudded->small_bud",
+        "small_bud->large_bud",
+        "large_bud->unbudded",
+        "unbudded->small_bud",
+        "small_bud->large_bud",
+        "large_bud->unbudded",
+        "unbudded->small_bud",
+        "small_bud->large_bud"
+      ],
+      "vid_slice": "vid[:, :, :, start_frame-1:end_frame]"
+    },
+    {
+      "contains_priority_transition": true,
+      "contains_transition": true,
+      "deep_slice": "deep[start_frame-1:end_frame]",
+      "end_frame_1based_inclusive": 365,
+      "frame_count": 81,
+      "label_source": "official MAT deep[t]",
+      "sample_id": "task410_002643",
+      "source_lifespan_id": "Pos7_2_133",
+      "source_mat_path": "trainingdataset/timeseries/lstm_labeled_Pos7_2_133.mat",
+      "source_split": "training",
+      "start_frame_1based_inclusive": 285,
+      "states_present": [
+        "unbudded",
+        "small_bud",
+        "large_bud"
+      ],
+      "transitions_present": [
+        "large_bud->unbudded",
+        "unbudded->small_bud",
+        "small_bud->large_bud",
+        "large_bud->small_bud",
+        "small_bud->large_bud",
+        "large_bud->unbudded",
+        "unbudded->small_bud",
+        "small_bud->large_bud",
+        "large_bud->small_bud",
+        "small_bud->large_bud",
+        "large_bud->unbudded",
+        "unbudded->small_bud",
+        "small_bud->large_bud",
+        "large_bud->unbudded",
+        "unbudded->small_bud",
+        "small_bud->large_bud",
+        "large_bud->unbudded",
+        "unbudded->small_bud"
+      ],
+      "vid_slice": "vid[:, :, :, start_frame-1:end_frame]"
+    },
+    {
+      "contains_priority_transition": false,
+      "contains_transition": false,
+      "deep_slice": "deep[start_frame-1:end_frame]",
+      "end_frame_1based_inclusive": 598,
+      "frame_count": 81,
+      "label_source": "official MAT deep[t]",
+      "sample_id": "task410_003994",
+      "source_lifespan_id": "Pos9_5_89",
+      "source_mat_path": "trainingdataset/timeseries/lstm_labeled_Pos9_5_89.mat",
+      "source_split": "training",
+      "start_frame_1based_inclusive": 518,
+      "states_present": [
+        "small_bud"
+      ],
+      "transitions_present": [],
+      "vid_slice": "vid[:, :, :, start_frame-1:end_frame]"
+    },
+    {
+      "contains_priority_transition": true,
+      "contains_transition": true,
+      "deep_slice": "deep[start_frame-1:end_frame]",
+      "end_frame_1based_inclusive": 562,
+      "frame_count": 81,
+      "label_source": "official MAT deep[t]",
+      "sample_id": "task410_004036",
+      "source_lifespan_id": "Pos16_7_11",
+      "source_mat_path": "testdataset/timeseries/lstm_labeled_Pos16_7_11.mat",
+      "source_split": "test",
+      "start_frame_1based_inclusive": 482,
+      "states_present": [
+        "unbudded",
+        "large_bud"
+      ],
+      "transitions_present": [
+        "large_bud->unbudded"
+      ],
+      "vid_slice": "vid[:, :, :, start_frame-1:end_frame]"
+    },
+    {
+      "contains_priority_transition": true,
+      "contains_transition": true,
+      "deep_slice": "deep[start_frame-1:end_frame]",
+      "end_frame_1based_inclusive": 403,
+      "frame_count": 81,
+      "label_source": "official MAT deep[t]",
+      "sample_id": "task410_004057",
+      "source_lifespan_id": "Pos16_7_12",
+      "source_mat_path": "testdataset/timeseries/lstm_labeled_Pos16_7_12.mat",
+      "source_split": "test",
+      "start_frame_1based_inclusive": 323,
+      "states_present": [
+        "small_bud",
+        "large_bud"
+      ],
+      "transitions_present": [
+        "small_bud->large_bud"
+      ],
+      "vid_slice": "vid[:, :, :, start_frame-1:end_frame]"
+    },
+    {
+      "contains_priority_transition": true,
+      "contains_transition": true,
+      "deep_slice": "deep[start_frame-1:end_frame]",
+      "end_frame_1based_inclusive": 629,
+      "frame_count": 81,
+      "label_source": "official MAT deep[t]",
+      "sample_id": "task410_004326",
+      "source_lifespan_id": "Pos16_7_34",
+      "source_mat_path": "testdataset/timeseries/lstm_labeled_Pos16_7_34.mat",
+      "source_split": "test",
+      "start_frame_1based_inclusive": 549,
+      "states_present": [
+        "unbudded",
+        "small_bud"
+      ],
+      "transitions_present": [
+        "unbudded->small_bud"
+      ],
+      "vid_slice": "vid[:, :, :, start_frame-1:end_frame]"
+    }
+  ],
+  "schema_version": "task410-preview-selection/1"
+}

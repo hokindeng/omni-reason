@@ -1,0 +1,1 @@
+Watch the driving video and predict where a driver's attention would go. Overlay a semi-transparent attention heatmap on every frame using the fixed colormap, shifting the heat toward emerging hazards as they appear, approach, and unfold, matching the true recorded driver fixations. Keep everything else in the video unchanged.

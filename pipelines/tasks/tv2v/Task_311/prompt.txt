@@ -1,0 +1,1 @@
+Watch the video and answer the following question: {question} Render the correct answer as text in the fixed banner at the bottom of the video, keeping the banner style constant and everything else in the video unchanged.

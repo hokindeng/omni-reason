@@ -1,0 +1,57 @@
+{
+  "schema": "task37-coordinate-reaudit-summary/1",
+  "status": "FAIL",
+  "pipeline_version": "7.0.0",
+  "pr_head": "4aa936918bb512bcb29dfe245f9f20148d9c221b",
+  "inventory": {
+    "sample_count": 1000,
+    "bytes": 54827301,
+    "sha256": "d0531685a9b7e151cfb11d716521dd77453292716f6ea71a442f9315046d90b8"
+  },
+  "audit": {
+    "audited_count": 1000,
+    "pass_count": 845,
+    "fail_count": 155,
+    "worker_failure_count": 0,
+    "full_result_path": "task37-coordinate-audit-v7.json",
+    "full_result_bytes": 3042254,
+    "full_result_sha256": "61201c14e2d4581b9a1ca7255c4c3fb5d8745c895da97204b93b7080d09b5897"
+  },
+  "failure_modes": {
+    "missing_input_crown": 132,
+    "pot_layout_only": 23
+  },
+  "failed_profiles": {
+    "aberystwyth-individual-pot": 59,
+    "hoyer-fixed-pot-tray": 96
+  },
+  "failed_release_counts": {
+    "aberystwyth-leaf-evaluation-zenodo-168158-v1": 59,
+    "hoyer-ago7-complementation-zenodo-1322154-v1": 38,
+    "hoyer-col0-16h-zenodo-249478-v1": 2,
+    "hoyer-col0-8h-1-zenodo-3234035-v1": 23,
+    "hoyer-col0-8h-2-zenodo-3235784-v1": 16,
+    "hoyer-ler-8h-zenodo-3236306-v1": 17
+  },
+  "failed_indices": [
+    17, 20, 22, 31, 40, 43, 62, 87, 88, 94, 95, 96, 97, 98, 101, 102,
+    120, 121, 122, 123, 126, 133, 134, 135, 146, 147, 164, 165, 166, 167,
+    168, 169, 170, 171, 172, 173, 174, 175, 212, 245, 252, 263, 266, 267,
+    268, 269, 270, 272, 273, 274, 282, 284, 285, 290, 293, 294, 296, 303,
+    307, 308, 311, 312, 316, 317, 318, 319, 320, 321, 326, 330, 333, 334,
+    335, 342, 343, 349, 350, 352, 353, 376, 382, 383, 385, 398, 399, 402,
+    404, 405, 407, 410, 411, 415, 418, 423, 425, 430, 437, 438, 439, 440,
+    441, 442, 443, 444, 445, 446, 448, 451, 452, 453, 454, 455, 456, 457,
+    458, 459, 460, 461, 462, 463, 464, 465, 466, 467, 468, 469, 471, 472,
+    473, 474, 475, 476, 477, 478, 479, 480, 481, 482, 483, 484, 487, 489,
+    490, 491, 492, 493, 494, 495, 496, 497, 498, 499, 500, 501, 502
+  ],
+  "regression_sample": {
+    "index": 473,
+    "status": "FAIL",
+    "visible_input_pot_count": 6,
+    "matched_input_region_count": 4,
+    "unmatched_input_slots": [3, 9]
+  },
+  "conclusion": "The frozen 1000-sample cohort is invalid under rendered-crop visible-cell continuity and must not be used to rebuild Gate B evidence until all 155 failed pairs are replaced and the replacement inventory passes this audit."
+}

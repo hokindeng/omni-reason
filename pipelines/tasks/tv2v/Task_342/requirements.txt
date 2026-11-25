@@ -1,0 +1,3 @@
+# Runtime uses an L4-compatible PyTorch environment only for official-model deployment checks.
+# The paired-data Pipeline itself uses the Python standard library and the exact host tools pinned
+# in requirements.lock.txt; it has no pip package dependency.

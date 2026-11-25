@@ -1,0 +1,496 @@
+{
+  "date": "2026-11-16",
+  "status": "PASS",
+  "version": "1.0.0",
+  "baseline_commit": "15b42431099b9ec59f1a2fa4a976ef1d38c48a55",
+  "runtime_pipeline_sha256": "6ff9d8ffd7e50afeddab0b861ce70273b41ea56172976e539c4049b1bca1c64a",
+  "change": "Retain up to four exact instruction encodings in a loaded pipeline; always reencode media.",
+  "environment": {
+    "gpu": "NVIDIA RTX PRO 6000 Blackwell Server Edition",
+    "gpu_memory_gb": 96,
+    "host_memory_gib": 128,
+    "cpu_threads": 4,
+    "python": "3.13.17",
+    "torch": "2.11.0+cu130",
+    "offload_allocator_budget_gib": 48,
+    "offload_is_physical_48gb_card_test": false
+  },
+  "settings": {
+    "dtype": "bfloat16",
+    "steps": 50,
+    "cfg_scale": 1.5,
+    "seed": 42,
+    "height": 256,
+    "width": 448,
+    "fps": 24
+  },
+  "method": "Same loaded weights, original then candidate; one paired seven-request sequence per placement.",
+  "timing_scope": "Input preparation, placement, sampling, decoding and MP4 writing; excludes download and pipeline loading.",
+  "sequence": [
+    "robot-25",
+    "colorization-49",
+    "robot-25",
+    "robot-49",
+    "colorization-49",
+    "robot-97",
+    "robot-25"
+  ],
+  "placements": {
+    "resident": {
+      "returning_instruction_pairs": [
+        {
+          "index": 2,
+          "case": "robot-25",
+          "baseline_seconds": 12.228344775999858,
+          "candidate_seconds": 9.607478997999806,
+          "speedup": 1.2727943281006073
+        },
+        {
+          "index": 4,
+          "case": "colorization-49",
+          "baseline_seconds": 30.314274018000106,
+          "candidate_seconds": 27.707474013999672,
+          "speedup": 1.0940829179405998
+        },
+        {
+          "index": 5,
+          "case": "robot-97",
+          "baseline_seconds": 42.54167277600004,
+          "candidate_seconds": 39.62605534899967,
+          "speedup": 1.0735782908826421
+        }
+      ],
+      "runs": [
+        {
+          "implementation": "baseline",
+          "index": 0,
+          "case": "robot-25",
+          "prepare_seconds": 3.4832154489999994,
+          "generate_decode_save_seconds": 9.508255936000069,
+          "total_seconds": 12.991471385000068,
+          "pixel_exact": true,
+          "pixel_sha256": "427952763b63c46be414a43b34388786deeb198370b6ca96bd1829e5635e12b0",
+          "pixel_max_difference": 0.0,
+          "allocated_peak_gib": 48.674614906311035,
+          "reserved_peak_gib": 49.740234375
+        },
+        {
+          "implementation": "baseline",
+          "index": 1,
+          "case": "colorization-49",
+          "prepare_seconds": 3.4605377430000317,
+          "generate_decode_save_seconds": 26.964916764999998,
+          "total_seconds": 30.42545450800003,
+          "pixel_exact": true,
+          "pixel_sha256": "10d0aee0fa92d0954927fe4dc90a5928fe8739e71981bb6ef090e8f4c8c4daef",
+          "pixel_max_difference": 0.0,
+          "allocated_peak_gib": 48.674004554748535,
+          "reserved_peak_gib": 51.14453125
+        },
+        {
+          "implementation": "baseline",
+          "index": 2,
+          "case": "robot-25",
+          "prepare_seconds": 2.7954203839999536,
+          "generate_decode_save_seconds": 9.432924391999904,
+          "total_seconds": 12.228344775999858,
+          "pixel_exact": true,
+          "pixel_sha256": "427952763b63c46be414a43b34388786deeb198370b6ca96bd1829e5635e12b0",
+          "pixel_max_difference": 0.0,
+          "allocated_peak_gib": 48.674004554748535,
+          "reserved_peak_gib": 51.14453125
+        },
+        {
+          "implementation": "baseline",
+          "index": 3,
+          "case": "robot-49",
+          "prepare_seconds": 0.33559200399986366,
+          "generate_decode_save_seconds": 26.990829100999918,
+          "total_seconds": 27.32642110499978,
+          "pixel_exact": true,
+          "pixel_sha256": "fa9ab3daef8d444b6f622b8ec81d1624ee0c4d8e365899279517d40afd437999",
+          "pixel_max_difference": 0.0,
+          "allocated_peak_gib": 48.4580397605896,
+          "reserved_peak_gib": 51.14453125
+        },
+        {
+          "implementation": "baseline",
+          "index": 4,
+          "case": "colorization-49",
+          "prepare_seconds": 3.314370254000096,
+          "generate_decode_save_seconds": 26.99990376400001,
+          "total_seconds": 30.314274018000106,
+          "pixel_exact": true,
+          "pixel_sha256": "10d0aee0fa92d0954927fe4dc90a5928fe8739e71981bb6ef090e8f4c8c4daef",
+          "pixel_max_difference": 0.0,
+          "allocated_peak_gib": 48.674004554748535,
+          "reserved_peak_gib": 51.14453125
+        },
+        {
+          "implementation": "baseline",
+          "index": 5,
+          "case": "robot-97",
+          "prepare_seconds": 3.6197640689999844,
+          "generate_decode_save_seconds": 38.92190870700006,
+          "total_seconds": 42.54167277600004,
+          "pixel_exact": true,
+          "pixel_sha256": "4097757ab9c4ec0768eb80581a017de6e0dda7f83c69280f6c11934132a56a19",
+          "pixel_max_difference": 0.0,
+          "allocated_peak_gib": 49.0620436668396,
+          "reserved_peak_gib": 51.97265625
+        },
+        {
+          "implementation": "baseline",
+          "index": 6,
+          "case": "robot-25",
+          "prepare_seconds": 0.17114744500008783,
+          "generate_decode_save_seconds": 9.442000503999907,
+          "total_seconds": 9.613147948999995,
+          "pixel_exact": true,
+          "pixel_sha256": "427952763b63c46be414a43b34388786deeb198370b6ca96bd1829e5635e12b0",
+          "pixel_max_difference": 0.0,
+          "allocated_peak_gib": 48.18211317062378,
+          "reserved_peak_gib": 51.97265625
+        },
+        {
+          "implementation": "candidate",
+          "index": 0,
+          "case": "robot-25",
+          "prepare_seconds": 3.402283059999945,
+          "generate_decode_save_seconds": 9.431510500000059,
+          "total_seconds": 12.833793560000004,
+          "pixel_exact": true,
+          "pixel_sha256": "427952763b63c46be414a43b34388786deeb198370b6ca96bd1829e5635e12b0",
+          "pixel_max_difference": 0.0,
+          "allocated_peak_gib": 48.674004554748535,
+          "reserved_peak_gib": 51.97265625
+        },
+        {
+          "implementation": "candidate",
+          "index": 1,
+          "case": "colorization-49",
+          "prepare_seconds": 3.1120762620000733,
+          "generate_decode_save_seconds": 26.98176883899987,
+          "total_seconds": 30.093845100999943,
+          "pixel_exact": true,
+          "pixel_sha256": "10d0aee0fa92d0954927fe4dc90a5928fe8739e71981bb6ef090e8f4c8c4daef",
+          "pixel_max_difference": 0.0,
+          "allocated_peak_gib": 48.674004554748535,
+          "reserved_peak_gib": 51.97265625
+        },
+        {
+          "implementation": "candidate",
+          "index": 2,
+          "case": "robot-25",
+          "prepare_seconds": 0.16512487299996792,
+          "generate_decode_save_seconds": 9.442354124999838,
+          "total_seconds": 9.607478997999806,
+          "pixel_exact": true,
+          "pixel_sha256": "427952763b63c46be414a43b34388786deeb198370b6ca96bd1829e5635e12b0",
+          "pixel_max_difference": 0.0,
+          "allocated_peak_gib": 48.18211317062378,
+          "reserved_peak_gib": 51.97265625
+        },
+        {
+          "implementation": "candidate",
+          "index": 3,
+          "case": "robot-49",
+          "prepare_seconds": 0.3315770869999142,
+          "generate_decode_save_seconds": 26.999407971999972,
+          "total_seconds": 27.330985058999886,
+          "pixel_exact": true,
+          "pixel_sha256": "fa9ab3daef8d444b6f622b8ec81d1624ee0c4d8e365899279517d40afd437999",
+          "pixel_max_difference": 0.0,
+          "allocated_peak_gib": 48.4580397605896,
+          "reserved_peak_gib": 51.97265625
+        },
+        {
+          "implementation": "candidate",
+          "index": 4,
+          "case": "colorization-49",
+          "prepare_seconds": 0.6873004659998969,
+          "generate_decode_save_seconds": 27.020173547999775,
+          "total_seconds": 27.707474013999672,
+          "pixel_exact": true,
+          "pixel_sha256": "10d0aee0fa92d0954927fe4dc90a5928fe8739e71981bb6ef090e8f4c8c4daef",
+          "pixel_max_difference": 0.0,
+          "allocated_peak_gib": 48.4580397605896,
+          "reserved_peak_gib": 51.97265625
+        },
+        {
+          "implementation": "candidate",
+          "index": 5,
+          "case": "robot-97",
+          "prepare_seconds": 0.6988155269996241,
+          "generate_decode_save_seconds": 38.92723982200005,
+          "total_seconds": 39.62605534899967,
+          "pixel_exact": true,
+          "pixel_sha256": "4097757ab9c4ec0768eb80581a017de6e0dda7f83c69280f6c11934132a56a19",
+          "pixel_max_difference": 0.0,
+          "allocated_peak_gib": 49.0620436668396,
+          "reserved_peak_gib": 51.97265625
+        },
+        {
+          "implementation": "candidate",
+          "index": 6,
+          "case": "robot-25",
+          "prepare_seconds": 0.16342093599996588,
+          "generate_decode_save_seconds": 9.445147042999906,
+          "total_seconds": 9.608567978999872,
+          "pixel_exact": true,
+          "pixel_sha256": "427952763b63c46be414a43b34388786deeb198370b6ca96bd1829e5635e12b0",
+          "pixel_max_difference": 0.0,
+          "allocated_peak_gib": 48.18211317062378,
+          "reserved_peak_gib": 51.97265625
+        }
+      ]
+    },
+    "offload": {
+      "returning_instruction_pairs": [
+        {
+          "index": 2,
+          "case": "robot-25",
+          "baseline_seconds": 41.66013177700006,
+          "candidate_seconds": 9.644168009000168,
+          "speedup": 4.319722731719504
+        },
+        {
+          "index": 4,
+          "case": "colorization-49",
+          "baseline_seconds": 60.30165258499983,
+          "candidate_seconds": 27.708494344999963,
+          "speedup": 2.176287597376483
+        },
+        {
+          "index": 5,
+          "case": "robot-97",
+          "baseline_seconds": 70.33440941200024,
+          "candidate_seconds": 39.79099083100027,
+          "speedup": 1.7675963313083491
+        }
+      ],
+      "runs": [
+        {
+          "implementation": "baseline",
+          "index": 0,
+          "case": "robot-25",
+          "prepare_seconds": 20.62851984300005,
+          "generate_decode_save_seconds": 9.507504415999847,
+          "total_seconds": 30.136024258999896,
+          "pixel_exact": true,
+          "pixel_sha256": "427952763b63c46be414a43b34388786deeb198370b6ca96bd1829e5635e12b0",
+          "pixel_max_difference": 0.0,
+          "allocated_peak_gib": 26.170798301696777,
+          "reserved_peak_gib": 26.369140625
+        },
+        {
+          "implementation": "baseline",
+          "index": 1,
+          "case": "colorization-49",
+          "prepare_seconds": 32.53137954099975,
+          "generate_decode_save_seconds": 27.00333555499992,
+          "total_seconds": 59.53471509599967,
+          "pixel_exact": true,
+          "pixel_sha256": "10d0aee0fa92d0954927fe4dc90a5928fe8739e71981bb6ef090e8f4c8c4daef",
+          "pixel_max_difference": 0.0,
+          "allocated_peak_gib": 26.390398502349854,
+          "reserved_peak_gib": 27.572265625
+        },
+        {
+          "implementation": "baseline",
+          "index": 2,
+          "case": "robot-25",
+          "prepare_seconds": 32.199386645999766,
+          "generate_decode_save_seconds": 9.460745131000294,
+          "total_seconds": 41.66013177700006,
+          "pixel_exact": true,
+          "pixel_sha256": "427952763b63c46be414a43b34388786deeb198370b6ca96bd1829e5635e12b0",
+          "pixel_max_difference": 0.0,
+          "allocated_peak_gib": 26.170798301696777,
+          "reserved_peak_gib": 27.572265625
+        },
+        {
+          "implementation": "baseline",
+          "index": 3,
+          "case": "robot-49",
+          "prepare_seconds": 0.3786399629998414,
+          "generate_decode_save_seconds": 27.04289991600035,
+          "total_seconds": 27.421539879000193,
+          "pixel_exact": true,
+          "pixel_sha256": "fa9ab3daef8d444b6f622b8ec81d1624ee0c4d8e365899279517d40afd437999",
+          "pixel_max_difference": 0.0,
+          "allocated_peak_gib": 26.44800567626953,
+          "reserved_peak_gib": 28.115234375
+        },
+        {
+          "implementation": "baseline",
+          "index": 4,
+          "case": "colorization-49",
+          "prepare_seconds": 33.299281076999705,
+          "generate_decode_save_seconds": 27.002371508000124,
+          "total_seconds": 60.30165258499983,
+          "pixel_exact": true,
+          "pixel_sha256": "10d0aee0fa92d0954927fe4dc90a5928fe8739e71981bb6ef090e8f4c8c4daef",
+          "pixel_max_difference": 0.0,
+          "allocated_peak_gib": 26.390398502349854,
+          "reserved_peak_gib": 28.115234375
+        },
+        {
+          "implementation": "baseline",
+          "index": 5,
+          "case": "robot-97",
+          "prepare_seconds": 31.474438685000223,
+          "generate_decode_save_seconds": 38.85997072700002,
+          "total_seconds": 70.33440941200024,
+          "pixel_exact": true,
+          "pixel_sha256": "4097757ab9c4ec0768eb80581a017de6e0dda7f83c69280f6c11934132a56a19",
+          "pixel_max_difference": 0.0,
+          "allocated_peak_gib": 26.594451904296875,
+          "reserved_peak_gib": 27.8359375
+        },
+        {
+          "implementation": "baseline",
+          "index": 6,
+          "case": "robot-25",
+          "prepare_seconds": 0.20624155199993766,
+          "generate_decode_save_seconds": 9.497705590999885,
+          "total_seconds": 9.703947142999823,
+          "pixel_exact": true,
+          "pixel_sha256": "427952763b63c46be414a43b34388786deeb198370b6ca96bd1829e5635e12b0",
+          "pixel_max_difference": 0.0,
+          "allocated_peak_gib": 26.170798301696777,
+          "reserved_peak_gib": 27.8359375
+        },
+        {
+          "implementation": "candidate",
+          "index": 0,
+          "case": "robot-25",
+          "prepare_seconds": 30.952563763999933,
+          "generate_decode_save_seconds": 9.455949378000241,
+          "total_seconds": 40.408513142000174,
+          "pixel_exact": true,
+          "pixel_sha256": "427952763b63c46be414a43b34388786deeb198370b6ca96bd1829e5635e12b0",
+          "pixel_max_difference": 0.0,
+          "allocated_peak_gib": 26.170798301696777,
+          "reserved_peak_gib": 27.8359375
+        },
+        {
+          "implementation": "candidate",
+          "index": 1,
+          "case": "colorization-49",
+          "prepare_seconds": 31.493530276,
+          "generate_decode_save_seconds": 26.992573947999972,
+          "total_seconds": 58.48610422399997,
+          "pixel_exact": true,
+          "pixel_sha256": "10d0aee0fa92d0954927fe4dc90a5928fe8739e71981bb6ef090e8f4c8c4daef",
+          "pixel_max_difference": 0.0,
+          "allocated_peak_gib": 26.390398502349854,
+          "reserved_peak_gib": 27.572265625
+        },
+        {
+          "implementation": "candidate",
+          "index": 2,
+          "case": "robot-25",
+          "prepare_seconds": 0.2017214550000972,
+          "generate_decode_save_seconds": 9.442446554000071,
+          "total_seconds": 9.644168009000168,
+          "pixel_exact": true,
+          "pixel_sha256": "427952763b63c46be414a43b34388786deeb198370b6ca96bd1829e5635e12b0",
+          "pixel_max_difference": 0.0,
+          "allocated_peak_gib": 26.170798301696777,
+          "reserved_peak_gib": 27.57421875
+        },
+        {
+          "implementation": "candidate",
+          "index": 3,
+          "case": "robot-49",
+          "prepare_seconds": 0.37818537199973434,
+          "generate_decode_save_seconds": 27.000935889000175,
+          "total_seconds": 27.37912126099991,
+          "pixel_exact": true,
+          "pixel_sha256": "fa9ab3daef8d444b6f622b8ec81d1624ee0c4d8e365899279517d40afd437999",
+          "pixel_max_difference": 0.0,
+          "allocated_peak_gib": 26.447609424591064,
+          "reserved_peak_gib": 27.57421875
+        },
+        {
+          "implementation": "candidate",
+          "index": 4,
+          "case": "colorization-49",
+          "prepare_seconds": 0.6735268719999112,
+          "generate_decode_save_seconds": 27.03496747300005,
+          "total_seconds": 27.708494344999963,
+          "pixel_exact": true,
+          "pixel_sha256": "10d0aee0fa92d0954927fe4dc90a5928fe8739e71981bb6ef090e8f4c8c4daef",
+          "pixel_max_difference": 0.0,
+          "allocated_peak_gib": 26.447609424591064,
+          "reserved_peak_gib": 27.57421875
+        },
+        {
+          "implementation": "candidate",
+          "index": 5,
+          "case": "robot-97",
+          "prepare_seconds": 0.7151331250001931,
+          "generate_decode_save_seconds": 39.07585770600008,
+          "total_seconds": 39.79099083100027,
+          "pixel_exact": true,
+          "pixel_sha256": "4097757ab9c4ec0768eb80581a017de6e0dda7f83c69280f6c11934132a56a19",
+          "pixel_max_difference": 0.0,
+          "allocated_peak_gib": 27.052345752716064,
+          "reserved_peak_gib": 28.40234375
+        },
+        {
+          "implementation": "candidate",
+          "index": 6,
+          "case": "robot-25",
+          "prepare_seconds": 0.19836886799976128,
+          "generate_decode_save_seconds": 9.449418255000182,
+          "total_seconds": 9.647787122999944,
+          "pixel_exact": true,
+          "pixel_sha256": "427952763b63c46be414a43b34388786deeb198370b6ca96bd1829e5635e12b0",
+          "pixel_max_difference": 0.0,
+          "allocated_peak_gib": 26.170798301696777,
+          "reserved_peak_gib": 28.40234375
+        }
+      ]
+    }
+  },
+  "acceptance": {
+    "full_video_decode_count": 31,
+    "installed_runtime_files_match_source": 97,
+    "bounded_lru_eviction": true,
+    "exact_prompt_key": true,
+    "every_media_reencoded": true,
+    "clear_invalidates": true,
+    "placement_invalidates": true,
+    "installed_api_robot_pixels_exact": true,
+    "installed_cli": [
+      {
+        "case": "robot-25",
+        "pixels_exact": true,
+        "existing_output_protected": true,
+        "pixel_sha256": "427952763b63c46be414a43b34388786deeb198370b6ca96bd1829e5635e12b0"
+      },
+      {
+        "case": "colorization-49",
+        "pixels_exact": true,
+        "existing_output_protected": true,
+        "pixel_sha256": "10d0aee0fa92d0954927fe4dc90a5928fe8739e71981bb6ef090e8f4c8c4daef"
+      }
+    ],
+    "exact_generation_count": 28,
+    "unit_test_result": [
+      "----------------------------------------------------------------------",
+      "Ran 23 tests in 0.118s",
+      "",
+      "OK"
+    ]
+  },
+  "limits": [
+    "No speedup claim for a new instruction, a fresh CLI process or an evicted instruction.",
+    "Consecutive identical-instruction reuse already existed in the baseline.",
+    "One paired sequence is not a latency distribution or a task-accuracy benchmark.",
+    "Compiled sampling was not adopted: about 10 percent faster but changed raw pixels.",
+    "No weights, sampler, precision or model version changed."
+  ]
+}

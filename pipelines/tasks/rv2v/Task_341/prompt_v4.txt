@@ -1,0 +1,3 @@
+Transform the RGB-only Input into a Target that visualizes robot tracking error. Use the synchronized telemetry Reference as the only source of command and measured values; use the style Reference only for formatting. Preserve duration, frame order, camera view, and robot scene.
+
+For J1-J7 and GRIP, draw the command as a solid colored curve and measured state as a white dashed curve. Show signed ERR as command minus measured. Joints use radians; GRIP uses normalized units. Color each panel from displayed |ERR| using the same fixed thresholds for every channel: green at or below 0.025, yellow above 0.025 through 0.060, and red above 0.060. Ignore sign for color. Do not add overall severity. Return only the annotated Target.

@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+work/
+.venv*/
+.DS_Store
+toolkit/acceptance/
+*.egg-info/
+/build/
+/dist/
+/acceptance/

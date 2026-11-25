@@ -1,0 +1,104 @@
+{
+  "schema": "task240-plotqa-gate-b-risk-roster/1",
+  "date": "2026-08-08",
+  "split": "validation",
+  "selection_unit": "one unique plot ID paired with one exact question_id",
+  "selection_method": "deterministic risk selection from annotation-backed, answer-recomputed supported PlotQA v2 pairs",
+  "nan_boundary": {
+    "annotation_records_with_bare_nan": 2,
+    "selected_records_with_bare_nan": 0,
+    "policy": "Normalize bare NaN to null in memory and fail closed when a missing or non-finite value could become an operand. The two affected validation annotations yielded no resolvable supported trace and are excluded."
+  },
+  "coverage": [
+    "dot_line and hbar_categorical",
+    "same-series and cross-series selection",
+    "two-operand and all-series aggregation",
+    "difference, average, ratio, and range",
+    "small decimal and billion-scale values",
+    "negative and positive answers",
+    "long labels and four-item legends",
+    "dense multi-operand and formula-placement risk"
+  ],
+  "pairs": [
+    {
+      "image_index": 151,
+      "question_id": 3581,
+      "qid": "A8",
+      "plot_type": "dot_line",
+      "operation": "difference",
+      "answer": 0.07918585294117975,
+      "question": "In the year 2014, what is the difference between the Logistic performance index in OECD members and Logistic performance index in Korea (Republic) ?",
+      "risk_tags": ["cross-series", "same-category", "small-decimal"]
+    },
+    {
+      "image_index": 5757,
+      "question_id": 134288,
+      "qid": "A5",
+      "plot_type": "hbar_categorical",
+      "operation": "difference",
+      "answer": 0.253,
+      "question": "What is the difference between the mineral rent in Latin America(developing only) and that in Low & middle income ?",
+      "risk_tags": ["same-series", "two-category", "small-decimal"]
+    },
+    {
+      "image_index": 7094,
+      "question_id": 171481,
+      "qid": "A7",
+      "plot_type": "hbar_categorical",
+      "operation": "average",
+      "answer": 3439333.3333333335,
+      "question": "What is the average amount of loans disbursed in 1971 per country ?",
+      "risk_tags": ["all-series", "three-operands", "million-scale"]
+    },
+    {
+      "image_index": 13715,
+      "question_id": 2124999,
+      "qid": "A6",
+      "plot_type": "hbar_categorical",
+      "operation": "difference",
+      "answer": -47.7505,
+      "question": "What is the difference between the Exports(as % of merchandise exports) in Fragile and conflict affected situations in 1974 and the Exports(as % of merchandise exports) in Jamaica in 2007 ?",
+      "risk_tags": ["cross-series", "cross-category", "negative-answer", "long-question", "four-item-legend"]
+    },
+    {
+      "image_index": 11939,
+      "question_id": 306884,
+      "qid": "C5",
+      "plot_type": "hbar_categorical",
+      "operation": "ratio",
+      "answer": 0.9871255839832682,
+      "question": "What is the ratio of the female labor force participation rate in 1992 in Middle East & North Africa (all income levels) to that in Middle East & North Africa (developing only) ?",
+      "risk_tags": ["ratio", "long-label", "long-question", "four-item-legend"]
+    },
+    {
+      "image_index": 230,
+      "question_id": 5447,
+      "qid": "A7",
+      "plot_type": "dot_line",
+      "operation": "average",
+      "answer": 191493500.0,
+      "question": "What is the average amount of loans disbursed in Vietnam per year?",
+      "risk_tags": ["all-series", "eight-operands", "million-scale", "dense-overlay"]
+    },
+    {
+      "image_index": 2896,
+      "question_id": 70000,
+      "qid": "CD7",
+      "plot_type": "dot_line",
+      "operation": "range",
+      "answer": 0.9581985473633026,
+      "question": "What is the difference between the highest and the lowest percentage of female pupils in higher and secondary schools in Middle East & North Africa (developing only) ?",
+      "risk_tags": ["range", "small-decimal", "long-label", "four-item-legend"]
+    },
+    {
+      "image_index": 101,
+      "question_id": 2411,
+      "qid": "A6",
+      "plot_type": "dot_line",
+      "operation": "difference",
+      "answer": 15011045855.44149,
+      "question": "What is the difference between the net national savings in 1999 and the net savings(excluding particulate emission damage) in 2000?",
+      "risk_tags": ["cross-series", "cross-category", "billion-scale", "long-label", "formula-width"]
+    }
+  ]
+}

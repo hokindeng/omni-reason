@@ -1,0 +1,10 @@
+av==15.1.0
+boto3==1.40.8
+botocore==1.40.76
+imageio-ffmpeg==0.6.0
+jmespath==1.1.0
+numpy==2.0.2
+python-dateutil==2.9.0.post0
+s3transfer==0.13.1
+six==1.17.0
+urllib3==1.26.20

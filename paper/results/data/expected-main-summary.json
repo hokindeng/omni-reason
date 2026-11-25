@@ -1,0 +1,1701 @@
+{
+  "full": {
+    "ours": {
+      "overall": {
+        "n": 170,
+        "pass": 101,
+        "sample_pass": 492
+      },
+      "families": {
+        "P": {
+          "n": 18,
+          "pass": 9,
+          "sample_pass": 46
+        },
+        "M": {
+          "n": 28,
+          "pass": 10,
+          "sample_pass": 56
+        },
+        "G": {
+          "n": 21,
+          "pass": 18,
+          "sample_pass": 83
+        },
+        "V": {
+          "n": 12,
+          "pass": 4,
+          "sample_pass": 18
+        },
+        "R": {
+          "n": 31,
+          "pass": 30,
+          "sample_pass": 136
+        },
+        "E": {
+          "n": 16,
+          "pass": 11,
+          "sample_pass": 53
+        },
+        "D": {
+          "n": 16,
+          "pass": 5,
+          "sample_pass": 26
+        },
+        "Q": {
+          "n": 17,
+          "pass": 5,
+          "sample_pass": 31
+        },
+        "X": {
+          "n": 11,
+          "pass": 9,
+          "sample_pass": 43
+        }
+      }
+    },
+    "minimax-h3-local": {
+      "overall": {
+        "n": 170,
+        "pass": 19,
+        "sample_pass": 106
+      },
+      "families": {
+        "P": {
+          "n": 18,
+          "pass": 1,
+          "sample_pass": 6
+        },
+        "M": {
+          "n": 28,
+          "pass": 1,
+          "sample_pass": 5
+        },
+        "G": {
+          "n": 21,
+          "pass": 2,
+          "sample_pass": 12
+        },
+        "V": {
+          "n": 12,
+          "pass": 0,
+          "sample_pass": 1
+        },
+        "R": {
+          "n": 31,
+          "pass": 4,
+          "sample_pass": 25
+        },
+        "E": {
+          "n": 16,
+          "pass": 4,
+          "sample_pass": 22
+        },
+        "D": {
+          "n": 16,
+          "pass": 4,
+          "sample_pass": 18
+        },
+        "Q": {
+          "n": 17,
+          "pass": 0,
+          "sample_pass": 3
+        },
+        "X": {
+          "n": 11,
+          "pass": 3,
+          "sample_pass": 14
+        }
+      }
+    },
+    "cosmos3-super-v2v": {
+      "overall": {
+        "n": 170,
+        "pass": 11,
+        "sample_pass": 58
+      },
+      "families": {
+        "P": {
+          "n": 18,
+          "pass": 0,
+          "sample_pass": 1
+        },
+        "M": {
+          "n": 28,
+          "pass": 1,
+          "sample_pass": 5
+        },
+        "G": {
+          "n": 21,
+          "pass": 0,
+          "sample_pass": 0
+        },
+        "V": {
+          "n": 12,
+          "pass": 0,
+          "sample_pass": 0
+        },
+        "R": {
+          "n": 31,
+          "pass": 5,
+          "sample_pass": 24
+        },
+        "E": {
+          "n": 16,
+          "pass": 1,
+          "sample_pass": 7
+        },
+        "D": {
+          "n": 16,
+          "pass": 4,
+          "sample_pass": 20
+        },
+        "Q": {
+          "n": 17,
+          "pass": 0,
+          "sample_pass": 0
+        },
+        "X": {
+          "n": 11,
+          "pass": 0,
+          "sample_pass": 1
+        }
+      }
+    },
+    "hy-omniweaving-v2v": {
+      "overall": {
+        "n": 170,
+        "pass": 7,
+        "sample_pass": 49
+      },
+      "families": {
+        "P": {
+          "n": 18,
+          "pass": 0,
+          "sample_pass": 0
+        },
+        "M": {
+          "n": 28,
+          "pass": 0,
+          "sample_pass": 2
+        },
+        "G": {
+          "n": 21,
+          "pass": 0,
+          "sample_pass": 0
+        },
+        "V": {
+          "n": 12,
+          "pass": 0,
+          "sample_pass": 0
+        },
+        "R": {
+          "n": 31,
+          "pass": 1,
+          "sample_pass": 17
+        },
+        "E": {
+          "n": 16,
+          "pass": 6,
+          "sample_pass": 28
+        },
+        "D": {
+          "n": 16,
+          "pass": 0,
+          "sample_pass": 1
+        },
+        "Q": {
+          "n": 17,
+          "pass": 0,
+          "sample_pass": 0
+        },
+        "X": {
+          "n": 11,
+          "pass": 0,
+          "sample_pass": 1
+        }
+      }
+    },
+    "cosmos3-nano-v2v": {
+      "overall": {
+        "n": 170,
+        "pass": 7,
+        "sample_pass": 42
+      },
+      "families": {
+        "P": {
+          "n": 18,
+          "pass": 0,
+          "sample_pass": 0
+        },
+        "M": {
+          "n": 28,
+          "pass": 1,
+          "sample_pass": 4
+        },
+        "G": {
+          "n": 21,
+          "pass": 0,
+          "sample_pass": 0
+        },
+        "V": {
+          "n": 12,
+          "pass": 0,
+          "sample_pass": 0
+        },
+        "R": {
+          "n": 31,
+          "pass": 4,
+          "sample_pass": 19
+        },
+        "E": {
+          "n": 16,
+          "pass": 1,
+          "sample_pass": 8
+        },
+        "D": {
+          "n": 16,
+          "pass": 1,
+          "sample_pass": 11
+        },
+        "Q": {
+          "n": 17,
+          "pass": 0,
+          "sample_pass": 0
+        },
+        "X": {
+          "n": 11,
+          "pass": 0,
+          "sample_pass": 0
+        }
+      }
+    },
+    "wan-vace-14b-v2v": {
+      "overall": {
+        "n": 170,
+        "pass": 6,
+        "sample_pass": 38
+      },
+      "families": {
+        "P": {
+          "n": 18,
+          "pass": 1,
+          "sample_pass": 5
+        },
+        "M": {
+          "n": 28,
+          "pass": 0,
+          "sample_pass": 2
+        },
+        "G": {
+          "n": 21,
+          "pass": 0,
+          "sample_pass": 0
+        },
+        "V": {
+          "n": 12,
+          "pass": 0,
+          "sample_pass": 1
+        },
+        "R": {
+          "n": 31,
+          "pass": 1,
+          "sample_pass": 10
+        },
+        "E": {
+          "n": 16,
+          "pass": 1,
+          "sample_pass": 6
+        },
+        "D": {
+          "n": 16,
+          "pass": 3,
+          "sample_pass": 14
+        },
+        "Q": {
+          "n": 17,
+          "pass": 0,
+          "sample_pass": 0
+        },
+        "X": {
+          "n": 11,
+          "pass": 0,
+          "sample_pass": 0
+        }
+      }
+    },
+    "ltx-2.3-dev-v2v": {
+      "overall": {
+        "n": 170,
+        "pass": 4,
+        "sample_pass": 26
+      },
+      "families": {
+        "P": {
+          "n": 18,
+          "pass": 0,
+          "sample_pass": 0
+        },
+        "M": {
+          "n": 28,
+          "pass": 1,
+          "sample_pass": 3
+        },
+        "G": {
+          "n": 21,
+          "pass": 0,
+          "sample_pass": 0
+        },
+        "V": {
+          "n": 12,
+          "pass": 0,
+          "sample_pass": 0
+        },
+        "R": {
+          "n": 31,
+          "pass": 1,
+          "sample_pass": 3
+        },
+        "E": {
+          "n": 16,
+          "pass": 0,
+          "sample_pass": 2
+        },
+        "D": {
+          "n": 16,
+          "pass": 2,
+          "sample_pass": 15
+        },
+        "Q": {
+          "n": 17,
+          "pass": 0,
+          "sample_pass": 2
+        },
+        "X": {
+          "n": 11,
+          "pass": 0,
+          "sample_pass": 1
+        }
+      }
+    },
+    "ltx-2.3-extend-local": {
+      "overall": {
+        "n": 170,
+        "pass": 3,
+        "sample_pass": 30
+      },
+      "families": {
+        "P": {
+          "n": 18,
+          "pass": 0,
+          "sample_pass": 0
+        },
+        "M": {
+          "n": 28,
+          "pass": 0,
+          "sample_pass": 2
+        },
+        "G": {
+          "n": 21,
+          "pass": 0,
+          "sample_pass": 0
+        },
+        "V": {
+          "n": 12,
+          "pass": 0,
+          "sample_pass": 2
+        },
+        "R": {
+          "n": 31,
+          "pass": 0,
+          "sample_pass": 3
+        },
+        "E": {
+          "n": 16,
+          "pass": 1,
+          "sample_pass": 4
+        },
+        "D": {
+          "n": 16,
+          "pass": 2,
+          "sample_pass": 15
+        },
+        "Q": {
+          "n": 17,
+          "pass": 0,
+          "sample_pass": 4
+        },
+        "X": {
+          "n": 11,
+          "pass": 0,
+          "sample_pass": 0
+        }
+      }
+    },
+    "ltx-native-v2v-base": {
+      "overall": {
+        "n": 170,
+        "pass": 1,
+        "sample_pass": 12
+      },
+      "families": {
+        "P": {
+          "n": 18,
+          "pass": 0,
+          "sample_pass": 0
+        },
+        "M": {
+          "n": 28,
+          "pass": 0,
+          "sample_pass": 0
+        },
+        "G": {
+          "n": 21,
+          "pass": 0,
+          "sample_pass": 0
+        },
+        "V": {
+          "n": 12,
+          "pass": 0,
+          "sample_pass": 0
+        },
+        "R": {
+          "n": 31,
+          "pass": 1,
+          "sample_pass": 12
+        },
+        "E": {
+          "n": 16,
+          "pass": 0,
+          "sample_pass": 0
+        },
+        "D": {
+          "n": 16,
+          "pass": 0,
+          "sample_pass": 0
+        },
+        "Q": {
+          "n": 17,
+          "pass": 0,
+          "sample_pass": 0
+        },
+        "X": {
+          "n": 11,
+          "pass": 0,
+          "sample_pass": 0
+        }
+      }
+    }
+  },
+  "mini": {
+    "ours": {
+      "overall": {
+        "n": 141,
+        "pass": 84
+      },
+      "families": {
+        "P": {
+          "n": 15,
+          "pass": 9
+        },
+        "M": {
+          "n": 23,
+          "pass": 8
+        },
+        "G": {
+          "n": 16,
+          "pass": 13
+        },
+        "V": {
+          "n": 10,
+          "pass": 4
+        },
+        "R": {
+          "n": 30,
+          "pass": 24
+        },
+        "E": {
+          "n": 10,
+          "pass": 8
+        },
+        "D": {
+          "n": 14,
+          "pass": 5
+        },
+        "Q": {
+          "n": 13,
+          "pass": 5
+        },
+        "X": {
+          "n": 10,
+          "pass": 8
+        }
+      }
+    },
+    "kling-o3-standard-video-edit": {
+      "overall": {
+        "n": 141,
+        "pass": 34
+      },
+      "families": {
+        "P": {
+          "n": 15,
+          "pass": 4
+        },
+        "M": {
+          "n": 23,
+          "pass": 0
+        },
+        "G": {
+          "n": 16,
+          "pass": 1
+        },
+        "V": {
+          "n": 10,
+          "pass": 1
+        },
+        "R": {
+          "n": 30,
+          "pass": 14
+        },
+        "E": {
+          "n": 10,
+          "pass": 7
+        },
+        "D": {
+          "n": 14,
+          "pass": 5
+        },
+        "Q": {
+          "n": 13,
+          "pass": 2
+        },
+        "X": {
+          "n": 10,
+          "pass": 0
+        }
+      }
+    },
+    "seedance-2.5-v2v": {
+      "overall": {
+        "n": 141,
+        "pass": 28
+      },
+      "families": {
+        "P": {
+          "n": 15,
+          "pass": 0
+        },
+        "M": {
+          "n": 23,
+          "pass": 4
+        },
+        "G": {
+          "n": 16,
+          "pass": 2
+        },
+        "V": {
+          "n": 10,
+          "pass": 2
+        },
+        "R": {
+          "n": 30,
+          "pass": 10
+        },
+        "E": {
+          "n": 10,
+          "pass": 4
+        },
+        "D": {
+          "n": 14,
+          "pass": 5
+        },
+        "Q": {
+          "n": 13,
+          "pass": 0
+        },
+        "X": {
+          "n": 10,
+          "pass": 1
+        }
+      }
+    },
+    "gemini-omni-flash-video-edit": {
+      "overall": {
+        "n": 141,
+        "pass": 28
+      },
+      "families": {
+        "P": {
+          "n": 15,
+          "pass": 5
+        },
+        "M": {
+          "n": 23,
+          "pass": 3
+        },
+        "G": {
+          "n": 16,
+          "pass": 3
+        },
+        "V": {
+          "n": 10,
+          "pass": 0
+        },
+        "R": {
+          "n": 30,
+          "pass": 10
+        },
+        "E": {
+          "n": 10,
+          "pass": 5
+        },
+        "D": {
+          "n": 14,
+          "pass": 0
+        },
+        "Q": {
+          "n": 13,
+          "pass": 1
+        },
+        "X": {
+          "n": 10,
+          "pass": 1
+        }
+      }
+    },
+    "minimax-h3-local": {
+      "overall": {
+        "n": 141,
+        "pass": 16
+      },
+      "families": {
+        "P": {
+          "n": 15,
+          "pass": 1
+        },
+        "M": {
+          "n": 23,
+          "pass": 0
+        },
+        "G": {
+          "n": 16,
+          "pass": 2
+        },
+        "V": {
+          "n": 10,
+          "pass": 1
+        },
+        "R": {
+          "n": 30,
+          "pass": 5
+        },
+        "E": {
+          "n": 10,
+          "pass": 2
+        },
+        "D": {
+          "n": 14,
+          "pass": 1
+        },
+        "Q": {
+          "n": 13,
+          "pass": 0
+        },
+        "X": {
+          "n": 10,
+          "pass": 4
+        }
+      }
+    },
+    "cosmos3-super-v2v": {
+      "overall": {
+        "n": 141,
+        "pass": 12
+      },
+      "families": {
+        "P": {
+          "n": 15,
+          "pass": 0
+        },
+        "M": {
+          "n": 23,
+          "pass": 1
+        },
+        "G": {
+          "n": 16,
+          "pass": 0
+        },
+        "V": {
+          "n": 10,
+          "pass": 0
+        },
+        "R": {
+          "n": 30,
+          "pass": 5
+        },
+        "E": {
+          "n": 10,
+          "pass": 2
+        },
+        "D": {
+          "n": 14,
+          "pass": 3
+        },
+        "Q": {
+          "n": 13,
+          "pass": 0
+        },
+        "X": {
+          "n": 10,
+          "pass": 1
+        }
+      }
+    },
+    "cosmos3-nano-v2v": {
+      "overall": {
+        "n": 141,
+        "pass": 10
+      },
+      "families": {
+        "P": {
+          "n": 15,
+          "pass": 0
+        },
+        "M": {
+          "n": 23,
+          "pass": 1
+        },
+        "G": {
+          "n": 16,
+          "pass": 0
+        },
+        "V": {
+          "n": 10,
+          "pass": 0
+        },
+        "R": {
+          "n": 30,
+          "pass": 3
+        },
+        "E": {
+          "n": 10,
+          "pass": 3
+        },
+        "D": {
+          "n": 14,
+          "pass": 3
+        },
+        "Q": {
+          "n": 13,
+          "pass": 0
+        },
+        "X": {
+          "n": 10,
+          "pass": 0
+        }
+      }
+    },
+    "hy-omniweaving-v2v": {
+      "overall": {
+        "n": 141,
+        "pass": 7
+      },
+      "families": {
+        "P": {
+          "n": 15,
+          "pass": 0
+        },
+        "M": {
+          "n": 23,
+          "pass": 1
+        },
+        "G": {
+          "n": 16,
+          "pass": 0
+        },
+        "V": {
+          "n": 10,
+          "pass": 0
+        },
+        "R": {
+          "n": 30,
+          "pass": 2
+        },
+        "E": {
+          "n": 10,
+          "pass": 4
+        },
+        "D": {
+          "n": 14,
+          "pass": 0
+        },
+        "Q": {
+          "n": 13,
+          "pass": 0
+        },
+        "X": {
+          "n": 10,
+          "pass": 0
+        }
+      }
+    },
+    "grok-imagine-video-extend": {
+      "overall": {
+        "n": 141,
+        "pass": 7
+      },
+      "families": {
+        "P": {
+          "n": 15,
+          "pass": 0
+        },
+        "M": {
+          "n": 23,
+          "pass": 0
+        },
+        "G": {
+          "n": 16,
+          "pass": 0
+        },
+        "V": {
+          "n": 10,
+          "pass": 0
+        },
+        "R": {
+          "n": 30,
+          "pass": 0
+        },
+        "E": {
+          "n": 10,
+          "pass": 1
+        },
+        "D": {
+          "n": 14,
+          "pass": 6
+        },
+        "Q": {
+          "n": 13,
+          "pass": 0
+        },
+        "X": {
+          "n": 10,
+          "pass": 0
+        }
+      }
+    },
+    "wan-vace-14b-v2v": {
+      "overall": {
+        "n": 141,
+        "pass": 4
+      },
+      "families": {
+        "P": {
+          "n": 15,
+          "pass": 1
+        },
+        "M": {
+          "n": 23,
+          "pass": 0
+        },
+        "G": {
+          "n": 16,
+          "pass": 0
+        },
+        "V": {
+          "n": 10,
+          "pass": 0
+        },
+        "R": {
+          "n": 30,
+          "pass": 1
+        },
+        "E": {
+          "n": 10,
+          "pass": 1
+        },
+        "D": {
+          "n": 14,
+          "pass": 1
+        },
+        "Q": {
+          "n": 13,
+          "pass": 0
+        },
+        "X": {
+          "n": 10,
+          "pass": 0
+        }
+      }
+    },
+    "ltx-2.3-dev-v2v": {
+      "overall": {
+        "n": 141,
+        "pass": 4
+      },
+      "families": {
+        "P": {
+          "n": 15,
+          "pass": 0
+        },
+        "M": {
+          "n": 23,
+          "pass": 0
+        },
+        "G": {
+          "n": 16,
+          "pass": 0
+        },
+        "V": {
+          "n": 10,
+          "pass": 0
+        },
+        "R": {
+          "n": 30,
+          "pass": 0
+        },
+        "E": {
+          "n": 10,
+          "pass": 2
+        },
+        "D": {
+          "n": 14,
+          "pass": 1
+        },
+        "Q": {
+          "n": 13,
+          "pass": 1
+        },
+        "X": {
+          "n": 10,
+          "pass": 0
+        }
+      }
+    },
+    "ltx-2.3-extend-local": {
+      "overall": {
+        "n": 141,
+        "pass": 4
+      },
+      "families": {
+        "P": {
+          "n": 15,
+          "pass": 0
+        },
+        "M": {
+          "n": 23,
+          "pass": 0
+        },
+        "G": {
+          "n": 16,
+          "pass": 0
+        },
+        "V": {
+          "n": 10,
+          "pass": 0
+        },
+        "R": {
+          "n": 30,
+          "pass": 1
+        },
+        "E": {
+          "n": 10,
+          "pass": 1
+        },
+        "D": {
+          "n": 14,
+          "pass": 1
+        },
+        "Q": {
+          "n": 13,
+          "pass": 1
+        },
+        "X": {
+          "n": 10,
+          "pass": 0
+        }
+      }
+    },
+    "ltx-native-v2v-base": {
+      "overall": {
+        "n": 141,
+        "pass": 5
+      },
+      "families": {
+        "P": {
+          "n": 15,
+          "pass": 0
+        },
+        "M": {
+          "n": 23,
+          "pass": 0
+        },
+        "G": {
+          "n": 16,
+          "pass": 0
+        },
+        "V": {
+          "n": 10,
+          "pass": 0
+        },
+        "R": {
+          "n": 30,
+          "pass": 5
+        },
+        "E": {
+          "n": 10,
+          "pass": 0
+        },
+        "D": {
+          "n": 14,
+          "pass": 0
+        },
+        "Q": {
+          "n": 13,
+          "pass": 0
+        },
+        "X": {
+          "n": 10,
+          "pass": 0
+        }
+      }
+    }
+  },
+  "additional": {
+    "overall": {
+      "n": 170,
+      "pass": 16,
+      "sample_pass": 99
+    },
+    "families": {
+      "P": {
+        "n": 24,
+        "pass": 0,
+        "sample_pass": 0
+      },
+      "M": {
+        "n": 23,
+        "pass": 1,
+        "sample_pass": 4
+      },
+      "G": {
+        "n": 19,
+        "pass": 0,
+        "sample_pass": 6
+      },
+      "V": {
+        "n": 8,
+        "pass": 0,
+        "sample_pass": 1
+      },
+      "R": {
+        "n": 19,
+        "pass": 8,
+        "sample_pass": 45
+      },
+      "E": {
+        "n": 13,
+        "pass": 5,
+        "sample_pass": 26
+      },
+      "D": {
+        "n": 23,
+        "pass": 2,
+        "sample_pass": 15
+      },
+      "Q": {
+        "n": 18,
+        "pass": 0,
+        "sample_pass": 0
+      },
+      "X": {
+        "n": 23,
+        "pass": 0,
+        "sample_pass": 2
+      }
+    }
+  },
+  "exclusive_main_tasks": [
+    "rv2v:Task_284",
+    "rv2v:Task_303",
+    "rv2v:Task_320",
+    "rv2v:Task_339",
+    "rv2v:Task_394",
+    "rv2v:Task_413",
+    "rv2v:Task_494",
+    "tv2v:Task_105",
+    "tv2v:Task_117",
+    "tv2v:Task_133",
+    "tv2v:Task_135",
+    "tv2v:Task_150",
+    "tv2v:Task_153",
+    "tv2v:Task_16",
+    "tv2v:Task_163",
+    "tv2v:Task_164",
+    "tv2v:Task_171",
+    "tv2v:Task_194",
+    "tv2v:Task_198",
+    "tv2v:Task_199",
+    "tv2v:Task_20",
+    "tv2v:Task_23",
+    "tv2v:Task_238",
+    "tv2v:Task_254",
+    "tv2v:Task_264",
+    "tv2v:Task_266",
+    "tv2v:Task_278",
+    "tv2v:Task_291",
+    "tv2v:Task_296",
+    "tv2v:Task_297",
+    "tv2v:Task_307",
+    "tv2v:Task_314",
+    "tv2v:Task_315",
+    "tv2v:Task_316",
+    "tv2v:Task_317",
+    "tv2v:Task_318",
+    "tv2v:Task_336",
+    "tv2v:Task_34",
+    "tv2v:Task_342",
+    "tv2v:Task_355",
+    "tv2v:Task_357",
+    "tv2v:Task_36",
+    "tv2v:Task_372",
+    "tv2v:Task_373",
+    "tv2v:Task_376",
+    "tv2v:Task_378",
+    "tv2v:Task_381",
+    "tv2v:Task_395",
+    "tv2v:Task_407",
+    "tv2v:Task_409",
+    "tv2v:Task_414",
+    "tv2v:Task_418",
+    "tv2v:Task_420",
+    "tv2v:Task_425",
+    "tv2v:Task_440",
+    "tv2v:Task_47",
+    "tv2v:Task_471",
+    "tv2v:Task_484",
+    "tv2v:Task_502",
+    "tv2v:Task_504",
+    "tv2v:Task_505",
+    "tv2v:Task_507",
+    "tv2v:Task_549",
+    "tv2v:Task_577",
+    "tv2v:Task_578",
+    "tv2v:Task_580",
+    "tv2v:Task_585",
+    "tv2v:Task_6",
+    "tv2v:Task_630",
+    "tv2v:Task_647",
+    "tv2v:Task_656",
+    "tv2v:Task_662",
+    "tv2v:Task_663",
+    "tv2v:Task_70",
+    "tv2v:Task_9",
+    "tv2v:Task_91"
+  ],
+  "full_pass_histogram": [
+    40,
+    11,
+    18,
+    18,
+    24,
+    59
+  ],
+  "additional_pass_histogram": [
+    125,
+    16,
+    9,
+    5,
+    5,
+    6
+  ],
+  "transfer_tasks": [
+    {
+      "key": "tv2v:Task_556",
+      "modality": "tv2v",
+      "main": false,
+      "family": "M",
+      "familyZh": "身份、运动与交互",
+      "leaf": "M4",
+      "leafZh": "时序实例分割与掩码传播",
+      "title": "野生动物身份一致的掩膜可视化",
+      "core": "对相机陷阱视频中的动物进行实例分割与跨帧身份跟踪，并以稳定配色的掩膜叠加显示。",
+      "title_basis": "frozen_classification_operation_phrase",
+      "title_en": "Wildlife identity masks",
+      "core_en": "Segment animal instances and track their identities across camera-trap frames, displaying masks with stable colors.",
+      "planned": 5,
+      "judged": 5,
+      "pass_count": 3,
+      "fail_count": 2,
+      "insufficient": 0,
+      "missing": 0,
+      "task_pass": true,
+      "unresolved": false
+    },
+    {
+      "key": "tv2v:Task_196",
+      "modality": "tv2v",
+      "main": false,
+      "family": "R",
+      "familyZh": "视觉修复与缺失补全",
+      "leaf": "R1",
+      "leafZh": "清晰度与采集信号恢复",
+      "title": "隔行伪影消除与逐行重建",
+      "core": "去除视频隔行扫描伪影，在保留原内容与时序的同时恢复干净的逐行画面。",
+      "title_basis": "frozen_classification_operation_phrase",
+      "title_en": "Progressive video reconstruction",
+      "core_en": "Remove interlacing artifacts and restore clean progressive frames while preserving original content and timing.",
+      "planned": 5,
+      "judged": 5,
+      "pass_count": 5,
+      "fail_count": 0,
+      "insufficient": 0,
+      "missing": 0,
+      "task_pass": true,
+      "unresolved": false
+    },
+    {
+      "key": "tv2v:Task_540",
+      "modality": "tv2v",
+      "main": false,
+      "family": "R",
+      "familyZh": "视觉修复与缺失补全",
+      "leaf": "R1",
+      "leafZh": "清晰度与采集信号恢复",
+      "title": "复合视频点爬与亮色串扰去除",
+      "core": "对复合视频进行内容保真的点爬与亮色串扰伪影修复。",
+      "title_basis": "frozen_classification_operation_phrase",
+      "title_en": "Composite-video signal repair",
+      "core_en": "Repair dot-crawl and luma-chroma crosstalk artifacts in composite video while preserving content.",
+      "planned": 5,
+      "judged": 5,
+      "pass_count": 3,
+      "fail_count": 2,
+      "insufficient": 0,
+      "missing": 0,
+      "task_pass": true,
+      "unresolved": false
+    },
+    {
+      "key": "tv2v:Task_712",
+      "modality": "tv2v",
+      "main": false,
+      "family": "R",
+      "familyZh": "视觉修复与缺失补全",
+      "leaf": "R1",
+      "leafZh": "清晰度与采集信号恢复",
+      "title": "保持内容与运动的传感器去噪",
+      "core": "对动态视频进行内容与时序保真的传感器去噪。",
+      "title_basis": "frozen_classification_operation_phrase",
+      "title_en": "Sensor denoising",
+      "core_en": "Denoise sensor noise in dynamic video while faithfully preserving its content and timing.",
+      "planned": 5,
+      "judged": 5,
+      "pass_count": 5,
+      "fail_count": 0,
+      "insufficient": 0,
+      "missing": 0,
+      "task_pass": true,
+      "unresolved": false
+    },
+    {
+      "key": "tv2v:Task_544",
+      "modality": "tv2v",
+      "main": false,
+      "family": "R",
+      "familyZh": "视觉修复与缺失补全",
+      "leaf": "R2",
+      "leafZh": "成像几何畸变校正",
+      "title": "无裁切稳像与时序补边",
+      "core": "在保全原始视野的前提下稳定视频抖动，并时序补齐稳像显露的边界。",
+      "title_basis": "frozen_classification_operation_phrase",
+      "title_en": "Uncropped stabilization",
+      "core_en": "Stabilize camera shake while preserving the original field of view and temporally filling borders exposed by stabilization.",
+      "planned": 5,
+      "judged": 5,
+      "pass_count": 5,
+      "fail_count": 0,
+      "insufficient": 0,
+      "missing": 0,
+      "task_pass": true,
+      "unresolved": false
+    },
+    {
+      "key": "tv2v:Task_510",
+      "modality": "tv2v",
+      "main": false,
+      "family": "R",
+      "familyZh": "视觉修复与缺失补全",
+      "leaf": "R3",
+      "leafZh": "时间缺口与物体补全",
+      "title": "短时异源整帧侵入定位与复原",
+      "core": "定位并修复视频中的短暂异源帧侵入，保持其余内容和时序不变。",
+      "title_basis": "frozen_classification_operation_phrase",
+      "title_en": "Foreign-frame intrusion repair",
+      "core_en": "Locate and repair brief foreign-frame intrusions while keeping the remaining video content and timing unchanged.",
+      "planned": 5,
+      "judged": 5,
+      "pass_count": 3,
+      "fail_count": 2,
+      "insufficient": 0,
+      "missing": 0,
+      "task_pass": true,
+      "unresolved": false
+    },
+    {
+      "key": "tv2v:Task_441",
+      "modality": "tv2v",
+      "main": false,
+      "family": "R",
+      "familyZh": "视觉修复与缺失补全",
+      "leaf": "R4",
+      "leafZh": "光度与颜色失真校正",
+      "title": "亮度去闪烁与明暗条带消除",
+      "core": "在保留视频内容与时序的前提下，消除周期性亮度闪烁和横向或纵向明暗条带。",
+      "title_basis": "frozen_classification_operation_phrase",
+      "title_en": "Brightness deflickering",
+      "core_en": "Remove periodic brightness flicker and horizontal or vertical bright/dark bands while preserving content and timing.",
+      "planned": 5,
+      "judged": 5,
+      "pass_count": 5,
+      "fail_count": 0,
+      "insufficient": 0,
+      "missing": 0,
+      "task_pass": true,
+      "unresolved": false
+    },
+    {
+      "key": "rv2v:Task_592",
+      "modality": "rv2v",
+      "main": false,
+      "family": "R",
+      "familyZh": "视觉修复与缺失补全",
+      "leaf": "R4",
+      "leafZh": "光度与颜色失真校正",
+      "title": "参考图引导的灰度视频时序一致上色",
+      "core": "依据彩色参考图为灰度视频上色，并在运动过程中保持对象与背景的配色一致。",
+      "title_basis": "frozen_classification_operation_phrase",
+      "title_en": "Reference-guided colorization",
+      "core_en": "Colorize grayscale video from color references, keeping object and background colors consistent during motion.",
+      "planned": 5,
+      "judged": 5,
+      "pass_count": 5,
+      "fail_count": 0,
+      "insufficient": 0,
+      "missing": 0,
+      "task_pass": true,
+      "unresolved": false
+    },
+    {
+      "key": "tv2v:Task_405",
+      "modality": "tv2v",
+      "main": false,
+      "family": "R",
+      "familyZh": "视觉修复与缺失补全",
+      "leaf": "R5",
+      "leafZh": "天气与可见度退化去除",
+      "title": "时序一致的视频去雨",
+      "core": "去除视频中的时序雨纹干扰，恢复原有干净画面。",
+      "title_basis": "frozen_classification_operation_phrase",
+      "title_en": "Temporally consistent deraining",
+      "core_en": "Remove temporal rain-streak interference and restore the original clean video imagery.",
+      "planned": 5,
+      "judged": 5,
+      "pass_count": 5,
+      "fail_count": 0,
+      "insufficient": 0,
+      "missing": 0,
+      "task_pass": true,
+      "unresolved": false
+    },
+    {
+      "key": "tv2v:Task_349",
+      "modality": "tv2v",
+      "main": false,
+      "family": "E",
+      "familyZh": "内容与外观编辑",
+      "leaf": "E1",
+      "leafZh": "对象、背景与画幅编辑",
+      "title": "主体替换、对象消除与风格转换",
+      "core": "按文字指令执行视频中的主体替换、对象消除或视觉风格转换。",
+      "title_basis": "frozen_classification_operation_phrase",
+      "title_en": "Subject and style editing",
+      "core_en": "Perform text-instructed subject replacement, object removal, or visual style conversion in video.",
+      "planned": 5,
+      "judged": 5,
+      "pass_count": 4,
+      "fail_count": 1,
+      "insufficient": 0,
+      "missing": 0,
+      "task_pass": true,
+      "unresolved": false
+    },
+    {
+      "key": "tv2v:Task_447",
+      "modality": "tv2v",
+      "main": false,
+      "family": "E",
+      "familyZh": "内容与外观编辑",
+      "leaf": "E1",
+      "leafZh": "对象、背景与画幅编辑",
+      "title": "指定主体或区域的动态视觉特效添加",
+      "core": "按文本指令在原视频的指定主体或位置添加动态视觉特效。",
+      "title_basis": "frozen_classification_operation_phrase",
+      "title_en": "Targeted dynamic visual effects",
+      "core_en": "Add dynamic visual effects to the specified subject or location in the original video according to text instructions.",
+      "planned": 5,
+      "judged": 5,
+      "pass_count": 4,
+      "fail_count": 1,
+      "insufficient": 0,
+      "missing": 0,
+      "task_pass": true,
+      "unresolved": false
+    },
+    {
+      "key": "tv2v:Task_444",
+      "modality": "tv2v",
+      "main": false,
+      "family": "E",
+      "familyZh": "内容与外观编辑",
+      "leaf": "E2",
+      "leafZh": "风格、光照与天气外观",
+      "title": "文本驱动的定向场景重打光",
+      "core": "按文字指定的光照风格与屏幕方向，为原视频重打光并保留场景内容和运动。",
+      "title_basis": "frozen_classification_operation_phrase",
+      "title_en": "Directional scene relighting",
+      "core_en": "Relight the source video with the text-specified lighting style and screen direction, preserving scene content and motion.",
+      "planned": 5,
+      "judged": 5,
+      "pass_count": 3,
+      "fail_count": 2,
+      "insufficient": 0,
+      "missing": 0,
+      "task_pass": true,
+      "unresolved": false
+    },
+    {
+      "key": "tv2v:Task_445",
+      "modality": "tv2v",
+      "main": false,
+      "family": "E",
+      "familyZh": "内容与外观编辑",
+      "leaf": "E2",
+      "leafZh": "风格、光照与天气外观",
+      "title": "文本驱动的天气与时段光照转换",
+      "core": "按文字指令改变视频的天气、时段光照及相关环境效果，保留原场景和主要活动。",
+      "title_basis": "frozen_classification_operation_phrase",
+      "title_en": "Weather and time-of-day conversion",
+      "core_en": "Change weather, time-of-day lighting, and associated environmental effects as instructed while preserving the original scene and principal activities.",
+      "planned": 5,
+      "judged": 5,
+      "pass_count": 4,
+      "fail_count": 1,
+      "insufficient": 0,
+      "missing": 0,
+      "task_pass": true,
+      "unresolved": false
+    },
+    {
+      "key": "tv2v:Task_548",
+      "modality": "tv2v",
+      "main": false,
+      "family": "E",
+      "familyZh": "内容与外观编辑",
+      "leaf": "E2",
+      "leafZh": "风格、光照与天气外观",
+      "title": "全画面灰度转换",
+      "core": "将视频整体转为灰度，同时保持原有内容、运动和时间结构。",
+      "title_basis": "frozen_classification_operation_phrase",
+      "title_en": "Whole-frame grayscale conversion",
+      "core_en": "Convert the entire video to grayscale while preserving original content, motion, and temporal structure.",
+      "planned": 5,
+      "judged": 5,
+      "pass_count": 4,
+      "fail_count": 1,
+      "insufficient": 0,
+      "missing": 0,
+      "task_pass": true,
+      "unresolved": false
+    },
+    {
+      "key": "tv2v:Task_649",
+      "modality": "tv2v",
+      "main": false,
+      "family": "D",
+      "familyZh": "未来预测与条件行动",
+      "leaf": "D1",
+      "leafZh": "场景与过程续写",
+      "title": "指定动作下的人物与场景连续续接",
+      "core": "在保持人物身份与场景连续的前提下，按指定动作将输入视频向后续写3秒。",
+      "title_basis": "frozen_classification_operation_phrase",
+      "title_en": "Action-guided three-second continuation",
+      "core_en": "Extend the video by three seconds according to the specified action while preserving character identity and scene continuity.",
+      "planned": 5,
+      "judged": 5,
+      "pass_count": 3,
+      "fail_count": 2,
+      "insufficient": 0,
+      "missing": 0,
+      "task_pass": true,
+      "unresolved": false
+    },
+    {
+      "key": "tv2v:Task_83",
+      "modality": "tv2v",
+      "main": false,
+      "family": "D",
+      "familyZh": "未来预测与条件行动",
+      "leaf": "D3",
+      "leafZh": "自然及系统状态预测",
+      "title": "山火烟羽演化续写",
+      "core": "续写固定机位的山火场景视频，呈现烟羽随时间扩散与演变。",
+      "title_basis": "editorial_short_name_from_frozen_core",
+      "title_en": "Wildfire smoke-plume evolution",
+      "core_en": "Continue fixed-camera wildfire video to show the smoke plume spreading and evolving over time.",
+      "planned": 5,
+      "judged": 5,
+      "pass_count": 4,
+      "fail_count": 1,
+      "insufficient": 0,
+      "missing": 0,
+      "task_pass": true,
+      "unresolved": false
+    }
+  ],
+  "transfer_leaf_count": 10,
+  "transfer_modality": {
+    "tv2v": 15,
+    "rv2v": 1
+  },
+  "metrics": {
+    "all": {
+      "psnr_db": 21.430057865332067,
+      "mse": 0.018347840294370168,
+      "samples": 850
+    },
+    "tv2v": {
+      "psnr_db": 21.464269244215302,
+      "mse": 0.018476162043095136,
+      "samples": 730
+    },
+    "rv2v": {
+      "psnr_db": 21.221938643792395,
+      "mse": 0.017567216322959937,
+      "samples": 120
+    }
+  },
+  "pending_metrics": [
+    "SSIM",
+    "MS-SSIM",
+    "LPIPS",
+    "CLIP"
+  ],
+  "base_rates": {
+    "full": {
+      "Overall": {
+        "pass": 1,
+        "n": 170,
+        "rate": 0.5882352941176471
+      },
+      "P": {
+        "pass": 0,
+        "n": 18,
+        "rate": 0.0
+      },
+      "M": {
+        "pass": 0,
+        "n": 28,
+        "rate": 0.0
+      },
+      "G": {
+        "pass": 0,
+        "n": 21,
+        "rate": 0.0
+      },
+      "V": {
+        "pass": 0,
+        "n": 12,
+        "rate": 0.0
+      },
+      "R": {
+        "pass": 1,
+        "n": 31,
+        "rate": 3.225806451612903
+      },
+      "E": {
+        "pass": 0,
+        "n": 16,
+        "rate": 0.0
+      },
+      "D": {
+        "pass": 0,
+        "n": 16,
+        "rate": 0.0
+      },
+      "Q": {
+        "pass": 0,
+        "n": 17,
+        "rate": 0.0
+      },
+      "X": {
+        "pass": 0,
+        "n": 11,
+        "rate": 0.0
+      }
+    },
+    "mini": {
+      "Overall": {
+        "pass": 5,
+        "n": 141,
+        "rate": 3.5460992907801416
+      },
+      "P": {
+        "pass": 0,
+        "n": 15,
+        "rate": 0.0
+      },
+      "M": {
+        "pass": 0,
+        "n": 23,
+        "rate": 0.0
+      },
+      "G": {
+        "pass": 0,
+        "n": 16,
+        "rate": 0.0
+      },
+      "V": {
+        "pass": 0,
+        "n": 10,
+        "rate": 0.0
+      },
+      "R": {
+        "pass": 5,
+        "n": 30,
+        "rate": 16.666666666666668
+      },
+      "E": {
+        "pass": 0,
+        "n": 10,
+        "rate": 0.0
+      },
+      "D": {
+        "pass": 0,
+        "n": 14,
+        "rate": 0.0
+      },
+      "Q": {
+        "pass": 0,
+        "n": 13,
+        "rate": 0.0
+      },
+      "X": {
+        "pass": 0,
+        "n": 10,
+        "rate": 0.0
+      }
+    }
+  },
+  "base_additional_task_pass": 2
+}

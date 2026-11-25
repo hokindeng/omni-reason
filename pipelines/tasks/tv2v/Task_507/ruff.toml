@@ -1,0 +1,4 @@
+target-version = "py310"
+
+[lint]
+extend-select = ["E402", "EXE001", "I", "RUF100", "TRY004"]

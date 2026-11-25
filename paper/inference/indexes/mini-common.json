@@ -1,0 +1,572 @@
+{
+  "schema": "omni-inference-mini-common/1",
+  "models": 13,
+  "samples": 141,
+  "benchmark_samples": 170,
+  "items": [
+    {
+      "task_key": "rv2v:Task_24",
+      "sample_id": "000001"
+    },
+    {
+      "task_key": "rv2v:Task_251",
+      "sample_id": "000001"
+    },
+    {
+      "task_key": "rv2v:Task_256",
+      "sample_id": "000001"
+    },
+    {
+      "task_key": "rv2v:Task_261",
+      "sample_id": "000001"
+    },
+    {
+      "task_key": "rv2v:Task_277",
+      "sample_id": "000001"
+    },
+    {
+      "task_key": "rv2v:Task_283",
+      "sample_id": "000001"
+    },
+    {
+      "task_key": "rv2v:Task_284",
+      "sample_id": "000001"
+    },
+    {
+      "task_key": "rv2v:Task_303",
+      "sample_id": "000001"
+    },
+    {
+      "task_key": "rv2v:Task_320",
+      "sample_id": "000001"
+    },
+    {
+      "task_key": "rv2v:Task_322",
+      "sample_id": "000001"
+    },
+    {
+      "task_key": "rv2v:Task_375",
+      "sample_id": "000001"
+    },
+    {
+      "task_key": "rv2v:Task_391",
+      "sample_id": "000001"
+    },
+    {
+      "task_key": "rv2v:Task_394",
+      "sample_id": "000001"
+    },
+    {
+      "task_key": "rv2v:Task_413",
+      "sample_id": "000001"
+    },
+    {
+      "task_key": "rv2v:Task_452",
+      "sample_id": "000001"
+    },
+    {
+      "task_key": "rv2v:Task_453",
+      "sample_id": "000001"
+    },
+    {
+      "task_key": "rv2v:Task_470",
+      "sample_id": "000001"
+    },
+    {
+      "task_key": "rv2v:Task_494",
+      "sample_id": "000001"
+    },
+    {
+      "task_key": "rv2v:Task_530",
+      "sample_id": "000001"
+    },
+    {
+      "task_key": "rv2v:Task_579",
+      "sample_id": "000001"
+    },
+    {
+      "task_key": "tv2v:Task_1",
+      "sample_id": "000001"
+    },
+    {
+      "task_key": "tv2v:Task_10",
+      "sample_id": "000001"
+    },
+    {
+      "task_key": "tv2v:Task_105",
+      "sample_id": "000001"
+    },
+    {
+      "task_key": "tv2v:Task_115",
+      "sample_id": "000001"
+    },
+    {
+      "task_key": "tv2v:Task_117",
+      "sample_id": "000001"
+    },
+    {
+      "task_key": "tv2v:Task_121",
+      "sample_id": "000001"
+    },
+    {
+      "task_key": "tv2v:Task_13",
+      "sample_id": "000001"
+    },
+    {
+      "task_key": "tv2v:Task_130",
+      "sample_id": "000001"
+    },
+    {
+      "task_key": "tv2v:Task_131",
+      "sample_id": "000001"
+    },
+    {
+      "task_key": "tv2v:Task_132",
+      "sample_id": "000001"
+    },
+    {
+      "task_key": "tv2v:Task_133",
+      "sample_id": "000001"
+    },
+    {
+      "task_key": "tv2v:Task_135",
+      "sample_id": "000001"
+    },
+    {
+      "task_key": "tv2v:Task_14",
+      "sample_id": "000001"
+    },
+    {
+      "task_key": "tv2v:Task_144",
+      "sample_id": "000001"
+    },
+    {
+      "task_key": "tv2v:Task_150",
+      "sample_id": "000001"
+    },
+    {
+      "task_key": "tv2v:Task_151",
+      "sample_id": "000001"
+    },
+    {
+      "task_key": "tv2v:Task_156",
+      "sample_id": "000001"
+    },
+    {
+      "task_key": "tv2v:Task_157",
+      "sample_id": "000001"
+    },
+    {
+      "task_key": "tv2v:Task_16",
+      "sample_id": "000001"
+    },
+    {
+      "task_key": "tv2v:Task_164",
+      "sample_id": "000001"
+    },
+    {
+      "task_key": "tv2v:Task_171",
+      "sample_id": "000001"
+    },
+    {
+      "task_key": "tv2v:Task_181",
+      "sample_id": "000001"
+    },
+    {
+      "task_key": "tv2v:Task_182",
+      "sample_id": "000001"
+    },
+    {
+      "task_key": "tv2v:Task_195",
+      "sample_id": "000001"
+    },
+    {
+      "task_key": "tv2v:Task_197",
+      "sample_id": "000001"
+    },
+    {
+      "task_key": "tv2v:Task_198",
+      "sample_id": "000001"
+    },
+    {
+      "task_key": "tv2v:Task_199",
+      "sample_id": "000001"
+    },
+    {
+      "task_key": "tv2v:Task_20",
+      "sample_id": "000001"
+    },
+    {
+      "task_key": "tv2v:Task_23",
+      "sample_id": "000001"
+    },
+    {
+      "task_key": "tv2v:Task_234",
+      "sample_id": "000001"
+    },
+    {
+      "task_key": "tv2v:Task_238",
+      "sample_id": "000001"
+    },
+    {
+      "task_key": "tv2v:Task_239",
+      "sample_id": "000001"
+    },
+    {
+      "task_key": "tv2v:Task_242",
+      "sample_id": "000001"
+    },
+    {
+      "task_key": "tv2v:Task_248",
+      "sample_id": "000001"
+    },
+    {
+      "task_key": "tv2v:Task_254",
+      "sample_id": "000001"
+    },
+    {
+      "task_key": "tv2v:Task_263",
+      "sample_id": "000001"
+    },
+    {
+      "task_key": "tv2v:Task_264",
+      "sample_id": "000001"
+    },
+    {
+      "task_key": "tv2v:Task_266",
+      "sample_id": "000001"
+    },
+    {
+      "task_key": "tv2v:Task_271",
+      "sample_id": "000001"
+    },
+    {
+      "task_key": "tv2v:Task_278",
+      "sample_id": "000001"
+    },
+    {
+      "task_key": "tv2v:Task_296",
+      "sample_id": "000001"
+    },
+    {
+      "task_key": "tv2v:Task_297",
+      "sample_id": "000001"
+    },
+    {
+      "task_key": "tv2v:Task_298",
+      "sample_id": "000001"
+    },
+    {
+      "task_key": "tv2v:Task_306",
+      "sample_id": "000001"
+    },
+    {
+      "task_key": "tv2v:Task_307",
+      "sample_id": "000001"
+    },
+    {
+      "task_key": "tv2v:Task_31",
+      "sample_id": "000001"
+    },
+    {
+      "task_key": "tv2v:Task_314",
+      "sample_id": "000001"
+    },
+    {
+      "task_key": "tv2v:Task_315",
+      "sample_id": "000001"
+    },
+    {
+      "task_key": "tv2v:Task_316",
+      "sample_id": "000001"
+    },
+    {
+      "task_key": "tv2v:Task_317",
+      "sample_id": "000001"
+    },
+    {
+      "task_key": "tv2v:Task_318",
+      "sample_id": "000001"
+    },
+    {
+      "task_key": "tv2v:Task_325",
+      "sample_id": "000001"
+    },
+    {
+      "task_key": "tv2v:Task_327",
+      "sample_id": "000001"
+    },
+    {
+      "task_key": "tv2v:Task_331",
+      "sample_id": "000001"
+    },
+    {
+      "task_key": "tv2v:Task_332",
+      "sample_id": "000001"
+    },
+    {
+      "task_key": "tv2v:Task_334",
+      "sample_id": "000001"
+    },
+    {
+      "task_key": "tv2v:Task_335",
+      "sample_id": "000001"
+    },
+    {
+      "task_key": "tv2v:Task_336",
+      "sample_id": "000001"
+    },
+    {
+      "task_key": "tv2v:Task_34",
+      "sample_id": "000001"
+    },
+    {
+      "task_key": "tv2v:Task_342",
+      "sample_id": "000001"
+    },
+    {
+      "task_key": "tv2v:Task_347",
+      "sample_id": "000001"
+    },
+    {
+      "task_key": "tv2v:Task_353",
+      "sample_id": "000001"
+    },
+    {
+      "task_key": "tv2v:Task_354",
+      "sample_id": "000001"
+    },
+    {
+      "task_key": "tv2v:Task_357",
+      "sample_id": "000001"
+    },
+    {
+      "task_key": "tv2v:Task_36",
+      "sample_id": "000001"
+    },
+    {
+      "task_key": "tv2v:Task_372",
+      "sample_id": "000001"
+    },
+    {
+      "task_key": "tv2v:Task_373",
+      "sample_id": "000001"
+    },
+    {
+      "task_key": "tv2v:Task_374",
+      "sample_id": "000001"
+    },
+    {
+      "task_key": "tv2v:Task_376",
+      "sample_id": "000001"
+    },
+    {
+      "task_key": "tv2v:Task_378",
+      "sample_id": "000001"
+    },
+    {
+      "task_key": "tv2v:Task_380",
+      "sample_id": "000001"
+    },
+    {
+      "task_key": "tv2v:Task_381",
+      "sample_id": "000001"
+    },
+    {
+      "task_key": "tv2v:Task_395",
+      "sample_id": "000001"
+    },
+    {
+      "task_key": "tv2v:Task_406",
+      "sample_id": "000001"
+    },
+    {
+      "task_key": "tv2v:Task_407",
+      "sample_id": "000001"
+    },
+    {
+      "task_key": "tv2v:Task_408",
+      "sample_id": "000001"
+    },
+    {
+      "task_key": "tv2v:Task_409",
+      "sample_id": "000001"
+    },
+    {
+      "task_key": "tv2v:Task_414",
+      "sample_id": "000001"
+    },
+    {
+      "task_key": "tv2v:Task_418",
+      "sample_id": "000001"
+    },
+    {
+      "task_key": "tv2v:Task_419",
+      "sample_id": "000001"
+    },
+    {
+      "task_key": "tv2v:Task_420",
+      "sample_id": "000001"
+    },
+    {
+      "task_key": "tv2v:Task_423",
+      "sample_id": "000001"
+    },
+    {
+      "task_key": "tv2v:Task_424",
+      "sample_id": "000001"
+    },
+    {
+      "task_key": "tv2v:Task_425",
+      "sample_id": "000001"
+    },
+    {
+      "task_key": "tv2v:Task_428",
+      "sample_id": "000001"
+    },
+    {
+      "task_key": "tv2v:Task_431",
+      "sample_id": "000001"
+    },
+    {
+      "task_key": "tv2v:Task_440",
+      "sample_id": "000001"
+    },
+    {
+      "task_key": "tv2v:Task_446",
+      "sample_id": "000001"
+    },
+    {
+      "task_key": "tv2v:Task_454",
+      "sample_id": "000001"
+    },
+    {
+      "task_key": "tv2v:Task_457",
+      "sample_id": "000001"
+    },
+    {
+      "task_key": "tv2v:Task_47",
+      "sample_id": "000001"
+    },
+    {
+      "task_key": "tv2v:Task_471",
+      "sample_id": "000001"
+    },
+    {
+      "task_key": "tv2v:Task_48",
+      "sample_id": "000001"
+    },
+    {
+      "task_key": "tv2v:Task_484",
+      "sample_id": "000001"
+    },
+    {
+      "task_key": "tv2v:Task_493",
+      "sample_id": "000001"
+    },
+    {
+      "task_key": "tv2v:Task_495",
+      "sample_id": "000001"
+    },
+    {
+      "task_key": "tv2v:Task_496",
+      "sample_id": "000001"
+    },
+    {
+      "task_key": "tv2v:Task_504",
+      "sample_id": "000001"
+    },
+    {
+      "task_key": "tv2v:Task_505",
+      "sample_id": "000001"
+    },
+    {
+      "task_key": "tv2v:Task_531",
+      "sample_id": "000001"
+    },
+    {
+      "task_key": "tv2v:Task_535",
+      "sample_id": "000001"
+    },
+    {
+      "task_key": "tv2v:Task_549",
+      "sample_id": "000001"
+    },
+    {
+      "task_key": "tv2v:Task_557",
+      "sample_id": "000001"
+    },
+    {
+      "task_key": "tv2v:Task_580",
+      "sample_id": "000001"
+    },
+    {
+      "task_key": "tv2v:Task_585",
+      "sample_id": "000001"
+    },
+    {
+      "task_key": "tv2v:Task_615",
+      "sample_id": "000001"
+    },
+    {
+      "task_key": "tv2v:Task_617",
+      "sample_id": "000001"
+    },
+    {
+      "task_key": "tv2v:Task_62",
+      "sample_id": "000001"
+    },
+    {
+      "task_key": "tv2v:Task_630",
+      "sample_id": "000001"
+    },
+    {
+      "task_key": "tv2v:Task_639",
+      "sample_id": "000001"
+    },
+    {
+      "task_key": "tv2v:Task_64",
+      "sample_id": "000001"
+    },
+    {
+      "task_key": "tv2v:Task_647",
+      "sample_id": "000001"
+    },
+    {
+      "task_key": "tv2v:Task_656",
+      "sample_id": "000001"
+    },
+    {
+      "task_key": "tv2v:Task_662",
+      "sample_id": "000001"
+    },
+    {
+      "task_key": "tv2v:Task_663",
+      "sample_id": "000001"
+    },
+    {
+      "task_key": "tv2v:Task_670",
+      "sample_id": "000001"
+    },
+    {
+      "task_key": "tv2v:Task_673",
+      "sample_id": "000001"
+    },
+    {
+      "task_key": "tv2v:Task_674",
+      "sample_id": "000001"
+    },
+    {
+      "task_key": "tv2v:Task_70",
+      "sample_id": "000001"
+    },
+    {
+      "task_key": "tv2v:Task_9",
+      "sample_id": "000001"
+    },
+    {
+      "task_key": "tv2v:Task_91",
+      "sample_id": "000001"
+    }
+  ]
+}

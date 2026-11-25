@@ -1,0 +1,517 @@
+{
+  "schema": "task502-tartanair-origin-manifest/1",
+  "dataset": "TartanAir",
+  "dataset_version": "v1",
+  "provider": "CMU AirLab",
+  "license": "CC-BY-4.0",
+  "origin_repository": "theairlabcmu/tartanair",
+  "origin_revision": "65e00180ea952475878a748543e11e9ec20beaac",
+  "origin_base_url": "https://huggingface.co/datasets/theairlabcmu/tartanair/resolve/65e00180ea952475878a748543e11e9ec20beaac/",
+  "raw_s3_prefix": "s3://__OMNI_TV2V_BUCKET__/raw/taxonomy/Task_502_tartanair_depth_heatmap_overlay_editing_data-pipeline/",
+  "archive_pairs": [
+    {
+      "environment": "abandonedfactory",
+      "difficulty": "Easy",
+      "image": {
+        "path": "abandonedfactory/Easy/image_left.zip",
+        "bytes": 7074777614,
+        "sha256": "8a46d32d9ebf42667f913d64de340499b5bcb9e9c428d2df7f6c3443f8867976"
+      },
+      "depth": {
+        "path": "abandonedfactory/Easy/depth_left.zip",
+        "bytes": 2998317429,
+        "sha256": "b2867d97719bbc087f83bbd25b26207056efeecab1abdcffad35bf1838cd7264"
+      }
+    },
+    {
+      "environment": "abandonedfactory",
+      "difficulty": "Hard",
+      "image": {
+        "path": "abandonedfactory/Hard/image_left.zip",
+        "bytes": 5012723644,
+        "sha256": "f44649b887c9e1d449a8cdd7bddf99a39f36df5239b40b6a63fb5e7ce087cfdb"
+      },
+      "depth": {
+        "path": "abandonedfactory/Hard/depth_left.zip",
+        "bytes": 2195089883,
+        "sha256": "2f155c4edd01b690b5bcde409b15873ee3c586be191128d2d98fd5e22b903d34"
+      }
+    },
+    {
+      "environment": "abandonedfactory_night",
+      "difficulty": "Easy",
+      "image": {
+        "path": "abandonedfactory_night/Easy/image_left.zip",
+        "bytes": 6036043612,
+        "sha256": "b6c5afe82ff0e12afe3e28b798cd168e7ab4fb1dd625ef44ca97097abd40fa95"
+      },
+      "depth": {
+        "path": "abandonedfactory_night/Easy/depth_left.zip",
+        "bytes": 2922724942,
+        "sha256": "0147566caf4abe5210ec1de96df2ce575bd2d0b3bebea4ed194f8b9067de83fa"
+      }
+    },
+    {
+      "environment": "abandonedfactory_night",
+      "difficulty": "Hard",
+      "image": {
+        "path": "abandonedfactory_night/Hard/image_left.zip",
+        "bytes": 4153634444,
+        "sha256": "93f8ea77ccd98399d44515afa609259f859cb5e465277dc192bf55cf930704ff"
+      },
+      "depth": {
+        "path": "abandonedfactory_night/Hard/depth_left.zip",
+        "bytes": 2069981271,
+        "sha256": "7dfc8d9a949428fb7dd0a98e4852c7bbfd0b6a9a3e2688cd6f652c1fb07c7d02"
+      }
+    },
+    {
+      "environment": "amusement",
+      "difficulty": "Easy",
+      "image": {
+        "path": "amusement/Easy/image_left.zip",
+        "bytes": 5186300920,
+        "sha256": "32afe5f7996dbd6e116192e32a239b46540c44ca83a48b1dc59c28f6b92fa447"
+      },
+      "depth": {
+        "path": "amusement/Easy/depth_left.zip",
+        "bytes": 2845203166,
+        "sha256": "ac293885a0529c57bb9540b6f3da37aa530f5cebdfda0a7d6a735bb787e231a8"
+      }
+    },
+    {
+      "environment": "amusement",
+      "difficulty": "Hard",
+      "image": {
+        "path": "amusement/Hard/image_left.zip",
+        "bytes": 3948253128,
+        "sha256": "83ef4ccc6ae5085bfaffadb3e53e39e99df80ea4c3446b97874c2e9cf020dd56"
+      },
+      "depth": {
+        "path": "amusement/Hard/depth_left.zip",
+        "bytes": 2127672211,
+        "sha256": "a80db97cea600efa4e3ee17857d94356d81cdb30889e27d03855c3c1e4dba010"
+      }
+    },
+    {
+      "environment": "carwelding",
+      "difficulty": "Easy",
+      "image": {
+        "path": "carwelding/Easy/image_left.zip",
+        "bytes": 2000614903,
+        "sha256": "54c648065e4444d41ab883f014817cc031f9601edca2e624270df23a006559f7"
+      },
+      "depth": {
+        "path": "carwelding/Easy/depth_left.zip",
+        "bytes": 805503662,
+        "sha256": "1405438080cac377960870f316ae10126ddd140e2ad397bd6c9696483afd5b7b"
+      }
+    },
+    {
+      "environment": "carwelding",
+      "difficulty": "Hard",
+      "image": {
+        "path": "carwelding/Hard/image_left.zip",
+        "bytes": 1155117474,
+        "sha256": "74f567d3cd3a8e8770571cf5d88baedf97c57e6f924c1b578d1174fcab2d7e9e"
+      },
+      "depth": {
+        "path": "carwelding/Hard/depth_left.zip",
+        "bytes": 490746764,
+        "sha256": "1196a7dc5fddc6d616cbc6d6115b02b6803fccafb23f5c552f3f425aede7e243"
+      }
+    },
+    {
+      "environment": "endofworld",
+      "difficulty": "Easy",
+      "image": {
+        "path": "endofworld/Easy/image_left.zip",
+        "bytes": 4373638266,
+        "sha256": "ce3dea0396ae90f40482dfba5fcca6dd6e8449b40400c703a067f96cab2f52e6"
+      },
+      "depth": {
+        "path": "endofworld/Easy/depth_left.zip",
+        "bytes": 1354665455,
+        "sha256": "03321d8f14c2dbc81e2ca77b8220bb44de56d48f9a85faa5a1923abe78dcb73e"
+      }
+    },
+    {
+      "environment": "endofworld",
+      "difficulty": "Hard",
+      "image": {
+        "path": "endofworld/Hard/image_left.zip",
+        "bytes": 1496253138,
+        "sha256": "7658fe394c1489b12e1a4436a55181053747c4d9a52bb4f36684478109f7504d"
+      },
+      "depth": {
+        "path": "endofworld/Hard/depth_left.zip",
+        "bytes": 436424934,
+        "sha256": "9344ade73f0174ed4ead82c4dcd78bcd4b2ec945bdafea3e656628b863f50d1f"
+      }
+    },
+    {
+      "environment": "gascola",
+      "difficulty": "Easy",
+      "image": {
+        "path": "gascola/Easy/image_left.zip",
+        "bytes": 7114291997,
+        "sha256": "d719789a3fb0582eb5e93dc606706e503834c3851de6a204fd0b704bd1832b8e"
+      },
+      "depth": {
+        "path": "gascola/Easy/depth_left.zip",
+        "bytes": 4455893791,
+        "sha256": "bb331da1d4981e3b303b4e52aceb5ea6d5379f894937857fa8cf3d4a412aea91"
+      }
+    },
+    {
+      "environment": "gascola",
+      "difficulty": "Hard",
+      "image": {
+        "path": "gascola/Hard/image_left.zip",
+        "bytes": 5446166781,
+        "sha256": "f86fc26f781b194c64af3c78836a40e7074a9fd3aefac97529f6011deea533b4"
+      },
+      "depth": {
+        "path": "gascola/Hard/depth_left.zip",
+        "bytes": 3527844106,
+        "sha256": "a3d80a2a4a915a25b71f806fb31b1d14bff5b12dd69a8c7a227cf258435913ff"
+      }
+    },
+    {
+      "environment": "hospital",
+      "difficulty": "Easy",
+      "image": {
+        "path": "hospital/Easy/image_left.zip",
+        "bytes": 7192729599,
+        "sha256": "7b88d728ab23b44e3a9c976f813c1369e987693a462c49f8ce582d9dbc0bc96d"
+      },
+      "depth": {
+        "path": "hospital/Easy/depth_left.zip",
+        "bytes": 2611564881,
+        "sha256": "c35476b278b3fc3eea074a038283a616878e03eeefd0bd4057fb6a3ed910f43f"
+      }
+    },
+    {
+      "environment": "hospital",
+      "difficulty": "Hard",
+      "image": {
+        "path": "hospital/Hard/image_left.zip",
+        "bytes": 2693222897,
+        "sha256": "0fb49e69f592fd0c0e9907fbea4bca0ae06783449b8a668c02bf9a4dd029ceaa"
+      },
+      "depth": {
+        "path": "hospital/Hard/depth_left.zip",
+        "bytes": 1029581872,
+        "sha256": "524a6ed16c97dc687d5d3838cc034d94900da048f79530aa1937725ca49ab509"
+      }
+    },
+    {
+      "environment": "japanesealley",
+      "difficulty": "Easy",
+      "image": {
+        "path": "japanesealley/Easy/image_left.zip",
+        "bytes": 1733885653,
+        "sha256": "453cc4f77d4581c70fa7f339ee272a3c5a7c45362488a4da1a4baa8868a67a1f"
+      },
+      "depth": {
+        "path": "japanesealley/Easy/depth_left.zip",
+        "bytes": 838502285,
+        "sha256": "4416c2c1eaab2c6e300d65df576c143df33c22765378dfd64c88892b23ed1430"
+      }
+    },
+    {
+      "environment": "japanesealley",
+      "difficulty": "Hard",
+      "image": {
+        "path": "japanesealley/Hard/image_left.zip",
+        "bytes": 1059370225,
+        "sha256": "edf009abf26d31b400a8f89bf864db0800445b451b82c1418700c5fc527c0ef3"
+      },
+      "depth": {
+        "path": "japanesealley/Hard/depth_left.zip",
+        "bytes": 516416463,
+        "sha256": "39e735c2d84f512b060461698cae103b1bad3836055bafb2ef6a64bab9e0df71"
+      }
+    },
+    {
+      "environment": "neighborhood",
+      "difficulty": "Easy",
+      "image": {
+        "path": "neighborhood/Easy/image_left.zip",
+        "bytes": 11176701551,
+        "sha256": "01885ffcb4a6755465d94afa313f060c4b6e4f38c77c9f2cd1887974ff01ec56"
+      },
+      "depth": {
+        "path": "neighborhood/Easy/depth_left.zip",
+        "bytes": 6866567675,
+        "sha256": "a40762108291e1e075e962adf6ca7f46327b22191b995679094ac2022b5efbd1"
+      }
+    },
+    {
+      "environment": "neighborhood",
+      "difficulty": "Hard",
+      "image": {
+        "path": "neighborhood/Hard/image_left.zip",
+        "bytes": 6898030125,
+        "sha256": "abae252e8b9675f37f6953d5552705e08a8afd8c9cd56081a4136fb4b200f2d5"
+      },
+      "depth": {
+        "path": "neighborhood/Hard/depth_left.zip",
+        "bytes": 4347716257,
+        "sha256": "6cd476faf10db6d0c9872fc1f0323e0337415dfd5bc5b6396c5449ee29e56739"
+      }
+    },
+    {
+      "environment": "ocean",
+      "difficulty": "Easy",
+      "image": {
+        "path": "ocean/Easy/image_left.zip",
+        "bytes": 3440934445,
+        "sha256": "6b42471287dedbfcd2d90da49ea93a60db13e510869f1a3b708cc53c01d503b1"
+      },
+      "depth": {
+        "path": "ocean/Easy/depth_left.zip",
+        "bytes": 1834772057,
+        "sha256": "2c15a265e1d2e768407347690c87313f2deef81b9a16f56d990d3b807c6f93ba"
+      }
+    },
+    {
+      "environment": "ocean",
+      "difficulty": "Hard",
+      "image": {
+        "path": "ocean/Hard/image_left.zip",
+        "bytes": 2556269907,
+        "sha256": "121d0af3dfaacc4e8969171785eb9496d02b83778c94b262620893921b385058"
+      },
+      "depth": {
+        "path": "ocean/Hard/depth_left.zip",
+        "bytes": 1361743146,
+        "sha256": "e70c67547a261e86245ce915c62c1afc1cef9957e8cf2e9fa98634731026d0af"
+      }
+    },
+    {
+      "environment": "office",
+      "difficulty": "Easy",
+      "image": {
+        "path": "office/Easy/image_left.zip",
+        "bytes": 3309042345,
+        "sha256": "65b6f1c350ec88edf77c18aca1ca3535569ee75eaa62f03ed93b7be76f46f353"
+      },
+      "depth": {
+        "path": "office/Easy/depth_left.zip",
+        "bytes": 1109350221,
+        "sha256": "02650e5fa08fbb1934a96a0bb55baf0c8ddc2f77d2e3ea67c3ff8be1979f33c2"
+      }
+    },
+    {
+      "environment": "office",
+      "difficulty": "Hard",
+      "image": {
+        "path": "office/Hard/image_left.zip",
+        "bytes": 1944914119,
+        "sha256": "dd4907e85d22fc3c4e2f640f6233e7b73542cd37bb179af5b82f9679ace171db"
+      },
+      "depth": {
+        "path": "office/Hard/depth_left.zip",
+        "bytes": 680985013,
+        "sha256": "d4c679d1909303cf532f7b5ab2b8b3cceb6d0e1dcd66a6613bbcf9eced981a88"
+      }
+    },
+    {
+      "environment": "office2",
+      "difficulty": "Easy",
+      "image": {
+        "path": "office2/Easy/image_left.zip",
+        "bytes": 3081818044,
+        "sha256": "5dd32ff69038b42d78ccb710bcb58db292f45808e6c16071fd081dc184bd4bda"
+      },
+      "depth": {
+        "path": "office2/Easy/depth_left.zip",
+        "bytes": 1077478416,
+        "sha256": "ab5733a0e0ac0765241a84a26b43e1a3fadf956083a3df75599b17cb029286ad"
+      }
+    },
+    {
+      "environment": "office2",
+      "difficulty": "Hard",
+      "image": {
+        "path": "office2/Hard/image_left.zip",
+        "bytes": 2817847851,
+        "sha256": "0e6fe031d79ec3a721f93bf6ce3a5319d9792399075a2ff04c005fad30d2d8fa"
+      },
+      "depth": {
+        "path": "office2/Hard/depth_left.zip",
+        "bytes": 1002942535,
+        "sha256": "79ca5c9566d172255f413df244b9f9e83487eab2ebc623a7cdc3b63d5d0b4b67"
+      }
+    },
+    {
+      "environment": "oldtown",
+      "difficulty": "Easy",
+      "image": {
+        "path": "oldtown/Easy/image_left.zip",
+        "bytes": 4462920255,
+        "sha256": "ce87a1438d7149f4514b9277669db327b5e57be6347534afc6af67e44b8df0d8"
+      },
+      "depth": {
+        "path": "oldtown/Easy/depth_left.zip",
+        "bytes": 1772142656,
+        "sha256": "d332ef1299336120abf7f1f7514e7ff7ed1d6ea6aa2b1a7fe836d8bcc54d7b13"
+      }
+    },
+    {
+      "environment": "oldtown",
+      "difficulty": "Hard",
+      "image": {
+        "path": "oldtown/Hard/image_left.zip",
+        "bytes": 3632867999,
+        "sha256": "bd2d93d168cc00911e6710f6880613707e3cc601f4f6f580409b5a0f9ebe1a23"
+      },
+      "depth": {
+        "path": "oldtown/Hard/depth_left.zip",
+        "bytes": 1380309299,
+        "sha256": "cd6b90e4e073541d580a72a2568830cc284f2a2bbb2bd8a25025895ce4c4e744"
+      }
+    },
+    {
+      "environment": "seasidetown",
+      "difficulty": "Easy",
+      "image": {
+        "path": "seasidetown/Easy/image_left.zip",
+        "bytes": 3179905243,
+        "sha256": "e044e4b06d049b27be144d85276a40bb2453f9d5d693dd892fb5d1e1568b44c2"
+      },
+      "depth": {
+        "path": "seasidetown/Easy/depth_left.zip",
+        "bytes": 1167753975,
+        "sha256": "bbfb2db0dca63f0bca9067a1d3055738606b74e184558055d0bc13da0ab9f6f1"
+      }
+    },
+    {
+      "environment": "seasidetown",
+      "difficulty": "Hard",
+      "image": {
+        "path": "seasidetown/Hard/image_left.zip",
+        "bytes": 1440927014,
+        "sha256": "a1ea11b8b9fd9c449833215d7306147cc39739d960d742f8f725ed9d54f18ad2"
+      },
+      "depth": {
+        "path": "seasidetown/Hard/depth_left.zip",
+        "bytes": 570002766,
+        "sha256": "ba1d71358ae6e690903c19244ed71c15c81c61a39db9caaeb60f50c379871162"
+      }
+    },
+    {
+      "environment": "seasonsforest",
+      "difficulty": "Easy",
+      "image": {
+        "path": "seasonsforest/Easy/image_left.zip",
+        "bytes": 3096404925,
+        "sha256": "9c61c99c30f8d77eb2ead1bdc816c2d47c4c1c678d8e1999a82ac2bb4b764af8"
+      },
+      "depth": {
+        "path": "seasonsforest/Easy/depth_left.zip",
+        "bytes": 1844757919,
+        "sha256": "ba7fff8709c56e25511d4c9ce0d2244c5bab58e95d2af7b15934f61acd813a1e"
+      }
+    },
+    {
+      "environment": "seasonsforest",
+      "difficulty": "Hard",
+      "image": {
+        "path": "seasonsforest/Hard/image_left.zip",
+        "bytes": 1303419410,
+        "sha256": "51382c6661fe41bc6ffc34ba08730fc2028a3996bc3192e97311077c4453289b"
+      },
+      "depth": {
+        "path": "seasonsforest/Hard/depth_left.zip",
+        "bytes": 792099854,
+        "sha256": "00749329f4b75dd97e6bb3b80a3b1b63ed9770d9bc8ff1fc40e904ad4574f394"
+      }
+    },
+    {
+      "environment": "seasonsforest_winter",
+      "difficulty": "Easy",
+      "image": {
+        "path": "seasonsforest_winter/Easy/image_left.zip",
+        "bytes": 5621406537,
+        "sha256": "1b5447c2545168eef19d631b2b9c215108786ce12086dea966bb09303e7d44ea"
+      },
+      "depth": {
+        "path": "seasonsforest_winter/Easy/depth_left.zip",
+        "bytes": 3493365567,
+        "sha256": "6f3f1016cbc1d2d671a426ad2e0a59ce914886aa51ef49e978cd0c53545a2578"
+      }
+    },
+    {
+      "environment": "seasonsforest_winter",
+      "difficulty": "Hard",
+      "image": {
+        "path": "seasonsforest_winter/Hard/image_left.zip",
+        "bytes": 4123091663,
+        "sha256": "bca8255f08fe693b6924b56404562892d9f982cf0fe2ea327b005fb2070ab699"
+      },
+      "depth": {
+        "path": "seasonsforest_winter/Hard/depth_left.zip",
+        "bytes": 2517386950,
+        "sha256": "9971852fc4a92b120a0e0dfd752fbd70e8d043fbe8babed3eabf19ec1da5acb3"
+      }
+    },
+    {
+      "environment": "soulcity",
+      "difficulty": "Easy",
+      "image": {
+        "path": "soulcity/Easy/image_left.zip",
+        "bytes": 6885228694,
+        "sha256": "2b9b896d3d1033d2c0f57a3e239ec6217fb6f54f669fd9e52b5846349e4ee59e"
+      },
+      "depth": {
+        "path": "soulcity/Easy/depth_left.zip",
+        "bytes": 2603602118,
+        "sha256": "dc9dd258937852f24e6c9c73835c89febdf393bd8b3fea417b392a2d682af412"
+      }
+    },
+    {
+      "environment": "soulcity",
+      "difficulty": "Hard",
+      "image": {
+        "path": "soulcity/Hard/image_left.zip",
+        "bytes": 2425316885,
+        "sha256": "08d06ee2a6e8c2cb65c233ed23800efbcb0cedf6d7e86001362d51eea32ffe6e"
+      },
+      "depth": {
+        "path": "soulcity/Hard/depth_left.zip",
+        "bytes": 915596729,
+        "sha256": "edd73583042e5e064da22f058ffa2f130102902342365e93c663015a31f1946c"
+      }
+    },
+    {
+      "environment": "westerndesert",
+      "difficulty": "Easy",
+      "image": {
+        "path": "westerndesert/Easy/image_left.zip",
+        "bytes": 2090463958,
+        "sha256": "88be6e9f3cae55bf60e3c42f8d68fd79f789e3678aa0ffc64c4a74ada904a35f"
+      },
+      "depth": {
+        "path": "westerndesert/Easy/depth_left.zip",
+        "bytes": 1320042980,
+        "sha256": "46a2e92da81138abb14442ff08209066a7aa8a7660cd1eb31016afdda1235022"
+      }
+    },
+    {
+      "environment": "westerndesert",
+      "difficulty": "Hard",
+      "image": {
+        "path": "westerndesert/Hard/image_left.zip",
+        "bytes": 1703931761,
+        "sha256": "8eae844d3554c6d626e5f07519bcc14fd0c320373be255497346baa204c6b276"
+      },
+      "depth": {
+        "path": "westerndesert/Hard/depth_left.zip",
+        "bytes": 896464810,
+        "sha256": "45f2a6b42bf9cdcf8e119090fee605384ec97fdb041587fd946b534855c7373f"
+      }
+    }
+  ]
+}

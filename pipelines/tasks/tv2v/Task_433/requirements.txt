@@ -1,0 +1,7 @@
+numpy==2.0.2
+Pillow==10.4.0
+SoccerNet==0.1.55
+
+# System runtime: ffmpeg and ffprobe with libx264 support. MP4 byte
+# reproducibility is limited to the exact same recorded FFmpeg/libx264 build;
+# these system binaries are not pinned by this Python requirements file.

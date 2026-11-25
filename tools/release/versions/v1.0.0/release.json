@@ -1,0 +1,42 @@
+{
+  "schema": "omni-reason-release-scope/1",
+  "version": "v1.0.0",
+  "root": "s3://omni-reason-1/releases/v1.0.0/",
+  "catalog": "s3://omni-reason-1/releases/v1.0.0/release.json",
+  "github_repository": "https://github.com/hokindeng/omni-reason",
+  "hf_organization": "Omni-Reason",
+  "modules": {
+    "model": "model/README.md",
+    "training": "training/README.md",
+    "data": "data/README.md",
+    "benchmark": "benchmark/README.md",
+    "pipelines": "pipelines/README.md",
+    "paper": "paper/README.md"
+  },
+  "maintained_inputs": {
+    "model_identity": "model/omni_reason/resources/weights.json",
+    "model_assets": "model/omni_reason/resources/assets.json",
+    "example_inputs": "model/omni_reason/resources/examples.json",
+    "task_catalog": "data/task-catalog.json",
+    "source_terms": "data/sources.json",
+    "task_implementations": "pipelines/tasks/registry.json",
+    "benchmark_views": "benchmark/task-splits.json",
+    "paper_results": "paper/results/manifest.json",
+    "hardware_scaling": "paper/experiments/hardware-scaling/config.json"
+  },
+  "entry_points": {
+    "data": "data/manifest.json",
+    "benchmark": [
+      "benchmark/full/main/manifest.json",
+      "benchmark/full/transfer/manifest.json",
+      "benchmark/mini/manifest.json"
+    ],
+    "inference": "inference/manifest.json",
+    "model": "models/omni-reason-1/assets.json",
+    "code": "code/manifest.json",
+    "results": "results/download.json",
+    "hardware_scaling": "results/hardware-scaling/download.json",
+    "task_discovery": "data/task-downloads.json"
+  },
+  "historical_encoded_training_payload_included": false
+}

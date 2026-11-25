@@ -1,0 +1,39 @@
+{
+  "scope": "Native header census with ZIP CRC/size verification; no generation or Final writes; does not replace full decode audit",
+  "candidate_count": 605,
+  "source_inventory_sha256": "0c906f538c72d2cc4d83653034920490e2aa9e883048da95a436196db09428ef",
+  "native_target_fps_counts": {
+    "24": 580,
+    "23.98": 23,
+    "20": 2
+  },
+  "affected_indices": [
+    33,
+    37,
+    65,
+    99,
+    103,
+    108,
+    134,
+    163,
+    192,
+    195,
+    197,
+    206,
+    213,
+    238,
+    331,
+    351,
+    381,
+    402,
+    429,
+    467,
+    468,
+    507,
+    517,
+    523,
+    530
+  ],
+  "census_sha256": "3b1632cfa996cbb864ef5f10028c210908415829227f13d178967be5204230d6",
+  "census_uri": "s3://__OMNI_TV2V_BUCKET__/validation/Task_447_instruction_guided_vfx_editing/full-execution/2026-09-13-ec2/diagnostics/3b1632cfa996cbb864ef5f10028c210908415829227f13d178967be5204230d6-native-media-census.json?versionId=QMIXxAwRiO.sCeUTY3IAQLylctY9SutD"
+}

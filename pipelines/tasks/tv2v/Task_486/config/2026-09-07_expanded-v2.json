@@ -1,0 +1,60 @@
+{
+  "schema": "task486-expanded-config/2",
+  "version": "0.2.0",
+  "candidate_digest": "b33fd0ec3fddf8025b82383eb27295b02a2ee1474acb7d033db32fbbba031e1a",
+  "population": 124117,
+  "source_inventory_digest": "4ee580ea2980d99491a13372db96b92687f1e11af1d3c8c07207a4d5bd4193e7",
+  "source_inventory_file": "2026-09-07_expanded-shards-v2.json",
+  "source_inventory_sha256": "f66462a019e28dfefc27dbd432bb557b7931368e69f0472b2ec67b75c4e04198",
+  "source_rule": {
+    "general": "all nonempty shards",
+    "install": "all nonempty shards",
+    "web_shopping": "all nonempty shards",
+    "google_apps": "first 512 nonempty shards in SHA256(Task_486/intake/v1/<source-key>) order, no size cap",
+    "single": "excluded: single-step hindsight command scope"
+  },
+  "episode_cap_per_normalized_instruction": 3,
+  "episode_rank": "SHA256(Task486/K3/<episode-id>)",
+  "candidate_order": "round-robin sorted (subset, gesture, history-bin), logical-id SHA256 within each stratum",
+  "history_length_bins": {
+    "short": "2..5 screens",
+    "medium": "6..15 screens",
+    "long": ">15 screens"
+  },
+  "split_rule": "whole coarse intent families; minimize squared deviation from 70/15/15; SHA256 assignment tie-break; no exact-ratio guarantee",
+  "split_assignment": {
+    "add": "validation",
+    "configure": "test",
+    "install": "test",
+    "open": "test",
+    "other": "train",
+    "remove": "train",
+    "search": "train",
+    "toggle": "test"
+  },
+  "split_counts": {
+    "train": 92288,
+    "test": 7560,
+    "validation": 24269
+  },
+  "review_ids": [
+    "Task_486_mobile_ui_next_action_prediction_000000001",
+    "Task_486_mobile_ui_next_action_prediction_000000002",
+    "Task_486_mobile_ui_next_action_prediction_000000014",
+    "Task_486_mobile_ui_next_action_prediction_000000006",
+    "Task_486_mobile_ui_next_action_prediction_000000013",
+    "Task_486_mobile_ui_next_action_prediction_000000017",
+    "Task_486_mobile_ui_next_action_prediction_000000070",
+    "Task_486_mobile_ui_next_action_prediction_000004577"
+  ],
+  "review_policy": "exactly eight, covering all observed subset/action/history-bin/split/native-resolution/edge/swipe-axis tags",
+  "evaluator_login": "human-reviewer",
+  "python": "3.11",
+  "width": 720,
+  "height": 1600,
+  "fps": 10,
+  "frames_per_history_screen": 10,
+  "tail_frames": 20,
+  "tap_normalized_distance_max": 0.04,
+  "raw_prefix": "s3://__OMNI_TV2V_BUCKET__/raw/taxonomy/Task_486_mobile_ui_next_action_prediction_data-pipeline/intakes/2026-09-07_expanded-v2/"
+}

@@ -1,0 +1,5 @@
+boto3==1.43.37
+numpy==1.26.4
+
+# Python 3.11+; boto3 is used only by create-only Raw staging.
+# System requirements: FFmpeg/ffprobe with libx264 and FFV1 support.

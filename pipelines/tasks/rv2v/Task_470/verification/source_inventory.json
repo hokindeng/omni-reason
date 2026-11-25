@@ -1,0 +1,92 @@
+{
+  "schema_version": "task470-lewm-tworooms-source-inventory/1",
+  "inventory_sha256": "d477b1059698bad450b74a43a64e222b2ca92431a43b5e699f24f86b86910f14",
+  "complete": true,
+  "dataset": {
+    "id": "quentinll/lewm-tworooms",
+    "revision": "6903a2de048b13819d812da0b4dd661290bc01e4",
+    "repository_url": "https://huggingface.co/datasets/quentinll/lewm-tworooms",
+    "license": "MIT",
+    "access": "public-non-gated",
+    "privacy_disposition": "simulated 2D navigation; no people or expected PII"
+  },
+  "raw_snapshot": {
+    "bucket": "tv2v-data",
+    "prefix": "raw/taxonomy/Task_470_pldm_tworooms_goal_conditioned_rollout_data-pipeline/",
+    "manifest_key": "raw/taxonomy/Task_470_pldm_tworooms_goal_conditioned_rollout_data-pipeline/_RAW_SOURCE_MANIFEST.json",
+    "manifest_version_id": "FoBGqVrE2MZD6Bnhfnba6HecGcz9P.g7",
+    "manifest_sha256": "4f92e11a03d29f493a4457b6e0aff1c4f4279087300f3ab595234efa4b33df9c",
+    "object_count": 4,
+    "total_bytes": 3425943261,
+    "server_side_encryption": "AES256",
+    "delete_markers": 0,
+    "multipart_upload_residue": 0,
+    "required_tags": {
+      "Owner": "task-owner",
+      "Task": "Task_470",
+      "Stage": "Raw",
+      "Dataset": "lewm-tworooms"
+    },
+    "objects": [
+      {
+        "key": "raw/taxonomy/Task_470_pldm_tworooms_goal_conditioned_rollout_data-pipeline/_RAW_SOURCE_MANIFEST.json",
+        "version_id": "FoBGqVrE2MZD6Bnhfnba6HecGcz9P.g7",
+        "size": 2712,
+        "sha256": "4f92e11a03d29f493a4457b6e0aff1c4f4279087300f3ab595234efa4b33df9c"
+      },
+      {
+        "key": "raw/taxonomy/Task_470_pldm_tworooms_goal_conditioned_rollout_data-pipeline/upstream/huggingface/quentinll/lewm-tworooms/revisions/6903a2de048b13819d812da0b4dd661290bc01e4/.gitattributes",
+        "version_id": "_I534l5qw7gUHrLRFbPcJKFt7RRp.WZ.",
+        "size": 2504,
+        "sha256": "9e75dd981de037ec3769f24f790e126bc5a160b6871f510214e68dc70649aeeb"
+      },
+      {
+        "key": "raw/taxonomy/Task_470_pldm_tworooms_goal_conditioned_rollout_data-pipeline/upstream/huggingface/quentinll/lewm-tworooms/revisions/6903a2de048b13819d812da0b4dd661290bc01e4/README.md",
+        "version_id": "vzyXPcHeJKf42xe3dKOqh.nrXFY144t6",
+        "size": 136,
+        "sha256": "69e7155baac2edc1fc131608c6198c37fbbc28ad212d852eb35ef1844de853d1"
+      },
+      {
+        "key": "raw/taxonomy/Task_470_pldm_tworooms_goal_conditioned_rollout_data-pipeline/upstream/huggingface/quentinll/lewm-tworooms/revisions/6903a2de048b13819d812da0b4dd661290bc01e4/tworoom.tar.zst",
+        "version_id": "ecEXu4BKcjvAs_I4YoZWmjw7_hX5Oyi8",
+        "size": 3425937909,
+        "sha256": "494b1a02f0765cd9a0d9daf1786c419ced1009977fc45d01e3158932f8d080ca"
+      }
+    ]
+  },
+  "hdf5": {
+    "archive_member": "tworoom.h5",
+    "decompressed_bytes": 12775849984,
+    "sha256": "129a36aa93ea0de488d2bcc876e396de9e3907bf66c6aae6394e542ef6a6d623",
+    "episode_count": 10000,
+    "step_count": 920809,
+    "episode_length": {
+      "min": 31,
+      "median": 101.0,
+      "max": 101
+    },
+    "successful_terminal_count": 4035,
+    "truncated_terminal_count": 6056,
+    "action_nan_terminal_sentinel_count": 10000,
+    "reward_nan_reset_sentinel_count": 10000,
+    "numeric_finite_check": "pass",
+    "episode_boundary_invariants": "pass"
+  },
+  "task_suitability": {
+    "cross_room_goal_episode_count": 10000,
+    "successful_cross_room_episode_count": 4030,
+    "valid_doorway_crossing_count": 4030,
+    "candidate_count": 3707,
+    "excluded_unsuccessful": 5970,
+    "excluded_crossing_before_retained_future": 323,
+    "excluded_invalid_doorway_crossing": 0,
+    "history_frames": 16,
+    "maximum_future_frames": 80,
+    "target_frame_range": [15, 80],
+    "wall_axis": "vertical",
+    "wall_center_x": 112.0,
+    "door_center_y": 49.0,
+    "door_half_extent": 14.0,
+    "collision_door_margin": 1.75
+  }
+}

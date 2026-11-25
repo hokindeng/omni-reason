@@ -1,0 +1,137 @@
+{
+  "schema": "task742-source-manifest/1",
+  "dataset": "stereo-dataset/stereo-dataset",
+  "revision": "ae4aad824b88e7076172d8901cbe70fd649583bc",
+  "scope": "validation",
+  "selection_unit": "one scene, camera 00 only",
+  "sources": [
+    {
+      "ordinal": 0,
+      "split": "train",
+      "scene_id": "scene_000026",
+      "scene": "train/IPD_Gaussian/AssetsvilleTown/scene_000026",
+      "rgb": {
+        "url": "https://huggingface.co/datasets/stereo-dataset/stereo-dataset/resolve/ae4aad824b88e7076172d8901cbe70fd649583bc/train/IPD_Gaussian/AssetsvilleTown/scene_000026/cam_00_rgb.mp4?download=true",
+        "sha256": "544f7fa2b62239e31e015d8631dc8f17f19f8261980e7a896ef0e95e0a14c777",
+        "bytes": 3509322
+      },
+      "depth": {
+        "url": "https://huggingface.co/datasets/stereo-dataset/stereo-dataset/resolve/ae4aad824b88e7076172d8901cbe70fd649583bc/train/IPD_Gaussian/AssetsvilleTown/scene_000026/cam_00_depth.mkv?download=true",
+        "sha256": "eb2844fa012820cdf629626b3a8006e059021f0cf65111faa7a94e2630062edc",
+        "bytes": 12037382
+      }
+    },
+    {
+      "ordinal": 1,
+      "split": "train",
+      "scene_id": "scene_000211",
+      "scene": "train/IPD_Gaussian/GangnyeongieonComplex/scene_000211",
+      "rgb": {
+        "url": "https://huggingface.co/datasets/stereo-dataset/stereo-dataset/resolve/ae4aad824b88e7076172d8901cbe70fd649583bc/train/IPD_Gaussian/GangnyeongieonComplex/scene_000211/cam_00_rgb.mp4?download=true",
+        "sha256": "0f56db08663f55c900091feeae3daaeefdb8dc5f871a645b161206a4b2baf9a9",
+        "bytes": 3256367
+      },
+      "depth": {
+        "url": "https://huggingface.co/datasets/stereo-dataset/stereo-dataset/resolve/ae4aad824b88e7076172d8901cbe70fd649583bc/train/IPD_Gaussian/GangnyeongieonComplex/scene_000211/cam_00_depth.mkv?download=true",
+        "sha256": "ab66c2c53a0e6356e1b092c356ecc9aadebb88d83000901cc69794846f4b101a",
+        "bytes": 16198576
+      }
+    },
+    {
+      "ordinal": 2,
+      "split": "train",
+      "scene_id": "scene_000861",
+      "scene": "train/Pairwise_Uniform/AssetsvilleTown/scene_000861",
+      "rgb": {
+        "url": "https://huggingface.co/datasets/stereo-dataset/stereo-dataset/resolve/ae4aad824b88e7076172d8901cbe70fd649583bc/train/Pairwise_Uniform/AssetsvilleTown/scene_000861/cam_00_rgb.mp4?download=true",
+        "sha256": "8c18cae8a7294f9611148538eaa9a83da072f532c23b7a8ed0fedefe4cd73f00",
+        "bytes": 4422676
+      },
+      "depth": {
+        "url": "https://huggingface.co/datasets/stereo-dataset/stereo-dataset/resolve/ae4aad824b88e7076172d8901cbe70fd649583bc/train/Pairwise_Uniform/AssetsvilleTown/scene_000861/cam_00_depth.mkv?download=true",
+        "sha256": "bb3a0df674977ae59beaaa357f5884644899213ec9082af6fa772938dadafd80",
+        "bytes": 17768899
+      }
+    },
+    {
+      "ordinal": 3,
+      "split": "train",
+      "scene_id": "scene_000236",
+      "scene": "train/Pairwise_Uniform/SeyeonjeongPavilion/scene_000236",
+      "rgb": {
+        "url": "https://huggingface.co/datasets/stereo-dataset/stereo-dataset/resolve/ae4aad824b88e7076172d8901cbe70fd649583bc/train/Pairwise_Uniform/SeyeonjeongPavilion/scene_000236/cam_00_rgb.mp4?download=true",
+        "sha256": "b29e92d8fcd77b75e8457dfa318f7150765a02873db9893014b6c5f787b4727f",
+        "bytes": 11672662
+      },
+      "depth": {
+        "url": "https://huggingface.co/datasets/stereo-dataset/stereo-dataset/resolve/ae4aad824b88e7076172d8901cbe70fd649583bc/train/Pairwise_Uniform/SeyeonjeongPavilion/scene_000236/cam_00_depth.mkv?download=true",
+        "sha256": "356ac4e30c6379ced0bc5e487d5f1d822d75e9b96bd8d1d1f7d227271275f3e6",
+        "bytes": 56672379
+      }
+    },
+    {
+      "ordinal": 4,
+      "split": "train",
+      "scene_id": "scene_000010",
+      "scene": "train/Uniform/Car_Dealer/scene_000010",
+      "rgb": {
+        "url": "https://huggingface.co/datasets/stereo-dataset/stereo-dataset/resolve/ae4aad824b88e7076172d8901cbe70fd649583bc/train/Uniform/Car_Dealer/scene_000010/cam_00_rgb.mp4?download=true",
+        "sha256": "6020714601f8f07fddcfca0775bc40dec0541a47bbfc6467aee247279b5f7f0c",
+        "bytes": 2181172
+      },
+      "depth": {
+        "url": "https://huggingface.co/datasets/stereo-dataset/stereo-dataset/resolve/ae4aad824b88e7076172d8901cbe70fd649583bc/train/Uniform/Car_Dealer/scene_000010/cam_00_depth.mkv?download=true",
+        "sha256": "bfcc7ab76f05a1f28597f5031f0e5b70796b483fa17306b12f768efe17a173ca",
+        "bytes": 4299872
+      }
+    },
+    {
+      "ordinal": 5,
+      "split": "eval-seen",
+      "scene_id": "scene_000058",
+      "scene": "eval/MapSeenInTrain/IPD_Gaussian/GangnyeongieonComplex/scene_000058",
+      "rgb": {
+        "url": "https://huggingface.co/datasets/stereo-dataset/stereo-dataset/resolve/ae4aad824b88e7076172d8901cbe70fd649583bc/eval/MapSeenInTrain/IPD_Gaussian/GangnyeongieonComplex/scene_000058/cam_00_rgb.mp4?download=true",
+        "sha256": "11aa67f952d15468e1abddae8cd003ddfd956969f920c6eae6c7708954630b5e",
+        "bytes": 4849797
+      },
+      "depth": {
+        "url": "https://huggingface.co/datasets/stereo-dataset/stereo-dataset/resolve/ae4aad824b88e7076172d8901cbe70fd649583bc/eval/MapSeenInTrain/IPD_Gaussian/GangnyeongieonComplex/scene_000058/cam_00_depth.mkv?download=true",
+        "sha256": "6299fd3a46cf7ea22f83a6e3a5f0b6e1e2fa272ae4db47d542a96dd7606cc952",
+        "bytes": 10810789
+      }
+    },
+    {
+      "ordinal": 6,
+      "split": "eval-seen",
+      "scene_id": "scene_000025",
+      "scene": "eval/MapSeenInTrain/Uniform/Scene_Warehouse/scene_000025",
+      "rgb": {
+        "url": "https://huggingface.co/datasets/stereo-dataset/stereo-dataset/resolve/ae4aad824b88e7076172d8901cbe70fd649583bc/eval/MapSeenInTrain/Uniform/Scene_Warehouse/scene_000025/cam_00_rgb.mp4?download=true",
+        "sha256": "cafe350dd03eb918d10915b3289a091b5666aefabd36f9c94c3b5ee15335b64c",
+        "bytes": 1445183
+      },
+      "depth": {
+        "url": "https://huggingface.co/datasets/stereo-dataset/stereo-dataset/resolve/ae4aad824b88e7076172d8901cbe70fd649583bc/eval/MapSeenInTrain/Uniform/Scene_Warehouse/scene_000025/cam_00_depth.mkv?download=true",
+        "sha256": "0ebf4d79bea7effe58687292eaf57cf5c2ebff4256cc368ca7c57ec993ae29a3",
+        "bytes": 11294030
+      }
+    },
+    {
+      "ordinal": 7,
+      "split": "eval-unseen",
+      "scene_id": "scene_000012",
+      "scene": "eval/MapUnseenInTrain/Uniform/STF_TestMap/scene_000012",
+      "rgb": {
+        "url": "https://huggingface.co/datasets/stereo-dataset/stereo-dataset/resolve/ae4aad824b88e7076172d8901cbe70fd649583bc/eval/MapUnseenInTrain/Uniform/STF_TestMap/scene_000012/cam_00_rgb.mp4?download=true",
+        "sha256": "fdeef3d550de2d03fbf511822891718b7a125bca60ad4f94b0e56fcf87c2b0b7",
+        "bytes": 7420939
+      },
+      "depth": {
+        "url": "https://huggingface.co/datasets/stereo-dataset/stereo-dataset/resolve/ae4aad824b88e7076172d8901cbe70fd649583bc/eval/MapUnseenInTrain/Uniform/STF_TestMap/scene_000012/cam_00_depth.mkv?download=true",
+        "sha256": "e6be4c59679df8b05893ac8b934d633e804eceac3e12aa94aee431c7e3d8ef19",
+        "bytes": 75130415
+      }
+    }
+  ]
+}

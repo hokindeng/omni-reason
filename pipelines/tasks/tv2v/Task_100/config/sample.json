@@ -1,0 +1,25 @@
+{
+  "task_id": "Task_100",
+  "task_name": "camera_ego_motion_trajectory_visualization",
+  "source_archives": [
+    "rgbd_dataset_freiburg3_cabinet.tgz@8VVxKH3LYa4h1OunFYRICBLAJkpy1xcI",
+    "rgbd_dataset_freiburg3_structure_notexture_near.tgz@QA7zDFQUd6MAsQPZfLpBk7j0gKBo.p51"
+  ],
+  "droid_source_roster": "config/droid_source_roster.v3.json",
+  "droid_sources": 120,
+  "droid_labs": 12,
+  "grid_origin": "first_rgb",
+  "grid_step_seconds": 0.1,
+  "max_grid_to_rgb_delta_seconds": 0.05,
+  "max_rgb_to_pose_delta_seconds": 0.02,
+  "frame_count": 60,
+  "window_stride_frames": 60,
+  "fps": 10,
+  "input_transforms": {
+    "tum_rgbd": "crop_top_112_no_resize_letterbox_640x480",
+    "droid_wrist_camera": "aspect_preserving_fit_complete_frame_within_640x360_letterbox_640x480"
+  },
+  "target": "standalone_first_camera_right_forward_trajectory_canvas",
+  "target_scale": "fixed_task_wide_400_pixels_per_metre",
+  "prompt": "Visualize the camera's measured motion projected onto the first-frame camera right-forward plane as a growing 2D trajectory on a standalone dark canvas. Use the same physical scale of 400 pixels per metre for every clip. Plot camera-right horizontally and camera-forward vertically, draw the accumulated path in cyan, and mark the current position in yellow."
+}

@@ -1,0 +1,50 @@
+{
+  "python": "3.12",
+  "platform": "linux-x86_64",
+  "archives": [
+    {
+      "kind": "ffmpeg",
+      "url": "https://github.com/BtbN/FFmpeg-Builds/releases/download/autobuild-2026-09-07-15-39/ffmpeg-n8.1.2-51-g7ba069f4f1-linux64-gpl-8.1.tar.xz",
+      "archive_sha256": "3c1bcdda51f9446a6112a0f1bb9d90f20454eaf06bd2333bb87675fb0e8d3300",
+      "files": [
+        {
+          "archive_member": "ffmpeg-n8.1.2-51-g7ba069f4f1-linux64-gpl-8.1/bin/ffmpeg",
+          "name": "ffmpeg",
+          "bytes": 145410576,
+          "sha256": "0f1a7a24ec686ec03381f49d0e75f1b842e3bd3054910b19f130fbce0fa9d85c"
+        },
+        {
+          "archive_member": "ffmpeg-n8.1.2-51-g7ba069f4f1-linux64-gpl-8.1/bin/ffprobe",
+          "name": "ffprobe",
+          "bytes": 145197456,
+          "sha256": "8aa1b0af6fbf745aced087a75470dddb17fc17ebf79e127c31e1fc57a7e6bc11"
+        },
+        {
+          "archive_member": "ffmpeg-n8.1.2-51-g7ba069f4f1-linux64-gpl-8.1/LICENSE.txt",
+          "name": "ffmpeg-LICENSE.txt",
+          "bytes": 35147,
+          "sha256": "8ceb4b9ee5adedde47b31e975c1d90c73ad27b6b165a1dcd80c7c545eb65b903"
+        }
+      ]
+    },
+    {
+      "kind": "font",
+      "url": "https://github.com/dejavu-fonts/dejavu-fonts/releases/download/version_2_37/dejavu-fonts-ttf-2.37.tar.bz2",
+      "archive_sha256": "fa9ca4d13871dd122f61258a80d01751d603b4d3ee14095d65453b4e846e17d7",
+      "files": [
+        {
+          "archive_member": "dejavu-fonts-ttf-2.37/ttf/DejaVuSans.ttf",
+          "name": "DejaVuSans.ttf",
+          "bytes": 757076,
+          "sha256": "7da195a74c55bef988d0d48f9508bd5d849425c1770dba5d7bfc6ce9ed848954"
+        },
+        {
+          "archive_member": "dejavu-fonts-ttf-2.37/LICENSE",
+          "name": "font-LICENSE.txt",
+          "bytes": 8816,
+          "sha256": "7a083b136e64d064794c3419751e5c7dd10d2f64c108fe5ba161eae5e5958a93"
+        }
+      ]
+    }
+  ]
+}

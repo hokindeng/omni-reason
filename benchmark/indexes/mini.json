@@ -1,0 +1,1198 @@
+{
+  "schema": "omni-benchmark-mini/1",
+  "tasks": 170,
+  "samples": 170,
+  "selection": "predetermined first sample from each Full/Main task",
+  "items": [
+    {
+      "task_key": "rv2v:Task_24",
+      "sample_id": "000001",
+      "source_sample_id": "Task_24_reference_guided_bimanual_robot_exo_to_head_ego_translation_000004536",
+      "directory": "mini/rv2v/Task_24/Task_24_reference_guided_bimanual_robot_exo_to_head_ego_translation_000004536",
+      "view": "mini"
+    },
+    {
+      "task_key": "rv2v:Task_251",
+      "sample_id": "000001",
+      "source_sample_id": "Task_251_real_robot_cross_view_translation_000009732",
+      "directory": "mini/rv2v/Task_251/Task_251_real_robot_cross_view_translation_000009732",
+      "view": "mini"
+    },
+    {
+      "task_key": "rv2v:Task_256",
+      "sample_id": "000001",
+      "source_sample_id": "Task_256_lane_topology_annotation_000001527",
+      "directory": "mini/rv2v/Task_256/Task_256_lane_topology_annotation_000001527",
+      "view": "mini"
+    },
+    {
+      "task_key": "rv2v:Task_261",
+      "sample_id": "000001",
+      "source_sample_id": "Task_261_masked_visual_action_conditioned_video_generation_000003680",
+      "directory": "mini/rv2v/Task_261/Task_261_masked_visual_action_conditioned_video_generation_000003680",
+      "view": "mini"
+    },
+    {
+      "task_key": "rv2v:Task_277",
+      "sample_id": "000001",
+      "source_sample_id": "Task_277_event_guided_rgb_video_continuation_000000406",
+      "directory": "mini/rv2v/Task_277/Task_277_event_guided_rgb_video_continuation_000000406",
+      "view": "mini"
+    },
+    {
+      "task_key": "rv2v:Task_283",
+      "sample_id": "000001",
+      "source_sample_id": "Task_283_robot_skeleton_action_visualization_000000225",
+      "directory": "mini/rv2v/Task_283/Task_283_robot_skeleton_action_visualization_000000225",
+      "view": "mini"
+    },
+    {
+      "task_key": "rv2v:Task_284",
+      "sample_id": "000001",
+      "source_sample_id": "Task_284_robot_EEF_action_visualization_000001550",
+      "directory": "mini/rv2v/Task_284/Task_284_robot_EEF_action_visualization_000001550",
+      "view": "mini"
+    },
+    {
+      "task_key": "rv2v:Task_303",
+      "sample_id": "000001",
+      "source_sample_id": "Task_303_industrial_egocentric_temporal_gap_repair_with_exocentric_video_reference_000000019",
+      "directory": "mini/rv2v/Task_303/Task_303_industrial_egocentric_temporal_gap_repair_with_exocentric_video_reference_000000019",
+      "view": "mini"
+    },
+    {
+      "task_key": "rv2v:Task_320",
+      "sample_id": "000001",
+      "source_sample_id": "Task_320_urdf_conditioned_egocentric_human_to_robot_video_editing_000006984",
+      "directory": "mini/rv2v/Task_320/Task_320_urdf_conditioned_egocentric_human_to_robot_video_editing_000006984",
+      "view": "mini"
+    },
+    {
+      "task_key": "rv2v:Task_322",
+      "sample_id": "000001",
+      "source_sample_id": "Task_322_reference_conditioned_physical_point_tracking_000000021",
+      "directory": "mini/rv2v/Task_322/Task_322_reference_conditioned_physical_point_tracking_000000021",
+      "view": "mini"
+    },
+    {
+      "task_key": "rv2v:Task_339",
+      "sample_id": "000001",
+      "source_sample_id": "Task_339_reference_guided_robot_cycle_timing_normalization_000002781",
+      "directory": "mini/rv2v/Task_339/Task_339_reference_guided_robot_cycle_timing_normalization_000002781",
+      "view": "mini"
+    },
+    {
+      "task_key": "rv2v:Task_375",
+      "sample_id": "000001",
+      "source_sample_id": "Task_375_prompt_conditioned_robot_subgoal_progress_visualization_000032979",
+      "directory": "mini/rv2v/Task_375/Task_375_prompt_conditioned_robot_subgoal_progress_visualization_000032979",
+      "view": "mini"
+    },
+    {
+      "task_key": "rv2v:Task_391",
+      "sample_id": "000001",
+      "source_sample_id": "Task_391_language_grounded_multi_object_grasp_video_generation_000007567",
+      "directory": "mini/rv2v/Task_391/Task_391_language_grounded_multi_object_grasp_video_generation_000007567",
+      "view": "mini"
+    },
+    {
+      "task_key": "rv2v:Task_394",
+      "sample_id": "000001",
+      "source_sample_id": "Task_394_synchronized_stereo_rgb_to_disparity_visualization_000000599",
+      "directory": "mini/rv2v/Task_394/Task_394_synchronized_stereo_rgb_to_disparity_visualization_000000599",
+      "view": "mini"
+    },
+    {
+      "task_key": "rv2v:Task_413",
+      "sample_id": "000001",
+      "source_sample_id": "Task_413_external_to_eye_in_hand_video_translation_000003270",
+      "directory": "mini/rv2v/Task_413/Task_413_external_to_eye_in_hand_video_translation_000003270",
+      "view": "mini"
+    },
+    {
+      "task_key": "rv2v:Task_422",
+      "sample_id": "000001",
+      "source_sample_id": "Task_422_reference_guided_cross_wrist_garment_manipulation_view_translation_000000857",
+      "directory": "mini/rv2v/Task_422/Task_422_reference_guided_cross_wrist_garment_manipulation_view_translation_000000857",
+      "view": "mini"
+    },
+    {
+      "task_key": "rv2v:Task_452",
+      "sample_id": "000001",
+      "source_sample_id": "Task_452_reference_guided_analogical_chess_puzzle_solving_000003324",
+      "directory": "mini/rv2v/Task_452/Task_452_reference_guided_analogical_chess_puzzle_solving_000003324",
+      "view": "mini"
+    },
+    {
+      "task_key": "rv2v:Task_453",
+      "sample_id": "000001",
+      "source_sample_id": "Task_453_lewm_pusht_goal_conditioned_video_rollout_000017557",
+      "directory": "mini/rv2v/Task_453/Task_453_lewm_pusht_goal_conditioned_video_rollout_000017557",
+      "view": "mini"
+    },
+    {
+      "task_key": "rv2v:Task_470",
+      "sample_id": "000001",
+      "source_sample_id": "Task_470_pldm_tworooms_goal_conditioned_rollout_000004634",
+      "directory": "mini/rv2v/Task_470/Task_470_pldm_tworooms_goal_conditioned_rollout_000004634",
+      "view": "mini"
+    },
+    {
+      "task_key": "rv2v:Task_479",
+      "sample_id": "000001",
+      "source_sample_id": "Task_479_reference_guided_progressive_makeup_transfer_000002786",
+      "directory": "mini/rv2v/Task_479/Task_479_reference_guided_progressive_makeup_transfer_000002786",
+      "view": "mini"
+    },
+    {
+      "task_key": "rv2v:Task_494",
+      "sample_id": "000001",
+      "source_sample_id": "Task_494_robot_multiview_reproduction_000751432",
+      "directory": "mini/rv2v/Task_494/Task_494_robot_multiview_reproduction_000751432",
+      "view": "mini"
+    },
+    {
+      "task_key": "rv2v:Task_530",
+      "sample_id": "000001",
+      "source_sample_id": "Task_530_query_cell_descendant_lineage_tracking_video_000011951",
+      "directory": "mini/rv2v/Task_530/Task_530_query_cell_descendant_lineage_tracking_video_000011951",
+      "view": "mini"
+    },
+    {
+      "task_key": "rv2v:Task_579",
+      "sample_id": "000001",
+      "source_sample_id": "Task_579_rgb_with_first_frame_object_reference_to_publisher_mask_overlay_000031158",
+      "directory": "mini/rv2v/Task_579/Task_579_rgb_with_first_frame_object_reference_to_publisher_mask_overlay_000031158",
+      "view": "mini"
+    },
+    {
+      "task_key": "rv2v:Task_698",
+      "sample_id": "000001",
+      "source_sample_id": "Task_698_reference_guided_video_colorization_000433919",
+      "directory": "mini/rv2v/Task_698/Task_698_reference_guided_video_colorization_000433919",
+      "view": "mini"
+    },
+    {
+      "task_key": "tv2v:S-269",
+      "sample_id": "000001",
+      "source_sample_id": "S-269_temporal_rewrite_303831180",
+      "directory": "mini/tv2v/S-269/S-269_temporal_rewrite_303831180",
+      "view": "mini"
+    },
+    {
+      "task_key": "tv2v:Task_1",
+      "sample_id": "000001",
+      "source_sample_id": "Task_1_medical_segmentation_000028946",
+      "directory": "mini/tv2v/Task_1/Task_1_medical_segmentation_000028946",
+      "view": "mini"
+    },
+    {
+      "task_key": "tv2v:Task_10",
+      "sample_id": "000001",
+      "source_sample_id": "Task_10_sports_analysis_000000176",
+      "directory": "mini/tv2v/Task_10/Task_10_sports_analysis_000000176",
+      "view": "mini"
+    },
+    {
+      "task_key": "tv2v:Task_105",
+      "sample_id": "000001",
+      "source_sample_id": "Task_105_video_harmonization_000000696",
+      "directory": "mini/tv2v/Task_105/Task_105_video_harmonization_000000696",
+      "view": "mini"
+    },
+    {
+      "task_key": "tv2v:Task_115",
+      "sample_id": "000001",
+      "source_sample_id": "Task_115_video_semantic_segmentation_000001171",
+      "directory": "mini/tv2v/Task_115/Task_115_video_semantic_segmentation_000001171",
+      "view": "mini"
+    },
+    {
+      "task_key": "tv2v:Task_117",
+      "sample_id": "000001",
+      "source_sample_id": "Task_117_fisheye_video_rectification_000000044",
+      "directory": "mini/tv2v/Task_117/Task_117_fisheye_video_rectification_000000044",
+      "view": "mini"
+    },
+    {
+      "task_key": "tv2v:Task_121",
+      "sample_id": "000001",
+      "source_sample_id": "Task_121_indoor_video_dehazing_000000020",
+      "directory": "mini/tv2v/Task_121/Task_121_indoor_video_dehazing_000000020",
+      "view": "mini"
+    },
+    {
+      "task_key": "tv2v:Task_13",
+      "sample_id": "000001",
+      "source_sample_id": "Task_13_novel_view_generation_000003383",
+      "directory": "mini/tv2v/Task_13/Task_13_novel_view_generation_000003383",
+      "view": "mini"
+    },
+    {
+      "task_key": "tv2v:Task_130",
+      "sample_id": "000001",
+      "source_sample_id": "Task_130_video_motion_deblurring_000000148",
+      "directory": "mini/tv2v/Task_130/Task_130_video_motion_deblurring_000000148",
+      "view": "mini"
+    },
+    {
+      "task_key": "tv2v:Task_131",
+      "sample_id": "000001",
+      "source_sample_id": "Task_131_robot_table_manipulation_prediction_000014167",
+      "directory": "mini/tv2v/Task_131/Task_131_robot_table_manipulation_prediction_000014167",
+      "view": "mini"
+    },
+    {
+      "task_key": "tv2v:Task_132",
+      "sample_id": "000001",
+      "source_sample_id": "Task_132_outdoor_video_dehazing_000001885",
+      "directory": "mini/tv2v/Task_132/Task_132_outdoor_video_dehazing_000001885",
+      "view": "mini"
+    },
+    {
+      "task_key": "tv2v:Task_133",
+      "sample_id": "000001",
+      "source_sample_id": "Task_133_video_saliency_gaze_prediction_000001647",
+      "directory": "mini/tv2v/Task_133/Task_133_video_saliency_gaze_prediction_000001647",
+      "view": "mini"
+    },
+    {
+      "task_key": "tv2v:Task_135",
+      "sample_id": "000001",
+      "source_sample_id": "Task_135_low_light_video_enhancement_000000329",
+      "directory": "mini/tv2v/Task_135/Task_135_low_light_video_enhancement_000000329",
+      "view": "mini"
+    },
+    {
+      "task_key": "tv2v:Task_14",
+      "sample_id": "000001",
+      "source_sample_id": "Task_14_ball_tracking_000000008",
+      "directory": "mini/tv2v/Task_14/Task_14_ball_tracking_000000008",
+      "view": "mini"
+    },
+    {
+      "task_key": "tv2v:Task_144",
+      "sample_id": "000001",
+      "source_sample_id": "Task_144_video_instance_identity_tracking_000003031",
+      "directory": "mini/tv2v/Task_144/Task_144_video_instance_identity_tracking_000003031",
+      "view": "mini"
+    },
+    {
+      "task_key": "tv2v:Task_150",
+      "sample_id": "000001",
+      "source_sample_id": "Task_150_language_grounded_target_tracking_000013815",
+      "directory": "mini/tv2v/Task_150/Task_150_language_grounded_target_tracking_000013815",
+      "view": "mini"
+    },
+    {
+      "task_key": "tv2v:Task_151",
+      "sample_id": "000001",
+      "source_sample_id": "Task_151_instruction_guided_video_object_addition_000018388",
+      "directory": "mini/tv2v/Task_151/Task_151_instruction_guided_video_object_addition_000018388",
+      "view": "mini"
+    },
+    {
+      "task_key": "tv2v:Task_152",
+      "sample_id": "000001",
+      "source_sample_id": "Task_152_instruction_guided_video_object_removal_000104784",
+      "directory": "mini/tv2v/Task_152/Task_152_instruction_guided_video_object_removal_000104784",
+      "view": "mini"
+    },
+    {
+      "task_key": "tv2v:Task_153",
+      "sample_id": "000001",
+      "source_sample_id": "Task_153_instruction_guided_video_object_replacement_000062822",
+      "directory": "mini/tv2v/Task_153/Task_153_instruction_guided_video_object_replacement_000062822",
+      "view": "mini"
+    },
+    {
+      "task_key": "tv2v:Task_154",
+      "sample_id": "000001",
+      "source_sample_id": "Task_154_instruction_guided_video_stylization_000121760",
+      "directory": "mini/tv2v/Task_154/Task_154_instruction_guided_video_stylization_000121760",
+      "view": "mini"
+    },
+    {
+      "task_key": "tv2v:Task_156",
+      "sample_id": "000001",
+      "source_sample_id": "Task_156_motion_expression_referring_segmentation_000018726",
+      "directory": "mini/tv2v/Task_156/Task_156_motion_expression_referring_segmentation_000018726",
+      "view": "mini"
+    },
+    {
+      "task_key": "tv2v:Task_157",
+      "sample_id": "000001",
+      "source_sample_id": "Task_157_hand_object_interaction_segmentation_000003595",
+      "directory": "mini/tv2v/Task_157/Task_157_hand_object_interaction_segmentation_000003595",
+      "view": "mini"
+    },
+    {
+      "task_key": "tv2v:Task_16",
+      "sample_id": "000001",
+      "source_sample_id": "Task_16_scene_novel_view_generation_000061866",
+      "directory": "mini/tv2v/Task_16/Task_16_scene_novel_view_generation_000061866",
+      "view": "mini"
+    },
+    {
+      "task_key": "tv2v:Task_163",
+      "sample_id": "000001",
+      "source_sample_id": "Task_163_temporal_video_alpha_matting_000005479",
+      "directory": "mini/tv2v/Task_163/Task_163_temporal_video_alpha_matting_000005479",
+      "view": "mini"
+    },
+    {
+      "task_key": "tv2v:Task_164",
+      "sample_id": "000001",
+      "source_sample_id": "Task_164_screen_video_moire_removal_000000471",
+      "directory": "mini/tv2v/Task_164/Task_164_screen_video_moire_removal_000000471",
+      "view": "mini"
+    },
+    {
+      "task_key": "tv2v:Task_17",
+      "sample_id": "000001",
+      "source_sample_id": "Task_17_billiard_trajectory_prediction_000001017",
+      "directory": "mini/tv2v/Task_17/Task_17_billiard_trajectory_prediction_000001017",
+      "view": "mini"
+    },
+    {
+      "task_key": "tv2v:Task_171",
+      "sample_id": "000001",
+      "source_sample_id": "Task_171_human_skeleton_annotation_000015615",
+      "directory": "mini/tv2v/Task_171/Task_171_human_skeleton_annotation_000015615",
+      "view": "mini"
+    },
+    {
+      "task_key": "tv2v:Task_181",
+      "sample_id": "000001",
+      "source_sample_id": "Task_181_category_instance_counting_000003287",
+      "directory": "mini/tv2v/Task_181/Task_181_category_instance_counting_000003287",
+      "view": "mini"
+    },
+    {
+      "task_key": "tv2v:Task_182",
+      "sample_id": "000001",
+      "source_sample_id": "Task_182_first_frame_guided_single_object_video_segmentation_000004966",
+      "directory": "mini/tv2v/Task_182/Task_182_first_frame_guided_single_object_video_segmentation_000004966",
+      "view": "mini"
+    },
+    {
+      "task_key": "tv2v:Task_184",
+      "sample_id": "000001",
+      "source_sample_id": "Task_184_slam_loop_closure_detection_000000462",
+      "directory": "mini/tv2v/Task_184/Task_184_slam_loop_closure_detection_000000462",
+      "view": "mini"
+    },
+    {
+      "task_key": "tv2v:Task_194",
+      "sample_id": "000001",
+      "source_sample_id": "Task_194_tracking_error_correction_000001507",
+      "directory": "mini/tv2v/Task_194/Task_194_tracking_error_correction_000001507",
+      "view": "mini"
+    },
+    {
+      "task_key": "tv2v:Task_195",
+      "sample_id": "000001",
+      "source_sample_id": "Task_195_subject_auto_reframe_000002725",
+      "directory": "mini/tv2v/Task_195/Task_195_subject_auto_reframe_000002725",
+      "view": "mini"
+    },
+    {
+      "task_key": "tv2v:Task_197",
+      "sample_id": "000001",
+      "source_sample_id": "Task_197_temporal_auto_white_balance_pumping_correction_000004343",
+      "directory": "mini/tv2v/Task_197/Task_197_temporal_auto_white_balance_pumping_correction_000004343",
+      "view": "mini"
+    },
+    {
+      "task_key": "tv2v:Task_198",
+      "sample_id": "000001",
+      "source_sample_id": "Task_198_dashcam_video_super_resolution_000001859",
+      "directory": "mini/tv2v/Task_198/Task_198_dashcam_video_super_resolution_000001859",
+      "view": "mini"
+    },
+    {
+      "task_key": "tv2v:Task_199",
+      "sample_id": "000001",
+      "source_sample_id": "Task_199_dashcam_video_compression_artifact_removal_000040465",
+      "directory": "mini/tv2v/Task_199/Task_199_dashcam_video_compression_artifact_removal_000040465",
+      "view": "mini"
+    },
+    {
+      "task_key": "tv2v:Task_20",
+      "sample_id": "000001",
+      "source_sample_id": "Task_20_crowd_flow_direction_000000287",
+      "directory": "mini/tv2v/Task_20/Task_20_crowd_flow_direction_000000287",
+      "view": "mini"
+    },
+    {
+      "task_key": "tv2v:Task_23",
+      "sample_id": "000001",
+      "source_sample_id": "Task_23_video_outpainting_000165459",
+      "directory": "mini/tv2v/Task_23/Task_23_video_outpainting_000165459",
+      "view": "mini"
+    },
+    {
+      "task_key": "tv2v:Task_234",
+      "sample_id": "000001",
+      "source_sample_id": "Task_234_action_conditioned_continuation_000047585",
+      "directory": "mini/tv2v/Task_234/Task_234_action_conditioned_continuation_000047585",
+      "view": "mini"
+    },
+    {
+      "task_key": "tv2v:Task_238",
+      "sample_id": "000001",
+      "source_sample_id": "Task_238_doodle_stroke_order_reconstruction_000000697",
+      "directory": "mini/tv2v/Task_238/Task_238_doodle_stroke_order_reconstruction_000000697",
+      "view": "mini"
+    },
+    {
+      "task_key": "tv2v:Task_239",
+      "sample_id": "000001",
+      "source_sample_id": "Task_239_document_layout_role_visualization_000001094",
+      "directory": "mini/tv2v/Task_239/Task_239_document_layout_role_visualization_000001094",
+      "view": "mini"
+    },
+    {
+      "task_key": "tv2v:Task_242",
+      "sample_id": "000001",
+      "source_sample_id": "Task_242_radar_precipitation_nowcasting_000015028",
+      "directory": "mini/tv2v/Task_242/Task_242_radar_precipitation_nowcasting_000015028",
+      "view": "mini"
+    },
+    {
+      "task_key": "tv2v:Task_248",
+      "sample_id": "000001",
+      "source_sample_id": "Task_248_category_conditioned_multi_object_tracking_000000796",
+      "directory": "mini/tv2v/Task_248/Task_248_category_conditioned_multi_object_tracking_000000796",
+      "view": "mini"
+    },
+    {
+      "task_key": "tv2v:Task_252",
+      "sample_id": "000001",
+      "source_sample_id": "Task_252_vehicle_motion_state_annotation_000000849",
+      "directory": "mini/tv2v/Task_252/Task_252_vehicle_motion_state_annotation_000000849",
+      "view": "mini"
+    },
+    {
+      "task_key": "tv2v:Task_254",
+      "sample_id": "000001",
+      "source_sample_id": "Task_254_depth_map_video_rendering_000017835",
+      "directory": "mini/tv2v/Task_254/Task_254_depth_map_video_rendering_000017835",
+      "view": "mini"
+    },
+    {
+      "task_key": "tv2v:Task_255",
+      "sample_id": "000001",
+      "source_sample_id": "Task_255_vehicle_motion_state_annotation_000000488",
+      "directory": "mini/tv2v/Task_255/Task_255_vehicle_motion_state_annotation_000000488",
+      "view": "mini"
+    },
+    {
+      "task_key": "tv2v:Task_263",
+      "sample_id": "000001",
+      "source_sample_id": "Task_263_prompt_guided_single_object_3d_grounding_000000567",
+      "directory": "mini/tv2v/Task_263/Task_263_prompt_guided_single_object_3d_grounding_000000567",
+      "view": "mini"
+    },
+    {
+      "task_key": "tv2v:Task_264",
+      "sample_id": "000001",
+      "source_sample_id": "Task_264_robot_masked_action_visualization_000001843",
+      "directory": "mini/tv2v/Task_264/Task_264_robot_masked_action_visualization_000001843",
+      "view": "mini"
+    },
+    {
+      "task_key": "tv2v:Task_266",
+      "sample_id": "000001",
+      "source_sample_id": "Task_266_analog_head_switching_noise_correction_000000259",
+      "directory": "mini/tv2v/Task_266/Task_266_analog_head_switching_noise_correction_000000259",
+      "view": "mini"
+    },
+    {
+      "task_key": "tv2v:Task_271",
+      "sample_id": "000001",
+      "source_sample_id": "Task_271_visual_prompt_mask_propagation_000002586",
+      "directory": "mini/tv2v/Task_271/Task_271_visual_prompt_mask_propagation_000002586",
+      "view": "mini"
+    },
+    {
+      "task_key": "tv2v:Task_275",
+      "sample_id": "000001",
+      "source_sample_id": "Task_275_action_conditioned_bimanual_manipulation_video_continuation_000000235",
+      "directory": "mini/tv2v/Task_275/Task_275_action_conditioned_bimanual_manipulation_video_continuation_000000235",
+      "view": "mini"
+    },
+    {
+      "task_key": "tv2v:Task_276",
+      "sample_id": "000001",
+      "source_sample_id": "Task_276_video_scene_text_replacement_000000187",
+      "directory": "mini/tv2v/Task_276/Task_276_video_scene_text_replacement_000000187",
+      "view": "mini"
+    },
+    {
+      "task_key": "tv2v:Task_278",
+      "sample_id": "000001",
+      "source_sample_id": "Task_278_action-conditioned_gameplay_stutter_repair_001663412",
+      "directory": "mini/tv2v/Task_278/Task_278_action-conditioned_gameplay_stutter_repair_001663412",
+      "view": "mini"
+    },
+    {
+      "task_key": "tv2v:Task_285",
+      "sample_id": "000001",
+      "source_sample_id": "Task_285_segmentation_mask_correction_000003848",
+      "directory": "mini/tv2v/Task_285/Task_285_segmentation_mask_correction_000003848",
+      "view": "mini"
+    },
+    {
+      "task_key": "tv2v:Task_291",
+      "sample_id": "000001",
+      "source_sample_id": "task_291_19649",
+      "directory": "mini/tv2v/Task_291/task_291_19649",
+      "view": "mini"
+    },
+    {
+      "task_key": "tv2v:Task_296",
+      "sample_id": "000001",
+      "source_sample_id": "Task_296_sparse_frame_dance_motion_restoration_000096974",
+      "directory": "mini/tv2v/Task_296/Task_296_sparse_frame_dance_motion_restoration_000096974",
+      "view": "mini"
+    },
+    {
+      "task_key": "tv2v:Task_297",
+      "sample_id": "000001",
+      "source_sample_id": "Task_297_gaze_primed_hand_object_interaction_phase_visualization_000005223",
+      "directory": "mini/tv2v/Task_297/Task_297_gaze_primed_hand_object_interaction_phase_visualization_000005223",
+      "view": "mini"
+    },
+    {
+      "task_key": "tv2v:Task_298",
+      "sample_id": "000001",
+      "source_sample_id": "Task_298_droid_language_conditioned_robot_task_completion_000003356",
+      "directory": "mini/tv2v/Task_298/Task_298_droid_language_conditioned_robot_task_completion_000003356",
+      "view": "mini"
+    },
+    {
+      "task_key": "tv2v:Task_306",
+      "sample_id": "000001",
+      "source_sample_id": "Task_306_laser_reflection_path_prediction_000001033",
+      "directory": "mini/tv2v/Task_306/Task_306_laser_reflection_path_prediction_000001033",
+      "view": "mini"
+    },
+    {
+      "task_key": "tv2v:Task_307",
+      "sample_id": "000001",
+      "source_sample_id": "Task_307_point_trajectory_tracking_visualization_000009681",
+      "directory": "mini/tv2v/Task_307/Task_307_point_trajectory_tracking_visualization_000009681",
+      "view": "mini"
+    },
+    {
+      "task_key": "tv2v:Task_308",
+      "sample_id": "000001",
+      "source_sample_id": "Task_308_repetitive_action_counting_annotation_000000732",
+      "directory": "mini/tv2v/Task_308/Task_308_repetitive_action_counting_annotation_000000732",
+      "view": "mini"
+    },
+    {
+      "task_key": "tv2v:Task_309",
+      "sample_id": "000001",
+      "source_sample_id": "Task_309_video_object_relation_annotation_000004032",
+      "directory": "mini/tv2v/Task_309/Task_309_video_object_relation_annotation_000004032",
+      "view": "mini"
+    },
+    {
+      "task_key": "tv2v:Task_31",
+      "sample_id": "000001",
+      "source_sample_id": "Task_31_causal_completion_000005545",
+      "directory": "mini/tv2v/Task_31/Task_31_causal_completion_000005545",
+      "view": "mini"
+    },
+    {
+      "task_key": "tv2v:Task_314",
+      "sample_id": "000001",
+      "source_sample_id": "Task_314_multi_object_bin_custody_and_occupancy_visualization_000002908",
+      "directory": "mini/tv2v/Task_314/Task_314_multi_object_bin_custody_and_occupancy_visualization_000002908",
+      "view": "mini"
+    },
+    {
+      "task_key": "tv2v:Task_315",
+      "sample_id": "000001",
+      "source_sample_id": "Task_315_egocentric_amodal_object_pose_continuity_visualization_000000020",
+      "directory": "mini/tv2v/Task_315/Task_315_egocentric_amodal_object_pose_continuity_visualization_000000020",
+      "view": "mini"
+    },
+    {
+      "task_key": "tv2v:Task_316",
+      "sample_id": "000001",
+      "source_sample_id": "Task_316_bimanual_object_mesh_contact_state_visualization_000000530",
+      "directory": "mini/tv2v/Task_316/Task_316_bimanual_object_mesh_contact_state_visualization_000000530",
+      "view": "mini"
+    },
+    {
+      "task_key": "tv2v:Task_317",
+      "sample_id": "000001",
+      "source_sample_id": "Task_317_rgb_video_to_publisher_relative_depth_000003075_s0003",
+      "directory": "mini/tv2v/Task_317/Task_317_rgb_video_to_publisher_relative_depth_000003075_s0003",
+      "view": "mini"
+    },
+    {
+      "task_key": "tv2v:Task_318",
+      "sample_id": "000001",
+      "source_sample_id": "Task_318_clean_reference_guided_video_lens_flare_removal_000000646",
+      "directory": "mini/tv2v/Task_318/Task_318_clean_reference_guided_video_lens_flare_removal_000000646",
+      "view": "mini"
+    },
+    {
+      "task_key": "tv2v:Task_325",
+      "sample_id": "000001",
+      "source_sample_id": "Task_325_ditto_local_video_editing_000349202",
+      "directory": "mini/tv2v/Task_325/Task_325_ditto_local_video_editing_000349202",
+      "view": "mini"
+    },
+    {
+      "task_key": "tv2v:Task_327",
+      "sample_id": "000001",
+      "source_sample_id": "Task_327_video-delighting-material-recovery_000000229",
+      "directory": "mini/tv2v/Task_327/Task_327_video-delighting-material-recovery_000000229",
+      "view": "mini"
+    },
+    {
+      "task_key": "tv2v:Task_331",
+      "sample_id": "000001",
+      "source_sample_id": "Task_331_robot_tool_target_semantic_role_highlighting_000000584",
+      "directory": "mini/tv2v/Task_331/Task_331_robot_tool_target_semantic_role_highlighting_000000584",
+      "view": "mini"
+    },
+    {
+      "task_key": "tv2v:Task_332",
+      "sample_id": "000001",
+      "source_sample_id": "Task_332_raw_physics_video_to_goal_force_causal_overlay_visualization_000004178",
+      "directory": "mini/tv2v/Task_332/Task_332_raw_physics_video_to_goal_force_causal_overlay_visualization_000004178",
+      "view": "mini"
+    },
+    {
+      "task_key": "tv2v:Task_334",
+      "sample_id": "000001",
+      "source_sample_id": "Task_334_prompt_guided_single_view_multishot_recinematography_000002690",
+      "directory": "mini/tv2v/Task_334/Task_334_prompt_guided_single_view_multishot_recinematography_000002690",
+      "view": "mini"
+    },
+    {
+      "task_key": "tv2v:Task_335",
+      "sample_id": "000001",
+      "source_sample_id": "Task_335_tone_mapped_hdr_to_rich_color_short_exposure_rendering_000000287",
+      "directory": "mini/tv2v/Task_335/Task_335_tone_mapped_hdr_to_rich_color_short_exposure_rendering_000000287",
+      "view": "mini"
+    },
+    {
+      "task_key": "tv2v:Task_336",
+      "sample_id": "000001",
+      "source_sample_id": "Task_336_mask-guided_video_object_segmentation_000002069",
+      "directory": "mini/tv2v/Task_336/Task_336_mask-guided_video_object_segmentation_000002069",
+      "view": "mini"
+    },
+    {
+      "task_key": "tv2v:Task_34",
+      "sample_id": "000001",
+      "source_sample_id": "Task_34_motion_transfer_000000002",
+      "directory": "mini/tv2v/Task_34/Task_34_motion_transfer_000000002",
+      "view": "mini"
+    },
+    {
+      "task_key": "tv2v:Task_342",
+      "sample_id": "000001",
+      "source_sample_id": "Task_342_atmospheric_turbulence_restoration_001136000",
+      "directory": "mini/tv2v/Task_342/Task_342_atmospheric_turbulence_restoration_001136000",
+      "view": "mini"
+    },
+    {
+      "task_key": "tv2v:Task_347",
+      "sample_id": "000001",
+      "source_sample_id": "Task_347_temporal_road_structure_bev_reconstruction_000000258",
+      "directory": "mini/tv2v/Task_347/Task_347_temporal_road_structure_bev_reconstruction_000000258",
+      "view": "mini"
+    },
+    {
+      "task_key": "tv2v:Task_352",
+      "sample_id": "000001",
+      "source_sample_id": "Task_352_support_relation_loss_falling_onset_annotation_000000730",
+      "directory": "mini/tv2v/Task_352/Task_352_support_relation_loss_falling_onset_annotation_000000730",
+      "view": "mini"
+    },
+    {
+      "task_key": "tv2v:Task_353",
+      "sample_id": "000001",
+      "source_sample_id": "Task_353_domino_chain_trigger_order_reconstruction_000001564",
+      "directory": "mini/tv2v/Task_353/Task_353_domino_chain_trigger_order_reconstruction_000001564",
+      "view": "mini"
+    },
+    {
+      "task_key": "tv2v:Task_354",
+      "sample_id": "000001",
+      "source_sample_id": "Task_354_instruction_guided_video_editing_000382730",
+      "directory": "mini/tv2v/Task_354/Task_354_instruction_guided_video_editing_000382730",
+      "view": "mini"
+    },
+    {
+      "task_key": "tv2v:Task_355",
+      "sample_id": "000001",
+      "source_sample_id": "Task_355_reference_guided_isolated_sign_word_caption_overlay_000001620",
+      "directory": "mini/tv2v/Task_355/Task_355_reference_guided_isolated_sign_word_caption_overlay_000001620",
+      "view": "mini"
+    },
+    {
+      "task_key": "tv2v:Task_357",
+      "sample_id": "000001",
+      "source_sample_id": "Task_357_blind_bitstream_corrupted_video_recovery_000003956",
+      "directory": "mini/tv2v/Task_357/Task_357_blind_bitstream_corrupted_video_recovery_000003956",
+      "view": "mini"
+    },
+    {
+      "task_key": "tv2v:Task_36",
+      "sample_id": "000001",
+      "source_sample_id": "Task_36_thermal_video_000000018",
+      "directory": "mini/tv2v/Task_36/Task_36_thermal_video_000000018",
+      "view": "mini"
+    },
+    {
+      "task_key": "tv2v:Task_372",
+      "sample_id": "000001",
+      "source_sample_id": "Task_372_tartanground_front_rgb_to_fixed_scale_depth_colormap_000001864",
+      "directory": "mini/tv2v/Task_372/Task_372_tartanground_front_rgb_to_fixed_scale_depth_colormap_000001864",
+      "view": "mini"
+    },
+    {
+      "task_key": "tv2v:Task_373",
+      "sample_id": "000001",
+      "source_sample_id": "Task_373_synchronized_multiview_pinhole_to_robot_fisheye_video_synthesis_000871230",
+      "directory": "mini/tv2v/Task_373/Task_373_synchronized_multiview_pinhole_to_robot_fisheye_video_synthesis_000871230",
+      "view": "mini"
+    },
+    {
+      "task_key": "tv2v:Task_374",
+      "sample_id": "000001",
+      "source_sample_id": "Task_374_temporal_disocclusion_region_visualization_000005301",
+      "directory": "mini/tv2v/Task_374/Task_374_temporal_disocclusion_region_visualization_000005301",
+      "view": "mini"
+    },
+    {
+      "task_key": "tv2v:Task_376",
+      "sample_id": "000001",
+      "source_sample_id": "Task_376_era5_500hpa_geopotential_to_2m_temperature_translation_000002112",
+      "directory": "mini/tv2v/Task_376/Task_376_era5_500hpa_geopotential_to_2m_temperature_translation_000002112",
+      "view": "mini"
+    },
+    {
+      "task_key": "tv2v:Task_378",
+      "sample_id": "000001",
+      "source_sample_id": "Task_378_bounded_compression_degradation_video_restoration_000002749_segment_002",
+      "directory": "mini/tv2v/Task_378/Task_378_bounded_compression_degradation_video_restoration_000002749_segment_002",
+      "view": "mini"
+    },
+    {
+      "task_key": "tv2v:Task_380",
+      "sample_id": "000001",
+      "source_sample_id": "Task_380_dyadic_mouse_social_behavior_role_visualization_000001186",
+      "directory": "mini/tv2v/Task_380/Task_380_dyadic_mouse_social_behavior_role_visualization_000001186",
+      "view": "mini"
+    },
+    {
+      "task_key": "tv2v:Task_381",
+      "sample_id": "000001",
+      "source_sample_id": "Task_381_subject_aware_background_bokeh_editing_000000571",
+      "directory": "mini/tv2v/Task_381/Task_381_subject_aware_background_bokeh_editing_000000571",
+      "view": "mini"
+    },
+    {
+      "task_key": "tv2v:Task_395",
+      "sample_id": "000001",
+      "source_sample_id": "Task_395_robust_moving_foreground_segmentation_000001010",
+      "directory": "mini/tv2v/Task_395/Task_395_robust_moving_foreground_segmentation_000001010",
+      "view": "mini"
+    },
+    {
+      "task_key": "tv2v:Task_402",
+      "sample_id": "000001",
+      "source_sample_id": "Task_402_compositional_multi_instruction_video_editing_000139147",
+      "directory": "mini/tv2v/Task_402/Task_402_compositional_multi_instruction_video_editing_000139147",
+      "view": "mini"
+    },
+    {
+      "task_key": "tv2v:Task_406",
+      "sample_id": "000001",
+      "source_sample_id": "Task_406_paper_folding_punch_unfolding_000000653",
+      "directory": "mini/tv2v/Task_406/Task_406_paper_folding_punch_unfolding_000000653",
+      "view": "mini"
+    },
+    {
+      "task_key": "tv2v:Task_407",
+      "sample_id": "000001",
+      "source_sample_id": "Task_407_circuit_connectivity_reasoning_000005374",
+      "directory": "mini/tv2v/Task_407/Task_407_circuit_connectivity_reasoning_000005374",
+      "view": "mini"
+    },
+    {
+      "task_key": "tv2v:Task_408",
+      "sample_id": "000001",
+      "source_sample_id": "Task_408_buoyancy_float_sink_prediction_000004820",
+      "directory": "mini/tv2v/Task_408/Task_408_buoyancy_float_sink_prediction_000004820",
+      "view": "mini"
+    },
+    {
+      "task_key": "tv2v:Task_409",
+      "sample_id": "000001",
+      "source_sample_id": "Task_409_communicating_vessels_water_level_000009627",
+      "directory": "mini/tv2v/Task_409/Task_409_communicating_vessels_water_level_000009627",
+      "view": "mini"
+    },
+    {
+      "task_key": "tv2v:Task_414",
+      "sample_id": "000001",
+      "source_sample_id": "epose_cracker_box_cheese_t_01_ll_0973_1053",
+      "directory": "mini/tv2v/Task_414/epose_cracker_box_cheese_t_01_ll_0973_1053",
+      "view": "mini"
+    },
+    {
+      "task_key": "tv2v:Task_418",
+      "sample_id": "000001",
+      "source_sample_id": "Task_418_daytime_visible_to_clean_longwave_infrared_translation_000000974",
+      "directory": "mini/tv2v/Task_418/Task_418_daytime_visible_to_clean_longwave_infrared_translation_000000974",
+      "view": "mini"
+    },
+    {
+      "task_key": "tv2v:Task_419",
+      "sample_id": "000001",
+      "source_sample_id": "Task_419_mrms_radar_precipitation_nowcasting_000000012",
+      "directory": "mini/tv2v/Task_419/Task_419_mrms_radar_precipitation_nowcasting_000000012",
+      "view": "mini"
+    },
+    {
+      "task_key": "tv2v:Task_420",
+      "sample_id": "000001",
+      "source_sample_id": "Task_420_rgb_to_event_camera_motion_translation_000000511",
+      "directory": "mini/tv2v/Task_420/Task_420_rgb_to_event_camera_motion_translation_000000511",
+      "view": "mini"
+    },
+    {
+      "task_key": "tv2v:Task_421",
+      "sample_id": "000001",
+      "source_sample_id": "Task_421_synchronized_top_to_wrist_garment_manipulation_view_translation_000000677",
+      "directory": "mini/tv2v/Task_421/Task_421_synchronized_top_to_wrist_garment_manipulation_view_translation_000000677",
+      "view": "mini"
+    },
+    {
+      "task_key": "tv2v:Task_423",
+      "sample_id": "000001",
+      "source_sample_id": "Task_423_humanoid_foot_contact_slip_visualization_000005989",
+      "directory": "mini/tv2v/Task_423/Task_423_humanoid_foot_contact_slip_visualization_000005989",
+      "view": "mini"
+    },
+    {
+      "task_key": "tv2v:Task_424",
+      "sample_id": "000001",
+      "source_sample_id": "Task_424_dynamic_snow_video_removal_000000013",
+      "directory": "mini/tv2v/Task_424/Task_424_dynamic_snow_video_removal_000000013",
+      "view": "mini"
+    },
+    {
+      "task_key": "tv2v:Task_425",
+      "sample_id": "000001",
+      "source_sample_id": "Task_425_thermal_to_visible_rgb_video_translation_000000250",
+      "directory": "mini/tv2v/Task_425/Task_425_thermal_to_visible_rgb_video_translation_000000250",
+      "view": "mini"
+    },
+    {
+      "task_key": "tv2v:Task_428",
+      "sample_id": "000001",
+      "source_sample_id": "Task_428_same_time_background_and_scenery_replacement_000000064",
+      "directory": "mini/tv2v/Task_428/Task_428_same_time_background_and_scenery_replacement_000000064",
+      "view": "mini"
+    },
+    {
+      "task_key": "tv2v:Task_431",
+      "sample_id": "000001",
+      "source_sample_id": "Task_431_egocentric_gaze_scanpath_state_reconstruction_000020599",
+      "directory": "mini/tv2v/Task_431/Task_431_egocentric_gaze_scanpath_state_reconstruction_000020599",
+      "view": "mini"
+    },
+    {
+      "task_key": "tv2v:Task_440",
+      "sample_id": "000001",
+      "source_sample_id": "Task_440_deformable_object_strain_visualization_000002069",
+      "directory": "mini/tv2v/Task_440/Task_440_deformable_object_strain_visualization_000002069",
+      "view": "mini"
+    },
+    {
+      "task_key": "tv2v:Task_446",
+      "sample_id": "000001",
+      "source_sample_id": "Task_446_instruction_guided_season_environment_editing_000002531",
+      "directory": "mini/tv2v/Task_446/Task_446_instruction_guided_season_environment_editing_000002531",
+      "view": "mini"
+    },
+    {
+      "task_key": "tv2v:Task_454",
+      "sample_id": "000001",
+      "source_sample_id": "Task_454_libero_language_conditioned_video_continuation_000001536",
+      "directory": "mini/tv2v/Task_454/Task_454_libero_language_conditioned_video_continuation_000001536",
+      "view": "mini"
+    },
+    {
+      "task_key": "tv2v:Task_457",
+      "sample_id": "000001",
+      "source_sample_id": "Task_457_clevrer_counterfactual_event_visualization_000005444",
+      "directory": "mini/tv2v/Task_457/Task_457_clevrer_counterfactual_event_visualization_000005444",
+      "view": "mini"
+    },
+    {
+      "task_key": "tv2v:Task_47",
+      "sample_id": "000001",
+      "source_sample_id": "Task_47_depth_estimation_000003923",
+      "directory": "mini/tv2v/Task_47/Task_47_depth_estimation_000003923",
+      "view": "mini"
+    },
+    {
+      "task_key": "tv2v:Task_471",
+      "sample_id": "000001",
+      "source_sample_id": "Task_471_moving_cable_motion_segmentation_000000223",
+      "directory": "mini/tv2v/Task_471/Task_471_moving_cable_motion_segmentation_000000223",
+      "view": "mini"
+    },
+    {
+      "task_key": "tv2v:Task_48",
+      "sample_id": "000001",
+      "source_sample_id": "Task_48_rehabilitation_action_assessment_000000039",
+      "directory": "mini/tv2v/Task_48/Task_48_rehabilitation_action_assessment_000000039",
+      "view": "mini"
+    },
+    {
+      "task_key": "tv2v:Task_484",
+      "sample_id": "000001",
+      "source_sample_id": "Task_484_accelerated_cardiac_cine_mri_reconstruction_000000113",
+      "directory": "mini/tv2v/Task_484/Task_484_accelerated_cardiac_cine_mri_reconstruction_000000113",
+      "view": "mini"
+    },
+    {
+      "task_key": "tv2v:Task_493",
+      "sample_id": "000001",
+      "source_sample_id": "Task_493_000844",
+      "directory": "mini/tv2v/Task_493/Task_493_000844",
+      "view": "mini"
+    },
+    {
+      "task_key": "tv2v:Task_495",
+      "sample_id": "000001",
+      "source_sample_id": "Task_495_synthetic_room_camera_history_to_immediate_future_video_000097846",
+      "directory": "mini/tv2v/Task_495/Task_495_synthetic_room_camera_history_to_immediate_future_video_000097846",
+      "view": "mini"
+    },
+    {
+      "task_key": "tv2v:Task_496",
+      "sample_id": "000001",
+      "source_sample_id": "Task_496_locomotion_rgb_history_to_immediate_future_video_000115505",
+      "directory": "mini/tv2v/Task_496/Task_496_locomotion_rgb_history_to_immediate_future_video_000115505",
+      "view": "mini"
+    },
+    {
+      "task_key": "tv2v:Task_502",
+      "sample_id": "000001",
+      "source_sample_id": "Task_502_tartanair_depth_heatmap_overlay_editing_000000018",
+      "directory": "mini/tv2v/Task_502/Task_502_tartanair_depth_heatmap_overlay_editing_000000018",
+      "view": "mini"
+    },
+    {
+      "task_key": "tv2v:Task_504",
+      "sample_id": "000001",
+      "source_sample_id": "Task_504_accident_driver_attention_prediction_000001228",
+      "directory": "mini/tv2v/Task_504/Task_504_accident_driver_attention_prediction_000001228",
+      "view": "mini"
+    },
+    {
+      "task_key": "tv2v:Task_505",
+      "sample_id": "000001",
+      "source_sample_id": "Task_505_collision_event_causal_annotation_000005022",
+      "directory": "mini/tv2v/Task_505/Task_505_collision_event_causal_annotation_000005022",
+      "view": "mini"
+    },
+    {
+      "task_key": "tv2v:Task_507",
+      "sample_id": "000001",
+      "source_sample_id": "Task_507_monocular_video_to_3d_human_mesh_recovery_000036332",
+      "directory": "mini/tv2v/Task_507/Task_507_monocular_video_to_3d_human_mesh_recovery_000036332",
+      "view": "mini"
+    },
+    {
+      "task_key": "tv2v:Task_531",
+      "sample_id": "000001",
+      "source_sample_id": "task531_1ab552abd34cbd25ad3e",
+      "directory": "mini/tv2v/Task_531/task531_1ab552abd34cbd25ad3e",
+      "view": "mini"
+    },
+    {
+      "task_key": "tv2v:Task_535",
+      "sample_id": "000001",
+      "source_sample_id": "Task_535_laparoscopic_surgical_smoke_removal_000000119",
+      "directory": "mini/tv2v/Task_535/Task_535_laparoscopic_surgical_smoke_removal_000000119",
+      "view": "mini"
+    },
+    {
+      "task_key": "tv2v:Task_549",
+      "sample_id": "000001",
+      "source_sample_id": "449_0811",
+      "directory": "mini/tv2v/Task_549/449_0811",
+      "view": "mini"
+    },
+    {
+      "task_key": "tv2v:Task_557",
+      "sample_id": "000001",
+      "source_sample_id": "Task_557_camouflaged_animal_bbox_motion_state_visualization_000000121",
+      "directory": "mini/tv2v/Task_557/Task_557_camouflaged_animal_bbox_motion_state_visualization_000000121",
+      "view": "mini"
+    },
+    {
+      "task_key": "tv2v:Task_577",
+      "sample_id": "000001",
+      "source_sample_id": "Task_577_wild_sdg_synthetic_rgb_to_publisher_depth_pseudolabel_video_000407565",
+      "directory": "mini/tv2v/Task_577/Task_577_wild_sdg_synthetic_rgb_to_publisher_depth_pseudolabel_video_000407565",
+      "view": "mini"
+    },
+    {
+      "task_key": "tv2v:Task_578",
+      "sample_id": "000001",
+      "source_sample_id": "Task_578_synthetic_human_rgb_to_publisher_2d_pose_projection_overlay_004001963",
+      "directory": "mini/tv2v/Task_578/Task_578_synthetic_human_rgb_to_publisher_2d_pose_projection_overlay_004001963",
+      "view": "mini"
+    },
+    {
+      "task_key": "tv2v:Task_580",
+      "sample_id": "000001",
+      "source_sample_id": "Task_580_sim_018619",
+      "directory": "mini/tv2v/Task_580/Task_580_sim_018619",
+      "view": "mini"
+    },
+    {
+      "task_key": "tv2v:Task_585",
+      "sample_id": "000001",
+      "source_sample_id": "Task_585_laia_trajectory_preserving_clear_to_hard_rain_driving_translation_000003093",
+      "directory": "mini/tv2v/Task_585/Task_585_laia_trajectory_preserving_clear_to_hard_rain_driving_translation_000003093",
+      "view": "mini"
+    },
+    {
+      "task_key": "tv2v:Task_6",
+      "sample_id": "000001",
+      "source_sample_id": "Task_6_autonomous_driving_object_recognition_000000924",
+      "directory": "mini/tv2v/Task_6/Task_6_autonomous_driving_object_recognition_000000924",
+      "view": "mini"
+    },
+    {
+      "task_key": "tv2v:Task_615",
+      "sample_id": "000001",
+      "source_sample_id": "Task_615_video_gamma_transfer_mismatch_correction_000004250",
+      "directory": "mini/tv2v/Task_615/Task_615_video_gamma_transfer_mismatch_correction_000004250",
+      "view": "mini"
+    },
+    {
+      "task_key": "tv2v:Task_617",
+      "sample_id": "000001",
+      "source_sample_id": "Task_617_prompt_conditioned_analog_clock_time_shift_000001133",
+      "directory": "mini/tv2v/Task_617/Task_617_prompt_conditioned_analog_clock_time_shift_000001133",
+      "view": "mini"
+    },
+    {
+      "task_key": "tv2v:Task_62",
+      "sample_id": "000001",
+      "source_sample_id": "Task_62_video_depth_enhancement_000000404",
+      "directory": "mini/tv2v/Task_62/Task_62_video_depth_enhancement_000000404",
+      "view": "mini"
+    },
+    {
+      "task_key": "tv2v:Task_630",
+      "sample_id": "000001",
+      "source_sample_id": "Task_630_av2_rgb_to_dynamic_lidar_geometry_000002284",
+      "directory": "mini/tv2v/Task_630/Task_630_av2_rgb_to_dynamic_lidar_geometry_000002284",
+      "view": "mini"
+    },
+    {
+      "task_key": "tv2v:Task_639",
+      "sample_id": "000001",
+      "source_sample_id": "Task_639_first_frame_query_point_trajectory_visualization_000000233",
+      "directory": "mini/tv2v/Task_639/Task_639_first_frame_query_point_trajectory_visualization_000000233",
+      "view": "mini"
+    },
+    {
+      "task_key": "tv2v:Task_64",
+      "sample_id": "000001",
+      "source_sample_id": "Task_64_object_permanence_repair_000000742",
+      "directory": "mini/tv2v/Task_64/Task_64_object_permanence_repair_000000742",
+      "view": "mini"
+    },
+    {
+      "task_key": "tv2v:Task_647",
+      "sample_id": "000001",
+      "source_sample_id": "Task_647_road_pothole_binary_mask_video_segmentation_000000593",
+      "directory": "mini/tv2v/Task_647/Task_647_road_pothole_binary_mask_video_segmentation_000000593",
+      "view": "mini"
+    },
+    {
+      "task_key": "tv2v:Task_656",
+      "sample_id": "000001",
+      "source_sample_id": "Task_656_radial_chromatic_aberration_correction_000000722",
+      "directory": "mini/tv2v/Task_656/Task_656_radial_chromatic_aberration_correction_000000722",
+      "view": "mini"
+    },
+    {
+      "task_key": "tv2v:Task_662",
+      "sample_id": "000001",
+      "source_sample_id": "Task_662_contact_response_timing_repair_000000162",
+      "directory": "mini/tv2v/Task_662/Task_662_contact_response_timing_repair_000000162",
+      "view": "mini"
+    },
+    {
+      "task_key": "tv2v:Task_663",
+      "sample_id": "000001",
+      "source_sample_id": "Task_663_robot_trajectory_gap_completion_000007359",
+      "directory": "mini/tv2v/Task_663/Task_663_robot_trajectory_gap_completion_000007359",
+      "view": "mini"
+    },
+    {
+      "task_key": "tv2v:Task_670",
+      "sample_id": "000001",
+      "source_sample_id": "Task_670_textured_animation_to_skeletal_motion_visualization_000004207",
+      "directory": "mini/tv2v/Task_670/Task_670_textured_animation_to_skeletal_motion_visualization_000004207",
+      "view": "mini"
+    },
+    {
+      "task_key": "tv2v:Task_673",
+      "sample_id": "000001",
+      "source_sample_id": "Task_673_droid_local_temporal_corruption_restoration_000000739",
+      "directory": "mini/tv2v/Task_673/Task_673_droid_local_temporal_corruption_restoration_000000739",
+      "view": "mini"
+    },
+    {
+      "task_key": "tv2v:Task_674",
+      "sample_id": "000001",
+      "source_sample_id": "Task_674_robot_manipulation_local_temporal_corruption_restoration_000082995",
+      "directory": "mini/tv2v/Task_674/Task_674_robot_manipulation_local_temporal_corruption_restoration_000082995",
+      "view": "mini"
+    },
+    {
+      "task_key": "tv2v:Task_70",
+      "sample_id": "000001",
+      "source_sample_id": "Task_70_video_stabilization_000000667",
+      "directory": "mini/tv2v/Task_70/Task_70_video_stabilization_000000667",
+      "view": "mini"
+    },
+    {
+      "task_key": "tv2v:Task_9",
+      "sample_id": "000001",
+      "source_sample_id": "Task_9_old_film_restoration_000000132",
+      "directory": "mini/tv2v/Task_9/Task_9_old_film_restoration_000000132",
+      "view": "mini"
+    },
+    {
+      "task_key": "tv2v:Task_91",
+      "sample_id": "000001",
+      "source_sample_id": "Task_91_sparse_frame_motion_restoration_000000368",
+      "directory": "mini/tv2v/Task_91/Task_91_sparse_frame_motion_restoration_000000368",
+      "view": "mini"
+    }
+  ]
+}

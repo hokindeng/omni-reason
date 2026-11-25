@@ -1,0 +1,165 @@
+{
+  "schema_version": "task320-embodiment-roster/1",
+  "render_repository": "https://github.com/HandEdit/HandEdit",
+  "render_revision": "644557940e0bca000460da3a7bded1b93fb1e4a1",
+  "render_license_status": "not-declared",
+  "geometry_bundle_status": "pending-for-all-embodiments",
+  "embodiments": [
+    {
+      "id": "hand-only/rh56dfx",
+      "scope": "hand-only",
+      "aliases": ["rh56dfx", "rh56dfx ur5"],
+      "canonical_render_path": "reference/hand-only/RH56DFX.png"
+    },
+    {
+      "id": "hand-only/rh5dg2",
+      "scope": "hand-only",
+      "aliases": ["rh5dg2", "rh5dg2 ur5"],
+      "canonical_render_path": "reference/hand-only/RH5DG2.png"
+    },
+    {
+      "id": "hand-only/ability",
+      "scope": "hand-only",
+      "aliases": ["ability", "ability xarm7"],
+      "canonical_render_path": "reference/hand-only/ability.png"
+    },
+    {
+      "id": "hand-only/allegro",
+      "scope": "hand-only",
+      "aliases": ["allegro", "allegro panda"],
+      "canonical_render_path": "reference/hand-only/allegro.png"
+    },
+    {
+      "id": "hand-only/dexhand021",
+      "scope": "hand-only",
+      "aliases": ["dexhand021", "dexhand021 jaka"],
+      "canonical_render_path": "reference/hand-only/dexhand021.png"
+    },
+    {
+      "id": "hand-only/leap",
+      "scope": "hand-only",
+      "aliases": ["leap", "leap xarm7"],
+      "canonical_render_path": "reference/hand-only/leap.png"
+    },
+    {
+      "id": "hand-only/orcahand",
+      "scope": "hand-only",
+      "aliases": ["orca", "orca panda", "orcahand"],
+      "canonical_render_path": "reference/hand-only/orcahand.png"
+    },
+    {
+      "id": "hand-only/revo2",
+      "scope": "hand-only",
+      "aliases": ["revo2", "revo2 rm65"],
+      "canonical_render_path": "reference/hand-only/revo2.png"
+    },
+    {
+      "id": "hand-only/rohand",
+      "scope": "hand-only",
+      "aliases": ["rohand", "rohand rm75"],
+      "canonical_render_path": "reference/hand-only/rohand.png"
+    },
+    {
+      "id": "hand-only/schunk-svh",
+      "scope": "hand-only",
+      "aliases": ["schunk svh", "svh", "svh ur5"],
+      "canonical_render_path": "reference/hand-only/schunk(svh).png"
+    },
+    {
+      "id": "hand-only/shadow",
+      "scope": "hand-only",
+      "aliases": ["shadow", "shadow ur5"],
+      "canonical_render_path": "reference/hand-only/shadow.png"
+    },
+    {
+      "id": "hand-only/sharpa",
+      "scope": "hand-only",
+      "aliases": ["sharpa", "sharpa iiwa7"],
+      "canonical_render_path": "reference/hand-only/sharpa.png"
+    },
+    {
+      "id": "hand-only/wuji",
+      "scope": "hand-only",
+      "aliases": ["wuji", "wuji ur5"],
+      "canonical_render_path": "reference/hand-only/wuji.png"
+    },
+    {
+      "id": "hand-arm/jaka-zu7-dexhand021",
+      "scope": "hand-arm",
+      "aliases": ["dexhand021 jaka", "jaka zu7 dexhand021"],
+      "canonical_render_path": "reference/hand-arm/jaka_zu7+dexhand021.png"
+    },
+    {
+      "id": "hand-arm/kuka-sharpa",
+      "scope": "hand-arm",
+      "aliases": ["kuka sharpa", "sharpa iiwa7"],
+      "canonical_render_path": "reference/hand-arm/kuka+sharpa.png"
+    },
+    {
+      "id": "hand-arm/panda-allegro",
+      "scope": "hand-arm",
+      "aliases": ["allegro", "allegro panda", "panda allegro"],
+      "canonical_render_path": "reference/hand-arm/panda+allegro.png"
+    },
+    {
+      "id": "hand-arm/panda-orca",
+      "scope": "hand-arm",
+      "aliases": ["orca panda", "panda orca"],
+      "canonical_render_path": "reference/hand-arm/panda+orca.png"
+    },
+    {
+      "id": "hand-arm/rm65-brainco",
+      "scope": "hand-arm",
+      "aliases": ["brainco rm65", "revo2 rm65", "rm65 brainco"],
+      "canonical_render_path": "reference/hand-arm/rm_65+BrainCo.png"
+    },
+    {
+      "id": "hand-arm/rm75-rohand",
+      "scope": "hand-arm",
+      "aliases": ["rm75 rohand", "rohand rm75"],
+      "canonical_render_path": "reference/hand-arm/rm_75+rohand.png"
+    },
+    {
+      "id": "hand-arm/ur5-rh56dfx",
+      "scope": "hand-arm",
+      "aliases": ["rh56dfx ur5", "ur5 rh56dfx"],
+      "canonical_render_path": "reference/hand-arm/ur5+RH56DFX.png"
+    },
+    {
+      "id": "hand-arm/ur5-rh5dg2",
+      "scope": "hand-arm",
+      "aliases": ["rh5dg2 ur5", "ur5 rh5dg2"],
+      "canonical_render_path": "reference/hand-arm/ur5+RH5DG2.png"
+    },
+    {
+      "id": "hand-arm/ur5-schunk-hand",
+      "scope": "hand-arm",
+      "aliases": ["schunk hand ur5", "svh", "svh ur5"],
+      "canonical_render_path": "reference/hand-arm/ur5+schunk_hand.png"
+    },
+    {
+      "id": "hand-arm/ur5-shadow-hand",
+      "scope": "hand-arm",
+      "aliases": ["shadow", "shadow hand ur5", "shadow ur5", "ur5 shadow hand"],
+      "canonical_render_path": "reference/hand-arm/ur5+shadow_hand.png"
+    },
+    {
+      "id": "hand-arm/ur5-wuji",
+      "scope": "hand-arm",
+      "aliases": ["ur5 wuji", "wuji ur5"],
+      "canonical_render_path": "reference/hand-arm/ur5+wuji.png"
+    },
+    {
+      "id": "hand-arm/xarm-ability",
+      "scope": "hand-arm",
+      "aliases": ["ability xarm7", "xarm ability"],
+      "canonical_render_path": "reference/hand-arm/xarm+ability.png"
+    },
+    {
+      "id": "hand-arm/xarm-leap",
+      "scope": "hand-arm",
+      "aliases": ["leap xarm7", "xarm leap"],
+      "canonical_render_path": "reference/hand-arm/xarm+leap.png"
+    }
+  ]
+}

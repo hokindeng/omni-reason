@@ -1,0 +1,3 @@
+-r requirements.lock.txt
+
+# Runtime also requires Python 3.10+ and system FFmpeg/FFprobe.

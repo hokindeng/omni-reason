@@ -1,0 +1,82 @@
+{
+  "schema": "task255-accountable-source-review/1",
+  "task": {
+    "id": "Task_255",
+    "name": "vehicle_motion_state_annotation",
+    "modality": "v2v"
+  },
+  "reviewer": {
+    "role": "Owner Agent",
+    "identity": "Task_255 Owner Agent"
+  },
+  "reviewed_on": "2026-08-12",
+  "decision": "PASS",
+  "source_identity": {
+    "dataset": "nuScenes",
+    "release": "v1.0-trainval",
+    "channel": "CAM_FRONT",
+    "official_authenticated_download": true,
+    "raw_archive_count": 11,
+    "raw_archive_bytes": 177749788346,
+    "candidate_scenes": 850
+  },
+  "inspection_scope": {
+    "metadata_tables_and_annotation_statistics": "complete release audit",
+    "full_diagnostic_clips": [
+      "scene-0001",
+      "scene-0053"
+    ],
+    "direct_frame_locations": [
+      "singapore-onenorth",
+      "boston-seaport"
+    ],
+    "direct_frame_conditions": [
+      "construction and large near vehicles",
+      "dense moving traffic",
+      "sparse traffic",
+      "vehicle entry and exit",
+      "pedestrians and public street activity"
+    ]
+  },
+  "findings": {
+    "structure_matches_documentation": true,
+    "annotations_and_pairing_understood": true,
+    "units_time_viewpoint_and_calibration_understood": true,
+    "target_is_deterministically_derivable": true,
+    "source_quality_sufficient_for_task": true,
+    "learned_model_required_for_target_generation": false,
+    "known_defects_preserved": [
+      "official velocity is unavailable at 2105 vehicle annotations",
+      "2 Hz annotations cannot encode nonlinear motion inside each 0.5 second interval",
+      "projected 3D boxes may include occluded vehicle geometry"
+    ]
+  },
+  "license": {
+    "terms": "CC BY-NC-SA 4.0 plus Motional Dataset Terms",
+    "terms_last_updated": "2021-11-16",
+    "noncommercial_only": true,
+    "attribution_required": true,
+    "share_alike_required_for_adapted_material": true,
+    "no_endorsement_or_affiliation_claim": true,
+    "commercial_use_cleared": false
+  },
+  "privacy": {
+    "observed_risks": [
+      "public-road pedestrians and bystanders",
+      "faces may be visible",
+      "vehicle license plates may be visible",
+      "location and street-scene context remain visible"
+    ],
+    "pipeline_adds_personal_data": false,
+    "source_pixels_are_preserved_outside_overlays": true,
+    "deidentified": false,
+    "disposition": "accepted_for_noncommercial_task_and_public_gate_review_with_explicit_notice",
+    "controls": [
+      "do not claim that source or target media is deidentified",
+      "publish attribution, source terms, and privacy warning with review evidence",
+      "do not expose credentials or authenticated download state",
+      "honor the Motional privacy and takedown process"
+    ]
+  },
+  "gate_effect": "Source review is complete; this record is not Gate B or Gate C approval."
+}

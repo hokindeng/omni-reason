@@ -1,0 +1,282 @@
+{
+  "binding_note": "Formal Raw binding still requires downloaded SHA-256 plus canonical S3 VersionId/ETag/readback; upstream HEAD ETags are not substituted for them.",
+  "dataset_revision": "388faf9c800568cfc6828fa47e063f8369397eb3",
+  "object_count": 24,
+  "objects": [
+    {
+      "accept_ranges": "bytes",
+      "bytes": 1804092654,
+      "content_type": "application/zip",
+      "etag": "a0d765af1e0dbe68587a1c25ab4ad2f584e87675f6a5ed42d79c940290c17d90",
+      "modality": "rgb",
+      "official_url": "https://huggingface.co/datasets/theairlabcmu/TartanGround/resolve/388faf9c800568cfc6828fa47e063f8369397eb3/ConstructionSite/Data_diff/P1000/image_lcam_front.zip?download=true",
+      "relative_path": "ConstructionSite/Data_diff/P1000/image_lcam_front.zip",
+      "resolved_host": "us.aws.cdn.hf.co",
+      "source_identity": "ConstructionSite/Data_diff/P1000"
+    },
+    {
+      "accept_ranges": "bytes",
+      "bytes": 728619793,
+      "content_type": "application/zip",
+      "etag": "34223927bd1997becac2da013bc645c07dcb7667f2cbfe744c5e8dee8dc5a32d",
+      "modality": "depth",
+      "official_url": "https://huggingface.co/datasets/theairlabcmu/TartanGround/resolve/388faf9c800568cfc6828fa47e063f8369397eb3/ConstructionSite/Data_diff/P1000/depth_lcam_front.zip?download=true",
+      "relative_path": "ConstructionSite/Data_diff/P1000/depth_lcam_front.zip",
+      "resolved_host": "us.aws.cdn.hf.co",
+      "source_identity": "ConstructionSite/Data_diff/P1000"
+    },
+    {
+      "accept_ranges": "bytes",
+      "bytes": 5490459,
+      "content_type": "application/zip",
+      "etag": "a80f13a2365aa982ba8161d02c15c934b59ca16d065c35a4eee56989d445983c",
+      "modality": "metadata",
+      "official_url": "https://huggingface.co/datasets/theairlabcmu/TartanGround/resolve/388faf9c800568cfc6828fa47e063f8369397eb3/ConstructionSite/Data_diff/P1000/metadata.zip?download=true",
+      "relative_path": "ConstructionSite/Data_diff/P1000/metadata.zip",
+      "resolved_host": "us.aws.cdn.hf.co",
+      "source_identity": "ConstructionSite/Data_diff/P1000"
+    },
+    {
+      "accept_ranges": "bytes",
+      "bytes": 1987191758,
+      "content_type": "application/zip",
+      "etag": "3c200fa87b8694b77301ef68d62d03518e6f6bacff0a826c0ccff5bce99be9f0",
+      "modality": "rgb",
+      "official_url": "https://huggingface.co/datasets/theairlabcmu/TartanGround/resolve/388faf9c800568cfc6828fa47e063f8369397eb3/Hospital/Data_diff/P1004/image_lcam_front.zip?download=true",
+      "relative_path": "Hospital/Data_diff/P1004/image_lcam_front.zip",
+      "resolved_host": "us.aws.cdn.hf.co",
+      "source_identity": "Hospital/Data_diff/P1004"
+    },
+    {
+      "accept_ranges": "bytes",
+      "bytes": 803632871,
+      "content_type": "application/zip",
+      "etag": "87b5bfd091709d73b262158a216c13bdd0742cff3a2cf4c0ad008d5deb7ab274",
+      "modality": "depth",
+      "official_url": "https://huggingface.co/datasets/theairlabcmu/TartanGround/resolve/388faf9c800568cfc6828fa47e063f8369397eb3/Hospital/Data_diff/P1004/depth_lcam_front.zip?download=true",
+      "relative_path": "Hospital/Data_diff/P1004/depth_lcam_front.zip",
+      "resolved_host": "us.aws.cdn.hf.co",
+      "source_identity": "Hospital/Data_diff/P1004"
+    },
+    {
+      "accept_ranges": "bytes",
+      "bytes": 7998115,
+      "content_type": "application/zip",
+      "etag": "fb2295454786a236cb85d09c2d85bc99238ee500542d2d9321374096abe55a7f",
+      "modality": "metadata",
+      "official_url": "https://huggingface.co/datasets/theairlabcmu/TartanGround/resolve/388faf9c800568cfc6828fa47e063f8369397eb3/Hospital/Data_diff/P1004/metadata.zip?download=true",
+      "relative_path": "Hospital/Data_diff/P1004/metadata.zip",
+      "resolved_host": "us.aws.cdn.hf.co",
+      "source_identity": "Hospital/Data_diff/P1004"
+    },
+    {
+      "accept_ranges": "bytes",
+      "bytes": 653941788,
+      "content_type": "application/zip",
+      "etag": "0cc73f9c5ac4056fb4521128c1bc618adbbabee842f1ffb94fd982b86b53729d",
+      "modality": "rgb",
+      "official_url": "https://huggingface.co/datasets/theairlabcmu/TartanGround/resolve/388faf9c800568cfc6828fa47e063f8369397eb3/Office/Data_omni/P0003/image_lcam_front.zip?download=true",
+      "relative_path": "Office/Data_omni/P0003/image_lcam_front.zip",
+      "resolved_host": "us.aws.cdn.hf.co",
+      "source_identity": "Office/Data_omni/P0003"
+    },
+    {
+      "accept_ranges": "bytes",
+      "bytes": 234492407,
+      "content_type": "application/zip",
+      "etag": "e95bbb2b42d5d4149bf9d8a7b18d671335cfbeeeedc22ae8bcafe792c1b811e5",
+      "modality": "depth",
+      "official_url": "https://huggingface.co/datasets/theairlabcmu/TartanGround/resolve/388faf9c800568cfc6828fa47e063f8369397eb3/Office/Data_omni/P0003/depth_lcam_front.zip?download=true",
+      "relative_path": "Office/Data_omni/P0003/depth_lcam_front.zip",
+      "resolved_host": "us.aws.cdn.hf.co",
+      "source_identity": "Office/Data_omni/P0003"
+    },
+    {
+      "accept_ranges": "bytes",
+      "bytes": 3290791,
+      "content_type": "application/zip",
+      "etag": "ceb90b4f8ae1a698ca6ec10031d025ea6733220ec9cf0313fae4132813edc372",
+      "modality": "metadata",
+      "official_url": "https://huggingface.co/datasets/theairlabcmu/TartanGround/resolve/388faf9c800568cfc6828fa47e063f8369397eb3/Office/Data_omni/P0003/metadata.zip?download=true",
+      "relative_path": "Office/Data_omni/P0003/metadata.zip",
+      "resolved_host": "us.aws.cdn.hf.co",
+      "source_identity": "Office/Data_omni/P0003"
+    },
+    {
+      "accept_ranges": "bytes",
+      "bytes": 3373404539,
+      "content_type": "application/zip",
+      "etag": "a72c7cef3a377852597a4bfe977e6bc0a95a91bf494bd8b450d920b67ee7723f",
+      "modality": "rgb",
+      "official_url": "https://huggingface.co/datasets/theairlabcmu/TartanGround/resolve/388faf9c800568cfc6828fa47e063f8369397eb3/NordicHarbor/Data_diff/P1002/image_lcam_front.zip?download=true",
+      "relative_path": "NordicHarbor/Data_diff/P1002/image_lcam_front.zip",
+      "resolved_host": "us.aws.cdn.hf.co",
+      "source_identity": "NordicHarbor/Data_diff/P1002"
+    },
+    {
+      "accept_ranges": "bytes",
+      "bytes": 1285844030,
+      "content_type": "application/zip",
+      "etag": "78eace057b00ea556ea339cce2d5c05379b80a28a63995513d3391d9385712ee",
+      "modality": "depth",
+      "official_url": "https://huggingface.co/datasets/theairlabcmu/TartanGround/resolve/388faf9c800568cfc6828fa47e063f8369397eb3/NordicHarbor/Data_diff/P1002/depth_lcam_front.zip?download=true",
+      "relative_path": "NordicHarbor/Data_diff/P1002/depth_lcam_front.zip",
+      "resolved_host": "us.aws.cdn.hf.co",
+      "source_identity": "NordicHarbor/Data_diff/P1002"
+    },
+    {
+      "accept_ranges": "bytes",
+      "bytes": 10578178,
+      "content_type": "application/zip",
+      "etag": "2a58736c1eb257b6a3b1c65754e6a3a8ae83361545dcf0a161978b62b41ae63e",
+      "modality": "metadata",
+      "official_url": "https://huggingface.co/datasets/theairlabcmu/TartanGround/resolve/388faf9c800568cfc6828fa47e063f8369397eb3/NordicHarbor/Data_diff/P1002/metadata.zip?download=true",
+      "relative_path": "NordicHarbor/Data_diff/P1002/metadata.zip",
+      "resolved_host": "us.aws.cdn.hf.co",
+      "source_identity": "NordicHarbor/Data_diff/P1002"
+    },
+    {
+      "accept_ranges": "bytes",
+      "bytes": 827525600,
+      "content_type": "application/zip",
+      "etag": "f4a479c2a995f5e510e28ba76e125e2807d9434317a8aee5605ed7cffce9af14",
+      "modality": "rgb",
+      "official_url": "https://huggingface.co/datasets/theairlabcmu/TartanGround/resolve/388faf9c800568cfc6828fa47e063f8369397eb3/MiddleEast/Data_diff/P1000/image_lcam_front.zip?download=true",
+      "relative_path": "MiddleEast/Data_diff/P1000/image_lcam_front.zip",
+      "resolved_host": "us.aws.cdn.hf.co",
+      "source_identity": "MiddleEast/Data_diff/P1000"
+    },
+    {
+      "accept_ranges": "bytes",
+      "bytes": 348038075,
+      "content_type": "application/zip",
+      "etag": "4ba2dce90c4fce6b66902ec09dc4a83b07e7b52087efad63db1a2d231c3963f3",
+      "modality": "depth",
+      "official_url": "https://huggingface.co/datasets/theairlabcmu/TartanGround/resolve/388faf9c800568cfc6828fa47e063f8369397eb3/MiddleEast/Data_diff/P1000/depth_lcam_front.zip?download=true",
+      "relative_path": "MiddleEast/Data_diff/P1000/depth_lcam_front.zip",
+      "resolved_host": "us.aws.cdn.hf.co",
+      "source_identity": "MiddleEast/Data_diff/P1000"
+    },
+    {
+      "accept_ranges": "bytes",
+      "bytes": 2910025,
+      "content_type": "application/zip",
+      "etag": "32ed716d751c04b96e2770bec6cbef5707f8e53ac9e3dd5a17e84af077c83805",
+      "modality": "metadata",
+      "official_url": "https://huggingface.co/datasets/theairlabcmu/TartanGround/resolve/388faf9c800568cfc6828fa47e063f8369397eb3/MiddleEast/Data_diff/P1000/metadata.zip?download=true",
+      "relative_path": "MiddleEast/Data_diff/P1000/metadata.zip",
+      "resolved_host": "us.aws.cdn.hf.co",
+      "source_identity": "MiddleEast/Data_diff/P1000"
+    },
+    {
+      "accept_ranges": "bytes",
+      "bytes": 3471903578,
+      "content_type": "application/zip",
+      "etag": "0fbbea1835b3a206a4ffaed494cf14f7bbeba8087611626e37b84e33469ba731",
+      "modality": "rgb",
+      "official_url": "https://huggingface.co/datasets/theairlabcmu/TartanGround/resolve/388faf9c800568cfc6828fa47e063f8369397eb3/ForestEnv/Data_omni/P0010/image_lcam_front.zip?download=true",
+      "relative_path": "ForestEnv/Data_omni/P0010/image_lcam_front.zip",
+      "resolved_host": "us.aws.cdn.hf.co",
+      "source_identity": "ForestEnv/Data_omni/P0010"
+    },
+    {
+      "accept_ranges": "bytes",
+      "bytes": 2235120927,
+      "content_type": "application/zip",
+      "etag": "c3bfb0d3246bca5d26dc31ababdd517739d3a839654c52d6a2e8d01def85aecf",
+      "modality": "depth",
+      "official_url": "https://huggingface.co/datasets/theairlabcmu/TartanGround/resolve/388faf9c800568cfc6828fa47e063f8369397eb3/ForestEnv/Data_omni/P0010/depth_lcam_front.zip?download=true",
+      "relative_path": "ForestEnv/Data_omni/P0010/depth_lcam_front.zip",
+      "resolved_host": "us.aws.cdn.hf.co",
+      "source_identity": "ForestEnv/Data_omni/P0010"
+    },
+    {
+      "accept_ranges": "bytes",
+      "bytes": 8523137,
+      "content_type": "application/zip",
+      "etag": "030f6de3018be24dffd3799413b4627e4cae1f982e6c1d1e3446b4172df265f6",
+      "modality": "metadata",
+      "official_url": "https://huggingface.co/datasets/theairlabcmu/TartanGround/resolve/388faf9c800568cfc6828fa47e063f8369397eb3/ForestEnv/Data_omni/P0010/metadata.zip?download=true",
+      "relative_path": "ForestEnv/Data_omni/P0010/metadata.zip",
+      "resolved_host": "us.aws.cdn.hf.co",
+      "source_identity": "ForestEnv/Data_omni/P0010"
+    },
+    {
+      "accept_ranges": "bytes",
+      "bytes": 420769162,
+      "content_type": "application/zip",
+      "etag": "6b5292e5d7198b9cb826cd0dcf35166ef37b3d754bb79f874957b4e3dd370154",
+      "modality": "rgb",
+      "official_url": "https://huggingface.co/datasets/theairlabcmu/TartanGround/resolve/388faf9c800568cfc6828fa47e063f8369397eb3/HQWesternSaloon/Data_omni/P0002/image_lcam_front.zip?download=true",
+      "relative_path": "HQWesternSaloon/Data_omni/P0002/image_lcam_front.zip",
+      "resolved_host": "us.aws.cdn.hf.co",
+      "source_identity": "HQWesternSaloon/Data_omni/P0002"
+    },
+    {
+      "accept_ranges": "bytes",
+      "bytes": 237833117,
+      "content_type": "application/zip",
+      "etag": "cd946c2fd9e8e1c6b29f42741273ac17f5fed8d1642b8a208facaaa707da3371",
+      "modality": "depth",
+      "official_url": "https://huggingface.co/datasets/theairlabcmu/TartanGround/resolve/388faf9c800568cfc6828fa47e063f8369397eb3/HQWesternSaloon/Data_omni/P0002/depth_lcam_front.zip?download=true",
+      "relative_path": "HQWesternSaloon/Data_omni/P0002/depth_lcam_front.zip",
+      "resolved_host": "us.aws.cdn.hf.co",
+      "source_identity": "HQWesternSaloon/Data_omni/P0002"
+    },
+    {
+      "accept_ranges": "bytes",
+      "bytes": 1775009,
+      "content_type": "application/zip",
+      "etag": "d620cb1af957f7b74cc86fa8968820693f98989d69489c42d45f55ea0a6db1f0",
+      "modality": "metadata",
+      "official_url": "https://huggingface.co/datasets/theairlabcmu/TartanGround/resolve/388faf9c800568cfc6828fa47e063f8369397eb3/HQWesternSaloon/Data_omni/P0002/metadata.zip?download=true",
+      "relative_path": "HQWesternSaloon/Data_omni/P0002/metadata.zip",
+      "resolved_host": "us.aws.cdn.hf.co",
+      "source_identity": "HQWesternSaloon/Data_omni/P0002"
+    },
+    {
+      "accept_ranges": "bytes",
+      "bytes": 4237107022,
+      "content_type": "application/zip",
+      "etag": "4a18da3cd6f7ed99fac03ee9187af6756f5fe8b964d2e86ff9193d6d2d3365ce",
+      "modality": "rgb",
+      "official_url": "https://huggingface.co/datasets/theairlabcmu/TartanGround/resolve/388faf9c800568cfc6828fa47e063f8369397eb3/GreatMarsh/Data_diff/P1001/image_lcam_front.zip?download=true",
+      "relative_path": "GreatMarsh/Data_diff/P1001/image_lcam_front.zip",
+      "resolved_host": "us.aws.cdn.hf.co",
+      "source_identity": "GreatMarsh/Data_diff/P1001"
+    },
+    {
+      "accept_ranges": "bytes",
+      "bytes": 2897174252,
+      "content_type": "application/zip",
+      "etag": "72c72b1dc0bbda5bace5835539fd4f68c55faebb1eb697a98bc5f23e982ea50a",
+      "modality": "depth",
+      "official_url": "https://huggingface.co/datasets/theairlabcmu/TartanGround/resolve/388faf9c800568cfc6828fa47e063f8369397eb3/GreatMarsh/Data_diff/P1001/depth_lcam_front.zip?download=true",
+      "relative_path": "GreatMarsh/Data_diff/P1001/depth_lcam_front.zip",
+      "resolved_host": "us.aws.cdn.hf.co",
+      "source_identity": "GreatMarsh/Data_diff/P1001"
+    },
+    {
+      "accept_ranges": "bytes",
+      "bytes": 14410850,
+      "content_type": "application/zip",
+      "etag": "b4f9c5e9b61c8a2aff57ceb3ba78cedae05cd6509aa85837dd0fb3a11975fa39",
+      "modality": "metadata",
+      "official_url": "https://huggingface.co/datasets/theairlabcmu/TartanGround/resolve/388faf9c800568cfc6828fa47e063f8369397eb3/GreatMarsh/Data_diff/P1001/metadata.zip?download=true",
+      "relative_path": "GreatMarsh/Data_diff/P1001/metadata.zip",
+      "resolved_host": "us.aws.cdn.hf.co",
+      "source_identity": "GreatMarsh/Data_diff/P1001"
+    }
+  ],
+  "plan_sha256": "2c4c54039f82a1885aa2d51b34a5cdebb44b0795ea91a68b08fcc473dd6a0eab",
+  "raw_prefix": "s3://__OMNI_TV2V_BUCKET__/raw/taxonomy/Task_374_temporal_disocclusion_region_visualization_data-pipeline/",
+  "schema": "task374-gate-b-raw-plan/1",
+  "selection_sha256": "e03e258557007b0caeaefa4ecec09ec39924a35cfe98a728960a2c27c0efb9f8",
+  "source_trajectory_count": 8,
+  "status": "PRE_DOWNLOAD_HEAD_INVENTORY_NOT_CANONICAL_RAW_BINDING",
+  "task": {
+    "id": "Task_374",
+    "name": "temporal_disocclusion_region_visualization"
+  },
+  "total_bytes": 25601668137
+}

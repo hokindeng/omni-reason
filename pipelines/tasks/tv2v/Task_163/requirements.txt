@@ -1,0 +1,2 @@
+# Python runtime uses only the standard library.
+# System dependency: ffmpeg/ffprobe 4.4 or newer with libx264.

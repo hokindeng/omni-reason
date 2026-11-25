@@ -1,0 +1,95 @@
+{
+  "manifest_version": "1.0.0",
+  "workflow_stage": "start-technical-smoke",
+  "created_at": "2026-08-19",
+  "task_id": "Task_303",
+  "source": {
+    "dataset": "ENIGMA-360",
+    "project_url": "https://fpv-iplab.github.io/ENIGMA-360/",
+    "repository_url": "https://github.com/fpv-iplab/ENIGMA-360",
+    "repository_commit": "2a19221b22d4651250d69dff16902c7fb69eef28",
+    "license": "CC BY-NC 4.0",
+    "attribution_required": true,
+    "commercial_use_permitted": false
+  },
+  "pair": {
+    "source_pair_id": "43",
+    "official_split": "val",
+    "action_clip_id": "43_3",
+    "action_time_seconds": [29.925, 48.703],
+    "official_action_text": "Removes the workbench screws using the screwdriver",
+    "metadata_sha256": "378e8f6b6ca4254c2ac053b9c2e30af66e6b33a6be6a1c48b892f48c3de91ffa"
+  },
+  "raw_files": [
+    {
+      "role": "target_video_source",
+      "path": "raw/ENIGMA-360/2a19221b22d4651250d69dff16902c7fb69eef28/43/43_first_person.mp4",
+      "official_url": "https://iplab.dmi.unict.it/ENIGMA-360/data/videos/43/43_first_person.mp4",
+      "sha256": "eb2c8294a0191f108c22c7ef5f94faa70f4db2081bbe283ffb99ade089186f1d",
+      "bytes": 1101899580,
+      "video": {
+        "codec": "mpeg4",
+        "width": 2272,
+        "height": 1278,
+        "fps": 30
+      }
+    },
+    {
+      "role": "reference_video_source",
+      "path": "raw/ENIGMA-360/2a19221b22d4651250d69dff16902c7fb69eef28/43/43_third_person.mp4",
+      "official_url": "https://iplab.dmi.unict.it/ENIGMA-360/data/videos/43/43_third_person.mp4",
+      "sha256": "7026d13002e9436012c8d8921cefeca34ecad69033b17de4bd73f0b0c56ba7df",
+      "bytes": 64378120,
+      "video": {
+        "codec": "mpeg4",
+        "width": 672,
+        "height": 376,
+        "fps": 30
+      }
+    },
+    {
+      "role": "technical_smoke_ego_source_segment",
+      "path": "raw/ENIGMA-360/2a19221b22d4651250d69dff16902c7fb69eef28/43/smoke/43_ego_029925_035925_streamcopy.mp4",
+      "source_url": "https://iplab.dmi.unict.it/ENIGMA-360/data/videos/43/43_first_person.mp4",
+      "source_time_seconds": [29.925, 35.925],
+      "extraction": "ffmpeg stream copy; no re-encoding; Start technical smoke only",
+      "sha256": "48aaaad97f6d0f0f5d6af8b4341e884ea883feb4ef34406c8f1a31e288eb0d79",
+      "bytes": 13693604,
+      "video": {
+        "codec": "mpeg4",
+        "width": 2272,
+        "height": 1278,
+        "fps": 30,
+        "duration_seconds": 6.008984
+      }
+    },
+    {
+      "role": "technical_smoke_exo_reference_segment",
+      "path": "raw/ENIGMA-360/2a19221b22d4651250d69dff16902c7fb69eef28/43/smoke/43_exo_029925_035925_streamcopy.mp4",
+      "source_file": "43_third_person.mp4",
+      "source_time_seconds": [29.925, 35.925],
+      "extraction": "ffmpeg stream copy; no re-encoding; Start technical smoke only",
+      "sha256": "91ee8536602c2ec591376a7b5a784dbf20cfe24775416a342f18f62bedb7d938",
+      "bytes": 780017,
+      "video": {
+        "codec": "mpeg4",
+        "width": 672,
+        "height": 376,
+        "fps": 30,
+        "duration_seconds": 6.008984
+      }
+    }
+  ],
+  "technical_smoke_result": {
+    "decode_pass": true,
+    "matched_window_duration_pass": true,
+    "fps_match_pass": true,
+    "manual_scene_correspondence_pass": true,
+    "notes": "The clips show the same workbench from ego and exo views. This is not a Gate B quality decision."
+  },
+  "git_policy": {
+    "media_committed": false,
+    "upstream_repository_vendored": false,
+    "raw_paths_are_off_repository_records": true
+  }
+}

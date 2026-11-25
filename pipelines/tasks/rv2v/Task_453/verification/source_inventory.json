@@ -1,0 +1,106 @@
+{
+  "schema_version": "task453-lewm-pusht-source-inventory/1",
+  "inventory_sha256": "1d5009111da15b30289704ecf49f4f8439a96d1f479f5847ae93169aa789e145",
+  "scope": "complete-version-pinned-raw-source-and-logical-hdf5-census",
+  "complete": true,
+  "dataset": {
+    "id": "quentinll/lewm-pusht",
+    "revision": "655cd446b9929369d7d406001da85c15d1457850",
+    "upstream_url": "https://huggingface.co/datasets/quentinll/lewm-pusht/tree/655cd446b9929369d7d406001da85c15d1457850",
+    "license": "MIT"
+  },
+  "raw_snapshot": {
+    "bucket": "tv2v-data",
+    "region": "us-east-2",
+    "prefix": "raw/taxonomy/Task_453_lewm_pusht_goal_conditioned_video_rollout_data-pipeline/",
+    "object_count": 4,
+    "total_bytes": 13136253343,
+    "objects": [
+      {
+        "key": "raw/taxonomy/Task_453_lewm_pusht_goal_conditioned_video_rollout_data-pipeline/_RAW_SOURCE_MANIFEST.json",
+        "version_id": "BAuI91t0xq95Rp.KrP9Y9vwSqpjcsD.o",
+        "size": 2729,
+        "etag": "df5587cc75864eed094303adb306f230",
+        "checksum_sha256_base64": "Ak3NiPiYbR6q3pc6iQBjJAerbs092P0I41BVfBCDXlo=",
+        "sha256": "024dcd88f8986d1eaade973a8900632407ab6ecd3dd8fd08e350557c10835e5a"
+      },
+      {
+        "key": "raw/taxonomy/Task_453_lewm_pusht_goal_conditioned_video_rollout_data-pipeline/upstream/huggingface/quentinll/lewm-pusht/revisions/655cd446b9929369d7d406001da85c15d1457850/.gitattributes",
+        "version_id": "rKAHxttMNEzT2m_UCBKvrdOfDG0YgflI",
+        "size": 2504,
+        "etag": "32ababfa83a721a904b40483d1402287",
+        "checksum_sha256_base64": "nnXdmB3gN+w3afJPeQ4Sa8WhYLaHH1ECFOaNxwZJrus="
+      },
+      {
+        "key": "raw/taxonomy/Task_453_lewm_pusht_goal_conditioned_video_rollout_data-pipeline/upstream/huggingface/quentinll/lewm-pusht/revisions/655cd446b9929369d7d406001da85c15d1457850/README.md",
+        "version_id": "jSHIm.4T_B6hKlLPVcGibenik2LTqWBh",
+        "size": 136,
+        "etag": "7b337546fd21c68f328c686bdc26fc52",
+        "checksum_sha256_base64": "6/X2x4DAe9Nl/4uUessz4R4G4N7Ucd5ziT0OxUXtfM0="
+      },
+      {
+        "key": "raw/taxonomy/Task_453_lewm_pusht_goal_conditioned_video_rollout_data-pipeline/upstream/huggingface/quentinll/lewm-pusht/revisions/655cd446b9929369d7d406001da85c15d1457850/pusht_expert_train.h5.zst",
+        "version_id": "hnoyfVBZ5ownynt.5MRtXixj.Ta5RQrD",
+        "size": 13136247974,
+        "etag": "8630885538a8a08b4304fd56aa3331b6-13",
+        "sha256": "7cfbd6d90fa2f27876379a5ff169715a36ed82edbda64f9e5b5bfa34d212f318"
+      }
+    ],
+    "version_pinned_full_readback": true,
+    "server_side_encryption": "AES256",
+    "required_tags": {
+      "Owner": "task-owner",
+      "Task": "Task_453",
+      "Stage": "Raw",
+      "Dataset": "lewm-pusht"
+    },
+    "delete_markers": 0,
+    "multipart_upload_residue": 0
+  },
+  "hdf5": {
+    "decompressed_bytes": 46300921856,
+    "episode_count": 18685,
+    "step_count": 2336736,
+    "episode_length": {
+      "min": 49,
+      "median": 123,
+      "max": 246
+    },
+    "logical_dataset_bytes": 351903318876,
+    "datasets": {
+      "action": {"shape": [2336736, 2], "dtype": "float32"},
+      "ep_len": {"shape": [18685], "dtype": "int32"},
+      "ep_offset": {"shape": [18685], "dtype": "int64"},
+      "episode_idx": {"shape": [2336736], "dtype": "int64"},
+      "pixels": {
+        "shape": [2336736, 224, 224, 3],
+        "dtype": "uint8",
+        "chunk_count": 23368,
+        "allocated_chunk_count": 23368,
+        "storage_bytes": 36473871122,
+        "compression_filter_id": 32001
+      },
+      "proprio": {"shape": [2336736, 4], "dtype": "float32"},
+      "state": {"shape": [2336736, 7], "dtype": "float32"},
+      "step_idx": {"shape": [2336736], "dtype": "int64"}
+    },
+    "episode_boundary_invariants": "pass",
+    "numeric_finite_check": "pass",
+    "sample_pixel_decode": "pass",
+    "decompressed_sha256_policy": "computed-on-ec2-and-required-for-formal-generation"
+  },
+  "suitability": {
+    "modality": "TV2V",
+    "one_candidate_per_episode": true,
+    "candidate_count_expected": 18685,
+    "history_frames": 16,
+    "future_frames": 25,
+    "fps": 10,
+    "privacy": "simulated-robot-trajectories-no-people-or-expected-pii",
+    "known_limitations": [
+      "source contains no reward or success field",
+      "achieved future frames are used as self-supervised goals",
+      "environment success is not claimed"
+    ]
+  }
+}

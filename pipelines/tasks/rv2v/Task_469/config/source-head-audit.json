@@ -1,0 +1,11 @@
+{
+  "schema": "task469-source-head-audit/1",
+  "status": "HEAD_VERSION_SIZE_VERIFIED_HASH_PENDING",
+  "verified_at": "2026-09-24T10:22:00+08:00",
+  "sources": {
+    "train": {"bytes": 9755097159, "version_id": "l3fzYTv6jrzj3j4Wg1c7WXqXfFt4nJUm", "etag": "6e5aaf5dea24692a3d64ea6095966468-146"},
+    "valid": {"bytes": 11169497921, "version_id": "5.6oeUIlLlGG_XkLHZ55mw8C1c.whoar", "etag": "44f82862b77e194afb99b95a83f1971d-167"},
+    "test": {"bytes": 8845186210, "version_id": "9RGBzJzTAAGdascSo85rUm5Wa6Rjs1.I", "etag": "e65769bbdeee74190ab61925fe4cd24e-264"}
+  },
+  "method": "read-only aws s3api head-object against exact VersionId; no object write"
+}

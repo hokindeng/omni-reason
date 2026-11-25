@@ -1,0 +1,42 @@
+{
+  "task_id": 548,
+  "slug": "finevideo_rgb_to_grayscale_video_conversion",
+  "modality": "tv2v",
+  "dataset": "FineVideo_subset_v1",
+  "owner": "human-reviewer",
+  "human_evaluator_login": "human-reviewer",
+  "prompt": "Convert this video to grayscale while preserving its content, motion, and timing.",
+  "clip_seconds": 3,
+  "stride_seconds": 3,
+  "sources_manifest": {
+    "path": "manifests/sources.json",
+    "sha256": "227385ebdeab43e8f2408305e438a2ff610b1c1f3801f166a8299c16a9aedc43",
+    "count": 1000
+  },
+  "candidates_manifest": {
+    "path": "manifests/candidates.jsonl.gz",
+    "sha256": "95e555729f60afd68d5bcc1726ef3082450c562d7be65d9987dd963c8273ad5e",
+    "count": 95468,
+    "qualification": "metadata duration candidates; native media qualification remains pending beyond engineering selection"
+  },
+  "engineering_ordinals": [
+    154,
+    16983,
+    28376,
+    60748
+  ],
+  "validation_ordinals": [
+    154,
+    16983,
+    24276,
+    28376,
+    31863,
+    45587,
+    51548,
+    60748,
+    65732,
+    75932,
+    81015,
+    92037
+  ]
+}

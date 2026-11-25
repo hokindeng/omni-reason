@@ -1,0 +1,3 @@
+# Validation generation uses only the Python standard library plus ffmpeg and
+# ffprobe. Full-scope census construction additionally requires NumPy and
+# PyArrow at the exact versions recorded in requirements.lock.

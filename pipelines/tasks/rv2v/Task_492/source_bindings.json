@@ -1,0 +1,62 @@
+{
+  "canonical_payload_bytes": 181253957761,
+  "exact_eligible_count": 3194,
+  "expected_sequences": {
+    "test": 13,
+    "train": 131,
+    "val": 15
+  },
+  "lineage": {
+    "bucket": "tv2v-data",
+    "bytes": 116055,
+    "exact_version_readback": true,
+    "key": "raw/taxonomy/Task_492_synthetic_rgb_to_long_term_point_track_visualization_data-pipeline/_control/task492-source-ingest/20260908-source-913c1a1ac7eb/census-v2/all/lineage_audit-v2.json",
+    "sha256": "010bda94ff3c10af28048791deef470f9caa768f9e301f09ca71f2b869188ebe",
+    "version_id": "ablvqXCDplf.a2.VkeJIp4aZR6hxy4en"
+  },
+  "ordered_candidates": {
+    "bucket": "tv2v-data",
+    "bytes": 6074142,
+    "exact_version_readback": true,
+    "key": "raw/taxonomy/Task_492_synthetic_rgb_to_long_term_point_track_visualization_data-pipeline/_control/task492-source-ingest/20260908-source-913c1a1ac7eb/census-v2/all/candidate_inventory-v2.json",
+    "sha256": "c9d1ae1e14e3d662f7f65c91b394dc53772b0a20ffd754e4ca95bb80917ece75",
+    "version_id": "H6DtFCRLcosqt38luN3FSap9fZGcwn3d"
+  },
+  "publisher_revision": "4a2ec9492ca732dc3611adbb2a94248cc2bbe3eb",
+  "raw_binding": {
+    "bucket": "tv2v-data",
+    "bytes": 3572,
+    "exact_version_readback": true,
+    "key": "raw/taxonomy/Task_492_synthetic_rgb_to_long_term_point_track_visualization_data-pipeline/_control/task492-source-ingest/20260908-source-913c1a1ac7eb/raw_binding.json",
+    "sha256": "5656d08d469a9aa7a52a96f7e58bc6b27bbcc340d2df7fb4b5e47a116fbe7de0",
+    "version_id": "1jJo5eYvNErsf0LORCpFkmQQpVH_9YZ5"
+  },
+  "schema": "task492-frozen-source-bindings/1",
+  "splits": {
+    "test": {
+      "bucket": "tv2v-data",
+      "bytes": 3750,
+      "exact_version_readback": true,
+      "key": "raw/taxonomy/Task_492_synthetic_rgb_to_long_term_point_track_visualization_data-pipeline/_control/task492-source-ingest/20260908-source-913c1a1ac7eb/census-v2/test/binding.json",
+      "sha256": "54501b2313a8765045a72b586dcc337986865a3b0e277ba8f7b73a4f84b861e3",
+      "version_id": "jV_g.JoaJrUA0DtXfbtez0pBAr69uPTn"
+    },
+    "train": {
+      "bucket": "tv2v-data",
+      "bytes": 5250,
+      "exact_version_readback": true,
+      "key": "raw/taxonomy/Task_492_synthetic_rgb_to_long_term_point_track_visualization_data-pipeline/_control/task492-source-ingest/20260908-source-913c1a1ac7eb/census-v2/train/binding.json",
+      "sha256": "268fb86aa7b2a82e8c8c122f32ed66c2db87f8fe9e8a4e809cfb971e03e5b57e",
+      "version_id": "HHagoHFM4PaYpbMXmDgQzKpGimo9Ujag"
+    },
+    "val": {
+      "bucket": "tv2v-data",
+      "bytes": 3784,
+      "exact_version_readback": true,
+      "key": "raw/taxonomy/Task_492_synthetic_rgb_to_long_term_point_track_visualization_data-pipeline/_control/task492-source-ingest/20260908-source-913c1a1ac7eb/census-v2/val/binding.json",
+      "sha256": "4c229ca7cc8fb75528d0e5dbc8c24bda4e6d80f6073727795b3b419dd0cfbcd2",
+      "version_id": "4k16WRZt5a3dFoniNoLTtXs9NYQQe8ID"
+    }
+  },
+  "status": "FROZEN"
+}

@@ -1,0 +1,5 @@
+numpy>=1.26
+tensorflow-datasets>=4.9
+tensorflow>=2.16
+scikit-image>=0.23
+boto3>=1.34

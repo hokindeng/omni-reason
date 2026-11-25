@@ -1,0 +1,3 @@
+boto3==1.40.69
+hf-xet==1.6.0
+huggingface-hub==1.28.0

@@ -1,0 +1,90 @@
+{
+  "schema_version": "task457-raw-snapshot/1",
+  "task_id": "Task_457",
+  "dataset": "CLEVRER",
+  "bucket_region": "us-east-2",
+  "prefix": "s3://__OMNI_TV2V_BUCKET__/raw/taxonomy/Task_457_clevrer_counterfactual_event_visualization_data-pipeline/",
+  "scope": {
+    "included_splits": [
+      "train",
+      "validation"
+    ],
+    "excluded_splits": {
+      "test": "Official test questions omit programs and answers."
+    },
+    "license": "CC0",
+    "privacy": "Synthetic-object videos; no real-person PII expected."
+  },
+  "integrity": {
+    "source_object_count": 7,
+    "current_object_count_including_manifest": 8,
+    "current_total_bytes_including_manifest": 18926093704,
+    "version_count": 8,
+    "delete_marker_count": 0,
+    "incomplete_multipart_count": 0,
+    "full_s3_readback_sha256_verified": true,
+    "required_tags": {
+      "Owner": "task-owner",
+      "Task": "Task_457",
+      "Dataset": "CLEVRER"
+    }
+  },
+  "objects": [
+    {
+      "relative_path": "README.txt",
+      "bytes": 4425,
+      "sha256": "a4838cc68b79ba049b54f95def1714cdbbd1380193d7d2a5d1a85440ac862e7b",
+      "version_id": ".FUE0Mf.FNqrolIIIoT24yw.UPhYsNAq",
+      "source_url": "https://data.csail.mit.edu/clevrer/README.txt"
+    },
+    {
+      "relative_path": "annotations/train/annotation_train.zip",
+      "bytes": 156761889,
+      "sha256": "e7f9185ad3dde8139b839b00f0f75483374dd0325a3cbec2dac882078497784c",
+      "version_id": "LYBZv7oTShT6hAv8r6WDfMuiLAXUn_xz",
+      "source_url": "https://data.csail.mit.edu/clevrer/annotations/train/annotation_train.zip"
+    },
+    {
+      "relative_path": "annotations/validation/annotation_validation.zip",
+      "bytes": 78386966,
+      "sha256": "d89e74714dff7a1117fd113b54af99fbbc51583ebd742c788c484d708eb426d2",
+      "version_id": "OJiDCLsSmohTocwwV_yCSCvCMYavmrYg",
+      "source_url": "https://data.csail.mit.edu/clevrer/annotations/validation/annotation_validation.zip"
+    },
+    {
+      "relative_path": "questions/train.json",
+      "bytes": 86651938,
+      "sha256": "11181da673d223f41fb596aacfbbd3ff83d39af7f09a3210549e98cb283714b4",
+      "version_id": "vjCs2xaTNCQDh1y7xI5CD9sk1J9CQun6",
+      "source_url": "https://data.csail.mit.edu/clevrer/questions/train.json"
+    },
+    {
+      "relative_path": "questions/validation.json",
+      "bytes": 43327533,
+      "sha256": "fdf841678a476655b906165e6ee4b0ed1516785c5ab927c8d0a4614e4e27e10d",
+      "version_id": "xFmIX1va.6r_cKNHKUBE.ptpwruGf9UN",
+      "source_url": "https://data.csail.mit.edu/clevrer/questions/validation.json"
+    },
+    {
+      "relative_path": "videos/train/video_train.zip",
+      "bytes": 12354893389,
+      "sha256": "c7401bc86f7ff230bda3b193619f41a79828bed1f0890948b16dd57c89dfdd3f",
+      "version_id": "8TSa42H4jkO9nbsit4YCDTIaUtATzBZe",
+      "source_url": "https://data.csail.mit.edu/clevrer/videos/train/video_train.zip"
+    },
+    {
+      "relative_path": "videos/validation/video_validation.zip",
+      "bytes": 6206059321,
+      "sha256": "07f6d48bd708c80428684fcf17a7874f6c01fbb82a59b2f79ede199a63db7aae",
+      "version_id": "8uWL2YzJEHZe9ropEOXF_.BOhhiYOD5F",
+      "source_url": "https://data.csail.mit.edu/clevrer/videos/validation/video_validation.zip"
+    },
+    {
+      "relative_path": "_RAW_MANIFEST.json",
+      "bytes": 8243,
+      "sha256": "9324222031ff249ceac139ad55db1fd4bfa57f8a9987f23173c8880aab5d3378",
+      "version_id": "vXMukvKKXoBIULmAiCAsKIWy5AVRyhQw",
+      "source_url": "generated://task-457/raw-manifest"
+    }
+  ]
+}

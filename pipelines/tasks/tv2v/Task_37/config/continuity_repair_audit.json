@@ -1,0 +1,42 @@
+{
+  "continuity_schema": "task37-pot-slot-continuity/4",
+  "coordinate_reaudit": {
+    "bytes": 2371,
+    "path": "coordinate_reaudit_v7_summary.json",
+    "schema": "task37-coordinate-reaudit-summary/1",
+    "sha256": "4208a40d5544187c9032757d8bbf981cf78faf9309ad1944fc909ab18e94825f"
+  },
+  "fixed_capacity": {
+    "bytes": 51915877,
+    "path": "task37-fixed-capacity-v7-grid.json",
+    "schema": "task37-fixed-grid-rendered-crop-capacity/7",
+    "sha256": "877e9e6d5fb3b20895d0c54f66c761778274f2f0991bf88796441e1d4f250987"
+  },
+  "fixed_capacity_matched_count": 496,
+  "generation_metric_fail_count": 3,
+  "original_continuity_audit": {
+    "bytes": 688779,
+    "endpoint_count": 2000,
+    "fail_count": 224,
+    "path": "config/pre_repair_identity_continuity_audit.json",
+    "sample_count": 1000,
+    "schema": "task37-full-pot-plant-identity-audit/2",
+    "sha256": "af106b3ae7f25a4b5b68d47d35c448afac284ed4936575c01a6243ae08fbf3cc"
+  },
+  "original_continuity_fail_count": 155,
+  "original_selected_count": 1000,
+  "retained_nonfixed_count": 511,
+  "schema": "task37-semantic-continuity-repair-candidate-audit/3",
+  "selected_continuity_audit": {
+    "bytes": 5924900,
+    "endpoint_count": 2000,
+    "pass_count": 1000,
+    "path": "config/pot_slot_continuity_audit.json",
+    "sample_count": 1000,
+    "schema": "task37-selected-pot-slot-continuity-audit/2",
+    "sha256": "cdae7182a8ba020c2e98366c4d70237d2b1771fc920eb09bc0a135714a1b8e0e"
+  },
+  "selected_count": 1000,
+  "selected_fixed_count": 489,
+  "status": "PASS"
+}

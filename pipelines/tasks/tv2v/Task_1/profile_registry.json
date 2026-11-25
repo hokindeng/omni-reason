@@ -1,0 +1,392 @@
+{
+  "schema_version": "tv2v-medical-segmentation-profile-registry/0.1",
+  "status": "frozen-for-adapter-implementation",
+  "decision_date": "2026-07-26",
+  "task": {
+    "id": "Task_1",
+    "name": "medical_segmentation",
+    "sample_id_pattern": "Task_1_medical_segmentation_{index:09d}",
+    "first_sample_id": "Task_1_medical_segmentation_000000000",
+    "profile_count": 26,
+    "source_family_count": 21
+  },
+  "candidate_contract": {
+    "global_order": [
+      "numeric legacy profile_id",
+      "adapter-normalized source case or sequence id",
+      "native slice, frame, or window start"
+    ],
+    "index_origin": 0,
+    "include_negative_windows": true,
+    "invalid_candidates": [
+      "missing required input or label object",
+      "unreadable or empty source",
+      "input and label geometry cannot be aligned without an undocumented transform",
+      "label value outside the profile's declared selection"
+    ],
+    "static_image_video": {
+      "frames": 12,
+      "fps": 6
+    },
+    "volume_window": {
+      "max_frames": 60,
+      "stride": 60,
+      "minimum_tail_frames": 20
+    },
+    "case_slice_stack_window": {
+      "max_frames": 60,
+      "stride": 60,
+      "minimum_tail_frames": 2,
+      "reason": "Preserve short pre-sliced MRI/CT cases; the audited median is below 20 frames for multiple source families."
+    },
+    "merged_subtask_rule": "For binary MedSegDB subtask directories, join masks only when normalized case ID, slice ID, and imaging modality match; never combine different modalities or unmatched images.",
+    "no_augmentation": true,
+    "no_source_balancing": "Publish every valid deterministic candidate; record profile distribution so downstream training can rebalance explicitly."
+  },
+  "render_contract": {
+    "relationship": "target_video is the frame-aligned input_video with only the selected ground-truth masks overlaid",
+    "alpha": 0.5,
+    "contour_pixels": 1,
+    "background_behavior": "A frame with none of the selected labels is unchanged.",
+    "geometry": "Input and target have identical width, height, fps, and frame count.",
+    "colors_are_rgb": true
+  },
+  "metadata_contract": {
+    "source_uri": "Canonical Raw object URI, or the canonical SOURCE_POINTER.json URI for a reference-only source.",
+    "required_optional_fields": [
+      "profile.id",
+      "profile.name",
+      "provenance.source_id",
+      "provenance.source_object_uris",
+      "candidate.native_id",
+      "candidate.mode",
+      "annotations.labels",
+      "annotations.present_labels"
+    ],
+    "privacy_rule": "Only allowlisted technical provenance is emitted; source demographics, institution, pathology, and free-text headers are never copied into sample metadata."
+  },
+  "profiles": [
+    {
+      "profile_id": "M-003",
+      "source_id": "cvc300",
+      "name": "colonoscopy_polyp",
+      "modality": "colonoscopy_rgb",
+      "candidate_mode": "static_labeled_frame",
+      "labels": [{"source": "foreground", "name": "polyp", "color_rgb": [0, 200, 0]}],
+      "prompt": "Highlight every visible colonoscopy polyp in green throughout the video."
+    },
+    {
+      "profile_id": "M-012",
+      "source_id": "ctc_fluo_n2dl_hela",
+      "name": "hela_cell",
+      "modality": "fluorescence_microscopy",
+      "candidate_mode": "sparse_labeled_frame",
+      "labels": [{"source": "nonzero_instance_id", "name": "hela_cell", "color_rgb": [0, 200, 0]}],
+      "prompt": "Highlight every annotated H2B-GFP HeLa cell in green throughout the fluorescence microscopy video."
+    },
+    {
+      "profile_id": "M-014",
+      "source_id": "phc_c2dh_u373",
+      "name": "u373_cell",
+      "modality": "phase_contrast_microscopy",
+      "candidate_mode": "sparse_labeled_frame",
+      "labels": [{"source": "nonzero_instance_id", "name": "u373_cell", "color_rgb": [0, 200, 0]}],
+      "prompt": "Highlight every annotated U373 cell in green throughout the phase-contrast microscopy video."
+    },
+    {
+      "profile_id": "M-018",
+      "source_id": "hcc_tace_seg",
+      "name": "hcc_tumor",
+      "modality": "contrast_enhanced_ct",
+      "candidate_mode": "dicom_series_window",
+      "labels": [{"source": {"dicom_segment_label": "Mass"}, "name": "tumor_mass", "color_rgb": [255, 0, 0]}],
+      "prompt": "Highlight every visible hepatocellular carcinoma tumor mass in red throughout the abdominal CT video."
+    },
+    {
+      "profile_id": "M-019",
+      "source_id": "hcc_tace_seg",
+      "name": "hcc_liver",
+      "modality": "contrast_enhanced_ct",
+      "candidate_mode": "dicom_series_window",
+      "labels": [{"source": {"dicom_segment_label": "Liver"}, "name": "liver", "color_rgb": [0, 200, 0]}],
+      "prompt": "Highlight the liver in green throughout the abdominal CT video."
+    },
+    {
+      "profile_id": "M-020",
+      "source_id": "hcc_tace_seg",
+      "name": "hcc_vasculature",
+      "modality": "contrast_enhanced_ct",
+      "candidate_mode": "dicom_series_window",
+      "labels": [
+        {"source": {"dicom_segment_label": "Portal vein"}, "name": "portal_vein", "color_rgb": [0, 128, 255]},
+        {"source": {"dicom_segment_label": "Abdominal aorta"}, "name": "abdominal_aorta", "color_rgb": [255, 220, 0]}
+      ],
+      "prompt": "Highlight the portal vein in blue and the abdominal aorta in yellow throughout the abdominal CT video."
+    },
+    {
+      "profile_id": "M-028",
+      "source_id": "lits_msd_task03",
+      "name": "liver_tumor",
+      "modality": "contrast_enhanced_ct",
+      "candidate_mode": "nifti_volume_window",
+      "labels": [
+        {"source": 1, "name": "liver", "color_rgb": [0, 200, 0]},
+        {"source": 2, "name": "tumor", "color_rgb": [255, 0, 0]}
+      ],
+      "prompt": "Highlight the liver in green and every visible liver tumor in red throughout the abdominal CT video."
+    },
+    {
+      "profile_id": "M-029",
+      "source_id": "totalsegmentator_v2",
+      "name": "abdominal_organs",
+      "modality": "ct",
+      "candidate_mode": "nifti_volume_window",
+      "labels": [
+        {"source": "spleen.nii.gz", "name": "spleen", "color_rgb": [160, 32, 240]},
+        {"source": "kidney_left.nii.gz|kidney_right.nii.gz", "name": "kidneys", "color_rgb": [255, 128, 0]},
+        {"source": "liver.nii.gz", "name": "liver", "color_rgb": [0, 200, 0]},
+        {"source": "stomach.nii.gz", "name": "stomach", "color_rgb": [255, 220, 0]},
+        {"source": "pancreas.nii.gz", "name": "pancreas", "color_rgb": [255, 105, 180]},
+        {"source": "gallbladder.nii.gz", "name": "gallbladder", "color_rgb": [128, 255, 0]},
+        {"source": "duodenum.nii.gz", "name": "duodenum", "color_rgb": [165, 42, 42]}
+      ],
+      "prompt": "Highlight the spleen in purple, kidneys in orange, liver in green, stomach in yellow, pancreas in pink, gallbladder in lime, and duodenum in brown throughout the abdominal CT video."
+    },
+    {
+      "profile_id": "M-030",
+      "source_id": "totalsegmentator_v2",
+      "name": "thoracic_organs",
+      "modality": "ct",
+      "candidate_mode": "nifti_volume_window",
+      "labels": [
+        {"source": "lung_*.nii.gz", "name": "lungs", "color_rgb": [0, 220, 220]},
+        {"source": "heart.nii.gz", "name": "heart", "color_rgb": [255, 0, 0]},
+        {"source": "trachea.nii.gz", "name": "trachea", "color_rgb": [255, 220, 0]},
+        {"source": "esophagus.nii.gz", "name": "esophagus", "color_rgb": [0, 200, 0]},
+        {"source": "aorta.nii.gz", "name": "aorta", "color_rgb": [255, 0, 255]}
+      ],
+      "prompt": "Highlight the lungs in cyan, heart in red, trachea in yellow, esophagus in green, and aorta in magenta throughout the thoracic CT video."
+    },
+    {
+      "profile_id": "M-032",
+      "source_id": "totalsegmentator_v2",
+      "name": "musculoskeletal",
+      "modality": "ct",
+      "candidate_mode": "nifti_volume_window",
+      "labels": [
+        {"source": "vertebrae_*.nii.gz", "name": "spine", "color_rgb": [255, 0, 255]},
+        {"source": "rib_*.nii.gz", "name": "ribs", "color_rgb": [100, 200, 255]},
+        {"source": "femur_*.nii.gz", "name": "femurs", "color_rgb": [0, 160, 160]},
+        {"source": "hip_*.nii.gz", "name": "hip_bones", "color_rgb": [255, 128, 0]},
+        {"source": "humerus_*.nii.gz", "name": "humeri", "color_rgb": [255, 220, 0]},
+        {"source": "clavicula_*.nii.gz", "name": "clavicles", "color_rgb": [160, 32, 240]},
+        {"source": "scapula_*.nii.gz", "name": "scapulae", "color_rgb": [0, 220, 220]}
+      ],
+      "prompt": "Highlight the spine in magenta, ribs in light blue, femurs in teal, hip bones in orange, humeri in yellow, clavicles in purple, and scapulae in cyan throughout the CT video."
+    },
+    {
+      "profile_id": "M-033",
+      "source_id": "totalsegmentator_v2",
+      "name": "vascular_system",
+      "modality": "contrast_enhanced_ct",
+      "candidate_mode": "nifti_volume_window",
+      "labels": [
+        {"source": "aorta.nii.gz", "name": "aorta", "color_rgb": [255, 0, 0]},
+        {"source": "inferior_vena_cava.nii.gz", "name": "inferior_vena_cava", "color_rgb": [0, 128, 255]},
+        {"source": "portal_vein_and_splenic_vein.nii.gz", "name": "portal_vein_system", "color_rgb": [255, 0, 255]},
+        {"source": "iliac_artery_*.nii.gz", "name": "iliac_arteries", "color_rgb": [255, 128, 0]},
+        {"source": "iliac_vena_*.nii.gz", "name": "iliac_veins", "color_rgb": [0, 220, 220]}
+      ],
+      "prompt": "Highlight the aorta in red, inferior vena cava in blue, portal vein system in magenta, iliac arteries in orange, and iliac veins in cyan throughout the CT video."
+    },
+    {
+      "profile_id": "M-034",
+      "source_id": "msd_task02_heart",
+      "name": "left_atrium",
+      "modality": "cardiac_mri",
+      "candidate_mode": "case_slice_stack",
+      "labels": [{"source": 1, "name": "left_atrium", "color_rgb": [255, 0, 0]}],
+      "prompt": "Highlight the left atrium in red throughout the cardiac MRI video."
+    },
+    {
+      "profile_id": "M-035",
+      "source_id": "msd_task04_hippocampus",
+      "name": "hippocampus",
+      "modality": "brain_mri",
+      "candidate_mode": "case_slice_stack",
+      "labels": [
+        {"source": 1, "name": "anterior_hippocampus", "color_rgb": [0, 200, 0]},
+        {"source": 2, "name": "posterior_hippocampus", "color_rgb": [0, 128, 255]}
+      ],
+      "prompt": "Highlight the anterior hippocampus in green and posterior hippocampus in blue throughout the brain MRI video."
+    },
+    {
+      "profile_id": "M-036",
+      "source_id": "msd_task09_spleen",
+      "name": "spleen",
+      "modality": "abdominal_ct",
+      "candidate_mode": "case_slice_stack",
+      "labels": [{"source": 1, "name": "spleen", "color_rgb": [160, 32, 240]}],
+      "prompt": "Highlight the spleen in purple throughout the abdominal CT video."
+    },
+    {
+      "profile_id": "M-037",
+      "source_id": "amos22",
+      "name": "abdominal_15_organs",
+      "modality": "abdominal_ct_or_mri",
+      "candidate_mode": "nifti_volume_window",
+      "labels": [
+        {"source": 1, "name": "spleen", "color_rgb": [160, 32, 240]},
+        {"source": "2|3", "name": "kidneys", "color_rgb": [255, 128, 0]},
+        {"source": 4, "name": "gallbladder", "color_rgb": [128, 255, 0]},
+        {"source": 5, "name": "esophagus", "color_rgb": [0, 220, 220]},
+        {"source": 6, "name": "liver", "color_rgb": [0, 200, 0]},
+        {"source": 7, "name": "stomach", "color_rgb": [255, 220, 0]},
+        {"source": 8, "name": "aorta", "color_rgb": [255, 0, 0]},
+        {"source": 9, "name": "inferior_vena_cava", "color_rgb": [0, 128, 255]},
+        {"source": 10, "name": "pancreas", "color_rgb": [255, 105, 180]},
+        {"source": "11|12", "name": "adrenal_glands", "color_rgb": [0, 160, 160]},
+        {"source": 13, "name": "duodenum", "color_rgb": [165, 42, 42]},
+        {"source": 14, "name": "bladder", "color_rgb": [255, 0, 255]},
+        {"source": 15, "name": "prostate_or_uterus", "color_rgb": [128, 128, 128]}
+      ],
+      "prompt": "Highlight all annotated abdominal organs with the profile's fixed distinct colors throughout the CT or MRI video."
+    },
+    {
+      "profile_id": "M-061",
+      "source_id": "brats",
+      "name": "brain_tumor_subregions",
+      "modality": "flair_mri",
+      "candidate_mode": "nifti_volume_window",
+      "labels": [
+        {"source": 1, "name": "necrotic_core", "color_rgb": [255, 0, 0]},
+        {"source": 2, "name": "peritumoral_edema", "color_rgb": [255, 220, 0]},
+        {"source": 4, "name": "enhancing_tumor", "color_rgb": [0, 200, 0]}
+      ],
+      "prompt": "Highlight necrotic tumor core in red, peritumoral edema in yellow, and enhancing tumor in green throughout the brain FLAIR MRI video."
+    },
+    {
+      "profile_id": "M-085",
+      "source_id": "camus",
+      "name": "cardiac_ultrasound_structures",
+      "modality": "echocardiography",
+      "candidate_mode": "nifti_cardiac_frame",
+      "labels": [
+        {"source": 1, "name": "left_ventricle_cavity", "color_rgb": [255, 0, 0]},
+        {"source": 2, "name": "left_ventricle_myocardium", "color_rgb": [0, 200, 0]},
+        {"source": 3, "name": "left_atrium", "color_rgb": [0, 128, 255]}
+      ],
+      "prompt": "Highlight the left-ventricle cavity in red, left-ventricle myocardium in green, and left atrium in blue wherever annotated in the cardiac ultrasound video."
+    },
+    {
+      "profile_id": "M-089",
+      "source_id": "emidec",
+      "name": "myocardial_infarction_subregions",
+      "modality": "cardiac_mri",
+      "candidate_mode": "merged_subtask_case_slice_stack",
+      "labels": [
+        {"source": "MRI_LeftVentricularMyocardium/npy_gts", "name": "healthy_myocardium", "color_rgb": [0, 200, 0]},
+        {"source": "MRI_MyocardialInfarction/npy_gts", "name": "infarcted_core", "color_rgb": [255, 0, 0]},
+        {"source": "MRI_NoReflow/npy_gts", "name": "microvascular_obstruction", "color_rgb": [255, 220, 0]}
+      ],
+      "prompt": "Highlight healthy myocardium in green, infarcted myocardium in red, and microvascular obstruction in yellow throughout the cardiac MRI video."
+    },
+    {
+      "profile_id": "M-091",
+      "source_id": "promise12",
+      "name": "prostate_gland",
+      "modality": "t2_prostate_mri",
+      "candidate_mode": "case_slice_stack",
+      "labels": [{"source": "foreground", "name": "prostate", "color_rgb": [255, 0, 0]}],
+      "prompt": "Highlight the prostate gland in red throughout the T2-weighted MRI video."
+    },
+    {
+      "profile_id": "M-095",
+      "source_id": "crossmoda2022",
+      "name": "vestibular_schwannoma",
+      "modality": "ce_t1_or_hr_t2_mri",
+      "candidate_mode": "case_slice_stack",
+      "labels": [{"source": "MRI_VestibularSchwannoma/npy_gts", "name": "vestibular_schwannoma", "color_rgb": [0, 200, 0]}],
+      "prompt": "Highlight vestibular schwannoma in green throughout the brain MRI video."
+    },
+    {
+      "profile_id": "M-096",
+      "source_id": "msd_task05_prostate",
+      "name": "prostate_zones",
+      "modality": "prostate_mri",
+      "candidate_mode": "merged_subtask_case_slice_stack",
+      "labels": [
+        {"source": "MRI_ProstatePeripheralZone/{ADC,T2}/npy_gts", "name": "peripheral_zone", "color_rgb": [255, 0, 0]},
+        {"source": "MRI_ProstateTransitionalZone/{ADC,T2}/npy_gts", "name": "transition_zone", "color_rgb": [0, 200, 0]}
+      ],
+      "prompt": "Highlight the prostate peripheral zone in red and transition zone in green throughout the MRI video."
+    },
+    {
+      "profile_id": "M-097",
+      "source_id": "msd_task06_lung",
+      "name": "lung_tumor",
+      "modality": "chest_ct",
+      "candidate_mode": "case_slice_stack",
+      "labels": [{"source": 1, "name": "lung_tumor", "color_rgb": [255, 0, 0]}],
+      "prompt": "Highlight every visible lung tumor in red throughout the chest CT video."
+    },
+    {
+      "profile_id": "M-098",
+      "source_id": "msd_task07_pancreas",
+      "name": "pancreatic_tumor",
+      "modality": "abdominal_ct",
+      "candidate_mode": "case_slice_stack",
+      "labels": [{"source": "CT_PancreasCancer/npy_gts", "name": "pancreatic_tumor", "color_rgb": [255, 0, 0]}],
+      "prompt": "Highlight every visible pancreatic tumor in red throughout the abdominal CT video."
+    },
+    {
+      "profile_id": "M-099",
+      "source_id": "msd_task10_colon",
+      "name": "colon_cancer",
+      "modality": "abdominal_ct",
+      "candidate_mode": "case_slice_stack",
+      "labels": [{"source": 1, "name": "colon_cancer", "color_rgb": [255, 0, 0]}],
+      "prompt": "Highlight every visible primary colon cancer mass in red throughout the abdominal CT video."
+    },
+    {
+      "profile_id": "M-110",
+      "source_id": "kits23",
+      "name": "kidney_tumor_cyst",
+      "modality": "abdominal_ct",
+      "candidate_mode": "nifti_volume_window",
+      "labels": [
+        {"source": 1, "name": "kidney", "color_rgb": [255, 0, 0]},
+        {"source": 2, "name": "kidney_tumor", "color_rgb": [255, 220, 0]},
+        {"source": 3, "name": "kidney_cyst", "color_rgb": [0, 128, 255]}
+      ],
+      "prompt": "Highlight kidney tissue in red, kidney tumors in yellow, and kidney cysts in blue throughout the abdominal CT video."
+    },
+    {
+      "profile_id": "M-111",
+      "source_id": "flare22",
+      "name": "abdominal_13_organs",
+      "modality": "abdominal_ct",
+      "candidate_mode": "nifti_volume_window",
+      "labels": [
+        {"source": 1, "name": "liver", "color_rgb": [0, 200, 0]},
+        {"source": "2|13", "name": "kidneys", "color_rgb": [255, 128, 0]},
+        {"source": 3, "name": "spleen", "color_rgb": [160, 32, 240]},
+        {"source": 4, "name": "pancreas", "color_rgb": [255, 105, 180]},
+        {"source": 5, "name": "aorta", "color_rgb": [255, 0, 0]},
+        {"source": 6, "name": "inferior_vena_cava", "color_rgb": [0, 128, 255]},
+        {"source": "7|8", "name": "adrenal_glands", "color_rgb": [0, 160, 160]},
+        {"source": 9, "name": "gallbladder", "color_rgb": [128, 255, 0]},
+        {"source": 10, "name": "esophagus", "color_rgb": [0, 220, 220]},
+        {"source": 11, "name": "stomach", "color_rgb": [255, 220, 0]},
+        {"source": 12, "name": "duodenum", "color_rgb": [165, 42, 42]}
+      ],
+      "prompt": "Highlight all 13 annotated abdominal organs with the profile's fixed distinct colors throughout the CT video."
+    }
+  ],
+  "excluded_profiles": [
+    {"profile_id": "M-005", "reason": "depth task"},
+    {"profile_id": "M-021", "reason": "duplicate HCC multi-structure profile"},
+    {"profile_id": "M-078", "reason": "cell-mitosis video generation"},
+    {"profile_id": "M-130", "reason": "heartbeat-cycle video prediction; source lineage only for M-085"}
+  ]
+}

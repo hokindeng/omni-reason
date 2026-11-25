@@ -1,0 +1,258 @@
+{
+  "status": "GATE_B_REGENERATION_FOR_VIVIAN; new sealed evidence and human decisions pending",
+  "task": {
+    "id": "Task_506",
+    "name": "traffic_event_causal_qa_visualization",
+    "modality": "v2v",
+    "work_type": "Pipeline"
+  },
+  "workflow_release": "engineering-workflow/3.6.1",
+  "evidence_protocol": "engineering-workflow/3.5.0",
+  "metadata_schema_version": "1.2",
+  "source": {
+    "dataset": "SUTD-TrafficQA",
+    "annotation_authority": [
+      "R2_train.jsonl",
+      "R2_test.jsonl"
+    ],
+    "all_file_is_authority": false,
+    "answers": "official human annotation option[answer]; preserve exact text; no VLM",
+    "question_type_map": {
+      "A": "Attribution",
+      "F": "Event Forecasting",
+      "R": "Reverse Reasoning",
+      "C": "Counterfactual Inference",
+      "I": "Introspection"
+    },
+    "view_map": {
+      "1": "first_person",
+      "3": "third_person; fixed_camera_requires_media_verification"
+    },
+    "file_sha256": {
+      "vid_id_to_filename.json": "ee32192fee2a2f9ab6b2af31731d1daeed22a6135060543b9ecb3251bd43f37e",
+      "R2_train.jsonl": "0212dc2e72cb3a7c90a5b094c3e7e7ab73f45eb457381ee2ea8771d4891653cc",
+      "R2_all.jsonl": "0d0fbe5ee5d1d6b36ff9e2433afc8ffb0eaeb471728762f2c50765a74f329ca7",
+      "R2_test.jsonl": "485d324fcb8264eed1cd3fa0025725d33f042d34459c070a37c5c851da8fb771",
+      "vid_filename_to_id.json": "e99c35a06c92d7b01f587867d77a7c03913af2a900af59d73e988b5d15714b8b"
+    },
+    "probe_video_sha256": {
+      "b_1RA411q7vt_clip_032.mp4": "3d3ca3b3e3bd3131ac9d15061a5e167949d055e23b151622922d5311e25ff282",
+      "b_1XJ411m7H5_clip_010.mp4": "209c9c8aab1dd839cbf776cda4f31b7a0265796f3b4184ae8d36ad955b684b39",
+      "y_bixqbLMxIbs_clip_20.mp4": "6f547f3fee89e6e3041a94acd63e685c1d5c84925ddc53a9b2d6127c664c04f9",
+      "c_movi7922_11.mp4": "8635a1a99ccb73121e99b723267d10fa7714291581b391ee84b59b27daec1c95",
+      "y_kBbv9xGng_A_clip_16.mp4": "ee3d590ad8932d0f9b8d648a067c25fdb63d0ae8d8fc7ea94812efa3212eb5f0",
+      "c_movi7941_10.mp4": "e3531fefb39e06d2f07788d8312e200c7fffbb857fdd69740f5316510c458f20",
+      "c_sunp1652_19.mp4": "634c874bb17ffdf9c3640b2ab573914ea9b8e5b1dc3e64e134b2eb263130aadb",
+      "b_154411S7ue_clip_006.mp4": "c13c0f525a9cab0d5428001ea59e180b1b0ba22dfefde39c73ba2cad632c849d",
+      "y_4YwRDwe5Bd8_clip_6.mp4": "e40953e934ced657f5ace681812679317d4bb9613a405391a5a461a390e5a635",
+      "b_1Yt411n7yQ_clip_020.mp4": "f9990635302af5a6699197eae4b976bc454a171d98423903bf951526db2bf757",
+      "b_1hW411e7WB_clip_006.mp4": "94716353396ad3e5207aef98e3ae660fd2776931d012d6a6d81fe42c28c27faf",
+      "b_1At411V7X9_clip_005.mp4": "644469e5d835357d9ed9ca68224150cd180bf7443bc34836e7383bf006ae4fef",
+      "c_movi7926_1.mp4": "14a70debda9a56251f57a5f35de7956e13cff34630c6cd06eecddb6763e272b7",
+      "y_lnPHcf_W7x4_clip_16.mp4": "3720e560ef7441bfb6ac4a1a4d76aa3b350c4f556beee66a008d1a66ccbe5612",
+      "b_1y4411Z7Xb_clip_008.mp4": "4a0df5ff7680e0804b3ce2914b3e37cec5b8179a68e54abae83b8501f4d8c4e7",
+      "b_1zs411t7AF_part1_clip_018.mp4": "989faeb5ec9fafd35fb0b9ba74a459f15b950bfbe85b5b830a18157783e34aa7",
+      "b_1UW41117Hj_clip_022.mp4": "33b48e23ac19734599ca0f99fd354ae8432637edf34a17a38c727f2dd5aeb9ce",
+      "b_1qJ411v7TV_clip_029.mp4": "94e6b530bb892aaea51c6a5e8ba29b428f7a4d9b3285608f9c9adf2f7797d4f6",
+      "b_1QJ411M7wR_clip_011.mp4": "c2e40dfaedac8750488e1d55fc7dcf76ab84056777126c932db6e005d9ae454e",
+      "b_18W411i74f_part1_clip_009.mp4": "9f63af5d41a4136918d3a281656037d98ddd2a805a616a082aac95b3fc92b475",
+      "b_1LA411t7mT_clip_009.mp4": "40314e7ceeefd70c5ba8e88cdebc714e75e251743d007e96d383e1263b6384d6",
+      "b_1nt411E76Z_clip_015.mp4": "8ef4ef4d12b63faa88b3e1891c3df8aee038e055bcbc835e38e7748e27a478c1",
+      "b_1Wa4y1t7y7_clip_009.mp4": "0da0c01db9ecb1e837a75e4678db5046f11712a445109a2ca2b6998ee8b7fdc4",
+      "c_sunp1693_15.mp4": "f70db0a369c5039cfc72906d8f95e3c837e4fba7d2b0fe2ff1f67507cd494484",
+      "y_w8oNl1D20Hs_clip_9.mp4": "f21ed99827dba72783caf68b68a55401ca8f9e9f613cda696baff91abdb2f5e3",
+      "y_rKFyUXXfLkY_clip_7.mp4": "35cff87f6f4d64cff56ac656d31d154bb319b12f9839b1113b446dea1a25dc27",
+      "y_D3e9OhvRSDo_clip_8.mp4": "310430f74239d09c0c971a92ab2891d5ce266903d65d51aecac7dab682282cfd",
+      "b_1zs411t7nk_part2_clip_007.mp4": "973d1226134f175059df3c2e0deaf9696d609d6e523c522e5b191258c165f44c",
+      "y_TRpDI-LdkDI_clip_26.mp4": "8d02525046aa8ebb1f270df63cb17a7960abbb8df7dd833c5d3a989000e2f854",
+      "b_1H441157JJ_clip_010.mp4": "f228bb4a37106ca72ca1faffc6291b9e5298aca4024cb21668badc9ab5e8a1c7",
+      "c_movi7925_28.mp4": "20c017cea81898a264252e49693140c4ffc7b3be180145c4850665e5fab9153b",
+      "y__ZPuALATxEo_clip_6.mp4": "a2408217209b33a3f6d3196f98457535c3ac46667b4cc8e251a623cd0d706f95",
+      "b_1R7411u769_clip_034.mp4": "333eb35a43b236279c949a72b3ee129f70091d520b67452918f80ca41202130b",
+      "c_sunp1690_11.mp4": "800cb4c256fd3f28fa1739a2b4107a35f65f573e0c83474ade643a78f1f77e41",
+      "b_1L4411y7eN_clip_005.mp4": "1f3554979454636aa674e9df276285010230bc08793b48788df1f2c707e0e12a",
+      "b_1ys411G77L_clip_009.mp4": "29448416eaf1c08dfdc54d560768ec802898daee20f3fbd2b4395b6c722fc00a",
+      "b_1MJ411A7ND_clip_014.mp4": "bf8d5adfae04edc786793918e146a4fc622d8b5a80764556c7b4885a5ce6d6e9"
+    }
+  },
+  "filters": {
+    "allowed_question_types": [
+      "A",
+      "F",
+      "R",
+      "C",
+      "I"
+    ],
+    "excluded_question_types": [
+      "U"
+    ],
+    "max_answer_words": 12,
+    "word_count": "len(answer.split())",
+    "max_questions_per_video": 3,
+    "exact_question_allowlist": {
+      "A": [
+        "What could possibly cause this accident?",
+        "What might be the causing factors that lead to the accident?",
+        "What might be the reason which led to this accident?",
+        "Which factors might have contributed to the accident?",
+        "Which might be the reason for this accident?",
+        "Why did the accident happened in a unmarked road?",
+        "Why did the accident occur at night?",
+        "Why did the accident occur when the road is clear?"
+      ],
+      "C": [
+        "What types of vehicles that if get removed from the videos, there won't be an accident?",
+        "What would the outcome be if the secondary car involved in the accident was not present in the accident?",
+        "Will an accident happen if the current traffic load is tripled?",
+        "Will an accident happen if the pedestrians cross the street?",
+        "Will an accident happen if the road's current size is halved?",
+        "Will an accident happen if the same scenario happen at nighttime instead?",
+        "Will an accident happen if the same scenario happen when it is raining instead?",
+        "Will an accident happen if the vehicle in front drives much faster than it is?",
+        "Will an accident happen if the vehicle in the front suddenly change lanes?",
+        "Will an accident happen if the vehicle in the front suddenly stop?",
+        "Would the accident still happen if all vehicles drive in their correct lane?",
+        "Would the accident still happen if the driver pays attention to the road?",
+        "Would the accident still happen if the involved vehicles change lane or turn properly?",
+        "Would the accident still happen if the involved vehicles move at a lower speed?",
+        "Would the accident still happen if the pedestrian did not cross the road?",
+        "Would the accident still happen if the pedestrian does not cross the road?",
+        "Would the accident still happen if the roads have better marking?",
+        "Would the accident still happen if the same scenario happened in a larger road?",
+        "Would the accident still happen if there are less vehicles on the road?",
+        "Would the accident still happen if there were less vehicles on the road?",
+        "Would the accident still occur if the car check its blindspots before reversing?",
+        "Would the accident still occur if the driver checks its blindspots when moving off?",
+        "Would the accident still occur if the driver slows down in time?",
+        "Would the accident still occur if the driver slows down when pedestrians are nearby?",
+        "Would the accident still occur if the drivers drive within speed limit during night time?",
+        "Would the accident still occur if the weather is safe for driving?",
+        "Would there still be an accident if the driver let the other vehicle pass first?",
+        "Would there still be an accident if the road is wide enough for two vehicles to move pass one another?",
+        "Would there still be an accident if the vehicle did not attempt an illegal turn to change lane?"
+      ],
+      "F": [
+        "Judging by the distance before the next vehicle, will there be a collision?",
+        "Judging by the speed of my vehicle, will my vehicle crash into other vehicles?",
+        "Judging by the speed of the fastest vehicle, will it cause an accident?",
+        "Will all vehicles able to safely avoid an accident?",
+        "Will my vehicle be able to stop in time before colliding with other vehicles?",
+        "Will the other vehicle be able to stop in time before colliding with the vehicle that i am viewing from?",
+        "Will the vehicle in front be able to stop in time before colliding with other vehicles?",
+        "Will the vehicles in front able to stop in time before colliding with other vehicles?",
+        "Will this vehicle be able to stop in time before hitting the car infront?"
+      ],
+      "I": [
+        "Can this road infrastructure prevent accident at nighttime?",
+        "Can this road infrastructure prevent collision against pedestrians?",
+        "Can this road infrastucture prevent head-on collision?",
+        "Can this road infrastucture prevent side collision?",
+        "Could any involved vehicles steer away to prevent the accident?",
+        "Could any involved vehicles stop in time to prevent the accident?",
+        "Could the accident be prevented if a convex mirror is installed at the turning point?",
+        "Could the accident be prevented if all vehicles drive in the correct direction?",
+        "Could the accident be prevented if all vehicles keep a safe distance away from one another?",
+        "Could the accident be prevented if no vehicles make sudden movements?",
+        "Could the accident be prevented if no vehicles were speeding or driving recklessly?",
+        "Could the accident be prevented if the involved vehicles change lane or turn properly?",
+        "Could the accident be prevented if the involved vehicles check for safety before making a move?",
+        "Could the accident be prevented if the road infrastructure is better?",
+        "Could the accident be prevented if the roads are marked clearly?",
+        "Could the accident be prevented if the weather is suitable for driving?",
+        "Could the cars involved in the accident stop to prevent the accident?",
+        "Could the vehicle steer away to prevent the accident?",
+        "How can this road infrastructure be improved to prevent future accident?",
+        "What are the main reasons that no accidents occurred in this video?",
+        "What could have been done to prevent this accident from happening?",
+        "Would driving in a safe speed prevented this accident?",
+        "Would driving within the speed limit prevent this accident from happening?",
+        "Would driving within the speed limit prevented this accident?"
+      ],
+      "R": [
+        "Did any vehicle(s) try to steer away or stop before crashing?",
+        "How fast did the vehicles involved in the accident move before they crash, based on the speed of the fastest one?",
+        "What is the state of the traffic flow before the accident happened?",
+        "What might have happened moments ago?",
+        "What was the vehicle's driving state before the accident?",
+        "Which could be the reason for this accident?"
+      ]
+    },
+    "excluded_answers_if_option_dependent": true,
+    "reject_any_source_text_overlay": true,
+    "reject_unknown_semantic_visibility": true,
+    "reject_unsupported_view": true,
+    "reject_source_or_answer_mismatch": true,
+    "reject_unresolved_original_source_group": true
+  },
+  "selection": {
+    "per_video_order": [
+      "C",
+      "A",
+      "I",
+      "R",
+      "F"
+    ],
+    "within_type_order": "record_id ascending",
+    "one_per_type_before_second_question_of_same_type": true,
+    "global_order": [
+      "vid_id",
+      "record_id"
+    ],
+    "split_unit": "original filename source group: b/y remove clip and part suffixes; c remove final segment number; cross-file duplicate audit required",
+    "split": "new SHA256(source_group) 80/10/10; official_split retained only as provenance",
+    "split_salt": "Task_506-source-group-v1",
+    "official_deduplication": "group vid_id+exact q_body; reject conflicting answer text or q_type; canonical lowest record_id; preserve alias IDs"
+  },
+  "prompt_template": "Watch the traffic video and answer the following question: {question} Render the correct answer as text in the fixed banner at the bottom of the video, keeping the banner style constant and everything else in the video unchanged.",
+  "banner": {
+    "status": "prior formal cohort invariance and replay verified; evaluator revision requires new commit-bound generation",
+    "placement": "fixed black reserved region y=544..639 within normalized Input/Target",
+    "background": "black opaque",
+    "text": "white; full official correct option; full duration",
+    "constant_dataset_style": true,
+    "outside_banner": "require exact decoded RGB equality on every frame",
+    "width": 960,
+    "height": 96,
+    "font": "DejaVuSans.ttf",
+    "font_size": 36,
+    "font_sha256": "7da195a74c55bef988d0d48f9508bd5d849425c1770dba5d7bfc6ce9ed848954",
+    "max_lines": 2,
+    "line_spacing": 42,
+    "encoder_x264_params": "keyint=1:min-keyint=1:scenecut=0:aq-mode=0:mbtree=0:psy=0:no-deblock=1:slice-max-mbs=2040:threads=1",
+    "encoder_qp": 18,
+    "codec": "H.264 yuv420p; all-intra; banner begins at independent slice"
+  },
+  "review": {
+    "gate_b_samples": 8,
+    "gate_c_samples": 8,
+    "smoke_samples": 10,
+    "evaluator_login": "human-reviewer",
+    "required_strata": [
+      "each represented eligible question type",
+      "verified camera mode; official perspective retained separately",
+      "C/A majority when feasible",
+      "short and longest available eligible answers; 12-word limit tested separately",
+      "counterfactual effective and ineffective interventions",
+      "media readability and event visibility",
+      "group split coverage"
+    ]
+  },
+  "raw_uri": "s3://__OMNI_TV2V_BUCKET__/raw/taxonomy/Task_506_traffic_event_causal_qa_visualization_data-pipeline/",
+  "source_preprocessing": {
+    "status": "ten-video engineering-screened cohort; Full corpus qualification pending",
+    "cropping": "only an explicitly recorded even ROI with full-frame overlay and event-preservation checks; no inpainting",
+    "timing": "preserve every source frame and time order; remove audio for pure V2V",
+    "canvas": [
+      960,
+      640
+    ],
+    "content_region": [
+      0,
+      0,
+      960,
+      544
+    ],
+    "resize": "preserve aspect ratio, pad black",
+    "uncropped_source_must_remain_in_Raw": true
+  }
+}

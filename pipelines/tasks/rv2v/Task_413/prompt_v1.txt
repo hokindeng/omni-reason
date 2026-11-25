@@ -1,0 +1,1 @@
+Using the reference image of the first output frame, translate the input external-camera video into the synchronized eye-in-hand camera view of the same episode. Preserve the object identity, actions, timing, and frame order. Match the moving wrist-camera viewpoint throughout; do not add labels, force indicators, or other overlays.

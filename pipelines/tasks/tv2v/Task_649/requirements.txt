@@ -1,0 +1,1 @@
+# Runtime requirements: Python 3.10+, ffmpeg, ffprobe.

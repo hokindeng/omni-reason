@@ -1,0 +1,82 @@
+{
+  "schema": "omni-external-generation/1",
+  "benchmark": "v2vbench",
+  "model": "omni-reason-1",
+  "checkpoint_sha256": "f296afbb091522f8c157855360035260982db5e95b31f6269efae8c1d0934347",
+  "source_profile_sha256": "e81f4a4a034a63398b66a89dfe16ada29884924551c1dea13d66ada76d20519e",
+  "source_release_sha256": "3ec8a99480b4f6471d652cd0c39d90a4b324952a1aeb46e3f93e278cf5f849ce",
+  "samples": 150,
+  "sampling": {
+    "steps": 30,
+    "cfg": 3.0,
+    "stg": 1.0,
+    "stg_blocks": [
+      28
+    ],
+    "rescale": 0.7,
+    "skip_step": 0,
+    "batch_size": 1,
+    "scheduler_default_tokens": 4096,
+    "sigma_sha256": "83c821d717837a7ba86f5d38917a9a45ffaaf24e83965a2d9e3aa3a22b180e15",
+    "negative_prompt_sha256": "3b57a0df38897410505431c481fdc9b8e4b6e86d18b1c425a1bc26ab96067379",
+    "text_enhancement": false,
+    "state_and_guidance_dtype": "float32",
+    "model_dtype": "bf16",
+    "model_backend": "pinned official PyTorch CUDA video-only, H200",
+    "initial_noise": "CPU BF16 official GaussianNoiser over complete real target-first state; promote resulting state/clean/mask to FP32 before sampling",
+    "text_dtype": "CPU BF16,24threads/interop1; cached final connector context promotedFP32 at model boundary",
+    "vae_dtype": "cached CPU BF16 encoder unchanged; official CUDA BF16 decoder",
+    "decoder": "official VideoDecoder.decode_video, temporal tiles48/overlap24; exact frozen export crop/time mapping, whole-clip canonical encoder",
+    "attention": "PytorchAttention SDPA; no mask only if all tokens are target; otherwise original condition-isolation mask"
+  },
+  "conditions": {
+    "outer_order": "TARGET, then REF, then SOURCE",
+    "target_answer_access": false,
+    "visible_null_tokens": false,
+    "kernel_padding_visible": false,
+    "target_generation": "shape and fixed original case seed only",
+    "condition_queries": "real conditions only",
+    "target_queries": "all real tokens",
+    "clean_conditions": "tau0, denoise_mask0, exact restoration every step",
+    "guidance_statistics": "all real state before clean restoration, never kernel padding"
+  },
+  "geometry": {
+    "rule": "preserve every original RGB source frame and actual source fps; edge-pad right/bottom to multiple32; repeat last frame to8k+1; invert only padding after decoder",
+    "mapping": {
+      "path": "2026-10-28-source-geometry-candidate-check.json",
+      "sha256": "d39bb8bb56794393d9cdacedce156e5e43f88407a8b10a3c270384febbb9b650"
+    },
+    "source_fps": 12,
+    "max_target_tokens": 1024,
+    "max_total_tokens": 2048
+  },
+  "task_adapter": {
+    "condition_streams": [
+      {
+        "role": "SOURCE",
+        "modality": "VIDEO",
+        "aligned": true,
+        "role_position": 0
+      }
+    ],
+    "frame_rule": "complete source; never replace with first-frame I2V",
+    "target_shape": "same padded geometry as source",
+    "score_only_masks_mounted": false
+  },
+  "export": {
+    "frame_count": "exact original count, remove appended final frames",
+    "hw": "exact original dimensions, remove right/bottom padding",
+    "fps": "exact original rational fps",
+    "frame_identity": "output index k corresponds to original source index k"
+  },
+  "generation_implementation_sha256": {
+    "cuda_decode.py": "6e986b007ccf5a694f7b6a1c3e4cfdb9c4cb53ab6abccdad078fe979b1b239e0",
+    "cuda_sampler.py": "363161f8bff7c3ac988ceed165b05b66b1c8bec483c20d35257ef33697e0d02b",
+    "cuda_model.py": "1ebb0c78977ff4bb6487b19cb710cab2093083560ac63acab151ebddfbd86afd",
+    "production_guard.py": "8e800f2838d3b7cc7fdb67c66f5311875da834d082cd46d6402a816d68408379",
+    "cuda_model_fast_attention.py": "989b07cbcaf9f30befe30bbbd89949d934d1a2cbfd64b16a8276600a153b7599",
+    "generation_driver.py": "10d39e1fe08f2075fcf486908d673a0592305d4afea821970f00b8ba2a84a9e2"
+  },
+  "historical_alias": "a10k",
+  "generation_rerun": false
+}

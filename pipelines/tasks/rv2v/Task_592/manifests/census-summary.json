@@ -1,0 +1,18 @@
+{
+  "source_videos": 13320,
+  "accepted_candidates": 12344,
+  "excluded": {
+    "under_three_seconds": 907,
+    "large_frame_discontinuity": 20,
+    "near_blank": 6,
+    "near_monochrome_source": 43
+  },
+  "split_counts": {
+    "train": 9893,
+    "val": 1320,
+    "test": 1131
+  },
+  "classes": 101,
+  "census_sha256": "14d77120cf9190dfda86be6522d69d6c75826400877f41d7301b490660f339b5",
+  "qc_scope": "First approximately three seconds decoded at 80x60 for a fast census; representative generation and later full outputs retain native dimensions. No all-frame semantic/privacy PASS claimed."
+}

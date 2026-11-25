@@ -1,0 +1,7 @@
+Omni-Reason training components
+
+Original project contributions use Apache-2.0 (LICENSE). Inherited LTX-derived
+components retain the LTX-2 Community License Agreement (LICENSE-LTX).
+The separate model dependency carries its own license files and modification
+notices. Model weights, encoded data and source media are obtained separately
+under their applicable terms. Training and exporting do not remove those terms.

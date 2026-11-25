@@ -1,0 +1,2 @@
+# Python 3.10+ standard library only.
+# System tools required at generation/verification time: ffmpeg and ffprobe.

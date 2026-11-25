@@ -1,0 +1,100 @@
+{
+  "schema": "task428-background-language-examples/1",
+  "status": "TEXT_DRAFTS_ONLY_NOT_SAMPLE_SELECTION",
+  "formal_gate_b": false,
+  "note": "These describe language and authored design features, not new selected Inputs. Every new sample needs its own source/Target visibility audit; never assign both examples to one Input.",
+  "examples": [
+    {
+      "name": "Desert",
+      "target_scene": "a dry desert landscape",
+      "background": {
+        "source_environment": "the underwater environment",
+        "layers": [
+          {
+            "depth": "sky",
+            "instruction": "Use a pale blue sky with a bright sun",
+            "feature_ids": [
+              "feature-0"
+            ]
+          },
+          {
+            "depth": "distance",
+            "instruction": "Place layered tan and ochre sandstone formations in the distance, with flat-topped mesas and uneven rock edges",
+            "feature_ids": [
+              "feature-0"
+            ]
+          },
+          {
+            "depth": "midground",
+            "instruction": "Let broad rolling sand dunes cross the middle of the scene, with curved crests and lighter sun-facing slopes",
+            "feature_ids": [
+              "feature-0"
+            ]
+          },
+          {
+            "depth": "foreground",
+            "instruction": "Use dry sandy ground with a few shallow wind-shaped ripples along the lower edge",
+            "feature_ids": [
+              "feature-1"
+            ]
+          },
+          {
+            "depth": "details",
+            "instruction": "Add sparse dry shrubs and leafless branches across the lower scenery, an angular sandstone rock cluster near the center, and weathered timber pieces beside a small wooden crate toward the lower right",
+            "feature_ids": [
+              "feature-1",
+              "feature-2"
+            ]
+          }
+        ],
+        "removal_instruction": "Remove the water backdrop, seaweed, coral, decorative anchor and other underwater scenery; keep the swimming characters unchanged"
+      }
+    },
+    {
+      "name": "Snowy mountain",
+      "target_scene": "a cold snowy mountain landscape",
+      "background": {
+        "source_environment": "the underwater environment",
+        "layers": [
+          {
+            "depth": "sky",
+            "instruction": "Use a pale blue-gray sky",
+            "feature_ids": [
+              "feature-0"
+            ]
+          },
+          {
+            "depth": "distance",
+            "instruction": "Build several overlapping layers of tall jagged mountains, with blue-gray rock faces and sharp white snow-covered peaks",
+            "feature_ids": [
+              "feature-0"
+            ]
+          },
+          {
+            "depth": "midground",
+            "instruction": "Extend broad pale snow-covered mountain slopes toward the middle of the scene",
+            "feature_ids": [
+              "feature-0"
+            ]
+          },
+          {
+            "depth": "foreground",
+            "instruction": "Cover the lower edge with a continuous light snowfield",
+            "feature_ids": [
+              "feature-1"
+            ]
+          },
+          {
+            "depth": "details",
+            "instruction": "Add scattered dark blue-green evergreen trees with white snow tips, an angular pale-blue ice boulder near the lower center, and a small weathered wooden storage box surrounded by snow toward the lower right",
+            "feature_ids": [
+              "feature-1",
+              "feature-2"
+            ]
+          }
+        ],
+        "removal_instruction": "Remove the water backdrop, seaweed, coral, decorative anchor and other underwater scenery; keep the swimming characters unchanged"
+      }
+    }
+  ]
+}

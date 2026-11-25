@@ -1,0 +1,3 @@
+# Locked Python runtime dependencies for formal Validation and Full generation.
+numpy==1.26.4
+opencv-python-headless==4.10.0.84

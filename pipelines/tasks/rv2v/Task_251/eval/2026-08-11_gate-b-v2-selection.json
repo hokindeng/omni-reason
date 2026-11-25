@@ -1,0 +1,78 @@
+{
+  "schema_version": "rv2v-task251-validation-selection/1",
+  "task": "Task_251_real_robot_cross_view_translation",
+  "source_sample_count": 90517,
+  "machine_audit": {
+    "run_id": "6e74a1c9e49ee2ffec5058ba185b730431a4dd35a8712cad5c6a640f92c10ff0",
+    "sample_count": 100,
+    "receipt_sha256": "21535f9571061352d05e965da9a8152807e36392a6c84ae854cec5a4aaf53c9b"
+  },
+  "formal_validation_sample_count": 8,
+  "selection_policy": "Within each consecutive 25-unit quarter of the sealed 100-unit machine-audit pool, select the samples with the minimum and maximum source_common_frames; ties resolve by sample_id.",
+  "samples": [
+    {
+      "sample_id": "Task_251_real_robot_cross_view_translation_000000021",
+      "machine_audit_ordinal": 21,
+      "episode_index": 21,
+      "source_common_frames": 1304,
+      "strata": ["machine-audit-quarter-1", "source-common-frames-maximum"],
+      "selection_reason": "Maximum source_common_frames in machine-audit ordinals 0-24."
+    },
+    {
+      "sample_id": "Task_251_real_robot_cross_view_translation_000000024",
+      "machine_audit_ordinal": 23,
+      "episode_index": 24,
+      "source_common_frames": 74,
+      "strata": ["machine-audit-quarter-1", "source-common-frames-minimum"],
+      "selection_reason": "Minimum source_common_frames in machine-audit ordinals 0-24."
+    },
+    {
+      "sample_id": "Task_251_real_robot_cross_view_translation_000000027",
+      "machine_audit_ordinal": 26,
+      "episode_index": 27,
+      "source_common_frames": 747,
+      "strata": ["machine-audit-quarter-2", "source-common-frames-maximum"],
+      "selection_reason": "Maximum source_common_frames in machine-audit ordinals 25-49."
+    },
+    {
+      "sample_id": "Task_251_real_robot_cross_view_translation_000000044",
+      "machine_audit_ordinal": 42,
+      "episode_index": 44,
+      "source_common_frames": 110,
+      "strata": ["machine-audit-quarter-2", "source-common-frames-minimum"],
+      "selection_reason": "Minimum source_common_frames in machine-audit ordinals 25-49."
+    },
+    {
+      "sample_id": "Task_251_real_robot_cross_view_translation_000000060",
+      "machine_audit_ordinal": 58,
+      "episode_index": 60,
+      "source_common_frames": 95,
+      "strata": ["machine-audit-quarter-3", "source-common-frames-minimum"],
+      "selection_reason": "Minimum source_common_frames in machine-audit ordinals 50-74."
+    },
+    {
+      "sample_id": "Task_251_real_robot_cross_view_translation_000000076",
+      "machine_audit_ordinal": 74,
+      "episode_index": 76,
+      "source_common_frames": 788,
+      "strata": ["machine-audit-quarter-3", "source-common-frames-maximum"],
+      "selection_reason": "Maximum source_common_frames in machine-audit ordinals 50-74."
+    },
+    {
+      "sample_id": "Task_251_real_robot_cross_view_translation_000000082",
+      "machine_audit_ordinal": 80,
+      "episode_index": 82,
+      "source_common_frames": 109,
+      "strata": ["machine-audit-quarter-4", "source-common-frames-minimum"],
+      "selection_reason": "Minimum source_common_frames in machine-audit ordinals 75-99."
+    },
+    {
+      "sample_id": "Task_251_real_robot_cross_view_translation_000000096",
+      "machine_audit_ordinal": 94,
+      "episode_index": 96,
+      "source_common_frames": 835,
+      "strata": ["machine-audit-quarter-4", "source-common-frames-maximum"],
+      "selection_reason": "Maximum source_common_frames in machine-audit ordinals 75-99."
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "schema_version": "task332-gate-b-selection/1",
+  "selection_policy": "same eight real regression samples for direct before/after comparison; four balls and four dominos; every source uses the deterministic 1:2 Input:Target rule; no collision timing, duration, force-direction, or agent-defined eligibility filter",
+  "candidate_inventory_sha256": "94206e3ac1c59cab955fabac27364cc8b0fd45507753da2723a12de01ed5c53a",
+  "sample_ids": [
+    "Task_332_raw_physics_video_to_goal_force_causal_overlay_visualization_000006361",
+    "Task_332_raw_physics_video_to_goal_force_causal_overlay_visualization_000003340",
+    "Task_332_raw_physics_video_to_goal_force_causal_overlay_visualization_000006054",
+    "Task_332_raw_physics_video_to_goal_force_causal_overlay_visualization_000006327",
+    "Task_332_raw_physics_video_to_goal_force_causal_overlay_visualization_000003587",
+    "Task_332_raw_physics_video_to_goal_force_causal_overlay_visualization_000006418",
+    "Task_332_raw_physics_video_to_goal_force_causal_overlay_visualization_000006478",
+    "Task_332_raw_physics_video_to_goal_force_causal_overlay_visualization_000006675"
+  ],
+  "coverage": {
+    "balls": 4,
+    "dominos": 4,
+    "source_splits": {"train": 2, "validation": 6},
+    "clean_target_is_deterministic_official_suffix": true,
+    "input_target_partition_has_no_overlap_or_gap": true,
+    "former_marker_direction_regression_sample_included": true,
+    "same_roster_as_prior_reviews": true,
+    "balls_floor_one_third_60_122": true,
+    "dominos_exact_one_to_two_35_70": true,
+    "sample_eight_ordinal_6675_included": true,
+    "all_candidate_rows_retained_by_policy": true
+  }
+}

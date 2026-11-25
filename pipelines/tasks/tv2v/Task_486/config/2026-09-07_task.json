@@ -1,0 +1,72 @@
+{
+  "schema": "task486-config/1",
+  "task_id": "Task_486",
+  "candidate_digest": "1a225e21297884121ff4fb7ec073e736dc2e9adc440447b9bb1efb988e70173a",
+  "canvas": [
+    720,
+    1600
+  ],
+  "fps": 10,
+  "screen_frames": 10,
+  "tail_frames": 20,
+  "codec": "libvpx-vp9 lossless=1 gbrp, RGB full-range",
+  "source_action_type": 4,
+  "tap_distance_max": 0.04,
+  "instruction_episode_cap": 3,
+  "source_subsets": [
+    "general",
+    "google_apps",
+    "install",
+    "web_shopping"
+  ],
+  "split_method": "SHA256(Task486/split/v1/<intent-family>)[:8] mod 10; 0=test,1=validation,else=train",
+  "split_counts": {
+    "test": 6532,
+    "validation": 473,
+    "train": 2115
+  },
+  "ordering": "round-robin sorted (subset,action,history-bin), per-stratum logical SHA256 order",
+  "history_bins": {
+    "short": "2-5 screens",
+    "medium": "6-15 screens",
+    "long": ">15 screens"
+  },
+  "population": 9120,
+  "review_count": 8,
+  "review_ids": [
+    "Task_486_mobile_ui_next_action_prediction_000000001",
+    "Task_486_mobile_ui_next_action_prediction_000000007",
+    "Task_486_mobile_ui_next_action_prediction_000000017",
+    "Task_486_mobile_ui_next_action_prediction_000000015",
+    "Task_486_mobile_ui_next_action_prediction_000000005",
+    "Task_486_mobile_ui_next_action_prediction_000000183",
+    "Task_486_mobile_ui_next_action_prediction_000000051",
+    "Task_486_mobile_ui_next_action_prediction_000000024"
+  ],
+  "review_selection": "deterministic beam coverage of every observed review tag, one per native resolution",
+  "review_coverage": [
+    "edge",
+    "history:long",
+    "history:medium",
+    "history:short",
+    "mode:swipe",
+    "mode:tap",
+    "resolution:270x600",
+    "resolution:412x732",
+    "resolution:540x1080",
+    "resolution:540x1140",
+    "resolution:540x1170",
+    "resolution:720x1440",
+    "resolution:720x1480",
+    "resolution:720x1520",
+    "split:test",
+    "split:train",
+    "split:validation",
+    "subset:general",
+    "subset:google_apps",
+    "subset:install",
+    "subset:web_shopping",
+    "swipe:horizontal",
+    "swipe:vertical"
+  ]
+}

@@ -1,0 +1,106 @@
+{
+  "schema": "omni-reason-numeric-candidate-v1",
+  "date": "2026-11-04",
+  "files": {
+    "data/closed-mini-judgments.csv": {
+      "bytes": 151722,
+      "sha256": "3b4f089c7489f9c5d4adb504bf09b31fe5dc22fc5fd7e588d12c3325410090ee"
+    },
+    "data/closed-mini-source-bindings.json": {
+      "bytes": 2731407,
+      "sha256": "507bca3c3380eadc4bb783b9c99556023592e984be04cbfd130cef3f021d7605"
+    },
+    "data/data-scale-samples.csv": {
+      "bytes": 1675918,
+      "sha256": "b506f8e3d01a3989a1a71ad8f5e69df6bac2b7d3fa4859ca69aa45ee3d6409f6"
+    },
+    "data/expected-main-summary.json": {
+      "bytes": 36216,
+      "sha256": "91141532d915f0a3882276d7d396f1c93b69e73862dc99ac0281364af760a074"
+    },
+    "data/expected-target-metrics-macro.csv": {
+      "bytes": 5264,
+      "sha256": "c2651e18be1cbfc74b18de1540c9622c630c883cd296db7868bf7536868efe3b"
+    },
+    "data/expected-training-per-task.csv": {
+      "bytes": 315380,
+      "sha256": "748c11d427b283479775deacb760eb576d1d5971512474d95cfdddfe0a3f4d8a"
+    },
+    "data/expected-training-psnr.csv": {
+      "bytes": 5680,
+      "sha256": "c8835dd663c9bfe87442d41097650c26d2680f29bdd27f8de33c4762aa2c78ea"
+    },
+    "data/expected-validation-summary.json": {
+      "bytes": 13696,
+      "sha256": "fd805455c581184c03986dfd86a0f9ad328c7436aa7f583ffa5dec7e514693d2"
+    },
+    "data/external-official-aggregates.json": {
+      "bytes": 59451,
+      "sha256": "35334df73d567e0f2e2ffca0836a96190a3fb90f961ed4bc0af3346bc5ac2e17"
+    },
+    "data/external-per-video.json": {
+      "bytes": 5298248,
+      "sha256": "38051cdc2250417cefa484b97789afdc32bb4d9665d76964f987741f5f632f38"
+    },
+    "data/main-per-task.json": {
+      "bytes": 355637,
+      "sha256": "b5617867e7d01feb3f727c0eb90307a038d54c13beefc39a70133420a2fa2859"
+    },
+    "data/raw-judgments.csv": {
+      "bytes": 2142953,
+      "sha256": "93a7a883c4fcb1854854698402bff95441840e1ca49ddf505f5b4a23b4045361"
+    },
+    "data/supplementary/README.md": {
+      "bytes": 463,
+      "sha256": "7f97806923110d4018644ac4fc81e580855d14a7d7b718f3ccd700b6a32f7598"
+    },
+    "data/supplementary/adapter-sensitivity.json": {
+      "bytes": 126848,
+      "sha256": "f8ec6150058a2cfc281f3aa99bf0b340ba1fb9cf7382dfde7039e1c9f3db23c3"
+    },
+    "data/supplementary/additional-per-task.json": {
+      "bytes": 101053,
+      "sha256": "d934752b8519547f52399863fd182802413a4f75f9153ec7c7ee683c851e5e74"
+    },
+    "data/supplementary/data-scale-results.json": {
+      "bytes": 476898,
+      "sha256": "0317b5d910be1830872478b17aa089b2035c1a31e08609c03b65a937b63eb044"
+    },
+    "data/supplementary/mini-per-sample.json": {
+      "bytes": 93471,
+      "sha256": "efc446a27e185e75ecb11cb9ee793efa1016408b83285c4e38b64835c80a73ec"
+    },
+    "data/supplementary/task-splits.json": {
+      "bytes": 67219,
+      "sha256": "1a1da510866680efc1d81d4df4e9e0b30fd6da1ed1b1c528572d7138e1857ec0"
+    },
+    "data/target-metric-protocol.json": {
+      "bytes": 2827,
+      "sha256": "36b50e4b5904c7eee638f32b5047143946555c89d489a1b28ab1a75cfa4f84cc"
+    },
+    "data/target-metrics-per-sample.csv": {
+      "bytes": 1402336,
+      "sha256": "3a3a9063ca43e6c10409a1fa953d1f027abd443f4cf6dc38cb0a14ab8aa23852"
+    },
+    "data/training-cohorts.json": {
+      "bytes": 5477,
+      "sha256": "330c092c0f41cf9a8a26e7b1e07445a2ae60af4a65953f48b028c25cedc11047"
+    },
+    "data/training-psnr-per-sample.csv": {
+      "bytes": 7692680,
+      "sha256": "3b7511a128b64ed8734bcdbb614ca8f3a630774aa5affbbb3d84c898753416bb"
+    },
+    "data/training-samples.csv": {
+      "bytes": 5173009,
+      "sha256": "5eb28720efaddb16b95d0ba23e8fb37f03896a463ee2f8cfec1c2690bcbbb577"
+    },
+    "data/validation-per-draw.csv": {
+      "bytes": 8610041,
+      "sha256": "17174670fef804bf48b59ef87fd3d336b264606d8b44f9334b6a7095e193e356"
+    },
+    "data/vbench-summary-constants.json": {
+      "bytes": 2428,
+      "sha256": "f9c9ce772067f78489c342779331d7fe5de45cd063f4ceffe8105a0fdf8a59c1"
+    }
+  }
+}

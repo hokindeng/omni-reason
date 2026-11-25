@@ -1,0 +1,141 @@
+{
+  "schema": "omni-download/1",
+  "release": "1.0.0",
+  "experiment_id": "hardware-scaling",
+  "content_id": "b9e9949833856e9c",
+  "description": "Fixed measurements and output-fidelity evidence, with reproduction code and figures for Appendices E.2 and E.3.",
+  "files": [
+    {
+      "path": "config.json",
+      "bytes": 14891,
+      "sha256": "d4806ba41f69bbcf3e93edad66b8db4823d0fb6481bbfbdab1eca1bbd2032414",
+      "access": "direct",
+      "source": {
+        "kind": "s3",
+        "bucket": "omni-reason-1",
+        "key": "releases/v1.0.0/results/hardware-scaling/95d490485901be13/config.json",
+        "version_id": "POM1rDzCbcveV4DsaHXBaFeO4ZHwA4BO"
+      }
+    },
+    {
+      "path": "measurements.csv",
+      "bytes": 115537,
+      "sha256": "9fb082dcd3755b147e07e49295af635431cf8c4624c3ba14bfcc6aa51856b382",
+      "access": "direct",
+      "source": {
+        "kind": "s3",
+        "bucket": "omni-reason-1",
+        "key": "releases/v1.0.0/results/hardware-scaling/95d490485901be13/measurements.csv",
+        "version_id": "EbYc6ArnqVQqrU6GYJWN1Lz4tSD_Scza"
+      }
+    },
+    {
+      "path": "outputs-and-evidence.tar.gz",
+      "bytes": 75863032,
+      "sha256": "0a77ecfa01fa5e4c71b77ff210c1213058cb437b33982df8d053c1d655162837",
+      "access": "direct",
+      "source": {
+        "kind": "s3",
+        "bucket": "omni-reason-1",
+        "key": "releases/v1.0.0/results/hardware-scaling/95d490485901be13/outputs-and-evidence.tar.gz",
+        "version_id": "UgBF8st7TpMd_HQiTwTcm3bnG3RK5KVG"
+      }
+    },
+    {
+      "path": "quality.csv",
+      "bytes": 12291,
+      "sha256": "3da79c77bdf18d92b67b377f48f0cd4bd432e0d0a71a1b9e16cac9e9b6f7403c",
+      "access": "direct",
+      "source": {
+        "kind": "s3",
+        "bucket": "omni-reason-1",
+        "key": "releases/v1.0.0/results/hardware-scaling/95d490485901be13/quality.csv",
+        "version_id": "5I_Vl_NMcaLsDVmZOIOuPm4QbsLZR7oa"
+      }
+    },
+    {
+      "path": "raw-reports.json",
+      "bytes": 4902670,
+      "sha256": "045665d3d77353ad6d19f9201da7bd44c45cd67eb558ea542da8bc88a485c75b",
+      "access": "direct",
+      "source": {
+        "kind": "s3",
+        "bucket": "omni-reason-1",
+        "key": "releases/v1.0.0/results/hardware-scaling/95d490485901be13/raw-reports.json",
+        "version_id": "NIEaJyjAugNlnrbVaBb.BIMkchL4l8rQ"
+      }
+    },
+    {
+      "path": "summary.json",
+      "bytes": 13329,
+      "sha256": "4e24485b844b81c48dda1be51744b653745158781bc2f29a43eabf29910d6612",
+      "access": "direct",
+      "source": {
+        "kind": "s3",
+        "bucket": "omni-reason-1",
+        "key": "releases/v1.0.0/results/hardware-scaling/95d490485901be13/summary.json",
+        "version_id": "a7hU_pwDLklOwyo8sdClTx1e8aGLyxzE"
+      }
+    },
+    {
+      "path": "scaling.svg",
+      "bytes": 37090,
+      "sha256": "41007c90e63564df9572f875fe90c2815af18266e548a6dd458ce69cfd57f719",
+      "access": "direct",
+      "source": {
+        "kind": "s3",
+        "bucket": "omni-reason-1",
+        "key": "releases/v1.0.0/results/hardware-scaling/b9e9949833856e9c/scaling.svg",
+        "version_id": "WIrytxO1vbQrgOxy7d2O31Ma.W0sQuvl"
+      }
+    },
+    {
+      "path": "trainium-vs-gpu.svg",
+      "bytes": 10083,
+      "sha256": "0a2e110c4bf11c81885eaa049a632f9c9b293572f597fb59b858cac3ee45c55f",
+      "access": "direct",
+      "source": {
+        "kind": "s3",
+        "bucket": "omni-reason-1",
+        "key": "releases/v1.0.0/results/hardware-scaling/b9e9949833856e9c/trainium-vs-gpu.svg",
+        "version_id": "rSV41DGySRTv.1P4ikX9MhbwQt1J3VDs"
+      }
+    },
+    {
+      "path": "reproduce.py",
+      "bytes": 7231,
+      "sha256": "a1239db581579094f7769a3b679aca14c4cf76f0f5ed1d514f349beb41df4923",
+      "access": "direct",
+      "source": {
+        "kind": "s3",
+        "bucket": "omni-reason-1",
+        "key": "releases/v1.0.0/results/hardware-scaling/b9e9949833856e9c/reproduce.py",
+        "version_id": "Zfd6a2CgRlYknx8unBHHSWloAWCIDgtw"
+      }
+    },
+    {
+      "path": "plot.py",
+      "bytes": 5314,
+      "sha256": "16ba1c16f00e5614ae3061439505746f351bd2cc1fd8fdd7c880c83a3249bad2",
+      "access": "direct",
+      "source": {
+        "kind": "s3",
+        "bucket": "omni-reason-1",
+        "key": "releases/v1.0.0/results/hardware-scaling/b9e9949833856e9c/plot.py",
+        "version_id": "NMliK3YtxegF7J4Pl7cs_edY05eTbKZ8"
+      }
+    },
+    {
+      "path": "tables.md",
+      "bytes": 1778,
+      "sha256": "a3164d01312d75c6ea83b2d2c78287cb23c5f0b41b6c7aa018a53f215ea31761",
+      "access": "direct",
+      "source": {
+        "kind": "s3",
+        "bucket": "omni-reason-1",
+        "key": "releases/v1.0.0/results/hardware-scaling/b9e9949833856e9c/tables.md",
+        "version_id": "o_s3_oNv8hxLChiSg7LUT6vL8J9cI6jL"
+      }
+    }
+  ]
+}

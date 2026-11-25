@@ -1,0 +1,36 @@
+{
+  "robot": {
+    "task_key": "tv2v:Task_264",
+    "source_sample_id": "Task_264_robot_masked_action_visualization_000001843",
+    "prompt": "Highlight the complete visible physical robot in green, including the robot arm body, gripper, joints, and physically attached cables. Preserve the original scene, camera view, timing, and every non-robot pixel. Do not highlight furniture, printed robot images, reflections, shadows, screens, rails, pillows, drawers, or unrelated objects. Do not infer or complete robot geometry that is invisible or outside the frame.",
+    "files": [
+      {
+        "path": "examples/robot/input.mp4",
+        "role": "input",
+        "bytes": 1624689,
+        "sha256": "6ac60a272dccbc83b6d33de6af617e53c151d07909cf2dd9523418d057eac708"
+      }
+    ]
+  },
+  "colorization": {
+    "task_key": "custom:reference-colorization",
+    "origin_task_key": "tv2v:Task_405",
+    "source_sample_id": "big-buck-bunny-3498-3578-colorization",
+    "hf_revision": "ad7ecffded453e2d09ede20fa0dc013bcf39ffd4",
+    "prompt": "Colorize the entire grayscale video using the provided RGB image of its first frame as the color reference. Keep the colors of people, objects, and the scene consistent with the reference and stable over time. Preserve all motion, camera movement, structure, frame timing, and resolution. Return the complete color video.",
+    "files": [
+      {
+        "path": "examples/colorization-bbb/input.mp4",
+        "role": "input",
+        "bytes": 1487827,
+        "sha256": "36063d2c106087ce6178ee8d5f80afb38fd44c4702b48b407136ecc276226032"
+      },
+      {
+        "path": "examples/colorization-bbb/reference.png",
+        "role": "reference",
+        "bytes": 3378555,
+        "sha256": "87458dd40eaa4335f3f770f018062344edb46839769cc0ffc7d75c7b0b119fca"
+      }
+    ]
+  }
+}

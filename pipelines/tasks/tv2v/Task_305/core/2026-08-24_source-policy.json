@@ -1,0 +1,217 @@
+{
+  "schema_version": "task305-source-policy/1",
+  "task_id": "Task_305",
+  "effective_date": "2026-09-14",
+  "mode": "fail_closed",
+  "publication_authorization": {
+    "record_path": "eval/2026-08-25_publication-authorization.json",
+    "record_sha256": "16066d7822343ff7c6c1188ea616af0df674087cc11696b6db389d346efd7077",
+    "terms_handling": "delegated-to-responsible-team",
+    "external_permission_inquiry_reliance": "none"
+  },
+  "gate_b": {
+    "source_allowlist": [
+      "tartanair_v2",
+      "dl3dv_10k"
+    ],
+    "source_blocklist": [],
+    "current_eligible_sample_count": 8,
+    "current_eligible_ordinals": [
+      143,
+      170,
+      304,
+      377,
+      428,
+      795,
+      859,
+      1040
+    ],
+    "cohort_record": {
+      "status": "PASS",
+      "record_path": "eval/2026-09-14_gate-b-cohort.json",
+      "record_sha256": "def1581fd980229d63f963e1974a3a7815ee22b515ed0fe59409fc7aeb3006ef"
+    },
+    "selection_rule": "Every formal candidate has complete hash/version-bound Raw, content, technical-screen and attribution evidence plus an explicit public-display disposition. Gate B selects exactly eight sealed risk-stratified samples; Full selects the entire admitted population.",
+    "unknown_or_missing_policy": "blocked",
+    "mixed_source_cohort_rule": "Every selected sample must independently pass this policy. Public-HTML authorization does not substitute for immutable Raw, privacy, attribution, generation, or media evidence, and a missing prerequisite cannot be represented by a substitute, synthetic proxy, or metadata-only assertion.",
+    "required_candidate_checks": [
+      "official source revision and the complete canonical-Raw manifest URI/VersionId/bytes/SHA-256 plus exact member row are pinned",
+      "archive byte size and SHA-256 are verified before extraction",
+      "ZIP member census and safe extraction checks pass",
+      "complete image and pose inventory is validated",
+      "a checked-in multi-candidate admission manifest binds every Raw, privacy, and attribution evidence record before ordinal assignment",
+      "source-specific pose convention is converted to the canonical camera-in-world contract and verified",
+      "all selected frames pass privacy and public-display screening",
+      "required attribution and modification notice are bound to the public review page",
+      "exact-head generation, complete media QA, immutable Validation publication, and deterministic resume pass"
+    ]
+  },
+  "sources": {
+    "dl3dv_10k": {
+      "display_name": "DL3DV-10K official 480P images and poses release",
+      "record_role": "historical_v1_implementation_and_optional_v2_public_review_candidate",
+      "official_repository": "https://github.com/DL3DV-10K/Dataset",
+      "repository_revision": "cda4445d0d987758c8a66f2ae868ba3ece6d2682",
+      "data_repository": "https://huggingface.co/datasets/DL3DV/DL3DV-ALL-480P",
+      "data_revision": "5902ed6d707cc13a7779907c1e096676f7707971",
+      "license_url": "https://github.com/DL3DV-10K/Dataset/blob/cda4445d0d987758c8a66f2ae868ba3ece6d2682/License.md",
+      "license_and_terms": "Source declarations are preserved as provenance; interpretation, agreement, and clearance are handled outside this workflow by the responsible team.",
+      "public_review_status": "public-review-allowed",
+      "public_review_decision": "allowed",
+      "gate_b_status": "blocked_pending_v2_source_admission_privacy_attribution_and_validation",
+      "reason": "The current Owner instruction allows Task 305 dataset-derived public HTML for both source families. DL3DV is not in the current formal cohort because its v2 source, privacy, attribution, cohort, Validation, and media evidence are not sealed.",
+      "terms_handling_boundary": "delegated-to-responsible-team; this workflow makes no legal conclusion and relies on no external permission inquiry",
+      "historical_records_are_immutable": true
+    },
+    "tartanair_v2": {
+      "display_name": "TartanAir V2",
+      "record_role": "current_gate_b_source",
+      "official_documentation": "https://tartanair.org/",
+      "official_modalities": "https://tartanair.org/modalities.html",
+      "official_environments": "https://tartanair.org/environments.html",
+      "toolkit_repository": "https://github.com/castacks/tartanairpy",
+      "toolkit_version": "1.4.0",
+      "toolkit_revision": "158a6844d782942110967325ca3082f50ab2bfc7",
+      "download_manifest": {
+        "url": "https://raw.githubusercontent.com/castacks/tartanairpy/158a6844d782942110967325ca3082f50ab2bfc7/tartanair/download_files.txt",
+        "bytes": 448320,
+        "line_count": 7766,
+        "sha256": "2d8c1f2e8821b1245842a70c8587bec6304e4abb0ff80924e70f059ea5b1fff3"
+      },
+      "data_repository": "https://huggingface.co/datasets/theairlabcmu/tartanair2",
+      "data_revision": "0d2d145e973832742a2aaa04b7d2ebffc8d82817",
+      "license_declaration": {
+        "official_documentation_license": "CC BY 4.0",
+        "official_documentation_license_url": "https://creativecommons.org/licenses/by/4.0/",
+        "hugging_face_card_metadata_license": "BSD-3-Clause",
+        "metadata_conflict": true,
+        "disposition": "Preserve both source-declared labels as provenance without making a workflow legal conclusion. Terms interpretation and agreements are handled by the responsible team; public review still carries source attribution, change facts, and no-endorsement language."
+      },
+      "public_review_status": "public-review-allowed",
+      "public_review_conditions": "Current Owner public-HTML authorization, source attribution and modification notice, preservation of the source-declared metadata conflict in provenance, no endorsement claim, and a PASS publication/privacy disposition for every selected frame",
+      "public_review_decision": "allowed",
+      "gate_b_status": "eligible",
+      "source_layout": "{environment}/Data_{easy|hard}/{trajectory}/image_{camera}/{frame_id:06d}_{camera}.png with pose_{camera}.txt in the trajectory directory",
+      "archive_contract": "The pinned image_lcam_front ZIP is the single immutable media source object. On extraction it contains both the image_lcam_front directories and sibling pose_lcam_front.txt files; a second pose object is not required. Formal admission must bind the archive revision, path, bytes, SHA-256, and complete member inventory, plus the complete official download manifest as its own exact-Version canonical Raw object and the archive's exact manifest row.",
+      "split_contract": "The split group key is environment only. All difficulties, trajectories, cameras, and windows from one environment must remain in one split. No official train/validation/test split was found; easy and hard are motion difficulty labels, not splits.",
+      "pose_contract": {
+        "raw_columns": [
+          "tx",
+          "ty",
+          "tz",
+          "qx",
+          "qy",
+          "qz",
+          "qw"
+        ],
+        "quaternion_order": "xyzw",
+        "pose_semantics": "camera_in_world",
+        "raw_coordinate_frame": "NED",
+        "axes": "raw camera-local x forward, y right, z down; raw NED world up is negative raw world z",
+        "canonical_world_frame": "ENU",
+        "canonical_camera_frame": "OpenGL camera-in-world: camera-local x right, y up, negative z forward",
+        "canonical_conversion": "A_ned_to_enu=[[0,1,0],[1,0,0],[0,0,-1]]; B_ned_camera_from_opengl_camera=[[0,0,-1],[1,0,0],[0,-1,0]]; R_canonical=A_ned_to_enu@R_raw@B_ned_camera_from_opengl_camera; t_canonical=A_ned_to_enu@t_raw; world_up=[0,0,1].",
+        "gate_requirement": "The adapter must verify quaternion norms, one-to-one image/pose counts, numeric frame order, and the basis conversion against a bounded source smoke before Gate B."
+      },
+      "raw_rgb_contract": {
+        "camera": "lcam_front",
+        "fps": 10,
+        "width": 640,
+        "height": 640,
+        "format": "8-bit-per-channel PNG",
+        "intrinsics": {
+          "fx": 320,
+          "fy": 320,
+          "cx": 320,
+          "cy": 320
+        },
+        "horizontal_and_vertical_fov_degrees": 90,
+        "distortion": "none"
+      },
+      "bounded_smoke_candidate": {
+        "archive_path": "ArchVizTinyHouseNight/Data_hard/image_lcam_front.zip",
+        "official_manifest_line_number": 1104,
+        "official_manifest_row": "ArchVizTinyHouseNight/Data_hard/image_lcam_front.zip 0.215543414 G",
+        "official_manifest_row_sha256": "ca2928a92c2eab5b608957a9409fb10a5bccf7a92841b625abe58c73ffcb127a",
+        "bytes": 215543414,
+        "sha256": "4ff2c06326fd7359c58c882e2047c2de3bf884456e7ca3f40359bf97d74b5ea1",
+        "complete_local_download_verified": true,
+        "archive_census": {
+          "entries": 514,
+          "regular_files": 507,
+          "uncompressed_bytes": 222846616,
+          "largest_file_bytes": 680394,
+          "unsafe_absolute_dot_or_backslash_traversal_entries": 0,
+          "duplicate_member_names": 0,
+          "symlinks": 0
+        },
+        "trajectory": "P001",
+        "observed_frame_count": 65,
+        "observed_pose_row_count": 65,
+        "observed_frame_ids": "000000 through 000064, consecutive",
+        "observed_rgb": "65 PNG files, each 640x640 RGB",
+        "initial_local_visual_screen": {
+          "frames_screened": 65,
+          "method": "complete-frame contact sheet",
+          "observed_people_faces_plates_brand_marks_or_sensitive_text": false,
+          "disposition": "initial bounded local screen only; not a formal Raw admission, immutable privacy record, Validation sample, or Gate B PASS"
+        },
+        "recommended_task_window": "frames 000000 through 000059 after full archive, image, pose, and privacy validation"
+      },
+      "publication_screen": {
+        "record_path": "eval/2026-09-14_agent-publication-audit.json",
+        "record_sha256": "580d00e137eab98fc119888d2eedf8d4064f0d847031f2abf8dfa9eb6a2c6da8",
+        "candidate_count": 1122,
+        "selected_frames_screened": 67320,
+        "status": "PASS",
+        "human_review_claimed": false
+      },
+      "formal_source_admission": {
+        "population_receipt": {
+          "record_path": "eval/2026-09-11_tartanair-population-admission/2026-09-11_population-receipt.json",
+          "record_sha256": "c3cddb1e00a4ec8f3a8d2ebd2808ed8fc88c0a34e6784a78d54bdb476e214628"
+        },
+        "admission_manifest": {
+          "record_path": "eval/2026-09-11_tartanair-population-admission/2026-09-11_tartanair-admission-manifest.json",
+          "record_sha256": "30d89192326df2787bb19e32be2076189488bebaaabab38e54ae54c3286d18c0"
+        },
+        "candidate_count": 1122,
+        "ordinal_range_inclusive": [
+          0,
+          1121
+        ],
+        "status": "PASS"
+      },
+      "privacy_rule": "Owner-Agent engineering disposition binds all selected-frame technical screens and the explicit public-display scope, which includes Raw-derived people, faces and plates. Detector candidates remain visible risk evidence and do not create an extra human gate. No all-frame human review, absence-of-real-people conclusion, or detector false-positive adjudication is claimed. Credentials and login state are never publishable; missing or inconsistent evidence remains blocked. Exactly eight risk-stratified samples are reviewed separately at Gate B and Gate C."
+    }
+  },
+  "historical_v1_records": [
+    {
+      "path": "core/2026-08-23_source-admission.json",
+      "sha256": "5e1901c7ae25db91132923031bd0a3e3977b3a34e630bdfddd399a3b03f749ba"
+    },
+    {
+      "path": "core/2026-08-23_source-inventory.json",
+      "sha256": "618f8aa5494e872382fee4a2dc2fd5c9cba9234a84f6d9ae2fc5ddad6f0492ca"
+    },
+    {
+      "path": "eval/2026-08-23_raw-transfer-receipt.json",
+      "sha256": "3da845761b7d3343a778e5f32921de77cb16f796c5b1fad0007670673c3e8c81"
+    },
+    {
+      "path": "eval/2026-08-23_source-access-smoke.md",
+      "sha256": "b25e4b786a56fa3452fb70fce36a2d63df519855511952070fef2e9e16a03964"
+    },
+    {
+      "path": "eval/2026-08-23_real-smoke-visual-audit.md",
+      "sha256": "e5b4d8037570a4557625e13e81ef0fba4532679bd20850c2543c9c418f7978fb"
+    }
+  ],
+  "revalidation_triggers": [
+    "the Owner publication authorization or responsible-team terms decision changes",
+    "a source declaration, dataset card, manifest, archive, or revision changes",
+    "a new source, environment, difficulty, trajectory, camera, or media profile enters the candidate population",
+    "pose conversion, source windowing, rendering behavior, Prompt, or media bytes change",
+    "the public review cohort or privacy/publication disposition changes"
+  ]
+}

@@ -1,0 +1,87 @@
+{
+  "census_config_sha256": "f68cc689605b42d352cd06afbc1119eb3c36a40aecae5abfb5e63971d9c55b1c",
+  "census_execution_snapshot_sha256": "70feadc5f2cb9049058805ad344aac78dd6802cc27bf37f21badb3d97795c3b9",
+  "census_pipeline_sha256": "99961b1221559b54b2a92228f3522d0c70c9302ba412f7f62f3c7f5ada218294",
+  "census_result_rows_sha256": "4240c572693cd51aceeb653f39ce71681a3072e249e852bf66a649b6af77b701",
+  "census_root": "/opt/task375/pre-gate-b-00e79df-full-census-v6",
+  "census_script_sha256": "dfe9b37031790b40146ca76c231058776fc2a5f11db0fd4603e37284ae78d0da",
+  "census_service_state": {
+    "ActiveState": "inactive",
+    "ExecMainExitTimestamp": "Thu 2026-09-03 03:41:12 UTC",
+    "ExecMainStartTimestamp": "Wed 2026-09-02 19:09:39 UTC",
+    "ExecMainStatus": "0",
+    "NRestarts": "0",
+    "Result": "success",
+    "SubState": "dead"
+  },
+  "census_service_unit_sha256": "ad09c350ef8c905c0d89aaff93fae6886575517ae46cb63e58776c06eb321645",
+  "eligible_action_count_distribution": {
+    "follow_order": {
+      "2": 49966
+    },
+    "pick_in_order_then_restore": {
+      "3": 49063,
+      "4": 542
+    },
+    "rearrange_then_restore": {
+      "1": 4,
+      "2": 9896,
+      "3": 10055,
+      "4": 20064,
+      "5": 64,
+      "6": 9733,
+      "7": 64
+    }
+  },
+  "eligible_inventory_bytes": 871243,
+  "eligible_inventory_digest": "7f714221d5a4ca2ec3d7673a2ed1add3eede8d13d93c7b56ddc3aee53034ecc6",
+  "eligible_inventory_sha256": "bcac944a94e4f1cc95e31d40deb88efee50834df8a433f5f255bb07467e405b7",
+  "eligible_rearrange_restore_boundary_distribution": {
+    "1:0": 4,
+    "2:1": 9896,
+    "3:1": 10047,
+    "3:2": 8,
+    "4:1": 13,
+    "4:2": 20051,
+    "5:2": 39,
+    "5:3": 25,
+    "6:2": 1,
+    "6:3": 9732,
+    "7:2": 1,
+    "7:3": 37,
+    "7:4": 26
+  },
+  "eligible_units": 149451,
+  "excluded_units": 549,
+  "exclusion_reason_counts": {
+    "fresh_replay_not_successful": 549,
+    "unsupported_annotation_structure": 31
+  },
+  "inventory_builder_sha256": "0d86a43ba4a7781cf78bae463eaa47adbfa9b40d698528735716c9f75d090e13",
+  "population_inventory_file_sha256": "15a0094d6fa65e4ad0ba3a656f8a65778b89d019056a76e4d4ac74b907aea058",
+  "report_sha256": "7ba527912e9940e5f053f93ca8d4f5f4d85840f4506a2f03bcdca43109cd873d",
+  "schema": "task375-fresh-replay-census-report/1",
+  "source_action_count_distribution": {
+    "follow_order": {
+      "2": 50000
+    },
+    "pick_in_order_then_restore": {
+      "3": 49390,
+      "4": 610
+    },
+    "rearrange_then_restore": {
+      "1": 4,
+      "2": 9906,
+      "3": 10069,
+      "4": 20112,
+      "5": 70,
+      "6": 9765,
+      "7": 74
+    }
+  },
+  "source_archive_sha256": "65d3f1bec7d95ca80214eb1ce1c5deb1a79f0ceb9517eb516b8a5e88dae52510",
+  "source_candidate_units": 150000,
+  "source_population_inventory_digest": "d64f29ca101b3255f8a373d58397b268d7445d4336c66b0e7f7195bf8d330311",
+  "status": "complete",
+  "vima_bench_commit": "97e0af11e126fd477c9d81eeabfb6c739021c680"
+}

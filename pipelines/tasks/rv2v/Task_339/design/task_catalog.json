@@ -1,0 +1,461 @@
+{
+  "dataset": "lerobot/robotwin_unified",
+  "episode_count": 27500,
+  "episodes_per_task": 550,
+  "reference_policy": "same task block, different episode, cyclic offset 137",
+  "revision": "1287871839fae2296bc27b88a5457c3e1eba8e1f",
+  "schema_version": "task-339-task-catalog/1",
+  "task_count": 50,
+  "tasks": [
+    {
+      "action_archetype": "pick-place",
+      "episode_count": 550,
+      "episode_end_inclusive": 549,
+      "episode_start": 0,
+      "representative_task_text": "Lift the bottle with narrow top head-up from the table",
+      "task_block": 0,
+      "task_family_id": "pick_bottle_upright"
+    },
+    {
+      "action_archetype": "contact-tool",
+      "episode_count": 550,
+      "episode_end_inclusive": 1099,
+      "episode_start": 550,
+      "representative_task_text": "Pick the silver curved hammer head and smash the block",
+      "task_block": 1,
+      "task_family_id": "hammer_block"
+    },
+    {
+      "action_archetype": "multi-object-arrangement",
+      "episode_count": 550,
+      "episode_end_inclusive": 1649,
+      "episode_start": 1100,
+      "representative_task_text": "Position red block, green block, and blue block on a surface from left to right in the order red, green, blue.",
+      "task_block": 2,
+      "task_family_id": "arrange_colored_blocks"
+    },
+    {
+      "action_archetype": "multi-object-arrangement",
+      "episode_count": 550,
+      "episode_end_inclusive": 2199,
+      "episode_start": 1650,
+      "representative_task_text": "Using your tools, align large block, medium block, small block by size in the center.",
+      "task_block": 3,
+      "task_family_id": "arrange_blocks_by_size"
+    },
+    {
+      "action_archetype": "press",
+      "episode_count": 550,
+      "episode_end_inclusive": 2749,
+      "episode_start": 2200,
+      "representative_task_text": "Push the central button on the digital screen alarm-clock's top side.",
+      "task_block": 4,
+      "task_family_id": "press_alarm_clock"
+    },
+    {
+      "action_archetype": "press",
+      "episode_count": 550,
+      "episode_end_inclusive": 3299,
+      "episode_start": 2750,
+      "representative_task_text": "Activate the small desk bell for tapping by pressing its top center.",
+      "task_block": 5,
+      "task_family_id": "press_desk_bell"
+    },
+    {
+      "action_archetype": "pour",
+      "episode_count": 550,
+      "episode_end_inclusive": 3849,
+      "episode_start": 3300,
+      "representative_task_text": "Use the simple white plastic trashbin to pour the balls out.",
+      "task_block": 6,
+      "task_family_id": "pour_table_trashbin"
+    },
+    {
+      "action_archetype": "dual-arm-lift",
+      "episode_count": 550,
+      "episode_end_inclusive": 4399,
+      "episode_start": 3850,
+      "representative_task_text": "Secure the light brown roller on the table using arms.",
+      "task_block": 7,
+      "task_family_id": "lift_roller"
+    },
+    {
+      "action_archetype": "handoff",
+      "episode_count": 550,
+      "episode_end_inclusive": 4949,
+      "episode_start": 4400,
+      "representative_task_text": "Pick up the red block using the left arm, give it to the right arm, and place it on the blue pad.",
+      "task_block": 8,
+      "task_family_id": "handover_red_block"
+    },
+    {
+      "action_archetype": "handoff",
+      "episode_count": 550,
+      "episode_end_inclusive": 5499,
+      "episode_start": 4950,
+      "representative_task_text": "Use the left arm to grab the microphone with rounded mesh head and transfer it to the right arm.",
+      "task_block": 9,
+      "task_family_id": "handover_microphone"
+    },
+    {
+      "action_archetype": "articulated-placement",
+      "episode_count": 550,
+      "episode_end_inclusive": 6049,
+      "episode_start": 5500,
+      "representative_task_text": "Use the right arm to lift the drinking mug, rotate it, and attach it to the angular rack with slanted support rod after setting it down.",
+      "task_block": 10,
+      "task_family_id": "hang_mug_on_rack"
+    },
+    {
+      "action_archetype": "dual-arm-lift",
+      "episode_count": 550,
+      "episode_end_inclusive": 6599,
+      "episode_start": 6050,
+      "representative_task_text": "Lift the smooth gray kitchenpot upwards with care",
+      "task_block": 11,
+      "task_family_id": "lift_kitchen_pot"
+    },
+    {
+      "action_archetype": "pick-place",
+      "episode_count": 550,
+      "episode_end_inclusive": 7149,
+      "episode_start": 6600,
+      "representative_task_text": "Use the right arm to grab the yellow label sauce can and move it next to the medium silver pot for cooking",
+      "task_block": 12,
+      "task_family_id": "place_sauce_can_near_pot"
+    },
+    {
+      "action_archetype": "pick-place",
+      "episode_count": 550,
+      "episode_end_inclusive": 7699,
+      "episode_start": 7150,
+      "representative_task_text": "Move the white body bottle with textured cap onto the pad using the left arm",
+      "task_block": 13,
+      "task_family_id": "place_bottle_on_pad"
+    },
+    {
+      "action_archetype": "pick-place",
+      "episode_count": 550,
+      "episode_end_inclusive": 8249,
+      "episode_start": 7700,
+      "representative_task_text": "Grab the palm-sized playingcards carton using the left arm and push it outward.",
+      "task_block": 14,
+      "task_family_id": "move_playing_cards_outward"
+    },
+    {
+      "action_archetype": "pick-place",
+      "episode_count": 550,
+      "episode_end_inclusive": 8799,
+      "episode_start": 8250,
+      "representative_task_text": "Use the left arm to place the black stapler with smooth finish onto the Gray mat",
+      "task_block": 15,
+      "task_family_id": "place_stapler_on_mat"
+    },
+    {
+      "action_archetype": "articulated-open",
+      "episode_count": 550,
+      "episode_end_inclusive": 9349,
+      "episode_start": 8800,
+      "representative_task_text": "Raise the wood surrounded laptop using the left arm.",
+      "task_block": 16,
+      "task_family_id": "open_laptop"
+    },
+    {
+      "action_archetype": "articulated-open",
+      "episode_count": 550,
+      "episode_end_inclusive": 9899,
+      "episode_start": 9350,
+      "representative_task_text": "Use the left arm to grab and pull the gray microwave with two control knobs.",
+      "task_block": 17,
+      "task_family_id": "open_microwave"
+    },
+    {
+      "action_archetype": "dual-object",
+      "episode_count": 550,
+      "episode_end_inclusive": 10449,
+      "episode_start": 9900,
+      "representative_task_text": "Catch both the brown bottle with rounded rectangular shape and the blue bottle with label quickly.",
+      "task_block": 18,
+      "task_family_id": "pick_two_bottles"
+    },
+    {
+      "action_archetype": "dual-object",
+      "episode_count": 550,
+      "episode_end_inclusive": 10999,
+      "episode_start": 10450,
+      "representative_task_text": "Pick up the narrow-necked bottle and the green bottle with indented base using separate hands.",
+      "task_block": 19,
+      "task_family_id": "pick_two_bottles_variant"
+    },
+    {
+      "action_archetype": "relative-placement",
+      "episode_count": 550,
+      "episode_end_inclusive": 11549,
+      "episode_start": 11000,
+      "representative_task_text": "Shift the miniature pink car with black wheels and position it left of the phone with metallic body.",
+      "task_block": 20,
+      "task_family_id": "place_object_left_of_reference"
+    },
+    {
+      "action_archetype": "relative-placement",
+      "episode_count": 550,
+      "episode_end_inclusive": 12099,
+      "episode_start": 11550,
+      "representative_task_text": "Move the stapler with curved blue top and place it to the solid woodenblock with multi-sided features's right.",
+      "task_block": 21,
+      "task_family_id": "place_object_right_of_reference"
+    },
+    {
+      "action_archetype": "multi-object-receptacle",
+      "episode_count": 550,
+      "episode_end_inclusive": 12649,
+      "episode_start": 12100,
+      "representative_task_text": "Grab two breads the golden bread loaf with soft inside and the golden bread loaf and place in the beige breadbasket.",
+      "task_block": 22,
+      "task_family_id": "place_two_breads_in_basket"
+    },
+    {
+      "action_archetype": "pick-place",
+      "episode_count": 550,
+      "episode_end_inclusive": 13199,
+      "episode_start": 12650,
+      "representative_task_text": "Pick the soft brown bread and set it into the medium-sized frying skillet.",
+      "task_block": 23,
+      "task_family_id": "place_bread_in_pan"
+    },
+    {
+      "action_archetype": "multi-object-receptacle",
+      "episode_count": 550,
+      "episode_end_inclusive": 13749,
+      "episode_start": 13200,
+      "representative_task_text": "Pick the orange hamburg with white underside and the Rectangular red carton holding fries, and set them on the smooth glossy orange medium tray.",
+      "task_block": 24,
+      "task_family_id": "place_burger_and_fries_on_tray"
+    },
+    {
+      "action_archetype": "container-sequence",
+      "episode_count": 550,
+      "episode_end_inclusive": 14299,
+      "episode_start": 13750,
+      "representative_task_text": "Pick up the can with gold top lid, set it inside the basket with perforated sides, then lift the basket with perforated sides.",
+      "task_block": 25,
+      "task_family_id": "place_can_then_lift_basket"
+    },
+    {
+      "action_archetype": "multi-object-receptacle",
+      "episode_count": 550,
+      "episode_end_inclusive": 14849,
+      "episode_start": 14300,
+      "representative_task_text": "Grip the compact metal drink can and insert it into the deep blue plasticbox with grooves, then repeat for the beverage can with red green graphics.",
+      "task_block": 26,
+      "task_family_id": "place_two_cans_in_box"
+    },
+    {
+      "action_archetype": "tool-use",
+      "episode_count": 550,
+      "episode_end_inclusive": 15399,
+      "episode_start": 14850,
+      "representative_task_text": "Secure container with the ceramic bowl, move it, place on the medium round ceramic plate.",
+      "task_block": 27,
+      "task_family_id": "tool_assisted_container_transfer"
+    },
+    {
+      "action_archetype": "multi-object-receptacle",
+      "episode_count": 550,
+      "episode_end_inclusive": 15949,
+      "episode_start": 15400,
+      "representative_task_text": "Move two the white shoe with rubber sole into the smooth orange box for shoes, ensure tips point left.",
+      "task_block": 28,
+      "task_family_id": "place_two_shoes_in_box"
+    },
+    {
+      "action_archetype": "pick-place",
+      "episode_count": 550,
+      "episode_end_inclusive": 16499,
+      "episode_start": 15950,
+      "representative_task_text": "Use the arm to slide the smooth blue drinking cup onto the light gray round grainy coaster.",
+      "task_block": 29,
+      "task_family_id": "place_cup_on_coaster"
+    },
+    {
+      "action_archetype": "oriented-placement",
+      "episode_count": 550,
+      "episode_end_inclusive": 17049,
+      "episode_start": 16500,
+      "representative_task_text": "Place the lightweight plastic adjustable fan on the Silver mat and verify it is facing the robot.",
+      "task_block": 30,
+      "task_family_id": "orient_fan_on_mat"
+    },
+    {
+      "action_archetype": "pick-place",
+      "episode_count": 550,
+      "episode_end_inclusive": 17599,
+      "episode_start": 17050,
+      "representative_task_text": "Grip the the dark gray mouse and move it onto the Gray mat.",
+      "task_block": 31,
+      "task_family_id": "place_mouse_on_mat"
+    },
+    {
+      "action_archetype": "container-sequence",
+      "episode_count": 550,
+      "episode_end_inclusive": 18149,
+      "episode_start": 17600,
+      "representative_task_text": "Pick the blue pack holding playingcards, place it in the wooden basket with curved handle, shift the wooden basket with curved handle.",
+      "task_block": 32,
+      "task_family_id": "place_object_then_move_basket"
+    },
+    {
+      "action_archetype": "pick-place",
+      "episode_count": 550,
+      "episode_end_inclusive": 18699,
+      "episode_start": 18150,
+      "representative_task_text": "Move the mouse with scroll wheel in center to the position on the electronicscale digital display",
+      "task_block": 33,
+      "task_family_id": "place_object_on_scale"
+    },
+    {
+      "action_archetype": "pick-place",
+      "episode_count": 550,
+      "episode_end_inclusive": 19249,
+      "episode_start": 18700,
+      "representative_task_text": "Place the mouse with two buttons and wheel precisely on the rectangular displaystand.",
+      "task_block": 34,
+      "task_family_id": "place_object_on_display_stand"
+    },
+    {
+      "action_archetype": "pick-place",
+      "episode_count": 550,
+      "episode_end_inclusive": 19799,
+      "episode_start": 19250,
+      "representative_task_text": "Carry the phone with black touchscreen to the angled holder for phones.",
+      "task_block": 35,
+      "task_family_id": "place_phone_on_stand"
+    },
+    {
+      "action_archetype": "pick-place",
+      "episode_count": 550,
+      "episode_end_inclusive": 20349,
+      "episode_start": 19800,
+      "representative_task_text": "With the left arm, grab the white shoe off the table and place it onto the mat",
+      "task_block": 36,
+      "task_family_id": "place_shoe_on_mat"
+    },
+    {
+      "action_archetype": "press",
+      "episode_count": 550,
+      "episode_end_inclusive": 20899,
+      "episode_start": 20350,
+      "representative_task_text": "Press the plastic stapler with metal on base to staple the sheets together.",
+      "task_block": 37,
+      "task_family_id": "press_stapler"
+    },
+    {
+      "action_archetype": "multi-object-receptacle",
+      "episode_count": 550,
+      "episode_end_inclusive": 21449,
+      "episode_start": 20900,
+      "representative_task_text": "Place the medium plastic bottle with tapered neck, the clear bottle with blue sections, and the black bottle with red label in the medium black garbage container using the arms.",
+      "task_block": 38,
+      "task_family_id": "place_three_bottles_in_bin"
+    },
+    {
+      "action_archetype": "articulated-placement",
+      "episode_count": 550,
+      "episode_end_inclusive": 21999,
+      "episode_start": 21450,
+      "representative_task_text": "Set the rubikscube with smooth plastic tiles into the light wood top cabinet's drawer after opening it.",
+      "task_block": 39,
+      "task_family_id": "open_drawer_and_place_object"
+    },
+    {
+      "action_archetype": "oriented-placement",
+      "episode_count": 550,
+      "episode_end_inclusive": 22549,
+      "episode_start": 22000,
+      "representative_task_text": "Take the paymentsign for scanning QR codes from the table, rotating it QR code toward you.",
+      "task_block": 40,
+      "task_family_id": "orient_payment_sign"
+    },
+    {
+      "action_archetype": "dual-object-tool-use",
+      "episode_count": 550,
+      "episode_end_inclusive": 23099,
+      "episode_start": 22550,
+      "representative_task_text": "First grab the scanner with curved top and flat bottom, then the beige cube with golden leaf patterns, and use the scanner with curved top and flat bottom to scan the beige cube with golden leaf patterns.",
+      "task_block": 41,
+      "task_family_id": "scan_object"
+    },
+    {
+      "action_archetype": "shake",
+      "episode_count": 550,
+      "episode_end_inclusive": 23649,
+      "episode_start": 23100,
+      "representative_task_text": "Catch the medium plastic bottle and shake it instantly.",
+      "task_block": 42,
+      "task_family_id": "shake_bottle"
+    },
+    {
+      "action_archetype": "shake",
+      "episode_count": 550,
+      "episode_end_inclusive": 24199,
+      "episode_start": 23650,
+      "representative_task_text": "Pick the cylindrical bottle with narrow neck using the left arm and move it horizontally.",
+      "task_block": 43,
+      "task_family_id": "shake_bottle_horizontally"
+    },
+    {
+      "action_archetype": "multi-object-stack",
+      "episode_count": 550,
+      "episode_end_inclusive": 24749,
+      "episode_start": 24200,
+      "representative_task_text": "Place red block, green block, and blue block at the center and stack blue block on green block, then green block on red block.",
+      "task_block": 44,
+      "task_family_id": "stack_three_blocks"
+    },
+    {
+      "action_archetype": "multi-object-stack",
+      "episode_count": 550,
+      "episode_end_inclusive": 25299,
+      "episode_start": 24750,
+      "representative_task_text": "Move red block to the middle and put green block on top of it.",
+      "task_block": 45,
+      "task_family_id": "stack_two_blocks"
+    },
+    {
+      "action_archetype": "multi-object-stack",
+      "episode_count": 550,
+      "episode_end_inclusive": 25849,
+      "episode_start": 25300,
+      "representative_task_text": "Stack the blue bowl from the base up to the top.",
+      "task_block": 46,
+      "task_family_id": "stack_three_bowls"
+    },
+    {
+      "action_archetype": "multi-object-stack",
+      "episode_count": 550,
+      "episode_end_inclusive": 26399,
+      "episode_start": 25850,
+      "representative_task_text": "Position the blue bowl, lift the blue bowl, and place the blue bowl on the blue bowl.",
+      "task_block": 47,
+      "task_family_id": "stack_two_bowls"
+    },
+    {
+      "action_archetype": "contact-tool",
+      "episode_count": 550,
+      "episode_end_inclusive": 26949,
+      "episode_start": 26400,
+      "representative_task_text": "Press the plastic seal with handle onto Beige",
+      "task_block": 48,
+      "task_family_id": "stamp_colored_target"
+    },
+    {
+      "action_archetype": "press",
+      "episode_count": 550,
+      "episode_end_inclusive": 27499,
+      "episode_start": 26950,
+      "representative_task_text": "Engage the hand-sized switch tan smooth finish using the left arm",
+      "task_block": 49,
+      "task_family_id": "press_switch"
+    }
+  ]
+}

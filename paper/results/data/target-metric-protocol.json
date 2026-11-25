@@ -1,0 +1,20 @@
+{
+  "protocol_id": "omni-fullref-allframes-v1-20261025",
+  "scope": "Frozen main170 / 850 samples; seven released baselines and exact A10K indexed CUDA outputs",
+  "primary_metric": "Task Completion (separate existing judge; not run here)",
+  "target": "Original released raw target MP4 bytes, bound by modality+task slug+sample ID and full SHA256",
+  "decode": "PyAV 13.1.0 to RGB24; all decoded target frames; no audio",
+  "temporal_alignment": "Deterministic full-span normalized index: round_half_up(i*(Np-1)/(Nt-1)); Nt=1 uses prediction index0. Every target frame scored. No lag search, best-frame choice, target-dependent crop or trim.",
+  "duration_limit": "Duration/FPS mismatches recorded. Full-span alignment normalizes duration and is not a timing-correctness score.",
+  "spatial_alignment": "Resize entire prediction RGB frame to the original target width/height with Pillow BICUBIC. Target pixels remain at native resolution. No aspect crop or padding removal in this evaluator.",
+  "known_frames": "Include all target frames consistently for all models, including any provided/conditioned frames. Different from historical model-specific known-frame exclusions.",
+  "mse": "Mean squared RGB error in [0,1], across all frames/channels/pixels. Report MSE*1000 in table.",
+  "psnr": "10*log10(1/MSE) once per sample; exact zero MSE recorded as +infinity, not capped",
+  "ssim": "pytorch-msssim1.0.0, RGB channel mean, Gaussian11 sigma1.5, K1=.01 K2=.03, data_range1, per-frame then frame mean; no nonnegative clamp",
+  "ms_ssim": "pytorch-msssim1.0.0 default five scales weights [.0448,.2856,.3001,.2363,.1333], Gaussian11 sigma1.5, per-frame then frame mean; unsupported when min(H,W)<=160, reported separately",
+  "lpips": "lpips0.1.4 AlexNet calibrated v0.1, [-1,1] RGB; evaluation mode; per-frame then frame mean",
+  "clip": "OpenAI CLIP commit d05afc436d78f1c48dc0dbf8e5980a9d471f35f6 ViT-B/32; output-image vs target-image cosine, FP32, standard Pillow bicubic shorter-edge224/center-crop224 and official mean/std; per-frame then frame mean. Not text consistency.",
+  "aggregation": "Equal-weight samples within modality-qualified task, then equal-weight tasks. Overall table uses the 170-task roster, TV2V/RV2V separately also reported. Coverage and metric-specific missingness always reported; partial means not called full170 results.",
+  "failures": "Keep every planned identity. Separate missing object, pin/hash mismatch, decode failure, unsupported metric, and other execution errors. No inference or judge retry.",
+  "limitations": "Measures reference appearance consistency; many valid solutions, non-equivalent baseline capability variants and differences in input coverage remain. Does not measure task success. Scores are not directly comparable to old Mini100 or precompression internal PSNR."
+}

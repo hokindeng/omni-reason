@@ -1,0 +1,248 @@
+{
+  "schema": "task428-review-candidate-plans/1",
+  "status": "PREPARATION_ONLY_NOT_FORMAL_GATE_B",
+  "full_release_inventory_status": "NOT_FROZEN",
+  "frames_per_side": 81,
+  "fps": 15,
+  "side": 512,
+  "source_scope": "All 16 registered games were searched; these eight are a representative diagnostic selection, not the Full release universe.",
+  "visibility_witness_kind": "Agent inspected source and target native diagnostic frames 0, 40 and 80 for every selected pair; complete native-state and decoded-media audits are separate. Snow prop is described by its actually visible rectangular box silhouette, not the nearly invisible authored white roof.",
+  "selected": [
+    {
+      "candidate_id": "bigfish-t00-f000-d1",
+      "reason": "Clear underwater scenery becomes sand, mesas and dry vegetation.",
+      "scene": "a sun-baked desert",
+      "changes": [
+        [
+          "background",
+          "the blue underwater backdrop and distant kelp silhouettes",
+          "across the upper and middle background",
+          "an open blue sky over layered sandstone mesas and rolling dunes",
+          "flat-topped rock silhouettes behind broad curved dune ridges",
+          "sandstone and wind-shaped sand",
+          "warm tan and ochre"
+        ],
+        [
+          "static_scenery",
+          "the sea-grass clumps and coral",
+          "along the lower edge and near the center",
+          "dry branching shrubs and an angular rock cluster",
+          "thin bare forks beside irregular faceted rocks",
+          "dry wood and rough sandstone",
+          "dark brown and dusty tan"
+        ],
+        [
+          "static_scenery",
+          "the anchor and other seabed decorations",
+          "in the lower-right background",
+          "weathered wooden debris and a small wooden crate",
+          "short diagonal timber pieces beside a square box",
+          "dry grainy wood",
+          "faded brown"
+        ]
+      ]
+    },
+    {
+      "candidate_id": "bigfish-t00-f000-d2",
+      "reason": "Same original window, visibly different snow-and-mountain design.",
+      "scene": "a snowy alpine landscape",
+      "changes": [
+        [
+          "background",
+          "the blue water and distant underwater vegetation",
+          "across the background",
+          "a pale blue sky and overlapping snow-covered mountain peaks",
+          "tall pointed ridges with sharp white caps",
+          "snow and blue-gray rock",
+          "icy blue and white"
+        ],
+        [
+          "static_scenery",
+          "the seabed grass and coral",
+          "along the bottom of the scene",
+          "snow-dusted fir trees and a faceted ice boulder",
+          "layered triangular branches beside an angular blue rock",
+          "evergreen needles, snow and ice",
+          "deep green, white and pale blue"
+        ],
+        [
+          "static_scenery",
+          "the anchor-side seabed decorations",
+          "toward the lower right",
+          "a small wooden storage box surrounded by snow",
+          "a compact rectangular wooden box with straight edges",
+          "weathered wood",
+          "muted brown"
+        ]
+      ]
+    },
+    {
+      "candidate_id": "bigfish-t00-f081-d3",
+      "reason": "Later continuous window with larger moving fish and rounded woodland scenery.",
+      "scene": "an autumn woodland",
+      "changes": [
+        [
+          "background",
+          "the underwater light shafts and distant kelp",
+          "behind the swimming characters",
+          "a muted open sky above overlapping rounded hills",
+          "soft rolling hill contours rather than underwater shafts",
+          "grass-covered earth",
+          "sage green and olive"
+        ],
+        [
+          "static_scenery",
+          "the sea-grass clumps and coral",
+          "across the lower background",
+          "autumn trees and a broad tree stump",
+          "round orange leaf crowns on slim trunks beside an oval-cut stump",
+          "leaves, bark and cut wood",
+          "orange, ochre and warm brown"
+        ],
+        [
+          "static_scenery",
+          "the anchor-side seabed decoration",
+          "toward the lower right",
+          "a rustic timber railing",
+          "upright posts connected by horizontal wooden rails",
+          "rough wood",
+          "weathered brown"
+        ]
+      ]
+    },
+    {
+      "candidate_id": "bigfish-t03-f000-d1",
+      "reason": "Independent source trajectory with a different arrangement and timing of fish.",
+      "scene": "a dry desert basin",
+      "changes": [
+        [
+          "background",
+          "the blue water and shadowy kelp",
+          "behind the fish",
+          "a clear sky, flat-topped mesas and layered sand dunes",
+          "a high plateau silhouette behind broad gently curved dune crests",
+          "sandstone and fine wind-shaped sand",
+          "tan and golden ochre"
+        ],
+        [
+          "static_scenery",
+          "the green sea-grass clumps and coral",
+          "across the lower scenery",
+          "bare branching shrubs and faceted sandstone rocks",
+          "thin forked twigs and angular stone outlines",
+          "dry wood and rough rock",
+          "dark brown and pale tan"
+        ],
+        [
+          "static_scenery",
+          "the decorative anchor and seabed props",
+          "near the lower-right edge",
+          "dry wooden debris and a small wooden crate",
+          "short leaning timber pieces and a compact square box",
+          "weathered grainy wood",
+          "faded brown"
+        ]
+      ]
+    },
+    {
+      "candidate_id": "bossfight-t03-f000-d1",
+      "reason": "Dense projectile motion tests that new scenery does not alter or cover interactive content.",
+      "scene": "a desert arena beneath an open sky",
+      "changes": [
+        [
+          "background",
+          "the dark star field and glowing nebula",
+          "behind the large ship and projectiles",
+          "a pale blue sky above sandstone mesas and sweeping dunes",
+          "flat-topped rock silhouettes behind broad dune ridges",
+          "weathered sandstone and sand",
+          "tan and warm ochre"
+        ],
+        [
+          "static_scenery",
+          "the empty dark backdrop",
+          "across the lower part of the image",
+          "dry shrubs, irregular rocks and wooden desert debris",
+          "bare branching silhouettes beside faceted rocks and short timber shapes",
+          "dry wood and rough sandstone",
+          "brown and dusty tan"
+        ]
+      ]
+    },
+    {
+      "candidate_id": "bossfight-t03-f000-d2",
+      "reason": "Same action-heavy source window with a second, sharply different mountain design.",
+      "scene": "a bright snowy mountain arena",
+      "changes": [
+        [
+          "background",
+          "the dark stars and purple glowing space backdrop",
+          "behind the ship and its projectiles",
+          "a light blue sky and overlapping alpine mountains",
+          "sharp triangular ridges with white snow caps",
+          "snow-covered rock",
+          "white and blue gray"
+        ],
+        [
+          "static_scenery",
+          "the open space below the ship",
+          "in the lower background",
+          "snow-dusted fir trees, a blue ice boulder and a wooden storage box",
+          "layered triangular branches, an angular boulder and a straight-edged rectangular box",
+          "snow, ice, evergreen needles and wood",
+          "white, deep green, ice blue and brown"
+        ]
+      ]
+    },
+    {
+      "candidate_id": "plunder-t00-f000-d4",
+      "reason": "Ocean wave bands become architectural silhouettes and metal props while moving boats and HUD remain unchanged.",
+      "scene": "a weathered industrial yard",
+      "changes": [
+        [
+          "background",
+          "the blue ocean waves",
+          "across the background behind the moving boats",
+          "a pale overcast sky and overlapping factory buildings",
+          "blocky roofs and tall rectangular industrial silhouettes",
+          "concrete and metal",
+          "muted gray and beige"
+        ],
+        [
+          "static_scenery",
+          "the lower bands of open water",
+          "across the bottom background",
+          "a concrete yard with vent stacks and a cross-braced metal crate",
+          "upright rectangular stacks with wide caps and a square crate with diagonal braces",
+          "weathered steel and concrete",
+          "gray green and muted ochre"
+        ]
+      ]
+    },
+    {
+      "candidate_id": "plunder-t00-f162-d2",
+      "reason": "A later moving-boat window uses snowy peaks and clearly redesigned foreground scenery.",
+      "scene": "a snowy alpine valley",
+      "changes": [
+        [
+          "background",
+          "the broad horizontal ocean-wave bands",
+          "behind the moving boats",
+          "a pale blue sky above overlapping snow-covered mountain ridges",
+          "tall pointed peaks with sharp white caps",
+          "rock and packed snow",
+          "blue gray and white"
+        ],
+        [
+          "static_scenery",
+          "the dark lower water background",
+          "along the bottom of the image",
+          "snow-dusted fir trees, a faceted blue boulder and a wooden storage box",
+          "triangular branch tiers, an angular ice-rock outline and a straight-edged rectangular box",
+          "needles, snow, ice and wood",
+          "deep green, pale blue, white and brown"
+        ]
+      ]
+    }
+  ]
+}

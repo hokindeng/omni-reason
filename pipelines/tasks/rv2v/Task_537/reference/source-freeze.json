@@ -1,0 +1,57 @@
+{
+  "schema_version": "tv2v-task537-source-freeze/1",
+  "task_id": "Task_537",
+  "task_name": "semantic_depth_to_rgb_video_synthesis",
+  "dataset": "TartanAir V2",
+  "dataset_mirror": {
+    "repository": "theairlabcmu/tartanair2",
+    "revision": "0d2d145e973832742a2aaa04b7d2ebffc8d82817",
+    "source": "https://huggingface.co/datasets/theairlabcmu/tartanair2"
+  },
+  "source_toolkit": {
+    "repository": "castacks/tartanairpy",
+    "revision": "158a6844d782942110967325ca3082f50ab2bfc7",
+    "segfiles_sha256": "80a87e5892c7f2bd03cae24931e3a1bd4dbfc37ddc6d09d04e7cd953e6e59468"
+  },
+  "license": "CC BY 4.0",
+  "roster": [
+    {
+      "environment": "ArchVizTinyHouseDay",
+      "difficulty": "Data_hard",
+      "camera": "lcam_front",
+      "trajectories": ["P000", "P001", "P002", "P003", "P004", "P005", "P006"]
+    }
+  ],
+  "modalities": ["image_lcam_front.zip", "depth_lcam_front.zip", "seg_lcam_front.zip"],
+  "alignment_contract": "same environment, difficulty, camera, trajectory, and integer frame ID across image/depth/seg",
+  "semantic_map": {
+    "path_in_toolkit_archive": "ArchVizTinyHouseDay/seg_label_map.json",
+    "sha256": "fe7cf411901d257542ee1052a08d7b35f07954f2929ab9cd4cba11f4a704f572",
+    "class_count": 56,
+    "id_min": 1,
+    "id_max": 244,
+    "unique_ids": 56,
+    "coverage_result": "PASS: every declared semantic ID has exactly one class name and no duplicate IDs"
+  },
+  "archives": {
+    "image_lcam_front.zip": {"bytes": 314926908, "sha256": "f0c5c482d36729341368f2d2aeac7c8aceae56782080ea4579b3d7f2e744cc7e", "members": 500},
+    "depth_lcam_front.zip": {"bytes": 115303077, "sha256": "a4f5cc7f8e2817a687c6368e65359d6e0c73a5629419afc69c53247c22e32239", "members": 500},
+    "seg_lcam_front.zip": {"bytes": 6289032, "sha256": "7e3e40966091b70e9a66b4f2cb62ad54e6d177b1582439970dc1e180025a1d13", "members": 500}
+  },
+  "frame_census": {
+    "result": "PASS",
+    "per_trajectory_frames": {"P000": 66, "P001": 65, "P002": 69, "P003": 88, "P004": 73, "P005": 71, "P006": 68},
+    "total_frames": 500,
+    "all_three_modalities_same_frame_ids": true,
+    "all_trajectory_frame_ranges_contiguous": true
+  },
+  "modality_audit": {
+    "result": "PASS",
+    "image_lcam_front": {"dimensions": "640x640", "fps_hz": 10, "frame_encoding": "PNG RGB8"},
+    "depth_lcam_front": {"dimensions": "640x640", "encoding": "lossless RGBA PNG carrying float32 meters"},
+    "seg_lcam_front": {"dimensions": "640x640", "encoding": "PNG semantic labels", "map_required": true},
+    "pose_lcam_front": {"present_in_all_three_archives": true, "lines_by_trajectory": {"P000": 66, "P001": 65, "P002": 69, "P003": 88, "P004": 73, "P005": 71, "P006": 68}, "sha256_by_trajectory": {"P000": "f7922a0e82bab96ab7afbc9591d3c689706e6433556dd56e0b3f77c87e55310f", "P001": "728823b81438bea2fa0789bdf429abf5aece4c215cf6aac99ba7f167dadef839", "P002": "92682b567e42efa07c180ba6a04c14e3682bbe2d92eda5da150782d0d2f80ae4", "P003": "0d96e8da20e2213784059067f5261d111f0653cf64fb58de0c1f4bb2196db66c", "P004": "60a2f3aff1fc5e908c1f74a387f12824a352fd079c83de041cd7849d39e4d6f8", "P005": "d36ee11e48285735c6dae26e873095f6a3fb21dba28824362950a7b6e56b1af1", "P006": "3b62a5410805b9a8016192d784b5a47605247962bcf6c6ce65f658b5775aef70"}, "sha256_equal_across_archives": true},
+    "cross_archive_alignment": "PASS: image, depth, seg, and pose share the same seven trajectory/frame sets"
+  },
+  "status": "source-revision-roster-archives-and-semantic-map-frozen; no Raw or Final publication performed"
+}

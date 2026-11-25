@@ -1,0 +1,46 @@
+{
+  "schema": "tv2v-raw-ingest-summary/1",
+  "task_id": "Task_641",
+  "task_name": "anakin_local_appearance_swap",
+  "dataset": "AlexBlck/ANAKIN",
+  "dataset_revision": "978fe26e78ecaaf6562aa249be43c2c690484d0a",
+  "s3_prefix": "s3://__OMNI_TV2V_BUCKET__/raw/taxonomy/Task_641_anakin_local_appearance_swap_data-pipeline/978fe26e78ecaaf6562aa249be43c2c690484d0a/",
+  "create_only": true,
+  "payload_object_count": 557,
+  "payload_bytes": 816031018,
+  "total_object_count": 558,
+  "total_bytes": 816293022,
+  "category_counts": {
+    "rights_json": 183,
+    "trimmed_input_mp4": 183,
+    "edited_target_mp4": 183,
+    "static_source_and_provenance": 8,
+    "raw_manifest": 1
+  },
+  "manifest": {
+    "key": "raw/taxonomy/Task_641_anakin_local_appearance_swap_data-pipeline/978fe26e78ecaaf6562aa249be43c2c690484d0a/_RAW_MANIFEST.json",
+    "size": 262004,
+    "sha256": "70e2a34d0a35de3f1813ab5133795f10f2a1e9e5f5d8112ceedbfd3eb74d9908",
+    "version_id": "l19r64FwcAuyxuR2FsTPAucv_G262k3x",
+    "etag": "48b722a3c29ccfd9d633c7e3f7d5d571",
+    "checksum_sha256": "cOKjTQo13j8YE6tRM3lfEPKh6eX12BEs7tv9PrdNmQg="
+  },
+  "verification": {
+    "payload_version_ids_present": 557,
+    "payload_disposition_created": 557,
+    "manifest_exact_version_readback": "PASS",
+    "manifest_sha256_match": "PASS",
+    "fresh_inventory_match": "PASS",
+    "spot_checked_sample_ids": [
+      "4dp6y4",
+      "4dvxj4"
+    ],
+    "spot_check_fields": [
+      "size",
+      "sha256",
+      "version_id",
+      "s3_checksum"
+    ],
+    "spot_check_result": "PASS"
+  }
+}

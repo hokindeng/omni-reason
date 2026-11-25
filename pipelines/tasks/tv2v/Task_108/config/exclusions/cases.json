@@ -1,0 +1,34 @@
+{
+  "schema": "task108-exclusion-cases/1",
+  "cases": [
+    {
+      "name": "low-motion-and-current-future-overlap",
+      "candidate_id": "train/MOT17-02:track-14:input-1-51:output-1-31:horizon-20",
+      "expected_exclusion_reasons": [
+        "low_motion_or_current_future_overlap"
+      ]
+    },
+    {
+      "name": "image-boundary-and-low-visibility",
+      "candidate_id": "train/MOT17-04:track-100:input-615-665:output-615-645:horizon-20",
+      "expected_exclusion_reasons": [
+        "low_visibility",
+        "image_boundary"
+      ]
+    },
+    {
+      "name": "low-visibility-only",
+      "candidate_id": "train/MOT17-02:track-21:input-11-61:output-11-41:horizon-20",
+      "expected_exclusion_reasons": [
+        "low_visibility"
+      ]
+    },
+    {
+      "name": "other-pedestrian-overlap-only",
+      "candidate_id": "train/MOT17-02:track-14:input-121-171:output-121-151:horizon-20",
+      "expected_exclusion_reasons": [
+        "other_pedestrian_overlap"
+      ]
+    }
+  ]
+}

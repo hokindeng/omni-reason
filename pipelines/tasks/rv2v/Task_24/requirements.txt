@@ -1,0 +1,3 @@
+boto3==1.43.68
+botocore==1.43.68
+ffmpeg-binaries==1.1.0

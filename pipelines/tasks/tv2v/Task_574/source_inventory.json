@@ -1,0 +1,61 @@
+{
+  "schema": "task574-source-inventory/1",
+  "dataset": "Virtual KITTI 2.0.3",
+  "license": "CC-BY-NC-SA-3.0",
+  "artifacts": [
+    {
+      "role": "rgb",
+      "name": "vkitti_2.0.3_rgb.tar",
+      "bucket": "tv2v-data",
+      "key": "raw/taxonomy/Task_6_autonomous_driving_object_recognition_data-pipeline/datasets/virtual-kitti-2/archives/vkitti_2.0.3_rgb.tar",
+      "version_id": "89BL7KgH7kP6.PW7U4i9sUJqwzVtm9pY",
+      "bytes": 7532472320,
+      "sha256": "a9e3238572f5997536d87255eb30bd72470e8654f29fec73a58cf134267e025f",
+      "official_md5": "1e00a143a397c2c53aa9720a868fe34a"
+    },
+    {
+      "role": "flow",
+      "name": "vkitti_2.0.3_forwardSceneFlow.tar",
+      "bucket": "tv2v-data",
+      "key": "raw/taxonomy/Task_574_vkitti2_stereo_conditioned_dense_scene_flow_estimation_data-pipeline/archives/vkitti_2.0.3_forwardSceneFlow.tar",
+      "version_id": "o4dXIVbb88CxjNNogTPutAj5iXGLVaz3",
+      "bytes": 15990609920,
+      "sha256": "bb9d04efd4bfd9a66b5ecd78b3c4126042f22caa36e71aa8bc1ab87b2d25b78f",
+      "official_md5": "a4d88a2a770de1615dcacd21d41569a7"
+    },
+    {
+      "role": "calibration",
+      "name": "vkitti_2.0.3_textgt.tar.gz",
+      "bucket": "tv2v-data",
+      "key": "raw/taxonomy/Task_574_vkitti2_stereo_conditioned_dense_scene_flow_estimation_data-pipeline/archives/vkitti_2.0.3_textgt.tar.gz",
+      "version_id": "ujp4f_LHxCcZRI7rd_x1cTw2AzjE69IJ",
+      "bytes": 24451078,
+      "sha256": "14595cf20e615fb6feca0cfb4f465aa0260abb9eba117bb0a0e9f968cc7b005a",
+      "official_md5": "855f7f37746e5508f094e522c9cf41f4"
+    },
+    {
+      "role": "classes",
+      "name": "vkitti_2.0.3_classSegmentation.tar",
+      "bucket": "tv2v-data",
+      "key": "raw/taxonomy/Task_6_autonomous_driving_object_recognition_data-pipeline/datasets/virtual-kitti-2/archives/vkitti_2.0.3_classSegmentation.tar",
+      "version_id": "HTaIZw09HffXt_Tt1saR3KqMJB7YN6up",
+      "bytes": 1015961600,
+      "official_md5": "e8658ab49250e61f1caa174625563263",
+      "sha256": "045943405371706b85fdad2806fe4ccb9ca97fa73f681f9a4f710617e37fb59f"
+    },
+    {
+      "role": "depth",
+      "name": "vkitti_2.0.3_depth.tar",
+      "bucket": "tv2v-data",
+      "key": "raw/taxonomy/Task_574_vkitti2_stereo_conditioned_dense_scene_flow_estimation_data-pipeline/archives/vkitti_2.0.3_depth.tar",
+      "official_url": "https://download.europe.naverlabs.com/virtual_kitti_2.0.3/vkitti_2.0.3_depth.tar",
+      "bytes": 8145715200,
+      "official_md5": "1d34a96f870fc5d33b482df87844f5e4",
+      "version_id": "XuPPQyqq.iiV.xRutM_78iiz_NeejWmw",
+      "sha256": "ec67537b45bba5bd6d5e630a549747827d50bfdcef3ab7faeda68338aa383079",
+      "official_md5_verified": true,
+      "exact_version_readback_verified": true,
+      "disposition": "ingest"
+    }
+  ]
+}

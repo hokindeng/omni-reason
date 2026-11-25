@@ -1,0 +1,848 @@
+{
+  "schema": "task475-boreas-calibration-hashes/1",
+  "bucket": "boreas",
+  "region": "us-west-2",
+  "inventory_digest_sha256": "39c7eeb322396cea3d9c63d3023101b1f87f63e02e49b4029651d9e89c68514f",
+  "calibration_object_count": 93,
+  "calibration_bytes": 28024,
+  "calibration_digest_sha256": "b007cd1e0b83dc1fe9f19eb9243a3bced4716882af7c70b0960aa17a74a008a8",
+  "records": [
+    {
+      "key": "boreas-2020-11-26-13-58/calib/P_camera.txt",
+      "sequence": "boreas-2020-11-26-13-58",
+      "split": "train",
+      "support_type": "P_camera",
+      "bytes": 253,
+      "etag": "c8b92d80fefc822e186a87cfae76b0af",
+      "sha256": "1d17385929583172e63ed65b190bc9771b047ab96f8579750dab084cce24f975"
+    },
+    {
+      "key": "boreas-2020-11-26-13-58/calib/T_camera_lidar.txt",
+      "sequence": "boreas-2020-11-26-13-58",
+      "split": "train",
+      "support_type": "T_camera_lidar",
+      "bytes": 249,
+      "etag": "31a3ce5fd80c4dcf45915b6387e7d5c2",
+      "sha256": "6e6451f9dfabc42b1bb65e437d890a471412c62b12ad9dc995bf16b36b605bdc"
+    },
+    {
+      "key": "boreas-2020-11-26-13-58/calib/T_radar_lidar.txt",
+      "sequence": "boreas-2020-11-26-13-58",
+      "split": "train",
+      "support_type": "T_radar_lidar",
+      "bytes": 402,
+      "etag": "38e9f9f03b43b172c208711b4c0bfc35",
+      "sha256": "ab2f6cf96814af97178fc7a44b04d67625397467e782cb3143e1af5f174b88e4"
+    },
+    {
+      "key": "boreas-2020-12-01-13-26/calib/P_camera.txt",
+      "sequence": "boreas-2020-12-01-13-26",
+      "split": "train",
+      "support_type": "P_camera",
+      "bytes": 253,
+      "etag": "c8b92d80fefc822e186a87cfae76b0af",
+      "sha256": "1d17385929583172e63ed65b190bc9771b047ab96f8579750dab084cce24f975"
+    },
+    {
+      "key": "boreas-2020-12-01-13-26/calib/T_camera_lidar.txt",
+      "sequence": "boreas-2020-12-01-13-26",
+      "split": "train",
+      "support_type": "T_camera_lidar",
+      "bytes": 249,
+      "etag": "31a3ce5fd80c4dcf45915b6387e7d5c2",
+      "sha256": "6e6451f9dfabc42b1bb65e437d890a471412c62b12ad9dc995bf16b36b605bdc"
+    },
+    {
+      "key": "boreas-2020-12-01-13-26/calib/T_radar_lidar.txt",
+      "sequence": "boreas-2020-12-01-13-26",
+      "split": "train",
+      "support_type": "T_radar_lidar",
+      "bytes": 402,
+      "etag": "38e9f9f03b43b172c208711b4c0bfc35",
+      "sha256": "ab2f6cf96814af97178fc7a44b04d67625397467e782cb3143e1af5f174b88e4"
+    },
+    {
+      "key": "boreas-2020-12-18-13-44/calib/P_camera.txt",
+      "sequence": "boreas-2020-12-18-13-44",
+      "split": "train",
+      "support_type": "P_camera",
+      "bytes": 253,
+      "etag": "c8b92d80fefc822e186a87cfae76b0af",
+      "sha256": "1d17385929583172e63ed65b190bc9771b047ab96f8579750dab084cce24f975"
+    },
+    {
+      "key": "boreas-2020-12-18-13-44/calib/T_camera_lidar.txt",
+      "sequence": "boreas-2020-12-18-13-44",
+      "split": "train",
+      "support_type": "T_camera_lidar",
+      "bytes": 249,
+      "etag": "31a3ce5fd80c4dcf45915b6387e7d5c2",
+      "sha256": "6e6451f9dfabc42b1bb65e437d890a471412c62b12ad9dc995bf16b36b605bdc"
+    },
+    {
+      "key": "boreas-2020-12-18-13-44/calib/T_radar_lidar.txt",
+      "sequence": "boreas-2020-12-18-13-44",
+      "split": "train",
+      "support_type": "T_radar_lidar",
+      "bytes": 402,
+      "etag": "38e9f9f03b43b172c208711b4c0bfc35",
+      "sha256": "ab2f6cf96814af97178fc7a44b04d67625397467e782cb3143e1af5f174b88e4"
+    },
+    {
+      "key": "boreas-2021-01-15-12-17/calib/P_camera.txt",
+      "sequence": "boreas-2021-01-15-12-17",
+      "split": "train",
+      "support_type": "P_camera",
+      "bytes": 253,
+      "etag": "c8b92d80fefc822e186a87cfae76b0af",
+      "sha256": "1d17385929583172e63ed65b190bc9771b047ab96f8579750dab084cce24f975"
+    },
+    {
+      "key": "boreas-2021-01-15-12-17/calib/T_camera_lidar.txt",
+      "sequence": "boreas-2021-01-15-12-17",
+      "split": "train",
+      "support_type": "T_camera_lidar",
+      "bytes": 249,
+      "etag": "31a3ce5fd80c4dcf45915b6387e7d5c2",
+      "sha256": "6e6451f9dfabc42b1bb65e437d890a471412c62b12ad9dc995bf16b36b605bdc"
+    },
+    {
+      "key": "boreas-2021-01-15-12-17/calib/T_radar_lidar.txt",
+      "sequence": "boreas-2021-01-15-12-17",
+      "split": "train",
+      "support_type": "T_radar_lidar",
+      "bytes": 402,
+      "etag": "38e9f9f03b43b172c208711b4c0bfc35",
+      "sha256": "ab2f6cf96814af97178fc7a44b04d67625397467e782cb3143e1af5f174b88e4"
+    },
+    {
+      "key": "boreas-2021-01-19-15-08/calib/P_camera.txt",
+      "sequence": "boreas-2021-01-19-15-08",
+      "split": "train",
+      "support_type": "P_camera",
+      "bytes": 253,
+      "etag": "c8b92d80fefc822e186a87cfae76b0af",
+      "sha256": "1d17385929583172e63ed65b190bc9771b047ab96f8579750dab084cce24f975"
+    },
+    {
+      "key": "boreas-2021-01-19-15-08/calib/T_camera_lidar.txt",
+      "sequence": "boreas-2021-01-19-15-08",
+      "split": "train",
+      "support_type": "T_camera_lidar",
+      "bytes": 249,
+      "etag": "31a3ce5fd80c4dcf45915b6387e7d5c2",
+      "sha256": "6e6451f9dfabc42b1bb65e437d890a471412c62b12ad9dc995bf16b36b605bdc"
+    },
+    {
+      "key": "boreas-2021-01-19-15-08/calib/T_radar_lidar.txt",
+      "sequence": "boreas-2021-01-19-15-08",
+      "split": "train",
+      "support_type": "T_radar_lidar",
+      "bytes": 402,
+      "etag": "38e9f9f03b43b172c208711b4c0bfc35",
+      "sha256": "ab2f6cf96814af97178fc7a44b04d67625397467e782cb3143e1af5f174b88e4"
+    },
+    {
+      "key": "boreas-2021-01-26-11-22/calib/P_camera.txt",
+      "sequence": "boreas-2021-01-26-11-22",
+      "split": "train",
+      "support_type": "P_camera",
+      "bytes": 253,
+      "etag": "c8b92d80fefc822e186a87cfae76b0af",
+      "sha256": "1d17385929583172e63ed65b190bc9771b047ab96f8579750dab084cce24f975"
+    },
+    {
+      "key": "boreas-2021-01-26-11-22/calib/T_camera_lidar.txt",
+      "sequence": "boreas-2021-01-26-11-22",
+      "split": "train",
+      "support_type": "T_camera_lidar",
+      "bytes": 249,
+      "etag": "31a3ce5fd80c4dcf45915b6387e7d5c2",
+      "sha256": "6e6451f9dfabc42b1bb65e437d890a471412c62b12ad9dc995bf16b36b605bdc"
+    },
+    {
+      "key": "boreas-2021-01-26-11-22/calib/T_radar_lidar.txt",
+      "sequence": "boreas-2021-01-26-11-22",
+      "split": "train",
+      "support_type": "T_radar_lidar",
+      "bytes": 402,
+      "etag": "38e9f9f03b43b172c208711b4c0bfc35",
+      "sha256": "ab2f6cf96814af97178fc7a44b04d67625397467e782cb3143e1af5f174b88e4"
+    },
+    {
+      "key": "boreas-2021-02-02-14-07/calib/P_camera.txt",
+      "sequence": "boreas-2021-02-02-14-07",
+      "split": "train",
+      "support_type": "P_camera",
+      "bytes": 253,
+      "etag": "c8b92d80fefc822e186a87cfae76b0af",
+      "sha256": "1d17385929583172e63ed65b190bc9771b047ab96f8579750dab084cce24f975"
+    },
+    {
+      "key": "boreas-2021-02-02-14-07/calib/T_camera_lidar.txt",
+      "sequence": "boreas-2021-02-02-14-07",
+      "split": "train",
+      "support_type": "T_camera_lidar",
+      "bytes": 249,
+      "etag": "31a3ce5fd80c4dcf45915b6387e7d5c2",
+      "sha256": "6e6451f9dfabc42b1bb65e437d890a471412c62b12ad9dc995bf16b36b605bdc"
+    },
+    {
+      "key": "boreas-2021-02-02-14-07/calib/T_radar_lidar.txt",
+      "sequence": "boreas-2021-02-02-14-07",
+      "split": "train",
+      "support_type": "T_radar_lidar",
+      "bytes": 402,
+      "etag": "38e9f9f03b43b172c208711b4c0bfc35",
+      "sha256": "ab2f6cf96814af97178fc7a44b04d67625397467e782cb3143e1af5f174b88e4"
+    },
+    {
+      "key": "boreas-2021-03-02-13-38/calib/P_camera.txt",
+      "sequence": "boreas-2021-03-02-13-38",
+      "split": "train",
+      "support_type": "P_camera",
+      "bytes": 253,
+      "etag": "c8b92d80fefc822e186a87cfae76b0af",
+      "sha256": "1d17385929583172e63ed65b190bc9771b047ab96f8579750dab084cce24f975"
+    },
+    {
+      "key": "boreas-2021-03-02-13-38/calib/T_camera_lidar.txt",
+      "sequence": "boreas-2021-03-02-13-38",
+      "split": "train",
+      "support_type": "T_camera_lidar",
+      "bytes": 249,
+      "etag": "31a3ce5fd80c4dcf45915b6387e7d5c2",
+      "sha256": "6e6451f9dfabc42b1bb65e437d890a471412c62b12ad9dc995bf16b36b605bdc"
+    },
+    {
+      "key": "boreas-2021-03-02-13-38/calib/T_radar_lidar.txt",
+      "sequence": "boreas-2021-03-02-13-38",
+      "split": "train",
+      "support_type": "T_radar_lidar",
+      "bytes": 402,
+      "etag": "38e9f9f03b43b172c208711b4c0bfc35",
+      "sha256": "ab2f6cf96814af97178fc7a44b04d67625397467e782cb3143e1af5f174b88e4"
+    },
+    {
+      "key": "boreas-2021-03-23-12-43/calib/P_camera.txt",
+      "sequence": "boreas-2021-03-23-12-43",
+      "split": "val",
+      "support_type": "P_camera",
+      "bytes": 253,
+      "etag": "c8b92d80fefc822e186a87cfae76b0af",
+      "sha256": "1d17385929583172e63ed65b190bc9771b047ab96f8579750dab084cce24f975"
+    },
+    {
+      "key": "boreas-2021-03-23-12-43/calib/T_camera_lidar.txt",
+      "sequence": "boreas-2021-03-23-12-43",
+      "split": "val",
+      "support_type": "T_camera_lidar",
+      "bytes": 249,
+      "etag": "31a3ce5fd80c4dcf45915b6387e7d5c2",
+      "sha256": "6e6451f9dfabc42b1bb65e437d890a471412c62b12ad9dc995bf16b36b605bdc"
+    },
+    {
+      "key": "boreas-2021-03-23-12-43/calib/T_radar_lidar.txt",
+      "sequence": "boreas-2021-03-23-12-43",
+      "split": "val",
+      "support_type": "T_radar_lidar",
+      "bytes": 402,
+      "etag": "38e9f9f03b43b172c208711b4c0bfc35",
+      "sha256": "ab2f6cf96814af97178fc7a44b04d67625397467e782cb3143e1af5f174b88e4"
+    },
+    {
+      "key": "boreas-2021-03-30-14-23/calib/P_camera.txt",
+      "sequence": "boreas-2021-03-30-14-23",
+      "split": "test",
+      "support_type": "P_camera",
+      "bytes": 253,
+      "etag": "c8b92d80fefc822e186a87cfae76b0af",
+      "sha256": "1d17385929583172e63ed65b190bc9771b047ab96f8579750dab084cce24f975"
+    },
+    {
+      "key": "boreas-2021-03-30-14-23/calib/T_camera_lidar.txt",
+      "sequence": "boreas-2021-03-30-14-23",
+      "split": "test",
+      "support_type": "T_camera_lidar",
+      "bytes": 249,
+      "etag": "31a3ce5fd80c4dcf45915b6387e7d5c2",
+      "sha256": "6e6451f9dfabc42b1bb65e437d890a471412c62b12ad9dc995bf16b36b605bdc"
+    },
+    {
+      "key": "boreas-2021-03-30-14-23/calib/T_radar_lidar.txt",
+      "sequence": "boreas-2021-03-30-14-23",
+      "split": "test",
+      "support_type": "T_radar_lidar",
+      "bytes": 402,
+      "etag": "38e9f9f03b43b172c208711b4c0bfc35",
+      "sha256": "ab2f6cf96814af97178fc7a44b04d67625397467e782cb3143e1af5f174b88e4"
+    },
+    {
+      "key": "boreas-2021-04-08-12-44/calib/P_camera.txt",
+      "sequence": "boreas-2021-04-08-12-44",
+      "split": "train",
+      "support_type": "P_camera",
+      "bytes": 253,
+      "etag": "c8b92d80fefc822e186a87cfae76b0af",
+      "sha256": "1d17385929583172e63ed65b190bc9771b047ab96f8579750dab084cce24f975"
+    },
+    {
+      "key": "boreas-2021-04-08-12-44/calib/T_camera_lidar.txt",
+      "sequence": "boreas-2021-04-08-12-44",
+      "split": "train",
+      "support_type": "T_camera_lidar",
+      "bytes": 249,
+      "etag": "31a3ce5fd80c4dcf45915b6387e7d5c2",
+      "sha256": "6e6451f9dfabc42b1bb65e437d890a471412c62b12ad9dc995bf16b36b605bdc"
+    },
+    {
+      "key": "boreas-2021-04-08-12-44/calib/T_radar_lidar.txt",
+      "sequence": "boreas-2021-04-08-12-44",
+      "split": "train",
+      "support_type": "T_radar_lidar",
+      "bytes": 402,
+      "etag": "38e9f9f03b43b172c208711b4c0bfc35",
+      "sha256": "ab2f6cf96814af97178fc7a44b04d67625397467e782cb3143e1af5f174b88e4"
+    },
+    {
+      "key": "boreas-2021-04-13-14-49/calib/P_camera.txt",
+      "sequence": "boreas-2021-04-13-14-49",
+      "split": "train",
+      "support_type": "P_camera",
+      "bytes": 253,
+      "etag": "c8b92d80fefc822e186a87cfae76b0af",
+      "sha256": "1d17385929583172e63ed65b190bc9771b047ab96f8579750dab084cce24f975"
+    },
+    {
+      "key": "boreas-2021-04-13-14-49/calib/T_camera_lidar.txt",
+      "sequence": "boreas-2021-04-13-14-49",
+      "split": "train",
+      "support_type": "T_camera_lidar",
+      "bytes": 249,
+      "etag": "31a3ce5fd80c4dcf45915b6387e7d5c2",
+      "sha256": "6e6451f9dfabc42b1bb65e437d890a471412c62b12ad9dc995bf16b36b605bdc"
+    },
+    {
+      "key": "boreas-2021-04-13-14-49/calib/T_radar_lidar.txt",
+      "sequence": "boreas-2021-04-13-14-49",
+      "split": "train",
+      "support_type": "T_radar_lidar",
+      "bytes": 402,
+      "etag": "38e9f9f03b43b172c208711b4c0bfc35",
+      "sha256": "ab2f6cf96814af97178fc7a44b04d67625397467e782cb3143e1af5f174b88e4"
+    },
+    {
+      "key": "boreas-2021-04-15-18-55/calib/P_camera.txt",
+      "sequence": "boreas-2021-04-15-18-55",
+      "split": "train",
+      "support_type": "P_camera",
+      "bytes": 253,
+      "etag": "c8b92d80fefc822e186a87cfae76b0af",
+      "sha256": "1d17385929583172e63ed65b190bc9771b047ab96f8579750dab084cce24f975"
+    },
+    {
+      "key": "boreas-2021-04-15-18-55/calib/T_camera_lidar.txt",
+      "sequence": "boreas-2021-04-15-18-55",
+      "split": "train",
+      "support_type": "T_camera_lidar",
+      "bytes": 249,
+      "etag": "31a3ce5fd80c4dcf45915b6387e7d5c2",
+      "sha256": "6e6451f9dfabc42b1bb65e437d890a471412c62b12ad9dc995bf16b36b605bdc"
+    },
+    {
+      "key": "boreas-2021-04-15-18-55/calib/T_radar_lidar.txt",
+      "sequence": "boreas-2021-04-15-18-55",
+      "split": "train",
+      "support_type": "T_radar_lidar",
+      "bytes": 402,
+      "etag": "38e9f9f03b43b172c208711b4c0bfc35",
+      "sha256": "ab2f6cf96814af97178fc7a44b04d67625397467e782cb3143e1af5f174b88e4"
+    },
+    {
+      "key": "boreas-2021-04-20-14-11/calib/P_camera.txt",
+      "sequence": "boreas-2021-04-20-14-11",
+      "split": "train",
+      "support_type": "P_camera",
+      "bytes": 253,
+      "etag": "c8b92d80fefc822e186a87cfae76b0af",
+      "sha256": "1d17385929583172e63ed65b190bc9771b047ab96f8579750dab084cce24f975"
+    },
+    {
+      "key": "boreas-2021-04-20-14-11/calib/T_camera_lidar.txt",
+      "sequence": "boreas-2021-04-20-14-11",
+      "split": "train",
+      "support_type": "T_camera_lidar",
+      "bytes": 249,
+      "etag": "31a3ce5fd80c4dcf45915b6387e7d5c2",
+      "sha256": "6e6451f9dfabc42b1bb65e437d890a471412c62b12ad9dc995bf16b36b605bdc"
+    },
+    {
+      "key": "boreas-2021-04-20-14-11/calib/T_radar_lidar.txt",
+      "sequence": "boreas-2021-04-20-14-11",
+      "split": "train",
+      "support_type": "T_radar_lidar",
+      "bytes": 402,
+      "etag": "38e9f9f03b43b172c208711b4c0bfc35",
+      "sha256": "ab2f6cf96814af97178fc7a44b04d67625397467e782cb3143e1af5f174b88e4"
+    },
+    {
+      "key": "boreas-2021-04-29-15-55/calib/P_camera.txt",
+      "sequence": "boreas-2021-04-29-15-55",
+      "split": "train",
+      "support_type": "P_camera",
+      "bytes": 253,
+      "etag": "c8b92d80fefc822e186a87cfae76b0af",
+      "sha256": "1d17385929583172e63ed65b190bc9771b047ab96f8579750dab084cce24f975"
+    },
+    {
+      "key": "boreas-2021-04-29-15-55/calib/T_camera_lidar.txt",
+      "sequence": "boreas-2021-04-29-15-55",
+      "split": "train",
+      "support_type": "T_camera_lidar",
+      "bytes": 249,
+      "etag": "31a3ce5fd80c4dcf45915b6387e7d5c2",
+      "sha256": "6e6451f9dfabc42b1bb65e437d890a471412c62b12ad9dc995bf16b36b605bdc"
+    },
+    {
+      "key": "boreas-2021-04-29-15-55/calib/T_radar_lidar.txt",
+      "sequence": "boreas-2021-04-29-15-55",
+      "split": "train",
+      "support_type": "T_radar_lidar",
+      "bytes": 402,
+      "etag": "38e9f9f03b43b172c208711b4c0bfc35",
+      "sha256": "ab2f6cf96814af97178fc7a44b04d67625397467e782cb3143e1af5f174b88e4"
+    },
+    {
+      "key": "boreas-2021-05-06-13-19/calib/P_camera.txt",
+      "sequence": "boreas-2021-05-06-13-19",
+      "split": "train",
+      "support_type": "P_camera",
+      "bytes": 253,
+      "etag": "c8b92d80fefc822e186a87cfae76b0af",
+      "sha256": "1d17385929583172e63ed65b190bc9771b047ab96f8579750dab084cce24f975"
+    },
+    {
+      "key": "boreas-2021-05-06-13-19/calib/T_camera_lidar.txt",
+      "sequence": "boreas-2021-05-06-13-19",
+      "split": "train",
+      "support_type": "T_camera_lidar",
+      "bytes": 249,
+      "etag": "31a3ce5fd80c4dcf45915b6387e7d5c2",
+      "sha256": "6e6451f9dfabc42b1bb65e437d890a471412c62b12ad9dc995bf16b36b605bdc"
+    },
+    {
+      "key": "boreas-2021-05-06-13-19/calib/T_radar_lidar.txt",
+      "sequence": "boreas-2021-05-06-13-19",
+      "split": "train",
+      "support_type": "T_radar_lidar",
+      "bytes": 402,
+      "etag": "38e9f9f03b43b172c208711b4c0bfc35",
+      "sha256": "ab2f6cf96814af97178fc7a44b04d67625397467e782cb3143e1af5f174b88e4"
+    },
+    {
+      "key": "boreas-2021-05-13-16-11/calib/P_camera.txt",
+      "sequence": "boreas-2021-05-13-16-11",
+      "split": "train",
+      "support_type": "P_camera",
+      "bytes": 253,
+      "etag": "c8b92d80fefc822e186a87cfae76b0af",
+      "sha256": "1d17385929583172e63ed65b190bc9771b047ab96f8579750dab084cce24f975"
+    },
+    {
+      "key": "boreas-2021-05-13-16-11/calib/T_camera_lidar.txt",
+      "sequence": "boreas-2021-05-13-16-11",
+      "split": "train",
+      "support_type": "T_camera_lidar",
+      "bytes": 249,
+      "etag": "31a3ce5fd80c4dcf45915b6387e7d5c2",
+      "sha256": "6e6451f9dfabc42b1bb65e437d890a471412c62b12ad9dc995bf16b36b605bdc"
+    },
+    {
+      "key": "boreas-2021-05-13-16-11/calib/T_radar_lidar.txt",
+      "sequence": "boreas-2021-05-13-16-11",
+      "split": "train",
+      "support_type": "T_radar_lidar",
+      "bytes": 402,
+      "etag": "38e9f9f03b43b172c208711b4c0bfc35",
+      "sha256": "ab2f6cf96814af97178fc7a44b04d67625397467e782cb3143e1af5f174b88e4"
+    },
+    {
+      "key": "boreas-2021-06-03-16-00/calib/P_camera.txt",
+      "sequence": "boreas-2021-06-03-16-00",
+      "split": "train",
+      "support_type": "P_camera",
+      "bytes": 253,
+      "etag": "c8b92d80fefc822e186a87cfae76b0af",
+      "sha256": "1d17385929583172e63ed65b190bc9771b047ab96f8579750dab084cce24f975"
+    },
+    {
+      "key": "boreas-2021-06-03-16-00/calib/T_camera_lidar.txt",
+      "sequence": "boreas-2021-06-03-16-00",
+      "split": "train",
+      "support_type": "T_camera_lidar",
+      "bytes": 249,
+      "etag": "31a3ce5fd80c4dcf45915b6387e7d5c2",
+      "sha256": "6e6451f9dfabc42b1bb65e437d890a471412c62b12ad9dc995bf16b36b605bdc"
+    },
+    {
+      "key": "boreas-2021-06-03-16-00/calib/T_radar_lidar.txt",
+      "sequence": "boreas-2021-06-03-16-00",
+      "split": "train",
+      "support_type": "T_radar_lidar",
+      "bytes": 402,
+      "etag": "38e9f9f03b43b172c208711b4c0bfc35",
+      "sha256": "ab2f6cf96814af97178fc7a44b04d67625397467e782cb3143e1af5f174b88e4"
+    },
+    {
+      "key": "boreas-2021-06-17-17-52/calib/P_camera.txt",
+      "sequence": "boreas-2021-06-17-17-52",
+      "split": "val",
+      "support_type": "P_camera",
+      "bytes": 253,
+      "etag": "c8b92d80fefc822e186a87cfae76b0af",
+      "sha256": "1d17385929583172e63ed65b190bc9771b047ab96f8579750dab084cce24f975"
+    },
+    {
+      "key": "boreas-2021-06-17-17-52/calib/T_camera_lidar.txt",
+      "sequence": "boreas-2021-06-17-17-52",
+      "split": "val",
+      "support_type": "T_camera_lidar",
+      "bytes": 249,
+      "etag": "31a3ce5fd80c4dcf45915b6387e7d5c2",
+      "sha256": "6e6451f9dfabc42b1bb65e437d890a471412c62b12ad9dc995bf16b36b605bdc"
+    },
+    {
+      "key": "boreas-2021-06-17-17-52/calib/T_radar_lidar.txt",
+      "sequence": "boreas-2021-06-17-17-52",
+      "split": "val",
+      "support_type": "T_radar_lidar",
+      "bytes": 402,
+      "etag": "38e9f9f03b43b172c208711b4c0bfc35",
+      "sha256": "ab2f6cf96814af97178fc7a44b04d67625397467e782cb3143e1af5f174b88e4"
+    },
+    {
+      "key": "boreas-2021-07-20-17-33/calib/P_camera.txt",
+      "sequence": "boreas-2021-07-20-17-33",
+      "split": "test",
+      "support_type": "P_camera",
+      "bytes": 253,
+      "etag": "c8b92d80fefc822e186a87cfae76b0af",
+      "sha256": "1d17385929583172e63ed65b190bc9771b047ab96f8579750dab084cce24f975"
+    },
+    {
+      "key": "boreas-2021-07-20-17-33/calib/T_camera_lidar.txt",
+      "sequence": "boreas-2021-07-20-17-33",
+      "split": "test",
+      "support_type": "T_camera_lidar",
+      "bytes": 249,
+      "etag": "31a3ce5fd80c4dcf45915b6387e7d5c2",
+      "sha256": "6e6451f9dfabc42b1bb65e437d890a471412c62b12ad9dc995bf16b36b605bdc"
+    },
+    {
+      "key": "boreas-2021-07-20-17-33/calib/T_radar_lidar.txt",
+      "sequence": "boreas-2021-07-20-17-33",
+      "split": "test",
+      "support_type": "T_radar_lidar",
+      "bytes": 402,
+      "etag": "38e9f9f03b43b172c208711b4c0bfc35",
+      "sha256": "ab2f6cf96814af97178fc7a44b04d67625397467e782cb3143e1af5f174b88e4"
+    },
+    {
+      "key": "boreas-2021-07-27-14-43/calib/P_camera.txt",
+      "sequence": "boreas-2021-07-27-14-43",
+      "split": "train",
+      "support_type": "P_camera",
+      "bytes": 253,
+      "etag": "c8b92d80fefc822e186a87cfae76b0af",
+      "sha256": "1d17385929583172e63ed65b190bc9771b047ab96f8579750dab084cce24f975"
+    },
+    {
+      "key": "boreas-2021-07-27-14-43/calib/T_camera_lidar.txt",
+      "sequence": "boreas-2021-07-27-14-43",
+      "split": "train",
+      "support_type": "T_camera_lidar",
+      "bytes": 249,
+      "etag": "31a3ce5fd80c4dcf45915b6387e7d5c2",
+      "sha256": "6e6451f9dfabc42b1bb65e437d890a471412c62b12ad9dc995bf16b36b605bdc"
+    },
+    {
+      "key": "boreas-2021-07-27-14-43/calib/T_radar_lidar.txt",
+      "sequence": "boreas-2021-07-27-14-43",
+      "split": "train",
+      "support_type": "T_radar_lidar",
+      "bytes": 402,
+      "etag": "38e9f9f03b43b172c208711b4c0bfc35",
+      "sha256": "ab2f6cf96814af97178fc7a44b04d67625397467e782cb3143e1af5f174b88e4"
+    },
+    {
+      "key": "boreas-2021-08-05-13-34/calib/P_camera.txt",
+      "sequence": "boreas-2021-08-05-13-34",
+      "split": "train",
+      "support_type": "P_camera",
+      "bytes": 253,
+      "etag": "c8b92d80fefc822e186a87cfae76b0af",
+      "sha256": "1d17385929583172e63ed65b190bc9771b047ab96f8579750dab084cce24f975"
+    },
+    {
+      "key": "boreas-2021-08-05-13-34/calib/T_camera_lidar.txt",
+      "sequence": "boreas-2021-08-05-13-34",
+      "split": "train",
+      "support_type": "T_camera_lidar",
+      "bytes": 249,
+      "etag": "31a3ce5fd80c4dcf45915b6387e7d5c2",
+      "sha256": "6e6451f9dfabc42b1bb65e437d890a471412c62b12ad9dc995bf16b36b605bdc"
+    },
+    {
+      "key": "boreas-2021-08-05-13-34/calib/T_radar_lidar.txt",
+      "sequence": "boreas-2021-08-05-13-34",
+      "split": "train",
+      "support_type": "T_radar_lidar",
+      "bytes": 402,
+      "etag": "38e9f9f03b43b172c208711b4c0bfc35",
+      "sha256": "ab2f6cf96814af97178fc7a44b04d67625397467e782cb3143e1af5f174b88e4"
+    },
+    {
+      "key": "boreas-2021-09-02-11-42/calib/P_camera.txt",
+      "sequence": "boreas-2021-09-02-11-42",
+      "split": "train",
+      "support_type": "P_camera",
+      "bytes": 253,
+      "etag": "c8b92d80fefc822e186a87cfae76b0af",
+      "sha256": "1d17385929583172e63ed65b190bc9771b047ab96f8579750dab084cce24f975"
+    },
+    {
+      "key": "boreas-2021-09-02-11-42/calib/T_camera_lidar.txt",
+      "sequence": "boreas-2021-09-02-11-42",
+      "split": "train",
+      "support_type": "T_camera_lidar",
+      "bytes": 249,
+      "etag": "31a3ce5fd80c4dcf45915b6387e7d5c2",
+      "sha256": "6e6451f9dfabc42b1bb65e437d890a471412c62b12ad9dc995bf16b36b605bdc"
+    },
+    {
+      "key": "boreas-2021-09-02-11-42/calib/T_radar_lidar.txt",
+      "sequence": "boreas-2021-09-02-11-42",
+      "split": "train",
+      "support_type": "T_radar_lidar",
+      "bytes": 402,
+      "etag": "38e9f9f03b43b172c208711b4c0bfc35",
+      "sha256": "ab2f6cf96814af97178fc7a44b04d67625397467e782cb3143e1af5f174b88e4"
+    },
+    {
+      "key": "boreas-2021-09-07-09-35/calib/P_camera.txt",
+      "sequence": "boreas-2021-09-07-09-35",
+      "split": "train",
+      "support_type": "P_camera",
+      "bytes": 253,
+      "etag": "c8b92d80fefc822e186a87cfae76b0af",
+      "sha256": "1d17385929583172e63ed65b190bc9771b047ab96f8579750dab084cce24f975"
+    },
+    {
+      "key": "boreas-2021-09-07-09-35/calib/T_camera_lidar.txt",
+      "sequence": "boreas-2021-09-07-09-35",
+      "split": "train",
+      "support_type": "T_camera_lidar",
+      "bytes": 249,
+      "etag": "31a3ce5fd80c4dcf45915b6387e7d5c2",
+      "sha256": "6e6451f9dfabc42b1bb65e437d890a471412c62b12ad9dc995bf16b36b605bdc"
+    },
+    {
+      "key": "boreas-2021-09-07-09-35/calib/T_radar_lidar.txt",
+      "sequence": "boreas-2021-09-07-09-35",
+      "split": "train",
+      "support_type": "T_radar_lidar",
+      "bytes": 402,
+      "etag": "38e9f9f03b43b172c208711b4c0bfc35",
+      "sha256": "ab2f6cf96814af97178fc7a44b04d67625397467e782cb3143e1af5f174b88e4"
+    },
+    {
+      "key": "boreas-2021-09-14-20-00/calib/P_camera.txt",
+      "sequence": "boreas-2021-09-14-20-00",
+      "split": "train",
+      "support_type": "P_camera",
+      "bytes": 253,
+      "etag": "c8b92d80fefc822e186a87cfae76b0af",
+      "sha256": "1d17385929583172e63ed65b190bc9771b047ab96f8579750dab084cce24f975"
+    },
+    {
+      "key": "boreas-2021-09-14-20-00/calib/T_camera_lidar.txt",
+      "sequence": "boreas-2021-09-14-20-00",
+      "split": "train",
+      "support_type": "T_camera_lidar",
+      "bytes": 249,
+      "etag": "31a3ce5fd80c4dcf45915b6387e7d5c2",
+      "sha256": "6e6451f9dfabc42b1bb65e437d890a471412c62b12ad9dc995bf16b36b605bdc"
+    },
+    {
+      "key": "boreas-2021-09-14-20-00/calib/T_radar_lidar.txt",
+      "sequence": "boreas-2021-09-14-20-00",
+      "split": "train",
+      "support_type": "T_radar_lidar",
+      "bytes": 402,
+      "etag": "38e9f9f03b43b172c208711b4c0bfc35",
+      "sha256": "ab2f6cf96814af97178fc7a44b04d67625397467e782cb3143e1af5f174b88e4"
+    },
+    {
+      "key": "boreas-2021-10-15-12-35/calib/P_camera.txt",
+      "sequence": "boreas-2021-10-15-12-35",
+      "split": "train",
+      "support_type": "P_camera",
+      "bytes": 253,
+      "etag": "c8b92d80fefc822e186a87cfae76b0af",
+      "sha256": "1d17385929583172e63ed65b190bc9771b047ab96f8579750dab084cce24f975"
+    },
+    {
+      "key": "boreas-2021-10-15-12-35/calib/T_camera_lidar.txt",
+      "sequence": "boreas-2021-10-15-12-35",
+      "split": "train",
+      "support_type": "T_camera_lidar",
+      "bytes": 249,
+      "etag": "31a3ce5fd80c4dcf45915b6387e7d5c2",
+      "sha256": "6e6451f9dfabc42b1bb65e437d890a471412c62b12ad9dc995bf16b36b605bdc"
+    },
+    {
+      "key": "boreas-2021-10-15-12-35/calib/T_radar_lidar.txt",
+      "sequence": "boreas-2021-10-15-12-35",
+      "split": "train",
+      "support_type": "T_radar_lidar",
+      "bytes": 402,
+      "etag": "773e9fba2bac0619bbef3624afc1c71c",
+      "sha256": "33a168dcbdcea5d1a59c0b7ecc49a9b247cb8ce8b98c3af27691895e9698fc5b"
+    },
+    {
+      "key": "boreas-2021-10-22-11-36/calib/P_camera.txt",
+      "sequence": "boreas-2021-10-22-11-36",
+      "split": "train",
+      "support_type": "P_camera",
+      "bytes": 253,
+      "etag": "c8b92d80fefc822e186a87cfae76b0af",
+      "sha256": "1d17385929583172e63ed65b190bc9771b047ab96f8579750dab084cce24f975"
+    },
+    {
+      "key": "boreas-2021-10-22-11-36/calib/T_camera_lidar.txt",
+      "sequence": "boreas-2021-10-22-11-36",
+      "split": "train",
+      "support_type": "T_camera_lidar",
+      "bytes": 249,
+      "etag": "31a3ce5fd80c4dcf45915b6387e7d5c2",
+      "sha256": "6e6451f9dfabc42b1bb65e437d890a471412c62b12ad9dc995bf16b36b605bdc"
+    },
+    {
+      "key": "boreas-2021-10-22-11-36/calib/T_radar_lidar.txt",
+      "sequence": "boreas-2021-10-22-11-36",
+      "split": "train",
+      "support_type": "T_radar_lidar",
+      "bytes": 402,
+      "etag": "773e9fba2bac0619bbef3624afc1c71c",
+      "sha256": "33a168dcbdcea5d1a59c0b7ecc49a9b247cb8ce8b98c3af27691895e9698fc5b"
+    },
+    {
+      "key": "boreas-2021-11-02-11-16/calib/P_camera.txt",
+      "sequence": "boreas-2021-11-02-11-16",
+      "split": "train",
+      "support_type": "P_camera",
+      "bytes": 253,
+      "etag": "c8b92d80fefc822e186a87cfae76b0af",
+      "sha256": "1d17385929583172e63ed65b190bc9771b047ab96f8579750dab084cce24f975"
+    },
+    {
+      "key": "boreas-2021-11-02-11-16/calib/T_camera_lidar.txt",
+      "sequence": "boreas-2021-11-02-11-16",
+      "split": "train",
+      "support_type": "T_camera_lidar",
+      "bytes": 249,
+      "etag": "31a3ce5fd80c4dcf45915b6387e7d5c2",
+      "sha256": "6e6451f9dfabc42b1bb65e437d890a471412c62b12ad9dc995bf16b36b605bdc"
+    },
+    {
+      "key": "boreas-2021-11-02-11-16/calib/T_radar_lidar.txt",
+      "sequence": "boreas-2021-11-02-11-16",
+      "split": "train",
+      "support_type": "T_radar_lidar",
+      "bytes": 402,
+      "etag": "773e9fba2bac0619bbef3624afc1c71c",
+      "sha256": "33a168dcbdcea5d1a59c0b7ecc49a9b247cb8ce8b98c3af27691895e9698fc5b"
+    },
+    {
+      "key": "boreas-2021-11-14-09-47/calib/P_camera.txt",
+      "sequence": "boreas-2021-11-14-09-47",
+      "split": "val",
+      "support_type": "P_camera",
+      "bytes": 253,
+      "etag": "c8b92d80fefc822e186a87cfae76b0af",
+      "sha256": "1d17385929583172e63ed65b190bc9771b047ab96f8579750dab084cce24f975"
+    },
+    {
+      "key": "boreas-2021-11-14-09-47/calib/T_camera_lidar.txt",
+      "sequence": "boreas-2021-11-14-09-47",
+      "split": "val",
+      "support_type": "T_camera_lidar",
+      "bytes": 249,
+      "etag": "31a3ce5fd80c4dcf45915b6387e7d5c2",
+      "sha256": "6e6451f9dfabc42b1bb65e437d890a471412c62b12ad9dc995bf16b36b605bdc"
+    },
+    {
+      "key": "boreas-2021-11-14-09-47/calib/T_radar_lidar.txt",
+      "sequence": "boreas-2021-11-14-09-47",
+      "split": "val",
+      "support_type": "T_radar_lidar",
+      "bytes": 402,
+      "etag": "773e9fba2bac0619bbef3624afc1c71c",
+      "sha256": "33a168dcbdcea5d1a59c0b7ecc49a9b247cb8ce8b98c3af27691895e9698fc5b"
+    },
+    {
+      "key": "boreas-2021-11-16-14-10/calib/P_camera.txt",
+      "sequence": "boreas-2021-11-16-14-10",
+      "split": "test",
+      "support_type": "P_camera",
+      "bytes": 253,
+      "etag": "c8b92d80fefc822e186a87cfae76b0af",
+      "sha256": "1d17385929583172e63ed65b190bc9771b047ab96f8579750dab084cce24f975"
+    },
+    {
+      "key": "boreas-2021-11-16-14-10/calib/T_camera_lidar.txt",
+      "sequence": "boreas-2021-11-16-14-10",
+      "split": "test",
+      "support_type": "T_camera_lidar",
+      "bytes": 249,
+      "etag": "31a3ce5fd80c4dcf45915b6387e7d5c2",
+      "sha256": "6e6451f9dfabc42b1bb65e437d890a471412c62b12ad9dc995bf16b36b605bdc"
+    },
+    {
+      "key": "boreas-2021-11-16-14-10/calib/T_radar_lidar.txt",
+      "sequence": "boreas-2021-11-16-14-10",
+      "split": "test",
+      "support_type": "T_radar_lidar",
+      "bytes": 402,
+      "etag": "773e9fba2bac0619bbef3624afc1c71c",
+      "sha256": "33a168dcbdcea5d1a59c0b7ecc49a9b247cb8ce8b98c3af27691895e9698fc5b"
+    },
+    {
+      "key": "boreas-2021-11-23-14-27/calib/P_camera.txt",
+      "sequence": "boreas-2021-11-23-14-27",
+      "split": "train",
+      "support_type": "P_camera",
+      "bytes": 253,
+      "etag": "c8b92d80fefc822e186a87cfae76b0af",
+      "sha256": "1d17385929583172e63ed65b190bc9771b047ab96f8579750dab084cce24f975"
+    },
+    {
+      "key": "boreas-2021-11-23-14-27/calib/T_camera_lidar.txt",
+      "sequence": "boreas-2021-11-23-14-27",
+      "split": "train",
+      "support_type": "T_camera_lidar",
+      "bytes": 249,
+      "etag": "31a3ce5fd80c4dcf45915b6387e7d5c2",
+      "sha256": "6e6451f9dfabc42b1bb65e437d890a471412c62b12ad9dc995bf16b36b605bdc"
+    },
+    {
+      "key": "boreas-2021-11-23-14-27/calib/T_radar_lidar.txt",
+      "sequence": "boreas-2021-11-23-14-27",
+      "split": "train",
+      "support_type": "T_radar_lidar",
+      "bytes": 402,
+      "etag": "773e9fba2bac0619bbef3624afc1c71c",
+      "sha256": "33a168dcbdcea5d1a59c0b7ecc49a9b247cb8ce8b98c3af27691895e9698fc5b"
+    }
+  ]
+}

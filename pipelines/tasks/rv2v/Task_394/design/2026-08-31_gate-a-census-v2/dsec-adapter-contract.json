@@ -1,0 +1,70 @@
+{
+  "schema_version": "rv2v-source-adapter-contract/1",
+  "task": {
+    "id": "Task_394",
+    "name": "synchronized_stereo_rgb_to_disparity_visualization"
+  },
+  "source": {
+    "id": "dsec",
+    "dataset": "DSEC",
+    "split": "train",
+    "license": "CC-BY-SA-4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0/"
+  },
+  "adapter_id": "task394-dsec-stereo-image-disparity/1",
+  "pipeline_version": "0.1.0",
+  "relationship": {
+    "input": "30 synchronized rectified left RGB frames",
+    "reference": {
+      "path": "reference/right_camera.mp4",
+      "meaning": "same frame names from rectified right RGB camera"
+    },
+    "target": "official DSEC image-view uint16 disparity; value/256 is source-resolution pixels; deterministic visualization only",
+    "prompt": "fixed task-level prompt"
+  },
+  "temporal_policy": {
+    "source_rate_hz": 10,
+    "frames_per_sample": 30,
+    "window_stride_frames": 30,
+    "overlap": 0,
+    "tail_policy": "reject-and-count-remainder",
+    "interpolation": "forbidden"
+  },
+  "split_policy": {
+    "unit": "source family; no family crosses splits",
+    "validation_families": [
+      "thun_00",
+      "zurich_city_04",
+      "zurich_city_08"
+    ],
+    "test_families": [
+      "zurich_city_00",
+      "zurich_city_03",
+      "zurich_city_07"
+    ],
+    "all_other_families": "train"
+  },
+  "render_policy": {
+    "width": 640,
+    "height": 480,
+    "fps": 10,
+    "disparity_scale": "uint16 / 256",
+    "visualization_range_source_pixels": [
+      0,
+      192.0
+    ],
+    "colormap": "OpenCV COLORMAP_TURBO",
+    "invalid_value": 0,
+    "invalid_color": "black",
+    "disparity_resize": "nearest"
+  },
+  "rejections": [
+    "DSEC test sequences because image disparity ground truth is withheld",
+    "incomplete 30-frame sequence tails",
+    "missing or nonmatching left/right/disparity frame names",
+    "duplicate, nonmonotonic, or changed source timestamps",
+    "archive identity drift",
+    "estimated, interpolated, or hole-filled target disparity"
+  ],
+  "adapter_contract_sha256": "5ea96bfc26904b6d96808f7ee1e5f94d0eb38e01d5871d046b91c5b99868567e"
+}

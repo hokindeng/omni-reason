@@ -1,0 +1,2891 @@
+{
+  "artifact": "versioned-source-inventory",
+  "workflow": "engineering-workflow/3.5.1",
+  "task": {
+    "id": "Task_277",
+    "name": "event_guided_rgb_video_continuation",
+    "modality": "rv2v"
+  },
+  "source_id": "m3ed",
+  "dataset": "M3ED",
+  "inventory_version": "2026-08-24-task277-m3ed-car-train-16",
+  "versioned": true,
+  "version_binding": "dated content-addressed inventory; each official object is pinned by FULL_OBJECT CRC64NVME, ETag, Content-Length, Last-Modified, and URL",
+  "official_registry": {
+    "repository": "daniilidis-group/m3ed",
+    "commit": "df739f20fba41ac6da8c22f4260c305875e391ed",
+    "dataset_list_blob": "3a26f0bb9050339e5c86f2d4f85216312646d26e",
+    "dataset_list_uri": "https://github.com/daniilidis-group/m3ed/blob/df739f20fba41ac6da8c22f4260c305875e391ed/dataset_list.yaml"
+  },
+  "official_scope": "16 RGB-bearing traffic-domain car Train sequences; official test sequences excluded",
+  "sequence_count": 16,
+  "object_count": 16,
+  "total_bytes": 1122398033382,
+  "records": [
+    {
+      "sequence": "car_forest_sand_1",
+      "source_family": "m3ed:forest_sand",
+      "official_split": "train",
+      "official_identity": {
+        "url": "https://m3ed-dist.s3.us-west-2.amazonaws.com/processed/car_forest_sand_1/car_forest_sand_1_data.h5",
+        "http_status": 200,
+        "content_length": 62814528675,
+        "etag": "\"8787816b7a9a327a9468a48e279d7297-7489\"",
+        "last_modified": "Sun, 02 Mar 2025 18:22:34 GMT",
+        "content_type": "application/x-hdf5",
+        "accept_ranges": "bytes",
+        "full_object_checksum": {
+          "algorithm": "CRC64NVME",
+          "value_base64": "1XuJ1LLdG30=",
+          "type": "FULL_OBJECT"
+        }
+      },
+      "previous_full_download_sha256": null,
+      "h5": {
+        "attributes": {
+          "version": "v1.2-7-g5009b8c",
+          "creation_date": "2025-02-28 01:46:28.851440",
+          "raw_bag_name": "car_forest_sand_1.bag"
+        },
+        "required_paths": [
+          "/ovc/ts",
+          "/ovc/ts_map_prophesee_left_t",
+          "/ovc/rgb/data",
+          "/ovc/rgb/calib",
+          "/prophesee/left/t",
+          "/prophesee/left/ms_map_idx",
+          "/prophesee/left/x",
+          "/prophesee/left/y",
+          "/prophesee/left/p",
+          "/prophesee/left/calib"
+        ],
+        "required_paths_present": true,
+        "rgb_frame_count": 3877,
+        "rgb_shape": [
+          3877,
+          800,
+          1280,
+          3
+        ],
+        "event_count": 8102916480,
+        "event_first_timestamp_us": 0,
+        "event_last_timestamp_us": 155190002,
+        "millisecond_map_entries": 155190,
+        "timestamp_monotonic": true,
+        "rgb_event_map_monotonic": true,
+        "millisecond_map_monotonic": true
+      },
+      "camera_pair": "ovc/rgb -> prophesee/left",
+      "rgb_calibration": {
+        "camera_model": "pinhole",
+        "distortion_model": "radtan",
+        "intrinsics": [
+          1263.0742498244952,
+          1263.3923860776288,
+          653.4247160856032,
+          365.8249042974222
+        ],
+        "distortion_coeffs": [
+          -0.41474192253083014,
+          0.18541907310789849,
+          0.0002365403451138273,
+          -0.0002614296531795875
+        ],
+        "resolution": [
+          1280,
+          800
+        ],
+        "T_to_prophesee_left": [
+          [
+            0.9999463670248612,
+            0.009624621954712422,
+            0.003824882481559836,
+            0.030574438528801925
+          ],
+          [
+            -0.009609394267244659,
+            0.9999459087038629,
+            -0.003979850274781132,
+            -0.0761874319617772
+          ],
+          [
+            -0.0038629801430399855,
+            0.003942882019779128,
+            0.9999847654168438,
+            -0.008868910350296192
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "identity_sha256": "34028e9677d8013d4373c05a0c3fe741387f7e026b55c9127e54b7beb0de0f18"
+      },
+      "event_calibration": {
+        "camera_model": "pinhole",
+        "distortion_model": "radtan",
+        "intrinsics": [
+          1031.2830354790028,
+          1031.362939535192,
+          635.7377162152833,
+          366.8192539252448
+        ],
+        "distortion_coeffs": [
+          -0.047688783816523174,
+          0.08424050737206101,
+          0.0004908650303363983,
+          -0.0011862798666558393
+        ],
+        "resolution": [
+          1280,
+          720
+        ],
+        "T_to_prophesee_left": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "identity_sha256": "4a6a51cebd7fa4c98817d4b143c6371972ba4312e573f226ed41c65d691dc569"
+      },
+      "measured_baseline_m": 0.08257105213743803,
+      "native_rgb_resolution": [
+        1280,
+        800
+      ],
+      "native_event_resolution": [
+        1280,
+        720
+      ],
+      "native_fps": 25.0,
+      "resampling": {
+        "policy": "nearest unique native OVC RGB frame on exact 20 FPS grid",
+        "max_alignment_error_us": 20000,
+        "duplicate_source_frames": 0
+      },
+      "coverage": {
+        "planned_candidates": 38,
+        "verified_candidates": 38,
+        "dropped_candidates": 0,
+        "event_windows_checked": 3078,
+        "event_count_min": 13182,
+        "event_count_max": 6483595,
+        "event_count_total": 8103347392,
+        "rgb_event_mapping_max_index_delta": 0,
+        "reference_target_overlap_frames": 0,
+        "status": "PASS"
+      },
+      "http_range_requests": 16,
+      "corrupt_or_missing_sensor_audit": "PASS",
+      "status": "PASS"
+    },
+    {
+      "sequence": "car_forest_tree_tunnel",
+      "source_family": "m3ed:forest_tree_tunnel",
+      "official_split": "train",
+      "official_identity": {
+        "url": "https://m3ed-dist.s3.us-west-2.amazonaws.com/processed/car_forest_tree_tunnel/car_forest_tree_tunnel_data.h5",
+        "http_status": 200,
+        "content_length": 53022082365,
+        "etag": "\"702004cd3310af2a6dea6fab00ad9fb2-6321\"",
+        "last_modified": "Sun, 02 Mar 2025 18:32:51 GMT",
+        "content_type": "application/x-hdf5",
+        "accept_ranges": "bytes",
+        "full_object_checksum": {
+          "algorithm": "CRC64NVME",
+          "value_base64": "WeRC4I/CTjs=",
+          "type": "FULL_OBJECT"
+        }
+      },
+      "previous_full_download_sha256": "1e01dc482f6401c000510ade75ba726bca58c72af4e8e364c16bf89037f30f3d",
+      "h5": {
+        "attributes": {
+          "version": "v1.2-7-g5009b8c",
+          "creation_date": "2025-02-28 01:33:04.161825",
+          "raw_bag_name": "car_forest_tree_tunnel.bag"
+        },
+        "required_paths": [
+          "/ovc/ts",
+          "/ovc/ts_map_prophesee_left_t",
+          "/ovc/rgb/data",
+          "/ovc/rgb/calib",
+          "/prophesee/left/t",
+          "/prophesee/left/ms_map_idx",
+          "/prophesee/left/x",
+          "/prophesee/left/y",
+          "/prophesee/left/p",
+          "/prophesee/left/calib"
+        ],
+        "required_paths_present": true,
+        "rgb_frame_count": 3080,
+        "rgb_shape": [
+          3080,
+          800,
+          1280,
+          3
+        ],
+        "event_count": 7351372213,
+        "event_first_timestamp_us": 5,
+        "event_last_timestamp_us": 123297554,
+        "millisecond_map_entries": 123297,
+        "timestamp_monotonic": true,
+        "rgb_event_map_monotonic": true,
+        "millisecond_map_monotonic": true
+      },
+      "camera_pair": "ovc/rgb -> prophesee/left",
+      "rgb_calibration": {
+        "camera_model": "pinhole",
+        "distortion_model": "radtan",
+        "intrinsics": [
+          1263.0742498244952,
+          1263.3923860776288,
+          653.4247160856032,
+          365.8249042974222
+        ],
+        "distortion_coeffs": [
+          -0.41474192253083014,
+          0.18541907310789849,
+          0.0002365403451138273,
+          -0.0002614296531795875
+        ],
+        "resolution": [
+          1280,
+          800
+        ],
+        "T_to_prophesee_left": [
+          [
+            0.9999463670248612,
+            0.009624621954712422,
+            0.003824882481559836,
+            0.030574438528801925
+          ],
+          [
+            -0.009609394267244659,
+            0.9999459087038629,
+            -0.003979850274781132,
+            -0.0761874319617772
+          ],
+          [
+            -0.0038629801430399855,
+            0.003942882019779128,
+            0.9999847654168438,
+            -0.008868910350296192
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "identity_sha256": "34028e9677d8013d4373c05a0c3fe741387f7e026b55c9127e54b7beb0de0f18"
+      },
+      "event_calibration": {
+        "camera_model": "pinhole",
+        "distortion_model": "radtan",
+        "intrinsics": [
+          1031.2830354790028,
+          1031.362939535192,
+          635.7377162152833,
+          366.8192539252448
+        ],
+        "distortion_coeffs": [
+          -0.047688783816523174,
+          0.08424050737206101,
+          0.0004908650303363983,
+          -0.0011862798666558393
+        ],
+        "resolution": [
+          1280,
+          720
+        ],
+        "T_to_prophesee_left": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "identity_sha256": "4a6a51cebd7fa4c98817d4b143c6371972ba4312e573f226ed41c65d691dc569"
+      },
+      "measured_baseline_m": 0.08257105213743803,
+      "native_rgb_resolution": [
+        1280,
+        800
+      ],
+      "native_event_resolution": [
+        1280,
+        720
+      ],
+      "native_fps": 25.0,
+      "resampling": {
+        "policy": "nearest unique native OVC RGB frame on exact 20 FPS grid",
+        "max_alignment_error_us": 20000,
+        "duplicate_source_frames": 0
+      },
+      "coverage": {
+        "planned_candidates": 30,
+        "verified_candidates": 30,
+        "dropped_candidates": 0,
+        "event_windows_checked": 2430,
+        "event_count_min": 9731,
+        "event_count_max": 5398308,
+        "event_count_total": 7351768361,
+        "rgb_event_mapping_max_index_delta": 0,
+        "reference_target_overlap_frames": 0,
+        "status": "PASS"
+      },
+      "http_range_requests": 18,
+      "corrupt_or_missing_sensor_audit": "PASS",
+      "status": "PASS"
+    },
+    {
+      "sequence": "car_forest_into_ponds_long",
+      "source_family": "m3ed:forest_into_ponds",
+      "official_split": "train",
+      "official_identity": {
+        "url": "https://m3ed-dist.s3.us-west-2.amazonaws.com/processed/car_forest_into_ponds_long/car_forest_into_ponds_long_data.h5",
+        "http_status": 200,
+        "content_length": 177272002876,
+        "etag": "\"ff5a2e2e67d7106fd977f6bb71126304-5284\"",
+        "last_modified": "Sun, 02 Mar 2025 18:03:36 GMT",
+        "content_type": "application/x-hdf5",
+        "accept_ranges": "bytes",
+        "full_object_checksum": {
+          "algorithm": "CRC64NVME",
+          "value_base64": "grzWp0LQWts=",
+          "type": "FULL_OBJECT"
+        }
+      },
+      "previous_full_download_sha256": null,
+      "h5": {
+        "attributes": {
+          "version": "v1.2-7-g5009b8c",
+          "creation_date": "2025-02-28 04:01:54.174918",
+          "raw_bag_name": "car_forest_into_ponds_long.bag"
+        },
+        "required_paths": [
+          "/ovc/ts",
+          "/ovc/ts_map_prophesee_left_t",
+          "/ovc/rgb/data",
+          "/ovc/rgb/calib",
+          "/prophesee/left/t",
+          "/prophesee/left/ms_map_idx",
+          "/prophesee/left/x",
+          "/prophesee/left/y",
+          "/prophesee/left/p",
+          "/prophesee/left/calib"
+        ],
+        "required_paths_present": true,
+        "rgb_frame_count": 10648,
+        "rgb_shape": [
+          10648,
+          800,
+          1280,
+          3
+        ],
+        "event_count": 22951404517,
+        "event_first_timestamp_us": 1,
+        "event_last_timestamp_us": 426021748,
+        "millisecond_map_entries": 426021,
+        "timestamp_monotonic": true,
+        "rgb_event_map_monotonic": true,
+        "millisecond_map_monotonic": true
+      },
+      "camera_pair": "ovc/rgb -> prophesee/left",
+      "rgb_calibration": {
+        "camera_model": "pinhole",
+        "distortion_model": "radtan",
+        "intrinsics": [
+          1263.0742498244952,
+          1263.3923860776288,
+          653.4247160856032,
+          365.8249042974222
+        ],
+        "distortion_coeffs": [
+          -0.41474192253083014,
+          0.18541907310789849,
+          0.0002365403451138273,
+          -0.0002614296531795875
+        ],
+        "resolution": [
+          1280,
+          800
+        ],
+        "T_to_prophesee_left": [
+          [
+            0.9999463670248612,
+            0.009624621954712422,
+            0.003824882481559836,
+            0.030574438528801925
+          ],
+          [
+            -0.009609394267244659,
+            0.9999459087038629,
+            -0.003979850274781132,
+            -0.0761874319617772
+          ],
+          [
+            -0.0038629801430399855,
+            0.003942882019779128,
+            0.9999847654168438,
+            -0.008868910350296192
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "identity_sha256": "34028e9677d8013d4373c05a0c3fe741387f7e026b55c9127e54b7beb0de0f18"
+      },
+      "event_calibration": {
+        "camera_model": "pinhole",
+        "distortion_model": "radtan",
+        "intrinsics": [
+          1031.2830354790028,
+          1031.362939535192,
+          635.7377162152833,
+          366.8192539252448
+        ],
+        "distortion_coeffs": [
+          -0.047688783816523174,
+          0.08424050737206101,
+          0.0004908650303363983,
+          -0.0011862798666558393
+        ],
+        "resolution": [
+          1280,
+          720
+        ],
+        "T_to_prophesee_left": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "identity_sha256": "4a6a51cebd7fa4c98817d4b143c6371972ba4312e573f226ed41c65d691dc569"
+      },
+      "measured_baseline_m": 0.08257105213743803,
+      "native_rgb_resolution": [
+        1280,
+        800
+      ],
+      "native_event_resolution": [
+        1280,
+        720
+      ],
+      "native_fps": 25.0,
+      "resampling": {
+        "policy": "nearest unique native OVC RGB frame on exact 20 FPS grid",
+        "max_alignment_error_us": 20000,
+        "duplicate_source_frames": 0
+      },
+      "coverage": {
+        "planned_candidates": 104,
+        "verified_candidates": 104,
+        "dropped_candidates": 0,
+        "event_windows_checked": 8424,
+        "event_count_min": 2569,
+        "event_count_max": 6530695,
+        "event_count_total": 22907575750,
+        "rgb_event_mapping_max_index_delta": 0,
+        "reference_target_overlap_frames": 0,
+        "status": "PASS"
+      },
+      "http_range_requests": 22,
+      "corrupt_or_missing_sensor_audit": "PASS",
+      "status": "PASS"
+    },
+    {
+      "sequence": "car_forest_into_ponds_short",
+      "source_family": "m3ed:forest_into_ponds",
+      "official_split": "train",
+      "official_identity": {
+        "url": "https://m3ed-dist.s3.us-west-2.amazonaws.com/processed/car_forest_into_ponds_short/car_forest_into_ponds_short_data.h5",
+        "http_status": 200,
+        "content_length": 86788184814,
+        "etag": "\"d8b9d1214e51b76743477199932031ed-5173\"",
+        "last_modified": "Sun, 02 Mar 2025 18:15:33 GMT",
+        "content_type": "application/x-hdf5",
+        "accept_ranges": "bytes",
+        "full_object_checksum": {
+          "algorithm": "CRC64NVME",
+          "value_base64": "7ye6Eaxppqs=",
+          "type": "FULL_OBJECT"
+        }
+      },
+      "previous_full_download_sha256": null,
+      "h5": {
+        "attributes": {
+          "version": "v1.2-7-g5009b8c",
+          "creation_date": "2025-02-28 02:27:56.625164",
+          "raw_bag_name": "car_forest_into_ponds_short.bag"
+        },
+        "required_paths": [
+          "/ovc/ts",
+          "/ovc/ts_map_prophesee_left_t",
+          "/ovc/rgb/data",
+          "/ovc/rgb/calib",
+          "/prophesee/left/t",
+          "/prophesee/left/ms_map_idx",
+          "/prophesee/left/x",
+          "/prophesee/left/y",
+          "/prophesee/left/p",
+          "/prophesee/left/calib"
+        ],
+        "required_paths_present": true,
+        "rgb_frame_count": 5185,
+        "rgb_shape": [
+          5185,
+          800,
+          1280,
+          3
+        ],
+        "event_count": 11751516050,
+        "event_first_timestamp_us": 0,
+        "event_last_timestamp_us": 207496657,
+        "millisecond_map_entries": 207496,
+        "timestamp_monotonic": true,
+        "rgb_event_map_monotonic": true,
+        "millisecond_map_monotonic": true
+      },
+      "camera_pair": "ovc/rgb -> prophesee/left",
+      "rgb_calibration": {
+        "camera_model": "pinhole",
+        "distortion_model": "radtan",
+        "intrinsics": [
+          1263.0742498244952,
+          1263.3923860776288,
+          653.4247160856032,
+          365.8249042974222
+        ],
+        "distortion_coeffs": [
+          -0.41474192253083014,
+          0.18541907310789849,
+          0.0002365403451138273,
+          -0.0002614296531795875
+        ],
+        "resolution": [
+          1280,
+          800
+        ],
+        "T_to_prophesee_left": [
+          [
+            0.9999463670248612,
+            0.009624621954712422,
+            0.003824882481559836,
+            0.030574438528801925
+          ],
+          [
+            -0.009609394267244659,
+            0.9999459087038629,
+            -0.003979850274781132,
+            -0.0761874319617772
+          ],
+          [
+            -0.0038629801430399855,
+            0.003942882019779128,
+            0.9999847654168438,
+            -0.008868910350296192
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "identity_sha256": "34028e9677d8013d4373c05a0c3fe741387f7e026b55c9127e54b7beb0de0f18"
+      },
+      "event_calibration": {
+        "camera_model": "pinhole",
+        "distortion_model": "radtan",
+        "intrinsics": [
+          1031.2830354790028,
+          1031.362939535192,
+          635.7377162152833,
+          366.8192539252448
+        ],
+        "distortion_coeffs": [
+          -0.047688783816523174,
+          0.08424050737206101,
+          0.0004908650303363983,
+          -0.0011862798666558393
+        ],
+        "resolution": [
+          1280,
+          720
+        ],
+        "T_to_prophesee_left": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "identity_sha256": "4a6a51cebd7fa4c98817d4b143c6371972ba4312e573f226ed41c65d691dc569"
+      },
+      "measured_baseline_m": 0.08257105213743803,
+      "native_rgb_resolution": [
+        1280,
+        800
+      ],
+      "native_event_resolution": [
+        1280,
+        720
+      ],
+      "native_fps": 25.0,
+      "resampling": {
+        "policy": "nearest unique native OVC RGB frame on exact 20 FPS grid",
+        "max_alignment_error_us": 20000,
+        "duplicate_source_frames": 0
+      },
+      "coverage": {
+        "planned_candidates": 50,
+        "verified_candidates": 50,
+        "dropped_candidates": 0,
+        "event_windows_checked": 4050,
+        "event_count_min": 25472,
+        "event_count_max": 7065867,
+        "event_count_total": 11737734548,
+        "rgb_event_mapping_max_index_delta": 0,
+        "reference_target_overlap_frames": 0,
+        "status": "PASS"
+      },
+      "http_range_requests": 18,
+      "corrupt_or_missing_sensor_audit": "PASS",
+      "status": "PASS"
+    },
+    {
+      "sequence": "car_urban_day_city_hall",
+      "source_family": "m3ed:city_hall",
+      "official_split": "train",
+      "official_identity": {
+        "url": "https://m3ed-dist.s3.us-west-2.amazonaws.com/processed/car_urban_day_city_hall/car_urban_day_city_hall_data.h5",
+        "http_status": 200,
+        "content_length": 76244568243,
+        "etag": "\"7d8bd2b8e0d683c834c162f930742aef-9090\"",
+        "last_modified": "Sun, 02 Mar 2025 18:49:50 GMT",
+        "content_type": "application/x-hdf5",
+        "accept_ranges": "bytes",
+        "full_object_checksum": {
+          "algorithm": "CRC64NVME",
+          "value_base64": "taFn144QEOs=",
+          "type": "FULL_OBJECT"
+        }
+      },
+      "previous_full_download_sha256": null,
+      "h5": {
+        "attributes": {
+          "version": "v1.2-7-g5009b8c",
+          "creation_date": "2025-02-28 01:19:42.925177",
+          "raw_bag_name": "car_urban_day_city_hall.bag"
+        },
+        "required_paths": [
+          "/ovc/ts",
+          "/ovc/ts_map_prophesee_left_t",
+          "/ovc/rgb/data",
+          "/ovc/rgb/calib",
+          "/prophesee/left/t",
+          "/prophesee/left/ms_map_idx",
+          "/prophesee/left/x",
+          "/prophesee/left/y",
+          "/prophesee/left/p",
+          "/prophesee/left/calib"
+        ],
+        "required_paths_present": true,
+        "rgb_frame_count": 7453,
+        "rgb_shape": [
+          7453,
+          800,
+          1280,
+          3
+        ],
+        "event_count": 6554048519,
+        "event_first_timestamp_us": 0,
+        "event_last_timestamp_us": 298238415,
+        "millisecond_map_entries": 298238,
+        "timestamp_monotonic": true,
+        "rgb_event_map_monotonic": true,
+        "millisecond_map_monotonic": true
+      },
+      "camera_pair": "ovc/rgb -> prophesee/left",
+      "rgb_calibration": {
+        "camera_model": "pinhole",
+        "distortion_model": "radtan",
+        "intrinsics": [
+          1264.000838881704,
+          1263.5759800610492,
+          650.7648404655488,
+          366.8843553970793
+        ],
+        "distortion_coeffs": [
+          -0.41688043927413904,
+          0.18993707571783877,
+          0.0002601670872357164,
+          0.0001425076137757676
+        ],
+        "resolution": [
+          1280,
+          800
+        ],
+        "T_to_prophesee_left": [
+          [
+            0.9999455489746552,
+            0.00990707675704181,
+            0.003278553935640081,
+            0.030545022741100818
+          ],
+          [
+            -0.009898717075597705,
+            0.9999477390340566,
+            -0.002556286552546071,
+            -0.07621082066008493
+          ],
+          [
+            -0.0033037079223335675,
+            0.002523693882296216,
+            0.9999913582042376,
+            -0.008644130081142919
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "identity_sha256": "0e03b20ea7f1946206bfe4b65101e1ac146099cf84566d2767536d6c811cb35c"
+      },
+      "event_calibration": {
+        "camera_model": "pinhole",
+        "distortion_model": "radtan",
+        "intrinsics": [
+          1031.883992288606,
+          1031.4819231516328,
+          634.2980847501858,
+          366.39105341500175
+        ],
+        "distortion_coeffs": [
+          -0.04940616114639101,
+          0.0871217667947404,
+          0.00039218334749954113,
+          -0.0013102497331099966
+        ],
+        "resolution": [
+          1280,
+          720
+        ],
+        "T_to_prophesee_left": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "identity_sha256": "cb6116131f4a5a55e32fa69422d3df2db8f0e56899a660d1e8235c4d55d2b2d9"
+      },
+      "measured_baseline_m": 0.08255791049195536,
+      "native_rgb_resolution": [
+        1280,
+        800
+      ],
+      "native_event_resolution": [
+        1280,
+        720
+      ],
+      "native_fps": 25.0,
+      "resampling": {
+        "policy": "nearest unique native OVC RGB frame on exact 20 FPS grid",
+        "max_alignment_error_us": 20000,
+        "duplicate_source_frames": 0
+      },
+      "coverage": {
+        "planned_candidates": 73,
+        "verified_candidates": 73,
+        "dropped_candidates": 0,
+        "event_windows_checked": 5913,
+        "event_count_min": 20947,
+        "event_count_max": 3568330,
+        "event_count_total": 6552587027,
+        "rgb_event_mapping_max_index_delta": 0,
+        "reference_target_overlap_frames": 0,
+        "status": "PASS"
+      },
+      "http_range_requests": 8,
+      "corrupt_or_missing_sensor_audit": "PASS",
+      "status": "PASS"
+    },
+    {
+      "sequence": "car_urban_day_horse",
+      "source_family": "m3ed:horse",
+      "official_split": "train",
+      "official_identity": {
+        "url": "https://m3ed-dist.s3.us-west-2.amazonaws.com/processed/car_urban_day_horse/car_urban_day_horse_data.h5",
+        "http_status": 200,
+        "content_length": 6464100941,
+        "etag": "\"a098b5d63d906b0da4eecf883ae836c7-771\"",
+        "last_modified": "Sun, 02 Mar 2025 18:58:21 GMT",
+        "content_type": "application/x-hdf5",
+        "accept_ranges": "bytes",
+        "full_object_checksum": {
+          "algorithm": "CRC64NVME",
+          "value_base64": "Zqz08WFJlmQ=",
+          "type": "FULL_OBJECT"
+        }
+      },
+      "previous_full_download_sha256": "689f3e6a1c5841db609c910cf2e2fb80f6415c2e24d79ba1d1ed658bd35d039d",
+      "h5": {
+        "attributes": {
+          "version": "v1.2-7-g5009b8c",
+          "creation_date": "2025-02-28 00:13:45.371093",
+          "raw_bag_name": "car_urban_day_horse.bag"
+        },
+        "required_paths": [
+          "/ovc/ts",
+          "/ovc/ts_map_prophesee_left_t",
+          "/ovc/rgb/data",
+          "/ovc/rgb/calib",
+          "/prophesee/left/t",
+          "/prophesee/left/ms_map_idx",
+          "/prophesee/left/x",
+          "/prophesee/left/y",
+          "/prophesee/left/p",
+          "/prophesee/left/calib"
+        ],
+        "required_paths_present": true,
+        "rgb_frame_count": 714,
+        "rgb_shape": [
+          714,
+          800,
+          1280,
+          3
+        ],
+        "event_count": 413148719,
+        "event_first_timestamp_us": 0,
+        "event_last_timestamp_us": 28662464,
+        "millisecond_map_entries": 28662,
+        "timestamp_monotonic": true,
+        "rgb_event_map_monotonic": true,
+        "millisecond_map_monotonic": true
+      },
+      "camera_pair": "ovc/rgb -> prophesee/left",
+      "rgb_calibration": {
+        "camera_model": "pinhole",
+        "distortion_model": "radtan",
+        "intrinsics": [
+          1264.000838881704,
+          1263.5759800610492,
+          650.7648404655488,
+          366.8843553970793
+        ],
+        "distortion_coeffs": [
+          -0.41688043927413904,
+          0.18993707571783877,
+          0.0002601670872357164,
+          0.0001425076137757676
+        ],
+        "resolution": [
+          1280,
+          800
+        ],
+        "T_to_prophesee_left": [
+          [
+            0.9999455489746552,
+            0.00990707675704181,
+            0.003278553935640081,
+            0.030545022741100818
+          ],
+          [
+            -0.009898717075597705,
+            0.9999477390340566,
+            -0.002556286552546071,
+            -0.07621082066008493
+          ],
+          [
+            -0.0033037079223335675,
+            0.002523693882296216,
+            0.9999913582042376,
+            -0.008644130081142919
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "identity_sha256": "0e03b20ea7f1946206bfe4b65101e1ac146099cf84566d2767536d6c811cb35c"
+      },
+      "event_calibration": {
+        "camera_model": "pinhole",
+        "distortion_model": "radtan",
+        "intrinsics": [
+          1031.883992288606,
+          1031.4819231516328,
+          634.2980847501858,
+          366.39105341500175
+        ],
+        "distortion_coeffs": [
+          -0.04940616114639101,
+          0.0871217667947404,
+          0.00039218334749954113,
+          -0.0013102497331099966
+        ],
+        "resolution": [
+          1280,
+          720
+        ],
+        "T_to_prophesee_left": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "identity_sha256": "cb6116131f4a5a55e32fa69422d3df2db8f0e56899a660d1e8235c4d55d2b2d9"
+      },
+      "measured_baseline_m": 0.08255791049195536,
+      "native_rgb_resolution": [
+        1280,
+        800
+      ],
+      "native_event_resolution": [
+        1280,
+        720
+      ],
+      "native_fps": 25.0,
+      "resampling": {
+        "policy": "nearest unique native OVC RGB frame on exact 20 FPS grid",
+        "max_alignment_error_us": 20000,
+        "duplicate_source_frames": 0
+      },
+      "coverage": {
+        "planned_candidates": 6,
+        "verified_candidates": 6,
+        "dropped_candidates": 0,
+        "event_windows_checked": 486,
+        "event_count_min": 75099,
+        "event_count_max": 2149617,
+        "event_count_total": 367717541,
+        "rgb_event_mapping_max_index_delta": 0,
+        "reference_target_overlap_frames": 0,
+        "status": "PASS"
+      },
+      "http_range_requests": 5,
+      "corrupt_or_missing_sensor_audit": "PASS",
+      "status": "PASS"
+    },
+    {
+      "sequence": "car_urban_day_penno_big_loop",
+      "source_family": "m3ed:penno_big_loop",
+      "official_split": "train",
+      "official_identity": {
+        "url": "https://m3ed-dist.s3.us-west-2.amazonaws.com/processed/car_urban_day_penno_big_loop/car_urban_day_penno_big_loop_data.h5",
+        "http_status": 200,
+        "content_length": 102838156614,
+        "etag": "\"fa6b2e383cb4a0a92c7c6c9fe8157346-6130\"",
+        "last_modified": "Sun, 02 Mar 2025 18:59:46 GMT",
+        "content_type": "application/x-hdf5",
+        "accept_ranges": "bytes",
+        "full_object_checksum": {
+          "algorithm": "CRC64NVME",
+          "value_base64": "kYUIOBhyADo=",
+          "type": "FULL_OBJECT"
+        }
+      },
+      "previous_full_download_sha256": null,
+      "h5": {
+        "attributes": {
+          "version": "v1.2-7-g5009b8c",
+          "creation_date": "2025-02-28 02:34:15.211417",
+          "raw_bag_name": "car_urban_day_penno_big_loop.bag"
+        },
+        "required_paths": [
+          "/ovc/ts",
+          "/ovc/ts_map_prophesee_left_t",
+          "/ovc/rgb/data",
+          "/ovc/rgb/calib",
+          "/prophesee/left/t",
+          "/prophesee/left/ms_map_idx",
+          "/prophesee/left/x",
+          "/prophesee/left/y",
+          "/prophesee/left/p",
+          "/prophesee/left/calib"
+        ],
+        "required_paths_present": true,
+        "rgb_frame_count": 7878,
+        "rgb_shape": [
+          7878,
+          800,
+          1280,
+          3
+        ],
+        "event_count": 11534871284,
+        "event_first_timestamp_us": 3,
+        "event_last_timestamp_us": 315219942,
+        "millisecond_map_entries": 315219,
+        "timestamp_monotonic": true,
+        "rgb_event_map_monotonic": true,
+        "millisecond_map_monotonic": true
+      },
+      "camera_pair": "ovc/rgb -> prophesee/left",
+      "rgb_calibration": {
+        "camera_model": "pinhole",
+        "distortion_model": "radtan",
+        "intrinsics": [
+          1264.000838881704,
+          1263.5759800610492,
+          650.7648404655488,
+          366.8843553970793
+        ],
+        "distortion_coeffs": [
+          -0.41688043927413904,
+          0.18993707571783877,
+          0.0002601670872357164,
+          0.0001425076137757676
+        ],
+        "resolution": [
+          1280,
+          800
+        ],
+        "T_to_prophesee_left": [
+          [
+            0.9999455489746552,
+            0.00990707675704181,
+            0.003278553935640081,
+            0.030545022741100818
+          ],
+          [
+            -0.009898717075597705,
+            0.9999477390340566,
+            -0.002556286552546071,
+            -0.07621082066008493
+          ],
+          [
+            -0.0033037079223335675,
+            0.002523693882296216,
+            0.9999913582042376,
+            -0.008644130081142919
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "identity_sha256": "0e03b20ea7f1946206bfe4b65101e1ac146099cf84566d2767536d6c811cb35c"
+      },
+      "event_calibration": {
+        "camera_model": "pinhole",
+        "distortion_model": "radtan",
+        "intrinsics": [
+          1031.883992288606,
+          1031.4819231516328,
+          634.2980847501858,
+          366.39105341500175
+        ],
+        "distortion_coeffs": [
+          -0.04940616114639101,
+          0.0871217667947404,
+          0.00039218334749954113,
+          -0.0013102497331099966
+        ],
+        "resolution": [
+          1280,
+          720
+        ],
+        "T_to_prophesee_left": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "identity_sha256": "cb6116131f4a5a55e32fa69422d3df2db8f0e56899a660d1e8235c4d55d2b2d9"
+      },
+      "measured_baseline_m": 0.08255791049195536,
+      "native_rgb_resolution": [
+        1280,
+        800
+      ],
+      "native_event_resolution": [
+        1280,
+        720
+      ],
+      "native_fps": 25.0,
+      "resampling": {
+        "policy": "nearest unique native OVC RGB frame on exact 20 FPS grid",
+        "max_alignment_error_us": 20000,
+        "duplicate_source_frames": 0
+      },
+      "coverage": {
+        "planned_candidates": 77,
+        "verified_candidates": 77,
+        "dropped_candidates": 0,
+        "event_windows_checked": 6237,
+        "event_count_min": 11987,
+        "event_count_max": 6783456,
+        "event_count_total": 11525332166,
+        "rgb_event_mapping_max_index_delta": 0,
+        "reference_target_overlap_frames": 0,
+        "status": "PASS"
+      },
+      "http_range_requests": 18,
+      "corrupt_or_missing_sensor_audit": "PASS",
+      "status": "PASS"
+    },
+    {
+      "sequence": "car_urban_day_penno_small_loop",
+      "source_family": "m3ed:penno_small_loop",
+      "official_split": "train",
+      "official_identity": {
+        "url": "https://m3ed-dist.s3.us-west-2.amazonaws.com/processed/car_urban_day_penno_small_loop/car_urban_day_penno_small_loop_data.h5",
+        "http_status": 200,
+        "content_length": 13798490482,
+        "etag": "\"33fa997a34b2cd9f25a74f84ea3a8d72-1645\"",
+        "last_modified": "Sun, 02 Mar 2025 19:08:34 GMT",
+        "content_type": "application/x-hdf5",
+        "accept_ranges": "bytes",
+        "full_object_checksum": {
+          "algorithm": "CRC64NVME",
+          "value_base64": "VkcTTkMfKQ8=",
+          "type": "FULL_OBJECT"
+        }
+      },
+      "previous_full_download_sha256": null,
+      "h5": {
+        "attributes": {
+          "version": "v1.2-7-g5009b8c",
+          "creation_date": "2025-02-28 00:29:40.434482",
+          "raw_bag_name": "car_urban_day_penno_small_loop.bag"
+        },
+        "required_paths": [
+          "/ovc/ts",
+          "/ovc/ts_map_prophesee_left_t",
+          "/ovc/rgb/data",
+          "/ovc/rgb/calib",
+          "/prophesee/left/t",
+          "/prophesee/left/ms_map_idx",
+          "/prophesee/left/x",
+          "/prophesee/left/y",
+          "/prophesee/left/p",
+          "/prophesee/left/calib"
+        ],
+        "required_paths_present": true,
+        "rgb_frame_count": 1102,
+        "rgb_shape": [
+          1102,
+          800,
+          1280,
+          3
+        ],
+        "event_count": 1527650653,
+        "event_first_timestamp_us": 116,
+        "event_last_timestamp_us": 44172081,
+        "millisecond_map_entries": 44172,
+        "timestamp_monotonic": true,
+        "rgb_event_map_monotonic": true,
+        "millisecond_map_monotonic": true
+      },
+      "camera_pair": "ovc/rgb -> prophesee/left",
+      "rgb_calibration": {
+        "camera_model": "pinhole",
+        "distortion_model": "radtan",
+        "intrinsics": [
+          1264.000838881704,
+          1263.5759800610492,
+          650.7648404655488,
+          366.8843553970793
+        ],
+        "distortion_coeffs": [
+          -0.41688043927413904,
+          0.18993707571783877,
+          0.0002601670872357164,
+          0.0001425076137757676
+        ],
+        "resolution": [
+          1280,
+          800
+        ],
+        "T_to_prophesee_left": [
+          [
+            0.9999455489746552,
+            0.00990707675704181,
+            0.003278553935640081,
+            0.030545022741100818
+          ],
+          [
+            -0.009898717075597705,
+            0.9999477390340566,
+            -0.002556286552546071,
+            -0.07621082066008493
+          ],
+          [
+            -0.0033037079223335675,
+            0.002523693882296216,
+            0.9999913582042376,
+            -0.008644130081142919
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "identity_sha256": "0e03b20ea7f1946206bfe4b65101e1ac146099cf84566d2767536d6c811cb35c"
+      },
+      "event_calibration": {
+        "camera_model": "pinhole",
+        "distortion_model": "radtan",
+        "intrinsics": [
+          1031.883992288606,
+          1031.4819231516328,
+          634.2980847501858,
+          366.39105341500175
+        ],
+        "distortion_coeffs": [
+          -0.04940616114639101,
+          0.0871217667947404,
+          0.00039218334749954113,
+          -0.0013102497331099966
+        ],
+        "resolution": [
+          1280,
+          720
+        ],
+        "T_to_prophesee_left": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "identity_sha256": "cb6116131f4a5a55e32fa69422d3df2db8f0e56899a660d1e8235c4d55d2b2d9"
+      },
+      "measured_baseline_m": 0.08255791049195536,
+      "native_rgb_resolution": [
+        1280,
+        800
+      ],
+      "native_event_resolution": [
+        1280,
+        720
+      ],
+      "native_fps": 25.0,
+      "resampling": {
+        "policy": "nearest unique native OVC RGB frame on exact 20 FPS grid",
+        "max_alignment_error_us": 20000,
+        "duplicate_source_frames": 0
+      },
+      "coverage": {
+        "planned_candidates": 10,
+        "verified_candidates": 10,
+        "dropped_candidates": 0,
+        "event_windows_checked": 810,
+        "event_count_min": 66,
+        "event_count_max": 4244544,
+        "event_count_total": 1465828997,
+        "rgb_event_mapping_max_index_delta": 0,
+        "reference_target_overlap_frames": 0,
+        "status": "PASS"
+      },
+      "http_range_requests": 16,
+      "corrupt_or_missing_sensor_audit": "PASS",
+      "status": "PASS"
+    },
+    {
+      "sequence": "car_urban_day_rittenhouse",
+      "source_family": "m3ed:rittenhouse",
+      "official_split": "train",
+      "official_identity": {
+        "url": "https://m3ed-dist.s3.us-west-2.amazonaws.com/processed/car_urban_day_rittenhouse/car_urban_day_rittenhouse_data.h5",
+        "http_status": 200,
+        "content_length": 110939094238,
+        "etag": "\"36ac8ec6c88c949b37f0b9e0c1e66f15-6613\"",
+        "last_modified": "Sun, 02 Mar 2025 19:10:52 GMT",
+        "content_type": "application/x-hdf5",
+        "accept_ranges": "bytes",
+        "full_object_checksum": {
+          "algorithm": "CRC64NVME",
+          "value_base64": "9lZ862kssL8=",
+          "type": "FULL_OBJECT"
+        }
+      },
+      "previous_full_download_sha256": null,
+      "h5": {
+        "attributes": {
+          "version": "v1.2-7-g5009b8c",
+          "creation_date": "2025-02-28 02:15:59.296952",
+          "raw_bag_name": "car_urban_day_rittenhouse.bag"
+        },
+        "required_paths": [
+          "/ovc/ts",
+          "/ovc/ts_map_prophesee_left_t",
+          "/ovc/rgb/data",
+          "/ovc/rgb/calib",
+          "/prophesee/left/t",
+          "/prophesee/left/ms_map_idx",
+          "/prophesee/left/x",
+          "/prophesee/left/y",
+          "/prophesee/left/p",
+          "/prophesee/left/calib"
+        ],
+        "required_paths_present": true,
+        "rgb_frame_count": 9752,
+        "rgb_shape": [
+          9752,
+          800,
+          1280,
+          3
+        ],
+        "event_count": 10578801812,
+        "event_first_timestamp_us": 155,
+        "event_last_timestamp_us": 390283412,
+        "millisecond_map_entries": 390283,
+        "timestamp_monotonic": true,
+        "rgb_event_map_monotonic": true,
+        "millisecond_map_monotonic": true
+      },
+      "camera_pair": "ovc/rgb -> prophesee/left",
+      "rgb_calibration": {
+        "camera_model": "pinhole",
+        "distortion_model": "radtan",
+        "intrinsics": [
+          1264.000838881704,
+          1263.5759800610492,
+          650.7648404655488,
+          366.8843553970793
+        ],
+        "distortion_coeffs": [
+          -0.41688043927413904,
+          0.18993707571783877,
+          0.0002601670872357164,
+          0.0001425076137757676
+        ],
+        "resolution": [
+          1280,
+          800
+        ],
+        "T_to_prophesee_left": [
+          [
+            0.9999455489746552,
+            0.00990707675704181,
+            0.003278553935640081,
+            0.030545022741100818
+          ],
+          [
+            -0.009898717075597705,
+            0.9999477390340566,
+            -0.002556286552546071,
+            -0.07621082066008493
+          ],
+          [
+            -0.0033037079223335675,
+            0.002523693882296216,
+            0.9999913582042376,
+            -0.008644130081142919
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "identity_sha256": "0e03b20ea7f1946206bfe4b65101e1ac146099cf84566d2767536d6c811cb35c"
+      },
+      "event_calibration": {
+        "camera_model": "pinhole",
+        "distortion_model": "radtan",
+        "intrinsics": [
+          1031.883992288606,
+          1031.4819231516328,
+          634.2980847501858,
+          366.39105341500175
+        ],
+        "distortion_coeffs": [
+          -0.04940616114639101,
+          0.0871217667947404,
+          0.00039218334749954113,
+          -0.0013102497331099966
+        ],
+        "resolution": [
+          1280,
+          720
+        ],
+        "T_to_prophesee_left": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "identity_sha256": "cb6116131f4a5a55e32fa69422d3df2db8f0e56899a660d1e8235c4d55d2b2d9"
+      },
+      "measured_baseline_m": 0.08255791049195536,
+      "native_rgb_resolution": [
+        1280,
+        800
+      ],
+      "native_event_resolution": [
+        1280,
+        720
+      ],
+      "native_fps": 25.0,
+      "resampling": {
+        "policy": "nearest unique native OVC RGB frame on exact 20 FPS grid",
+        "max_alignment_error_us": 20000,
+        "duplicate_source_frames": 0
+      },
+      "coverage": {
+        "planned_candidates": 96,
+        "verified_candidates": 96,
+        "dropped_candidates": 0,
+        "event_windows_checked": 7776,
+        "event_count_min": 1704,
+        "event_count_max": 4172036,
+        "event_count_total": 10576288477,
+        "rgb_event_mapping_max_index_delta": 0,
+        "reference_target_overlap_frames": 0,
+        "status": "PASS"
+      },
+      "http_range_requests": 19,
+      "corrupt_or_missing_sensor_audit": "PASS",
+      "status": "PASS"
+    },
+    {
+      "sequence": "car_urban_day_ucity_small_loop",
+      "source_family": "m3ed:ucity_small_loop",
+      "official_split": "train",
+      "official_identity": {
+        "url": "https://m3ed-dist.s3.us-west-2.amazonaws.com/processed/car_urban_day_ucity_small_loop/car_urban_day_ucity_small_loop_data.h5",
+        "http_status": 200,
+        "content_length": 146312320711,
+        "etag": "\"0ddd7c871dce3a71bb2b3ee2bfa21210-8721\"",
+        "last_modified": "Sun, 02 Mar 2025 19:39:45 GMT",
+        "content_type": "application/x-hdf5",
+        "accept_ranges": "bytes",
+        "full_object_checksum": {
+          "algorithm": "CRC64NVME",
+          "value_base64": "h5G3bCmBOD8=",
+          "type": "FULL_OBJECT"
+        }
+      },
+      "previous_full_download_sha256": null,
+      "h5": {
+        "attributes": {
+          "version": "v1.2-7-g5009b8c",
+          "creation_date": "2025-02-28 02:35:11.966657",
+          "raw_bag_name": "car_urban_day_ucity_small_loop.bag"
+        },
+        "required_paths": [
+          "/ovc/ts",
+          "/ovc/ts_map_prophesee_left_t",
+          "/ovc/rgb/data",
+          "/ovc/rgb/calib",
+          "/prophesee/left/t",
+          "/prophesee/left/ms_map_idx",
+          "/prophesee/left/x",
+          "/prophesee/left/y",
+          "/prophesee/left/p",
+          "/prophesee/left/calib"
+        ],
+        "required_paths_present": true,
+        "rgb_frame_count": 16867,
+        "rgb_shape": [
+          16867,
+          800,
+          1280,
+          3
+        ],
+        "event_count": 11506395188,
+        "event_first_timestamp_us": 0,
+        "event_last_timestamp_us": 674801529,
+        "millisecond_map_entries": 674801,
+        "timestamp_monotonic": true,
+        "rgb_event_map_monotonic": true,
+        "millisecond_map_monotonic": true
+      },
+      "camera_pair": "ovc/rgb -> prophesee/left",
+      "rgb_calibration": {
+        "camera_model": "pinhole",
+        "distortion_model": "radtan",
+        "intrinsics": [
+          1264.000838881704,
+          1263.5759800610492,
+          650.7648404655488,
+          366.8843553970793
+        ],
+        "distortion_coeffs": [
+          -0.41688043927413904,
+          0.18993707571783877,
+          0.0002601670872357164,
+          0.0001425076137757676
+        ],
+        "resolution": [
+          1280,
+          800
+        ],
+        "T_to_prophesee_left": [
+          [
+            0.9999455489746552,
+            0.00990707675704181,
+            0.003278553935640081,
+            0.030545022741100818
+          ],
+          [
+            -0.009898717075597705,
+            0.9999477390340566,
+            -0.002556286552546071,
+            -0.07621082066008493
+          ],
+          [
+            -0.0033037079223335675,
+            0.002523693882296216,
+            0.9999913582042376,
+            -0.008644130081142919
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "identity_sha256": "0e03b20ea7f1946206bfe4b65101e1ac146099cf84566d2767536d6c811cb35c"
+      },
+      "event_calibration": {
+        "camera_model": "pinhole",
+        "distortion_model": "radtan",
+        "intrinsics": [
+          1031.883992288606,
+          1031.4819231516328,
+          634.2980847501858,
+          366.39105341500175
+        ],
+        "distortion_coeffs": [
+          -0.04940616114639101,
+          0.0871217667947404,
+          0.00039218334749954113,
+          -0.0013102497331099966
+        ],
+        "resolution": [
+          1280,
+          720
+        ],
+        "T_to_prophesee_left": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "identity_sha256": "cb6116131f4a5a55e32fa69422d3df2db8f0e56899a660d1e8235c4d55d2b2d9"
+      },
+      "measured_baseline_m": 0.08255791049195536,
+      "native_rgb_resolution": [
+        1280,
+        800
+      ],
+      "native_event_resolution": [
+        1280,
+        720
+      ],
+      "native_fps": 25.0,
+      "resampling": {
+        "policy": "nearest unique native OVC RGB frame on exact 20 FPS grid",
+        "max_alignment_error_us": 20000,
+        "duplicate_source_frames": 0
+      },
+      "coverage": {
+        "planned_candidates": 166,
+        "verified_candidates": 166,
+        "dropped_candidates": 0,
+        "event_windows_checked": 13446,
+        "event_count_min": 5185,
+        "event_count_max": 5015778,
+        "event_count_total": 11504471668,
+        "rgb_event_mapping_max_index_delta": 0,
+        "reference_target_overlap_frames": 0,
+        "status": "PASS"
+      },
+      "http_range_requests": 16,
+      "corrupt_or_missing_sensor_audit": "PASS",
+      "status": "PASS"
+    },
+    {
+      "sequence": "car_urban_night_city_hall",
+      "source_family": "m3ed:city_hall",
+      "official_split": "train",
+      "official_identity": {
+        "url": "https://m3ed-dist.s3.us-west-2.amazonaws.com/processed/car_urban_night_city_hall/car_urban_night_city_hall_data.h5",
+        "http_status": 200,
+        "content_length": 57491723040,
+        "etag": "\"dc80156d8384cf718c5190215bad4ee8-6854\"",
+        "last_modified": "Sun, 02 Mar 2025 19:52:57 GMT",
+        "content_type": "application/x-hdf5",
+        "accept_ranges": "bytes",
+        "full_object_checksum": {
+          "algorithm": "CRC64NVME",
+          "value_base64": "QZQRJt2yndM=",
+          "type": "FULL_OBJECT"
+        }
+      },
+      "previous_full_download_sha256": null,
+      "h5": {
+        "attributes": {
+          "version": "v1.2-7-g5009b8c",
+          "creation_date": "2025-02-28 00:52:04.823200",
+          "raw_bag_name": "car_urban_night_city_hall.bag"
+        },
+        "required_paths": [
+          "/ovc/ts",
+          "/ovc/ts_map_prophesee_left_t",
+          "/ovc/rgb/data",
+          "/ovc/rgb/calib",
+          "/prophesee/left/t",
+          "/prophesee/left/ms_map_idx",
+          "/prophesee/left/x",
+          "/prophesee/left/y",
+          "/prophesee/left/p",
+          "/prophesee/left/calib"
+        ],
+        "required_paths_present": true,
+        "rgb_frame_count": 7141,
+        "rgb_shape": [
+          7141,
+          800,
+          1280,
+          3
+        ],
+        "event_count": 3971643285,
+        "event_first_timestamp_us": 0,
+        "event_last_timestamp_us": 285748274,
+        "millisecond_map_entries": 285748,
+        "timestamp_monotonic": true,
+        "rgb_event_map_monotonic": true,
+        "millisecond_map_monotonic": true
+      },
+      "camera_pair": "ovc/rgb -> prophesee/left",
+      "rgb_calibration": {
+        "camera_model": "pinhole",
+        "distortion_model": "radtan",
+        "intrinsics": [
+          1269.1857689319768,
+          1269.5262635421693,
+          654.8766108305405,
+          366.1284168747941
+        ],
+        "distortion_coeffs": [
+          -0.41631265978503557,
+          0.193481400603954,
+          -0.0005305662382318297,
+          -0.00015220773066219756
+        ],
+        "resolution": [
+          1280,
+          800
+        ],
+        "T_to_prophesee_left": [
+          [
+            0.9999231993125174,
+            0.01122247959012368,
+            0.005258462555500039,
+            0.03017697819942054
+          ],
+          [
+            -0.011216971507719635,
+            0.9999365090920198,
+            -0.001075795072920306,
+            -0.07673494776763821
+          ],
+          [
+            -0.00527020177918687,
+            0.0010167284264596711,
+            0.9999855955145018,
+            -0.010448593054891507
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "identity_sha256": "c51c0a7e9718852d08fbde0eebb590139e3b8e9daf6221963b5c73a6d452d525"
+      },
+      "event_calibration": {
+        "camera_model": "pinhole",
+        "distortion_model": "radtan",
+        "intrinsics": [
+          1031.8426285943724,
+          1030.1038177722642,
+          635.7140958931767,
+          365.59991371611864
+        ],
+        "distortion_coeffs": [
+          -0.043133397868580566,
+          0.07288198004734373,
+          0.0005835114095588532,
+          -0.0012756058433137157
+        ],
+        "resolution": [
+          1280,
+          720
+        ],
+        "T_to_prophesee_left": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "identity_sha256": "ecf97c2821fac4a24dc72b0ebe8348454635d10fa939c75aaeaf53eac3b45b5d"
+      },
+      "measured_baseline_m": 0.08311483212385858,
+      "native_rgb_resolution": [
+        1280,
+        800
+      ],
+      "native_event_resolution": [
+        1280,
+        720
+      ],
+      "native_fps": 25.0,
+      "resampling": {
+        "policy": "nearest unique native OVC RGB frame on exact 20 FPS grid",
+        "max_alignment_error_us": 20000,
+        "duplicate_source_frames": 0
+      },
+      "coverage": {
+        "planned_candidates": 70,
+        "verified_candidates": 70,
+        "dropped_candidates": 0,
+        "event_windows_checked": 5670,
+        "event_count_min": 99676,
+        "event_count_max": 2648819,
+        "event_count_total": 3963455433,
+        "rgb_event_mapping_max_index_delta": 0,
+        "reference_target_overlap_frames": 0,
+        "status": "PASS"
+      },
+      "http_range_requests": 7,
+      "corrupt_or_missing_sensor_audit": "PASS",
+      "status": "PASS"
+    },
+    {
+      "sequence": "car_urban_night_penno_big_loop",
+      "source_family": "m3ed:penno_big_loop",
+      "official_split": "train",
+      "official_identity": {
+        "url": "https://m3ed-dist.s3.us-west-2.amazonaws.com/processed/car_urban_night_penno_big_loop/car_urban_night_penno_big_loop_data.h5",
+        "http_status": 200,
+        "content_length": 43887812177,
+        "etag": "\"48a60fc8aa38f4b3d443cdf2660bf695-5232\"",
+        "last_modified": "Sun, 02 Mar 2025 19:58:55 GMT",
+        "content_type": "application/x-hdf5",
+        "accept_ranges": "bytes",
+        "full_object_checksum": {
+          "algorithm": "CRC64NVME",
+          "value_base64": "etNoqQsLdMA=",
+          "type": "FULL_OBJECT"
+        }
+      },
+      "previous_full_download_sha256": null,
+      "h5": {
+        "attributes": {
+          "version": "v1.2-7-g5009b8c",
+          "creation_date": "2025-02-28 00:36:38.697722",
+          "raw_bag_name": "car_urban_night_penno_big_loop.bag"
+        },
+        "required_paths": [
+          "/ovc/ts",
+          "/ovc/ts_map_prophesee_left_t",
+          "/ovc/rgb/data",
+          "/ovc/rgb/calib",
+          "/prophesee/left/t",
+          "/prophesee/left/ms_map_idx",
+          "/prophesee/left/x",
+          "/prophesee/left/y",
+          "/prophesee/left/p",
+          "/prophesee/left/calib"
+        ],
+        "required_paths_present": true,
+        "rgb_frame_count": 8227,
+        "rgb_shape": [
+          8227,
+          800,
+          1280,
+          3
+        ],
+        "event_count": 2741308606,
+        "event_first_timestamp_us": 6,
+        "event_last_timestamp_us": 329157381,
+        "millisecond_map_entries": 329157,
+        "timestamp_monotonic": true,
+        "rgb_event_map_monotonic": true,
+        "millisecond_map_monotonic": true
+      },
+      "camera_pair": "ovc/rgb -> prophesee/left",
+      "rgb_calibration": {
+        "camera_model": "pinhole",
+        "distortion_model": "radtan",
+        "intrinsics": [
+          1269.1857689319768,
+          1269.5262635421693,
+          654.8766108305405,
+          366.1284168747941
+        ],
+        "distortion_coeffs": [
+          -0.41631265978503557,
+          0.193481400603954,
+          -0.0005305662382318297,
+          -0.00015220773066219756
+        ],
+        "resolution": [
+          1280,
+          800
+        ],
+        "T_to_prophesee_left": [
+          [
+            0.9999231993125174,
+            0.01122247959012368,
+            0.005258462555500039,
+            0.03017697819942054
+          ],
+          [
+            -0.011216971507719635,
+            0.9999365090920198,
+            -0.001075795072920306,
+            -0.07673494776763821
+          ],
+          [
+            -0.00527020177918687,
+            0.0010167284264596711,
+            0.9999855955145018,
+            -0.010448593054891507
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "identity_sha256": "c51c0a7e9718852d08fbde0eebb590139e3b8e9daf6221963b5c73a6d452d525"
+      },
+      "event_calibration": {
+        "camera_model": "pinhole",
+        "distortion_model": "radtan",
+        "intrinsics": [
+          1031.8426285943724,
+          1030.1038177722642,
+          635.7140958931767,
+          365.59991371611864
+        ],
+        "distortion_coeffs": [
+          -0.043133397868580566,
+          0.07288198004734373,
+          0.0005835114095588532,
+          -0.0012756058433137157
+        ],
+        "resolution": [
+          1280,
+          720
+        ],
+        "T_to_prophesee_left": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "identity_sha256": "ecf97c2821fac4a24dc72b0ebe8348454635d10fa939c75aaeaf53eac3b45b5d"
+      },
+      "measured_baseline_m": 0.08311483212385858,
+      "native_rgb_resolution": [
+        1280,
+        800
+      ],
+      "native_event_resolution": [
+        1280,
+        720
+      ],
+      "native_fps": 25.0,
+      "resampling": {
+        "policy": "nearest unique native OVC RGB frame on exact 20 FPS grid",
+        "max_alignment_error_us": 20000,
+        "duplicate_source_frames": 0
+      },
+      "coverage": {
+        "planned_candidates": 81,
+        "verified_candidates": 81,
+        "dropped_candidates": 0,
+        "event_windows_checked": 6561,
+        "event_count_min": 3477,
+        "event_count_max": 2121352,
+        "event_count_total": 2741054097,
+        "rgb_event_mapping_max_index_delta": 0,
+        "reference_target_overlap_frames": 0,
+        "status": "PASS"
+      },
+      "http_range_requests": 11,
+      "corrupt_or_missing_sensor_audit": "PASS",
+      "status": "PASS"
+    },
+    {
+      "sequence": "car_urban_night_penno_small_loop",
+      "source_family": "m3ed:penno_small_loop",
+      "official_split": "train",
+      "official_identity": {
+        "url": "https://m3ed-dist.s3.us-west-2.amazonaws.com/processed/car_urban_night_penno_small_loop/car_urban_night_penno_small_loop_data.h5",
+        "http_status": 200,
+        "content_length": 6196794483,
+        "etag": "\"3dd6e46922b788b18e19ac7209025467-739\"",
+        "last_modified": "Sun, 02 Mar 2025 20:04:05 GMT",
+        "content_type": "application/x-hdf5",
+        "accept_ranges": "bytes",
+        "full_object_checksum": {
+          "algorithm": "CRC64NVME",
+          "value_base64": "h6bOjCpPhV0=",
+          "type": "FULL_OBJECT"
+        }
+      },
+      "previous_full_download_sha256": null,
+      "h5": {
+        "attributes": {
+          "version": "v1.2-7-g5009b8c",
+          "creation_date": "2025-02-28 00:13:22.833326",
+          "raw_bag_name": "car_urban_night_penno_small_loop.bag"
+        },
+        "required_paths": [
+          "/ovc/ts",
+          "/ovc/ts_map_prophesee_left_t",
+          "/ovc/rgb/data",
+          "/ovc/rgb/calib",
+          "/prophesee/left/t",
+          "/prophesee/left/ms_map_idx",
+          "/prophesee/left/x",
+          "/prophesee/left/y",
+          "/prophesee/left/p",
+          "/prophesee/left/calib"
+        ],
+        "required_paths_present": true,
+        "rgb_frame_count": 1211,
+        "rgb_shape": [
+          1211,
+          800,
+          1280,
+          3
+        ],
+        "event_count": 358158203,
+        "event_first_timestamp_us": 0,
+        "event_last_timestamp_us": 48515515,
+        "millisecond_map_entries": 48515,
+        "timestamp_monotonic": true,
+        "rgb_event_map_monotonic": true,
+        "millisecond_map_monotonic": true
+      },
+      "camera_pair": "ovc/rgb -> prophesee/left",
+      "rgb_calibration": {
+        "camera_model": "pinhole",
+        "distortion_model": "radtan",
+        "intrinsics": [
+          1269.1857689319768,
+          1269.5262635421693,
+          654.8766108305405,
+          366.1284168747941
+        ],
+        "distortion_coeffs": [
+          -0.41631265978503557,
+          0.193481400603954,
+          -0.0005305662382318297,
+          -0.00015220773066219756
+        ],
+        "resolution": [
+          1280,
+          800
+        ],
+        "T_to_prophesee_left": [
+          [
+            0.9999231993125174,
+            0.01122247959012368,
+            0.005258462555500039,
+            0.03017697819942054
+          ],
+          [
+            -0.011216971507719635,
+            0.9999365090920198,
+            -0.001075795072920306,
+            -0.07673494776763821
+          ],
+          [
+            -0.00527020177918687,
+            0.0010167284264596711,
+            0.9999855955145018,
+            -0.010448593054891507
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "identity_sha256": "c51c0a7e9718852d08fbde0eebb590139e3b8e9daf6221963b5c73a6d452d525"
+      },
+      "event_calibration": {
+        "camera_model": "pinhole",
+        "distortion_model": "radtan",
+        "intrinsics": [
+          1031.8426285943724,
+          1030.1038177722642,
+          635.7140958931767,
+          365.59991371611864
+        ],
+        "distortion_coeffs": [
+          -0.043133397868580566,
+          0.07288198004734373,
+          0.0005835114095588532,
+          -0.0012756058433137157
+        ],
+        "resolution": [
+          1280,
+          720
+        ],
+        "T_to_prophesee_left": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "identity_sha256": "ecf97c2821fac4a24dc72b0ebe8348454635d10fa939c75aaeaf53eac3b45b5d"
+      },
+      "measured_baseline_m": 0.08311483212385858,
+      "native_rgb_resolution": [
+        1280,
+        800
+      ],
+      "native_event_resolution": [
+        1280,
+        720
+      ],
+      "native_fps": 25.0,
+      "resampling": {
+        "policy": "nearest unique native OVC RGB frame on exact 20 FPS grid",
+        "max_alignment_error_us": 20000,
+        "duplicate_source_frames": 0
+      },
+      "coverage": {
+        "planned_candidates": 11,
+        "verified_candidates": 11,
+        "dropped_candidates": 0,
+        "event_windows_checked": 891,
+        "event_count_min": 17667,
+        "event_count_max": 1167660,
+        "event_count_total": 353968600,
+        "rgb_event_mapping_max_index_delta": 0,
+        "reference_target_overlap_frames": 0,
+        "status": "PASS"
+      },
+      "http_range_requests": 7,
+      "corrupt_or_missing_sensor_audit": "PASS",
+      "status": "PASS"
+    },
+    {
+      "sequence": "car_urban_night_penno_small_loop_darker",
+      "source_family": "m3ed:penno_small_loop",
+      "official_split": "train",
+      "official_identity": {
+        "url": "https://m3ed-dist.s3.us-west-2.amazonaws.com/processed/car_urban_night_penno_small_loop_darker/car_urban_night_penno_small_loop_darker_data.h5",
+        "http_status": 200,
+        "content_length": 5691231874,
+        "etag": "\"a9194c37b06207151c537efb6e4d22ac-679\"",
+        "last_modified": "Sun, 02 Mar 2025 20:04:57 GMT",
+        "content_type": "application/x-hdf5",
+        "accept_ranges": "bytes",
+        "full_object_checksum": {
+          "algorithm": "CRC64NVME",
+          "value_base64": "KSVNSyF4ijw=",
+          "type": "FULL_OBJECT"
+        }
+      },
+      "previous_full_download_sha256": "6341c2a99939b593e63f2c568e1f97fca8b938ba5bc85d67424aa100936b387b",
+      "h5": {
+        "attributes": {
+          "version": "v1.2-7-g5009b8c",
+          "creation_date": "2025-02-28 00:12:22.596019",
+          "raw_bag_name": "car_urban_night_penno_small_loop_darker.bag"
+        },
+        "required_paths": [
+          "/ovc/ts",
+          "/ovc/ts_map_prophesee_left_t",
+          "/ovc/rgb/data",
+          "/ovc/rgb/calib",
+          "/prophesee/left/t",
+          "/prophesee/left/ms_map_idx",
+          "/prophesee/left/x",
+          "/prophesee/left/y",
+          "/prophesee/left/p",
+          "/prophesee/left/calib"
+        ],
+        "required_paths_present": true,
+        "rgb_frame_count": 1252,
+        "rgb_shape": [
+          1252,
+          800,
+          1280,
+          3
+        ],
+        "event_count": 313857017,
+        "event_first_timestamp_us": 5,
+        "event_last_timestamp_us": 50185473,
+        "millisecond_map_entries": 50185,
+        "timestamp_monotonic": true,
+        "rgb_event_map_monotonic": true,
+        "millisecond_map_monotonic": true
+      },
+      "camera_pair": "ovc/rgb -> prophesee/left",
+      "rgb_calibration": {
+        "camera_model": "pinhole",
+        "distortion_model": "radtan",
+        "intrinsics": [
+          1269.1857689319768,
+          1269.5262635421693,
+          654.8766108305405,
+          366.1284168747941
+        ],
+        "distortion_coeffs": [
+          -0.41631265978503557,
+          0.193481400603954,
+          -0.0005305662382318297,
+          -0.00015220773066219756
+        ],
+        "resolution": [
+          1280,
+          800
+        ],
+        "T_to_prophesee_left": [
+          [
+            0.9999231993125174,
+            0.01122247959012368,
+            0.005258462555500039,
+            0.03017697819942054
+          ],
+          [
+            -0.011216971507719635,
+            0.9999365090920198,
+            -0.001075795072920306,
+            -0.07673494776763821
+          ],
+          [
+            -0.00527020177918687,
+            0.0010167284264596711,
+            0.9999855955145018,
+            -0.010448593054891507
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "identity_sha256": "c51c0a7e9718852d08fbde0eebb590139e3b8e9daf6221963b5c73a6d452d525"
+      },
+      "event_calibration": {
+        "camera_model": "pinhole",
+        "distortion_model": "radtan",
+        "intrinsics": [
+          1031.8426285943724,
+          1030.1038177722642,
+          635.7140958931767,
+          365.59991371611864
+        ],
+        "distortion_coeffs": [
+          -0.043133397868580566,
+          0.07288198004734373,
+          0.0005835114095588532,
+          -0.0012756058433137157
+        ],
+        "resolution": [
+          1280,
+          720
+        ],
+        "T_to_prophesee_left": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "identity_sha256": "ecf97c2821fac4a24dc72b0ebe8348454635d10fa939c75aaeaf53eac3b45b5d"
+      },
+      "measured_baseline_m": 0.08311483212385858,
+      "native_rgb_resolution": [
+        1280,
+        800
+      ],
+      "native_event_resolution": [
+        1280,
+        720
+      ],
+      "native_fps": 25.0,
+      "resampling": {
+        "policy": "nearest unique native OVC RGB frame on exact 20 FPS grid",
+        "max_alignment_error_us": 20000,
+        "duplicate_source_frames": 0
+      },
+      "coverage": {
+        "planned_candidates": 12,
+        "verified_candidates": 12,
+        "dropped_candidates": 0,
+        "event_windows_checked": 972,
+        "event_count_min": 15167,
+        "event_count_max": 1043476,
+        "event_count_total": 313390384,
+        "rgb_event_mapping_max_index_delta": 0,
+        "reference_target_overlap_frames": 0,
+        "status": "PASS"
+      },
+      "http_range_requests": 7,
+      "corrupt_or_missing_sensor_audit": "PASS",
+      "status": "PASS"
+    },
+    {
+      "sequence": "car_urban_night_rittenhouse",
+      "source_family": "m3ed:rittenhouse",
+      "official_split": "train",
+      "official_identity": {
+        "url": "https://m3ed-dist.s3.us-west-2.amazonaws.com/processed/car_urban_night_rittenhouse/car_urban_night_rittenhouse_data.h5",
+        "http_status": 200,
+        "content_length": 80406174568,
+        "etag": "\"90a252a6319ffb29eecc945a397c2d2a-9586\"",
+        "last_modified": "Sun, 02 Mar 2025 20:06:23 GMT",
+        "content_type": "application/x-hdf5",
+        "accept_ranges": "bytes",
+        "full_object_checksum": {
+          "algorithm": "CRC64NVME",
+          "value_base64": "jboZXLjTE6o=",
+          "type": "FULL_OBJECT"
+        }
+      },
+      "previous_full_download_sha256": null,
+      "h5": {
+        "attributes": {
+          "version": "v1.2-7-g5009b8c",
+          "creation_date": "2025-02-28 01:03:09.119903",
+          "raw_bag_name": "car_urban_night_rittenhouse.bag"
+        },
+        "required_paths": [
+          "/ovc/ts",
+          "/ovc/ts_map_prophesee_left_t",
+          "/ovc/rgb/data",
+          "/ovc/rgb/calib",
+          "/prophesee/left/t",
+          "/prophesee/left/ms_map_idx",
+          "/prophesee/left/x",
+          "/prophesee/left/y",
+          "/prophesee/left/p",
+          "/prophesee/left/calib"
+        ],
+        "required_paths_present": true,
+        "rgb_frame_count": 10342,
+        "rgb_shape": [
+          10342,
+          800,
+          1280,
+          3
+        ],
+        "event_count": 5239787426,
+        "event_first_timestamp_us": 0,
+        "event_last_timestamp_us": 413812561,
+        "millisecond_map_entries": 413812,
+        "timestamp_monotonic": true,
+        "rgb_event_map_monotonic": true,
+        "millisecond_map_monotonic": true
+      },
+      "camera_pair": "ovc/rgb -> prophesee/left",
+      "rgb_calibration": {
+        "camera_model": "pinhole",
+        "distortion_model": "radtan",
+        "intrinsics": [
+          1269.1857689319768,
+          1269.5262635421693,
+          654.8766108305405,
+          366.1284168747941
+        ],
+        "distortion_coeffs": [
+          -0.41631265978503557,
+          0.193481400603954,
+          -0.0005305662382318297,
+          -0.00015220773066219756
+        ],
+        "resolution": [
+          1280,
+          800
+        ],
+        "T_to_prophesee_left": [
+          [
+            0.9999231993125174,
+            0.01122247959012368,
+            0.005258462555500039,
+            0.03017697819942054
+          ],
+          [
+            -0.011216971507719635,
+            0.9999365090920198,
+            -0.001075795072920306,
+            -0.07673494776763821
+          ],
+          [
+            -0.00527020177918687,
+            0.0010167284264596711,
+            0.9999855955145018,
+            -0.010448593054891507
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "identity_sha256": "c51c0a7e9718852d08fbde0eebb590139e3b8e9daf6221963b5c73a6d452d525"
+      },
+      "event_calibration": {
+        "camera_model": "pinhole",
+        "distortion_model": "radtan",
+        "intrinsics": [
+          1031.8426285943724,
+          1030.1038177722642,
+          635.7140958931767,
+          365.59991371611864
+        ],
+        "distortion_coeffs": [
+          -0.043133397868580566,
+          0.07288198004734373,
+          0.0005835114095588532,
+          -0.0012756058433137157
+        ],
+        "resolution": [
+          1280,
+          720
+        ],
+        "T_to_prophesee_left": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "identity_sha256": "ecf97c2821fac4a24dc72b0ebe8348454635d10fa939c75aaeaf53eac3b45b5d"
+      },
+      "measured_baseline_m": 0.08311483212385858,
+      "native_rgb_resolution": [
+        1280,
+        800
+      ],
+      "native_event_resolution": [
+        1280,
+        720
+      ],
+      "native_fps": 25.0,
+      "resampling": {
+        "policy": "nearest unique native OVC RGB frame on exact 20 FPS grid",
+        "max_alignment_error_us": 20000,
+        "duplicate_source_frames": 0
+      },
+      "coverage": {
+        "planned_candidates": 101,
+        "verified_candidates": 101,
+        "dropped_candidates": 0,
+        "event_windows_checked": 8181,
+        "event_count_min": 18222,
+        "event_count_max": 2890044,
+        "event_count_total": 5183662248,
+        "rgb_event_mapping_max_index_delta": 0,
+        "reference_target_overlap_frames": 0,
+        "status": "PASS"
+      },
+      "http_range_requests": 6,
+      "corrupt_or_missing_sensor_audit": "PASS",
+      "status": "PASS"
+    },
+    {
+      "sequence": "car_urban_night_ucity_small_loop",
+      "source_family": "m3ed:ucity_small_loop",
+      "official_split": "train",
+      "official_identity": {
+        "url": "https://m3ed-dist.s3.us-west-2.amazonaws.com/processed/car_urban_night_ucity_small_loop/car_urban_night_ucity_small_loop_data.h5",
+        "http_status": 200,
+        "content_length": 92230767281,
+        "etag": "\"6dc910b0746cd14c23ddf30285baa1c8-5498\"",
+        "last_modified": "Sun, 02 Mar 2025 20:31:47 GMT",
+        "content_type": "application/x-hdf5",
+        "accept_ranges": "bytes",
+        "full_object_checksum": {
+          "algorithm": "CRC64NVME",
+          "value_base64": "FuPcTszvI6s=",
+          "type": "FULL_OBJECT"
+        }
+      },
+      "previous_full_download_sha256": null,
+      "h5": {
+        "attributes": {
+          "version": "v1.2-7-g5009b8c",
+          "creation_date": "2025-02-28 01:13:04.549064",
+          "raw_bag_name": "car_urban_night_ucity_small_loop.bag"
+        },
+        "required_paths": [
+          "/ovc/ts",
+          "/ovc/ts_map_prophesee_left_t",
+          "/ovc/rgb/data",
+          "/ovc/rgb/calib",
+          "/prophesee/left/t",
+          "/prophesee/left/ms_map_idx",
+          "/prophesee/left/x",
+          "/prophesee/left/y",
+          "/prophesee/left/p",
+          "/prophesee/left/calib"
+        ],
+        "required_paths_present": true,
+        "rgb_frame_count": 12832,
+        "rgb_shape": [
+          12832,
+          800,
+          1280,
+          3
+        ],
+        "event_count": 5926643667,
+        "event_first_timestamp_us": 0,
+        "event_last_timestamp_us": 513403256,
+        "millisecond_map_entries": 513403,
+        "timestamp_monotonic": true,
+        "rgb_event_map_monotonic": true,
+        "millisecond_map_monotonic": true
+      },
+      "camera_pair": "ovc/rgb -> prophesee/left",
+      "rgb_calibration": {
+        "camera_model": "pinhole",
+        "distortion_model": "radtan",
+        "intrinsics": [
+          1269.1857689319768,
+          1269.5262635421693,
+          654.8766108305405,
+          366.1284168747941
+        ],
+        "distortion_coeffs": [
+          -0.41631265978503557,
+          0.193481400603954,
+          -0.0005305662382318297,
+          -0.00015220773066219756
+        ],
+        "resolution": [
+          1280,
+          800
+        ],
+        "T_to_prophesee_left": [
+          [
+            0.9999231993125174,
+            0.01122247959012368,
+            0.005258462555500039,
+            0.03017697819942054
+          ],
+          [
+            -0.011216971507719635,
+            0.9999365090920198,
+            -0.001075795072920306,
+            -0.07673494776763821
+          ],
+          [
+            -0.00527020177918687,
+            0.0010167284264596711,
+            0.9999855955145018,
+            -0.010448593054891507
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "identity_sha256": "c51c0a7e9718852d08fbde0eebb590139e3b8e9daf6221963b5c73a6d452d525"
+      },
+      "event_calibration": {
+        "camera_model": "pinhole",
+        "distortion_model": "radtan",
+        "intrinsics": [
+          1031.8426285943724,
+          1030.1038177722642,
+          635.7140958931767,
+          365.59991371611864
+        ],
+        "distortion_coeffs": [
+          -0.043133397868580566,
+          0.07288198004734373,
+          0.0005835114095588532,
+          -0.0012756058433137157
+        ],
+        "resolution": [
+          1280,
+          720
+        ],
+        "T_to_prophesee_left": [
+          [
+            1.0,
+            0.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            1.0,
+            0.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            1.0,
+            0.0
+          ],
+          [
+            0.0,
+            0.0,
+            0.0,
+            1.0
+          ]
+        ],
+        "identity_sha256": "ecf97c2821fac4a24dc72b0ebe8348454635d10fa939c75aaeaf53eac3b45b5d"
+      },
+      "measured_baseline_m": 0.08311483212385858,
+      "native_rgb_resolution": [
+        1280,
+        800
+      ],
+      "native_event_resolution": [
+        1280,
+        720
+      ],
+      "native_fps": 25.0,
+      "resampling": {
+        "policy": "nearest unique native OVC RGB frame on exact 20 FPS grid",
+        "max_alignment_error_us": 20000,
+        "duplicate_source_frames": 0
+      },
+      "coverage": {
+        "planned_candidates": 126,
+        "verified_candidates": 126,
+        "dropped_candidates": 0,
+        "event_windows_checked": 10206,
+        "event_count_min": 77156,
+        "event_count_max": 1702981,
+        "event_count_total": 5891759928,
+        "rgb_event_mapping_max_index_delta": 0,
+        "reference_target_overlap_frames": 0,
+        "status": "PASS"
+      },
+      "http_range_requests": 8,
+      "corrupt_or_missing_sensor_audit": "PASS",
+      "status": "PASS"
+    }
+  ],
+  "status": "PASS"
+}

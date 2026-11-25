@@ -1,0 +1,8 @@
+Use the input video and the synchronized auxiliary reference video to identify which listed object each hand is interacting with or approaching. Left and right refer to the robot’s own anatomical sides, not the sides of the screen. Select the corresponding object name for each hand.
+
+For each selected hand–object pair, choose one grasp status:
+- GRASPING: The fingers visibly wrap around or pinch the object or its handle, forming a grasp. The object does not need to be lifted or moving.
+- NOT GRASPING: The hand is clearly visible and is not forming a grasp—for example, an open hand touching or resting against the object, or a hand separated from it.
+Touching an object alone does not imply GRASPING. NOT GRASPING does not require a gap between the hand and the object.
+
+For each hand, mark exactly one object option and one grasp-status option with warm-yellow check marks and highlights.

@@ -1,0 +1,5 @@
+Pillow>=10.0.0
+numpy>=1.22
+opencv-python>=4.8
+imageio>=2.31
+imageio-ffmpeg>=0.4

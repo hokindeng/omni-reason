@@ -1,0 +1,1 @@
+Assess the overall perceptual visual quality of this video. Return the same complete video with the official 0–100 human quality score and a matching quality gauge displayed in the top-left corner, while keeping the timeline and all other visible content unchanged.

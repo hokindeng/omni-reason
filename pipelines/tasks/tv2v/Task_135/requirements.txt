@@ -1,0 +1,7 @@
+# Exact NumPy pins preserve Python 3.9 worker compatibility and the tested Python 3.12+ runtime.
+av==15.1.0
+boto3==1.40.8
+imageio-ffmpeg==0.6.0
+numpy==2.0.2; python_version >= "3.9" and python_version < "3.12"
+numpy==2.5.1; python_version >= "3.12"
+opencv-python-headless==4.14.0.94

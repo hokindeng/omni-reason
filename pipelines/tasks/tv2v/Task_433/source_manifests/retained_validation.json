@@ -1,0 +1,149 @@
+{
+  "evidence_digest": "fe41c87c0a00d01539e4ec48527b4bafcb322e4be4e59bf4cd1cf547ebf89cb2",
+  "samples": [
+    {
+      "sample_id": "Task_433_identity_aware_soccer_game_state_minimap_reconstruction_000004750",
+      "files": {
+        "input_video.mp4": {
+          "bytes": 41153363,
+          "sha256": "77c9aaa41b83b38e24a1870ae0e6bee7ad0815b96610136fc49e08bcdec3216f"
+        },
+        "target_video.mp4": {
+          "bytes": 133725,
+          "sha256": "1dfecf15e31e4fbe86c7dabf950da45139d6ada2b0e726461499a127c7bfaca5"
+        },
+        "prompt.txt": {
+          "bytes": 589,
+          "sha256": "a449b95cf1cd3b938dae13b81c722b337d60493b93a2796b371ea6a8ddc827a8"
+        },
+        "metadata.json": {
+          "bytes": 24889,
+          "sha256": "d4db0d3b61d1a233d13d3ea898e0c6a9861dabbf61d904f77a1bf16869aab523"
+        }
+      },
+      "goalkeeper_teams": [
+        "right"
+      ]
+    },
+    {
+      "sample_id": "Task_433_identity_aware_soccer_game_state_minimap_reconstruction_000007266",
+      "files": {
+        "input_video.mp4": {
+          "bytes": 28090669,
+          "sha256": "bd7edf771e3c70b59d16914cd5473a92a978410add236a35f2530e386ea0a15e"
+        },
+        "target_video.mp4": {
+          "bytes": 42770,
+          "sha256": "2c12c231dcee3223721339d3b006a3abf5be1c3be3c2a3e0fb4de3c4f2c006f7"
+        },
+        "prompt.txt": {
+          "bytes": 589,
+          "sha256": "a449b95cf1cd3b938dae13b81c722b337d60493b93a2796b371ea6a8ddc827a8"
+        },
+        "metadata.json": {
+          "bytes": 24888,
+          "sha256": "4bf6996c330eab5e4144e444bbb255b874e548141f77e99cb7b9098c5c35e2d4"
+        }
+      },
+      "goalkeeper_teams": [
+        "right"
+      ]
+    },
+    {
+      "sample_id": "Task_433_identity_aware_soccer_game_state_minimap_reconstruction_000009738",
+      "files": {
+        "input_video.mp4": {
+          "bytes": 21317574,
+          "sha256": "3035df3d4ff8cb461f33258af8e083cdfc04ecb86a5bf058fcd0863d0d195bc9"
+        },
+        "target_video.mp4": {
+          "bytes": 68665,
+          "sha256": "df87e9916b428a2020b361576f08a10e393e7469a345d861a7c792d5d7ce4814"
+        },
+        "prompt.txt": {
+          "bytes": 589,
+          "sha256": "a449b95cf1cd3b938dae13b81c722b337d60493b93a2796b371ea6a8ddc827a8"
+        },
+        "metadata.json": {
+          "bytes": 24888,
+          "sha256": "e5f180aaf6aa85f60d16297e168ba5ff7e49ece340a4e0a0d473a3e1cc6e21d1"
+        }
+      },
+      "goalkeeper_teams": [
+        "right"
+      ]
+    },
+    {
+      "sample_id": "Task_433_identity_aware_soccer_game_state_minimap_reconstruction_000009858",
+      "files": {
+        "input_video.mp4": {
+          "bytes": 40573702,
+          "sha256": "5dc00a526ac76ef7baee62c4395653fd9e0c0209ad21bf21c216712ba281e9e7"
+        },
+        "target_video.mp4": {
+          "bytes": 130213,
+          "sha256": "7ff9a00d40604476c0e2c8828004c3cc714c2d9d4c471444a12a13ad6b13d4b8"
+        },
+        "prompt.txt": {
+          "bytes": 589,
+          "sha256": "a449b95cf1cd3b938dae13b81c722b337d60493b93a2796b371ea6a8ddc827a8"
+        },
+        "metadata.json": {
+          "bytes": 24890,
+          "sha256": "e67213a5bf8b141244d5ea3657dc67b918695c5b747f17d5ce6c15f2d26103a1"
+        }
+      },
+      "goalkeeper_teams": [
+        "right"
+      ]
+    },
+    {
+      "sample_id": "Task_433_identity_aware_soccer_game_state_minimap_reconstruction_000012473",
+      "files": {
+        "input_video.mp4": {
+          "bytes": 43003025,
+          "sha256": "f921470637bc5acafce99bf8bd7b5dbdca3f926d45def17d8a295d8b9121cb37"
+        },
+        "target_video.mp4": {
+          "bytes": 70212,
+          "sha256": "2412097e24e143d2505680d58ce8958c9cd790861551e5af57c01e8947d747a3"
+        },
+        "prompt.txt": {
+          "bytes": 589,
+          "sha256": "a449b95cf1cd3b938dae13b81c722b337d60493b93a2796b371ea6a8ddc827a8"
+        },
+        "metadata.json": {
+          "bytes": 24720,
+          "sha256": "f17438effe9eefa099fbc8843466b8e370a7b17ddff4c07d9ce93719a3c9bcc8"
+        }
+      },
+      "goalkeeper_teams": [
+        "right"
+      ]
+    },
+    {
+      "sample_id": "Task_433_identity_aware_soccer_game_state_minimap_reconstruction_000015209",
+      "files": {
+        "input_video.mp4": {
+          "bytes": 36158870,
+          "sha256": "4c23ad0ac5c70c7972d9e8858503b572f0e44ef2c48236339e752033e66ffd9b"
+        },
+        "target_video.mp4": {
+          "bytes": 35119,
+          "sha256": "4f582a813bc634790482c3fa79f0c17bdf25ff13a0b314b940331a15bf79f149"
+        },
+        "prompt.txt": {
+          "bytes": 589,
+          "sha256": "a449b95cf1cd3b938dae13b81c722b337d60493b93a2796b371ea6a8ddc827a8"
+        },
+        "metadata.json": {
+          "bytes": 24720,
+          "sha256": "693d4ed71c3c85e89271a1c289cf6d96ae4e0543ba8c0fbd992cd0c812ec3dbc"
+        }
+      },
+      "goalkeeper_teams": [
+        "left"
+      ]
+    }
+  ]
+}

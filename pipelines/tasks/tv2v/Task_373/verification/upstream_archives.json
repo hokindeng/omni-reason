@@ -1,0 +1,63 @@
+{
+  "schema": "task373-upstream-archives/1",
+  "repository": "theairlabcmu/tartanair2",
+  "revision": "0d2d145e973832742a2aaa04b7d2ebffc8d82817",
+  "objects": [
+    {
+      "camera": "back",
+      "path": "ArchVizTinyHouseDay/Data_hard/image_lcam_back.zip",
+      "filename": "image_lcam_back.zip",
+      "size": 325079075,
+      "git_oid": "c67d04fa302d1f43b0f6240f84d084e520662ad7",
+      "sha256": "61e26352cc38d4cdc747020572f97a83f61ee10b8ac6fd535df0e9979d4496f1"
+    },
+    {
+      "camera": "bottom",
+      "path": "ArchVizTinyHouseDay/Data_hard/image_lcam_bottom.zip",
+      "filename": "image_lcam_bottom.zip",
+      "size": 352396941,
+      "git_oid": "9f64643015e8732dbd2361320cad5a758f2ef103",
+      "sha256": "2f50724287fa4f8bb8346e698b2484da3fab4b42ce367df70afd19c148e6b751"
+    },
+    {
+      "camera": "fish",
+      "path": "ArchVizTinyHouseDay/Data_hard/image_lcam_fish.zip",
+      "filename": "image_lcam_fish.zip",
+      "size": 602201442,
+      "git_oid": "3b9a37eea4ee0aca1705e16a708510ffbe567449",
+      "sha256": "abeece574e37e1912a8dd5a98450709f36e7e7ff45f70416b5eb3d09ab3ae062"
+    },
+    {
+      "camera": "front",
+      "path": "ArchVizTinyHouseDay/Data_hard/image_lcam_front.zip",
+      "filename": "image_lcam_front.zip",
+      "size": 314926908,
+      "git_oid": "45a3d013dba3a7a104385c439049e8eace83126f",
+      "sha256": "f0c5c482d36729341368f2d2aeac7c8aceae56782080ea4579b3d7f2e744cc7e"
+    },
+    {
+      "camera": "left",
+      "path": "ArchVizTinyHouseDay/Data_hard/image_lcam_left.zip",
+      "filename": "image_lcam_left.zip",
+      "size": 309412413,
+      "git_oid": "5f18417b7bc446cbc724ccd34ee6838c82728044",
+      "sha256": "4c2d0d281e4ee6f3e09da3ebbbc9beb77876c9e7be5ed5169d75ee002c50c6a7"
+    },
+    {
+      "camera": "right",
+      "path": "ArchVizTinyHouseDay/Data_hard/image_lcam_right.zip",
+      "filename": "image_lcam_right.zip",
+      "size": 301648970,
+      "git_oid": "0baf1f992aeee86f393f04f7512afa51c2ee24e1",
+      "sha256": "a339a257550b8f60ce92c5f46647c2d96a30ad5996e4f1fd8b72b325817de672"
+    },
+    {
+      "camera": "top",
+      "path": "ArchVizTinyHouseDay/Data_hard/image_lcam_top.zip",
+      "filename": "image_lcam_top.zip",
+      "size": 281897777,
+      "git_oid": "424f13a73925bc5dbd733048f513072715b37970",
+      "sha256": "f2ae9d6eaa078933c57318f6305fa974d181d86bc23a4248a5e9f31017a629de"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+numpy==2.2.6
+opencv-python-headless==4.11.0.86
+h5py==3.13.0
+hdf5plugin==5.1.0
+Pillow==11.2.1
+boto3==1.40.30
+imageio-ffmpeg==0.6.0
+dulwich==0.22.8
+botocore==1.40.76
+jmespath==1.1.0
+python-dateutil==2.9.0.post0
+s3transfer==0.14.0
+six==1.17.0
+urllib3==2.7.0

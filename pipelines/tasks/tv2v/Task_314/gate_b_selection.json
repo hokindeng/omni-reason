@@ -1,0 +1,91 @@
+{
+  "schema_version": "tv2v-task314-gate-b-selection/1",
+  "source_sha256": "8728b9d8f8a56a95fef88716be5eae593e638fb2f1322ce575f9712443a70c2c",
+  "formal_validation_sample_count": 8,
+  "window_frames": 81,
+  "fps": 20,
+  "selection_policy": "Eight frozen canonical minimum-overlap windows spanning all four objects, held transitions, releases, correct-bin onsets, flicker, multiple demos, and an episode-end boundary.",
+  "samples": [
+    {
+      "sample_index": 0,
+      "sample_id": "Task_314_multi_object_bin_custody_and_occupancy_visualization_000000000",
+      "demo": "demo_0",
+      "demo_window_ordinal": 0,
+      "start_step": 0,
+      "stop_step_exclusive": 81,
+      "strata": ["object_milk", "held_onset", "table_to_held", "episode_start_boundary"],
+      "transitions": ["step-000072/milk/held:false->true"]
+    },
+    {
+      "sample_index": 1,
+      "sample_id": "Task_314_multi_object_bin_custody_and_occupancy_visualization_000000001",
+      "demo": "demo_0",
+      "demo_window_ordinal": 1,
+      "start_step": 81,
+      "stop_step_exclusive": 162,
+      "strata": ["object_milk", "held_release", "correct_bin_flicker", "stable_correct_bin"],
+      "transitions": ["step-000127/milk/correct_bin:false->true", "step-000130/milk/correct_bin:true->false", "step-000132/milk/held:true->false", "step-000134/milk/correct_bin:false->true"]
+    },
+    {
+      "sample_index": 3,
+      "sample_id": "Task_314_multi_object_bin_custody_and_occupancy_visualization_000000003",
+      "demo": "demo_0",
+      "demo_window_ordinal": 3,
+      "start_step": 242,
+      "stop_step_exclusive": 323,
+      "strata": ["object_cereal", "held_release", "regrasp_flicker", "correct_bin_onset"],
+      "transitions": ["step-000288/cereal/held:true->false", "step-000294/cereal/held:false->true", "step-000297/cereal/held:true->false", "step-000316/cereal/correct_bin:false->true"]
+    },
+    {
+      "sample_index": 13,
+      "sample_id": "Task_314_multi_object_bin_custody_and_occupancy_visualization_000000013",
+      "demo": "demo_1",
+      "demo_window_ordinal": 4,
+      "start_step": 308,
+      "stop_step_exclusive": 389,
+      "strata": ["object_cereal", "held_release", "correct_bin_onset", "cross_demo_geometry"],
+      "transitions": ["step-000349/cereal/held:true->false", "step-000350/cereal/correct_bin:false->true"]
+    },
+    {
+      "sample_index": 23,
+      "sample_id": "Task_314_multi_object_bin_custody_and_occupancy_visualization_000000023",
+      "demo": "demo_2",
+      "demo_window_ordinal": 5,
+      "start_step": 366,
+      "stop_step_exclusive": 447,
+      "strata": ["object_bread", "held_onset", "table_to_held", "cross_demo_geometry"],
+      "transitions": ["step-000432/bread/held:false->true"]
+    },
+    {
+      "sample_index": 33,
+      "sample_id": "Task_314_multi_object_bin_custody_and_occupancy_visualization_000000033",
+      "demo": "demo_3",
+      "demo_window_ordinal": 6,
+      "start_step": 445,
+      "stop_step_exclusive": 526,
+      "strata": ["object_bread", "held_release", "correct_bin_onset", "cross_demo_geometry"],
+      "transitions": ["step-000448/bread/held:true->false", "step-000452/bread/correct_bin:false->true"]
+    },
+    {
+      "sample_index": 42,
+      "sample_id": "Task_314_multi_object_bin_custody_and_occupancy_visualization_000000042",
+      "demo": "demo_4",
+      "demo_window_ordinal": 7,
+      "start_step": 501,
+      "stop_step_exclusive": 582,
+      "strata": ["object_can", "held_onset", "table_to_held", "cross_demo_geometry"],
+      "transitions": ["step-000575/can/held:false->true"]
+    },
+    {
+      "sample_index": 26,
+      "sample_id": "Task_314_multi_object_bin_custody_and_occupancy_visualization_000000026",
+      "demo": "demo_2",
+      "demo_window_ordinal": 8,
+      "start_step": 586,
+      "stop_step_exclusive": 667,
+      "strata": ["object_can", "held_release", "correct_bin_onset", "episode_end_boundary"],
+      "transitions": ["step-000659/can/held:true->false", "step-000662/can/correct_bin:false->true"]
+    }
+  ],
+  "lineage_disclosure": "Complete HDF5 demos are the grouping unit. Unknown cross-demo source-human ancestor correlation remains disclosed; distinct demo IDs are not claimed independent."
+}

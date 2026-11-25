@@ -1,0 +1,6 @@
+boto3>=1.42
+numpy==2.4.4
+onnxruntime==1.28.0
+opencv-contrib-python-headless==5.0.0.93
+rtmlib==0.0.16
+scipy==1.17.0

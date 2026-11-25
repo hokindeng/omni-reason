@@ -1,0 +1,42 @@
+[
+  {
+    "ordinal": 507,
+    "grasp_object_ycb_id": 2
+  },
+  {
+    "ordinal": 6675,
+    "grasp_object_ycb_id": 4
+  },
+  {
+    "ordinal": 12843,
+    "grasp_object_ycb_id": 6
+  },
+  {
+    "ordinal": 18787,
+    "grasp_object_ycb_id": 8
+  },
+  {
+    "ordinal": 24955,
+    "grasp_object_ycb_id": 10
+  },
+  {
+    "ordinal": 31340,
+    "grasp_object_ycb_id": 12
+  },
+  {
+    "ordinal": 37284,
+    "grasp_object_ycb_id": 14
+  },
+  {
+    "ordinal": 43452,
+    "grasp_object_ycb_id": 16
+  },
+  {
+    "ordinal": 49563,
+    "grasp_object_ycb_id": 18
+  },
+  {
+    "ordinal": 55955,
+    "grasp_object_ycb_id": 21
+  }
+]

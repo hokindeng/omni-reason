@@ -1,0 +1,8 @@
+numpy==1.26.4
+Pillow==10.4.0
+boto3==1.42.97
+protobuf==3.20.3
+tensorflow==2.16.2; platform_system != "Darwin"
+tensorflow-macos==2.16.2; platform_system == "Darwin"
+tensorflow-datasets==4.9.3
+tensorflow-metadata==1.15.0

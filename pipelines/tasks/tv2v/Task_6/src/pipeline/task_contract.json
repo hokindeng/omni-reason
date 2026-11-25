@@ -1,0 +1,78 @@
+{
+  "schema_version": "task6-segmentation-contract/1.3.1-target-crf",
+  "change_policy": "Contract 1.3.1 repairs the full-generation target codec failure without changing task semantics, prompts, palettes, source pairing, candidate identity, geometry, FPS, or browser-compatible H.264/yuv420p output. The target libx264 CRF is now explicit and requires a new exact-head validation review before canonical regeneration.",
+  "render": {
+    "mode": "label_only_on_black",
+    "background_rgb": [0, 0, 0],
+    "rgb_overlay": false,
+    "width": 640,
+    "fps": 10,
+    "still_frames": 16,
+    "max_sequence_frames": 128,
+    "input_encoding": {
+      "container": "MP4",
+      "codec": "H.264",
+      "encoder": "libx264",
+      "pixel_format": "yuv420p",
+      "lossless": false
+    },
+    "target_encoding": {
+      "container": "MP4",
+      "codec": "H.264",
+      "encoder": "libx264",
+      "crf": 14,
+      "pixel_format": "yuv420p",
+      "lossless": false,
+      "browser_compatible": true
+    },
+    "decoded_target_semantic_contract": {
+      "method": "nearest_palette_class_map_round_trip",
+      "boundary_radius_pixels": 2,
+      "maximum_interior_mismatch_fraction_per_frame": 0.00025,
+      "rule": "Before encoding, map every exact target RGB pixel to its frozen source-palette class. After browser-compatible H.264/yuv420p encoding and decoding, map each pixel to its nearest frozen palette class. Ignore a two-pixel band derived only from pre-encode class transitions for 4:2:0 chroma mixing. Outside that band, each frame must have at most a 0.00025 class-mismatch fraction (0.025%). Record counts, maximum fraction, and target SHA-256 in metadata.optional so remote validation is bound to the generation-time audit."
+    }
+  },
+  "sources": {
+    "synthia_seqs": {
+      "included": true,
+      "palette_key": "synthia",
+      "label_interpretation": "SYNTHIA-SEQS RAR; pair RGB/Stereo_Left/Omni_F with GT/LABELS/Stereo_Left/Omni_F; semantic class ID is the label R channel",
+      "class_id_to_name": {"0": "void", "1": "sky", "2": "building", "3": "road", "4": "sidewalk", "5": "fence", "6": "vegetation", "7": "pole", "8": "car", "9": "traffic sign", "10": "pedestrian", "11": "bicycle", "12": "lane marking", "14": "road work", "15": "traffic light"},
+      "retained_classes": ["car", "traffic sign", "pedestrian", "bicycle", "lane marking", "traffic light"]
+    },
+    "kitti_step": {
+      "included": true,
+      "palette_key": "kitti",
+      "label_interpretation": "Pair tracking image_02 RGB with STEP panoptic map by sequence/frame; semantic train ID is the label R channel",
+      "class_id_to_name": {"0": "road", "1": "sidewalk", "2": "building", "3": "wall", "4": "fence", "5": "pole", "6": "traffic light", "7": "traffic sign", "8": "vegetation", "9": "terrain", "10": "sky", "11": "person", "12": "rider", "13": "car", "14": "truck", "15": "bus", "16": "train", "17": "motorcycle", "18": "bicycle", "255": "void/unlabeled"},
+      "retained_classes": ["traffic light", "traffic sign", "person", "rider", "car", "truck", "bus", "train", "motorcycle", "bicycle"]
+    },
+    "viper": {
+      "included": true,
+      "palette_key": "kitti",
+      "label_interpretation": "VIPER Hugging Face snapshot; COCO polygon/RLE instances rasterized at source resolution and intersected with images physically present in the archive",
+      "class_id_to_name": {"13": "traffic light", "20": "person", "23": "motorcycle", "24": "car", "25": "car", "26": "bus", "27": "truck"},
+      "retained_classes": ["traffic light", "person", "motorcycle", "car", "bus", "truck"]
+    },
+    "virtual_kitti_2": {
+      "included": true,
+      "palette_key": "virtual_kitti_2",
+      "label_interpretation": "Pair official rgb and classSegmentation archives by scene/variant/camera/frame; match official RGB class colours exactly",
+      "retained_classes": ["TrafficSign", "TrafficLight", "Truck", "Car", "Van"]
+    },
+    "carla_lane": {
+      "included": true,
+      "palette_key": "synthia",
+      "label_interpretation": "Pair rgb and label_raw PNGs within each package and sequence; CARLA semantic class ID is the label R channel",
+      "class_id_to_name": {"7": "traffic light", "8": "traffic sign", "12": "pedestrian", "13": "rider", "14": "car", "15": "truck", "16": "bus", "17": "train", "18": "motorcycle", "19": "bicycle", "24": "lane marking"},
+      "retained_classes": ["traffic light", "traffic sign", "pedestrian", "rider", "car", "truck", "bus", "train", "motorcycle", "bicycle", "lane marking"]
+    },
+    "laia": {
+      "included": true,
+      "palette_key": "kitti",
+      "label_interpretation": "Pair Central/ClearNoon RGB JPEG and Central semantic PNG packages by timestamp; exact Cityscapes-compatible RGB class colours",
+      "retained_classes": ["traffic light", "traffic sign", "person", "rider", "car", "truck", "bus", "train", "motorcycle", "bicycle"]
+    }
+  },
+  "palette_rgb_source": "palettes.json; each retained class name resolves to that file's exact RGB triplet"
+}

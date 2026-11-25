@@ -1,0 +1,75 @@
+{
+  "schema": "task375-vima-data-source-inventory/3",
+  "dataset": "VIMA/VIMA-Data",
+  "upstream": "https://huggingface.co/datasets/VIMA/VIMA-Data",
+  "source_revision": "f35cee89382278b8d63d6d6f9c27cfeda3deb3f5",
+  "license": "CC-BY-4.0",
+  "archive": {
+    "s3_uri": "s3://__OMNI_RV2V_BUCKET__/raw/taxonomy/Task_375_prompt_conditioned_robot_subgoal_progress_visualization_data-pipeline/vima-f35cee89382278b8d63d6d6f9c27cfeda3deb3f5.zip",
+    "version_id": "9mOsSzncmyMhUGBKIKFV3R4h7jpdf9fV",
+    "etag": "66412e1db57713ef4d608b0a3576759f-2561",
+    "bytes": 21475254280,
+    "sha256": "65d3f1bec7d95ca80214eb1ce1c5deb1a79f0ceb9517eb516b8a5e88dae52510",
+    "server_side_encryption": "AES256"
+  },
+  "runtime_source": {
+    "s3_uri": "s3://__OMNI_RV2V_BUCKET__/raw/taxonomy/Task_375_prompt_conditioned_robot_subgoal_progress_visualization_data-pipeline/dependencies/VIMABench-97e0af11e126fd477c9d81eeabfb6c739021c680/VimaBench.tar.gz",
+    "version_id": "COb9L34Nwc_Huz4hJqNv_lJnT6Tb5u.v",
+    "etag": "a2162f095df756889021a2f9419c97a7",
+    "bytes": 47361276,
+    "sha256": "3cefd19d994392b90cb67e261411ae9856a6bc4c6b23906a49a863aea3fd6a4b",
+    "commit": "97e0af11e126fd477c9d81eeabfb6c739021c680",
+    "server_side_encryption": "AES256"
+  },
+  "families": [
+    {
+      "name": "follow_order",
+      "trajectory_count": 50000
+    },
+    {
+      "name": "pick_in_order_then_restore",
+      "trajectory_count": 50000
+    },
+    {
+      "name": "rearrange_then_restore",
+      "trajectory_count": 50000
+    }
+  ],
+  "population_inventory": {
+    "relative_path": "source_manifests/2026-09-01_vima-data-population.json.gz",
+    "file_sha256": "15a0094d6fa65e4ad0ba3a656f8a65778b89d019056a76e4d4ac74b907aea058",
+    "inventory_digest": "d64f29ca101b3255f8a373d58397b268d7445d4336c66b0e7f7195bf8d330311",
+    "included_units": 150000
+  },
+  "eligibility_inventory": {
+    "relative_path": "source_manifests/2026-09-03_vima-data-fresh-replay-eligible.json.gz",
+    "file_sha256": "bcac944a94e4f1cc95e31d40deb88efee50834df8a433f5f255bb07467e405b7",
+    "inventory_digest": "7f714221d5a4ca2ec3d7673a2ed1add3eede8d13d93c7b56ddc3aee53034ecc6",
+    "source_candidate_units": 150000,
+    "included_units": 149451,
+    "excluded_units": 549,
+    "census_report": {
+      "relative_path": "design/2026-09-03_fresh-replay-census-report.json",
+      "file_sha256": "ed2a3aa57db6178e0a008a130fb94ca408073da7f524d7941d0611dfb0635bee",
+      "report_sha256": "7ba527912e9940e5f053f93ca8d4f5f4d85840f4506a2f03bcdca43109cd873d"
+    }
+  },
+  "source_integrity_evidence": {
+    "archive_extraction": {
+      "relative_path": "design/2026-09-03_full-source-extraction-integrity-v2.json",
+      "file_sha256": "e699375ab6b8a7e8321bc0726bed61473b2730ff612cff2d7602a55a9b52df9d",
+      "report_sha256": "60e19ef98b96d24c2716cd6c618c14d039a35337612839955d4f1d7b214377b3",
+      "verified_member_count": 300000,
+      "verified_unit_count": 150000
+    },
+    "population_mapping": {
+      "relative_path": "design/2026-09-03_source-population-mapping.json",
+      "file_sha256": "5aefc20efdbe269166ceb41b86abebdc7d690ded767145053cf6c824ab20f81f",
+      "report_sha256": "2281800281f3b3b7a81347cfaf174f493cae1e0e23213c1cc8943b06dda649a7",
+      "verified_member_count": 300000,
+      "verified_unit_count": 150000
+    }
+  },
+  "expected_full_units": 149451,
+  "expected_full_units_derivation": "the complete committed fresh-replay-eligible inventory derived from a one-pass census of all 150,000 frozen source candidates"
+}

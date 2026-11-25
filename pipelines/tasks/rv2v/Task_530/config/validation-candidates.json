@@ -1,0 +1,124 @@
+{
+  "schema": "task530-candidates/1",
+  "task_id": "Task_530",
+  "task_name": "query_cell_descendant_lineage_tracking_video",
+  "scope": "Eight bounded local preparation candidates; not Full census or published Gate Validation.",
+  "cases": [
+    {
+      "ordinal": 1,
+      "sequence": "01",
+      "mother": 125,
+      "start": 7,
+      "end": 30,
+      "title": "清晰单次分裂",
+      "strata": [
+        "binary",
+        "sequence:01",
+        "reference_contrast:a"
+      ],
+      "previous_preview_case": "case-01"
+    },
+    {
+      "ordinal": 2,
+      "sequence": "01",
+      "mother": 204,
+      "start": 3,
+      "end": 47,
+      "title": "递归多代分裂",
+      "strata": [
+        "multi_generation",
+        "sequence:01"
+      ],
+      "previous_preview_case": "case-02"
+    },
+    {
+      "ordinal": 3,
+      "sequence": "02",
+      "mother": 83,
+      "start": 0,
+      "end": 23,
+      "title": "另一序列单次分裂",
+      "strata": [
+        "binary",
+        "sequence:02",
+        "reference_contrast:b"
+      ],
+      "previous_preview_case": "case-03"
+    },
+    {
+      "ordinal": 4,
+      "sequence": "02",
+      "mother": 89,
+      "start": 68,
+      "end": 91,
+      "title": "密集背景与序列末端",
+      "strata": [
+        "binary",
+        "sequence:02",
+        "dense",
+        "source_end"
+      ],
+      "previous_preview_case": "case-04"
+    },
+    {
+      "ordinal": 5,
+      "sequence": "01",
+      "mother": 133,
+      "start": 7,
+      "end": 30,
+      "title": "同视频换Reference：跟邻居而非原母细胞",
+      "strata": [
+        "binary",
+        "sequence:01",
+        "reference_contrast:a",
+        "new_case"
+      ],
+      "previous_preview_case": null
+    },
+    {
+      "ordinal": 6,
+      "sequence": "01",
+      "mother": 225,
+      "start": 6,
+      "end": 29,
+      "title": "相邻无关细胞分裂干扰",
+      "strata": [
+        "binary",
+        "sequence:01",
+        "distractor",
+        "new_case"
+      ],
+      "previous_preview_case": null
+    },
+    {
+      "ordinal": 7,
+      "sequence": "01",
+      "mother": 257,
+      "start": 5,
+      "end": 28,
+      "title": "近邻接触与子细胞分离",
+      "strata": [
+        "binary",
+        "sequence:01",
+        "distractor",
+        "new_case"
+      ],
+      "previous_preview_case": null
+    },
+    {
+      "ordinal": 8,
+      "sequence": "02",
+      "mother": 87,
+      "start": 0,
+      "end": 23,
+      "title": "同视频换Reference：第二序列对照",
+      "strata": [
+        "binary",
+        "sequence:02",
+        "reference_contrast:b",
+        "new_case"
+      ],
+      "previous_preview_case": null
+    }
+  ]
+}

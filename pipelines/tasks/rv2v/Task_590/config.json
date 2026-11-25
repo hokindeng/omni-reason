@@ -1,0 +1,41 @@
+{
+  "task_id": 590,
+  "slug": "reference_guided_dexycb_grasp_cross_view_translation",
+  "modality": "rv2v",
+  "dataset": "DexYCB",
+  "owner": "human-reviewer",
+  "human_evaluator_login": "human-reviewer",
+  "scope": "validation-ready",
+  "sources": [
+    {
+      "bucket": "tv2v-data",
+      "key": "raw/taxonomy/Task_391_language_grounded_multi_object_grasp_video_generation_data-pipeline/payloads/archives/dex-ycb-20210415.tar.gz",
+      "version_id": "YMGm9q44lzqRWVcImVDuWlpxDhUF_oL0",
+      "bytes": 127611213470,
+      "sha256": "f5b8d68cefde1cba71590ce1f2ed15ff611e0bf6001faea7e4396b5684942f8e"
+    }
+  ],
+  "prompt": "Show the same grasping action from the camera view in the reference image, keeping the hand movement, object motion, and timing synchronized with the input video.",
+  "candidate_manifest": {
+    "path": "manifests/candidates.jsonl.gz",
+    "sha256": "fe5196fd9751e3d95d1525113e6e6b60acc269613eab37253be10ac13ed673cd",
+    "count": 56000
+  },
+  "validation_ordinals": [
+    507,
+    6675,
+    12843,
+    18787,
+    24955,
+    31340,
+    37284,
+    43452,
+    49563,
+    55955
+  ],
+  "selection_policy": "Ten representatives spanning ten distinct grasp object IDs, ten subjects, all three official s0 partitions, and every input/target camera; human semantic acceptance pending.",
+  "prepared_source": {
+    "summary_sha256": "e79b3ba7640a61c40d2a95d8705d15986541a5bef2b3f5723637a355b5bdd8f9",
+    "members_sha256": "3fcfb9d01d160ec8bef7b12d255903fc2548ebfc91bab176cf7af6c74c85b02e"
+  }
+}

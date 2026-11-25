@@ -1,0 +1,11 @@
+{
+  "model": "Omni-Reason-1",
+  "release": "v1.0.0",
+  "format": "diffusers-components",
+  "hf_repository": "Omni-Reason/Omni-Reason-1",
+  "hf_runtime_commit": "ad7ecffded453e2d09ede20fa0dc013bcf39ffd4",
+  "runtime_asset_count": 27,
+  "runtime_asset_bytes": 56040245137,
+  "example_input_files": 3,
+  "s3_model_prefix": "s3://omni-reason-1/releases/v1.0.0/models/omni-reason-1/"
+}

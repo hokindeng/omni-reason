@@ -1,0 +1,2389 @@
+{
+  "schema": "omni-task-sources/1",
+  "tasks": 340,
+  "rows": [
+    {
+      "task_key": "rv2v:Task_24",
+      "commit": "e46fddecad6f64988dce7814a2c66037c7846a9e",
+      "source_root": "pipelines/not_ready/Task_24_reference_guided_bimanual_robot_exo_to_head_ego_translation_data-pipeline",
+      "directory": "pipelines/tasks/rv2v/Task_24",
+      "source_repository": "rv2v-reasoning"
+    },
+    {
+      "task_key": "rv2v:Task_241",
+      "commit": "7c3950a5d569c209a0591d8fb02c72ddad43bb12",
+      "source_root": "pipelines/not_ready/Task_241_classical_algorithm_execution_trace_visualization_data-pipeline",
+      "directory": "pipelines/tasks/rv2v/Task_241",
+      "source_repository": "rv2v-reasoning"
+    },
+    {
+      "task_key": "rv2v:Task_251",
+      "commit": "a4ba4f8460f5b9b7b044d38ba0ea032709e56baf",
+      "source_root": "pipelines/not_ready/Task_251_real_robot_cross_view_translation_data-pipeline",
+      "directory": "pipelines/tasks/rv2v/Task_251",
+      "source_repository": "rv2v-reasoning"
+    },
+    {
+      "task_key": "rv2v:Task_256",
+      "commit": "8cccd61aa4f5864fa3b647ec61e9562924c717b0",
+      "source_root": "pipelines/not_ready/Task_256_lane_topology_annotation_data-pipeline",
+      "directory": "pipelines/tasks/rv2v/Task_256",
+      "source_repository": "rv2v-reasoning"
+    },
+    {
+      "task_key": "rv2v:Task_261",
+      "commit": "f3791a04b38e54575c5b251feac37d5c894088e7",
+      "source_root": "pipelines/not_ready/Task_261_masked_visual_action_conditioned_video_generation_data-pipeline",
+      "directory": "pipelines/tasks/rv2v/Task_261",
+      "source_repository": "rv2v-reasoning"
+    },
+    {
+      "task_key": "rv2v:Task_277",
+      "commit": "7c0f90022f19b861517f1c6aad3f7cd2dc31b731",
+      "source_root": "pipelines/not_ready/Task_277_event_guided_rgb_video_continuation_data-pipeline",
+      "directory": "pipelines/tasks/rv2v/Task_277",
+      "source_repository": "rv2v-reasoning"
+    },
+    {
+      "task_key": "rv2v:Task_283",
+      "commit": "07a78fe1386599fd23e19bc2900471b1f76a41f9",
+      "source_root": "pipelines/not_ready/Task_283_robot_skeleton_action_visualization_data-pipeline",
+      "directory": "pipelines/tasks/rv2v/Task_283",
+      "source_repository": "rv2v-reasoning"
+    },
+    {
+      "task_key": "rv2v:Task_284",
+      "commit": "a433920de85f1900524a4728b5b447343b070562",
+      "source_root": "pipelines/not_ready/Task_284_robot_EEF_action_visualization_data-pipeline",
+      "directory": "pipelines/tasks/rv2v/Task_284",
+      "source_repository": "rv2v-reasoning"
+    },
+    {
+      "task_key": "rv2v:Task_290",
+      "commit": "8bcd6c54110076dd68ef1183462e5b20cd60685c",
+      "source_root": "pipelines/not_ready/Task_290_camera_conditioned_novel_view_video_rerendering_data-pipeline",
+      "directory": "pipelines/tasks/rv2v/Task_290",
+      "source_repository": "rv2v-reasoning"
+    },
+    {
+      "task_key": "rv2v:Task_300",
+      "commit": "867160b7d30cd364ed99e742b9f187d37520535b",
+      "source_root": "pipelines/not_ready/Task_300_visor_egocentric_entity_mask_and_label_overlay_data-pipeline",
+      "directory": "pipelines/tasks/rv2v/Task_300",
+      "source_repository": "rv2v-reasoning"
+    },
+    {
+      "task_key": "rv2v:Task_301",
+      "commit": "26d224bbcf80afd16f2cd487ae293ea00e446ed5",
+      "source_root": "pipelines/not_ready/Task_301_multi_camera_reference_guided_video_super_resolution_data-pipeline",
+      "directory": "pipelines/tasks/rv2v/Task_301",
+      "source_repository": "rv2v-reasoning"
+    },
+    {
+      "task_key": "rv2v:Task_303",
+      "commit": "ad9d958a54def53d8f4757614ed584cd2ab25357",
+      "source_root": "pipelines/not_ready/Task_303_industrial_egocentric_temporal_gap_repair_with_exocentric_video_reference_data-pipeline",
+      "directory": "pipelines/tasks/rv2v/Task_303",
+      "source_repository": "rv2v-reasoning"
+    },
+    {
+      "task_key": "rv2v:Task_320",
+      "commit": "89fb59924fba9b38c77ec704624cfe509a4472f7",
+      "source_root": "pipelines/not_ready/Task_320_urdf_conditioned_egocentric_human_to_robot_video_editing_data-pipeline",
+      "directory": "pipelines/tasks/rv2v/Task_320",
+      "source_repository": "rv2v-reasoning"
+    },
+    {
+      "task_key": "rv2v:Task_322",
+      "commit": "84995ef26460a4dba2303306c7702ca0ce29e444",
+      "source_root": "pipelines/ready/Task_322_reference_conditioned_physical_point_tracking_data-pipeline",
+      "directory": "pipelines/tasks/rv2v/Task_322",
+      "source_repository": "rv2v-reasoning"
+    },
+    {
+      "task_key": "rv2v:Task_328",
+      "commit": "37376ff5419085ee4c713f473c3dd859f1fa74fa",
+      "source_root": "pipelines/not_ready/Task_328_bimanual_manipulation_process_panel_data-pipeline",
+      "directory": "pipelines/tasks/rv2v/Task_328",
+      "source_repository": "rv2v-reasoning"
+    },
+    {
+      "task_key": "rv2v:Task_337",
+      "commit": "d942238f88959fea01b1c2b01c7c712b90e74cc4",
+      "source_root": "pipelines/not_ready/Task_337_robot_demonstration_completion_quality_visualization_data-pipeline",
+      "directory": "pipelines/tasks/rv2v/Task_337",
+      "source_repository": "rv2v-reasoning"
+    },
+    {
+      "task_key": "rv2v:Task_339",
+      "commit": "069e9c9dceeeef943d1b9d31e55ed9c6423dab51",
+      "source_root": "pipelines/not_ready/Task_339_reference_guided_robot_cycle_timing_normalization_data-pipeline",
+      "directory": "pipelines/tasks/rv2v/Task_339",
+      "source_repository": "rv2v-reasoning"
+    },
+    {
+      "task_key": "rv2v:Task_341",
+      "commit": "a62880c85ea61eff504e6014c694bb3cef6ef163",
+      "source_root": "pipelines/not_ready/Task_341_robot_command_state_tracking_error_visualization_data-pipeline",
+      "directory": "pipelines/tasks/rv2v/Task_341",
+      "source_repository": "rv2v-reasoning"
+    },
+    {
+      "task_key": "rv2v:Task_356",
+      "commit": "de278ff1b87d9fd2a14d4bccf9e41d4b37c9847e",
+      "source_root": "pipelines/not_ready/Task_356_action_genome_dynamic_human_object_relation_visualization_data-pipeline",
+      "directory": "pipelines/tasks/rv2v/Task_356",
+      "source_repository": "rv2v-reasoning"
+    },
+    {
+      "task_key": "rv2v:Task_364",
+      "commit": "e6a4fecbcfb225ffd81e48c9193b3236a2f8856c",
+      "source_root": "pipelines/not_ready/Task_364_aerial_vehicle_trajectory_overlay_data-pipeline",
+      "directory": "pipelines/tasks/rv2v/Task_364",
+      "source_repository": "rv2v-reasoning"
+    },
+    {
+      "task_key": "rv2v:Task_375",
+      "commit": "c7f486982304b43177e5ff457d8ea4ff27e7764c",
+      "source_root": "pipelines/not_ready/Task_375_prompt_conditioned_robot_subgoal_progress_visualization_data-pipeline",
+      "directory": "pipelines/tasks/rv2v/Task_375",
+      "source_repository": "rv2v-reasoning"
+    },
+    {
+      "task_key": "rv2v:Task_383",
+      "commit": "5e6522359ef2216c48d02d3aa3363de8dbb9be42",
+      "source_root": "pipelines/not_ready/Task_383_language_robot_video_matching_visualization_data-pipeline",
+      "directory": "pipelines/tasks/rv2v/Task_383",
+      "source_repository": "rv2v-reasoning"
+    },
+    {
+      "task_key": "rv2v:Task_384",
+      "commit": "377c46cf09767aece577596edba23afa2aa79d97",
+      "source_root": "pipelines/not_ready/Task_384_robot_touch_contact_onset_visualization_data-pipeline",
+      "directory": "pipelines/tasks/rv2v/Task_384",
+      "source_repository": "rv2v-reasoning"
+    },
+    {
+      "task_key": "rv2v:Task_389",
+      "commit": "a30d2dc0fdcc382e346be4ce31551724798235e6",
+      "source_root": "pipelines/not_ready/Task_389_multi_person_keyframe_action_snapshot_visualization_data-pipeline",
+      "directory": "pipelines/tasks/rv2v/Task_389",
+      "source_repository": "rv2v-reasoning"
+    },
+    {
+      "task_key": "rv2v:Task_391",
+      "commit": "66582c92ce4743246f80abdb77c72a25f898d353",
+      "source_root": "pipelines/not_ready/Task_391_language_grounded_multi_object_grasp_video_generation_data-pipeline",
+      "directory": "pipelines/tasks/rv2v/Task_391",
+      "source_repository": "rv2v-reasoning"
+    },
+    {
+      "task_key": "rv2v:Task_394",
+      "commit": "f7e05a22444e55bd78778894493f5baae3750ab7",
+      "source_root": "pipelines/not_ready/Task_394_synchronized_stereo_rgb_to_disparity_visualization_data-pipeline",
+      "directory": "pipelines/tasks/rv2v/Task_394",
+      "source_repository": "rv2v-reasoning"
+    },
+    {
+      "task_key": "rv2v:Task_410",
+      "commit": "e55d93c49ea9fe091a2abb81a1e4d5908da02d49",
+      "source_root": "pipelines/not_ready/Task_410_yeast_budding_state_visualization_data-pipeline",
+      "directory": "pipelines/tasks/rv2v/Task_410",
+      "source_repository": "rv2v-reasoning"
+    },
+    {
+      "task_key": "rv2v:Task_413",
+      "commit": "c10c41317a645711b79f4b7c32db8d3a0c749218",
+      "source_root": "pipelines/not_ready/Task_413_external_to_eye_in_hand_video_translation_data-pipeline",
+      "directory": "pipelines/tasks/rv2v/Task_413",
+      "source_repository": "rv2v-reasoning"
+    },
+    {
+      "task_key": "rv2v:Task_415",
+      "commit": "c6a0600dc4fcbf8e4fa09c29b12c1f1ffbce5589",
+      "source_root": "pipelines/not_ready/Task_415_event_guided_synchronized_depth_video_reconstruction_data-pipeline",
+      "directory": "pipelines/tasks/rv2v/Task_415",
+      "source_repository": "rv2v-reasoning"
+    },
+    {
+      "task_key": "rv2v:Task_422",
+      "commit": "565738946f88638a5115687a9adc94f7c7bec749",
+      "source_root": "pipelines/not_ready/Task_422_reference_guided_cross_wrist_garment_manipulation_view_translation_data-pipeline",
+      "directory": "pipelines/tasks/rv2v/Task_422",
+      "source_repository": "rv2v-reasoning"
+    },
+    {
+      "task_key": "rv2v:Task_439",
+      "commit": "3be316a40f6f96b34d16c405ab7e71cc674f7611",
+      "source_root": "pipelines/not_ready/Task_439_reference_guided_liquid_pouring_overflow_status_visualization_data-pipeline",
+      "directory": "pipelines/tasks/rv2v/Task_439",
+      "source_repository": "rv2v-reasoning"
+    },
+    {
+      "task_key": "rv2v:Task_452",
+      "commit": "1dd2170435c9d039c19bb419e3d7893e6553fee8",
+      "source_root": "pipelines/not_ready/Task_452_reference_guided_analogical_chess_puzzle_solving_data-pipeline",
+      "directory": "pipelines/tasks/rv2v/Task_452",
+      "source_repository": "rv2v-reasoning"
+    },
+    {
+      "task_key": "rv2v:Task_453",
+      "commit": "3c134270a50c1decef2e33705e8b3fe78c8ebb27",
+      "source_root": "pipelines/not_ready/Task_453_lewm_pusht_goal_conditioned_video_rollout_data-pipeline",
+      "directory": "pipelines/tasks/rv2v/Task_453",
+      "source_repository": "rv2v-reasoning"
+    },
+    {
+      "task_key": "rv2v:Task_455",
+      "commit": "b605303ed1e76c6cfab20855a93a90cd1778069d",
+      "source_root": "pipelines/not_ready/Task_455_ogbench_cube_goal_conditioned_manipulation_rollout_data-pipeline",
+      "directory": "pipelines/tasks/rv2v/Task_455",
+      "source_repository": "rv2v-reasoning"
+    },
+    {
+      "task_key": "rv2v:Task_469",
+      "commit": "5a3197f3379cb856ed42bfbf0b5fa6f8771e4349",
+      "source_root": "pipelines/not_ready/Task_469_reference_initialized_soccer_team_position_minimap_reconstruction_data-pipeline",
+      "directory": "pipelines/tasks/rv2v/Task_469",
+      "source_repository": "rv2v-reasoning"
+    },
+    {
+      "task_key": "rv2v:Task_470",
+      "commit": "f3f3ad55a0972cc7384353a649257e0534533376",
+      "source_root": "pipelines/not_ready/Task_470_pldm_tworooms_goal_conditioned_rollout_data-pipeline",
+      "directory": "pipelines/tasks/rv2v/Task_470",
+      "source_repository": "rv2v-reasoning"
+    },
+    {
+      "task_key": "rv2v:Task_479",
+      "commit": "4e1ef9b567e16cb6cc8ba8529583b071c2682870",
+      "source_root": "pipelines/not_ready/Task_479_reference_guided_progressive_makeup_transfer_data-pipeline",
+      "directory": "pipelines/tasks/rv2v/Task_479",
+      "source_repository": "rv2v-reasoning"
+    },
+    {
+      "task_key": "rv2v:Task_488",
+      "commit": "6d52bd82ddd6a679aa90d4902be162621479874e",
+      "source_root": "pipelines/not_ready/Task_488_urban_traffic_flow_nowcasting_data-pipeline",
+      "directory": "pipelines/tasks/rv2v/Task_488",
+      "source_repository": "rv2v-reasoning"
+    },
+    {
+      "task_key": "rv2v:Task_492",
+      "commit": "1baae1a5490c5e2344c2e6c4b23d804fbdb263e1",
+      "source_root": "pipelines/not_ready/Task_492_synthetic_rgb_to_long_term_point_track_visualization_data-pipeline",
+      "directory": "pipelines/tasks/rv2v/Task_492",
+      "source_repository": "rv2v-reasoning"
+    },
+    {
+      "task_key": "rv2v:Task_494",
+      "commit": "83e45aaba86218a96c4013ffe4a02b20d3fd7efb",
+      "source_root": "pipelines/not_ready/Task_494_robot_multiview_reproduction_data-pipeline",
+      "directory": "pipelines/tasks/rv2v/Task_494",
+      "source_repository": "rv2v-reasoning"
+    },
+    {
+      "task_key": "rv2v:Task_497",
+      "commit": "69ad665515ca6b999eac5bc87032616b5a1b8a72",
+      "source_root": "pipelines/not_ready/Task_497_appearance_reference_guided_skeletal_animation_data-pipeline",
+      "directory": "pipelines/tasks/rv2v/Task_497",
+      "source_repository": "rv2v-reasoning"
+    },
+    {
+      "task_key": "rv2v:Task_527",
+      "commit": "ca8bd34d83ffc4bf94e6be74d2e241f76a74cc8d",
+      "source_root": "pipelines/not_ready/Task_527_wetland_bird_species_localization_visualization_data-pipeline",
+      "directory": "pipelines/tasks/rv2v/Task_527",
+      "source_repository": "rv2v-reasoning"
+    },
+    {
+      "task_key": "rv2v:Task_530",
+      "commit": "fe4b9d0c2d608d0a32a58aa4a4f6a50c5d45cb83",
+      "source_root": "pipelines/not_ready/Task_530_query_cell_descendant_lineage_tracking_video_data-pipeline",
+      "directory": "pipelines/tasks/rv2v/Task_530",
+      "source_repository": "rv2v-reasoning"
+    },
+    {
+      "task_key": "rv2v:Task_537",
+      "commit": "b0e01c3bb175200e57331316d9e516d483df8744",
+      "source_root": "pipelines/not_ready/Task_537_semantic_depth_to_rgb_video_synthesis_data-pipeline",
+      "directory": "pipelines/tasks/rv2v/Task_537",
+      "source_repository": "rv2v-reasoning"
+    },
+    {
+      "task_key": "rv2v:Task_563",
+      "commit": "24efd3116f73217df0defad580bb2e895c95141c",
+      "source_root": "pipelines/not_ready/Task_563_reference_guided_camera_motion_transfer_data-pipeline",
+      "directory": "pipelines/tasks/rv2v/Task_563",
+      "source_repository": "rv2v-reasoning"
+    },
+    {
+      "task_key": "rv2v:Task_575",
+      "commit": "09a7288c001b9292b9214a67334146dfe76ef669",
+      "source_root": "pipelines/not_ready/Task_575_vipseg_temporally_consistent_video_panoptic_segmentation_data-pipeline",
+      "directory": "pipelines/tasks/rv2v/Task_575",
+      "source_repository": "rv2v-reasoning"
+    },
+    {
+      "task_key": "rv2v:Task_579",
+      "commit": "a25fee72b97659920c65edd62e6f16a0ee8d48b9",
+      "source_root": "pipelines/not_ready/Task_579_rgb_with_first_frame_object_reference_to_publisher_mask_overlay_data-pipeline",
+      "directory": "pipelines/tasks/rv2v/Task_579",
+      "source_repository": "rv2v-reasoning"
+    },
+    {
+      "task_key": "rv2v:Task_588",
+      "commit": "c8cada12cbc22fcb5cbb57dfbfb64eb0621ad9b8",
+      "source_root": "pipelines/not_ready/Task_588_reference_anchored_world_surface_decal_propagation_data-pipeline",
+      "directory": "pipelines/tasks/rv2v/Task_588",
+      "source_repository": "rv2v-reasoning"
+    },
+    {
+      "task_key": "rv2v:Task_589",
+      "commit": "369cf162512c0420845c4e6ca20cdc376ba0176e",
+      "source_root": "pipelines/not_ready/Task_589_reference_initialized_dance_footwork_top_view_reconstruction_data-pipeline",
+      "directory": "pipelines/tasks/rv2v/Task_589",
+      "source_repository": "rv2v-reasoning"
+    },
+    {
+      "task_key": "rv2v:Task_590",
+      "commit": "84bd341ca085c5634c88c2ca2e6513f4db595ed5",
+      "source_root": "pipelines/not_ready/Task_590_reference_guided_dexycb_grasp_cross_view_translation_data-pipeline",
+      "directory": "pipelines/tasks/rv2v/Task_590",
+      "source_repository": "rv2v-reasoning"
+    },
+    {
+      "task_key": "rv2v:Task_592",
+      "commit": "abcdb65ef51f5b88297ebfb8e42201f4db5e3f5e",
+      "source_root": "pipelines/not_ready/Task_592_reference_guided_ucf101_video_colorization_data-pipeline",
+      "directory": "pipelines/tasks/rv2v/Task_592",
+      "source_repository": "rv2v-reasoning"
+    },
+    {
+      "task_key": "rv2v:Task_616",
+      "commit": "bf885400affc399bb34174e0ca3f41652b6f0b2c",
+      "source_root": "pipelines/not_ready/Task_616_echocardiography_cardiac_cycle_function_visualization_data-pipeline",
+      "directory": "pipelines/tasks/rv2v/Task_616",
+      "source_repository": "rv2v-reasoning"
+    },
+    {
+      "task_key": "rv2v:Task_631",
+      "commit": "c5904ae5122f3620c6dd8d7571051d0243a2535b",
+      "source_root": "pipelines/not_ready/Task_631_av2_multiview_rgb_and_map_to_future_3d_scene_evolution_data-pipeline",
+      "directory": "pipelines/tasks/rv2v/Task_631",
+      "source_repository": "rv2v-reasoning"
+    },
+    {
+      "task_key": "rv2v:Task_672",
+      "commit": "82c44b087a905533a67178adc2569af4e1f719a5",
+      "source_root": "pipelines/not_ready/Task_672_av2_multiview_rgb_and_map_to_synchronized_3d_scene_bev_data-pipeline",
+      "directory": "pipelines/tasks/rv2v/Task_672",
+      "source_repository": "rv2v-reasoning"
+    },
+    {
+      "task_key": "rv2v:Task_681",
+      "commit": "7442fe993462cda8497db2e836cfaf4878fde2b5",
+      "source_root": "pipelines/not_ready/Task_681_agibot_goal_image_conditioned_short_horizon_rollout_data-pipeline",
+      "directory": "pipelines/tasks/rv2v/Task_681",
+      "source_repository": "rv2v-reasoning"
+    },
+    {
+      "task_key": "rv2v:Task_698",
+      "commit": "0c652e58ce0779fc5c3f34a0c379aedd8de7725e",
+      "source_root": "pipelines/not_ready/Task_698_reference_guided_video_colorization_data-pipeline",
+      "directory": "pipelines/tasks/rv2v/Task_698",
+      "source_repository": "rv2v-reasoning"
+    },
+    {
+      "task_key": "rv2v:Task_7",
+      "commit": "d6620741f342cd8a4eeb4f2bf68df3d3e784c2cd",
+      "source_root": "pipelines/not_ready/Task_7_reference_guided_global_style_transfer_data-pipeline",
+      "directory": "pipelines/tasks/rv2v/Task_7",
+      "source_repository": "rv2v-reasoning"
+    },
+    {
+      "task_key": "rv2v:Task_88",
+      "commit": "87f4187c4d739298e28ee8a363eb75423e4b90bc",
+      "source_root": "pipelines/not_ready/Task_88_radar_echo_and_initial_sky_to_ground_sky_data-pipeline",
+      "directory": "pipelines/tasks/rv2v/Task_88",
+      "source_repository": "rv2v-reasoning"
+    },
+    {
+      "task_key": "tv2v:S-269",
+      "commit": "2950cb4d7516bc8a542ca388f3cf98b123d7a621",
+      "source_root": "generators/not_ready/S-269_temporal_rewrite_data-generator",
+      "directory": "pipelines/tasks/tv2v/S-269",
+      "source_repository": "tv2v-reasoning"
+    },
+    {
+      "task_key": "tv2v:Task_1",
+      "commit": "42efbaef2d74b964fe604172f707cee59f358930",
+      "source_root": "pipelines/not_ready/Task_1_medical_segmentation_data-pipeline",
+      "directory": "pipelines/tasks/tv2v/Task_1",
+      "source_repository": "tv2v-reasoning"
+    },
+    {
+      "task_key": "tv2v:Task_10",
+      "commit": "f27ad57c5094e53c05039d2ccb366292befa8923",
+      "source_root": "pipelines/not_ready/Task_10_sports_analysis_data-pipeline",
+      "directory": "pipelines/tasks/tv2v/Task_10",
+      "source_repository": "tv2v-reasoning"
+    },
+    {
+      "task_key": "tv2v:Task_100",
+      "commit": "07786090fe77035924bd5fa7deda97de7ef2ebd3",
+      "source_root": "pipelines/not_ready/Task_100_camera_ego_motion_trajectory_visualization_data-pipeline",
+      "directory": "pipelines/tasks/tv2v/Task_100",
+      "source_repository": "tv2v-reasoning"
+    },
+    {
+      "task_key": "tv2v:Task_102",
+      "commit": "2629aca1ed227e101f839f91588cc8133aa7ef33",
+      "source_root": "pipelines/not_ready/Task_102_near_field_obstacle_warning_data-pipeline",
+      "directory": "pipelines/tasks/tv2v/Task_102",
+      "source_repository": "tv2v-reasoning"
+    },
+    {
+      "task_key": "tv2v:Task_105",
+      "commit": "18971a5a56d67a24f252a53715bc3f12c6ff37b4",
+      "source_root": "pipelines/not_ready/Task_105_video_harmonization_data-pipeline",
+      "directory": "pipelines/tasks/tv2v/Task_105",
+      "source_repository": "tv2v-reasoning"
+    },
+    {
+      "task_key": "tv2v:Task_108",
+      "commit": "44388d84f78075cc6533d0cf808daa055b9edd55",
+      "source_root": "pipelines/not_ready/Task_108_pedestrian_future_position_edit_data-pipeline",
+      "directory": "pipelines/tasks/tv2v/Task_108",
+      "source_repository": "tv2v-reasoning"
+    },
+    {
+      "task_key": "tv2v:Task_115",
+      "commit": "a4243809a68d77ed78929eccd7d1e675ff4814ef",
+      "source_root": "pipelines/not_ready/Task_115_video_semantic_segmentation_data-pipeline",
+      "directory": "pipelines/tasks/tv2v/Task_115",
+      "source_repository": "tv2v-reasoning"
+    },
+    {
+      "task_key": "tv2v:Task_117",
+      "commit": "408c25820f3972ab5212572439e3d8ceed6658fb",
+      "source_root": "pipelines/not_ready/Task_117_fisheye_video_rectification_data-pipeline",
+      "directory": "pipelines/tasks/tv2v/Task_117",
+      "source_repository": "tv2v-reasoning"
+    },
+    {
+      "task_key": "tv2v:Task_119",
+      "commit": "d5980c7a416d4ae8bee33a0fe9d6c90924feba9f",
+      "source_root": "pipelines/ready/Task_119_rolling_shutter_correction_data-pipeline",
+      "directory": "pipelines/tasks/tv2v/Task_119",
+      "source_repository": "tv2v-reasoning",
+      "additional_source_commits": [
+        "81b7c074d4996eec64da86aeacd208da53cab667"
+      ]
+    },
+    {
+      "task_key": "tv2v:Task_120",
+      "commit": "920747365e0d0fd2eaf7644a0846ce3223bee884",
+      "source_root": "pipelines/not_ready/Task_120_dense_optical_flow_visualization_data-pipeline",
+      "directory": "pipelines/tasks/tv2v/Task_120",
+      "source_repository": "tv2v-reasoning"
+    },
+    {
+      "task_key": "tv2v:Task_121",
+      "commit": "3210d7c5972e0fbe7c0742bf6a78535f14672fed",
+      "source_root": "pipelines/not_ready/Task_121_indoor_video_dehazing_data-pipeline",
+      "directory": "pipelines/tasks/tv2v/Task_121",
+      "source_repository": "tv2v-reasoning"
+    },
+    {
+      "task_key": "tv2v:Task_13",
+      "commit": "e977eafb17541704cd3790075ec7f3174cb6237e",
+      "source_root": "pipelines/not_ready/Task_13_novel_view_generation_data-pipeline",
+      "directory": "pipelines/tasks/tv2v/Task_13",
+      "source_repository": "tv2v-reasoning"
+    },
+    {
+      "task_key": "tv2v:Task_130",
+      "commit": "693f362cfccc6ab308b5a1205a0b175f7ae44820",
+      "source_root": "pipelines/not_ready/Task_130_video_motion_deblurring_data-pipeline",
+      "directory": "pipelines/tasks/tv2v/Task_130",
+      "source_repository": "tv2v-reasoning"
+    },
+    {
+      "task_key": "tv2v:Task_131",
+      "commit": "2b9a644c376f5acdc9913d50f3e212dbea9d9fb4",
+      "source_root": "pipelines/not_ready/Task_131_robot_table_manipulation_prediction_data-pipeline",
+      "directory": "pipelines/tasks/tv2v/Task_131",
+      "source_repository": "tv2v-reasoning"
+    },
+    {
+      "task_key": "tv2v:Task_132",
+      "commit": "c9cc2879bf34db9dd69824f1e6ed7ca6f278bc58",
+      "source_root": "pipelines/not_ready/Task_132_outdoor_video_dehazing_data-pipeline",
+      "directory": "pipelines/tasks/tv2v/Task_132",
+      "source_repository": "tv2v-reasoning"
+    },
+    {
+      "task_key": "tv2v:Task_133",
+      "commit": "c2cfb091f1d7ba092e62219f956a348a72cfb3b7",
+      "source_root": "pipelines/not_ready/Task_133_video_saliency_gaze_prediction_data-pipeline",
+      "directory": "pipelines/tasks/tv2v/Task_133",
+      "source_repository": "tv2v-reasoning"
+    },
+    {
+      "task_key": "tv2v:Task_134",
+      "commit": "25267a335beb854420ac2c21eb56f491fdbe3070",
+      "source_root": "pipelines/not_ready/Task_134_video_frame_interpolation_data-pipeline",
+      "directory": "pipelines/tasks/tv2v/Task_134",
+      "source_repository": "tv2v-reasoning"
+    },
+    {
+      "task_key": "tv2v:Task_135",
+      "commit": "eef6abd6c913f1143364d9f2825067dc707cdc1f",
+      "source_root": "pipelines/not_ready/Task_135_low_light_video_enhancement_data-pipeline",
+      "directory": "pipelines/tasks/tv2v/Task_135",
+      "source_repository": "tv2v-reasoning"
+    },
+    {
+      "task_key": "tv2v:Task_14",
+      "commit": "cd499a4c9ff5872dd4caf72ab19de3ac028b8aa4",
+      "source_root": "pipelines/not_ready/Task_14_ball_tracking_data-pipeline",
+      "directory": "pipelines/tasks/tv2v/Task_14",
+      "source_repository": "tv2v-reasoning"
+    },
+    {
+      "task_key": "tv2v:Task_144",
+      "commit": "b4ae089e870c9880c26f7169c4296640a08d6b14",
+      "source_root": "pipelines/not_ready/Task_144_video_instance_identity_tracking_data-pipeline",
+      "directory": "pipelines/tasks/tv2v/Task_144",
+      "source_repository": "tv2v-reasoning"
+    },
+    {
+      "task_key": "tv2v:Task_145",
+      "commit": "b88420c0be7dc915404cde65dc5c5d8ae48c0967",
+      "source_root": "pipelines/not_ready/Task_145_indoor_3d_object_box_visualization_data-pipeline",
+      "directory": "pipelines/tasks/tv2v/Task_145",
+      "source_repository": "tv2v-reasoning"
+    },
+    {
+      "task_key": "tv2v:Task_146",
+      "commit": "8035e96fdfbd79b92a42cf09ce3527f003485134",
+      "source_root": "pipelines/not_ready/Task_146_video_action_boundary_visualization_data-pipeline",
+      "directory": "pipelines/tasks/tv2v/Task_146",
+      "source_repository": "tv2v-reasoning"
+    },
+    {
+      "task_key": "tv2v:Task_15",
+      "commit": "e29de6f5d0e1afc1d4b218550f4274a60fe5d3f1",
+      "source_root": "pipelines/not_ready/Task_15_background_replacement_data-pipeline",
+      "directory": "pipelines/tasks/tv2v/Task_15",
+      "source_repository": "tv2v-reasoning"
+    },
+    {
+      "task_key": "tv2v:Task_150",
+      "commit": "b40027de4c378362bb643c9abee68f5bbf525b38",
+      "source_root": "pipelines/not_ready/Task_150_language_grounded_target_tracking_data-pipeline",
+      "directory": "pipelines/tasks/tv2v/Task_150",
+      "source_repository": "tv2v-reasoning"
+    },
+    {
+      "task_key": "tv2v:Task_151",
+      "commit": "42696d384276f6469e9849c5ad6ef0ffcf53ac1c",
+      "source_root": "pipelines/not_ready/Task_151_instruction_guided_video_object_addition_data-pipeline",
+      "directory": "pipelines/tasks/tv2v/Task_151",
+      "source_repository": "tv2v-reasoning"
+    },
+    {
+      "task_key": "tv2v:Task_152",
+      "commit": "90373945bd495f9ebf8e01d9c13b04617e3bb265",
+      "source_root": "pipelines/not_ready/Task_152_instruction_guided_video_object_removal_data-pipeline",
+      "directory": "pipelines/tasks/tv2v/Task_152",
+      "source_repository": "tv2v-reasoning"
+    },
+    {
+      "task_key": "tv2v:Task_153",
+      "commit": "cd0f6c2de885f8d35fe783a3991b923f94a9fb23",
+      "source_root": "pipelines/not_ready/Task_153_instruction_guided_video_object_replacement_data-pipeline",
+      "directory": "pipelines/tasks/tv2v/Task_153",
+      "source_repository": "tv2v-reasoning"
+    },
+    {
+      "task_key": "tv2v:Task_154",
+      "commit": "4cad05683500d1a80a8c01a5bfe10cf4cc25aba7",
+      "source_root": "pipelines/not_ready/Task_154_instruction_guided_video_stylization_data-pipeline",
+      "directory": "pipelines/tasks/tv2v/Task_154",
+      "source_repository": "tv2v-reasoning"
+    },
+    {
+      "task_key": "tv2v:Task_156",
+      "commit": "a83555c18ef8c9ed2e8f6028aab22b6cb17ddf76",
+      "source_root": "pipelines/not_ready/Task_156_motion_expression_referring_segmentation_data-pipeline",
+      "directory": "pipelines/tasks/tv2v/Task_156",
+      "source_repository": "tv2v-reasoning"
+    },
+    {
+      "task_key": "tv2v:Task_157",
+      "commit": "856b5c9c67304f5db20274e19cc7721dbd7ac343",
+      "source_root": "pipelines/not_ready/Task_157_hand_object_interaction_segmentation_data-pipeline",
+      "directory": "pipelines/tasks/tv2v/Task_157",
+      "source_repository": "tv2v-reasoning"
+    },
+    {
+      "task_key": "tv2v:Task_16",
+      "commit": "cd368691fb928b3990c9c416b184435c6e13c494",
+      "source_root": "pipelines/not_ready/Task_16_scene_novel_view_generation_data-pipeline",
+      "directory": "pipelines/tasks/tv2v/Task_16",
+      "source_repository": "tv2v-reasoning"
+    },
+    {
+      "task_key": "tv2v:Task_162",
+      "commit": "9c3341294420659c1815b47279ea892eba317f5b",
+      "source_root": "pipelines/not_ready/Task_162_video_compression_artifact_removal_data-pipeline",
+      "directory": "pipelines/tasks/tv2v/Task_162",
+      "source_repository": "tv2v-reasoning"
+    },
+    {
+      "task_key": "tv2v:Task_163",
+      "commit": "d5980fd1c4cb9af3fe2c24245040c79dc1390d75",
+      "source_root": "pipelines/not_ready/Task_163_temporal_video_alpha_matting_data-pipeline",
+      "directory": "pipelines/tasks/tv2v/Task_163",
+      "source_repository": "tv2v-reasoning"
+    },
+    {
+      "task_key": "tv2v:Task_164",
+      "commit": "f6b0c8741d1ee430df8e67fdce62f4e3ecf4ef8c",
+      "source_root": "pipelines/not_ready/Task_164_screen_video_moire_removal_data-pipeline",
+      "directory": "pipelines/tasks/tv2v/Task_164",
+      "source_repository": "tv2v-reasoning"
+    },
+    {
+      "task_key": "tv2v:Task_17",
+      "commit": "51031dc574e5bf135d8fb70cdaea0f9d30a88704",
+      "source_root": "pipelines/not_ready/Task_17_billiard_trajectory_prediction_data-pipeline",
+      "directory": "pipelines/tasks/tv2v/Task_17",
+      "source_repository": "tv2v-reasoning"
+    },
+    {
+      "task_key": "tv2v:Task_171",
+      "commit": "36837e77eb01b1ee357509a6f1be0df8f82dfcb4",
+      "source_root": "pipelines/not_ready/Task_171_human_skeleton_annotation_data-pipeline",
+      "directory": "pipelines/tasks/tv2v/Task_171",
+      "source_repository": "tv2v-reasoning"
+    },
+    {
+      "task_key": "tv2v:Task_181",
+      "commit": "d852880bc5bbb96a31a3b6ae43d0fa128d6e8977",
+      "source_root": "pipelines/not_ready/Task_181_category_instance_counting_data-pipeline",
+      "directory": "pipelines/tasks/tv2v/Task_181",
+      "source_repository": "tv2v-reasoning"
+    },
+    {
+      "task_key": "tv2v:Task_182",
+      "commit": "e29a250a33730d2f545bab465806cd4a8e9707fa",
+      "source_root": "pipelines/not_ready/Task_182_first_frame_guided_single_object_video_segmentation_data-pipeline",
+      "directory": "pipelines/tasks/tv2v/Task_182",
+      "source_repository": "tv2v-reasoning"
+    },
+    {
+      "task_key": "tv2v:Task_184",
+      "commit": "ec466a24c23c276505cd9b90efe2c8a97d9d40d2",
+      "source_root": "pipelines/not_ready/Task_184_slam_loop_closure_detection_data-pipeline",
+      "directory": "pipelines/tasks/tv2v/Task_184",
+      "source_repository": "tv2v-reasoning"
+    },
+    {
+      "task_key": "tv2v:Task_19",
+      "commit": "5ba744982f3321098f8aa84ff71a63bee5687ece",
+      "source_root": "pipelines/not_ready/Task_19_oops_reverse_video_data-pipeline",
+      "directory": "pipelines/tasks/tv2v/Task_19",
+      "source_repository": "tv2v-reasoning"
+    },
+    {
+      "task_key": "tv2v:Task_194",
+      "commit": "137b75d23d8dae50c959dc8f93e5be3b89cb7e39",
+      "source_root": "pipelines/not_ready/Task_194_tracking_error_correction_data-pipeline",
+      "directory": "pipelines/tasks/tv2v/Task_194",
+      "source_repository": "tv2v-reasoning"
+    },
+    {
+      "task_key": "tv2v:Task_195",
+      "commit": "b0fc1686f3cd0a65133881fc7f66e8f88af7541d",
+      "source_root": "pipelines/not_ready/Task_195_subject_auto_reframe_data-pipeline",
+      "directory": "pipelines/tasks/tv2v/Task_195",
+      "source_repository": "tv2v-reasoning"
+    },
+    {
+      "task_key": "tv2v:Task_196",
+      "commit": "ed54c9b915944c32a6ece7c32a5f57c230cd9668",
+      "source_root": "pipelines/not_ready/Task_196_video_deinterlacing_artifact_removal_data-pipeline",
+      "directory": "pipelines/tasks/tv2v/Task_196",
+      "source_repository": "tv2v-reasoning"
+    },
+    {
+      "task_key": "tv2v:Task_197",
+      "commit": "3912db8dd2b093e3bf96d7cdd54ce5f62b0fb6a0",
+      "source_root": "pipelines/not_ready/Task_197_temporal_auto_white_balance_pumping_correction_data-pipeline",
+      "directory": "pipelines/tasks/tv2v/Task_197",
+      "source_repository": "tv2v-reasoning"
+    },
+    {
+      "task_key": "tv2v:Task_198",
+      "commit": "0c2f62d431d3e4244fba6194dbac99f6a3546ead",
+      "source_root": "pipelines/not_ready/Task_198_dashcam_video_super_resolution_data-pipeline",
+      "directory": "pipelines/tasks/tv2v/Task_198",
+      "source_repository": "tv2v-reasoning"
+    },
+    {
+      "task_key": "tv2v:Task_199",
+      "commit": "f1ded0eeb5ed5eb17a2c8a407346f7ca671bd433",
+      "source_root": "pipelines/not_ready/Task_199_dashcam_video_compression_artifact_removal_data-pipeline",
+      "directory": "pipelines/tasks/tv2v/Task_199",
+      "source_repository": "tv2v-reasoning"
+    },
+    {
+      "task_key": "tv2v:Task_20",
+      "commit": "10ef8954bd1ad46618a04f5aff2364fe802fad58",
+      "source_root": "pipelines/not_ready/Task_20_crowd_flow_direction_data-pipeline",
+      "directory": "pipelines/tasks/tv2v/Task_20",
+      "source_repository": "tv2v-reasoning"
+    },
+    {
+      "task_key": "tv2v:Task_22",
+      "commit": "a74923b1fe6cd0957307953c6f95091552e28292",
+      "source_root": "pipelines/not_ready/Task_22_speech_to_sign_data-pipeline",
+      "directory": "pipelines/tasks/tv2v/Task_22",
+      "source_repository": "tv2v-reasoning"
+    },
+    {
+      "task_key": "tv2v:Task_221",
+      "commit": "a6af8fb8eb7a17d880a4c4ff6f12c30f5d7d23b4",
+      "source_root": "pipelines/not_ready/Task_221_rigid_body_3d_velocity_visualization_data-pipeline",
+      "directory": "pipelines/tasks/tv2v/Task_221",
+      "source_repository": "tv2v-reasoning"
+    },
+    {
+      "task_key": "tv2v:Task_222",
+      "commit": "c223858994f390ce3f8f535f55deec3ae1fea90b",
+      "source_root": "pipelines/not_ready/Task_222_vision_to_tactile_video_prediction_data-pipeline",
+      "directory": "pipelines/tasks/tv2v/Task_222",
+      "source_repository": "tv2v-reasoning"
+    },
+    {
+      "task_key": "tv2v:Task_23",
+      "commit": "91cc170b85f791bd4a9fabd9093270f87a1ac953",
+      "source_root": "pipelines/not_ready/Task_23_video_outpainting_data-pipeline",
+      "directory": "pipelines/tasks/tv2v/Task_23",
+      "source_repository": "tv2v-reasoning"
+    },
+    {
+      "task_key": "tv2v:Task_234",
+      "commit": "b5e885de50625c2f46e8050c281674e9894ffc81",
+      "source_root": "pipelines/not_ready/Task_234_action_conditioned_continuation_data-pipeline",
+      "directory": "pipelines/tasks/tv2v/Task_234",
+      "source_repository": "tv2v-reasoning"
+    },
+    {
+      "task_key": "tv2v:Task_238",
+      "commit": "93a7b22ba478ab952d2420f9dbbdbab59e602090",
+      "source_root": "pipelines/not_ready/Task_238_doodle_stroke_order_reconstruction_data-pipeline",
+      "directory": "pipelines/tasks/tv2v/Task_238",
+      "source_repository": "tv2v-reasoning"
+    },
+    {
+      "task_key": "tv2v:Task_239",
+      "commit": "47e98c35a451d870fc96bce8167b958f89654f0a",
+      "source_root": "pipelines/not_ready/Task_239_document_layout_role_visualization_data-pipeline",
+      "directory": "pipelines/tasks/tv2v/Task_239",
+      "source_repository": "tv2v-reasoning"
+    },
+    {
+      "task_key": "tv2v:Task_240",
+      "commit": "9365f4321df92e9a6b2ef90051a1b6a8d7bb879c",
+      "source_root": "pipelines/not_ready/Task_240_scientific_plot_reasoning_visualization_data-pipeline",
+      "directory": "pipelines/tasks/tv2v/Task_240",
+      "source_repository": "tv2v-reasoning"
+    },
+    {
+      "task_key": "tv2v:Task_242",
+      "commit": "bc2e52b34f2871fd40469c6d515aa756cf9ea1a6",
+      "source_root": "pipelines/not_ready/Task_242_radar_precipitation_nowcasting_data-pipeline",
+      "directory": "pipelines/tasks/tv2v/Task_242",
+      "source_repository": "tv2v-reasoning"
+    },
+    {
+      "task_key": "tv2v:Task_243",
+      "commit": "420d776ef4443f858e0c242dfca44ee0e5606e3a",
+      "source_root": "generators/not_ready/Task_243_walkthrough_to_floorplan_reconstruction_data-generator",
+      "directory": "pipelines/tasks/tv2v/Task_243",
+      "source_repository": "tv2v-reasoning"
+    },
+    {
+      "task_key": "tv2v:Task_244",
+      "commit": "dc9aaf2df6275eae8ee486700f6fbed8935259af",
+      "source_root": "pipelines/not_ready/Task_244_face_manipulation_region_localization_data-pipeline",
+      "directory": "pipelines/tasks/tv2v/Task_244",
+      "source_repository": "tv2v-reasoning"
+    },
+    {
+      "task_key": "tv2v:Task_245",
+      "commit": "1100d4069cddb19cc63c852d42939487906851e5",
+      "source_root": "pipelines/not_ready/Task_245_fluid_vorticity_field_visualization_data-pipeline",
+      "directory": "pipelines/tasks/tv2v/Task_245",
+      "source_repository": "tv2v-reasoning"
+    },
+    {
+      "task_key": "tv2v:Task_246",
+      "commit": "e3f365e11e5d96701ac8f565e4843e6832fb1241",
+      "source_root": "pipelines/not_ready/Task_246_surface_material_property_visualization_data-pipeline",
+      "directory": "pipelines/tasks/tv2v/Task_246",
+      "source_repository": "tv2v-reasoning"
+    },
+    {
+      "task_key": "tv2v:Task_247",
+      "commit": "ab6bed6e7b78e20c3eab2f618cbc4e2559d663b1",
+      "source_root": "pipelines/not_ready/Task_247_chip_power_map_to_ir_drop_visualization_data-pipeline",
+      "directory": "pipelines/tasks/tv2v/Task_247",
+      "source_repository": "tv2v-reasoning"
+    },
+    {
+      "task_key": "tv2v:Task_248",
+      "commit": "61105f58e63bdd82bb13b8e1dc74ab71f9345557",
+      "source_root": "pipelines/not_ready/Task_248_category_conditioned_multi_object_tracking_data-pipeline",
+      "directory": "pipelines/tasks/tv2v/Task_248",
+      "source_repository": "tv2v-reasoning"
+    },
+    {
+      "task_key": "tv2v:Task_249",
+      "commit": "e8f7e877f20012a0c973445fcc3f299f8f1659e9",
+      "source_root": "pipelines/not_ready/Task_249_next_active_object_anticipation_data-pipeline",
+      "directory": "pipelines/tasks/tv2v/Task_249",
+      "source_repository": "tv2v-reasoning"
+    },
+    {
+      "task_key": "tv2v:Task_250",
+      "commit": "da25f5d2e823cdd2827c8e306edd0d3d13179c47",
+      "source_root": "pipelines/not_ready/Task_250_reassemble_cross_view_translation_data-pipeline",
+      "directory": "pipelines/tasks/tv2v/Task_250",
+      "source_repository": "tv2v-reasoning"
+    },
+    {
+      "task_key": "tv2v:Task_251",
+      "commit": "decffb64cd5601dfd810b0cf94e18ead660c50f6",
+      "source_root": "pipelines/not_ready/Task_251_real_robot_cross_view_translation_data-pipeline",
+      "directory": "pipelines/tasks/tv2v/Task_251",
+      "source_repository": "tv2v-reasoning"
+    },
+    {
+      "task_key": "tv2v:Task_252",
+      "commit": "cd8125ba9b475109c14e68b8d8bfd35f0a569348",
+      "source_root": "pipelines/not_ready/Task_252_vehicle_motion_state_annotation_data-pipeline",
+      "directory": "pipelines/tasks/tv2v/Task_252",
+      "source_repository": "tv2v-reasoning"
+    },
+    {
+      "task_key": "tv2v:Task_254",
+      "commit": "ca81f420d3633d2777f8376bb28fca5c3588b201",
+      "source_root": "pipelines/not_ready/Task_254_depth_map_video_rendering_data-pipeline",
+      "directory": "pipelines/tasks/tv2v/Task_254",
+      "source_repository": "tv2v-reasoning"
+    },
+    {
+      "task_key": "tv2v:Task_255",
+      "commit": "7c749c10495fcaff44ca5d387503ed8ad022cb7b",
+      "source_root": "pipelines/not_ready/Task_255_vehicle_motion_state_annotation_data-pipeline",
+      "directory": "pipelines/tasks/tv2v/Task_255",
+      "source_repository": "tv2v-reasoning"
+    },
+    {
+      "task_key": "tv2v:Task_263",
+      "commit": "a58f87171f107c7695b529b7dfefbd5aaa9456b2",
+      "source_root": "pipelines/not_ready/Task_263_prompt_guided_single_object_3d_grounding_data-pipeline",
+      "directory": "pipelines/tasks/tv2v/Task_263",
+      "source_repository": "tv2v-reasoning"
+    },
+    {
+      "task_key": "tv2v:Task_264",
+      "commit": "8ddda4980c7c1d4bf5edc8e33f204c4ee88b8f47",
+      "source_root": "pipelines/not_ready/Task_264_robot_masked_action_visualization_data-pipeline",
+      "directory": "pipelines/tasks/tv2v/Task_264",
+      "source_repository": "tv2v-reasoning"
+    },
+    {
+      "task_key": "tv2v:Task_266",
+      "commit": "67787a70e3c079f5dc696d003fbdbb825b07f289",
+      "source_root": "pipelines/not_ready/Task_266_analog_head_switching_noise_correction_data-pipeline",
+      "directory": "pipelines/tasks/tv2v/Task_266",
+      "source_repository": "tv2v-reasoning"
+    },
+    {
+      "task_key": "tv2v:Task_271",
+      "commit": "21468eced859aefbc2396440cbe34bc20e9b0ba7",
+      "source_root": "pipelines/not_ready/Task_271_visual_prompt_mask_propagation_data-pipeline",
+      "directory": "pipelines/tasks/tv2v/Task_271",
+      "source_repository": "tv2v-reasoning"
+    },
+    {
+      "task_key": "tv2v:Task_275",
+      "commit": "efc9cfebce034fc0eca56e6282ece5a6b6669eaf",
+      "source_root": "pipelines/not_ready/Task_275_action_conditioned_bimanual_manipulation_video_continuation_data-pipeline",
+      "directory": "pipelines/tasks/tv2v/Task_275",
+      "source_repository": "tv2v-reasoning"
+    },
+    {
+      "task_key": "tv2v:Task_276",
+      "commit": "6d3bd6b53637c5f9618ccda243a585b34d9f6a02",
+      "source_root": "pipelines/not_ready/Task_276_video_scene_text_replacement_data-pipeline",
+      "directory": "pipelines/tasks/tv2v/Task_276",
+      "source_repository": "tv2v-reasoning"
+    },
+    {
+      "task_key": "tv2v:Task_278",
+      "commit": "927da66ec36f3010ae962d69bb28d8e6816c91dc",
+      "source_root": "pipelines/not_ready/Task_278_action-conditioned_gameplay_stutter_repair_data-pipeline",
+      "directory": "pipelines/tasks/tv2v/Task_278",
+      "source_repository": "tv2v-reasoning"
+    },
+    {
+      "task_key": "tv2v:Task_279",
+      "commit": "4febc70c1c0bd6d3d12f470647d310268af5a6ec",
+      "source_root": "pipelines/not_ready/Task_279_multiview_state_conditioned_robot_operation_continuation_data-pipeline",
+      "directory": "pipelines/tasks/tv2v/Task_279",
+      "source_repository": "tv2v-reasoning"
+    },
+    {
+      "task_key": "tv2v:Task_282",
+      "commit": "473a66c13aa34a5f22c6a53f8da32aff17637094",
+      "source_root": "pipelines/not_ready/Task_282_action_prediction_overlay_data-pipeline",
+      "directory": "pipelines/tasks/tv2v/Task_282",
+      "source_repository": "tv2v-reasoning"
+    },
+    {
+      "task_key": "tv2v:Task_285",
+      "commit": "d18a7373637c9ccce5eab1a479861bb4fad1e3be",
+      "source_root": "pipelines/not_ready/Task_285_segmentation_mask_correction_data-pipeline",
+      "directory": "pipelines/tasks/tv2v/Task_285",
+      "source_repository": "tv2v-reasoning"
+    },
+    {
+      "task_key": "tv2v:Task_289",
+      "commit": "7fec72c6705bd1da58ade8414f35c78a14b08a72",
+      "source_root": "pipelines/not_ready/Task_289_assembly_mistake_detection_annotation_data-pipeline",
+      "directory": "pipelines/tasks/tv2v/Task_289",
+      "source_repository": "tv2v-reasoning"
+    },
+    {
+      "task_key": "tv2v:Task_291",
+      "commit": "f655029c80264f01504e054d966ade0bec229de9",
+      "source_root": "pipelines/ready/Task_291_celebv_hq_talking_head_data-pipeline",
+      "directory": "pipelines/tasks/tv2v/Task_291",
+      "source_repository": "tv2v-reasoning"
+    },
+    {
+      "task_key": "tv2v:Task_293",
+      "commit": "89e6d878fe60244f1bf45bbc35db42ff071ec784",
+      "source_root": "pipelines/not_ready/Task_293_action_conditioned_multiview_robot_world_rollout_data-pipeline",
+      "directory": "pipelines/tasks/tv2v/Task_293",
+      "source_repository": "tv2v-reasoning"
+    },
+    {
+      "task_key": "tv2v:Task_296",
+      "commit": "7e770a9e089737b71be9731be10cbe79bf8e18b2",
+      "source_root": "pipelines/not_ready/Task_296_sparse_frame_dance_motion_restoration_data-pipeline",
+      "directory": "pipelines/tasks/tv2v/Task_296",
+      "source_repository": "tv2v-reasoning"
+    },
+    {
+      "task_key": "tv2v:Task_297",
+      "commit": "15a3b50c89e355d5f136c62a073dcdc2647f99e3",
+      "source_root": "pipelines/not_ready/Task_297_gaze_primed_hand_object_interaction_phase_visualization_data-pipeline",
+      "directory": "pipelines/tasks/tv2v/Task_297",
+      "source_repository": "tv2v-reasoning"
+    },
+    {
+      "task_key": "tv2v:Task_298",
+      "commit": "5ce7ff611ee151a5789e708cc98435e47456381d",
+      "source_root": "pipelines/not_ready/Task_298_droid_language_conditioned_robot_task_completion_data-pipeline",
+      "directory": "pipelines/tasks/tv2v/Task_298",
+      "source_repository": "tv2v-reasoning"
+    },
+    {
+      "task_key": "tv2v:Task_305",
+      "commit": "a4d881c06f59a86df9c18e8b02bafa6bcb00cd10",
+      "source_root": "pipelines/not_ready/Task_305_camera_egomotion_trajectory_visualization_data-pipeline",
+      "directory": "pipelines/tasks/tv2v/Task_305",
+      "source_repository": "tv2v-reasoning"
+    },
+    {
+      "task_key": "tv2v:Task_306",
+      "commit": "bf22d3d079524ac672dc4863d0e771eba67f8439",
+      "source_root": "generators/not_ready/Task_306_laser_reflection_path_prediction_data-generator",
+      "directory": "pipelines/tasks/tv2v/Task_306",
+      "source_repository": "tv2v-reasoning"
+    },
+    {
+      "task_key": "tv2v:Task_307",
+      "commit": "06a2edfb2efd229a3b2ab9012f397c668672fd1f",
+      "source_root": "generators/not_ready/Task_307_point_trajectory_tracking_visualization_data-generator",
+      "directory": "pipelines/tasks/tv2v/Task_307",
+      "source_repository": "tv2v-reasoning"
+    },
+    {
+      "task_key": "tv2v:Task_308",
+      "commit": "48ad55154415b9efafb80dc9ea92c660fda4c625",
+      "source_root": "pipelines/not_ready/Task_308_repetitive_action_counting_annotation_data-pipeline",
+      "directory": "pipelines/tasks/tv2v/Task_308",
+      "source_repository": "tv2v-reasoning"
+    },
+    {
+      "task_key": "tv2v:Task_309",
+      "commit": "1fbad2601dd4982278b679e2de4e279b4685d959",
+      "source_root": "pipelines/not_ready/Task_309_video_object_relation_annotation_data-pipeline",
+      "directory": "pipelines/tasks/tv2v/Task_309",
+      "source_repository": "tv2v-reasoning"
+    },
+    {
+      "task_key": "tv2v:Task_31",
+      "commit": "47e98c35a451d870fc96bce8167b958f89654f0a",
+      "source_root": "pipelines/not_ready/Task_31_causal_completion_data-pipeline",
+      "directory": "pipelines/tasks/tv2v/Task_31",
+      "source_repository": "tv2v-reasoning"
+    },
+    {
+      "task_key": "tv2v:Task_311",
+      "commit": "037cf4f29c7da06059cc2d938b4f14e5d055621b",
+      "source_root": "pipelines/not_ready/Task_311_causal_video_question_answer_visualization_data-pipeline",
+      "directory": "pipelines/tasks/tv2v/Task_311",
+      "source_repository": "tv2v-reasoning"
+    },
+    {
+      "task_key": "tv2v:Task_313",
+      "commit": "acc587b27e0c955077ba6b4fe5361494f8d0ced7",
+      "source_root": "pipelines/not_ready/Task_313_tool_mediated_contact_topology_state_visualization_data-pipeline",
+      "directory": "pipelines/tasks/tv2v/Task_313",
+      "source_repository": "tv2v-reasoning"
+    },
+    {
+      "task_key": "tv2v:Task_314",
+      "commit": "e9d31ad4e54972700c72473eb2da25253042729d",
+      "source_root": "pipelines/not_ready/Task_314_multi_object_bin_custody_and_occupancy_visualization_data-pipeline",
+      "directory": "pipelines/tasks/tv2v/Task_314",
+      "source_repository": "tv2v-reasoning"
+    },
+    {
+      "task_key": "tv2v:Task_315",
+      "commit": "a143196a5409f7eba4a3f893ced734d12168493d",
+      "source_root": "pipelines/not_ready/Task_315_egocentric_amodal_object_pose_continuity_visualization_data-pipeline",
+      "directory": "pipelines/tasks/tv2v/Task_315",
+      "source_repository": "tv2v-reasoning"
+    },
+    {
+      "task_key": "tv2v:Task_316",
+      "commit": "29431f611c0f69e5de1704ac444974e122c5e576",
+      "source_root": "pipelines/not_ready/Task_316_bimanual_object_mesh_contact_state_visualization_data-pipeline",
+      "directory": "pipelines/tasks/tv2v/Task_316",
+      "source_repository": "tv2v-reasoning"
+    },
+    {
+      "task_key": "tv2v:Task_317",
+      "commit": "ba4a0f7b3792aef77790d7ec7b79ffca59dd249d",
+      "source_root": "pipelines/not_ready/Task_317_rgb_video_to_publisher_relative_depth_data-pipeline",
+      "directory": "pipelines/tasks/tv2v/Task_317",
+      "source_repository": "tv2v-reasoning"
+    },
+    {
+      "task_key": "tv2v:Task_318",
+      "commit": "e942d3e37d8d1982799432a00235a0c3e59d2dcc",
+      "source_root": "pipelines/not_ready/Task_318_clean_reference_guided_video_lens_flare_removal_data-pipeline",
+      "directory": "pipelines/tasks/tv2v/Task_318",
+      "source_repository": "tv2v-reasoning"
+    },
+    {
+      "task_key": "tv2v:Task_325",
+      "commit": "28601b49db208ff341ce84308f69bb70c5d6968e",
+      "source_root": "pipelines/not_ready/Task_325_ditto_local_video_editing_data-pipeline",
+      "directory": "pipelines/tasks/tv2v/Task_325",
+      "source_repository": "tv2v-reasoning"
+    },
+    {
+      "task_key": "tv2v:Task_327",
+      "commit": "f583aad3b221da605fd74a77fc4344408d3ba4c2",
+      "source_root": "pipelines/not_ready/Task_327_video-delighting-material-recovery_data-pipeline",
+      "directory": "pipelines/tasks/tv2v/Task_327",
+      "source_repository": "tv2v-reasoning"
+    },
+    {
+      "task_key": "tv2v:Task_329",
+      "commit": "46803bcd339c98166c225f2e8208fdb924d78087",
+      "source_root": "pipelines/not_ready/Task_329_sliding_friction_coefficient_visualization_data-pipeline",
+      "directory": "pipelines/tasks/tv2v/Task_329",
+      "source_repository": "tv2v-reasoning"
+    },
+    {
+      "task_key": "tv2v:Task_33",
+      "commit": "4f2f82598c46da43f9f4786854c50850ac32627f",
+      "source_root": "pipelines/not_ready/Task_33_vector_narrative_reordering_data-pipeline",
+      "directory": "pipelines/tasks/tv2v/Task_33",
+      "source_repository": "tv2v-reasoning"
+    },
+    {
+      "task_key": "tv2v:Task_331",
+      "commit": "cc4a0d299966b9deafb7ec0eb392057fd42c4281",
+      "source_root": "pipelines/not_ready/Task_331_robot_tool_target_semantic_role_highlighting_data-pipeline",
+      "directory": "pipelines/tasks/tv2v/Task_331",
+      "source_repository": "tv2v-reasoning"
+    },
+    {
+      "task_key": "tv2v:Task_332",
+      "commit": "469c175ea965d662c35eb8561c6aee1c986ada99",
+      "source_root": "pipelines/not_ready/Task_332_raw_physics_video_to_goal_force_causal_overlay_visualization_data-pipeline",
+      "directory": "pipelines/tasks/tv2v/Task_332",
+      "source_repository": "tv2v-reasoning"
+    },
+    {
+      "task_key": "tv2v:Task_334",
+      "commit": "439349f6ce17795530a57532ba16656c5def129b",
+      "source_root": "pipelines/not_ready/Task_334_prompt_guided_single_view_multishot_recinematography_data-pipeline",
+      "directory": "pipelines/tasks/tv2v/Task_334",
+      "source_repository": "tv2v-reasoning"
+    },
+    {
+      "task_key": "tv2v:Task_335",
+      "commit": "4ae2f04fcadc924fbeb904842a59dd34546d23cb",
+      "source_root": "pipelines/not_ready/Task_335_tone_mapped_hdr_to_rich_color_short_exposure_rendering_data-pipeline",
+      "directory": "pipelines/tasks/tv2v/Task_335",
+      "source_repository": "tv2v-reasoning"
+    },
+    {
+      "task_key": "tv2v:Task_336",
+      "commit": "5bada1a55c5ed80ee0903fd55fe4fd37579a0dfb",
+      "source_root": "pipelines/not_ready/Task_336_mask-guided_video_object_segmentation_data-pipeline",
+      "directory": "pipelines/tasks/tv2v/Task_336",
+      "source_repository": "tv2v-reasoning"
+    },
+    {
+      "task_key": "tv2v:Task_338",
+      "commit": "1ed0dfbd106f4f22b0d1c68084e123d9bb28e5a3",
+      "source_root": "pipelines/not_ready/Task_338_industrial_smoke_emission_status_visualization_data-pipeline",
+      "directory": "pipelines/tasks/tv2v/Task_338",
+      "source_repository": "tv2v-reasoning"
+    },
+    {
+      "task_key": "tv2v:Task_34",
+      "commit": "7f115138bb023bb1407a181d298638f32cbd3cde",
+      "source_root": "pipelines/not_ready/Task_34_motion_transfer_data-pipeline",
+      "directory": "pipelines/tasks/tv2v/Task_34",
+      "source_repository": "tv2v-reasoning"
+    },
+    {
+      "task_key": "tv2v:Task_342",
+      "commit": "327ac795c7ee89d7032bdc8fe9ba22ef75289410",
+      "source_root": "pipelines/not_ready/Task_342_atmospheric_turbulence_restoration_data-pipeline",
+      "directory": "pipelines/tasks/tv2v/Task_342",
+      "source_repository": "tv2v-reasoning"
+    },
+    {
+      "task_key": "tv2v:Task_345",
+      "commit": "89437577cf0cb07f96c3e6621decf34d13a06b13",
+      "source_root": "pipelines/not_ready/Task_345_activitynet_caption_guided_event_clip_extraction_data-pipeline",
+      "directory": "pipelines/tasks/tv2v/Task_345",
+      "source_repository": "tv2v-reasoning"
+    },
+    {
+      "task_key": "tv2v:Task_347",
+      "commit": "2dae32cee1df4ad548f2f7a6f5202dd9e112dae6",
+      "source_root": "pipelines/not_ready/Task_347_temporal_road_structure_bev_reconstruction_data-pipeline",
+      "directory": "pipelines/tasks/tv2v/Task_347",
+      "source_repository": "tv2v-reasoning"
+    },
+    {
+      "task_key": "tv2v:Task_348",
+      "commit": "b91ab8371046c1d74d17d13afe8464b96f1e4ac1",
+      "source_root": "pipelines/not_ready/Task_348_driving_actor_motion_state_trajectory_annotation_data-pipeline",
+      "directory": "pipelines/tasks/tv2v/Task_348",
+      "source_repository": "tv2v-reasoning"
+    },
+    {
+      "task_key": "tv2v:Task_349",
+      "commit": "50b8bdc54534387262033b79b4b7c88f1bba2aae",
+      "source_root": "pipelines/not_ready/Task_349_instruction_guided_region_preserving_video_editing_data-pipeline",
+      "directory": "pipelines/tasks/tv2v/Task_349",
+      "source_repository": "tv2v-reasoning"
+    },
+    {
+      "task_key": "tv2v:Task_350",
+      "commit": "32fa53eaf7bcd08268a733a3a68e78d88e405189",
+      "source_root": "pipelines/not_ready/Task_350_road_traffic_control_facility_mask_and_label_overlay_data-pipeline",
+      "directory": "pipelines/tasks/tv2v/Task_350",
+      "source_repository": "tv2v-reasoning"
+    },
+    {
+      "task_key": "tv2v:Task_351",
+      "commit": "64de5bbe293f7b51bdf3f9c2ead9627fa16b1e53",
+      "source_root": "pipelines/not_ready/Task_351_physion_object_relative_velocity_visualization_data-pipeline",
+      "directory": "pipelines/tasks/tv2v/Task_351",
+      "source_repository": "tv2v-reasoning"
+    },
+    {
+      "task_key": "tv2v:Task_352",
+      "commit": "cb64a23dcfbd6a2b8dbb6dc41fc6e8a0f6255656",
+      "source_root": "pipelines/not_ready/Task_352_support_relation_loss_falling_onset_annotation_data-pipeline",
+      "directory": "pipelines/tasks/tv2v/Task_352",
+      "source_repository": "tv2v-reasoning"
+    },
+    {
+      "task_key": "tv2v:Task_353",
+      "commit": "f7a457be926b95c9bdc933559c706d239f520465",
+      "source_root": "pipelines/not_ready/Task_353_domino_chain_trigger_order_reconstruction_data-pipeline",
+      "directory": "pipelines/tasks/tv2v/Task_353",
+      "source_repository": "tv2v-reasoning"
+    },
+    {
+      "task_key": "tv2v:Task_354",
+      "commit": "1b1da83538ae72173c925f608b4a0f3a9413e9f5",
+      "source_root": "pipelines/not_ready/Task_354_instruction_guided_video_editing_data-pipeline",
+      "directory": "pipelines/tasks/tv2v/Task_354",
+      "source_repository": "tv2v-reasoning"
+    },
+    {
+      "task_key": "tv2v:Task_355",
+      "commit": "c58ff61a52c934d7f69e53f484146f14a7ba1b85",
+      "source_root": "pipelines/not_ready/Task_355_reference_guided_isolated_sign_word_caption_overlay_data-pipeline",
+      "directory": "pipelines/tasks/tv2v/Task_355",
+      "source_repository": "tv2v-reasoning"
+    },
+    {
+      "task_key": "tv2v:Task_357",
+      "commit": "5c48a62de67dc0cc4e8f909335aa044b16ddd2ce",
+      "source_root": "pipelines/not_ready/Task_357_blind_bitstream_corrupted_video_recovery_data-pipeline",
+      "directory": "pipelines/tasks/tv2v/Task_357",
+      "source_repository": "tv2v-reasoning"
+    },
+    {
+      "task_key": "tv2v:Task_359",
+      "commit": "e977bd5a4ab51dbe121601c987f7e5dcf14ad99f",
+      "source_root": "pipelines/not_ready/Task_359_joint_audio_visual_video_editing_data-pipeline",
+      "directory": "pipelines/tasks/tv2v/Task_359",
+      "source_repository": "tv2v-reasoning"
+    },
+    {
+      "task_key": "tv2v:Task_36",
+      "commit": "9ffa182811c2d15ae310ad98695c4f09af1b2357",
+      "source_root": "pipelines/not_ready/Task_36_thermal_video_data-pipeline",
+      "directory": "pipelines/tasks/tv2v/Task_36",
+      "source_repository": "tv2v-reasoning"
+    },
+    {
+      "task_key": "tv2v:Task_360",
+      "commit": "54abe63ad69d5a0ec99e1e3ed59f6fc7f888b00b",
+      "source_root": "pipelines/not_ready/Task_360_satellite_building_lifecycle_tracking_data-pipeline",
+      "directory": "pipelines/tasks/tv2v/Task_360",
+      "source_repository": "tv2v-reasoning"
+    },
+    {
+      "task_key": "tv2v:Task_365",
+      "commit": "2eec4df3ea76bdbd71d2496a3e1376042b38f9f8",
+      "source_root": "pipelines/not_ready/Task_365_clip_action_recognition_overlay_data-pipeline",
+      "directory": "pipelines/tasks/tv2v/Task_365",
+      "source_repository": "tv2v-reasoning"
+    },
+    {
+      "task_key": "tv2v:Task_366",
+      "commit": "f4c9a6d2107f1a3c478402f65e3a3bcba13872fb",
+      "source_root": "pipelines/not_ready/Task_366_frame_aligned_bimanual_hand_skeleton_overlay_data-pipeline",
+      "directory": "pipelines/tasks/tv2v/Task_366",
+      "source_repository": "tv2v-reasoning"
+    },
+    {
+      "task_key": "tv2v:Task_367",
+      "commit": "a731ec761fe7f2201430df6255c8bdb2e61955fa",
+      "source_root": "pipelines/not_ready/Task_367_multi_person_identity_and_trajectory_visualization_data-pipeline",
+      "directory": "pipelines/tasks/tv2v/Task_367",
+      "source_repository": "tv2v-reasoning"
+    },
+    {
+      "task_key": "tv2v:Task_37",
+      "commit": "337918b566addd5f6461d357bceccd1098315892",
+      "source_root": "pipelines/not_ready/Task_37_crop_growth_intervention_data-pipeline",
+      "directory": "pipelines/tasks/tv2v/Task_37",
+      "source_repository": "tv2v-reasoning"
+    },
+    {
+      "task_key": "tv2v:Task_370",
+      "commit": "2c4a5e187927d0f44824cf69dc22bd976e29674c",
+      "source_root": "pipelines/not_ready/Task_370_pedestrian_scale_transition_timeline_data-pipeline",
+      "directory": "pipelines/tasks/tv2v/Task_370",
+      "source_repository": "tv2v-reasoning"
+    },
+    {
+      "task_key": "tv2v:Task_372",
+      "commit": "2c2fa2cfa562c1e4fdc43226d76b478e82b36e56",
+      "source_root": "pipelines/not_ready/Task_372_tartanground_front_rgb_to_fixed_scale_depth_colormap_data-pipeline",
+      "directory": "pipelines/tasks/tv2v/Task_372",
+      "source_repository": "tv2v-reasoning"
+    },
+    {
+      "task_key": "tv2v:Task_373",
+      "commit": "4c44485bd7d7588195eef3df1ac548ba37d3b09b",
+      "source_root": "pipelines/not_ready/Task_373_synchronized_multiview_pinhole_to_robot_fisheye_video_synthesis_data-pipeline",
+      "directory": "pipelines/tasks/tv2v/Task_373",
+      "source_repository": "tv2v-reasoning"
+    },
+    {
+      "task_key": "tv2v:Task_374",
+      "commit": "be823405447578c25658cd0e486200c1e46b0ad7",
+      "source_root": "pipelines/not_ready/Task_374_temporal_disocclusion_region_visualization_data-pipeline",
+      "directory": "pipelines/tasks/tv2v/Task_374",
+      "source_repository": "tv2v-reasoning"
+    },
+    {
+      "task_key": "tv2v:Task_376",
+      "commit": "bcabd311db2dc81a86d80c2e95d7b9b53b25970f",
+      "source_root": "pipelines/not_ready/Task_376_era5_500hpa_geopotential_to_2m_temperature_translation_data-pipeline",
+      "directory": "pipelines/tasks/tv2v/Task_376",
+      "source_repository": "tv2v-reasoning"
+    },
+    {
+      "task_key": "tv2v:Task_377",
+      "commit": "9b923a318f76e292d7bc2e28fe4aca89d13401a3",
+      "source_root": "code-v2",
+      "directory": "pipelines/tasks/tv2v/Task_377",
+      "source_repository": "tv2v-reasoning"
+    },
+    {
+      "task_key": "tv2v:Task_378",
+      "commit": "f0e62caad96569e6a6ed3c561c9b93ad66aa7a18",
+      "source_root": "pipelines/not_ready/Task_378_bounded_compression_degradation_video_restoration_data-pipeline",
+      "directory": "pipelines/tasks/tv2v/Task_378",
+      "source_repository": "tv2v-reasoning"
+    },
+    {
+      "task_key": "tv2v:Task_379",
+      "commit": "24548e010bfdd1fed29c0b9695c012da099caeee",
+      "source_root": "pipelines/not_ready/Task_379_sar_guided_multitemporal_satellite_cloud_removal_data-pipeline",
+      "directory": "pipelines/tasks/tv2v/Task_379",
+      "source_repository": "tv2v-reasoning"
+    },
+    {
+      "task_key": "tv2v:Task_380",
+      "commit": "719bee8aa9f66e95921ddebd2e394d2764f40b2d",
+      "source_root": "pipelines/not_ready/Task_380_dyadic_mouse_social_behavior_role_visualization_data-pipeline",
+      "directory": "pipelines/tasks/tv2v/Task_380",
+      "source_repository": "tv2v-reasoning"
+    },
+    {
+      "task_key": "tv2v:Task_381",
+      "commit": "90bc2dcbd05d74e8e7cd8256a803e5bd745dd48d",
+      "source_root": "pipelines/not_ready/Task_381_subject_aware_background_bokeh_editing_data-pipeline",
+      "directory": "pipelines/tasks/tv2v/Task_381",
+      "source_repository": "tv2v-reasoning"
+    },
+    {
+      "task_key": "tv2v:Task_395",
+      "commit": "5243844613c17f415bd7de504be6b34c420521e4",
+      "source_root": "pipelines/not_ready/Task_395_robust_moving_foreground_segmentation_data-pipeline",
+      "directory": "pipelines/tasks/tv2v/Task_395",
+      "source_repository": "tv2v-reasoning"
+    },
+    {
+      "task_key": "tv2v:Task_396",
+      "commit": "95626b780fe2f7b84e9f34b6df34a7867074f532",
+      "source_root": "pipelines/not_ready/Task_396_multiview_rgb_to_lidar_range_video_data-pipeline",
+      "directory": "pipelines/tasks/tv2v/Task_396",
+      "source_repository": "tv2v-reasoning"
+    },
+    {
+      "task_key": "tv2v:Task_397",
+      "commit": "6c74a7ed9e23ae371c0595b6ad4f0a20d91c8bce",
+      "source_root": "pipelines/not_ready/Task_397_facepulse_trace_data-pipeline",
+      "directory": "pipelines/tasks/tv2v/Task_397",
+      "source_repository": "tv2v-reasoning"
+    },
+    {
+      "task_key": "tv2v:Task_398",
+      "commit": "e6c402f77e38d6ea7d309211c00bacde67be7268",
+      "source_root": "pipelines/not_ready/Task_398_perceptual_video_quality_score_visualization_data-pipeline",
+      "directory": "pipelines/tasks/tv2v/Task_398",
+      "source_repository": "tv2v-reasoning"
+    },
+    {
+      "task_key": "tv2v:Task_399",
+      "commit": "9087db9006ff26cf47a39370912357e80bcf9bb0",
+      "source_root": "generators/not_ready/Task_399_shot_transition_boundary_annotation_video_generation_data-generator",
+      "directory": "pipelines/tasks/tv2v/Task_399",
+      "source_repository": "tv2v-reasoning"
+    },
+    {
+      "task_key": "tv2v:Task_40",
+      "commit": "8b17eb2dd33fdcf1a343a673cabeef4b8ee38c1a",
+      "source_root": "pipelines/not_ready/Task_40_metamorphic_timelapse_prediction_data-pipeline",
+      "directory": "pipelines/tasks/tv2v/Task_40",
+      "source_repository": "tv2v-reasoning"
+    },
+    {
+      "task_key": "tv2v:Task_402",
+      "commit": "a4337461fa803a8b6b156b3845e135d50854f4d8",
+      "source_root": "pipelines/not_ready/Task_402_compositional_multi_instruction_video_editing_data-pipeline",
+      "directory": "pipelines/tasks/tv2v/Task_402",
+      "source_repository": "tv2v-reasoning"
+    },
+    {
+      "task_key": "tv2v:Task_403",
+      "commit": "0042fc5349ed74f8ab296aee95d00cdaf5c9d0a4",
+      "source_root": "pipelines/not_ready/Task_403_dynamic_camera_intrinsics_depth_video_visualization_data-pipeline",
+      "directory": "pipelines/tasks/tv2v/Task_403",
+      "source_repository": "tv2v-reasoning"
+    },
+    {
+      "task_key": "tv2v:Task_405",
+      "commit": "9e4c0e0c42238fd4a6961e064e3852b33fa4cd71",
+      "source_root": "pipelines/not_ready/Task_405_temporally_consistent_rain_restoration_data-pipeline",
+      "directory": "pipelines/tasks/tv2v/Task_405",
+      "source_repository": "tv2v-reasoning"
+    },
+    {
+      "task_key": "tv2v:Task_406",
+      "commit": "3513663b8d4d262ac4d4fecc5f4eb017fcb1a7f4",
+      "source_root": "generators/not_ready/Task_406_paper_folding_punch_unfolding_data-generator",
+      "directory": "pipelines/tasks/tv2v/Task_406",
+      "source_repository": "tv2v-reasoning"
+    },
+    {
+      "task_key": "tv2v:Task_407",
+      "commit": "cf2fcd89c7812d13d3b2b2de18872c5f7666dac4",
+      "source_root": "generators/not_ready/Task_407_circuit_connectivity_reasoning_data-generator",
+      "directory": "pipelines/tasks/tv2v/Task_407",
+      "source_repository": "tv2v-reasoning"
+    },
+    {
+      "task_key": "tv2v:Task_408",
+      "commit": "a719ced6c3e7f1eb3ebcdd663bb8653d5ea98e03",
+      "source_root": "generators/not_ready/Task_408_buoyancy_float_sink_prediction_data-generator",
+      "directory": "pipelines/tasks/tv2v/Task_408",
+      "source_repository": "tv2v-reasoning"
+    },
+    {
+      "task_key": "tv2v:Task_409",
+      "commit": "e7cb5a3199728ae2fc7a8f60c047cfe0a7a6ff0c",
+      "source_root": "generators/not_ready/Task_409_communicating_vessels_water_level_data-generator",
+      "directory": "pipelines/tasks/tv2v/Task_409",
+      "source_repository": "tv2v-reasoning"
+    },
+    {
+      "task_key": "tv2v:Task_411",
+      "commit": "b87ac6f34d0ec2b80d78eeae8516e7d282b91fd3",
+      "source_root": "pipelines/not_ready/Task_411_temporal_road_text_spotting_tracking_and_transcription_visualization_data-pipeline",
+      "directory": "pipelines/tasks/tv2v/Task_411",
+      "source_repository": "tv2v-reasoning"
+    },
+    {
+      "task_key": "tv2v:Task_412",
+      "commit": "8795bc87b75d09494ec1a798528a6b00523619eb",
+      "source_root": "pipelines/not_ready/Task_412_grid_visual_lipreading_to_word_timed_subtitle_video_data-pipeline",
+      "directory": "pipelines/tasks/tv2v/Task_412",
+      "source_repository": "tv2v-reasoning"
+    },
+    {
+      "task_key": "tv2v:Task_414",
+      "commit": "e00f7b834e9ede4c982aaf56a0e3ba3cfc092995",
+      "source_root": "pipelines/not_ready/Task_414_event_camera_object_6d_pose_mask_overlay_visualization_data-pipeline",
+      "directory": "pipelines/tasks/tv2v/Task_414",
+      "source_repository": "tv2v-reasoning"
+    },
+    {
+      "task_key": "tv2v:Task_417",
+      "commit": "1be6d0ba84e3ea13a42c70203922b6db50bea0aa",
+      "source_root": "pipelines/not_ready/Task_417_visible_wrist_gripper_opening_state_overlay_data-pipeline",
+      "directory": "pipelines/tasks/tv2v/Task_417",
+      "source_repository": "tv2v-reasoning"
+    },
+    {
+      "task_key": "tv2v:Task_418",
+      "commit": "c0b06cb832d964fbc56982442e00b550499c5932",
+      "source_root": "pipelines/not_ready/Task_418_daytime_visible_to_clean_longwave_infrared_translation_data-pipeline",
+      "directory": "pipelines/tasks/tv2v/Task_418",
+      "source_repository": "tv2v-reasoning"
+    },
+    {
+      "task_key": "tv2v:Task_419",
+      "commit": "edaad2678fe36ea297bbebd33a4e44e449e367a8",
+      "source_root": "pipelines/not_ready/Task_419_mrms_radar_precipitation_nowcasting_data-pipeline",
+      "directory": "pipelines/tasks/tv2v/Task_419",
+      "source_repository": "tv2v-reasoning"
+    },
+    {
+      "task_key": "tv2v:Task_420",
+      "commit": "b8db24d2b0d53ebd6034542cfd28b52bf88b862f",
+      "source_root": "pipelines/not_ready/Task_420_rgb_to_event_camera_motion_translation_data-pipeline",
+      "directory": "pipelines/tasks/tv2v/Task_420",
+      "source_repository": "tv2v-reasoning"
+    },
+    {
+      "task_key": "tv2v:Task_421",
+      "commit": "7750344b2050dacc851a2a7933eee75b06fef975",
+      "source_root": "pipelines/not_ready/Task_421_synchronized_top_to_wrist_garment_manipulation_view_translation_data-pipeline",
+      "directory": "pipelines/tasks/tv2v/Task_421",
+      "source_repository": "tv2v-reasoning"
+    },
+    {
+      "task_key": "tv2v:Task_423",
+      "commit": "32277d8122907ac5eec898a6cf84656bf6016f9d",
+      "source_root": "pipelines/not_ready/Task_423_humanoid_foot_contact_slip_visualization_data-pipeline",
+      "directory": "pipelines/tasks/tv2v/Task_423",
+      "source_repository": "tv2v-reasoning"
+    },
+    {
+      "task_key": "tv2v:Task_424",
+      "commit": "fafd0c45085b223f4db99a7ec4a33f85f65a7dd7",
+      "source_root": "pipelines/not_ready/Task_424_dynamic_snow_video_removal_data-pipeline",
+      "directory": "pipelines/tasks/tv2v/Task_424",
+      "source_repository": "tv2v-reasoning"
+    },
+    {
+      "task_key": "tv2v:Task_425",
+      "commit": "94f97a11c5f54b73a865cbc741be239041853a24",
+      "source_root": "pipelines/not_ready/Task_425_thermal_to_visible_rgb_video_translation_data-pipeline",
+      "directory": "pipelines/tasks/tv2v/Task_425",
+      "source_repository": "tv2v-reasoning"
+    },
+    {
+      "task_key": "tv2v:Task_428",
+      "commit": "ae11eef015bd090cd09ac52bb43ab085995e6178",
+      "source_root": "generators/not_ready/Task_428_same_time_background_and_scenery_replacement_data-generator",
+      "directory": "pipelines/tasks/tv2v/Task_428",
+      "source_repository": "tv2v-reasoning"
+    },
+    {
+      "task_key": "tv2v:Task_431",
+      "commit": "f56cb03c182657abbb6ea38a9ed9be3ca3f7c4f2",
+      "source_root": "pipelines/not_ready/Task_431_egocentric_gaze_scanpath_state_reconstruction_data-pipeline",
+      "directory": "pipelines/tasks/tv2v/Task_431",
+      "source_repository": "tv2v-reasoning"
+    },
+    {
+      "task_key": "tv2v:Task_433",
+      "commit": "174e9b9900c4cccfff08307500eea085ea529093",
+      "source_root": "pipelines/not_ready/Task_433_identity_aware_soccer_game_state_minimap_reconstruction_data-pipeline",
+      "directory": "pipelines/tasks/tv2v/Task_433",
+      "source_repository": "tv2v-reasoning"
+    },
+    {
+      "task_key": "tv2v:Task_434",
+      "commit": "bdcbe6da5af2ac5604a0211c7bb6f1cae010e6f8",
+      "source_root": "pipelines/not_ready/Task_434_dual_ir_satellite_to_radar_video_translation_data-pipeline",
+      "directory": "pipelines/tasks/tv2v/Task_434",
+      "source_repository": "tv2v-reasoning"
+    },
+    {
+      "task_key": "tv2v:Task_435",
+      "commit": "7b0cc49538d7546b0968880b1893ea2419ceffb9",
+      "source_root": "pipelines/not_ready/Task_435_partial_multiview_to_hidden_camera_reconstruction_data-pipeline",
+      "directory": "pipelines/tasks/tv2v/Task_435",
+      "source_repository": "tv2v-reasoning"
+    },
+    {
+      "task_key": "tv2v:Task_438",
+      "commit": "ffa51d2b4b41563479986e208188ae37b8d10498",
+      "source_root": "pipelines/not_ready/Task_438_time_to_collision_risk_visualization_data-pipeline",
+      "directory": "pipelines/tasks/tv2v/Task_438",
+      "source_repository": "tv2v-reasoning"
+    },
+    {
+      "task_key": "tv2v:Task_440",
+      "commit": "a3f9ee0f41c79a497cebc46d80d3cf0d5a2b6eec",
+      "source_root": "generators/not_ready/Task_440_deformable_object_strain_visualization_data-generator",
+      "directory": "pipelines/tasks/tv2v/Task_440",
+      "source_repository": "tv2v-reasoning"
+    },
+    {
+      "task_key": "tv2v:Task_441",
+      "commit": "5da07f9012d1c254940c6941cd4c90133f2b56ed",
+      "source_root": "pipelines/not_ready/Task_441_periodic_flicker_banding_removal_data-pipeline",
+      "directory": "pipelines/tasks/tv2v/Task_441",
+      "source_repository": "tv2v-reasoning"
+    },
+    {
+      "task_key": "tv2v:Task_444",
+      "commit": "54330fb7e9687f123ea10bc728ace0695a254576",
+      "source_root": "pipelines/not_ready/Task_444_text_guided_directional_relighting_data-pipeline",
+      "directory": "pipelines/tasks/tv2v/Task_444",
+      "source_repository": "tv2v-reasoning"
+    },
+    {
+      "task_key": "tv2v:Task_445",
+      "commit": "f18ad18edd06df49275f66526c2f647974d07864",
+      "source_root": "pipelines/not_ready/Task_445_instruction_guided_weather_editing_data-pipeline",
+      "directory": "pipelines/tasks/tv2v/Task_445",
+      "source_repository": "tv2v-reasoning"
+    },
+    {
+      "task_key": "tv2v:Task_446",
+      "commit": "7a5397f628c1eafd3f651d1ff3185c2107e71b66",
+      "source_root": "pipelines/not_ready/Task_446_instruction_guided_season_environment_editing_data-pipeline",
+      "directory": "pipelines/tasks/tv2v/Task_446",
+      "source_repository": "tv2v-reasoning"
+    },
+    {
+      "task_key": "tv2v:Task_447",
+      "commit": "0e422345c0306ac954c4e83bc9814c23bb0c21b3",
+      "source_root": "pipelines/not_ready/Task_447_instruction_guided_vfx_editing_data-pipeline",
+      "directory": "pipelines/tasks/tv2v/Task_447",
+      "source_repository": "tv2v-reasoning"
+    },
+    {
+      "task_key": "tv2v:Task_450",
+      "commit": "83c05456afb9c6b7b8a74282f0ff7120e924c449",
+      "source_root": "generators/not_ready/Task_450_objaverse_upper_hemisphere_to_full_sphere_orbit_completion_data-generator",
+      "directory": "pipelines/tasks/tv2v/Task_450",
+      "source_repository": "tv2v-reasoning"
+    },
+    {
+      "task_key": "tv2v:Task_454",
+      "commit": "8d38fbefb80ef88fad60f72fad4aef23f6416d12",
+      "source_root": "pipelines/not_ready/Task_454_libero_language_conditioned_video_continuation_data-pipeline",
+      "directory": "pipelines/tasks/tv2v/Task_454",
+      "source_repository": "tv2v-reasoning"
+    },
+    {
+      "task_key": "tv2v:Task_457",
+      "commit": "5e563d0c982650072add91c15f97be3eb7f6bff6",
+      "source_root": "pipelines/not_ready/Task_457_clevrer_counterfactual_event_visualization_data-pipeline",
+      "directory": "pipelines/tasks/tv2v/Task_457",
+      "source_repository": "tv2v-reasoning"
+    },
+    {
+      "task_key": "tv2v:Task_458",
+      "commit": "4412b34011e8c72eccca7b76c893b0dffcaac68f",
+      "source_root": "pipelines/not_ready/Task_458_openve_hq_1m_data-pipeline",
+      "directory": "pipelines/tasks/tv2v/Task_458",
+      "source_repository": "tv2v-reasoning"
+    },
+    {
+      "task_key": "tv2v:Task_461",
+      "commit": "c4cfc38ada2b41a5691122153b9ebacdf823c702",
+      "source_root": "pipelines/not_ready/Task_461_funqa_data-pipeline",
+      "directory": "pipelines/tasks/tv2v/Task_461",
+      "source_repository": "tv2v-reasoning"
+    },
+    {
+      "task_key": "tv2v:Task_464",
+      "commit": "e1ee61f5a6b8c0eee32839ad3e052d44840280dd",
+      "source_root": "pipelines/not_ready/Task_464_air_writing_transcription_data-pipeline",
+      "directory": "pipelines/tasks/tv2v/Task_464",
+      "source_repository": "tv2v-reasoning"
+    },
+    {
+      "task_key": "tv2v:Task_465",
+      "commit": "53c91c76dae6df6c6bddddaaa2f532f93095ebd3",
+      "source_root": "pipelines/not_ready/Task_465_jump-cell-painting-organelle-channel-completion_data-pipeline",
+      "directory": "pipelines/tasks/tv2v/Task_465",
+      "source_repository": "tv2v-reasoning"
+    },
+    {
+      "task_key": "tv2v:Task_468",
+      "commit": "986adbf519f1855147c09b27adda62d1fde8cf14",
+      "source_root": "pipelines/not_ready/Task_468_soccer_pitch_marking_semantic_video_reconstruction_data-pipeline",
+      "directory": "pipelines/tasks/tv2v/Task_468",
+      "source_repository": "tv2v-reasoning"
+    },
+    {
+      "task_key": "tv2v:Task_47",
+      "commit": "454f70e360575013fd8682a2e229d459c65003f4",
+      "source_root": "pipelines/not_ready/Task_47_depth_estimation_data-pipeline",
+      "directory": "pipelines/tasks/tv2v/Task_47",
+      "source_repository": "tv2v-reasoning"
+    },
+    {
+      "task_key": "tv2v:Task_471",
+      "commit": "a919ae4982cf50e8e17db17ec93b73d0d89b237f",
+      "source_root": "pipelines/not_ready/Task_471_moving_cable_motion_segmentation_data-pipeline",
+      "directory": "pipelines/tasks/tv2v/Task_471",
+      "source_repository": "tv2v-reasoning"
+    },
+    {
+      "task_key": "tv2v:Task_474",
+      "commit": "008e28dcc23b7555d8b6dd67ee40b0379ef11aaf",
+      "source_root": "pipelines/not_ready/Task_474_stereo_pair_temporal_desynchronization_correction_data-pipeline",
+      "directory": "pipelines/tasks/tv2v/Task_474",
+      "source_repository": "tv2v-reasoning"
+    },
+    {
+      "task_key": "tv2v:Task_475",
+      "commit": "7197b48f2ecec89487e1639fb70977c55e8e3cb8",
+      "source_root": "pipelines/not_ready/Task_475_front_rgb_to_automotive_radar_return_power_data-pipeline",
+      "directory": "pipelines/tasks/tv2v/Task_475",
+      "source_repository": "tv2v-reasoning"
+    },
+    {
+      "task_key": "tv2v:Task_477",
+      "commit": "d1cfc275d63d00900da5487a4e4a49db86e5ea4c",
+      "source_root": "pipelines/not_ready/Task_477_goes_ir_to_lightning_flash_extent_density_data-pipeline",
+      "directory": "pipelines/tasks/tv2v/Task_477",
+      "source_repository": "tv2v-reasoning"
+    },
+    {
+      "task_key": "tv2v:Task_48",
+      "commit": "41ddaa3440bccc0d653c509853a552b31957e8b7",
+      "source_root": "pipelines/not_ready/Task_48_rehabilitation_action_assessment_data-pipeline",
+      "directory": "pipelines/tasks/tv2v/Task_48",
+      "source_repository": "tv2v-reasoning"
+    },
+    {
+      "task_key": "tv2v:Task_484",
+      "commit": "6e305576dc615c839b4bf366a9b06337bae702ee",
+      "source_root": "pipelines/not_ready/Task_484_accelerated_cardiac_cine_mri_reconstruction_data-pipeline",
+      "directory": "pipelines/tasks/tv2v/Task_484",
+      "source_repository": "tv2v-reasoning"
+    },
+    {
+      "task_key": "tv2v:Task_486",
+      "commit": "cb718dac47ec66029a166d3d993957ba23931835",
+      "source_root": "pipelines/not_ready/Task_486_mobile_ui_next_action_prediction_data-pipeline",
+      "directory": "pipelines/tasks/tv2v/Task_486",
+      "source_repository": "tv2v-reasoning"
+    },
+    {
+      "task_key": "tv2v:Task_487",
+      "commit": "5c4684f3b9a8e40d17842b5903dc533498ffbec8",
+      "source_root": "pipelines/not_ready/Task_487_workout_form_error_annotation_data-pipeline",
+      "directory": "pipelines/tasks/tv2v/Task_487",
+      "source_repository": "tv2v-reasoning"
+    },
+    {
+      "task_key": "tv2v:Task_490",
+      "commit": "ab7f48a8025333536bd7adc8de117d55ba02c477",
+      "source_root": "pipelines/not_ready/Task_490_industrial_procedure_keystep_timeline_overlay_data-pipeline",
+      "directory": "pipelines/tasks/tv2v/Task_490",
+      "source_repository": "tv2v-reasoning"
+    },
+    {
+      "task_key": "tv2v:Task_491",
+      "commit": "bdc3ef1940712e9975dfc1c46b350c434bd5abca",
+      "source_root": "pipelines/not_ready/Task_491_visible_object_instance_segmentation_video_data-pipeline",
+      "directory": "pipelines/tasks/tv2v/Task_491",
+      "source_repository": "tv2v-reasoning"
+    },
+    {
+      "task_key": "tv2v:Task_493",
+      "commit": "a1b2dbc9e8cae1cfe334b28714e3c9b46e10afa4",
+      "source_root": "pipelines/not_ready/Task_493_hmi_vector_magnetic_field_to_aia_171_euv_translation_data-pipeline",
+      "directory": "pipelines/tasks/tv2v/Task_493",
+      "source_repository": "tv2v-reasoning"
+    },
+    {
+      "task_key": "tv2v:Task_495",
+      "commit": "72a61779bb0300a03f686960723d648aca4722c9",
+      "source_root": "pipelines/not_ready/Task_495_synthetic_room_camera_history_to_immediate_future_video_data-pipeline",
+      "directory": "pipelines/tasks/tv2v/Task_495",
+      "source_repository": "tv2v-reasoning"
+    },
+    {
+      "task_key": "tv2v:Task_496",
+      "commit": "30bee69bbcd113ccfffcbf882cc2425d9defc953",
+      "source_root": "pipelines/not_ready/Task_496_locomotion_rgb_history_to_immediate_future_video_data-pipeline",
+      "directory": "pipelines/tasks/tv2v/Task_496",
+      "source_repository": "tv2v-reasoning"
+    },
+    {
+      "task_key": "tv2v:Task_498",
+      "commit": "2f5b4c6e9fe4a9b27ed4098ca2ba23d12b6954d6",
+      "source_root": "pipelines/not_ready/Task_498_finegym_subaction_phase_continuation_data-pipeline",
+      "directory": "pipelines/tasks/tv2v/Task_498",
+      "source_repository": "tv2v-reasoning"
+    },
+    {
+      "task_key": "tv2v:Task_499",
+      "commit": "b4de18d05a31c8ecbc5cb89ed94c0903d0db70c8",
+      "source_root": "pipelines/not_ready/Task_499_hyperkvasir_endoscopy_finding_timeline_editing_data-pipeline",
+      "directory": "pipelines/tasks/tv2v/Task_499",
+      "source_repository": "tv2v-reasoning"
+    },
+    {
+      "task_key": "tv2v:Task_501",
+      "commit": "9433fcfcdb4d92526c702976243910341dccc37f",
+      "source_root": "pipelines/not_ready/Task_501_nexar_dashcam_pre_event_continuation_data-pipeline",
+      "directory": "pipelines/tasks/tv2v/Task_501",
+      "source_repository": "tv2v-reasoning"
+    },
+    {
+      "task_key": "tv2v:Task_502",
+      "commit": "3b64626b391a230936bcce73cf3ed761ff8f7ab9",
+      "source_root": "pipelines/not_ready/Task_502_tartanair_depth_heatmap_overlay_editing_data-pipeline",
+      "directory": "pipelines/tasks/tv2v/Task_502",
+      "source_repository": "tv2v-reasoning"
+    },
+    {
+      "task_key": "tv2v:Task_504",
+      "commit": "78368fd88ee4e9017353b68d401acf6538be11a6",
+      "source_root": "pipelines/not_ready/Task_504_accident_driver_attention_prediction_data-pipeline",
+      "directory": "pipelines/tasks/tv2v/Task_504",
+      "source_repository": "tv2v-reasoning"
+    },
+    {
+      "task_key": "tv2v:Task_505",
+      "commit": "3b221b35108041cf839cd53a1a1e3e5eb58b7e8d",
+      "source_root": "pipelines/not_ready/Task_505_collision_event_causal_annotation_data-pipeline",
+      "directory": "pipelines/tasks/tv2v/Task_505",
+      "source_repository": "tv2v-reasoning"
+    },
+    {
+      "task_key": "tv2v:Task_506",
+      "commit": "193bf09879890dfd845c2221cc472e5779964f02",
+      "source_root": "pipelines/not_ready/Task_506_traffic_event_causal_qa_visualization_data-pipeline",
+      "directory": "pipelines/tasks/tv2v/Task_506",
+      "source_repository": "tv2v-reasoning"
+    },
+    {
+      "task_key": "tv2v:Task_507",
+      "commit": "4f36d86dd7b8fa2be0b3ab49d35c09f0f72f7762",
+      "source_root": "pipelines/not_ready/Task_507_monocular_video_to_3d_human_mesh_recovery_data-pipeline",
+      "directory": "pipelines/tasks/tv2v/Task_507",
+      "source_repository": "tv2v-reasoning"
+    },
+    {
+      "task_key": "tv2v:Task_510",
+      "commit": "a3052d5f8d3bc1aa2428cd989c2624a38265f508",
+      "source_root": "pipelines/not_ready/Task_510_foreign_frame_intrusion_repair_data-pipeline",
+      "directory": "pipelines/tasks/tv2v/Task_510",
+      "source_repository": "tv2v-reasoning"
+    },
+    {
+      "task_key": "tv2v:Task_521",
+      "commit": "116ae27f9de9791161c6dfd6c5cfd610abbaf497",
+      "source_root": "pipelines/not_ready/Task_521_synthetic_physics_rgb_to_metric_depth_video_data-pipeline",
+      "directory": "pipelines/tasks/tv2v/Task_521",
+      "source_repository": "tv2v-reasoning"
+    },
+    {
+      "task_key": "tv2v:Task_531",
+      "commit": "df2c30e1337ea48160f07ded6f7c21d244f28644",
+      "source_root": "pipelines/not_ready/Task_531_synchronized_hand_object_novel_view_video_generation_data-pipeline",
+      "directory": "pipelines/tasks/tv2v/Task_531",
+      "source_repository": "tv2v-reasoning"
+    },
+    {
+      "task_key": "tv2v:Task_533",
+      "commit": "2f51216538b896b47bc2e07b50309d75840e20a3",
+      "source_root": "pipelines/not_ready/Task_533_digital_typhoon_intensity_track_visualization_data-pipeline",
+      "directory": "pipelines/tasks/tv2v/Task_533",
+      "source_repository": "tv2v-reasoning"
+    },
+    {
+      "task_key": "tv2v:Task_534",
+      "commit": "1938aa463e0f876d75a6883c325997d14323c0fd",
+      "source_root": "pipelines/not_ready/Task_534_global_shallow_water_height_anomaly_rollout_forecasting_data-pipeline",
+      "directory": "pipelines/tasks/tv2v/Task_534",
+      "source_repository": "tv2v-reasoning"
+    },
+    {
+      "task_key": "tv2v:Task_535",
+      "commit": "3620b56c6a6abc480545877bf681dc0030a30dfe",
+      "source_root": "pipelines/not_ready/Task_535_laparoscopic_surgical_smoke_removal_data-pipeline",
+      "directory": "pipelines/tasks/tv2v/Task_535",
+      "source_repository": "tv2v-reasoning"
+    },
+    {
+      "task_key": "tv2v:Task_536",
+      "commit": "902bb7d2c747d59b82f7b19bf3788a4c4e5276f6",
+      "source_root": "pipelines/not_ready/Task_536_ultrasound_sparse_array_video_reconstruction_data-pipeline",
+      "directory": "pipelines/tasks/tv2v/Task_536",
+      "source_repository": "tv2v-reasoning"
+    },
+    {
+      "task_key": "tv2v:Task_538",
+      "commit": "5f415d669663fadb9bc131f9355d66895dcf42ec",
+      "source_root": "pipelines/not_ready/Task_538_stereo_rgb_to_metric_depth_video_data-pipeline",
+      "directory": "pipelines/tasks/tv2v/Task_538",
+      "source_repository": "tv2v-reasoning"
+    },
+    {
+      "task_key": "tv2v:Task_540",
+      "commit": "43f6c807ea74a3d8bd966628db2c0c8944ae4fb2",
+      "source_root": "pipelines/not_ready/Task_540_composite_video_dot_crawl_removal_data-pipeline",
+      "directory": "pipelines/tasks/tv2v/Task_540",
+      "source_repository": "tv2v-reasoning"
+    },
+    {
+      "task_key": "tv2v:Task_541",
+      "commit": "b9e666fabba7c5676d657ab354b71d7803786d8b",
+      "source_root": "generators/not_ready/Task_541_analog_scanline_dropout_repair_data-generator",
+      "directory": "pipelines/tasks/tv2v/Task_541",
+      "source_repository": "tv2v-reasoning"
+    },
+    {
+      "task_key": "tv2v:Task_544",
+      "commit": "34ede0f59bbd3e6c5311a3ba5ee073911957b415",
+      "source_root": "pipelines/not_ready/Task_544_uncropped_full_frame_video_stabilization_data-pipeline",
+      "directory": "pipelines/tasks/tv2v/Task_544",
+      "source_repository": "tv2v-reasoning"
+    },
+    {
+      "task_key": "tv2v:Task_545",
+      "commit": "53fb94bcc298c06f2aa0b2ea1d9bb94c8fab2534",
+      "source_root": "pipelines/not_ready/Task_545_multi_person_sports_phase_coordination_visualization_data-pipeline",
+      "directory": "pipelines/tasks/tv2v/Task_545",
+      "source_repository": "tv2v-reasoning"
+    },
+    {
+      "task_key": "tv2v:Task_548",
+      "commit": "c50484e77a79afde2f01b475c549d9360d5edf36",
+      "source_root": "pipelines/not_ready/Task_548_finevideo_rgb_to_grayscale_video_conversion_data-pipeline",
+      "directory": "pipelines/tasks/tv2v/Task_548",
+      "source_repository": "tv2v-reasoning"
+    },
+    {
+      "task_key": "tv2v:Task_549",
+      "commit": "286f286a14c192f8b31230eb237b3c2259f6a306",
+      "source_root": "pipelines/not_ready/Task_549_pedestrian_pose_depth_occlusion_visualization_data-pipeline",
+      "directory": "pipelines/tasks/tv2v/Task_549",
+      "source_repository": "tv2v-reasoning"
+    },
+    {
+      "task_key": "tv2v:Task_552",
+      "commit": "e73165529cc3a219308c90f1e645e5a87b01c644",
+      "source_root": "pipelines/not_ready/Task_552_street_scene_city_option_selection_data-pipeline",
+      "directory": "pipelines/tasks/tv2v/Task_552",
+      "source_repository": "tv2v-reasoning"
+    },
+    {
+      "task_key": "tv2v:Task_556",
+      "commit": "8f9b4726292a337ad09c450534f6f7ff1c942a69",
+      "source_root": "pipelines/not_ready/Task_556_wildlife_instance_mask_tracking_visualization_data-pipeline",
+      "directory": "pipelines/tasks/tv2v/Task_556",
+      "source_repository": "tv2v-reasoning"
+    },
+    {
+      "task_key": "tv2v:Task_557",
+      "commit": "c64aa4b742716ea47bef4a689548c9f5c945cc5a",
+      "source_root": "pipelines/not_ready/Task_557_camouflaged_animal_bbox_motion_state_visualization_data-pipeline",
+      "directory": "pipelines/tasks/tv2v/Task_557",
+      "source_repository": "tv2v-reasoning"
+    },
+    {
+      "task_key": "tv2v:Task_558",
+      "commit": "3dd50d2dbe585777bf82c43ed66db4a3dcb7a4ee",
+      "source_root": "pipelines/not_ready/Task_558_mobile_document_video_perspective_rectification_data-pipeline",
+      "directory": "pipelines/tasks/tv2v/Task_558",
+      "source_repository": "tv2v-reasoning"
+    },
+    {
+      "task_key": "tv2v:Task_565",
+      "commit": "9e83c7f29f37cef14d53e81445161a52e4d464c4",
+      "source_root": "pipelines/not_ready/Task_565_reverse_stroke_order_redrawing_data-pipeline",
+      "directory": "pipelines/tasks/tv2v/Task_565",
+      "source_repository": "tv2v-reasoning"
+    },
+    {
+      "task_key": "tv2v:Task_566",
+      "commit": "8700f0e7ddeb561b131f52daa5b40b7ec397a20b",
+      "source_root": "pipelines/not_ready/Task_566_automatic_descriptive_caption_overlay_data-pipeline",
+      "directory": "pipelines/tasks/tv2v/Task_566",
+      "source_repository": "tv2v-reasoning"
+    },
+    {
+      "task_key": "tv2v:Task_570",
+      "commit": "c27e33498bb368c8750793a34d6ecaa6441e72d5",
+      "source_root": "pipelines/not_ready/Task_570_motion_aware_video_exposure_blur_synthesis_data-pipeline",
+      "directory": "pipelines/tasks/tv2v/Task_570",
+      "source_repository": "tv2v-reasoning"
+    },
+    {
+      "task_key": "tv2v:Task_574",
+      "commit": "dc17aca725bf10e09951fedabdbb0d1d03a396ef",
+      "source_root": "pipelines/not_ready/Task_574_vkitti2_monocular_world_motion_magnitude_heatmap_data-pipeline",
+      "directory": "pipelines/tasks/tv2v/Task_574",
+      "source_repository": "tv2v-reasoning"
+    },
+    {
+      "task_key": "tv2v:Task_577",
+      "commit": "86a569550415d6e57f1c43570404247da30a496b",
+      "source_root": "pipelines/not_ready/Task_577_wild_sdg_synthetic_rgb_to_publisher_depth_pseudolabel_video_data-pipeline",
+      "directory": "pipelines/tasks/tv2v/Task_577",
+      "source_repository": "tv2v-reasoning"
+    },
+    {
+      "task_key": "tv2v:Task_578",
+      "commit": "b6ff8d30267f774f4cfe3ccfc0efd943c2f872df",
+      "source_root": "pipelines/not_ready/Task_578_synthetic_human_rgb_to_publisher_2d_pose_projection_overlay_data-pipeline",
+      "directory": "pipelines/tasks/tv2v/Task_578",
+      "source_repository": "tv2v-reasoning"
+    },
+    {
+      "task_key": "tv2v:Task_580",
+      "commit": "a8281046af1c4147038da93ca87d41af87b3dd55",
+      "source_root": "pipelines/not_ready/Task_580_robot_rgb_to_publisher_depth_video_data-pipeline",
+      "directory": "pipelines/tasks/tv2v/Task_580",
+      "source_repository": "tv2v-reasoning"
+    },
+    {
+      "task_key": "tv2v:Task_584",
+      "commit": "208f9fb2112080bbcccd539019081875c9ffeb25",
+      "source_root": "pipelines/not_ready/Task_584_frontal_asl_to_temporally_aligned_side_view_data-pipeline",
+      "directory": "pipelines/tasks/tv2v/Task_584",
+      "source_repository": "tv2v-reasoning"
+    },
+    {
+      "task_key": "tv2v:Task_585",
+      "commit": "f6dbcd7ef3a2a73700b798c3ad19476ab3360ffe",
+      "source_root": "pipelines/not_ready/Task_585_laia_trajectory_preserving_clear_to_hard_rain_driving_translation_data-pipeline",
+      "directory": "pipelines/tasks/tv2v/Task_585",
+      "source_repository": "tv2v-reasoning"
+    },
+    {
+      "task_key": "tv2v:Task_586",
+      "commit": "39c84596ce09c4fe05d7af25c92f0420acd0cd60",
+      "source_root": "pipelines/not_ready/Task_586_how2sign_asl_sentence_prefix_reconstruction_data-pipeline",
+      "directory": "pipelines/tasks/tv2v/Task_586",
+      "source_repository": "tv2v-reasoning"
+    },
+    {
+      "task_key": "tv2v:Task_595",
+      "commit": "c77d0a2f65a44739791750ffa2598187480169dc",
+      "source_root": "generators/not_ready/Task_595_manim_instruction_conditioned_animation_continuation_data-generator",
+      "directory": "pipelines/tasks/tv2v/Task_595",
+      "source_repository": "tv2v-reasoning"
+    },
+    {
+      "task_key": "tv2v:Task_598",
+      "commit": "87f3e55bb9bb4f142d80238d67f2d86d34833a79",
+      "source_root": "pipelines/not_ready/Task_598_adsorbate_catalyst_relaxation_continuation_data-pipeline",
+      "directory": "pipelines/tasks/tv2v/Task_598",
+      "source_repository": "tv2v-reasoning"
+    },
+    {
+      "task_key": "tv2v:Task_6",
+      "commit": "9bd84b8b66365c54f5ac96f0c4b04f8694eb1b05",
+      "source_root": "pipelines/not_ready/Task_6_autonomous_driving_object_recognition_data-pipeline",
+      "directory": "pipelines/tasks/tv2v/Task_6",
+      "source_repository": "tv2v-reasoning"
+    },
+    {
+      "task_key": "tv2v:Task_60",
+      "commit": "cdfa5c83071c7ec7d67ad2e191d59652a22b12fc",
+      "source_root": "pipelines/not_ready/Task_60_tcow_occlusion_state_completion_data-pipeline",
+      "directory": "pipelines/tasks/tv2v/Task_60",
+      "source_repository": "tv2v-reasoning"
+    },
+    {
+      "task_key": "tv2v:Task_612",
+      "commit": "8a23f30522f2b5254e36cd916e274a1e1c823505",
+      "source_root": "pipelines/not_ready/Task_612_mri_to_radiotherapy_ct_synthesis_data-pipeline",
+      "directory": "pipelines/tasks/tv2v/Task_612",
+      "source_repository": "tv2v-reasoning"
+    },
+    {
+      "task_key": "tv2v:Task_614",
+      "commit": "cc011d6fa0febb178391ab45108f7364ad0396f1",
+      "source_root": "pipelines/not_ready/Task_614_human_motion_to_ground_reaction_force_visualization_data-pipeline",
+      "directory": "pipelines/tasks/tv2v/Task_614",
+      "source_repository": "tv2v-reasoning"
+    },
+    {
+      "task_key": "tv2v:Task_615",
+      "commit": "468f22817e86a73cc77bff2d10e0201f71feac19",
+      "source_root": "pipelines/not_ready/Task_615_video_gamma_transfer_mismatch_correction_data-pipeline",
+      "directory": "pipelines/tasks/tv2v/Task_615",
+      "source_repository": "tv2v-reasoning"
+    },
+    {
+      "task_key": "tv2v:Task_617",
+      "commit": "4ad18b53a5d80fe64bc4affee5a4f8e36aa936ca",
+      "source_root": "generators/not_ready/Task_617_prompt_conditioned_analog_clock_time_shift_data-generator",
+      "directory": "pipelines/tasks/tv2v/Task_617",
+      "source_repository": "tv2v-reasoning"
+    },
+    {
+      "task_key": "tv2v:Task_618",
+      "commit": "51899965b5f4cfe9137a8529b6ec8e131f9f3603",
+      "source_root": "generators/not_ready/Task_618_calibrated_product_metric_dimension_visualization_data-generator",
+      "directory": "pipelines/tasks/tv2v/Task_618",
+      "source_repository": "tv2v-reasoning"
+    },
+    {
+      "task_key": "tv2v:Task_619",
+      "commit": "53405688cc2a2c5030f346be0579df681c8aede6",
+      "source_root": "pipelines/not_ready/Task_619_cad_primitive_type_visualization_data-pipeline",
+      "directory": "pipelines/tasks/tv2v/Task_619",
+      "source_repository": "tv2v-reasoning"
+    },
+    {
+      "task_key": "tv2v:Task_62",
+      "commit": "8b9df68ec0d4037cda08b41901dc5c6d56f84f4e",
+      "source_root": "pipelines/not_ready/Task_62_video_depth_enhancement_data-pipeline",
+      "directory": "pipelines/tasks/tv2v/Task_62",
+      "source_repository": "tv2v-reasoning"
+    },
+    {
+      "task_key": "tv2v:Task_627",
+      "commit": "2dd37b839e15cf215079f9cc7f37845f9da57930",
+      "source_root": "pipelines/not_ready/Task_627_eye_in_hand_rgb_to_bilateral_tactile_video_translation_data-pipeline",
+      "directory": "pipelines/tasks/tv2v/Task_627",
+      "source_repository": "tv2v-reasoning"
+    },
+    {
+      "task_key": "tv2v:Task_628",
+      "commit": "751fdc70a48fb9468c2123eafe27bf6d4e819971",
+      "source_root": "pipelines/not_ready/Task_628_av2_3d_cuboid_annotation_data-pipeline",
+      "directory": "pipelines/tasks/tv2v/Task_628",
+      "source_repository": "tv2v-reasoning"
+    },
+    {
+      "task_key": "tv2v:Task_629",
+      "commit": "256f365297feab407cbb7c487c27ee0a51df4730",
+      "source_root": "pipelines/not_ready/Task_629_av2_actor_motion_state_visualization_data-pipeline",
+      "directory": "pipelines/tasks/tv2v/Task_629",
+      "source_repository": "tv2v-reasoning"
+    },
+    {
+      "task_key": "tv2v:Task_630",
+      "commit": "0a203aa91e8ed89d9ccbfaafe1934dfb7dccac05",
+      "source_root": "pipelines/not_ready/Task_630_av2_rgb_to_dynamic_lidar_geometry_data-pipeline",
+      "directory": "pipelines/tasks/tv2v/Task_630",
+      "source_repository": "tv2v-reasoning"
+    },
+    {
+      "task_key": "tv2v:Task_633",
+      "commit": "dfae0e205862161dfbd0954000b926744fb6d083",
+      "source_root": "pipelines/not_ready/Task_633_desktop_gui_action_event_visualization_data-pipeline",
+      "directory": "pipelines/tasks/tv2v/Task_633",
+      "source_repository": "tv2v-reasoning"
+    },
+    {
+      "task_key": "tv2v:Task_639",
+      "commit": "83faf4e6765eacbeb5c576ada6710db52d007f7c",
+      "source_root": "pipelines/not_ready/Task_639_first_frame_query_point_trajectory_visualization_data-pipeline",
+      "directory": "pipelines/tasks/tv2v/Task_639",
+      "source_repository": "tv2v-reasoning"
+    },
+    {
+      "task_key": "tv2v:Task_64",
+      "commit": "cf2a7f2e18de3b5db013a80d4fb3e0f39e8fe8b6",
+      "source_root": "pipelines/not_ready/Task_64_object_permanence_repair_data-pipeline",
+      "directory": "pipelines/tasks/tv2v/Task_64",
+      "source_repository": "tv2v-reasoning"
+    },
+    {
+      "task_key": "tv2v:Task_641",
+      "commit": "9d7846bc9e9f56a7ddf572a1668999ba7fcac08f",
+      "source_root": "pipelines/not_ready/Task_641_anakin_local_appearance_swap_data-pipeline",
+      "directory": "pipelines/tasks/tv2v/Task_641",
+      "source_repository": "tv2v-reasoning"
+    },
+    {
+      "task_key": "tv2v:Task_644",
+      "commit": "a618a919765da2e62b764a499766d10526f031d5",
+      "source_root": "pipelines/not_ready/Task_644_rgb_to_diffuse_albedo_video_data-pipeline",
+      "directory": "pipelines/tasks/tv2v/Task_644",
+      "source_repository": "tv2v-reasoning"
+    },
+    {
+      "task_key": "tv2v:Task_647",
+      "commit": "86533fa40d635e923ae6cd9f37b14f82936f7cfc",
+      "source_root": "pipelines/not_ready/Task_647_road_pothole_binary_mask_video_segmentation_data-pipeline",
+      "directory": "pipelines/tasks/tv2v/Task_647",
+      "source_repository": "tv2v-reasoning"
+    },
+    {
+      "task_key": "tv2v:Task_649",
+      "commit": "bcb8a401b0864a999b13f080a9217471e7e402a8",
+      "source_root": "pipelines/not_ready/Task_649_ava_kinetics_action_continuation_data-pipeline",
+      "directory": "pipelines/tasks/tv2v/Task_649",
+      "source_repository": "tv2v-reasoning"
+    },
+    {
+      "task_key": "tv2v:Task_654",
+      "commit": "6a359af7db55bc45a78cdc029e90830ae245fd78",
+      "source_root": "pipelines/not_ready/Task_654_gps_coordinate_conditioned_rotating_globe_marking_data-pipeline",
+      "directory": "pipelines/tasks/tv2v/Task_654",
+      "source_repository": "tv2v-reasoning"
+    },
+    {
+      "task_key": "tv2v:Task_656",
+      "commit": "081bbade4fc9167ee90935ad93774d8598f02e8f",
+      "source_root": "pipelines/not_ready/Task_656_radial_chromatic_aberration_correction_data-pipeline",
+      "directory": "pipelines/tasks/tv2v/Task_656",
+      "source_repository": "tv2v-reasoning"
+    },
+    {
+      "task_key": "tv2v:Task_657",
+      "commit": "0d7fd0354b837cf8385830c0c99081b79ab5794a",
+      "source_root": "pipelines/not_ready/Task_657_temporal_frame_echo_removal_data-pipeline",
+      "directory": "pipelines/tasks/tv2v/Task_657",
+      "source_repository": "tv2v-reasoning"
+    },
+    {
+      "task_key": "tv2v:Task_658",
+      "commit": "8b64bca7e815df4c07774469287d5b002d687ad9",
+      "source_root": "pipelines/not_ready/Task_658_temporal_focus_breathing_correction_data-pipeline",
+      "directory": "pipelines/tasks/tv2v/Task_658",
+      "source_repository": "tv2v-reasoning"
+    },
+    {
+      "task_key": "tv2v:Task_660",
+      "commit": "d0c4031f02d8455e328b8546c6b19193add1c4e3",
+      "source_root": "pipelines/not_ready/Task_660_human_motion_trail_overlay_video_data-pipeline",
+      "directory": "pipelines/tasks/tv2v/Task_660",
+      "source_repository": "tv2v-reasoning"
+    },
+    {
+      "task_key": "tv2v:Task_662",
+      "commit": "e58888b3ddee44f29975827613c61a13983e7c4f",
+      "source_root": "generators/not_ready/Task_662_contact_response_timing_repair_data-generator",
+      "directory": "pipelines/tasks/tv2v/Task_662",
+      "source_repository": "tv2v-reasoning"
+    },
+    {
+      "task_key": "tv2v:Task_663",
+      "commit": "d09b45278b11a2cfad216b1f49565b2a2e50c533",
+      "source_root": "pipelines/not_ready/Task_663_robot_trajectory_gap_completion_data-pipeline",
+      "directory": "pipelines/tasks/tv2v/Task_663",
+      "source_repository": "tv2v-reasoning"
+    },
+    {
+      "task_key": "tv2v:Task_668",
+      "commit": "2cf145f50827955479352c1f3efa1c00aa48486b",
+      "source_root": "pipelines/not_ready/Task_668_physinone_rgb_instance_mask_overlay_data-pipeline",
+      "directory": "pipelines/tasks/tv2v/Task_668",
+      "source_repository": "tv2v-reasoning"
+    },
+    {
+      "task_key": "tv2v:Task_669",
+      "commit": "58607973f24eb35755f8d0297e26a14bc3ea2340",
+      "source_root": "pipelines/not_ready/Task_669_darkact_thermal_action_label_panel_data-pipeline",
+      "directory": "pipelines/tasks/tv2v/Task_669",
+      "source_repository": "tv2v-reasoning"
+    },
+    {
+      "task_key": "tv2v:Task_670",
+      "commit": "8366363e8bbfbe99e57ade13cbc1d40fc275fe71",
+      "source_root": "pipelines/not_ready/Task_670_textured_animation_to_skeletal_motion_visualization_data-pipeline",
+      "directory": "pipelines/tasks/tv2v/Task_670",
+      "source_repository": "tv2v-reasoning"
+    },
+    {
+      "task_key": "tv2v:Task_673",
+      "commit": "9eceb21b619ebb999db82d023121564e2dd85c6d",
+      "source_root": "pipelines/not_ready/Task_673_droid_local_temporal_corruption_restoration_data-pipeline",
+      "directory": "pipelines/tasks/tv2v/Task_673",
+      "source_repository": "tv2v-reasoning"
+    },
+    {
+      "task_key": "tv2v:Task_674",
+      "commit": "6db3b55838dfd472c69c8fa2dc652fc6f3db51f9",
+      "source_root": "pipelines/not_ready/Task_674_robot_manipulation_local_temporal_corruption_restoration_data-pipeline",
+      "directory": "pipelines/tasks/tv2v/Task_674",
+      "source_repository": "tv2v-reasoning"
+    },
+    {
+      "task_key": "tv2v:Task_695",
+      "commit": "f04bb378814c095fcde1c14d6b69c7a54140e349",
+      "source_root": "pipelines/not_ready/Task_695_gaze_conditioned_egocentric_interaction_continuation_data-pipeline",
+      "directory": "pipelines/tasks/tv2v/Task_695",
+      "source_repository": "tv2v-reasoning"
+    },
+    {
+      "task_key": "tv2v:Task_696",
+      "commit": "dbb95fe5815035887bf9f13eda62cbcb68bd0f1f",
+      "source_root": "pipelines/not_ready/Task_696_instruction_conditioned_procedural_execution_outcome_continuation_data-pipeline",
+      "directory": "pipelines/tasks/tv2v/Task_696",
+      "source_repository": "tv2v-reasoning"
+    },
+    {
+      "task_key": "tv2v:Task_697",
+      "commit": "235ebb83ee924beb466bd092fd43c7ddb600eb74",
+      "source_root": "pipelines/not_ready/Task_697_pre_failure_unintentional_aftermath_continuation_data-pipeline",
+      "directory": "pipelines/tasks/tv2v/Task_697",
+      "source_repository": "tv2v-reasoning"
+    },
+    {
+      "task_key": "tv2v:Task_70",
+      "commit": "1a8892b97efde79e2ba4c94c228e98b0ba72064e",
+      "source_root": "pipelines/not_ready/Task_70_video_stabilization_data-pipeline",
+      "directory": "pipelines/tasks/tv2v/Task_70",
+      "source_repository": "tv2v-reasoning"
+    },
+    {
+      "task_key": "tv2v:Task_712",
+      "commit": "e9167d4a9eb143f15f76895ccbf57950a3d48ac7",
+      "source_root": "pipelines/not_ready/Task_712_pvdd_dynamic_scene_video_denoising_data-pipeline",
+      "directory": "pipelines/tasks/tv2v/Task_712",
+      "source_repository": "tv2v-reasoning"
+    },
+    {
+      "task_key": "tv2v:Task_715",
+      "commit": "46403818fbd71ce356ee8448fe356cd2382a8232",
+      "source_root": "pipelines/not_ready/Task_715_object_transformation_identity_segmentation_data-pipeline",
+      "directory": "pipelines/tasks/tv2v/Task_715",
+      "source_repository": "tv2v-reasoning"
+    },
+    {
+      "task_key": "tv2v:Task_738",
+      "commit": "5e3e7087ab643ca61d3bbbe22e1f204a28d12a15",
+      "source_root": "pipelines/not_ready/Task_738_compressed_text_video_restoration_data-pipeline",
+      "directory": "pipelines/tasks/tv2v/Task_738",
+      "source_repository": "tv2v-reasoning"
+    },
+    {
+      "task_key": "tv2v:Task_74",
+      "commit": "a578be4b5c1f5ac17bf4954e2d51f30db8e3009c",
+      "source_root": "pipelines/not_ready/Task_74_timelapse_prediction_data-pipeline",
+      "directory": "pipelines/tasks/tv2v/Task_74",
+      "source_repository": "tv2v-reasoning"
+    },
+    {
+      "task_key": "tv2v:Task_742",
+      "commit": "483561e302361011870a9fb037f0d6374ccc2cb8",
+      "source_root": "pipelines/not_ready/Task_742_synthetic_rgb_to_metric_depth_video_data-pipeline",
+      "directory": "pipelines/tasks/tv2v/Task_742",
+      "source_repository": "tv2v-reasoning"
+    },
+    {
+      "task_key": "tv2v:Task_743",
+      "commit": "45074543925403d0792ad34939c123214b174a24",
+      "source_root": "pipelines/not_ready/Task_743_basketball_pose_track_visualization_data-pipeline",
+      "directory": "pipelines/tasks/tv2v/Task_743",
+      "source_repository": "tv2v-reasoning"
+    },
+    {
+      "task_key": "tv2v:Task_744",
+      "commit": "aa2f7884505bae3ba58094ed518f0eb52ac25faf",
+      "source_root": "pipelines/not_ready/Task_744_echocardiography_sparse_expert_wall_annotation_visualization_data-pipeline",
+      "directory": "pipelines/tasks/tv2v/Task_744",
+      "source_repository": "tv2v-reasoning"
+    },
+    {
+      "task_key": "tv2v:Task_83",
+      "commit": "3d6238f6bd5fcb3fae5edfa69cb87253b8164642",
+      "source_root": "pipelines/not_ready/Task_83_fire_smoke_spread_evolution_data-pipeline",
+      "directory": "pipelines/tasks/tv2v/Task_83",
+      "source_repository": "tv2v-reasoning"
+    },
+    {
+      "task_key": "tv2v:Task_84",
+      "commit": "86694eab4a2eff939c764081e4550409b645280b",
+      "source_root": "pipelines/not_ready/Task_84_shadow_consistency_moving_light_data-pipeline",
+      "directory": "pipelines/tasks/tv2v/Task_84",
+      "source_repository": "tv2v-reasoning"
+    },
+    {
+      "task_key": "tv2v:Task_89",
+      "commit": "499eaccdcce038fe976a56dc85c93cf8d31d6904",
+      "source_root": "pipelines/not_ready/Task_89_piano_performance_to_score_data-pipeline",
+      "directory": "pipelines/tasks/tv2v/Task_89",
+      "source_repository": "tv2v-reasoning"
+    },
+    {
+      "task_key": "tv2v:Task_9",
+      "commit": "8ac27960eec7ebcff22e5dda57af848bbb0b138c",
+      "source_root": "pipelines/not_ready/Task_9_old_film_restoration_data-pipeline",
+      "directory": "pipelines/tasks/tv2v/Task_9",
+      "source_repository": "tv2v-reasoning"
+    },
+    {
+      "task_key": "tv2v:Task_91",
+      "commit": "f921726676a87f7318e07cde66490e972066c5ca",
+      "source_root": "pipelines/not_ready/Task_91_sparse_frame_motion_restoration_data-pipeline",
+      "directory": "pipelines/tasks/tv2v/Task_91",
+      "source_repository": "tv2v-reasoning"
+    }
+  ]
+}

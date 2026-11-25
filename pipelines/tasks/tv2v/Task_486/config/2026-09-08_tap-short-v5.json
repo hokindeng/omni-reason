@@ -1,0 +1,57 @@
+{
+  "schema": "task486-maximum-coverage-policy/4",
+  "version": "0.5.0",
+  "owner_direction": "2026-09-08: both Input and Target <=60 seconds; tap-only and uncapped candidate count remain; exclude long prefixes without cutting or speeding up",
+  "episode_cap_per_instruction": null,
+  "source_subsets": [
+    "general",
+    "google_apps",
+    "install",
+    "web_shopping"
+  ],
+  "single_exclusion": "single-step hindsight goal scope",
+  "full_source_inventory_file": "2026-09-07_full-source-max-v3.json",
+  "full_source_inventory_digest": "7ef28665626e3c4fc27877457f777096820008eaaceb8c8867e0b67a456e42a2",
+  "full_source_shard_count": 11085,
+  "full_source_bytes": 480118438818,
+  "validation_candidate_digest": "aad3b8f1f1eba14f7e93332dabc7afb4e52990c493b084a14243e0ec0c18c4d9",
+  "validation_candidate_count": 284615,
+  "validation_source_inventory_digest": "4ee580ea2980d99491a13372db96b92687f1e11af1d3c8c07207a4d5bd4193e7",
+  "validation_selection_required": true,
+  "max_validation_generation_samples": 64,
+  "human_review_samples": 8,
+  "human_evaluator_login": "human-reviewer",
+  "full_candidate_count": null,
+  "full_required_stage": "merged Gate B code, after both actual human reviews",
+  "source_rules": [
+    "all declared source objects",
+    "complete successful episodes",
+    "exclude sensitive goal/screen/type matches",
+    "target DUAL_POINT tap only; normalized touch/lift distance <= 0.04",
+    "t >= 1 and at least two distinct history screens",
+    "no episode count or candidate count truncation",
+    "no oversampling or synthetic duplication",
+    "complete history prefix <=58 screens; target including 20-frame tail <=60 seconds"
+  ],
+  "source_order": "SHA256 logical IDs within sorted subset/action/history-bin round-robin",
+  "split_rule": "whole normalized-template/coarse-intent groups; balance by frozen exhaustive assignment; full assignment freezes after full census",
+  "geometry": {
+    "width": 720,
+    "height": 1600,
+    "fps": 10,
+    "screen_frames": 10,
+    "tail_frames": 20
+  },
+  "preserved_pilots": [
+    "v1: 9120, K3",
+    "v2: 124117, K3",
+    "v3: 347466 mixed tap/swipe candidates; superseded by tap-only v4",
+    "v4: 284805 taps without duration bound; 190 overlong targets excluded in v5"
+  ],
+  "full_estimate_policy": "report accepted and excluded counts after complete full census; do not equate source screens with eligible samples",
+  "allowed_target_modes": [
+    "tap"
+  ],
+  "max_video_seconds": 60,
+  "max_history_screens": 58
+}

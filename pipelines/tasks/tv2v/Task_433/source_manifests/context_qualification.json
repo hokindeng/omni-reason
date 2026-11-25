@@ -1,0 +1,423 @@
+{
+  "policy": "task433-context-jersey-evidence/1",
+  "prompt_template_sha256": "7901b17ae0b79489e04f6cb510ff3677c1e2e699a47f7a71ff17198ea1511734",
+  "status": "SEALED_ENGINEERING_OBSERVATIONS",
+  "windows": {
+    "train:SNGS-158:frames-000600-000749": {
+      "candidate_sha256": "d058859508c169e1ab11725bbc55133c79e5e2d2b522d8919fc933105bca7711",
+      "context_identity_sha256": "1a1a0314d08e785d6871a700831b9fd0113630650f4e5498e3bc876a85b660b2",
+      "prompt_sha256": "128176852f8420b73d6747a95b30ce3d2fdccc1e75d5714051ab396f4b595e44",
+      "status": "PASS",
+      "inspection_note": "Complete 750-frame Input recaptured and checked against full Raw inventory. Previously observed pixel facts revalidated on exact frames; additional numbers visually inspected in current source crops, with corrections recorded. Number coverage only; not human Gate B approval.",
+      "jersey_evidence": [
+        {
+          "display_id": 11,
+          "observed_jersey": "3",
+          "absolute_frame_index": 637,
+          "frame_sha256": "546bfd3cb3e656bc72e05e10051fca24aacfbd34b8418ecc10552470509f0f84",
+          "origin": "2026-09-17 partial visual reading, not window PASS"
+        },
+        {
+          "display_id": 12,
+          "observed_jersey": "10",
+          "absolute_frame_index": 674,
+          "frame_sha256": "2858b92a625b9da203e8ab231d9b200fa099b62c14c26db14581c1f64a488741",
+          "origin": "2026-09-17 partial visual reading, not window PASS"
+        },
+        {
+          "display_id": 10,
+          "observed_jersey": "30",
+          "absolute_frame_index": 656,
+          "frame_sha256": "34c5c91cf0359788cdaec249322172a2106155ca00d6517dd35a69ac7415988c",
+          "origin": "2026-09-17 partial visual reading, not window PASS"
+        },
+        {
+          "display_id": 9,
+          "observed_jersey": "6",
+          "absolute_frame_index": 656,
+          "frame_sha256": "34c5c91cf0359788cdaec249322172a2106155ca00d6517dd35a69ac7415988c",
+          "origin": "2026-09-17 partial visual reading, not window PASS"
+        },
+        {
+          "display_id": 8,
+          "observed_jersey": "9",
+          "absolute_frame_index": 693,
+          "frame_sha256": "0892bcfb362cd0f9c6634c3b5a98e8f57d247c49592e940f9cfd74676a6068d2",
+          "origin": "2026-09-17 partial visual reading, not window PASS"
+        },
+        {
+          "display_id": 3,
+          "observed_jersey": "6",
+          "absolute_frame_index": 735,
+          "frame_sha256": "572d8764d677be330c48967c2054a37e0bec95c2d1fe451407c89618bc0963a8",
+          "origin": "2026-09-17 partial visual reading, not window PASS"
+        },
+        {
+          "display_id": 6,
+          "observed_jersey": "26",
+          "absolute_frame_index": 0,
+          "frame_sha256": "c719eca45870b1f8eeee509976054de2fa4c21560795b7124c05e71cb4d35da6",
+          "origin": "2026-09-17 context probe visual reading, not window PASS"
+        },
+        {
+          "logical_source_id": "train:SNGS-158:frames-000600-000749",
+          "display_id": 7,
+          "observed_jersey": "55",
+          "absolute_frame_index": 710,
+          "frame_sha256": "0bebffeb60e6c7f45cf0f9b5e2a27c773943ac0896ab2d10c8393f444eea67d6",
+          "inspection_sheet": "train-SNGS-158-display7.png",
+          "inspection_note": "Rechecked the lossless source crop and neighbouring frames. Initial thumbnail reading was ambiguous or mistaken and is preserved in new-visual-readings.json; this corrected reading matches the source number. Not a human review."
+        }
+      ]
+    },
+    "train:SNGS-153:frames-000000-000149": {
+      "candidate_sha256": "7ce9b598c425b1684ff75b8e4eb534192005fdee07bcb691ab1e4f8fff8c7287",
+      "context_identity_sha256": "78ff4a06bd66bf2b82a0fb761f18d07e8ab3036543fabe2f613989b5392cf0d7",
+      "prompt_sha256": "60b4a810da77a43623db32ba90ec814d908e05fa0f6ea2f17a246840854a07f7",
+      "status": "PENDING",
+      "inspection_note": "Complete 750-frame Input recaptured and checked against full Raw inventory. Previously observed pixel facts revalidated on exact frames; additional numbers visually inspected in current source crops, with corrections recorded. Number coverage only; not human Gate B approval.",
+      "jersey_evidence": [
+        {
+          "display_id": 5,
+          "observed_jersey": "29",
+          "absolute_frame_index": 112,
+          "frame_sha256": "4362f7cc98067c4cfe3d2d3f10b8ecf0ea56cf96f60cb36457fc659d44c509c1",
+          "origin": "2026-09-17 partial visual reading, not window PASS"
+        },
+        {
+          "display_id": 7,
+          "observed_jersey": "5",
+          "absolute_frame_index": 0,
+          "frame_sha256": "b316384528a1c3395bf73744ff8d46b7cea80a07f48a3aa6bba0eace18eb4cde",
+          "origin": "2026-09-17 partial visual reading, not window PASS"
+        },
+        {
+          "display_id": 8,
+          "observed_jersey": "14",
+          "absolute_frame_index": 0,
+          "frame_sha256": "b316384528a1c3395bf73744ff8d46b7cea80a07f48a3aa6bba0eace18eb4cde",
+          "origin": "2026-09-17 partial visual reading, not window PASS"
+        },
+        {
+          "display_id": 9,
+          "observed_jersey": "11",
+          "absolute_frame_index": 99,
+          "frame_sha256": "f6078852dd176100a6e07ca5f7cb2d0bd9bcb166fcac0474d9f30270b610bb1b",
+          "origin": "2026-09-17 partial visual reading, not window PASS"
+        },
+        {
+          "display_id": 4,
+          "observed_jersey": "22",
+          "absolute_frame_index": 19,
+          "frame_sha256": "e75ce2f4566bbfc5f31a99b7692ae9d34a6366e4f4143fd63d89b8f3f4c5b3b5",
+          "origin": "2026-09-17 partial visual reading, not window PASS"
+        },
+        {
+          "logical_source_id": "train:SNGS-153:frames-000000-000149",
+          "display_id": 3,
+          "observed_jersey": "9",
+          "absolute_frame_index": 245,
+          "frame_sha256": "80f7dafd028a52525f8a39f0f9bbfe3907518c6b193c66f2c8c063494e67c3d4",
+          "inspection_sheet": "train-SNGS-153-w0-display3.jpg",
+          "inspection_note": "Read from unlabelled contact sheet before comparing to the official field."
+        }
+      ]
+    },
+    "valid:SNGS-033:frames-000300-000449": {
+      "candidate_sha256": "ddc0694f56a6bc5198496871e7036812e8a4dd5c874cd01392c3cef7fa17423b",
+      "context_identity_sha256": "72ceed489b1203eb3cf869e06d97d5e515aacf6d6acb1349a1e443fa1124a9ba",
+      "prompt_sha256": "23547e00156fce1affdc86def446e3b3c3b8dcc93d1b7904765641e906b530d5",
+      "status": "PASS",
+      "inspection_note": "Complete 750-frame Input recaptured and checked against full Raw inventory. Previously observed pixel facts revalidated on exact frames; additional numbers visually inspected in current source crops, with corrections recorded. Number coverage only; not human Gate B approval.",
+      "jersey_evidence": [
+        {
+          "display_id": 4,
+          "observed_jersey": "3",
+          "absolute_frame_index": 435,
+          "frame_sha256": "9ecfcee0ef0bf935aa8d4f07be9510538f8ae5710d1626cc33656b94ea20acdc",
+          "origin": "2026-09-17 observed qualification, visual fact only"
+        },
+        {
+          "display_id": 6,
+          "observed_jersey": "34",
+          "absolute_frame_index": 414,
+          "frame_sha256": "57695675548938f8f6e2fab33ce5da6cc8b36c5197f6afb82449492647682506",
+          "origin": "2026-09-17 observed qualification, visual fact only"
+        },
+        {
+          "display_id": 3,
+          "observed_jersey": "22",
+          "absolute_frame_index": 327,
+          "frame_sha256": "080d8672134392d696656bce6060680e6833f9632b80ffc21d7b480270b02eb4",
+          "origin": "2026-09-17 observed qualification, visual fact only"
+        }
+      ]
+    },
+    "valid:SNGS-056:frames-000000-000149": {
+      "candidate_sha256": "75f63e2eef71422a6613a2b2fbe4a0e83613d626fd359d2ed0f53c1fa3811cf0",
+      "context_identity_sha256": "fd64b044a88fce669b1bd70195f6ffc7b9c1532a03cf4652ac4561dfbe929d27",
+      "prompt_sha256": "60b4a810da77a43623db32ba90ec814d908e05fa0f6ea2f17a246840854a07f7",
+      "status": "PASS",
+      "inspection_note": "Complete 750-frame Input recaptured and checked against full Raw inventory. Previously observed pixel facts revalidated on exact frames; additional numbers visually inspected in current source crops, with corrections recorded. Number coverage only; not human Gate B approval.",
+      "jersey_evidence": [
+        {
+          "display_id": 6,
+          "observed_jersey": "14",
+          "absolute_frame_index": 287,
+          "frame_sha256": "71a66f6c8a33903fb808b4140d0d3f923c5059a9eec3de1d15df510db36a92a4",
+          "origin": "2026-09-17 context probe visual reading, not window PASS"
+        },
+        {
+          "logical_source_id": "valid:SNGS-056:frames-000000-000149",
+          "display_id": 1,
+          "observed_jersey": "13",
+          "absolute_frame_index": 0,
+          "frame_sha256": "492e82606fb9b6e639a1cc655b5d119bf7929659976d2ef78d08e80388b6d159",
+          "inspection_sheet": "valid-SNGS-056-w0-display1.jpg",
+          "inspection_note": "Read from unlabelled contact sheet before comparing to the official field."
+        },
+        {
+          "logical_source_id": "valid:SNGS-056:frames-000000-000149",
+          "display_id": 4,
+          "observed_jersey": "99",
+          "absolute_frame_index": 643,
+          "frame_sha256": "347d9f3796f2da244fc76798db5ea57f4e65c0fd8dfc641ccf817ebc12d9fa29",
+          "inspection_sheet": "valid-SNGS-056-w0-display4.jpg",
+          "inspection_note": "Read from unlabelled contact sheet before comparing to the official field."
+        },
+        {
+          "logical_source_id": "valid:SNGS-056:frames-000000-000149",
+          "display_id": 7,
+          "observed_jersey": "3",
+          "absolute_frame_index": 312,
+          "frame_sha256": "7466586b920d002b79224e5446b6e93bac47d22be4b68f6592e064f010299b94",
+          "inspection_sheet": "valid-SNGS-056-w0-display7.jpg",
+          "inspection_note": "Read from unlabelled contact sheet before comparing to the official field."
+        },
+        {
+          "logical_source_id": "valid:SNGS-056:frames-000000-000149",
+          "display_id": 8,
+          "observed_jersey": "8",
+          "absolute_frame_index": 0,
+          "frame_sha256": "492e82606fb9b6e639a1cc655b5d119bf7929659976d2ef78d08e80388b6d159",
+          "inspection_sheet": "valid-SNGS-056-w0-display8.jpg",
+          "inspection_note": "Read from unlabelled contact sheet before comparing to the official field."
+        },
+        {
+          "logical_source_id": "valid:SNGS-056:frames-000000-000149",
+          "display_id": 10,
+          "observed_jersey": "17",
+          "absolute_frame_index": 41,
+          "frame_sha256": "21d73b7f2bb82984d3178fc6b7e2ec54796f36bb02c6bb99aefd57dce6ef4d35",
+          "inspection_sheet": "valid-SNGS-056-w0-display10.jpg",
+          "inspection_note": "Read from unlabelled contact sheet before comparing to the official field."
+        },
+        {
+          "logical_source_id": "valid:SNGS-056:frames-000000-000149",
+          "display_id": 11,
+          "observed_jersey": "33",
+          "absolute_frame_index": 0,
+          "frame_sha256": "492e82606fb9b6e639a1cc655b5d119bf7929659976d2ef78d08e80388b6d159",
+          "inspection_sheet": "valid-SNGS-056-w0-display11.jpg",
+          "inspection_note": "Read from unlabelled contact sheet before comparing to the official field."
+        },
+        {
+          "logical_source_id": "valid:SNGS-056:frames-000000-000149",
+          "display_id": 12,
+          "observed_jersey": "5",
+          "absolute_frame_index": 12,
+          "frame_sha256": "68d6935133c43663706303f0d827f5d79027b60f540a5468d2ab5c9f6a7dd3f5",
+          "inspection_sheet": "valid-SNGS-056-w0-display12.jpg",
+          "inspection_note": "Read from unlabelled contact sheet before comparing to the official field."
+        },
+        {
+          "logical_source_id": "valid:SNGS-056:frames-000000-000149",
+          "display_id": 13,
+          "observed_jersey": "19",
+          "absolute_frame_index": 0,
+          "frame_sha256": "492e82606fb9b6e639a1cc655b5d119bf7929659976d2ef78d08e80388b6d159",
+          "inspection_sheet": "valid-SNGS-056-w0-display13.jpg",
+          "inspection_note": "Read from unlabelled contact sheet before comparing to the official field."
+        },
+        {
+          "logical_source_id": "valid:SNGS-056:frames-000000-000149",
+          "display_id": 14,
+          "observed_jersey": "43",
+          "absolute_frame_index": 0,
+          "frame_sha256": "492e82606fb9b6e639a1cc655b5d119bf7929659976d2ef78d08e80388b6d159",
+          "inspection_sheet": "valid-SNGS-056-w0-display14.jpg",
+          "inspection_note": "Read from unlabelled contact sheet before comparing to the official field."
+        },
+        {
+          "logical_source_id": "valid:SNGS-056:frames-000000-000149",
+          "display_id": 2,
+          "observed_jersey": "36",
+          "absolute_frame_index": 500,
+          "frame_sha256": "7d829423b74eb5079e4a449374bdad597f2bb372a302f58e7e98498f25ad5640",
+          "inspection_sheet": "valid-SNGS-056-display2.png",
+          "inspection_note": "Rechecked the lossless source crop and neighbouring frames. Initial thumbnail reading was ambiguous or mistaken and is preserved in new-visual-readings.json; this corrected reading matches the source number. Not a human review."
+        }
+      ]
+    },
+    "test:SNGS-119:frames-000000-000149": {
+      "candidate_sha256": "3e5ffe25807e7f45399d5311a51ca3a920df8d11e15d0745fe98a5f8c97c0c6c",
+      "context_identity_sha256": "a8c6699930430b0a7333771f456d558b532e0cb610a611966ee915d6861944ba",
+      "prompt_sha256": "60b4a810da77a43623db32ba90ec814d908e05fa0f6ea2f17a246840854a07f7",
+      "status": "PASS",
+      "inspection_note": "Complete 750-frame Input recaptured and checked against full Raw inventory. Previously observed pixel facts revalidated on exact frames; additional numbers visually inspected in current source crops, with corrections recorded. Number coverage only; not human Gate B approval.",
+      "jersey_evidence": [
+        {
+          "display_id": 6,
+          "observed_jersey": "93",
+          "absolute_frame_index": 41,
+          "frame_sha256": "4bf00069812225b36e8d0375755e23ff92beef0c9356041563fdfb6217007f83",
+          "origin": "2026-09-17 observed qualification, visual fact only"
+        },
+        {
+          "display_id": 4,
+          "observed_jersey": "11",
+          "absolute_frame_index": 0,
+          "frame_sha256": "2898d55e402e79531715dae89cfebb9b782f31d86b3ff495b6df12aab8e145ff",
+          "origin": "2026-09-17 observed qualification, visual fact only"
+        },
+        {
+          "display_id": 5,
+          "observed_jersey": "34",
+          "absolute_frame_index": 108,
+          "frame_sha256": "6b336a0f1576108aaa6d6db5cd791b7b29e69d69d3e627ae0502cb848e1663d2",
+          "origin": "2026-09-17 observed qualification, visual fact only"
+        }
+      ]
+    },
+    "test:SNGS-147:frames-000000-000149": {
+      "candidate_sha256": "003f54e4f24374c39ac1bcbd1d8f0e8e35840dc45013cf331dcd92ec50bbc41e",
+      "context_identity_sha256": "0eb6be9e386eab2dbffddd41971f62af1c9a10b06007820f872f8f5a23335ca1",
+      "prompt_sha256": "60b4a810da77a43623db32ba90ec814d908e05fa0f6ea2f17a246840854a07f7",
+      "status": "PASS",
+      "inspection_note": "Complete 750-frame Input recaptured and checked against full Raw inventory. Previously observed pixel facts revalidated on exact frames; additional numbers visually inspected in current source crops, with corrections recorded. Number coverage only; not human Gate B approval.",
+      "jersey_evidence": [
+        {
+          "display_id": 3,
+          "observed_jersey": "20",
+          "absolute_frame_index": 68,
+          "frame_sha256": "0fee33ae0e86a91a676fba4387c7c67f439a7c6ae6b008e73eb99932c7939b92",
+          "origin": "2026-09-17 observed qualification, visual fact only"
+        },
+        {
+          "display_id": 2,
+          "observed_jersey": "44",
+          "absolute_frame_index": 87,
+          "frame_sha256": "e3d0d87e1420b52cb864fd56b9d31bf5e614cbc275d09182921c21e555e73a58",
+          "origin": "2026-09-17 observed qualification, visual fact only"
+        }
+      ]
+    },
+    "valid:SNGS-056:frames-000600-000749": {
+      "candidate_sha256": "774b87872adb1c12d0d40ee9897cfee68b15cf6b5113f11243bfac59f48dbfc3",
+      "context_identity_sha256": "bcdb2a4011544725518b4d9a12dbafb18967c089a1d41ffe05ec2cf2c0b4cfe7",
+      "prompt_sha256": "128176852f8420b73d6747a95b30ce3d2fdccc1e75d5714051ab396f4b595e44",
+      "status": "PASS",
+      "inspection_note": "Uses the already visually inspected complete SNGS-056 Input. Every number witness is re-bound through the exact source trajectory to the new interval-local public ID. New interval has a penalty action rather than only the preceding setup; Target is still official annotation-only. Engineering number qualification, not human Gate B PASS.",
+      "jersey_evidence": [
+        {
+          "logical_source_id": "valid:SNGS-056:frames-000000-000149",
+          "display_id": 2,
+          "observed_jersey": "36",
+          "absolute_frame_index": 500,
+          "frame_sha256": "7d829423b74eb5079e4a449374bdad597f2bb372a302f58e7e98498f25ad5640",
+          "inspection_sheet": "valid-SNGS-056-display2.png",
+          "inspection_note": "Rechecked the lossless source crop and neighbouring frames. Initial thumbnail reading was ambiguous or mistaken and is preserved in new-visual-readings.json; this corrected reading matches the source number. Not a human review.",
+          "origin": "Observed source frame from same full Input; private trajectory join remapped to this Target interval."
+        },
+        {
+          "logical_source_id": "valid:SNGS-056:frames-000000-000149",
+          "display_id": 5,
+          "observed_jersey": "99",
+          "absolute_frame_index": 643,
+          "frame_sha256": "347d9f3796f2da244fc76798db5ea57f4e65c0fd8dfc641ccf817ebc12d9fa29",
+          "inspection_sheet": "valid-SNGS-056-w0-display4.jpg",
+          "inspection_note": "Read from unlabelled contact sheet before comparing to the official field.",
+          "origin": "Observed source frame from same full Input; private trajectory join remapped to this Target interval."
+        },
+        {
+          "display_id": 6,
+          "observed_jersey": "14",
+          "absolute_frame_index": 287,
+          "frame_sha256": "71a66f6c8a33903fb808b4140d0d3f923c5059a9eec3de1d15df510db36a92a4",
+          "origin": "Observed source frame from same full Input; private trajectory join remapped to this Target interval."
+        },
+        {
+          "logical_source_id": "valid:SNGS-056:frames-000000-000149",
+          "display_id": 7,
+          "observed_jersey": "17",
+          "absolute_frame_index": 41,
+          "frame_sha256": "21d73b7f2bb82984d3178fc6b7e2ec54796f36bb02c6bb99aefd57dce6ef4d35",
+          "inspection_sheet": "valid-SNGS-056-w0-display10.jpg",
+          "inspection_note": "Read from unlabelled contact sheet before comparing to the official field.",
+          "origin": "Observed source frame from same full Input; private trajectory join remapped to this Target interval."
+        },
+        {
+          "logical_source_id": "valid:SNGS-056:frames-000000-000149",
+          "display_id": 8,
+          "observed_jersey": "8",
+          "absolute_frame_index": 0,
+          "frame_sha256": "492e82606fb9b6e639a1cc655b5d119bf7929659976d2ef78d08e80388b6d159",
+          "inspection_sheet": "valid-SNGS-056-w0-display8.jpg",
+          "inspection_note": "Read from unlabelled contact sheet before comparing to the official field.",
+          "origin": "Observed source frame from same full Input; private trajectory join remapped to this Target interval."
+        },
+        {
+          "logical_source_id": "valid:SNGS-056:frames-000000-000149",
+          "display_id": 9,
+          "observed_jersey": "33",
+          "absolute_frame_index": 0,
+          "frame_sha256": "492e82606fb9b6e639a1cc655b5d119bf7929659976d2ef78d08e80388b6d159",
+          "inspection_sheet": "valid-SNGS-056-w0-display11.jpg",
+          "inspection_note": "Read from unlabelled contact sheet before comparing to the official field.",
+          "origin": "Observed source frame from same full Input; private trajectory join remapped to this Target interval."
+        },
+        {
+          "logical_source_id": "valid:SNGS-056:frames-000000-000149",
+          "display_id": 10,
+          "observed_jersey": "5",
+          "absolute_frame_index": 12,
+          "frame_sha256": "68d6935133c43663706303f0d827f5d79027b60f540a5468d2ab5c9f6a7dd3f5",
+          "inspection_sheet": "valid-SNGS-056-w0-display12.jpg",
+          "inspection_note": "Read from unlabelled contact sheet before comparing to the official field.",
+          "origin": "Observed source frame from same full Input; private trajectory join remapped to this Target interval."
+        },
+        {
+          "logical_source_id": "valid:SNGS-056:frames-000000-000149",
+          "display_id": 11,
+          "observed_jersey": "3",
+          "absolute_frame_index": 312,
+          "frame_sha256": "7466586b920d002b79224e5446b6e93bac47d22be4b68f6592e064f010299b94",
+          "inspection_sheet": "valid-SNGS-056-w0-display7.jpg",
+          "inspection_note": "Read from unlabelled contact sheet before comparing to the official field.",
+          "origin": "Observed source frame from same full Input; private trajectory join remapped to this Target interval."
+        },
+        {
+          "logical_source_id": "valid:SNGS-056:frames-000000-000149",
+          "display_id": 12,
+          "observed_jersey": "19",
+          "absolute_frame_index": 0,
+          "frame_sha256": "492e82606fb9b6e639a1cc655b5d119bf7929659976d2ef78d08e80388b6d159",
+          "inspection_sheet": "valid-SNGS-056-w0-display13.jpg",
+          "inspection_note": "Read from unlabelled contact sheet before comparing to the official field.",
+          "origin": "Observed source frame from same full Input; private trajectory join remapped to this Target interval."
+        },
+        {
+          "logical_source_id": "valid:SNGS-056:frames-000000-000149",
+          "display_id": 13,
+          "observed_jersey": "43",
+          "absolute_frame_index": 0,
+          "frame_sha256": "492e82606fb9b6e639a1cc655b5d119bf7929659976d2ef78d08e80388b6d159",
+          "inspection_sheet": "valid-SNGS-056-w0-display14.jpg",
+          "inspection_note": "Read from unlabelled contact sheet before comparing to the official field.",
+          "origin": "Observed source frame from same full Input; private trajectory join remapped to this Target interval."
+        }
+      ]
+    }
+  },
+  "note": "Six complete-context windows qualified for number evidence; one failed candidate remains PENDING. Other 547 render-compatible candidates are unqualified, not silently excluded. No human approval."
+}

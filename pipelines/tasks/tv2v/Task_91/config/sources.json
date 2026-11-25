@@ -1,0 +1,103 @@
+{
+  "schema_version": "task91-source-roster/2",
+  "owner_use_decision": {
+    "decided_at": "2026-08-23",
+    "decision": "authorized-for-task91",
+    "note": "License category is not an intake blocker; provenance and technical/privacy evidence remain required."
+  },
+  "excluded": [
+    {
+      "dataset": "Physion/Physion++",
+      "reason_code": "source_resolution_below_owner_floor",
+      "evidence": "256x256 source video; excluded by Owner on 2026-08-11"
+    }
+  ],
+  "active_sources": [
+    {
+      "dataset": "DROID",
+      "raw_reference": "s3://__OMNI_TV2V_BUCKET__/raw/taxonomy/Task_12_object_motion_future_frame_prediction/DROID_720p_subset/",
+      "storage": "direct versioned MP4",
+      "correlation_unit": "episode",
+      "rights": "CC-BY-4.0"
+    },
+    {
+      "dataset": "general_video",
+      "raw_reference": "s3://__OMNI_TV2V_BUCKET__/raw/taxonomy/general_video/",
+      "storage": "direct versioned MP4 in shard/key order",
+      "correlation_unit": "upstream_video",
+      "rights": "owner-authorized; source-level provenance record required"
+    },
+    {
+      "dataset": "EPIC-KITCHENS-100",
+      "raw_reference": "s3://__OMNI_TV2V_BUCKET__/raw/taxonomy/Task_18_cooking_next/EPIC-KITCHENS-100/",
+      "storage": "direct videos plus annotations",
+      "correlation_unit": "upstream_video",
+      "rights": "CC-BY-NC-4.0"
+    },
+    {
+      "dataset": "Oops",
+      "raw_reference": "s3://__OMNI_TV2V_BUCKET__/raw/taxonomy/Task_19_oops_reverse_video_data-pipeline/video_and_anns.tar.gz",
+      "storage": "archive; immutable member extraction manifest required",
+      "correlation_unit": "archive_member_video",
+      "rights": "CC-BY-NC-SA-4.0"
+    },
+    {
+      "dataset": "DHF1K",
+      "raw_reference": "s3://__OMNI_TV2V_BUCKET__/raw/taxonomy/Task_133_video_saliency_gaze_prediction_data-pipeline/DHF1K/video.rar",
+      "storage": "archive; immutable member extraction manifest required",
+      "correlation_unit": "archive_member_video",
+      "rights": "CC-BY-4.0"
+    },
+    {
+      "dataset": "MotionStab",
+      "raw_reference": "s3://__OMNI_TV2V_BUCKET__/raw/taxonomy/Task_70_video_stabilization/",
+      "storage": "Task 70 mixed direct/archive component",
+      "correlation_unit": "stable_group",
+      "rights": "owner-authorized; component provenance required"
+    },
+    {
+      "dataset": "BIT/StabFR",
+      "raw_reference": "s3://__OMNI_TV2V_BUCKET__/raw/taxonomy/Task_70_video_stabilization/",
+      "storage": "Task 70 mixed direct/archive component",
+      "correlation_unit": "source_pair",
+      "rights": "owner-authorized; component provenance required"
+    },
+    {
+      "dataset": "DeepStab",
+      "raw_reference": "s3://__OMNI_TV2V_BUCKET__/raw/taxonomy/Task_70_video_stabilization/",
+      "storage": "Task 70 mixed direct/archive component",
+      "correlation_unit": "source_pair",
+      "rights": "owner-authorized; component provenance required"
+    },
+    {
+      "dataset": "NUS",
+      "raw_reference": "s3://__OMNI_TV2V_BUCKET__/raw/taxonomy/Task_70_video_stabilization/",
+      "storage": "Task 70 mixed direct/archive component",
+      "correlation_unit": "source_video",
+      "rights": "owner-authorized; component provenance required"
+    },
+    {
+      "dataset": "Selfie Video Stabilization",
+      "raw_reference": "s3://__OMNI_TV2V_BUCKET__/raw/taxonomy/Task_70_video_stabilization/",
+      "storage": "Task 70 direct/archive component",
+      "correlation_unit": "source_video",
+      "rights": "owner-authorized; strict privacy filtering required"
+    }
+  ],
+  "deferred_sources": [
+    "Perception Test",
+    "Physics-IQ",
+    "Diving48",
+    "MultiView Pouring",
+    "Something-Something V2",
+    "Sound of Water",
+    "TCOW",
+    "CCD",
+    "REBOOT",
+    "SDSD",
+    "GoPro",
+    "BSD",
+    "DeepMag",
+    "Rolling Shutter Sources"
+  ]
+}

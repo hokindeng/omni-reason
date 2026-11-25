@@ -1,0 +1,22 @@
+{
+  "census_sha256": "e63968ba35d11b8571108baafd77bdb7a7549f673093db54117c15e41b18ebfd",
+  "archives": {
+    "OHP": {
+      "drive_id": "1bcIZZPq6O5JdGtwba1Bs7w1EJPqTERp3",
+      "bytes": 907312262,
+      "sha256": "46dac871156191466724a41374fdc9c9207394a45147b2f99e20b18cf01bd7dd"
+    },
+    "Squat": {
+      "drive_id": "1LvxLhX-Ctljr0xP8WNtHsKvObfISkZ70",
+      "bytes": 970007911,
+      "sha256": "be569868d12c403ef38e237f1aba6c4a5f8bc6f37bf6db606dddcad3d8b1ef70"
+    }
+  },
+  "label_files": {
+    "OHP/Labeled_Dataset/Labels/error_elbows.json": "98348e794a1f17920a75dbb3776ac8f1b7d68c3a8198943d08c87f78662b61a8",
+    "OHP/Labeled_Dataset/Labels/error_knees.json": "b9afb914cdd5434a017fea11cef65bb927fb6c3294f391219906e82feac6456e",
+    "Squat/Labeled_Dataset/Labels/error_knees_forward.json": "e643805c3672cb9f98915092d34487a8efaa51a202a004a570fdc204c6ecbff8",
+    "Squat/Labeled_Dataset/Labels/error_knees_inward.json": "988afc8ba8efeff0c4810deafb756bb37ce91c66dc6b677934533965ea49d139"
+  },
+  "eligible_count": 3875
+}

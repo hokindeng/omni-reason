@@ -1,0 +1,1824 @@
+{
+  "status": "THREE_BENCHMARKS_ALL_GENERATION_SCORING_AND_TWO_COPIES_VERIFIED",
+  "at_epoch": 1793314123.946995,
+  "models": [
+    "actual_training_base_13b",
+    "final_115_pass_a10k"
+  ],
+  "generation": {
+    "total": 13220,
+    "per_model": {
+      "v2vbench": 150,
+      "vace": 240,
+      "vbench": 6220
+    },
+    "reused_same_protocol_calibration": 170,
+    "newly_sampled": 13050,
+    "verification": "2026-10-30-generation-complete-and-backup-verified.json",
+    "verification_sha256": "32240321a6ddfde471101e6b8da87c592d69749de1dd8d76c2658919fc11b625"
+  },
+  "v2vbench": {
+    "benchmark": "V2VBench",
+    "status": "COMPLETE_AND_TWO_COPIES_VERIFIED",
+    "at_epoch": 1793229148.210778,
+    "release_sha256": "3ec8a99480b4f6471d652cd0c39d90a4b324952a1aeb46e3f93e278cf5f849ce",
+    "source_evidence": "2026-10-29-v2v-complete-and-backup-verified.json",
+    "source_evidence_sha256": "d14572ee974d4a024c60bc049c149292aa6627236ae5afb0fe80035304a8a880",
+    "metrics": [
+      {
+        "metric": "aesthetic_score",
+        "base": 4.884540486600664,
+        "a10k": 4.941727763149473,
+        "a10k_minus_base": 0.05718727654880862,
+        "cases_per_model": 150
+      },
+      {
+        "metric": "clip_consistency",
+        "base": 0.9429133177321889,
+        "a10k": 0.9470035716243408,
+        "a10k_minus_base": 0.004090253892151896,
+        "cases_per_model": 150
+      },
+      {
+        "metric": "clip_text_alignment",
+        "base": 23.557418789333763,
+        "a10k": 28.05965367714564,
+        "a10k_minus_base": 4.502234887811877,
+        "cases_per_model": 150
+      },
+      {
+        "metric": "dino_consistency",
+        "base": 0.9471089062656184,
+        "a10k": 0.93847846597865,
+        "a10k_minus_base": -0.008630440286968355,
+        "cases_per_model": 150
+      },
+      {
+        "metric": "dover_score",
+        "base": 0.5391321332622617,
+        "a10k": 0.5102348116066239,
+        "a10k_minus_base": -0.028897321655637853,
+        "cases_per_model": 150
+      },
+      {
+        "metric": "motion_alignment",
+        "base": -2.7508924501140912,
+        "a10k": -6.477823394785324,
+        "a10k_minus_base": -3.726930944671233,
+        "cases_per_model": 150
+      },
+      {
+        "metric": "pick_score",
+        "base": 20.14538044982486,
+        "a10k": 20.790249767303468,
+        "a10k_minus_base": 0.6448693174786087,
+        "cases_per_model": 150
+      },
+      {
+        "metric": "viclip_text_alignment",
+        "base": 0.20053959557165701,
+        "a10k": 0.2602145120998224,
+        "a10k_minus_base": 0.05967491652816537,
+        "cases_per_model": 150
+      }
+    ],
+    "scores_in_original_metric_units": true,
+    "other_benchmarks_pending": true,
+    "interpretation": "Fixed disclosed task adapters for actual 13B Base and final 115-pass A10K; delta is arithmetic A10K minus Base, no unverified quality claim."
+  },
+  "vace": {
+    "benchmark": "VACE",
+    "status": "COMPLETE_AND_TWO_COPIES_VERIFIED",
+    "at_epoch": 1793236527.4002,
+    "release_sha256": "3ec8a99480b4f6471d652cd0c39d90a4b324952a1aeb46e3f93e278cf5f849ce",
+    "source_evidence": "2026-10-29-vace-complete-and-backup-verified.json",
+    "source_evidence_sha256": "e95a05838e0a4053e8b93c0b953087d4381e69572fd4e38dc3d1bffe84e95ee4",
+    "metrics": [
+      {
+        "metric": "aesthetic_quality",
+        "base": 0.4138663183897734,
+        "a10k": 0.5958888761699199,
+        "a10k_minus_base": 0.18202255778014653,
+        "cases_per_model": 240,
+        "official_reductions": {
+          "base": {
+            "value": 0.4138663183897734,
+            "undefined_reason": null,
+            "numerator": 99.32791641354561,
+            "denominator": 240,
+            "denominator_unit": "videos",
+            "category_values": null
+          },
+          "a10k": {
+            "value": 0.5958888761699199,
+            "undefined_reason": null,
+            "numerator": 143.0133302807808,
+            "denominator": 240,
+            "denominator_unit": "videos",
+            "category_values": null
+          }
+        },
+        "tasks": {
+          "mv2v": {
+            "base": 0.30733154714107513,
+            "a10k": 0.5802474980552991,
+            "a10k_minus_base": 0.27291595091422394,
+            "cases_per_model": 60,
+            "official_reductions": {
+              "base": {
+                "value": 0.30733154714107513,
+                "undefined_reason": null,
+                "numerator": 18.439892828464508,
+                "denominator": 60,
+                "denominator_unit": "videos",
+                "category_values": null
+              },
+              "a10k": {
+                "value": 0.5802474980552991,
+                "undefined_reason": null,
+                "numerator": 34.81484988331795,
+                "denominator": 60,
+                "denominator_unit": "videos",
+                "category_values": null
+              }
+            }
+          },
+          "r2v": {
+            "base": 0.626114222407341,
+            "a10k": 0.639648673683405,
+            "a10k_minus_base": 0.013534451276063897,
+            "cases_per_model": 40,
+            "official_reductions": {
+              "base": {
+                "value": 0.626114222407341,
+                "undefined_reason": null,
+                "numerator": 25.04456889629364,
+                "denominator": 40,
+                "denominator_unit": "videos",
+                "category_values": null
+              },
+              "a10k": {
+                "value": 0.639648673683405,
+                "undefined_reason": null,
+                "numerator": 25.585946947336197,
+                "denominator": 40,
+                "denominator_unit": "videos",
+                "category_values": null
+              }
+            }
+          },
+          "t2v": {
+            "base": 0.5893041610717773,
+            "a10k": 0.6200702726840973,
+            "a10k_minus_base": 0.030766111612320013,
+            "cases_per_model": 20,
+            "official_reductions": {
+              "base": {
+                "value": 0.5893041610717773,
+                "undefined_reason": null,
+                "numerator": 11.786083221435547,
+                "denominator": 20,
+                "denominator_unit": "videos",
+                "category_values": null
+              },
+              "a10k": {
+                "value": 0.6200702726840973,
+                "undefined_reason": null,
+                "numerator": 12.401405453681946,
+                "denominator": 20,
+                "denominator_unit": "videos",
+                "category_values": null
+              }
+            }
+          },
+          "v2v": {
+            "base": 0.36714476222793263,
+            "a10k": 0.5850927333037058,
+            "a10k_minus_base": 0.21794797107577318,
+            "cases_per_model": 120,
+            "official_reductions": {
+              "base": {
+                "value": 0.36714476222793263,
+                "undefined_reason": null,
+                "numerator": 44.05737146735191,
+                "denominator": 120,
+                "denominator_unit": "videos",
+                "category_values": null
+              },
+              "a10k": {
+                "value": 0.5850927333037058,
+                "undefined_reason": null,
+                "numerator": 70.2111279964447,
+                "denominator": 120,
+                "denominator_unit": "videos",
+                "category_values": null
+              }
+            }
+          }
+        }
+      },
+      {
+        "metric": "background_consistency",
+        "base": 0.9320240052594168,
+        "a10k": 0.9573264961051623,
+        "a10k_minus_base": 0.02530249084574554,
+        "cases_per_model": 240,
+        "official_reductions": {
+          "base": {
+            "value": 0.9320240052594168,
+            "undefined_reason": null,
+            "numerator": 22331.295166015625,
+            "denominator": 23960,
+            "denominator_unit": "adjacent_frame_pairs",
+            "category_values": null
+          },
+          "a10k": {
+            "value": 0.9573264961051623,
+            "undefined_reason": null,
+            "numerator": 22937.542846679688,
+            "denominator": 23960,
+            "denominator_unit": "adjacent_frame_pairs",
+            "category_values": null
+          }
+        },
+        "tasks": {
+          "mv2v": {
+            "base": 0.9360903327307933,
+            "a10k": 0.957218159235651,
+            "a10k_minus_base": 0.021127826504857672,
+            "cases_per_model": 60,
+            "official_reductions": {
+              "base": {
+                "value": 0.9360903327307933,
+                "undefined_reason": null,
+                "numerator": 5227.12841796875,
+                "denominator": 5584,
+                "denominator_unit": "adjacent_frame_pairs",
+                "category_values": null
+              },
+              "a10k": {
+                "value": 0.957218159235651,
+                "undefined_reason": null,
+                "numerator": 5345.106201171875,
+                "denominator": 5584,
+                "denominator_unit": "adjacent_frame_pairs",
+                "category_values": null
+              }
+            }
+          },
+          "r2v": {
+            "base": 0.9632093811035156,
+            "a10k": 0.966816177368164,
+            "a10k_minus_base": 0.0036067962646484375,
+            "cases_per_model": 40,
+            "official_reductions": {
+              "base": {
+                "value": 0.9632093811035156,
+                "undefined_reason": null,
+                "numerator": 4623.405029296875,
+                "denominator": 4800,
+                "denominator_unit": "adjacent_frame_pairs",
+                "category_values": null
+              },
+              "a10k": {
+                "value": 0.966816177368164,
+                "undefined_reason": null,
+                "numerator": 4640.7176513671875,
+                "denominator": 4800,
+                "denominator_unit": "adjacent_frame_pairs",
+                "category_values": null
+              }
+            }
+          },
+          "t2v": {
+            "base": 0.9566584269205729,
+            "a10k": 0.9613400268554687,
+            "a10k_minus_base": 0.004681599934895808,
+            "cases_per_model": 20,
+            "official_reductions": {
+              "base": {
+                "value": 0.9566584269205729,
+                "undefined_reason": null,
+                "numerator": 2295.980224609375,
+                "denominator": 2400,
+                "denominator_unit": "adjacent_frame_pairs",
+                "category_values": null
+              },
+              "a10k": {
+                "value": 0.9613400268554687,
+                "undefined_reason": null,
+                "numerator": 2307.216064453125,
+                "denominator": 2400,
+                "denominator_unit": "adjacent_frame_pairs",
+                "category_values": null
+              }
+            }
+          },
+          "v2v": {
+            "base": 0.911308294035489,
+            "a10k": 0.9524429965718951,
+            "a10k_minus_base": 0.041134702536406165,
+            "cases_per_model": 120,
+            "official_reductions": {
+              "base": {
+                "value": 0.911308294035489,
+                "undefined_reason": null,
+                "numerator": 10184.781494140625,
+                "denominator": 11176,
+                "denominator_unit": "adjacent_frame_pairs",
+                "category_values": null
+              },
+              "a10k": {
+                "value": 0.9524429965718951,
+                "undefined_reason": null,
+                "numerator": 10644.5029296875,
+                "denominator": 11176,
+                "denominator_unit": "adjacent_frame_pairs",
+                "category_values": null
+              }
+            }
+          }
+        }
+      },
+      {
+        "metric": "dynamic_degree",
+        "base": 0.4875,
+        "a10k": 0.5416666666666666,
+        "a10k_minus_base": 0.05416666666666664,
+        "cases_per_model": 240,
+        "official_reductions": {
+          "base": {
+            "value": 0.4875,
+            "undefined_reason": null,
+            "numerator": 117.0,
+            "denominator": 240,
+            "denominator_unit": "videos",
+            "category_values": null
+          },
+          "a10k": {
+            "value": 0.5416666666666666,
+            "undefined_reason": null,
+            "numerator": 130.0,
+            "denominator": 240,
+            "denominator_unit": "videos",
+            "category_values": null
+          }
+        },
+        "tasks": {
+          "mv2v": {
+            "base": 0.43333333333333335,
+            "a10k": 0.55,
+            "a10k_minus_base": 0.1166666666666667,
+            "cases_per_model": 60,
+            "official_reductions": {
+              "base": {
+                "value": 0.43333333333333335,
+                "undefined_reason": null,
+                "numerator": 26.0,
+                "denominator": 60,
+                "denominator_unit": "videos",
+                "category_values": null
+              },
+              "a10k": {
+                "value": 0.55,
+                "undefined_reason": null,
+                "numerator": 33.0,
+                "denominator": 60,
+                "denominator_unit": "videos",
+                "category_values": null
+              }
+            }
+          },
+          "r2v": {
+            "base": 0.35,
+            "a10k": 0.25,
+            "a10k_minus_base": -0.09999999999999998,
+            "cases_per_model": 40,
+            "official_reductions": {
+              "base": {
+                "value": 0.35,
+                "undefined_reason": null,
+                "numerator": 14.0,
+                "denominator": 40,
+                "denominator_unit": "videos",
+                "category_values": null
+              },
+              "a10k": {
+                "value": 0.25,
+                "undefined_reason": null,
+                "numerator": 10.0,
+                "denominator": 40,
+                "denominator_unit": "videos",
+                "category_values": null
+              }
+            }
+          },
+          "t2v": {
+            "base": 0.65,
+            "a10k": 0.65,
+            "a10k_minus_base": 0.0,
+            "cases_per_model": 20,
+            "official_reductions": {
+              "base": {
+                "value": 0.65,
+                "undefined_reason": null,
+                "numerator": 13.0,
+                "denominator": 20,
+                "denominator_unit": "videos",
+                "category_values": null
+              },
+              "a10k": {
+                "value": 0.65,
+                "undefined_reason": null,
+                "numerator": 13.0,
+                "denominator": 20,
+                "denominator_unit": "videos",
+                "category_values": null
+              }
+            }
+          },
+          "v2v": {
+            "base": 0.5333333333333333,
+            "a10k": 0.6166666666666667,
+            "a10k_minus_base": 0.08333333333333337,
+            "cases_per_model": 120,
+            "official_reductions": {
+              "base": {
+                "value": 0.5333333333333333,
+                "undefined_reason": null,
+                "numerator": 64.0,
+                "denominator": 120,
+                "denominator_unit": "videos",
+                "category_values": null
+              },
+              "a10k": {
+                "value": 0.6166666666666667,
+                "undefined_reason": null,
+                "numerator": 74.0,
+                "denominator": 120,
+                "denominator_unit": "videos",
+                "category_values": null
+              }
+            }
+          }
+        }
+      },
+      {
+        "metric": "imaging_quality",
+        "base": 0.38232247617873677,
+        "a10k": 0.6973224937138318,
+        "a10k_minus_base": 0.31500001753509504,
+        "cases_per_model": 240,
+        "official_reductions": {
+          "base": {
+            "value": 0.38232247617873677,
+            "undefined_reason": null,
+            "numerator": 91.75739428289683,
+            "denominator": 240,
+            "denominator_unit": "videos",
+            "category_values": null
+          },
+          "a10k": {
+            "value": 0.6973224937138318,
+            "undefined_reason": null,
+            "numerator": 167.35739849131963,
+            "denominator": 240,
+            "denominator_unit": "videos",
+            "category_values": null
+          }
+        },
+        "tasks": {
+          "mv2v": {
+            "base": 0.26794880259569387,
+            "a10k": 0.6947505910613994,
+            "a10k_minus_base": 0.4268017884657055,
+            "cases_per_model": 60,
+            "official_reductions": {
+              "base": {
+                "value": 0.26794880259569387,
+                "undefined_reason": null,
+                "numerator": 16.076928155741633,
+                "denominator": 60,
+                "denominator_unit": "videos",
+                "category_values": null
+              },
+              "a10k": {
+                "value": 0.6947505910613994,
+                "undefined_reason": null,
+                "numerator": 41.68503546368396,
+                "denominator": 60,
+                "denominator_unit": "videos",
+                "category_values": null
+              }
+            }
+          },
+          "r2v": {
+            "base": 0.7047263189465547,
+            "a10k": 0.7053122743535635,
+            "a10k_minus_base": 0.0005859554070087869,
+            "cases_per_model": 40,
+            "official_reductions": {
+              "base": {
+                "value": 0.7047263189465547,
+                "undefined_reason": null,
+                "numerator": 28.189052757862186,
+                "denominator": 40,
+                "denominator_unit": "videos",
+                "category_values": null
+              },
+              "a10k": {
+                "value": 0.7053122743535635,
+                "undefined_reason": null,
+                "numerator": 28.21249097414254,
+                "denominator": 40,
+                "denominator_unit": "videos",
+                "category_values": null
+              }
+            }
+          },
+          "t2v": {
+            "base": 0.6978578813253355,
+            "a10k": 0.7036536379254554,
+            "a10k_minus_base": 0.0057957566001198835,
+            "cases_per_model": 20,
+            "official_reductions": {
+              "base": {
+                "value": 0.6978578813253355,
+                "undefined_reason": null,
+                "numerator": 13.957157626506712,
+                "denominator": 20,
+                "denominator_unit": "videos",
+                "category_values": null
+              },
+              "a10k": {
+                "value": 0.7036536379254554,
+                "undefined_reason": null,
+                "numerator": 14.073072758509108,
+                "denominator": 20,
+                "denominator_unit": "videos",
+                "category_values": null
+              }
+            }
+          },
+          "v2v": {
+            "base": 0.27945213118988554,
+            "a10k": 0.6948899941248659,
+            "a10k_minus_base": 0.4154378629349803,
+            "cases_per_model": 120,
+            "official_reductions": {
+              "base": {
+                "value": 0.27945213118988554,
+                "undefined_reason": null,
+                "numerator": 33.534255742786264,
+                "denominator": 120,
+                "denominator_unit": "videos",
+                "category_values": null
+              },
+              "a10k": {
+                "value": 0.6948899941248659,
+                "undefined_reason": null,
+                "numerator": 83.3867992949839,
+                "denominator": 120,
+                "denominator_unit": "videos",
+                "category_values": null
+              }
+            }
+          }
+        }
+      },
+      {
+        "metric": "motion_smoothness",
+        "base": 0.9892473457747797,
+        "a10k": 0.9866410861368564,
+        "a10k_minus_base": -0.0026062596379232694,
+        "cases_per_model": 240,
+        "official_reductions": {
+          "base": {
+            "value": 0.9892473457747797,
+            "undefined_reason": null,
+            "numerator": 237.41936298594712,
+            "denominator": 240,
+            "denominator_unit": "videos",
+            "category_values": null
+          },
+          "a10k": {
+            "value": 0.9866410861368564,
+            "undefined_reason": null,
+            "numerator": 236.79386067284554,
+            "denominator": 240,
+            "denominator_unit": "videos",
+            "category_values": null
+          }
+        },
+        "tasks": {
+          "mv2v": {
+            "base": 0.9919409667009169,
+            "a10k": 0.9889543154337953,
+            "a10k_minus_base": -0.0029866512671216094,
+            "cases_per_model": 60,
+            "official_reductions": {
+              "base": {
+                "value": 0.9919409667009169,
+                "undefined_reason": null,
+                "numerator": 59.51645800205502,
+                "denominator": 60,
+                "denominator_unit": "videos",
+                "category_values": null
+              },
+              "a10k": {
+                "value": 0.9889543154337953,
+                "undefined_reason": null,
+                "numerator": 59.337258926027715,
+                "denominator": 60,
+                "denominator_unit": "videos",
+                "category_values": null
+              }
+            }
+          },
+          "r2v": {
+            "base": 0.9930687656970498,
+            "a10k": 0.9940366941478344,
+            "a10k_minus_base": 0.0009679284507845276,
+            "cases_per_model": 40,
+            "official_reductions": {
+              "base": {
+                "value": 0.9930687656970498,
+                "undefined_reason": null,
+                "numerator": 39.72275062788199,
+                "denominator": 40,
+                "denominator_unit": "videos",
+                "category_values": null
+              },
+              "a10k": {
+                "value": 0.9940366941478344,
+                "undefined_reason": null,
+                "numerator": 39.76146776591337,
+                "denominator": 40,
+                "denominator_unit": "videos",
+                "category_values": null
+              }
+            }
+          },
+          "t2v": {
+            "base": 0.9877690941250317,
+            "a10k": 0.9893397680738308,
+            "a10k_minus_base": 0.0015706739487991728,
+            "cases_per_model": 20,
+            "official_reductions": {
+              "base": {
+                "value": 0.9877690941250317,
+                "undefined_reason": null,
+                "numerator": 19.755381882500632,
+                "denominator": 20,
+                "denominator_unit": "videos",
+                "category_values": null
+              },
+              "a10k": {
+                "value": 0.9893397680738308,
+                "undefined_reason": null,
+                "numerator": 19.786795361476617,
+                "denominator": 20,
+                "denominator_unit": "videos",
+                "category_values": null
+              }
+            }
+          },
+          "v2v": {
+            "base": 0.9868731039459124,
+            "a10k": 0.9825694884952312,
+            "a10k_minus_base": -0.004303615450681253,
+            "cases_per_model": 120,
+            "official_reductions": {
+              "base": {
+                "value": 0.9868731039459124,
+                "undefined_reason": null,
+                "numerator": 118.42477247350949,
+                "denominator": 120,
+                "denominator_unit": "videos",
+                "category_values": null
+              },
+              "a10k": {
+                "value": 0.9825694884952312,
+                "undefined_reason": null,
+                "numerator": 117.90833861942774,
+                "denominator": 120,
+                "denominator_unit": "videos",
+                "category_values": null
+              }
+            }
+          }
+        }
+      },
+      {
+        "metric": "overall_consistency",
+        "base": 0.14582919056604926,
+        "a10k": 0.257070686109364,
+        "a10k_minus_base": 0.11124149554331475,
+        "cases_per_model": 240,
+        "official_reductions": {
+          "base": {
+            "value": 0.14582919056604926,
+            "undefined_reason": null,
+            "numerator": 34.999005735851824,
+            "denominator": 240,
+            "denominator_unit": "videos",
+            "category_values": null
+          },
+          "a10k": {
+            "value": 0.257070686109364,
+            "undefined_reason": null,
+            "numerator": 61.69696466624737,
+            "denominator": 240,
+            "denominator_unit": "videos",
+            "category_values": null
+          }
+        },
+        "tasks": {
+          "mv2v": {
+            "base": 0.13015239999319117,
+            "a10k": 0.2559769436717033,
+            "a10k_minus_base": 0.12582454367851215,
+            "cases_per_model": 60,
+            "official_reductions": {
+              "base": {
+                "value": 0.13015239999319117,
+                "undefined_reason": null,
+                "numerator": 7.80914399959147,
+                "denominator": 60,
+                "denominator_unit": "videos",
+                "category_values": null
+              },
+              "a10k": {
+                "value": 0.2559769436717033,
+                "undefined_reason": null,
+                "numerator": 15.3586166203022,
+                "denominator": 60,
+                "denominator_unit": "videos",
+                "category_values": null
+              }
+            }
+          },
+          "r2v": {
+            "base": 0.27133250422775745,
+            "a10k": 0.2757295209914446,
+            "a10k_minus_base": 0.004397016763687145,
+            "cases_per_model": 40,
+            "official_reductions": {
+              "base": {
+                "value": 0.27133250422775745,
+                "undefined_reason": null,
+                "numerator": 10.853300169110298,
+                "denominator": 40,
+                "denominator_unit": "videos",
+                "category_values": null
+              },
+              "a10k": {
+                "value": 0.2757295209914446,
+                "undefined_reason": null,
+                "numerator": 11.029180839657784,
+                "denominator": 40,
+                "denominator_unit": "videos",
+                "category_values": null
+              }
+            }
+          },
+          "t2v": {
+            "base": 0.24787420853972436,
+            "a10k": 0.2482339136302471,
+            "a10k_minus_base": 0.0003597050905227439,
+            "cases_per_model": 20,
+            "official_reductions": {
+              "base": {
+                "value": 0.24787420853972436,
+                "undefined_reason": null,
+                "numerator": 4.957484170794487,
+                "denominator": 20,
+                "denominator_unit": "videos",
+                "category_values": null
+              },
+              "a10k": {
+                "value": 0.2482339136302471,
+                "undefined_reason": null,
+                "numerator": 4.964678272604942,
+                "denominator": 20,
+                "denominator_unit": "videos",
+                "category_values": null
+              }
+            }
+          },
+          "v2v": {
+            "base": 0.09482564496962974,
+            "a10k": 0.25287074111402036,
+            "a10k_minus_base": 0.1580450961443906,
+            "cases_per_model": 120,
+            "official_reductions": {
+              "base": {
+                "value": 0.09482564496962974,
+                "undefined_reason": null,
+                "numerator": 11.37907739635557,
+                "denominator": 120,
+                "denominator_unit": "videos",
+                "category_values": null
+              },
+              "a10k": {
+                "value": 0.25287074111402036,
+                "undefined_reason": null,
+                "numerator": 30.34448893368244,
+                "denominator": 120,
+                "denominator_unit": "videos",
+                "category_values": null
+              }
+            }
+          }
+        }
+      },
+      {
+        "metric": "subject_consistency",
+        "base": 0.837279705182713,
+        "a10k": 0.9474359290046969,
+        "a10k_minus_base": 0.11015622382198387,
+        "cases_per_model": 240,
+        "official_reductions": {
+          "base": {
+            "value": 0.837279705182713,
+            "undefined_reason": null,
+            "numerator": 20061.221736177802,
+            "denominator": 23960,
+            "denominator_unit": "adjacent_frame_pairs",
+            "category_values": null
+          },
+          "a10k": {
+            "value": 0.9474359290046969,
+            "undefined_reason": null,
+            "numerator": 22700.564858952537,
+            "denominator": 23960,
+            "denominator_unit": "adjacent_frame_pairs",
+            "category_values": null
+          }
+        },
+        "tasks": {
+          "mv2v": {
+            "base": 0.8132830360246539,
+            "a10k": 0.9413354931730126,
+            "a10k_minus_base": 0.12805245714835867,
+            "cases_per_model": 60,
+            "official_reductions": {
+              "base": {
+                "value": 0.8132830360246539,
+                "undefined_reason": null,
+                "numerator": 4541.372473161668,
+                "denominator": 5584,
+                "denominator_unit": "adjacent_frame_pairs",
+                "category_values": null
+              },
+              "a10k": {
+                "value": 0.9413354931730126,
+                "undefined_reason": null,
+                "numerator": 5256.417393878102,
+                "denominator": 5584,
+                "denominator_unit": "adjacent_frame_pairs",
+                "category_values": null
+              }
+            }
+          },
+          "r2v": {
+            "base": 0.9596289732175258,
+            "a10k": 0.9584857756819111,
+            "a10k_minus_base": -0.0011431975356147595,
+            "cases_per_model": 40,
+            "official_reductions": {
+              "base": {
+                "value": 0.9596289732175258,
+                "undefined_reason": null,
+                "numerator": 4606.219071444124,
+                "denominator": 4800,
+                "denominator_unit": "adjacent_frame_pairs",
+                "category_values": null
+              },
+              "a10k": {
+                "value": 0.9584857756819111,
+                "undefined_reason": null,
+                "numerator": 4600.731723273173,
+                "denominator": 4800,
+                "denominator_unit": "adjacent_frame_pairs",
+                "category_values": null
+              }
+            }
+          },
+          "t2v": {
+            "base": 0.960346830462416,
+            "a10k": 0.9654349474360545,
+            "a10k_minus_base": 0.0050881169736385345,
+            "cases_per_model": 20,
+            "official_reductions": {
+              "base": {
+                "value": 0.960346830462416,
+                "undefined_reason": null,
+                "numerator": 2304.8323931097984,
+                "denominator": 2400,
+                "denominator_unit": "adjacent_frame_pairs",
+                "category_values": null
+              },
+              "a10k": {
+                "value": 0.9654349474360545,
+                "undefined_reason": null,
+                "numerator": 2317.043873846531,
+                "denominator": 2400,
+                "denominator_unit": "adjacent_frame_pairs",
+                "category_values": null
+              }
+            }
+          },
+          "v2v": {
+            "base": 0.7702932890535265,
+            "a10k": 0.9418729302035371,
+            "a10k_minus_base": 0.17157964115001068,
+            "cases_per_model": 120,
+            "official_reductions": {
+              "base": {
+                "value": 0.7702932890535265,
+                "undefined_reason": null,
+                "numerator": 8608.797798462212,
+                "denominator": 11176,
+                "denominator_unit": "adjacent_frame_pairs",
+                "category_values": null
+              },
+              "a10k": {
+                "value": 0.9418729302035371,
+                "undefined_reason": null,
+                "numerator": 10526.371867954731,
+                "denominator": 11176,
+                "denominator_unit": "adjacent_frame_pairs",
+                "category_values": null
+              }
+            }
+          }
+        }
+      },
+      {
+        "metric": "temporal_flickering",
+        "base": 0.9841017624499052,
+        "a10k": 0.9730372222313303,
+        "a10k_minus_base": -0.011064540218574948,
+        "cases_per_model": 240,
+        "official_reductions": {
+          "base": {
+            "value": 0.9841017624499052,
+            "undefined_reason": null,
+            "numerator": 236.18442298797726,
+            "denominator": 240,
+            "denominator_unit": "videos",
+            "category_values": null
+          },
+          "a10k": {
+            "value": 0.9730372222313303,
+            "undefined_reason": null,
+            "numerator": 233.52893333551927,
+            "denominator": 240,
+            "denominator_unit": "videos",
+            "category_values": null
+          }
+        },
+        "tasks": {
+          "mv2v": {
+            "base": 0.9878122444304764,
+            "a10k": 0.9779781264806883,
+            "a10k_minus_base": -0.009834117949788168,
+            "cases_per_model": 60,
+            "official_reductions": {
+              "base": {
+                "value": 0.9878122444304764,
+                "undefined_reason": null,
+                "numerator": 59.26873466582859,
+                "denominator": 60,
+                "denominator_unit": "videos",
+                "category_values": null
+              },
+              "a10k": {
+                "value": 0.9779781264806883,
+                "undefined_reason": null,
+                "numerator": 58.6786875888413,
+                "denominator": 60,
+                "denominator_unit": "videos",
+                "category_values": null
+              }
+            }
+          },
+          "r2v": {
+            "base": 0.9886206271367914,
+            "a10k": 0.9901643974582356,
+            "a10k_minus_base": 0.001543770321444149,
+            "cases_per_model": 40,
+            "official_reductions": {
+              "base": {
+                "value": 0.9886206271367914,
+                "undefined_reason": null,
+                "numerator": 39.54482508547166,
+                "denominator": 40,
+                "denominator_unit": "videos",
+                "category_values": null
+              },
+              "a10k": {
+                "value": 0.9901643974582356,
+                "undefined_reason": null,
+                "numerator": 39.606575898329424,
+                "denominator": 40,
+                "denominator_unit": "videos",
+                "category_values": null
+              }
+            }
+          },
+          "t2v": {
+            "base": 0.9726332487779505,
+            "a10k": 0.9710984267674242,
+            "a10k_minus_base": -0.0015348220105263488,
+            "cases_per_model": 20,
+            "official_reductions": {
+              "base": {
+                "value": 0.9726332487779505,
+                "undefined_reason": null,
+                "numerator": 19.45266497555901,
+                "denominator": 20,
+                "denominator_unit": "videos",
+                "category_values": null
+              },
+              "a10k": {
+                "value": 0.9710984267674242,
+                "undefined_reason": null,
+                "numerator": 19.421968535348483,
+                "denominator": 20,
+                "denominator_unit": "videos",
+                "category_values": null
+              }
+            }
+          },
+          "v2v": {
+            "base": 0.9826516521759815,
+            "a10k": 0.9651808442750006,
+            "a10k_minus_base": -0.017470807900980878,
+            "cases_per_model": 120,
+            "official_reductions": {
+              "base": {
+                "value": 0.9826516521759815,
+                "undefined_reason": null,
+                "numerator": 117.91819826111778,
+                "denominator": 120,
+                "denominator_unit": "videos",
+                "category_values": null
+              },
+              "a10k": {
+                "value": 0.9651808442750006,
+                "undefined_reason": null,
+                "numerator": 115.82170131300008,
+                "denominator": 120,
+                "denominator_unit": "videos",
+                "category_values": null
+              }
+            }
+          }
+        }
+      }
+    ],
+    "scores_in_original_metric_units": true,
+    "automatic_metrics_only_no_mos": true,
+    "vbench_pending": true,
+    "interpretation": "Fixed disclosed task adapters for actual 13B Base and final 115-pass A10K. Arithmetic deltas; no unsupported claim of official VACE control-model inference or human MOS."
+  },
+  "vbench": {
+    "benchmark": "VBench",
+    "status": "COMPLETE_AND_TWO_COPIES_VERIFIED",
+    "at_epoch": 1793314123.941398,
+    "release_sha256": "3ec8a99480b4f6471d652cd0c39d90a4b324952a1aeb46e3f93e278cf5f849ce",
+    "source_evidence": "2026-10-30-vbench-complete-and-backup-verified.json",
+    "source_evidence_sha256": "5edcb5804e630493dc8dcde543efdd2bdf4cbd0d81fc37e4cb489eb4f8e9dc07",
+    "cases_per_model": 6220,
+    "metrics": [
+      {
+        "metric": "aesthetic_quality",
+        "base": 0.6014558811982472,
+        "a10k": 0.64562866835184,
+        "a10k_minus_base": 0.04417278715359274,
+        "official_normalized": {
+          "base": 0.6014558811982472,
+          "a10k": 0.64562866835184
+        },
+        "denominators": {
+          "base": {
+            "expected_candidates": 465,
+            "scored": 465,
+            "officially_excluded": 0,
+            "static_excluded": 0,
+            "runtime_errors": 0
+          },
+          "a10k": {
+            "expected_candidates": 465,
+            "scored": 465,
+            "officially_excluded": 0,
+            "static_excluded": 0,
+            "runtime_errors": 0
+          }
+        },
+        "official_reductions": {
+          "base": {
+            "value": 0.6014558811982472,
+            "undefined_reason": null,
+            "numerator": 279.676984757185,
+            "denominator": 465,
+            "denominator_unit": "videos",
+            "category_values": null
+          },
+          "a10k": {
+            "value": 0.64562866835184,
+            "undefined_reason": null,
+            "numerator": 300.2173307836056,
+            "denominator": 465,
+            "denominator_unit": "videos",
+            "category_values": null
+          }
+        }
+      },
+      {
+        "metric": "appearance_style",
+        "base": 0.19729467401285564,
+        "a10k": 0.22498713125573927,
+        "a10k_minus_base": 0.027692457242883634,
+        "official_normalized": {
+          "base": 0.6900726423501604,
+          "a10k": 0.7873757247215013
+        },
+        "denominators": {
+          "base": {
+            "expected_candidates": 450,
+            "scored": 450,
+            "officially_excluded": 0,
+            "static_excluded": 0,
+            "runtime_errors": 0
+          },
+          "a10k": {
+            "expected_candidates": 450,
+            "scored": 450,
+            "officially_excluded": 0,
+            "static_excluded": 0,
+            "runtime_errors": 0
+          }
+        },
+        "official_reductions": {
+          "base": {
+            "value": 0.19729467401285564,
+            "undefined_reason": null,
+            "numerator": 88.78260330578503,
+            "denominator": 450,
+            "denominator_unit": "videos",
+            "category_values": null
+          },
+          "a10k": {
+            "value": 0.22498713125573927,
+            "undefined_reason": null,
+            "numerator": 101.24420906508267,
+            "denominator": 450,
+            "denominator_unit": "videos",
+            "category_values": null
+          }
+        }
+      },
+      {
+        "metric": "background_consistency",
+        "base": 0.9470800237138142,
+        "a10k": 0.9651480220824249,
+        "a10k_minus_base": 0.018067998368610727,
+        "official_normalized": {
+          "base": 0.9283412643382724,
+          "a10k": 0.9528070712016586
+        },
+        "denominators": {
+          "base": {
+            "expected_candidates": 430,
+            "scored": 430,
+            "officially_excluded": 0,
+            "static_excluded": 0,
+            "runtime_errors": 0
+          },
+          "a10k": {
+            "expected_candidates": 430,
+            "scored": 430,
+            "officially_excluded": 0,
+            "static_excluded": 0,
+            "runtime_errors": 0
+          }
+        },
+        "official_reductions": {
+          "base": {
+            "value": 0.9470800237138142,
+            "undefined_reason": null,
+            "numerator": 48869.32922363281,
+            "denominator": 51600,
+            "denominator_unit": "adjacent_frame_pairs",
+            "category_values": null
+          },
+          "a10k": {
+            "value": 0.9651480220824249,
+            "undefined_reason": null,
+            "numerator": 49801.637939453125,
+            "denominator": 51600,
+            "denominator_unit": "adjacent_frame_pairs",
+            "category_values": null
+          }
+        }
+      },
+      {
+        "metric": "color",
+        "base": 0.8607947762975697,
+        "a10k": 0.8709036953882314,
+        "a10k_minus_base": 0.010108919090661694,
+        "official_normalized": {
+          "base": 0.8607947762975697,
+          "a10k": 0.8709036953882314
+        },
+        "denominators": {
+          "base": {
+            "expected_candidates": 425,
+            "scored": 179,
+            "officially_excluded": 246,
+            "static_excluded": 0,
+            "runtime_errors": 0
+          },
+          "a10k": {
+            "expected_candidates": 425,
+            "scored": 291,
+            "officially_excluded": 134,
+            "static_excluded": 0,
+            "runtime_errors": 0
+          }
+        },
+        "official_reductions": {
+          "base": {
+            "value": 0.8607947762975697,
+            "undefined_reason": null,
+            "numerator": 154.08226495726498,
+            "denominator": 179,
+            "denominator_unit": "included_videos",
+            "category_values": null
+          },
+          "a10k": {
+            "value": 0.8709036953882314,
+            "undefined_reason": null,
+            "numerator": 253.43297535797535,
+            "denominator": 291,
+            "denominator_unit": "included_videos",
+            "category_values": null
+          }
+        }
+      },
+      {
+        "metric": "dynamic_degree",
+        "base": 0.6083333333333333,
+        "a10k": 0.5638888888888889,
+        "a10k_minus_base": -0.0444444444444444,
+        "official_normalized": {
+          "base": 0.30416666666666664,
+          "a10k": 0.28194444444444444
+        },
+        "denominators": {
+          "base": {
+            "expected_candidates": 360,
+            "scored": 360,
+            "officially_excluded": 0,
+            "static_excluded": 0,
+            "runtime_errors": 0
+          },
+          "a10k": {
+            "expected_candidates": 360,
+            "scored": 360,
+            "officially_excluded": 0,
+            "static_excluded": 0,
+            "runtime_errors": 0
+          }
+        },
+        "official_reductions": {
+          "base": {
+            "value": 0.6083333333333333,
+            "undefined_reason": null,
+            "numerator": 219.0,
+            "denominator": 360,
+            "denominator_unit": "videos",
+            "category_values": null
+          },
+          "a10k": {
+            "value": 0.5638888888888889,
+            "undefined_reason": null,
+            "numerator": 203.0,
+            "denominator": 360,
+            "denominator_unit": "videos",
+            "category_values": null
+          }
+        }
+      },
+      {
+        "metric": "human_action",
+        "base": 0.73,
+        "a10k": 0.796,
+        "a10k_minus_base": 0.06600000000000006,
+        "official_normalized": {
+          "base": 0.73,
+          "a10k": 0.796
+        },
+        "denominators": {
+          "base": {
+            "expected_candidates": 500,
+            "scored": 500,
+            "officially_excluded": 0,
+            "static_excluded": 0,
+            "runtime_errors": 0
+          },
+          "a10k": {
+            "expected_candidates": 500,
+            "scored": 500,
+            "officially_excluded": 0,
+            "static_excluded": 0,
+            "runtime_errors": 0
+          }
+        },
+        "official_reductions": {
+          "base": {
+            "value": 0.73,
+            "undefined_reason": null,
+            "numerator": 365.0,
+            "denominator": 500,
+            "denominator_unit": "videos",
+            "category_values": null
+          },
+          "a10k": {
+            "value": 0.796,
+            "undefined_reason": null,
+            "numerator": 398.0,
+            "denominator": 500,
+            "denominator_unit": "videos",
+            "category_values": null
+          }
+        }
+      },
+      {
+        "metric": "imaging_quality",
+        "base": 0.6617568750084001,
+        "a10k": 0.6873362992226599,
+        "a10k_minus_base": 0.02557942421425985,
+        "official_normalized": {
+          "base": 0.6617568750084001,
+          "a10k": 0.6873362992226599
+        },
+        "denominators": {
+          "base": {
+            "expected_candidates": 465,
+            "scored": 465,
+            "officially_excluded": 0,
+            "static_excluded": 0,
+            "runtime_errors": 0
+          },
+          "a10k": {
+            "expected_candidates": 465,
+            "scored": 465,
+            "officially_excluded": 0,
+            "static_excluded": 0,
+            "runtime_errors": 0
+          }
+        },
+        "official_reductions": {
+          "base": {
+            "value": 0.6617568750084001,
+            "undefined_reason": null,
+            "numerator": 307.716946878906,
+            "denominator": 465,
+            "denominator_unit": "videos",
+            "category_values": null
+          },
+          "a10k": {
+            "value": 0.6873362992226599,
+            "undefined_reason": null,
+            "numerator": 319.61137913853685,
+            "denominator": 465,
+            "denominator_unit": "videos",
+            "category_values": null
+          }
+        }
+      },
+      {
+        "metric": "motion_smoothness",
+        "base": 0.9912831761457056,
+        "a10k": 0.9906464873896966,
+        "a10k_minus_base": -0.000636688756008974,
+        "official_normalized": {
+          "base": 0.9786729884929865,
+          "a10k": 0.9764888075118235
+        },
+        "denominators": {
+          "base": {
+            "expected_candidates": 360,
+            "scored": 360,
+            "officially_excluded": 0,
+            "static_excluded": 0,
+            "runtime_errors": 0
+          },
+          "a10k": {
+            "expected_candidates": 360,
+            "scored": 360,
+            "officially_excluded": 0,
+            "static_excluded": 0,
+            "runtime_errors": 0
+          }
+        },
+        "official_reductions": {
+          "base": {
+            "value": 0.9912831761457056,
+            "undefined_reason": null,
+            "numerator": 356.861943412454,
+            "denominator": 360,
+            "denominator_unit": "videos",
+            "category_values": null
+          },
+          "a10k": {
+            "value": 0.9906464873896966,
+            "undefined_reason": null,
+            "numerator": 356.6327354602908,
+            "denominator": 360,
+            "denominator_unit": "videos",
+            "category_values": null
+          }
+        }
+      },
+      {
+        "metric": "multiple_objects",
+        "base": 0.3611280487804878,
+        "a10k": 0.4641768292682927,
+        "a10k_minus_base": 0.10304878048780486,
+        "official_normalized": {
+          "base": 0.3611280487804878,
+          "a10k": 0.4641768292682927
+        },
+        "denominators": {
+          "base": {
+            "expected_candidates": 410,
+            "scored": 410,
+            "officially_excluded": 0,
+            "static_excluded": 0,
+            "runtime_errors": 0
+          },
+          "a10k": {
+            "expected_candidates": 410,
+            "scored": 410,
+            "officially_excluded": 0,
+            "static_excluded": 0,
+            "runtime_errors": 0
+          }
+        },
+        "official_reductions": {
+          "base": {
+            "value": 0.3611280487804878,
+            "undefined_reason": null,
+            "numerator": 2369.0,
+            "denominator": 6560,
+            "denominator_unit": "sampled_frames",
+            "category_values": null
+          },
+          "a10k": {
+            "value": 0.4641768292682927,
+            "undefined_reason": null,
+            "numerator": 3045.0,
+            "denominator": 6560,
+            "denominator_unit": "sampled_frames",
+            "category_values": null
+          }
+        }
+      },
+      {
+        "metric": "object_class",
+        "base": 0.5037974683544304,
+        "a10k": 0.6911392405063291,
+        "a10k_minus_base": 0.18734177215189873,
+        "official_normalized": {
+          "base": 0.5037974683544304,
+          "a10k": 0.6911392405063291
+        },
+        "denominators": {
+          "base": {
+            "expected_candidates": 395,
+            "scored": 395,
+            "officially_excluded": 0,
+            "static_excluded": 0,
+            "runtime_errors": 0
+          },
+          "a10k": {
+            "expected_candidates": 395,
+            "scored": 395,
+            "officially_excluded": 0,
+            "static_excluded": 0,
+            "runtime_errors": 0
+          }
+        },
+        "official_reductions": {
+          "base": {
+            "value": 0.5037974683544304,
+            "undefined_reason": null,
+            "numerator": 3184.0,
+            "denominator": 6320,
+            "denominator_unit": "sampled_frames",
+            "category_values": null
+          },
+          "a10k": {
+            "value": 0.6911392405063291,
+            "undefined_reason": null,
+            "numerator": 4368.0,
+            "denominator": 6320,
+            "denominator_unit": "sampled_frames",
+            "category_values": null
+          }
+        }
+      },
+      {
+        "metric": "overall_consistency",
+        "base": 0.22065700431985238,
+        "a10k": 0.24688604891460428,
+        "a10k_minus_base": 0.026229044594751894,
+        "official_normalized": {
+          "base": 0.6062005613182758,
+          "a10k": 0.6782583761390227
+        },
+        "denominators": {
+          "base": {
+            "expected_candidates": 465,
+            "scored": 465,
+            "officially_excluded": 0,
+            "static_excluded": 0,
+            "runtime_errors": 0
+          },
+          "a10k": {
+            "expected_candidates": 465,
+            "scored": 465,
+            "officially_excluded": 0,
+            "static_excluded": 0,
+            "runtime_errors": 0
+          }
+        },
+        "official_reductions": {
+          "base": {
+            "value": 0.22065700431985238,
+            "undefined_reason": null,
+            "numerator": 102.60550700873137,
+            "denominator": 465,
+            "denominator_unit": "videos",
+            "category_values": null
+          },
+          "a10k": {
+            "value": 0.24688604891460428,
+            "undefined_reason": null,
+            "numerator": 114.802012745291,
+            "denominator": 465,
+            "denominator_unit": "videos",
+            "category_values": null
+          }
+        }
+      },
+      {
+        "metric": "scene",
+        "base": 0.04098837209302326,
+        "a10k": 0.09127906976744186,
+        "a10k_minus_base": 0.05029069767441861,
+        "official_normalized": {
+          "base": 0.04985207016908691,
+          "a10k": 0.11101808534108716
+        },
+        "denominators": {
+          "base": {
+            "expected_candidates": 430,
+            "scored": 430,
+            "officially_excluded": 0,
+            "static_excluded": 0,
+            "runtime_errors": 0
+          },
+          "a10k": {
+            "expected_candidates": 430,
+            "scored": 430,
+            "officially_excluded": 0,
+            "static_excluded": 0,
+            "runtime_errors": 0
+          }
+        },
+        "official_reductions": {
+          "base": {
+            "value": 0.04098837209302326,
+            "undefined_reason": null,
+            "numerator": 282.0,
+            "denominator": 6880,
+            "denominator_unit": "sampled_frames",
+            "category_values": null
+          },
+          "a10k": {
+            "value": 0.09127906976744186,
+            "undefined_reason": null,
+            "numerator": 628.0,
+            "denominator": 6880,
+            "denominator_unit": "sampled_frames",
+            "category_values": null
+          }
+        }
+      },
+      {
+        "metric": "spatial_relationship",
+        "base": 0.49627337565636387,
+        "a10k": 0.6206450899722571,
+        "a10k_minus_base": 0.12437171431589322,
+        "official_normalized": {
+          "base": 0.49627337565636387,
+          "a10k": 0.6206450899722571
+        },
+        "denominators": {
+          "base": {
+            "expected_candidates": 420,
+            "scored": 420,
+            "officially_excluded": 0,
+            "static_excluded": 0,
+            "runtime_errors": 0
+          },
+          "a10k": {
+            "expected_candidates": 420,
+            "scored": 420,
+            "officially_excluded": 0,
+            "static_excluded": 0,
+            "runtime_errors": 0
+          }
+        },
+        "official_reductions": {
+          "base": {
+            "value": 0.49627337565636387,
+            "undefined_reason": null,
+            "numerator": 3334.957084410765,
+            "denominator": 6720,
+            "denominator_unit": "sampled_frames",
+            "category_values": null
+          },
+          "a10k": {
+            "value": 0.6206450899722571,
+            "undefined_reason": null,
+            "numerator": 4170.735004613568,
+            "denominator": 6720,
+            "denominator_unit": "sampled_frames",
+            "category_values": null
+          }
+        }
+      },
+      {
+        "metric": "subject_consistency",
+        "base": 0.9365063938378633,
+        "a10k": 0.9632306265423971,
+        "a10k_minus_base": 0.026724232704533835,
+        "official_normalized": {
+          "base": 0.9256340991307839,
+          "a10k": 0.9569344419564267
+        },
+        "denominators": {
+          "base": {
+            "expected_candidates": 360,
+            "scored": 360,
+            "officially_excluded": 0,
+            "static_excluded": 0,
+            "runtime_errors": 0
+          },
+          "a10k": {
+            "expected_candidates": 360,
+            "scored": 360,
+            "officially_excluded": 0,
+            "static_excluded": 0,
+            "runtime_errors": 0
+          }
+        },
+        "official_reductions": {
+          "base": {
+            "value": 0.9365063938378633,
+            "undefined_reason": null,
+            "numerator": 40457.07621379569,
+            "denominator": 43200,
+            "denominator_unit": "adjacent_frame_pairs",
+            "category_values": null
+          },
+          "a10k": {
+            "value": 0.9632306265423971,
+            "undefined_reason": null,
+            "numerator": 41611.563066631556,
+            "denominator": 43200,
+            "denominator_unit": "adjacent_frame_pairs",
+            "category_values": null
+          }
+        }
+      },
+      {
+        "metric": "temporal_flickering",
+        "base": 0.9910008202519286,
+        "a10k": 0.9934782978334463,
+        "a10k_minus_base": 0.0024774775815177286,
+        "official_normalized": {
+          "base": 0.9757238204799801,
+          "a10k": 0.982407061865245
+        },
+        "denominators": {
+          "base": {
+            "expected_candidates": 1875,
+            "scored": 375,
+            "officially_excluded": 0,
+            "static_excluded": 1500,
+            "runtime_errors": 0
+          },
+          "a10k": {
+            "expected_candidates": 1875,
+            "scored": 375,
+            "officially_excluded": 0,
+            "static_excluded": 1500,
+            "runtime_errors": 0
+          }
+        },
+        "official_reductions": {
+          "base": {
+            "value": 0.9910008202519286,
+            "undefined_reason": null,
+            "numerator": 371.6253075944732,
+            "denominator": 375,
+            "denominator_unit": "videos",
+            "category_values": null
+          },
+          "a10k": {
+            "value": 0.9934782978334463,
+            "undefined_reason": null,
+            "numerator": 372.5543616875424,
+            "denominator": 375,
+            "denominator_unit": "videos",
+            "category_values": null
+          }
+        }
+      },
+      {
+        "metric": "temporal_style",
+        "base": 0.22012648501433432,
+        "a10k": 0.23135520445089788,
+        "a10k_minus_base": 0.011228719436563561,
+        "official_normalized": {
+          "base": 0.6047430906987207,
+          "a10k": 0.6355912210189503
+        },
+        "denominators": {
+          "base": {
+            "expected_candidates": 500,
+            "scored": 500,
+            "officially_excluded": 0,
+            "static_excluded": 0,
+            "runtime_errors": 0
+          },
+          "a10k": {
+            "expected_candidates": 500,
+            "scored": 500,
+            "officially_excluded": 0,
+            "static_excluded": 0,
+            "runtime_errors": 0
+          }
+        },
+        "official_reductions": {
+          "base": {
+            "value": 0.22012648501433432,
+            "undefined_reason": null,
+            "numerator": 110.06324250716716,
+            "denominator": 500,
+            "denominator_unit": "videos",
+            "category_values": null
+          },
+          "a10k": {
+            "value": 0.23135520445089788,
+            "undefined_reason": null,
+            "numerator": 115.67760222544894,
+            "denominator": 500,
+            "denominator_unit": "videos",
+            "category_values": null
+          }
+        }
+      }
+    ],
+    "official_aggregates": {
+      "quality": {
+        "base": 0.8270387069715903,
+        "a10k": 0.8436225837775535,
+        "a10k_minus_base": 0.016583876805963182
+      },
+      "semantic": {
+        "base": 0.5447624481805662,
+        "a10k": 0.6283453624839636,
+        "a10k_minus_base": 0.08358291430339737
+      },
+      "total": {
+        "base": 0.7705834552133854,
+        "a10k": 0.8005671395188354,
+        "a10k_minus_base": 0.029983684305449954
+      }
+    },
+    "raw_dimensions_increase": 14,
+    "raw_dimensions_decrease": 2,
+    "scores_in_original_metric_units": true,
+    "all_three_benchmarks_scoring_complete": true
+  },
+  "note": "Historical per-benchmark summaries retain their original other-benchmarks-pending flags as timestamps; this manifest supersedes those flags. Resource closure is recorded separately."
+}

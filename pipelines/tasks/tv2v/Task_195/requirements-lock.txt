@@ -1,0 +1,3 @@
+# Direct runtime dependencies. FFmpeg/libx264 is an external system dependency.
+numpy==2.5.1
+Pillow==12.3.0

@@ -1,0 +1,6 @@
+{
+  "python": "3.10.12",
+  "Pillow": "9.0.1",
+  "ffmpeg": "4.4.2-0ubuntu0.22.04.1",
+  "platform": "Ubuntu 22.04 x86_64"
+}

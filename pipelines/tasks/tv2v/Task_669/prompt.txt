@@ -1,0 +1,1 @@
+Identify the publisher action class shown in this thermal segment. Return the same segment with a separate right-side panel showing the audited publisher action label, while preserving every provided frame.

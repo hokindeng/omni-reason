@@ -1,0 +1,1093 @@
+{
+  "dataset": "lerobot/robotwin_unified",
+  "expected_episodes": 27500,
+  "license_evidence": {
+    "documentation_claim": "Apache-2.0",
+    "fixed_revision_card_data": null,
+    "fixed_revision_license_file_present": false,
+    "release_status": "blocked pending dataset-content license evidence"
+  },
+  "object_count": 215,
+  "objects": [
+    {
+      "bytes": 36540076,
+      "path": "data/chunk-000/file-000.parquet",
+      "sha256": "a6afe2c46a97fe507f6eea52f48b283c225662ad3bed0567eabc041f94d364a2"
+    },
+    {
+      "bytes": 41350450,
+      "path": "data/chunk-000/file-001.parquet",
+      "sha256": "982be06fb385e21edc14fbc996c9357912ac71ebe2112ee5ccc52e5c448bf226"
+    },
+    {
+      "bytes": 34945477,
+      "path": "data/chunk-000/file-002.parquet",
+      "sha256": "d9c9841950927c5397ab6d05801a513bfeb73367ef819cac4bce7b79a1efba26"
+    },
+    {
+      "bytes": 44866481,
+      "path": "data/chunk-000/file-003.parquet",
+      "sha256": "96dfec1aca4524fe4b8aa3fbc515bea5a6974e32d5aa9599d78b8f75141ab0c3"
+    },
+    {
+      "bytes": 40439233,
+      "path": "data/chunk-000/file-004.parquet",
+      "sha256": "d9d80cf9f10b9754e06801744c511f3bf074bf8e2f4472799a64837a96150eb9"
+    },
+    {
+      "bytes": 40596501,
+      "path": "data/chunk-000/file-005.parquet",
+      "sha256": "12a1472fdead34bbf9d73f64ec0d0b69bb9d38c036d47bd2afa6bc4eafa31a8e"
+    },
+    {
+      "bytes": 37741720,
+      "path": "data/chunk-000/file-006.parquet",
+      "sha256": "a178a6cc322f63c3172166b57be28df61586daad959345eed291eeca678eba18"
+    },
+    {
+      "bytes": 26248693,
+      "path": "data/chunk-000/file-007.parquet",
+      "sha256": "95c43e132c8307588889d114d8ce040c14a8b877dba81bb3b312a3f273374e33"
+    },
+    {
+      "bytes": 22044385,
+      "path": "meta/episodes/chunk-000/file-000.parquet",
+      "sha256": "68b9d56020aa7b5317f3d6af24c487990869955b7a1213ce4f09356760578ed8"
+    },
+    {
+      "bytes": 4674,
+      "path": "meta/info.json",
+      "sha256": "d9d7880523c2d80fe2cce95c2e8b6bc198a96ace7e735c8aed29ba7c1850251c"
+    },
+    {
+      "bytes": 9368,
+      "path": "meta/stats.json",
+      "sha256": "eff383af77c6b8770f9523f91a1f3c90c263c3e5c15cca7c29c5d345a5181b6b"
+    },
+    {
+      "bytes": 740974,
+      "path": "meta/tasks.parquet",
+      "sha256": "db9675ee40ed5ecc8a13a89c8c6fccffecc7663e238bb4655a5ad32c68ca02a1"
+    },
+    {
+      "bytes": 26894773,
+      "path": "videos/observation.images.cam_high/chunk-000/file-000.mp4",
+      "sha256": "1b71d73ab46ca7124401c8ea4f54909eb03bf595cddd40cd1ae7761fb971f90d"
+    },
+    {
+      "bytes": 208326036,
+      "path": "videos/observation.images.cam_high/chunk-000/file-001.mp4",
+      "sha256": "6b79b0e53efe426d59bca0738696a7b32c551e971cfcc6f497f126d7bb9fc686"
+    },
+    {
+      "bytes": 209093512,
+      "path": "videos/observation.images.cam_high/chunk-000/file-002.mp4",
+      "sha256": "c9ea60c582ed0483f095a4831d1c822e13e1290324ef2c40e9556c28e26d0561"
+    },
+    {
+      "bytes": 74664074,
+      "path": "videos/observation.images.cam_high/chunk-000/file-003.mp4",
+      "sha256": "618734d4b800ff78c7a7a0bcfd82aa480ba0c293b9ea72509afd4ba3cd57564d"
+    },
+    {
+      "bytes": 209278324,
+      "path": "videos/observation.images.cam_high/chunk-000/file-004.mp4",
+      "sha256": "915e9c51a20a14a256657d105417518e5242c126437dd80c955dc72021fbeb2b"
+    },
+    {
+      "bytes": 167194657,
+      "path": "videos/observation.images.cam_high/chunk-000/file-005.mp4",
+      "sha256": "4edd4066c52c7c96e5c83838a5576ec731badfcba4b80395a7dff9c9d2e556f8"
+    },
+    {
+      "bytes": 86433000,
+      "path": "videos/observation.images.cam_high/chunk-000/file-006.mp4",
+      "sha256": "65e4f446dcb5978838481ea863e662f63d372091f26f601aaa39161e5cdec5fd"
+    },
+    {
+      "bytes": 207688181,
+      "path": "videos/observation.images.cam_high/chunk-000/file-007.mp4",
+      "sha256": "648fcf1596098c1d867f3e96f405a675251de7851b0701ee6d37ba003d644b66"
+    },
+    {
+      "bytes": 208537923,
+      "path": "videos/observation.images.cam_high/chunk-000/file-008.mp4",
+      "sha256": "32356256554f9348c1eacd52b38443d55ce3f2eafa3613590379360f974d7e63"
+    },
+    {
+      "bytes": 207001569,
+      "path": "videos/observation.images.cam_high/chunk-000/file-009.mp4",
+      "sha256": "fc52ae05cb642e5b8374cb2622b0e06f14f3ce64b6fd290f1782a26a921cd76e"
+    },
+    {
+      "bytes": 206107228,
+      "path": "videos/observation.images.cam_high/chunk-000/file-010.mp4",
+      "sha256": "2cba9d70e2e55c891618db330c1b1c74c5ff66e809471d88c7d6a298bed57ddf"
+    },
+    {
+      "bytes": 206870618,
+      "path": "videos/observation.images.cam_high/chunk-000/file-011.mp4",
+      "sha256": "299cb0b15e04075b7ea11d77e8fab65b8575a499a36d4d9de2ea1467f20d92c7"
+    },
+    {
+      "bytes": 207710060,
+      "path": "videos/observation.images.cam_high/chunk-000/file-012.mp4",
+      "sha256": "865f5437a26fa7a8da9684c7d428ea8a5969a4ab2c320b3ea03623c38cb9bcde"
+    },
+    {
+      "bytes": 208578818,
+      "path": "videos/observation.images.cam_high/chunk-000/file-013.mp4",
+      "sha256": "c9f8e202a4e042d05b7420fc8076650af317410362bed69bd0ea6ce9b6c7d1bc"
+    },
+    {
+      "bytes": 172006203,
+      "path": "videos/observation.images.cam_high/chunk-000/file-014.mp4",
+      "sha256": "de0cc4ce0f926e856f66bae5a6cfee6f09d9b74f12d67be0df41b736733378e0"
+    },
+    {
+      "bytes": 207120241,
+      "path": "videos/observation.images.cam_high/chunk-000/file-015.mp4",
+      "sha256": "2661ceb172106f22e0373d64e587bb1ddf2087790f74420d2a83e656301fccb8"
+    },
+    {
+      "bytes": 208753941,
+      "path": "videos/observation.images.cam_high/chunk-000/file-016.mp4",
+      "sha256": "f93104c06504c8c48adcaea65189f3c015b10fea0d2b50f033aab27e6588d69c"
+    },
+    {
+      "bytes": 208914642,
+      "path": "videos/observation.images.cam_high/chunk-000/file-017.mp4",
+      "sha256": "f07a728660eb63e3199231e334f10b863bffc2295da2ea58899d6fc6c5eac524"
+    },
+    {
+      "bytes": 208406089,
+      "path": "videos/observation.images.cam_high/chunk-000/file-018.mp4",
+      "sha256": "59cd58d4a6187d8fcf616ce7594808c6306a3bbb8f19205b9982a98fcc83c395"
+    },
+    {
+      "bytes": 209580747,
+      "path": "videos/observation.images.cam_high/chunk-000/file-019.mp4",
+      "sha256": "5d5790ecb1f2b18f16032898576571f101220e0877f6361da196f2106605c127"
+    },
+    {
+      "bytes": 207729214,
+      "path": "videos/observation.images.cam_high/chunk-000/file-020.mp4",
+      "sha256": "6f260c75e2d9c408aeb843d09103650d00cf3441a0d8d905ca9452f17c19ebb2"
+    },
+    {
+      "bytes": 207594942,
+      "path": "videos/observation.images.cam_high/chunk-000/file-021.mp4",
+      "sha256": "c304b20a3891e658bc37bd69210b3ede35e36f333be3e1be2809d768a040bba6"
+    },
+    {
+      "bytes": 67860652,
+      "path": "videos/observation.images.cam_high/chunk-000/file-022.mp4",
+      "sha256": "e1904a01b25c9d5f9d6d47fc91434951355d32a48160d02a98c409a908e5841e"
+    },
+    {
+      "bytes": 208711079,
+      "path": "videos/observation.images.cam_high/chunk-000/file-023.mp4",
+      "sha256": "fa59346fc80a18820231ca6ea59fa1b1d7e433c7a0f604d28bcb96854ff26aa3"
+    },
+    {
+      "bytes": 75026520,
+      "path": "videos/observation.images.cam_high/chunk-000/file-024.mp4",
+      "sha256": "802e3f94f2dd1878942df11690621fbeff43e8cce6419095189e3d33b5402378"
+    },
+    {
+      "bytes": 209239231,
+      "path": "videos/observation.images.cam_high/chunk-000/file-025.mp4",
+      "sha256": "b70413ad523a4bb4fb21401d8f08e9cb37d61278f707070779ea0c39d5c6ccbd"
+    },
+    {
+      "bytes": 77103834,
+      "path": "videos/observation.images.cam_high/chunk-000/file-026.mp4",
+      "sha256": "d9dd570374aef88613b776b46704f7645d9b017e4b1e1ad60d640873b410b9c2"
+    },
+    {
+      "bytes": 209419188,
+      "path": "videos/observation.images.cam_high/chunk-000/file-027.mp4",
+      "sha256": "77352aad4beab5e41474da0887366f8ad2d48ff1e27853739fbc8b5ab5f464f9"
+    },
+    {
+      "bytes": 209072119,
+      "path": "videos/observation.images.cam_high/chunk-000/file-028.mp4",
+      "sha256": "227579f56a1de58cecb27330eeabdf14f94717b7ff6cb8da1895ea7074fdd23b"
+    },
+    {
+      "bytes": 190347109,
+      "path": "videos/observation.images.cam_high/chunk-000/file-029.mp4",
+      "sha256": "80f467a6b1fe35d5df667f1293d6c684080400c854316253d220d4b5d9786ded"
+    },
+    {
+      "bytes": 20473422,
+      "path": "videos/observation.images.cam_high/chunk-000/file-030.mp4",
+      "sha256": "db7864e492be3ddf9dc20ed27d241f97e4a6f0c882188801d3a76dd4609cb79e"
+    },
+    {
+      "bytes": 209133004,
+      "path": "videos/observation.images.cam_high/chunk-000/file-031.mp4",
+      "sha256": "a888ea6f6a15758952b1512bfc21f07fa3161469e899e0564a2a217626cdf814"
+    },
+    {
+      "bytes": 175134402,
+      "path": "videos/observation.images.cam_high/chunk-000/file-032.mp4",
+      "sha256": "ff9373f57702084b05a108510a61ffd7a85f39230d6fd78c55ea10d15cc1d6b0"
+    },
+    {
+      "bytes": 208155220,
+      "path": "videos/observation.images.cam_high/chunk-000/file-033.mp4",
+      "sha256": "c8e6094d7bce619e3a84c7b864b972aa7d8b1560c4fa334fd2da7f5a7fffd0a2"
+    },
+    {
+      "bytes": 207111339,
+      "path": "videos/observation.images.cam_high/chunk-000/file-034.mp4",
+      "sha256": "476e021f2e2fde6141fbacc1f7a1577e6985ceb5905ae4aa7f393c551a75258f"
+    },
+    {
+      "bytes": 209377766,
+      "path": "videos/observation.images.cam_high/chunk-000/file-035.mp4",
+      "sha256": "1c0ddb98ea0b28f6af6bcae042cca4f1bbcc46b2d3cf74926e1d388d10a39d52"
+    },
+    {
+      "bytes": 209483508,
+      "path": "videos/observation.images.cam_high/chunk-000/file-036.mp4",
+      "sha256": "1c09f1f2ef1f2f71309b7d7801a816a35a51f1987bff6670faba46c009571b42"
+    },
+    {
+      "bytes": 111729000,
+      "path": "videos/observation.images.cam_high/chunk-000/file-037.mp4",
+      "sha256": "e53d69448485f644bbad8eac98abe09c9304ff2682c1bd7ca3c2f838781abba3"
+    },
+    {
+      "bytes": 209202102,
+      "path": "videos/observation.images.cam_high/chunk-000/file-038.mp4",
+      "sha256": "e9b6a89b46652a6a23f16cf68f6b7d74c8b095302d2564f67a7094eb5403f914"
+    },
+    {
+      "bytes": 209462863,
+      "path": "videos/observation.images.cam_high/chunk-000/file-039.mp4",
+      "sha256": "72a049d25d92b9da4088f75cef3494583802dced3cfc0ad23539808de7de8892"
+    },
+    {
+      "bytes": 209227982,
+      "path": "videos/observation.images.cam_high/chunk-000/file-040.mp4",
+      "sha256": "8295c9d78f947cf82fde12c3c67d2c7c03be3dcd4f265ccc583478bb2a090063"
+    },
+    {
+      "bytes": 122956460,
+      "path": "videos/observation.images.cam_high/chunk-000/file-041.mp4",
+      "sha256": "c8d3e42b8f64a98a6927bbaac26f967b6a322cc8b32daa1e2c4604d4c2c157d0"
+    },
+    {
+      "bytes": 207893542,
+      "path": "videos/observation.images.cam_high/chunk-000/file-042.mp4",
+      "sha256": "fa55177caf8e33a6f6b36ecf0c4b145743a6b585908fa3a6dd4312a7261e18a5"
+    },
+    {
+      "bytes": 208742274,
+      "path": "videos/observation.images.cam_high/chunk-000/file-043.mp4",
+      "sha256": "c5ce6438e1c776e19b420c0b77c59fdb9857b27e70c01b316c75c0648d773cd6"
+    },
+    {
+      "bytes": 208384962,
+      "path": "videos/observation.images.cam_high/chunk-000/file-044.mp4",
+      "sha256": "f515b608b382971318e36e9bcba6dde3e39e1f7cebef3d1123a4452d078bc227"
+    },
+    {
+      "bytes": 208310731,
+      "path": "videos/observation.images.cam_high/chunk-000/file-045.mp4",
+      "sha256": "a7a9469e5a4ca9fffb4d4e89b75fcfcc4b08e9a68e1f0effcd045fa8421a98cd"
+    },
+    {
+      "bytes": 207788144,
+      "path": "videos/observation.images.cam_high/chunk-000/file-046.mp4",
+      "sha256": "75b53e8e10dcd515d691aa9157389c7dce4ac20f697758c629fab26e0a2ed0d7"
+    },
+    {
+      "bytes": 56787969,
+      "path": "videos/observation.images.cam_high/chunk-000/file-047.mp4",
+      "sha256": "3bafab2488e96a85a50a0d899bf9efaf6a64942c1ce53fe4fc1c7b88741e4bcf"
+    },
+    {
+      "bytes": 209464706,
+      "path": "videos/observation.images.cam_high/chunk-000/file-048.mp4",
+      "sha256": "cd1f70b14f795c876245a5614e3a096bae2bf00b003d6f0bad84903188e1a2f3"
+    },
+    {
+      "bytes": 178620340,
+      "path": "videos/observation.images.cam_high/chunk-000/file-049.mp4",
+      "sha256": "2d3a7413cba17f7110f79432a752c8f024b6653c645ce201ff28e718277751ff"
+    },
+    {
+      "bytes": 209185375,
+      "path": "videos/observation.images.cam_high/chunk-000/file-050.mp4",
+      "sha256": "bc0ad4ee16856a2ad15d708a400dbb34a1285a739eedd44a2594e282b07d5b55"
+    },
+    {
+      "bytes": 208884917,
+      "path": "videos/observation.images.cam_high/chunk-000/file-051.mp4",
+      "sha256": "d2a76643be9a632550fb47bcc11fa02263acf81e5f06bbe912c6c8ee7a497b5c"
+    },
+    {
+      "bytes": 98523368,
+      "path": "videos/observation.images.cam_high/chunk-000/file-052.mp4",
+      "sha256": "b429019011afe443ca7721ec8d33bf13671d2ae34d1b1956f33284e7595916b3"
+    },
+    {
+      "bytes": 208449254,
+      "path": "videos/observation.images.cam_high/chunk-000/file-053.mp4",
+      "sha256": "37df5d604a36355162744c069972309ce4acbc4d6fec7f7eb651b67cf59f7020"
+    },
+    {
+      "bytes": 209121545,
+      "path": "videos/observation.images.cam_high/chunk-000/file-054.mp4",
+      "sha256": "a5e5b5121a41c804c37a92a7c7e747a82121c35bf3befa7d8ac17a64f3bc694c"
+    },
+    {
+      "bytes": 87212898,
+      "path": "videos/observation.images.cam_high/chunk-000/file-055.mp4",
+      "sha256": "eb8052aff7d2a45b23cade4dacb6c1c1786e3b5d3a9c819a4047f270503d038e"
+    },
+    {
+      "bytes": 208556762,
+      "path": "videos/observation.images.cam_high/chunk-000/file-056.mp4",
+      "sha256": "2ced33fde360409ef2d47a8695d607eb3de590e5be3fcbac2283a75919ed6b91"
+    },
+    {
+      "bytes": 188558453,
+      "path": "videos/observation.images.cam_high/chunk-000/file-057.mp4",
+      "sha256": "54d09f2a4f4b6cac7b60295b28f53f200f4ffca966b93c0314483c30fcf44ab6"
+    },
+    {
+      "bytes": 209450606,
+      "path": "videos/observation.images.cam_high/chunk-000/file-058.mp4",
+      "sha256": "181d829414753536be9f317ca10adc7ab4ce63562d544cab2aec3d7b48da1ccf"
+    },
+    {
+      "bytes": 209131415,
+      "path": "videos/observation.images.cam_high/chunk-000/file-059.mp4",
+      "sha256": "ba89171b343c2a8e518f5a1ea01b4418ceca5256354eee0e51dd3860575142c6"
+    },
+    {
+      "bytes": 122794639,
+      "path": "videos/observation.images.cam_high/chunk-000/file-060.mp4",
+      "sha256": "625e2aae265e0223753965a5db1cdf9a5960e2c94d88e6e2fab8b727d811767e"
+    },
+    {
+      "bytes": 208625994,
+      "path": "videos/observation.images.cam_high/chunk-000/file-061.mp4",
+      "sha256": "7b022b327097ffbac68cb6929707797015e5984276fef46f10c148659d0f696f"
+    },
+    {
+      "bytes": 209547149,
+      "path": "videos/observation.images.cam_high/chunk-000/file-062.mp4",
+      "sha256": "2d0477b9d26c847f2d666507e9a1187ee9d76f29849bb061ffedc653f32e4c30"
+    },
+    {
+      "bytes": 208165222,
+      "path": "videos/observation.images.cam_high/chunk-000/file-063.mp4",
+      "sha256": "f8cdba9cc346ae59ee3f1cd23bf561d2ea2dab91ed75200a25680c8b2b1f7ad0"
+    },
+    {
+      "bytes": 174777102,
+      "path": "videos/observation.images.cam_high/chunk-000/file-064.mp4",
+      "sha256": "afb5738012b703ec4d9bcf6a377bb934c0004640b6675c387defadb3d96e4102"
+    },
+    {
+      "bytes": 209122025,
+      "path": "videos/observation.images.cam_high/chunk-000/file-065.mp4",
+      "sha256": "696ba3a9e65d9e7dff05a5cf18ca6f1df4e2ed1cd580d4f0f4f8a103f9b2b5ea"
+    },
+    {
+      "bytes": 208532398,
+      "path": "videos/observation.images.cam_high/chunk-000/file-066.mp4",
+      "sha256": "257df1cebdd31a0a8440d3d69bcee62da7c718b1cc1b5ceeede1789d8b8a9e12"
+    },
+    {
+      "bytes": 209140590,
+      "path": "videos/observation.images.cam_high/chunk-000/file-067.mp4",
+      "sha256": "4eefd91019eb3b1d52309387439f123aa0eb979658a3e4a7f43778b71884b218"
+    },
+    {
+      "bytes": 204397556,
+      "path": "videos/observation.images.cam_high/chunk-000/file-068.mp4",
+      "sha256": "6db5b9ed76524e7454b078876d81fc81aa3a494cb21d350bd34c9184a271b797"
+    },
+    {
+      "bytes": 202395872,
+      "path": "videos/observation.images.cam_high/chunk-000/file-069.mp4",
+      "sha256": "6d34b5de8307a6085351a3721b2b6e19f8626b0706dc7df2c0019f2726d7c088"
+    },
+    {
+      "bytes": 209075827,
+      "path": "videos/observation.images.cam_high/chunk-000/file-070.mp4",
+      "sha256": "3a48715234d234ababccf9797991940933f83c16e129d8e465030e60c242e3a0"
+    },
+    {
+      "bytes": 208245050,
+      "path": "videos/observation.images.cam_high/chunk-000/file-071.mp4",
+      "sha256": "525ce16db2b2ef366806b9bafc33fb9fcbf4d99ad026413b0d4c68a952f297cf"
+    },
+    {
+      "bytes": 187426626,
+      "path": "videos/observation.images.cam_high/chunk-000/file-072.mp4",
+      "sha256": "6506e1a5d9c3ae94a8fd96f3961a9717c1e133755de37fd65f6182ef9022c9ca"
+    },
+    {
+      "bytes": 209042521,
+      "path": "videos/observation.images.cam_high/chunk-000/file-073.mp4",
+      "sha256": "393dcace64c7751f49f8f22cf1f3ef29f64d78d876bcd15bfb64d17513d91ead"
+    },
+    {
+      "bytes": 186858868,
+      "path": "videos/observation.images.cam_high/chunk-000/file-074.mp4",
+      "sha256": "11b8151365cbe78a206c85e05f7b66aa4291d24f7c034ac760468137dff80da5"
+    },
+    {
+      "bytes": 209312509,
+      "path": "videos/observation.images.cam_high/chunk-000/file-075.mp4",
+      "sha256": "026af48edbd6c15facd7c711153c84f6b4176475c5b8a97cf407e2081719e1b0"
+    },
+    {
+      "bytes": 173097218,
+      "path": "videos/observation.images.cam_high/chunk-000/file-076.mp4",
+      "sha256": "4882db37c72d0ca16e742b7fbab99353bf9115f02cd90295de147c426b1379f0"
+    },
+    {
+      "bytes": 209130175,
+      "path": "videos/observation.images.cam_high/chunk-000/file-077.mp4",
+      "sha256": "c89aafece2000196d17f304677072b40114cf577bd39a7f947aef30f7342b028"
+    },
+    {
+      "bytes": 208837822,
+      "path": "videos/observation.images.cam_high/chunk-000/file-078.mp4",
+      "sha256": "b979c17722c8115033d46437b4e2bd6223aac49c8fadd4b4b38a27f32bd09a0a"
+    },
+    {
+      "bytes": 118643034,
+      "path": "videos/observation.images.cam_high/chunk-000/file-079.mp4",
+      "sha256": "cc140f6fd17d850f4244062fb7c5332e1ac7aec32a77bcfd620783a7716bab84"
+    },
+    {
+      "bytes": 208202657,
+      "path": "videos/observation.images.cam_high/chunk-000/file-080.mp4",
+      "sha256": "76cb3924bf1cffe6e50d5ab843394de939f79394f0ade8bed5982953962067c3"
+    },
+    {
+      "bytes": 208932758,
+      "path": "videos/observation.images.cam_high/chunk-000/file-081.mp4",
+      "sha256": "cc00f7de4d0c6b5c5e0826db8a36179a1d410570685617427bb2e21d93850b5a"
+    },
+    {
+      "bytes": 145277474,
+      "path": "videos/observation.images.cam_high/chunk-000/file-082.mp4",
+      "sha256": "cc8e63ca4bf3a0b9b1eee64001f691bee332c76cf03e6b67e5d2c50bfaf81096"
+    },
+    {
+      "bytes": 208240937,
+      "path": "videos/observation.images.cam_high/chunk-000/file-083.mp4",
+      "sha256": "1cb1e8928c75d5e463c1287c6d500002936bf6fe444490a181321aba2155b552"
+    },
+    {
+      "bytes": 209533541,
+      "path": "videos/observation.images.cam_high/chunk-000/file-084.mp4",
+      "sha256": "c2dca1184440237a1fa60ca59ff29942ce530960a6478764f3a90b2bd15e9745"
+    },
+    {
+      "bytes": 208627911,
+      "path": "videos/observation.images.cam_high/chunk-000/file-085.mp4",
+      "sha256": "5cb6b174e714062a85fd8d78466ba2132236470920e157fae6675df1530fee18"
+    },
+    {
+      "bytes": 202822975,
+      "path": "videos/observation.images.cam_high/chunk-000/file-086.mp4",
+      "sha256": "4b818a1f518289b08be87fe460feb336088c199e5a64263426b53d5f9b3f48ac"
+    },
+    {
+      "bytes": 35037379,
+      "path": "videos/observation.images.cam_high/chunk-000/file-087.mp4",
+      "sha256": "35f4f49a015d6672085a3addc4dc181e3a85df2357aec11d97d6b807add617af"
+    },
+    {
+      "bytes": 208944357,
+      "path": "videos/observation.images.cam_high/chunk-000/file-088.mp4",
+      "sha256": "a99285a810f810a38c46ef43e0a5f610c3f7d88b108c588362479224ee84ad98"
+    },
+    {
+      "bytes": 208905908,
+      "path": "videos/observation.images.cam_high/chunk-000/file-089.mp4",
+      "sha256": "fcaa6f817cb4edf8638590a4832f1e13b437bebd873e649d6df94b5f660d7267"
+    },
+    {
+      "bytes": 186921788,
+      "path": "videos/observation.images.cam_high/chunk-000/file-090.mp4",
+      "sha256": "fb96da897738796dda01f3b69c8d34eb87adc23e13b556d306d7d3a8f2a04709"
+    },
+    {
+      "bytes": 208265993,
+      "path": "videos/observation.images.cam_high/chunk-000/file-091.mp4",
+      "sha256": "4b0338190baee3039d61c89dc702e07a62a63c4c0b3414d60dcbcdba80119221"
+    },
+    {
+      "bytes": 208267621,
+      "path": "videos/observation.images.cam_high/chunk-000/file-092.mp4",
+      "sha256": "05acc1465acb8763c06933f2e9b632308f5393f420b9f96672caf3492aa165db"
+    },
+    {
+      "bytes": 209328136,
+      "path": "videos/observation.images.cam_high/chunk-000/file-093.mp4",
+      "sha256": "e2785ce50cfa79fdce54efffbd4aa854e21189dbbf2b8f919ce9f8f7c7e70aaf"
+    },
+    {
+      "bytes": 191345069,
+      "path": "videos/observation.images.cam_high/chunk-000/file-094.mp4",
+      "sha256": "c2c1073e64efcb4cc01da6f6d563e8a5d8d5d7fdff9ed098d62a721848d33847"
+    },
+    {
+      "bytes": 57011432,
+      "path": "videos/observation.images.cam_high/chunk-000/file-095.mp4",
+      "sha256": "9825142fc014354c32a4ae3a79abaddd127fd6cd3a64514cfb13c95201e8e690"
+    },
+    {
+      "bytes": 208883244,
+      "path": "videos/observation.images.cam_high/chunk-000/file-096.mp4",
+      "sha256": "f659f6bd5e86dd1816d92bc4a84b614f3f00c18b343be381de23c722c3c32136"
+    },
+    {
+      "bytes": 208891217,
+      "path": "videos/observation.images.cam_high/chunk-000/file-097.mp4",
+      "sha256": "dea44912e52861dcce7c9875cdb1cc8296b987ae4c64777cd1e7e27f85cfb50a"
+    },
+    {
+      "bytes": 208058273,
+      "path": "videos/observation.images.cam_high/chunk-000/file-098.mp4",
+      "sha256": "788d71587594dad5b30c4624f29a395ba4b10a097d50a9d6ac52a31340fc4d9d"
+    },
+    {
+      "bytes": 207084794,
+      "path": "videos/observation.images.cam_high/chunk-000/file-099.mp4",
+      "sha256": "2fae931b86f2f31363aa4545616dd176a9626db51b9fb46e2968fe32d8881deb"
+    },
+    {
+      "bytes": 97295485,
+      "path": "videos/observation.images.cam_high/chunk-000/file-100.mp4",
+      "sha256": "1fe955dfb9868b0811f3bba6788714d5d573bfe16094b9cc39d2e016ae80fef6"
+    },
+    {
+      "bytes": 207558474,
+      "path": "videos/observation.images.cam_high/chunk-000/file-101.mp4",
+      "sha256": "7553d7f65d846c1299c82a8cafeb94f10030f1ecc8c05e8028278a6c8d61ba68"
+    },
+    {
+      "bytes": 207547490,
+      "path": "videos/observation.images.cam_high/chunk-000/file-102.mp4",
+      "sha256": "14a99e376280e06e79d68870775db7aa3b98f8cc373e08362e538176d2756e15"
+    },
+    {
+      "bytes": 208770724,
+      "path": "videos/observation.images.cam_high/chunk-000/file-103.mp4",
+      "sha256": "f06f8f319c1cc935bd6b5bb344e52f3c974da99cdb9bb8f27e62cbe25e15b392"
+    },
+    {
+      "bytes": 209045959,
+      "path": "videos/observation.images.cam_high/chunk-000/file-104.mp4",
+      "sha256": "7b4dbe4ffdf22162c9af7c4e2a08dd93140ba2f1e44a8d3385515b8e63f935be"
+    },
+    {
+      "bytes": 154972477,
+      "path": "videos/observation.images.cam_high/chunk-000/file-105.mp4",
+      "sha256": "4ae613121e251fde729fde6254e27ccb8d79419ded7c41e8889e246383094702"
+    },
+    {
+      "bytes": 208580062,
+      "path": "videos/observation.images.cam_high/chunk-000/file-106.mp4",
+      "sha256": "4450baf460466fe0f5b0ea95b937892d159685c6c18217ac275da84da2c29cba"
+    },
+    {
+      "bytes": 208755606,
+      "path": "videos/observation.images.cam_high/chunk-000/file-107.mp4",
+      "sha256": "f92e8a8aa4f456f6c362f75e176ffff2709c50388d5cc5f21a056f552e6c599b"
+    },
+    {
+      "bytes": 134525414,
+      "path": "videos/observation.images.cam_high/chunk-000/file-108.mp4",
+      "sha256": "065337b6928fba9f27fb4ff0061ee452e44f27f6a4d37c264ab19b4354d00560"
+    },
+    {
+      "bytes": 209199441,
+      "path": "videos/observation.images.cam_high/chunk-000/file-109.mp4",
+      "sha256": "f73addd57de9e6862c8eb54a22a99c64e68147eded11cba86bebfc9495ff6ede"
+    },
+    {
+      "bytes": 208556821,
+      "path": "videos/observation.images.cam_high/chunk-000/file-110.mp4",
+      "sha256": "f636a5d9634ca5ffe2e3c340b586f632acc1547f7a577af5c09a7cde65171e0a"
+    },
+    {
+      "bytes": 208074268,
+      "path": "videos/observation.images.cam_high/chunk-000/file-111.mp4",
+      "sha256": "a2c68ce040f06189d7bd1f0173bff845fbbfd754e9a49e1675427c2cea583207"
+    },
+    {
+      "bytes": 198425289,
+      "path": "videos/observation.images.cam_high/chunk-000/file-112.mp4",
+      "sha256": "b2bc0b85ffa791c376e6e1cf0433d4890b200efae679a5f21106222b2d2d8352"
+    },
+    {
+      "bytes": 208800042,
+      "path": "videos/observation.images.cam_high/chunk-000/file-113.mp4",
+      "sha256": "834b7e12d9285c87561c4ed18e3c8745c4c482968949f22cebe76cf1aebbe00e"
+    },
+    {
+      "bytes": 209308702,
+      "path": "videos/observation.images.cam_high/chunk-000/file-114.mp4",
+      "sha256": "37bcc494138545b06b47c8827c753b695c621f8db1e2ff9b1d874aaf57228187"
+    },
+    {
+      "bytes": 157924832,
+      "path": "videos/observation.images.cam_high/chunk-000/file-115.mp4",
+      "sha256": "089e25f66da43138b4c11dc9e4352319b119cec5d0af16ac008f50243d3b6738"
+    },
+    {
+      "bytes": 209098042,
+      "path": "videos/observation.images.cam_high/chunk-000/file-116.mp4",
+      "sha256": "d2df9242a7d0360b084c3c263aabfc6b4a85a4db4d3d8300e6e9c21ffc0ad732"
+    },
+    {
+      "bytes": 209108293,
+      "path": "videos/observation.images.cam_high/chunk-000/file-117.mp4",
+      "sha256": "4545c33ab4b23b4ffae77d1c75fba3a754680fafe8324aeb7cdd88905d9f619f"
+    },
+    {
+      "bytes": 89825716,
+      "path": "videos/observation.images.cam_high/chunk-000/file-118.mp4",
+      "sha256": "6eb087d2f5e6c32b97a948b4f50169569cd64077f64f63c9fe60a84002950071"
+    },
+    {
+      "bytes": 208829043,
+      "path": "videos/observation.images.cam_high/chunk-000/file-119.mp4",
+      "sha256": "f01b24e9a1a1ef6e5c1eda84832ed4af6b3264afda4344829e9ddac539844e41"
+    },
+    {
+      "bytes": 209288883,
+      "path": "videos/observation.images.cam_high/chunk-000/file-120.mp4",
+      "sha256": "73453268a9ab8c159b1884f6865728727c4e415d719ca86ffe0bb92556a0ff79"
+    },
+    {
+      "bytes": 139260827,
+      "path": "videos/observation.images.cam_high/chunk-000/file-121.mp4",
+      "sha256": "87838e189ccd64e1b297bdb1baedb8297b2efffa08249226659492518a741832"
+    },
+    {
+      "bytes": 209151008,
+      "path": "videos/observation.images.cam_high/chunk-000/file-122.mp4",
+      "sha256": "9496bd7328ce44134b96ce0b84cadc0240b9827401d526995c634ad6067bed08"
+    },
+    {
+      "bytes": 209313868,
+      "path": "videos/observation.images.cam_high/chunk-000/file-123.mp4",
+      "sha256": "0f5349ccc6b6aab115f8acd2fe78deb6927e2fb46bc53c369ca1530c9cc0185e"
+    },
+    {
+      "bytes": 208025371,
+      "path": "videos/observation.images.cam_high/chunk-000/file-124.mp4",
+      "sha256": "b9748b8cad869f9e41061326854916aa86bed8cacd1c3f13ced1831044dd1bc6"
+    },
+    {
+      "bytes": 209372015,
+      "path": "videos/observation.images.cam_high/chunk-000/file-125.mp4",
+      "sha256": "71498f76a46c2c9d79924b2c8e455a6d5f400b26fee974b13e5cb24ae45521cd"
+    },
+    {
+      "bytes": 24590741,
+      "path": "videos/observation.images.cam_high/chunk-000/file-126.mp4",
+      "sha256": "6f310832c1ccd85692517d12f9e6ff1725f17e9c10df3aa34ed35988e9fbc82b"
+    },
+    {
+      "bytes": 207873616,
+      "path": "videos/observation.images.cam_high/chunk-000/file-127.mp4",
+      "sha256": "88b3c4dda1c1d5ad0a72162577597bb8500bbb67fb0c91499d15699ab6c025b3"
+    },
+    {
+      "bytes": 209157552,
+      "path": "videos/observation.images.cam_high/chunk-000/file-128.mp4",
+      "sha256": "c4f6abd11920e25d62366d18b10eba3f6ffbd0b5a461303bb1c083304ba967e4"
+    },
+    {
+      "bytes": 116189697,
+      "path": "videos/observation.images.cam_high/chunk-000/file-129.mp4",
+      "sha256": "ea641047af50995b62d9841235c05bb5737246857546860123354e8d1662f365"
+    },
+    {
+      "bytes": 209115333,
+      "path": "videos/observation.images.cam_high/chunk-000/file-130.mp4",
+      "sha256": "13d9111d21ca38424d1d784d0320c07183f4c65aa2b5a74de98e32870f2a091a"
+    },
+    {
+      "bytes": 209341876,
+      "path": "videos/observation.images.cam_high/chunk-000/file-131.mp4",
+      "sha256": "659f25c6477ecd1f842566fb88c3e567d28c666ab3be6f6939619e24503f09dd"
+    },
+    {
+      "bytes": 47236153,
+      "path": "videos/observation.images.cam_high/chunk-000/file-132.mp4",
+      "sha256": "83ff6005a80fc96399385c951cab44b4cebc3396d50ee06f1660977b2b208f16"
+    },
+    {
+      "bytes": 209197277,
+      "path": "videos/observation.images.cam_high/chunk-000/file-133.mp4",
+      "sha256": "66a589b3f91054d66fe890f2a9e3d3ce76579057a1d49af77fa086ce092dc0c2"
+    },
+    {
+      "bytes": 186045403,
+      "path": "videos/observation.images.cam_high/chunk-000/file-134.mp4",
+      "sha256": "ecc56f527caedfaae933046bb5fd13476ae4955dad3d7e0ba17d15d94c1ae866"
+    },
+    {
+      "bytes": 33715723,
+      "path": "videos/observation.images.cam_high/chunk-000/file-135.mp4",
+      "sha256": "d1197ee0288b8ffa15ba57a8d6a547fdb1e51d7580acfeb740d78e250be3351d"
+    },
+    {
+      "bytes": 208939854,
+      "path": "videos/observation.images.cam_high/chunk-000/file-136.mp4",
+      "sha256": "323279eea68af7a04be3d1a03240694017cff74f344186bcc5500db5dd0df767"
+    },
+    {
+      "bytes": 208891469,
+      "path": "videos/observation.images.cam_high/chunk-000/file-137.mp4",
+      "sha256": "4425188af39e027c09c7ce6f1d2bd116632ad468137a4c3639ed7760f28837db"
+    },
+    {
+      "bytes": 193470294,
+      "path": "videos/observation.images.cam_high/chunk-000/file-138.mp4",
+      "sha256": "952dba7898d82681d100851e8605d5a93ec6b0d652c970a4708d15a5933bce49"
+    },
+    {
+      "bytes": 209375770,
+      "path": "videos/observation.images.cam_high/chunk-000/file-139.mp4",
+      "sha256": "86fb9b7218c07d208ea5078464c15ff1bfb5c02d1f5d8fa77faf7a60d5613f15"
+    },
+    {
+      "bytes": 176980440,
+      "path": "videos/observation.images.cam_high/chunk-000/file-140.mp4",
+      "sha256": "a79ac4b79edad8e4f3e423ddd6811669e4d3a2bfcf2902696308b278132e2def"
+    },
+    {
+      "bytes": 124868191,
+      "path": "videos/observation.images.cam_high/chunk-000/file-141.mp4",
+      "sha256": "e53ed89dfa772d45901cfc577e38ff0b96061f3da6e42aa95e8fe9657b06769a"
+    },
+    {
+      "bytes": 208526898,
+      "path": "videos/observation.images.cam_high/chunk-000/file-142.mp4",
+      "sha256": "87187645ff77279a186fe274a689adc729718837f0a8d2f8edeb9ace79e8f40e"
+    },
+    {
+      "bytes": 205246976,
+      "path": "videos/observation.images.cam_high/chunk-000/file-143.mp4",
+      "sha256": "435a1bec53991a4c894faac47c3946359ec0394653008cd784d2c9304a52e5f6"
+    },
+    {
+      "bytes": 208765954,
+      "path": "videos/observation.images.cam_high/chunk-000/file-144.mp4",
+      "sha256": "1f66f42f93b9e4bae4cf057edeedec87cb31a43d6c637d850629a6ad7efd5a6a"
+    },
+    {
+      "bytes": 207300695,
+      "path": "videos/observation.images.cam_high/chunk-000/file-145.mp4",
+      "sha256": "d47da4104497d559fb67c676e3fb3f8325af0640cb76ea3deccce73d62839ffc"
+    },
+    {
+      "bytes": 205130626,
+      "path": "videos/observation.images.cam_high/chunk-000/file-146.mp4",
+      "sha256": "0a197f902536a5826563646cbeca3dd140c485b0cb13461969afd802f504c366"
+    },
+    {
+      "bytes": 208171251,
+      "path": "videos/observation.images.cam_high/chunk-000/file-147.mp4",
+      "sha256": "69c0403a0aee472434b6155642c82b47e198284865e5ba80d8839c83afa9cbd2"
+    },
+    {
+      "bytes": 206529170,
+      "path": "videos/observation.images.cam_high/chunk-000/file-148.mp4",
+      "sha256": "f0fa3b5a8bf5efe13a649ac9149546d496c7461db1eb1e68dc65d0034a8f25f4"
+    },
+    {
+      "bytes": 207801087,
+      "path": "videos/observation.images.cam_high/chunk-000/file-149.mp4",
+      "sha256": "8fcacb49cfed77b6858f9085022a42cd365949d54e00408c58884c0bebb16fba"
+    },
+    {
+      "bytes": 199093061,
+      "path": "videos/observation.images.cam_high/chunk-000/file-150.mp4",
+      "sha256": "6ab8d62e063117a9872508ca41610f168500d87e35da5069fc3cbd08ae2710bf"
+    },
+    {
+      "bytes": 208356104,
+      "path": "videos/observation.images.cam_high/chunk-000/file-151.mp4",
+      "sha256": "7b844b4542611b961e895a51e83cf770894f9fed5468b08e330ace8d38c6bcd5"
+    },
+    {
+      "bytes": 208417523,
+      "path": "videos/observation.images.cam_high/chunk-000/file-152.mp4",
+      "sha256": "65d6052e622a5ff5931833e5f89c2204f69ebe1096224a9cba282b2ac61504a4"
+    },
+    {
+      "bytes": 209565058,
+      "path": "videos/observation.images.cam_high/chunk-000/file-153.mp4",
+      "sha256": "82fce7c2431879a2e5ac79569e9faaa95d07174bff31816fb69a3be3bf59bbb0"
+    },
+    {
+      "bytes": 209411627,
+      "path": "videos/observation.images.cam_high/chunk-000/file-154.mp4",
+      "sha256": "30fdc1635dd1928f4c2646b56ce967a1709d3651149760d509fa00a5865aa18e"
+    },
+    {
+      "bytes": 31028280,
+      "path": "videos/observation.images.cam_high/chunk-000/file-155.mp4",
+      "sha256": "8b2942a9a6035c0e8da3eec8a4c8593de5e62640b65980db486eb79bde83ec71"
+    },
+    {
+      "bytes": 208768154,
+      "path": "videos/observation.images.cam_high/chunk-000/file-156.mp4",
+      "sha256": "44d73bf38d4364ed8a200bcf5907ab7c1bb5e27d266aab6457c2f2e5c80cbabf"
+    },
+    {
+      "bytes": 209491809,
+      "path": "videos/observation.images.cam_high/chunk-000/file-157.mp4",
+      "sha256": "58068dc4ff1852439e58f73b0ca58700322ba29c8ca2cc9d8e2987f1dbbbc815"
+    },
+    {
+      "bytes": 108985205,
+      "path": "videos/observation.images.cam_high/chunk-000/file-158.mp4",
+      "sha256": "9b3569f7c964a33201bc45aaf9c365701c5214bd6c1900f2ba872fbcb2c4d3af"
+    },
+    {
+      "bytes": 209290709,
+      "path": "videos/observation.images.cam_high/chunk-000/file-159.mp4",
+      "sha256": "6e7910d86dc60a53faedd97627e463069355b8238848bb887eb7b0ab1f3c887f"
+    },
+    {
+      "bytes": 208790251,
+      "path": "videos/observation.images.cam_high/chunk-000/file-160.mp4",
+      "sha256": "1a2879b74b768863e16a5f0e2848067319c4789a24f7e1b12927993d0103cc73"
+    },
+    {
+      "bytes": 152287405,
+      "path": "videos/observation.images.cam_high/chunk-000/file-161.mp4",
+      "sha256": "a4865ad8003303b8dd3437fe4647e2a1ec8357e2ba7652d6af29e95aed7fdf1f"
+    },
+    {
+      "bytes": 209410728,
+      "path": "videos/observation.images.cam_high/chunk-000/file-162.mp4",
+      "sha256": "648133b4cca5f30fc40b0013475cbef3193f7d803215100a395c40096cd6d489"
+    },
+    {
+      "bytes": 209434146,
+      "path": "videos/observation.images.cam_high/chunk-000/file-163.mp4",
+      "sha256": "77ac3b6a46c5ace5dc6c319c1feb9dc2ab37df55128f90f7678b18d631ee72dc"
+    },
+    {
+      "bytes": 209021859,
+      "path": "videos/observation.images.cam_high/chunk-000/file-164.mp4",
+      "sha256": "7360884b9b129145fb9fbdb080e6520fdcfa9fa5b3eb8a61ff0b07d9813d8d62"
+    },
+    {
+      "bytes": 197693371,
+      "path": "videos/observation.images.cam_high/chunk-000/file-165.mp4",
+      "sha256": "fa2c90e27f34cb894788c817ee56184680064d026f5b0b2b953a59aa6cd3c20b"
+    },
+    {
+      "bytes": 209253012,
+      "path": "videos/observation.images.cam_high/chunk-000/file-166.mp4",
+      "sha256": "43e591d3bae68da35c7b8ca4718ac1d6edf7031ce30a5198ae66183a5c2f7bda"
+    },
+    {
+      "bytes": 208528968,
+      "path": "videos/observation.images.cam_high/chunk-000/file-167.mp4",
+      "sha256": "876d81a8c9861d7f3b3655a2e51ddc0f6273a5b6db9d66b9a54337c38df3b0e1"
+    },
+    {
+      "bytes": 208849758,
+      "path": "videos/observation.images.cam_high/chunk-000/file-168.mp4",
+      "sha256": "4fdec1f0ef0d87c839608bc4e98912e1ddd4e611f8f64c137c3482c46d9bcf31"
+    },
+    {
+      "bytes": 208530727,
+      "path": "videos/observation.images.cam_high/chunk-000/file-169.mp4",
+      "sha256": "ee8ea9c1e797f3fbdff264f3b85587ca5ad0d5c34f13a456b5a1b073d8c57aa3"
+    },
+    {
+      "bytes": 133260202,
+      "path": "videos/observation.images.cam_high/chunk-000/file-170.mp4",
+      "sha256": "f0cfd45ae16b9ba490f7a5fdf51250be6a1df2935e318ecfffd8d9b9032f675b"
+    },
+    {
+      "bytes": 205481061,
+      "path": "videos/observation.images.cam_high/chunk-000/file-171.mp4",
+      "sha256": "5c4b5bedae39318f3a64e2b2701efc794c3ac004dab1609a38c9e299f432fca5"
+    },
+    {
+      "bytes": 208783003,
+      "path": "videos/observation.images.cam_high/chunk-000/file-172.mp4",
+      "sha256": "e324ff551a71848f58500dffea30d3bca7a068076b064624f352bbd2df70d486"
+    },
+    {
+      "bytes": 208120430,
+      "path": "videos/observation.images.cam_high/chunk-000/file-173.mp4",
+      "sha256": "1f9e00f6aeb1b807b6d7730ade9ad3c8ab3cacf7ad7f8c167b8beddcbb3f111d"
+    },
+    {
+      "bytes": 208572080,
+      "path": "videos/observation.images.cam_high/chunk-000/file-174.mp4",
+      "sha256": "a6d68e6fdbe9d41ae592eadb7666380fc7314ae037bc5368ca7a154e2f68be2b"
+    },
+    {
+      "bytes": 207450224,
+      "path": "videos/observation.images.cam_high/chunk-000/file-175.mp4",
+      "sha256": "1c6e0931364fc668492bd8aa7e7a8c701e2e3331eb15710b4008465c39eefdd2"
+    },
+    {
+      "bytes": 209267806,
+      "path": "videos/observation.images.cam_high/chunk-000/file-176.mp4",
+      "sha256": "e573f817a44f8b41aeaeb35e91eaca0b4f1fe1fda064ada430aa98be32e7270e"
+    },
+    {
+      "bytes": 207837646,
+      "path": "videos/observation.images.cam_high/chunk-000/file-177.mp4",
+      "sha256": "3cbf8b29919b97c3cdae1f7c755351f5fa1083ca3ae802ff9b4dcf2c92c1aa67"
+    },
+    {
+      "bytes": 170305723,
+      "path": "videos/observation.images.cam_high/chunk-000/file-178.mp4",
+      "sha256": "a02a651c11deb1b416869f3509e34cfbc8a62beb34b3e162d08c9bf81204fa58"
+    },
+    {
+      "bytes": 207767185,
+      "path": "videos/observation.images.cam_high/chunk-000/file-179.mp4",
+      "sha256": "568fd43c5f5a2e586681031741022565f430bfed37fef039bd7a02240d013e6c"
+    },
+    {
+      "bytes": 209221775,
+      "path": "videos/observation.images.cam_high/chunk-000/file-180.mp4",
+      "sha256": "95547a245d2984fe19b660fda737c29023b00542b2e3a047fd4ebcc7202ef0c8"
+    },
+    {
+      "bytes": 207844620,
+      "path": "videos/observation.images.cam_high/chunk-000/file-181.mp4",
+      "sha256": "8c21469e28d1447e11f8f1b1372fa612dc70b884878435de9f7c973bdede9e72"
+    },
+    {
+      "bytes": 208625557,
+      "path": "videos/observation.images.cam_high/chunk-000/file-182.mp4",
+      "sha256": "991fa3f2b7a3767252e4a57c78e72aba8da07cbf75761d4ef435f12c55f19694"
+    },
+    {
+      "bytes": 200486382,
+      "path": "videos/observation.images.cam_high/chunk-000/file-183.mp4",
+      "sha256": "b195efb454355d44cdd515a4b3c956cd7b58f9cc4a243ade0cb13bc9e372c7da"
+    },
+    {
+      "bytes": 84569778,
+      "path": "videos/observation.images.cam_high/chunk-000/file-184.mp4",
+      "sha256": "4d545966bb0f315ea7f23ddf9d7105394311122c19bd32da739a9ac8ff02cb62"
+    },
+    {
+      "bytes": 208574740,
+      "path": "videos/observation.images.cam_high/chunk-000/file-185.mp4",
+      "sha256": "56597c18da9ad6a8741d29486e8ead2ea151cb35c2beaa82cb55235f1540e56b"
+    },
+    {
+      "bytes": 209604100,
+      "path": "videos/observation.images.cam_high/chunk-000/file-186.mp4",
+      "sha256": "d343a44a21005aa86183bff7efc6723fb87ea6f7e85cf4f660f3aaa483f93fdb"
+    },
+    {
+      "bytes": 206677528,
+      "path": "videos/observation.images.cam_high/chunk-000/file-187.mp4",
+      "sha256": "ba49787fb15238405b832e2b664a0afb0ada92933fb8d38f3a6497bd35b432e9"
+    },
+    {
+      "bytes": 208523601,
+      "path": "videos/observation.images.cam_high/chunk-000/file-188.mp4",
+      "sha256": "693423cef77a6ada00f6ccb61365152884871eecda3e93973988b11da6ac0ce8"
+    },
+    {
+      "bytes": 208176133,
+      "path": "videos/observation.images.cam_high/chunk-000/file-189.mp4",
+      "sha256": "f27f34e0d7c7393f0fa50959954c34959b3e4ca311eb1f33805dc226d2a54c04"
+    },
+    {
+      "bytes": 209120465,
+      "path": "videos/observation.images.cam_high/chunk-000/file-190.mp4",
+      "sha256": "cd8c5713e36f6b6ba6616a09047f0bc070f674fed54b81c3e44e730478b508c4"
+    },
+    {
+      "bytes": 189956259,
+      "path": "videos/observation.images.cam_high/chunk-000/file-191.mp4",
+      "sha256": "95082b60fc1887f5100edd3a78ccf189924e55f09427c81a8a05e997d549f6ab"
+    },
+    {
+      "bytes": 49465778,
+      "path": "videos/observation.images.cam_high/chunk-000/file-192.mp4",
+      "sha256": "fc8bd51bd0e985326b2efde030f6c01d3fc7cb6dedb87febb1790834c8c5f6fa"
+    },
+    {
+      "bytes": 209056504,
+      "path": "videos/observation.images.cam_high/chunk-000/file-193.mp4",
+      "sha256": "21f6a9fe2ca61802cdcf5456bb788c06f562ed02a9def3cea499f312a72d57c8"
+    },
+    {
+      "bytes": 208935485,
+      "path": "videos/observation.images.cam_high/chunk-000/file-194.mp4",
+      "sha256": "1de72fcde37c9accdcfc5bfa4ffeab4f7c41e68efc64cd362ba98eaf99e2d3a2"
+    },
+    {
+      "bytes": 207612477,
+      "path": "videos/observation.images.cam_high/chunk-000/file-195.mp4",
+      "sha256": "690fa1733b0af6157d59896fa201917c26ee685be3563544d39fa55f85dfca7f"
+    },
+    {
+      "bytes": 208439231,
+      "path": "videos/observation.images.cam_high/chunk-000/file-196.mp4",
+      "sha256": "56cc513dd34617862efbed3c2c113e90f7349ad25606ae8945b28698ee334220"
+    },
+    {
+      "bytes": 150592597,
+      "path": "videos/observation.images.cam_high/chunk-000/file-197.mp4",
+      "sha256": "4e488640631b0b4ddf9eddc8b785f8f9488494faeae593e8331a1cfb3c272abe"
+    },
+    {
+      "bytes": 209167215,
+      "path": "videos/observation.images.cam_high/chunk-000/file-198.mp4",
+      "sha256": "ff79499283e8f215eeb43c9e8fe6f4d55c74bbf0637ef56fb5fd246a097574b1"
+    },
+    {
+      "bytes": 208395401,
+      "path": "videos/observation.images.cam_high/chunk-000/file-199.mp4",
+      "sha256": "1ea98b90d294acc91525d36c742439441b7cd4b0f73922cb7c7afd12ba489d2a"
+    },
+    {
+      "bytes": 51157579,
+      "path": "videos/observation.images.cam_high/chunk-000/file-200.mp4",
+      "sha256": "ef15e92cc22f92fecfb08478c0be466c4abf3d5137442f55f56e6ff960e02c58"
+    },
+    {
+      "bytes": 209079592,
+      "path": "videos/observation.images.cam_high/chunk-000/file-201.mp4",
+      "sha256": "a4bf1e546b2c7e48ef1c6651299f9b6569e1f5c6b23315f3dfc2e532ad72fe46"
+    },
+    {
+      "bytes": 87527396,
+      "path": "videos/observation.images.cam_high/chunk-000/file-202.mp4",
+      "sha256": "04245898df9add94788712c9a15ed87b30a1deb9d77e619493d3f57da3bf1387"
+    }
+  ],
+  "revision": "1287871839fae2296bc27b88a5457c3e1eba8e1f",
+  "schema_version": "task-339-full-source-inventory/1",
+  "scope": "all 50 source task blocks and cam_high only",
+  "total_bytes": 37789998052,
+  "versioned": true
+}

@@ -1,0 +1,186 @@
+{
+  "schema_version": "rv2v-task24-validation-selection/2",
+  "task": "Task_24_reference_guided_bimanual_robot_exo_to_head_ego_translation",
+  "source_inventory_sha256": "c4ab73bee5f9e94f6ec1013abbfa1bfd4fd090c6fe25cc0b3661a3c2bc03db5a",
+  "source_full_unit_count": 8951,
+  "formal_validation_sample_count": 8,
+  "selection_policy": "Cover eight declared manipulation strata. Within each selected pinned repository, sort episodes by (episode_length, episode_index) and select the lower median; canonical sample indices come from complete repo_id then episode_index source order.",
+  "samples": [
+    {
+      "sample_id": "Task_24_reference_guided_bimanual_robot_exo_to_head_ego_translation_000000011",
+      "canonical_index": 11,
+      "repo_id": "RoboCOIN/Airbot_MMK2_click_pen",
+      "revision": "449fdd580a550b28d415a2aa4c7b523bbe253096",
+      "episode_index": 11,
+      "episode_length": 294,
+      "strata": [
+        "precision-switch-actuation"
+      ],
+      "selection_reason": "Lower-median episode length in the precision pen-switch actuation repository.",
+      "input": {
+        "path": "videos/chunk-000/observation.images.cam_front_rgb/episode_000011.mp4",
+        "bytes": 3965433,
+        "sha256": "081787c30e25a6b5ce18724bce9d9dfab809f4dad993734cd7ef8228ecf39279"
+      },
+      "target": {
+        "path": "videos/chunk-000/observation.images.cam_head_rgb/episode_000011.mp4",
+        "bytes": 2438803,
+        "sha256": "40c3b332836793d538812782a887157eb88af7a708d28093444e166e551b72d0"
+      }
+    },
+    {
+      "sample_id": "Task_24_reference_guided_bimanual_robot_exo_to_head_ego_translation_000000673",
+      "canonical_index": 673,
+      "repo_id": "RoboCOIN/Airbot_MMK2_cut_scallion",
+      "revision": "d0d5be6c779795c74a49d3767d173c117880498a",
+      "episode_index": 87,
+      "episode_length": 360,
+      "strata": [
+        "bimanual-tool-use"
+      ],
+      "selection_reason": "Lower-median episode length in the bimanual kitchen-knife tool-use repository.",
+      "input": {
+        "path": "videos/chunk-000/observation.images.cam_front_rgb/episode_000087.mp4",
+        "bytes": 3887371,
+        "sha256": "154f5476065ab068245e738be0799f39d0e6339822d724323f407030854deb10"
+      },
+      "target": {
+        "path": "videos/chunk-000/observation.images.cam_head_rgb/episode_000087.mp4",
+        "bytes": 3584577,
+        "sha256": "31e95b198437a613b5e6fa7039e4992d3d1681f562ce97102050fa164ef91ebb"
+      }
+    },
+    {
+      "sample_id": "Task_24_reference_guided_bimanual_robot_exo_to_head_ego_translation_000000827",
+      "canonical_index": 827,
+      "repo_id": "RoboCOIN/Airbot_MMK2_doodled_line",
+      "revision": "6852a94305582a5adc6a358e14b67fc6e792fa6f",
+      "episode_index": 46,
+      "episode_length": 554,
+      "strata": [
+        "dexterous-writing"
+      ],
+      "selection_reason": "Lower-median episode length in the dexterous pen-writing repository.",
+      "input": {
+        "path": "videos/chunk-000/observation.images.cam_front_rgb/episode_000046.mp4",
+        "bytes": 9105201,
+        "sha256": "890de32e0d60949a4c9b809e6412651b4d92513b51e3157dbfdfbd260fe97dab"
+      },
+      "target": {
+        "path": "videos/chunk-000/observation.images.cam_head_rgb/episode_000046.mp4",
+        "bytes": 4589849,
+        "sha256": "01bf35ebee79bc1d711595334946c7193e775266ccd890985e875ef95ef265b3"
+      }
+    },
+    {
+      "sample_id": "Task_24_reference_guided_bimanual_robot_exo_to_head_ego_translation_000001007",
+      "canonical_index": 1007,
+      "repo_id": "RoboCOIN/Airbot_MMK2_move_block_both_hands",
+      "revision": "a0fb5ef863dd02f08fb5ca3c0b7e6856094d57ef",
+      "episode_index": 18,
+      "episode_length": 126,
+      "strata": [
+        "coordinated-bimanual-transport"
+      ],
+      "selection_reason": "Lower-median episode length in the coordinated two-hand block transport repository.",
+      "input": {
+        "path": "videos/chunk-000/observation.images.cam_front_rgb/episode_000018.mp4",
+        "bytes": 2085918,
+        "sha256": "fa171fcd31de7d4025e9c4ba3f0eec2322e7e7d8eccd2f08bb6f696185d6e556"
+      },
+      "target": {
+        "path": "videos/chunk-000/observation.images.cam_head_rgb/episode_000018.mp4",
+        "bytes": 2484629,
+        "sha256": "fbe28f8796a204e4ab54e9b016e3a1f66f82e0c64b46b3af9331638b91a57107"
+      }
+    },
+    {
+      "sample_id": "Task_24_reference_guided_bimanual_robot_exo_to_head_ego_translation_000002205",
+      "canonical_index": 2205,
+      "repo_id": "RoboCOIN/Airbot_MMK2_organize_plate",
+      "revision": "8e4191e714eaf269557fdb54c431a1dae4a37fc4",
+      "episode_index": 224,
+      "episode_length": 559,
+      "strata": [
+        "multi-object-organization"
+      ],
+      "selection_reason": "Lower-median episode length in the large multi-plate organization repository.",
+      "input": {
+        "path": "videos/chunk-000/observation.images.cam_front_rgb/episode_000224.mp4",
+        "bytes": 8375640,
+        "sha256": "623a438c7146ad62a7f9e18c000e924307311e2786e2b8a19cdccbf23010099b"
+      },
+      "target": {
+        "path": "videos/chunk-000/observation.images.cam_head_rgb/episode_000224.mp4",
+        "bytes": 6055305,
+        "sha256": "6cd8829744ecacbf18119335f74beb24b146e698bf8124457d5d35b3acc7042b"
+      }
+    },
+    {
+      "sample_id": "Task_24_reference_guided_bimanual_robot_exo_to_head_ego_translation_000002692",
+      "canonical_index": 2692,
+      "repo_id": "RoboCOIN/Airbot_MMK2_play_guitar",
+      "revision": "af972c8876d4ad18a92b3355fa68ad301059ba68",
+      "episode_index": 18,
+      "episode_length": 272,
+      "strata": [
+        "rhythmic-bimanual-coordination"
+      ],
+      "selection_reason": "Lower-median episode length in the bimanual guitar interaction repository.",
+      "input": {
+        "path": "videos/chunk-000/observation.images.cam_front_rgb/episode_000018.mp4",
+        "bytes": 3553076,
+        "sha256": "5450292fa11da6dd1b2b05fa216c3483cabb4b76f8239c29feea4f5a5f70e64f"
+      },
+      "target": {
+        "path": "videos/chunk-000/observation.images.cam_head_rgb/episode_000018.mp4",
+        "bytes": 2779787,
+        "sha256": "57ba6cb4846950aeb971352e25465a77a67435b66f00b731c8aefbc888dea860"
+      }
+    },
+    {
+      "sample_id": "Task_24_reference_guided_bimanual_robot_exo_to_head_ego_translation_000002827",
+      "canonical_index": 2827,
+      "repo_id": "RoboCOIN/Airbot_MMK2_prepare_tea",
+      "revision": "b0d4ba9c32493807fa1ea8cd10de200ca2ef8d28",
+      "episode_index": 9,
+      "episode_length": 778,
+      "strata": [
+        "long-horizon-bimanual-sequence"
+      ],
+      "selection_reason": "Lower-median episode length in the long-horizon two-hand tea preparation repository.",
+      "input": {
+        "path": "videos/chunk-000/observation.images.cam_front_rgb/episode_000009.mp4",
+        "bytes": 10654016,
+        "sha256": "4437ba1f830b3b024102ea25bf0df3347ee8cb5aa46df8bdc2e2773ff0c8de8c"
+      },
+      "target": {
+        "path": "videos/chunk-000/observation.images.cam_head_rgb/episode_000009.mp4",
+        "bytes": 7627272,
+        "sha256": "1a2506a72e04b8d1dd8cc193d545f8afafd872c538b17444383f67cfaec712a1"
+      }
+    },
+    {
+      "sample_id": "Task_24_reference_guided_bimanual_robot_exo_to_head_ego_translation_000003627",
+      "canonical_index": 3627,
+      "repo_id": "RoboCOIN/Airbot_MMK2_rotate_cube_face",
+      "revision": "143ad4a0e369e9dab44520c32c574f59bea0ed8c",
+      "episode_index": 36,
+      "episode_length": 387,
+      "strata": [
+        "in-hand-orientation"
+      ],
+      "selection_reason": "Lower-median episode length in the two-hand cube-face rotation repository.",
+      "input": {
+        "path": "videos/chunk-000/observation.images.cam_front_rgb/episode_000036.mp4",
+        "bytes": 5799988,
+        "sha256": "56fd9088c598222d43cad581f12f8235ce5ac42a31f04e6125dae808c28d3f51"
+      },
+      "target": {
+        "path": "videos/chunk-000/observation.images.cam_head_rgb/episode_000036.mp4",
+        "bytes": 4025596,
+        "sha256": "a81efee94c47f86ae6d18a68c8708c4ca154813de63fff1a06010cf30301503f"
+      }
+    }
+  ]
+}

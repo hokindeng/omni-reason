@@ -1,0 +1,6 @@
+{
+  "schema_version": "task446-gate-b-selection/1",
+  "task_id": "Task_446",
+  "sample_indices": [0, 20, 22, 539, 1916, 3875, 6641, 7750],
+  "rationale": "Eight source-native pairs cover spring, summer, autumn, winter, portrait geometry, subtle dew detail, payload minimum/maximum, distribution middle, and both ordering tails."
+}

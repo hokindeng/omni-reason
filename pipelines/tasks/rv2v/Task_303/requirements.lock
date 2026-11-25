@@ -1,0 +1,2 @@
+# Task 303 uses only the Python standard library.
+# External runtime executables are identity-recorded in each generation run.

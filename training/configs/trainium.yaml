@@ -1,0 +1,50 @@
+# Short first-run recipe. Change max_steps and learning rate for your task.
+experiment_name: omni-reason-finetune
+device: neuron
+parallel:
+  tp: 4
+  sp: 1
+  fsdp: 16
+  compile: true
+  fsdp_forward_prefetch: 2
+  fsdp_backward_prefetch: 2
+  reshard_after_forward: false
+  reshard_after_forward_blocks: 24
+training:
+  optimizer_mode: flat
+  dtype: bfloat16
+  fsdp_mixed_precision: true
+  lr: 1.3e-6
+  weight_decay: 0.01
+  betas: [0.9, 0.999]
+  max_grad_norm: 1.0
+  max_steps: 6
+  warmup_steps: 2
+  batch_size: 1
+  grad_accum: 2
+  gradient_checkpointing: true
+  sigma_kind: bimodal_logit_normal
+  sigma_bimodal_alpha_low: 0.15
+  text_dropout_p: 0.1
+  text_refine_cache: 0
+  seed: 48
+  log_every: 1
+  save_every: 0
+runtime:
+  checkpoint:
+    full_every: 0
+    full_includes_weights: true
+    final_full: true
+    writers_per_wave: 8
+  diagnostics:
+    projection_every: 0
+    drift_every: 0
+    group_at_start: false
+    group_at_end: false
+    group_every_updates: 0
+    terminal_capture_attempts: 0
+  selective_fsdp_pack: false
+  tp_replica_sync: true
+  safety:
+    max_wall_seconds: 72000
+    disk_stop_bytes: 300000000000

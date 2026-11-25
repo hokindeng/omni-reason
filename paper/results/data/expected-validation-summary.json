@@ -1,0 +1,426 @@
+{
+  "points": [
+    "0",
+    "50000",
+    "100000",
+    "200000",
+    "400000"
+  ],
+  "scalar_rows": 13440,
+  "splits": {
+    "main": {
+      "tasks": 170,
+      "points": {
+        "0": {
+          "loss": 0.48150955333703144,
+          "ci95": [
+            0.43193267902585347,
+            0.5321778620076913
+          ],
+          "draw_specific_split_means": [
+            0.48467114001293393,
+            0.4833382551503532,
+            0.5054745169794734,
+            0.4702314179828938,
+            0.4815438036313828,
+            0.4864902728182428,
+            0.470324661056785,
+            0.4700023590641863
+          ],
+          "sd_of_draw_specific_split_means": 0.011935431496586746
+        },
+        "50000": {
+          "loss": 0.16108281045796022,
+          "ci95": [
+            0.14174634727405003,
+            0.1813099549200663
+          ],
+          "draw_specific_split_means": [
+            0.15781540338443045,
+            0.16983322712510604,
+            0.1727737193708034,
+            0.15744663414490573,
+            0.16149325065506512,
+            0.1525199914679808,
+            0.15847714187796502,
+            0.1583031156374251
+          ],
+          "sd_of_draw_specific_split_means": 0.006815438487889792
+        },
+        "100000": {
+          "loss": 0.15523919734610792,
+          "ci95": [
+            0.1361826482827746,
+            0.17521425261390772
+          ],
+          "draw_specific_split_means": [
+            0.15190505605218385,
+            0.16495790171902627,
+            0.1667591368984979,
+            0.15072556236649262,
+            0.15600660357980387,
+            0.14653703723623254,
+            0.15290997079299654,
+            0.15211231012362986
+          ],
+          "sd_of_draw_specific_split_means": 0.007072793384504103
+        },
+        "200000": {
+          "loss": 0.15022819037600557,
+          "ci95": [
+            0.13140364362657075,
+            0.16991201491903613
+          ],
+          "draw_specific_split_means": [
+            0.1464399316580966,
+            0.16061442111591426,
+            0.16142120791106102,
+            0.14613962886882398,
+            0.151349534821587,
+            0.1415403714554165,
+            0.14732984757352183,
+            0.14699057960362338
+          ],
+          "sd_of_draw_specific_split_means": 0.007169805688851779
+        },
+        "400000": {
+          "loss": 0.14555812607919935,
+          "ci95": [
+            0.12704061911589473,
+            0.16490870978615607
+          ],
+          "draw_specific_split_means": [
+            0.1407228184357176,
+            0.15647008972489002,
+            0.156874014717965,
+            0.14149783397887777,
+            0.1473224647630773,
+            0.1363888969001196,
+            0.14378444410394878,
+            0.14140444600899868
+          ],
+          "sd_of_draw_specific_split_means": 0.007507835134441636
+        }
+      }
+    },
+    "additional": {
+      "tasks": 166,
+      "points": {
+        "0": {
+          "loss": 0.5222253937544918,
+          "ci95": [
+            0.47076385395199194,
+            0.5767089904953426
+          ],
+          "draw_specific_split_means": [
+            0.5180879056296614,
+            0.513121974003692,
+            0.55431537097881,
+            0.5294053630275001,
+            0.5433385212490537,
+            0.4962255642412747,
+            0.5030671111700764,
+            0.5202413397358663
+          ],
+          "sd_of_draw_specific_split_means": 0.01954497087456109
+        },
+        "50000": {
+          "loss": 0.19846070811114938,
+          "ci95": [
+            0.17612334840683527,
+            0.22177618125920215
+          ],
+          "draw_specific_split_means": [
+            0.19494393713567518,
+            0.18879649482095187,
+            0.2030087885164925,
+            0.1982879482128332,
+            0.21778730665619697,
+            0.18879040809494096,
+            0.19680782917154818,
+            0.1992629522805562
+          ],
+          "sd_of_draw_specific_split_means": 0.009234154738868251
+        },
+        "100000": {
+          "loss": 0.19580457969496787,
+          "ci95": [
+            0.1734689232303322,
+            0.21909497797880403
+          ],
+          "draw_specific_split_means": [
+            0.19238570961801066,
+            0.18586789457273323,
+            0.20020776631798684,
+            0.19552390106058826,
+            0.21574304315488763,
+            0.18604305055531034,
+            0.19478654752608882,
+            0.19587872475413717
+          ],
+          "sd_of_draw_specific_split_means": 0.009439770578538542
+        },
+        "200000": {
+          "loss": 0.19359141205960298,
+          "ci95": [
+            0.1714800338460765,
+            0.2167982350823614
+          ],
+          "draw_specific_split_means": [
+            0.190587611537264,
+            0.1836900970427297,
+            0.19771120076682083,
+            0.19335875132665353,
+            0.2129415225964152,
+            0.18391365004445326,
+            0.19225476706451006,
+            0.19427369609797732
+          ],
+          "sd_of_draw_specific_split_means": 0.009215077965802983
+        },
+        "400000": {
+          "loss": 0.19323432445271904,
+          "ci95": [
+            0.171121348324188,
+            0.21649168950684997
+          ],
+          "draw_specific_split_means": [
+            0.19013783594253977,
+            0.18342665773928615,
+            0.19680036654827712,
+            0.19245226651567585,
+            0.2127116727144794,
+            0.18409306688110783,
+            0.1925012103340824,
+            0.1937515189463037
+          ],
+          "sd_of_draw_specific_split_means": 0.009124859842800046
+        }
+      }
+    }
+  },
+  "paired_differences": [
+    {
+      "split": "main",
+      "from_point": "0",
+      "to_point": "50000",
+      "loss_difference": -0.32042674287907125,
+      "paired_ci95_low": -0.35872444595855674,
+      "paired_ci95_high": -0.2829765739533768,
+      "reduction_percent": 66.54628982091853,
+      "reduction_ci95_low": 63.79979794765958,
+      "reduction_ci95_high": 69.23807000009657
+    },
+    {
+      "split": "main",
+      "from_point": "0",
+      "to_point": "100000",
+      "loss_difference": -0.3262703559909235,
+      "paired_ci95_low": -0.36510161220762016,
+      "paired_ci95_high": -0.288465964768646,
+      "reduction_percent": 67.75989255659718,
+      "reduction_ci95_low": 65.00635577978237,
+      "reduction_ci95_high": 70.44346285758206
+    },
+    {
+      "split": "main",
+      "from_point": "0",
+      "to_point": "200000",
+      "loss_difference": -0.33128136296102584,
+      "paired_ci95_low": -0.3703001802529445,
+      "paired_ci95_high": -0.2933082772944908,
+      "reduction_percent": 68.80057948282207,
+      "reduction_ci95_low": 66.07889166120616,
+      "reduction_ci95_high": 71.48383002225678
+    },
+    {
+      "split": "main",
+      "from_point": "0",
+      "to_point": "400000",
+      "loss_difference": -0.3359514272578321,
+      "paired_ci95_low": -0.37521348228150386,
+      "paired_ci95_high": -0.2975756193123037,
+      "reduction_percent": 69.7704593667083,
+      "reduction_ci95_low": 67.03863154114097,
+      "reduction_ci95_high": 72.4375362496825
+    },
+    {
+      "split": "main",
+      "from_point": "50000",
+      "to_point": "100000",
+      "loss_difference": -0.005843613111852303,
+      "paired_ci95_low": -0.006691887776541974,
+      "paired_ci95_high": -0.005088887555004247,
+      "reduction_percent": 3.62770744764066,
+      "reduction_ci95_low": 3.1184623929520914,
+      "reduction_ci95_high": 4.213074340240423
+    },
+    {
+      "split": "main",
+      "from_point": "50000",
+      "to_point": "200000",
+      "loss_difference": -0.010854620081954647,
+      "paired_ci95_low": -0.01220741916823661,
+      "paired_ci95_high": -0.009628857994055787,
+      "reduction_percent": 6.738534081380154,
+      "reduction_ci95_low": 5.9456908038352045,
+      "reduction_ci95_high": 7.651314261176821
+    },
+    {
+      "split": "main",
+      "from_point": "50000",
+      "to_point": "400000",
+      "loss_difference": -0.015524684378760867,
+      "paired_ci95_low": -0.01741449387689714,
+      "paired_ci95_high": -0.013772358577878214,
+      "reduction_percent": 9.637703945333465,
+      "reduction_ci95_low": 8.485445551908365,
+      "reduction_ci95_high": 10.952428153338188
+    },
+    {
+      "split": "main",
+      "from_point": "100000",
+      "to_point": "200000",
+      "loss_difference": -0.005011006970102344,
+      "paired_ci95_low": -0.005652096201049362,
+      "paired_ci95_high": -0.00440885682757224,
+      "reduction_percent": 3.227926358656852,
+      "reduction_ci95_low": 2.837681593855487,
+      "reduction_ci95_high": 3.672500986674707
+    },
+    {
+      "split": "main",
+      "from_point": "100000",
+      "to_point": "400000",
+      "loss_difference": -0.009681071266908564,
+      "paired_ci95_low": -0.010870666501569384,
+      "paired_ci95_high": -0.008542863176091294,
+      "reduction_percent": 6.236228628085783,
+      "reduction_ci95_low": 5.46798224262616,
+      "reduction_ci95_high": 7.088404013587327
+    },
+    {
+      "split": "main",
+      "from_point": "200000",
+      "to_point": "400000",
+      "loss_difference": -0.00467006429680622,
+      "paired_ci95_low": -0.005400593116655179,
+      "paired_ci95_high": -0.003989068618089644,
+      "reduction_percent": 3.108647108853224,
+      "reduction_ci95_low": 2.6156834031569502,
+      "reduction_ci95_high": 3.6438188419655426
+    },
+    {
+      "split": "additional",
+      "from_point": "0",
+      "to_point": "50000",
+      "loss_difference": -0.3237646856433425,
+      "paired_ci95_low": -0.36423497702571583,
+      "paired_ci95_high": -0.2858240749578803,
+      "reduction_percent": 61.997116477937965,
+      "reduction_ci95_low": 58.90835287015909,
+      "reduction_ci95_high": 64.92463614428108
+    },
+    {
+      "split": "additional",
+      "from_point": "0",
+      "to_point": "100000",
+      "loss_difference": -0.32642081405952394,
+      "paired_ci95_low": -0.36704659485244356,
+      "paired_ci95_high": -0.2884700208163762,
+      "reduction_percent": 62.5057337240442,
+      "reduction_ci95_low": 59.415919132408725,
+      "reduction_ci95_high": 65.4252792205262
+    },
+    {
+      "split": "additional",
+      "from_point": "0",
+      "to_point": "200000",
+      "loss_difference": -0.3286339816948889,
+      "paired_ci95_low": -0.3693512519019,
+      "paired_ci95_high": -0.290545687065224,
+      "reduction_percent": 62.929529208107795,
+      "reduction_ci95_low": 59.86309380063317,
+      "reduction_ci95_high": 65.8447444593917
+    },
+    {
+      "split": "additional",
+      "from_point": "0",
+      "to_point": "400000",
+      "loss_difference": -0.3289910693017728,
+      "paired_ci95_low": -0.36952824734111217,
+      "paired_ci95_high": -0.2911010564900377,
+      "reduction_percent": 62.99790727075172,
+      "reduction_ci95_low": 59.92915869447132,
+      "reduction_ci95_high": 65.90289220487927
+    },
+    {
+      "split": "additional",
+      "from_point": "50000",
+      "to_point": "100000",
+      "loss_difference": -0.0026561284161815135,
+      "paired_ci95_low": -0.0031935744965825817,
+      "paired_ci95_high": -0.0021091955611538147,
+      "reduction_percent": 1.3383648791043923,
+      "reduction_ci95_low": 1.040778055267409,
+      "reduction_ci95_high": 1.6564396517846072
+    },
+    {
+      "split": "additional",
+      "from_point": "50000",
+      "to_point": "200000",
+      "loss_difference": -0.004869296051546401,
+      "paired_ci95_low": -0.005717447979583666,
+      "paired_ci95_high": -0.004028318684635957,
+      "reduction_percent": 2.4535315317021467,
+      "reduction_ci95_low": 2.0030454952967984,
+      "reduction_ci95_high": 2.9248754743772896
+    },
+    {
+      "split": "additional",
+      "from_point": "50000",
+      "to_point": "400000",
+      "loss_difference": -0.005226383658430339,
+      "paired_ci95_low": -0.006366767692689085,
+      "paired_ci95_high": -0.0040809139461450835,
+      "reduction_percent": 2.633460148445743,
+      "reduction_ci95_low": 2.0385395634386514,
+      "reduction_ci95_high": 3.251304238454275
+    },
+    {
+      "split": "additional",
+      "from_point": "100000",
+      "to_point": "200000",
+      "loss_difference": -0.0022131676353648877,
+      "paired_ci95_low": -0.002794535969596499,
+      "paired_ci95_high": -0.0016226044338103938,
+      "reduction_percent": 1.1302941120236554,
+      "reduction_ci95_low": 0.8337376537907787,
+      "reduction_ci95_high": 1.4342548854857364
+    },
+    {
+      "split": "additional",
+      "from_point": "100000",
+      "to_point": "400000",
+      "loss_difference": -0.0025702552422488256,
+      "paired_ci95_low": -0.003477534031660611,
+      "paired_ci95_high": -0.0016335563208200832,
+      "reduction_percent": 1.3126634965601292,
+      "reduction_ci95_low": 0.8388359131794437,
+      "reduction_ci95_high": 1.78172227566165
+    },
+    {
+      "split": "additional",
+      "from_point": "200000",
+      "to_point": "400000",
+      "loss_difference": -0.0003570876068839379,
+      "paired_ci95_low": -0.0009476735214271545,
+      "paired_ci95_high": 0.0002683253512182514,
+      "reduction_percent": 0.18445426017864586,
+      "reduction_ci95_low": -0.1364593513275364,
+      "reduction_ci95_high": 0.4999682459790386
+    }
+  ],
+  "uncertainty": "95% paired task-bootstrap intervals, 10000 resamples, seed20261101; fixed-task variability, not repeated-training uncertainty.",
+  "caveats": "400K task mixture is approximate: 1673 rows reassigned within nine capabilities with unchanged capability totals. Data and compute change together. Fixed validation MSE only; no scaling-law fit or semantic benchmark claim."
+}

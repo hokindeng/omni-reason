@@ -1,0 +1,89 @@
+{
+  "schema_version": "build-__OMNI_TV2V_BUCKET__set-task/1",
+  "task": {
+    "id": "Task_309",
+    "slug": "video_object_relation_annotation",
+    "modality": "tv2v",
+    "route": "overlay_renderer",
+    "behavior_summary": "Retain only official VidOR adult, child, and baby trajectories, render each retained person with one video-stable identity color and person-class/identity-number label, and render only official directed person-to-person predicates as self-contained subject-ID:predicate:object-ID text tuples on their exact half-open GT intervals, with no connector lines, while preserving all other decoded pixels."
+  },
+  "contract": {
+    "input": "One complete annotated VidOR training or validation video with original decoded frame order, geometry, and annotation FPS; audio is absent.",
+    "reference": "none",
+    "prompt": "Detect people and the relations between people in the video. Draw each annotated person's bounding box with a stable identity color and its person class plus identity number. During each annotated person-to-person relation interval, show a text tuple in subject-ID:predicate:object-ID order that appears and disappears exactly at the true start and end frames. Do not draw boxes or relation tuples for non-human objects. Do not draw relation arrows or connector lines. Keep everything else in the video unchanged.",
+    "target": "The same complete decoded frame sequence with only official adult, child, and baby trajectory boxes and class/instance labels plus only directed person-to-person subject-ID:predicate:object-ID text tuples exactly on retained VidOR relation intervals [begin_fid,end_fid), using 1.5x text and no arrows or connector lines.",
+    "metadata": "TV2V Metadata Contract 1.2 with immutable complete VidOR source/annotation identities, explicit human-only projection policy, source media facts, retained person identities/colors, retained person-to-person relation intervals, upstream and projected counts/digests, and frozen render parameters under optional.",
+    "evaluation": "Complete decode, Metadata 1.2, exact Prompt, source hash and split isolation, exact adult/child/baby-only every-frame box equality, exact person-to-person tuple equality, explicit absence of non-human overlays, zero connector lines, 1.5x text scale, zero-frame relation boundary tolerance, exact deterministic reconstruction, decoded identity outside the guarded overlay mask, deterministic resume, and complete-playback Owner plus independent evaluator review.",
+    "retained_from_input": [
+      "complete source frame order and count",
+      "native source width, height, and annotation FPS",
+      "all people, objects, motion, camera motion, background, lighting, and publisher pixels outside the overlay"
+    ],
+    "transferred_from_reference": [],
+    "reference_required": false,
+    "reference_rationale": "VidOR GT is Target authority used only by the pipeline and audit; it is not a model-visible Reference input.",
+    "target_leakage_control": "The task-wide Prompt contains no object category, track ID, predicate, interval, coordinate, video ID, or per-sample answer. Annotation JSON and Metadata are not model-visible inputs.",
+    "identical_target_policy": "forbid"
+  },
+  "source": {
+    "name": "VidOR",
+    "official_url": "https://xdshang.github.io/docs/vidor.html",
+    "paper_url": "https://doi.org/10.1145/3323873.3325056",
+    "version": "VidOR VERSION 1.0; official-page Hugging Face revision ada7e5ceebdeccea3840c98a41e67bf74804b77e observed 2026-08-22",
+    "access_method": "Public Hugging Face archive links published on the official VidOR page; no account, application, or credential is required.",
+    "license_status": "Documented status: the official-page Hugging Face repository declares CC-BY-SA-4.0. Videos originate from YFCC100M and may retain item-specific rights or personal data; this engineering record does not claim blanket legal, privacy, or commercial clearance.",
+    "license_url": "https://huggingface.co/datasets/shangxd/vidor",
+    "provenance_status": "Verified publisher provenance: publisher-linked VidOR video and annotation archives, immutable revision, exact LFS SHA-256, and versioned Task-owned Raw copies.",
+    "declared_scale": "10000 user-generated videos, 98.6 hours, 80 object classes, 50 predicates (8 spatial and 42 action), official train/val/test 7000/835/2165.",
+    "eligible_scale": "7835 annotated train+validation source videos; the frozen adult/child/baby plus person-to-person projection and deterministic native-frame admission retain 4802 after requiring at least two retained people co-visible on a frame, at most 16 simultaneous retained person-to-person GT relations, and exact all-frame non-overlapping placement at the frozen 1.5x scale. The ledger records 3033 exclusions; 180 retained videos are valid co-visible person-to-person negatives with zero retained relation. The 2165 test videos have no public GT and are ineligible for deterministic Target generation.",
+    "split_source": "Official VidOR training and validation annotations.",
+    "group_key": "source.sample_id; one complete official video produces exactly one sample"
+  },
+  "media": {
+    "view": "Complete official video; no crop, resize, stabilization, interpolation, or temporal resampling. Numeric width/height/FPS fields record the population mode for this config schema; every sample retains its own native annotation values.",
+    "clip_seconds": 35.73,
+    "fps": 29.97002997002997,
+    "width": 640,
+    "height": 480,
+    "temporal_relationship": "Input and Target contain the same decoded source frames one-for-one; output frame f is source/GT frame f."
+  },
+  "sampling": {
+    "smoke_count": 2,
+    "pilot_count": 8,
+    "full_expected_count": 4802,
+    "seed": 309,
+    "order": "Assign upstream source_ordinal by training then validation and bytewise official video_path; validate the complete upstream annotation; project to adult/child/baby trajectories and relations whose two endpoints are retained people; exclude sources without a co-visible retained pair, retained human-relation concurrency above 16, or any exact all-frame human-label placement failure at frozen scale; reassign retained samples continuous zero-based ordinals while preserving order",
+    "split_names": [
+      "training",
+      "validation"
+    ]
+  },
+  "storage": {
+    "raw_prefix": "s3://__OMNI_TV2V_BUCKET__/raw/taxonomy/Task_309_video_object_relation_annotation_data-pipeline/",
+    "validation_prefix": "s3://__OMNI_TV2V_BUCKET__/validation/Task_309_video_object_relation_annotation/",
+    "final_prefix": "s3://__OMNI_TV2V_BUCKET__/final/taxonomy/Task_309_video_object_relation_annotation/"
+  },
+  "thresholds": {
+    "max_duration_delta_seconds": 0.0,
+    "max_frame_count_delta": 0,
+    "min_reference_assets": 0,
+    "required_human_review_fraction": 1.0,
+    "relation_boundary_frame_tolerance": 0,
+    "max_outside_overlay_rgb_error": 0,
+    "overlay_mask_guard_pixels": 2,
+    "max_render_rgb_error": 8,
+    "max_concurrent_human_relations": 16,
+    "text_scale_multiplier": 1.5,
+    "relation_connector_lines": 0,
+    "label_overlap_tolerance": 0,
+    "label_layout_failure_tolerance": 0
+  },
+  "gates": {
+    "workflow_name": "engineering-workflow/3.5.0",
+    "active_repository_implementation": "engineering-workflow/3.5.1",
+    "gate_a_policy": "design-record-only",
+    "owner": "human-reviewer",
+    "evaluator": "human-reviewer",
+    "publish_review_mode": "public project-authorized Workflow 3.5 HTML"
+  }
+}

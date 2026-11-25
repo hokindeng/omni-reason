@@ -1,0 +1,99 @@
+{
+  "schema": "task585-laia-weather-pair-inventory/1",
+  "scope": "gate-b-validation",
+  "expected_full_groups": 131,
+  "expected_full_frames": 1326336,
+  "expected_full_samples": 16312,
+  "selected_groups": 4,
+  "groups_sha256": "6d4f5c73d939747ac3b59171c664e517f68dfa19fbec44b22d34c6dd36c6ff57",
+  "groups": [
+    {
+      "source_id": "D001_Town04_R03",
+      "frame_count": 4385,
+      "first_ordinal": 0,
+      "official_rain_url": "https://datasets.cvc.uab.es/ted/D001_Town04_R03_RGB_Central_HardRainNoon.tar.gz",
+      "clear": {
+        "bucket": "tv2v-data",
+        "key": "raw/taxonomy/Task_6_autonomous_driving_object_recognition_data-pipeline/datasets/laia/archives/D001_Town04_R03_RGB_Central_ClearNoon.tar.gz",
+        "version_id": "EHS7tDNqQRR_l_WaYrA.T9NZ9cun9Kq3",
+        "size": 811769191,
+        "etag": "12cfbd661e6b27eae054d22158f7b1d2-97",
+        "sha256": "bf57d2247caea37f89fb8e44ca7913d1d7a86d74e24227a01e2c02715e4e6e3c"
+      },
+      "rain": {
+        "bucket": "tv2v-data",
+        "key": "raw/taxonomy/Task_585_laia_trajectory_preserving_clear_to_hard_rain_driving_translation_data-pipeline/laia/archives/D001_Town04_R03_RGB_Central_HardRainNoon.tar.gz",
+        "version_id": "wJqzKneLTJOp6NvihzyupEx7BTc51OM1",
+        "size": 627067401,
+        "etag": "b87c20347725bffbfe7817d9458a7e2a",
+        "sha256": "739115dba52f5edca8cdcfafb8256c83029919ff4d3bd3782b71642647c74ed9"
+      }
+    },
+    {
+      "source_id": "D001_Town10_R01",
+      "frame_count": 6595,
+      "first_ordinal": 54,
+      "official_rain_url": "https://datasets.cvc.uab.es/ted/D001_Town10_R01_RGB_Central_HardRainNoon.tar.gz",
+      "clear": {
+        "bucket": "tv2v-data",
+        "key": "raw/taxonomy/Task_6_autonomous_driving_object_recognition_data-pipeline/datasets/laia/archives/D001_Town10_R01_RGB_Central_ClearNoon.tar.gz",
+        "version_id": "6SMFBLvQ8a1XkiMUwO6X4QanDCxraYyN",
+        "size": 1317770465,
+        "etag": "3ad6e8a93c761a03b765f7024457ad18-158",
+        "sha256": "2c2fe93b0826a94a24161e3a0b199f874a54c6a6f6c3c025a7d84ef2d3664233"
+      },
+      "rain": {
+        "bucket": "tv2v-data",
+        "key": "raw/taxonomy/Task_585_laia_trajectory_preserving_clear_to_hard_rain_driving_translation_data-pipeline/laia/archives/D001_Town10_R01_RGB_Central_HardRainNoon.tar.gz",
+        "version_id": "zMcJyl2CUHmEezshCYAPvbneVdmeOdDr",
+        "size": 890442760,
+        "etag": "b99a32ba9c5535f96e1bd75e8bfba623",
+        "sha256": "efa2f0f3870bf0c0aef80d8d012a6f778c3b53162b78e1837f6afb1f15d5ab42"
+      }
+    },
+    {
+      "source_id": "D017_Town01_R01",
+      "frame_count": 20455,
+      "first_ordinal": 5646,
+      "official_rain_url": "https://datasets.cvc.uab.es/ted/D017_Town01_R01_RGB_Central_HardRainNoon.tar.gz",
+      "clear": {
+        "bucket": "tv2v-data",
+        "key": "raw/taxonomy/Task_6_autonomous_driving_object_recognition_data-pipeline/datasets/laia/archives/D017_Town01_R01_RGB_Central_ClearNoon.tar.gz",
+        "version_id": "0_YA2ZQ58XHrTlXdyzOjuyovseDzStBm",
+        "size": 3227667681,
+        "etag": "aa22af7c25205fe20f336d7835f9622e-385",
+        "sha256": "8ab050a890fe67d19585229ce2c7e2b6fc382f307a892e947fa131edf1fa21bf"
+      },
+      "rain": {
+        "bucket": "tv2v-data",
+        "key": "raw/taxonomy/Task_585_laia_trajectory_preserving_clear_to_hard_rain_driving_translation_data-pipeline/laia/archives/D017_Town01_R01_RGB_Central_HardRainNoon.tar.gz",
+        "version_id": "PAtYTSTX0_3DBnv6FL49gUJ2eK9rBtjY",
+        "size": 2648842929,
+        "etag": "38729952040a316f2004c2f9ef2ae06e-40",
+        "sha256": "8cb452ae056f8f8a1abfc4f43c8d03398f49c95ba33a625b0e565d27e23ddb03"
+      }
+    },
+    {
+      "source_id": "D031_Town06_R01",
+      "frame_count": 2358,
+      "first_ordinal": 11243,
+      "official_rain_url": "https://datasets.cvc.uab.es/ted/D031_Town06_R01_RGB_Central_HardRainNoon.tar.gz",
+      "clear": {
+        "bucket": "tv2v-data",
+        "key": "raw/taxonomy/Task_6_autonomous_driving_object_recognition_data-pipeline/datasets/laia/archives/D031_Town06_R01_RGB_Central_ClearNoon.tar.gz",
+        "version_id": "9Mv0qODM80SCNk2Eq2xMQdXIf_laD7Xd",
+        "size": 328881906,
+        "etag": "3c9d656a7784eca15f52607b6868111b-40",
+        "sha256": "10d73bdab8fe0ce9ac673450f61e0ad932ec7a397e18fec77dcbfe1d56e219af"
+      },
+      "rain": {
+        "bucket": "tv2v-data",
+        "key": "raw/taxonomy/Task_585_laia_trajectory_preserving_clear_to_hard_rain_driving_translation_data-pipeline/laia/archives/D031_Town06_R01_RGB_Central_HardRainNoon.tar.gz",
+        "version_id": "aQ2A4N4ixsWGgt4FVLdBRIT4yKd3HLSl",
+        "size": 239978889,
+        "etag": "ecf86ea8c19e1db6b1e71c98c759a767-4",
+        "sha256": "97842d262582e0a1a0f8b65724fd419e969eb8ee692c2b1fae69914f6691aace"
+      }
+    }
+  ]
+}

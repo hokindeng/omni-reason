@@ -1,0 +1,37 @@
+{
+  "allocation_prefix_exact": true,
+  "allowed_config_changes": [
+    "lr endpoint normalization",
+    "max_steps",
+    "ckpt_dir"
+  ],
+  "code_changes": [
+    "explicit cosine decay anchor in runtime/config and scheduler hookup"
+  ],
+  "code_unchanged": false,
+  "continuation_lr": 1.2999999999999998e-06,
+  "final_step": 10000,
+  "parent_bundle_sha256": "01b7ba44fbbe9fe2fd6dea5997b5bf4952dfab96f1f3278a67f6fea10435aa3c",
+  "parent_cloud_prefix": "__OMNI_A10K_LOCATION_025__",
+  "parent_complete_sha256": "7f4ee07982f1bf6c32505da4327323b6799f980f79337e1a7c6aac5e992fc1a6",
+  "parent_step": 4000,
+  "parent_updates": 3995,
+  "preserve": [
+    "model",
+    "Adam moments/counters",
+    "all RNG",
+    "sampler epoch/cursor",
+    "scheduler position"
+  ],
+  "schedule": {
+    "final_lr": 9e-07,
+    "final_step": 10000,
+    "kind": "anchored_floor_cosine",
+    "min_lr_ratio": 0.6923076923076923,
+    "no_rewarm": true,
+    "start_lr": 1.2999999999999998e-06,
+    "start_step": 4000,
+    "used_lr_formula": "start_lr * [9/13 + (4/13)*0.5*(1+cos(pi*clamp((attempt-1-4000)/5999,0,1)))]",
+    "user_authorized": true
+  }
+}

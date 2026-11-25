@@ -1,0 +1,95 @@
+{
+  "schema_version": "task431-source-contract/2",
+  "source_status": "PASS",
+  "trusted_census_sha256": "d94a9e1f166b2bc8fe95a6c980c97a1094c8acfca8d179b46e75d2b7df5cf1d9",
+  "task": {
+    "id": "Task_431",
+    "name": "egocentric_gaze_scanpath_state_reconstruction",
+    "modality": "v2v"
+  },
+  "dataset": {
+    "name": "EGTEA Gaze+",
+    "official_page": "https://cbs.ic.gatech.edu/fpv/",
+    "official_readme_url": "https://www.dropbox.com/s/i0qdxz484ufai5m/readme.md?dl=0",
+    "video_links_url": "https://www.dropbox.com/s/uwwj6wb1j4rsm02/video_links.txt?dl=0",
+    "gaze_archive_url": "https://www.dropbox.com/s/2aryvztw044w9ih/gaze_data.zip?dl=0",
+    "expected_session_count": 86,
+    "video_fps": 24,
+    "gaze_plane_width": 1280,
+    "gaze_plane_height": 960,
+    "license_status": "custom-or-unclear-no-explicit-grant-located",
+    "privacy_status": "publisher-deidentified-with-some-privacy-blacked-frames"
+  },
+  "candidate_contract": {
+    "window_frames": 81,
+    "stride_frames": 81,
+    "minimum_valid_gaze_frames": 65,
+    "order": [
+      "session_id_unicode_codepoint_ascending",
+      "window_start_frame_ascending"
+    ],
+    "partial_tail": "exclude"
+  },
+  "video_inventory_contract": {
+    "schema_version": "task431-video-inventory/2",
+    "required_row_fields": [
+      "session_id",
+      "source_url",
+      "local_path",
+      "bytes",
+      "sha256",
+      "width",
+      "height",
+      "fps",
+      "num_frames"
+    ],
+    "source_url": "exact stable URL from official video_links.txt for the matching session stem",
+    "local_path": "ingestion-only regular MP4 path; verified then stripped from all persistent identities",
+    "sha256": "64 lowercase hexadecimal characters",
+    "width": 640,
+    "height": 480,
+    "fps": 24,
+    "verification": "resolve and identity-check the parent; hold one O_DIRECTORY|O_NOFOLLOW parent descriptor; open the final regular file relative to it with O_NOFOLLOW; bind both sha256 passes, strict ffprobe, and complete ffmpeg -xerror decode to that one inherited file descriptor; require stable parent inode, fstat, and final entry identity plus exact declared agreement"
+  },
+  "source_identity_contract": {
+    "authority_file_verification": "hold one identity-checked O_DIRECTORY|O_NOFOLLOW parent and capture gaze ZIP and video_links.txt independently through one relative-open regular O_NOFOLLOW descriptor each; parse, byte count, and SHA-256 use the same immutable bytes; stable parent inode, file fstat, and final entry identity are required around parsing",
+    "gaze_archive": ["bytes", "sha256"],
+    "video_links": [
+      "bytes",
+      "content_sha256",
+      "uri_inventory_sha256",
+      "rows"
+    ],
+    "video_inventory": [
+      "bytes",
+      "document_sha256",
+      "rows_sha256",
+      "rows"
+    ],
+    "candidate_provenance": [
+      "source_identity_sha256",
+      "gaze_archive_sha256",
+      "video_links_content_sha256",
+      "video_links_uri_inventory_sha256",
+      "video_inventory_document_sha256",
+      "video_inventory_rows_sha256",
+      "source_video_sha256",
+      "source_url_sha256"
+    ]
+  },
+  "raw_s3_prefix": "s3://__OMNI_TV2V_BUCKET__/raw/taxonomy/Task_431_egocentric_gaze_scanpath_state_reconstruction_data-pipeline/",
+  "raw_inventory_status": "89-exact-version-objects-reconciled",
+  "source_review": {
+    "census_file_sha256": "3cb5a483b26bd722844ebf099433ebd44628c8ea41355bb593d6b5a002f1a830",
+    "census_source_commit": "32951953b430917ffb8bc3f4055f89ead4ee679b",
+    "raw_publication_record_sha256": "bdccf1caf8ab56e5f7a82c18bf391fd323625ef1d67b304d3e27237a12e04108",
+    "source_identity_sha256": "d3af35ebe8fab5323a88c7e428db134b0795d776d02361e319e180cd39e381e9",
+    "raw_objects": 89,
+    "raw_bytes": 29757990699,
+    "source_eligible_candidates": 23872,
+    "candidate_count_is_final_count": false,
+    "full_population_visual_qc_complete": false,
+    "privacy_disposition": "Restricted team engineering review of publisher-deidentified videos only. Blank/privacy-blacked windows fail closed before sample publication; never restore masked pixels.",
+    "data_use_disposition": "custom-or-unclear; no commercial or external-publication permission implied"
+  }
+}

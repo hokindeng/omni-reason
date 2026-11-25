@@ -1,0 +1,9 @@
+# Build the environment without sending downloaded weights, data or run outputs.
+**
+!model/
+model/**
+!model/cuda-requirements.txt
+!training/
+training/**
+!training/Dockerfile
+!training/Dockerfile.dockerignore

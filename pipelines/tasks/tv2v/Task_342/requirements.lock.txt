@@ -1,0 +1,4 @@
+# Task 342 host-tool lock (Ubuntu 22.04 L4 worker)
+python==3.10.12
+ffmpeg==4.4.2-0ubuntu0.22.04.1
+ffprobe==4.4.2-0ubuntu0.22.04.1

@@ -1,0 +1,23 @@
+{
+  "candidate_id": "train/MOT17-09:track-23:input-58-108:output-58-88:horizon-20",
+  "sample_number": 1,
+  "selection_stratum": "high-visibility-moving-track",
+  "selection_reason": "Continuous large, high-visibility moving track with at most 0.0132 annotation-bbox IoU from another pedestrian in the full current and future-reference windows.",
+  "split": "train",
+  "sequence": "MOT17-09",
+  "track_id": 23,
+  "raw_frame_start": 58,
+  "raw_frame_count": 51,
+  "rendered_frame_count": 31,
+  "future_horizon_raw_frames": 20,
+  "source_fps": 30,
+  "presentation_fps": 10,
+  "minimum_visibility": 0.9,
+  "minimum_bbox_visible_fraction": 0.8,
+  "maximum_other_pedestrian_iou": 0.05,
+  "minimum_normalized_future_displacement": 0.25,
+  "maximum_current_future_iou": 0.5,
+  "output_width": 640,
+  "output_height": 360,
+  "prompt": "Use the complete marked pedestrian clip to create a noncausal future-position edit for its first 31 frames. The selected pedestrian is the person outlined in blue in the input. In each output frame at raw source index t, preserve the source view and blue outline from t, then use that same person's actual head, torso, arms, bag, legs, shoes, and pose from the visible input frame at t+20 as a yellow-tinted future ghost at its background-compensated t+20 position relative to the static scene in frame t. Apply the deterministic future-to-current transform: whole-view camera registration plus, only when validated nearby straight-line evidence is required, one whole-layer local-corridor translation. Apply that same final transform to the yellow person, future box, future footpoint, and footprints; do not independently enlarge, shrink, stretch, warp, or add an expanded halo. Do not add explanatory text."
+}

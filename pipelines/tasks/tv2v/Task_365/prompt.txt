@@ -1,0 +1,1 @@
+Identify the fine-grained human-object action shown in this clip. Return the same complete video with a compact action label in the top-left corner throughout, while keeping all other visible content and the full timeline unchanged.

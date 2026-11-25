@@ -1,0 +1,21 @@
+boto3==1.40.52
+botocore==1.40.76
+jmespath==1.1.0
+numpy==2.2.6
+pillow==11.3.0
+python-dateutil==2.9.0.post0
+s3transfer==0.14.0
+scipy==1.15.3
+six==1.17.0
+urllib3==2.8.0
+
+# Ubuntu 24.04 x86_64 OS packages
+ffmpeg=7:6.1.1-3ubuntu5
+git=1:2.43.0-1ubuntu7.3
+libavcodec60=7:6.1.1-3ubuntu5
+libavformat60=7:6.1.1-3ubuntu5
+libavutil58=7:6.1.1-3ubuntu5
+libswscale7=7:6.1.1-3ubuntu5
+libx264-164=2:0.164.3108+git31e19f9-1
+python3=3.12.3-0ubuntu2.1
+python3.12=3.12.3-1ubuntu0.17

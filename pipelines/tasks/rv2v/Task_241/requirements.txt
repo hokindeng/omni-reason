@@ -1,0 +1,6 @@
+dm-clrs==2.0.3
+boto3==1.43.68
+botocore==1.43.68
+imageio-ffmpeg==0.6.0
+pillow==10.4.0
+protobuf==6.33.5

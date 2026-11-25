@@ -1,0 +1,19 @@
+{
+  "schema": "task538-shared-raw-readback/1",
+  "task": "Task_538",
+  "status": "ALL_THREE_EXACT_VERSION_READBACKS_MATCH",
+  "verification": "Full GET of each exact S3 VersionId; byte count and streamed SHA-256 match the retained archive identity. Not a Gate B Stage PASS.",
+  "s3_prefix": "s3://__OMNI_TV2V_BUCKET__/raw/taxonomy/Task_47_depth_estimation/TartanAir_V2/ArchVizTinyHouseDay/Data_easy/",
+  "s3_recorded_upstream_revision": "94b0cafa907bc7db95ee299720623dac9a53d74f",
+  "retained_archive_upstream_revision": "0d2d145e973832742a2aaa04b7d2ebffc8d82817",
+  "revision_disposition": "Different revisions retained explicitly; byte equivalence proved only for the three listed objects, not the whole datasets.",
+  "total_bytes": 1217846267,
+  "objects": [
+    {"name": "image_lcam_front.zip", "version_id": "XgyNT.01x0e_FEQqvRR6xG7mE8s2aDoz", "bytes": 517844269, "sha256": "9bea5fca9d0cf50105c7d34583d4d5db06e3715ef708262b4dfad763d34b17da"},
+    {"name": "image_rcam_front.zip", "version_id": "70HSXVmgByx5odpZyv7Hqd_bVyfTm5vS", "bytes": 513955812, "sha256": "868ef40f3fd3ea7a7f519c00769840948ad7e66eefdf5bd1314a53193a12f7ee"},
+    {"name": "depth_lcam_front.zip", "version_id": "OGKvsm9a.10tm1pTh_tKLtqkQwqHhn0f", "bytes": 186046186, "sha256": "83e6e680297af35aa83d594ea3ed254bf71e9d9da7b26fee6d0ccb29f25ac104"}
+  ],
+  "external_writes": [],
+  "task_documentation_update": "pending",
+  "formal_generation": "pending"
+}

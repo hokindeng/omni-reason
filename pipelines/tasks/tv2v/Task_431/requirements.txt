@@ -1,0 +1,7 @@
+# Python 3.11+ (required by the pinned NumPy 2.4.3 package metadata).
+numpy==2.4.3
+
+# Source authority and descriptor-bound sample commit require Linux procfs,
+# O_DIRECTORY/O_NOFOLLOW/pread; create-only MP4 finalization uses renameat2.
+# Source verification, H.264
+# encoding, and decoded-frame validation require ffprobe/ffmpeg on PATH.

@@ -1,0 +1,10 @@
+numpy==1.26.4
+Pillow==10.4.0
+boto3==1.35.99
+botocore==1.35.99
+s3transfer==0.10.4
+jmespath==1.1.0
+python-dateutil==2.9.0.post0
+six==1.17.0
+urllib3==1.26.20
+imageio-ffmpeg==0.6.0

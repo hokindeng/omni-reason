@@ -1,0 +1,153 @@
+{
+  "ami": "ami-01c265752adadcdf8",
+  "ffmpeg": {
+    "files": {
+      "LICENSE.txt": {
+        "bytes": 35147,
+        "sha256": "8ceb4b9ee5adedde47b31e975c1d90c73ad27b6b165a1dcd80c7c545eb65b903"
+      },
+      "ffmpeg": {
+        "bytes": 145410576,
+        "sha256": "0f1a7a24ec686ec03381f49d0e75f1b842e3bd3054910b19f130fbce0fa9d85c",
+        "version": "ffmpeg version n8.1.2-51-g7ba069f4f1-20260907 Copyright (c) 2000-2026 the FFmpeg developers"
+      },
+      "ffprobe": {
+        "bytes": 145197456,
+        "sha256": "8aa1b0af6fbf745aced087a75470dddb17fc17ebf79e127c31e1fc57a7e6bc11",
+        "version": "ffprobe version n8.1.2-51-g7ba069f4f1-20260907 Copyright (c) 2007-2026 the FFmpeg developers"
+      }
+    },
+    "source": {
+      "browser_download_url": "https://github.com/BtbN/FFmpeg-Builds/releases/download/autobuild-2026-09-07-15-39/ffmpeg-n8.1.2-51-g7ba069f4f1-linux64-gpl-8.1.tar.xz",
+      "digest": "sha256:3c1bcdda51f9446a6112a0f1bb9d90f20454eaf06bd2333bb87675fb0e8d3300",
+      "id": 549007652,
+      "name": "ffmpeg-n8.1.2-51-g7ba069f4f1-linux64-gpl-8.1.tar.xz",
+      "size": 125858964
+    }
+  },
+  "git": {
+    "mirror": {
+      "bucket": "tv2v-data",
+      "key": "validation/Task_492_synthetic_rgb_to_long_term_point_track_visualization/_runtime/1a266c41e66b0dca131ea2cb616588d75b580d2bfbb8b67a6504280ee90d640c/git-core.rpm",
+      "version_id": "8GAtpLc3jFpowh458IM6wA73Ki99acq6"
+    },
+    "package": {
+      "bytes": 5149111,
+      "name": "git-core",
+      "repodata_primary_sha256": "46caf3c3f7d0089b31c5b7c3520d8c9289495bed68523451059d79d82647ce73",
+      "requires": [
+        {
+          "name": "/usr/bin/sh"
+        },
+        {
+          "name": "less"
+        },
+        {
+          "name": "libcrypto.so.3()(64bit)"
+        },
+        {
+          "name": "libcrypto.so.3(OPENSSL_3.0.0)(64bit)"
+        },
+        {
+          "name": "libcurl.so.4()(64bit)"
+        },
+        {
+          "name": "libexpat.so.1()(64bit)"
+        },
+        {
+          "name": "libpcre2-8.so.0()(64bit)"
+        },
+        {
+          "name": "libssl.so.3()(64bit)"
+        },
+        {
+          "name": "libssl.so.3(OPENSSL_3.0.0)(64bit)"
+        },
+        {
+          "name": "libz.so.1()(64bit)"
+        },
+        {
+          "name": "libz.so.1(ZLIB_1.2.0)(64bit)"
+        },
+        {
+          "name": "libz.so.1(ZLIB_1.2.2)(64bit)"
+        },
+        {
+          "name": "openssh-clients"
+        },
+        {
+          "name": "rtld(GNU_HASH)"
+        },
+        {
+          "epoch": "0",
+          "flags": "GE",
+          "name": "zlib",
+          "ver": "1.2"
+        },
+        {
+          "name": "libc.so.6(GLIBC_2.34)(64bit)"
+        }
+      ],
+      "sha256": "1a266c41e66b0dca131ea2cb616588d75b580d2bfbb8b67a6504280ee90d640c",
+      "url": "https://al2023-repos-us-east-2-de612dc2.s3.dualstack.us-east-2.amazonaws.com/blobstore/1a266c41e66b0dca131ea2cb616588d75b580d2bfbb8b67a6504280ee90d640c/git-core-2.50.1-1.amzn2023.0.1.x86_64.rpm",
+      "version": {
+        "epoch": "0",
+        "rel": "1.amzn2023.0.1",
+        "ver": "2.50.1"
+      }
+    }
+  },
+  "os": "Amazon Linux 2023 x86_64",
+  "pip_bootstrap": {
+    "sha256": "95c0ae79ccf9ac1e47e4187f49081d6ae1f45997afd4549e14f37337cbcfd766",
+    "url": "https://bootstrap.pypa.io/pip/3.9/get-pip.py"
+  },
+  "python": "3.9.25",
+  "python_wheels": [
+    {
+      "bytes": 139323,
+      "filename": "boto3-1.40.24-py3-none-any.whl",
+      "sha256": "24a19e275d33e918afc22a78c6a1e20c14d02cc00e2f786b05e2a4a32191457e"
+    },
+    {
+      "bytes": 14161738,
+      "filename": "botocore-1.40.76-py3-none-any.whl",
+      "sha256": "fe425d386e48ac64c81cbb4a7181688d813df2e2b4c78b95ebe833c9e868c6f4"
+    },
+    {
+      "bytes": 20419,
+      "filename": "jmespath-1.1.0-py3-none-any.whl",
+      "sha256": "a5663118de4908c91729bea0acadca56526eb2698e83de10cd116ae0f4e97c64"
+    },
+    {
+      "bytes": 18249516,
+      "filename": "numpy-1.26.4-cp39-cp39-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+      "sha256": "f870204a840a60da0b12273ef34f7051e98c3b5961b61b0c2c1be6dfd64fbcd3"
+    },
+    {
+      "bytes": 4521800,
+      "filename": "pillow-10.4.0-cp39-cp39-manylinux_2_28_x86_64.whl",
+      "sha256": "b2724fdb354a868ddf9a880cb84d102da914e99119211ef7ecbdc613b8c96b3c"
+    },
+    {
+      "bytes": 229892,
+      "filename": "python_dateutil-2.9.0.post0-py2.py3-none-any.whl",
+      "sha256": "a8b2bc7bffae282281c8140a97d3aa9c14da0b136dfe83f850eea9a5f7470427"
+    },
+    {
+      "bytes": 85308,
+      "filename": "s3transfer-0.13.1-py3-none-any.whl",
+      "sha256": "a981aa7429be23fe6dfc13e80e4020057cbab622b08c0315288758d67cabc724"
+    },
+    {
+      "bytes": 11050,
+      "filename": "six-1.17.0-py2.py3-none-any.whl",
+      "sha256": "4721f391ed90541fddacab5acf947aa0d3dc7d27b2e1e8eda2be8970586c3274"
+    },
+    {
+      "bytes": 144225,
+      "filename": "urllib3-1.26.20-py2.py3-none-any.whl",
+      "sha256": "0ed14ccfbf1c30a9072c7ca157e4319b70d65f623e91e7b32fadb2853431016e"
+    }
+  ]
+}

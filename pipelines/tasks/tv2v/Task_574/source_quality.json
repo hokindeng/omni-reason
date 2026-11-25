@@ -1,0 +1,5072 @@
+{
+  "schema": "task574-source-eligibility/1",
+  "source_inventory_sha256": "3f214f0e4f5c38edcc9597706679c4d84fd0c8583b152dccd071f51dcae1db86",
+  "policy": {
+    "algorithm": "world-motion-static-background-v1",
+    "cold_tolerance_m": 0.01,
+    "minimum_cold_fraction_exclusive": 0.995,
+    "minimum_static_pixels": 10000,
+    "minimum_valid_pixels": 10000,
+    "invalid_policy": "accepted-demo-v1",
+    "failure_action": "exclude_complete_81_frame_candidate_without_repair",
+    "selection": "fixed global IDs; first N eligible candidates",
+    "evaluation": "every transition for PASS; stop at first failing transition for FAIL"
+  },
+  "source_candidates": 240,
+  "unique_geometry_windows": 152,
+  "eligible_candidates": 199,
+  "excluded_candidates": 41,
+  "split_counts": {
+    "train": 169,
+    "validation": 10,
+    "test": 20
+  },
+  "records": [
+    {
+      "candidate": {
+        "sample_id": "Task_574_vkitti2_monocular_world_motion_magnitude_heatmap_000000001",
+        "scene": "Scene01",
+        "variation": "15-deg-left",
+        "split": "train",
+        "start": 0,
+        "input_last": 80,
+        "target_last": 79,
+        "source_sample_id": "Scene01/15-deg-left/Camera_0/00000-00080",
+        "leakage_group": "vkitti-2.0.3:Scene01"
+      },
+      "geometry_sha256": "d7d5573e81113f497a4c1cf09276d5fa6dd85312ea0436cbd41c39cf9dc3f9b6",
+      "status": "PASS",
+      "tested_transitions": 80,
+      "minimum_static_cold_fraction": 0.9990358955373533,
+      "minimum_static_pixels": 318289,
+      "minimum_valid_pixels": 374418,
+      "first_failure": null
+    },
+    {
+      "candidate": {
+        "sample_id": "Task_574_vkitti2_monocular_world_motion_magnitude_heatmap_000000002",
+        "scene": "Scene01",
+        "variation": "15-deg-left",
+        "split": "train",
+        "start": 81,
+        "input_last": 161,
+        "target_last": 160,
+        "source_sample_id": "Scene01/15-deg-left/Camera_0/00081-00161",
+        "leakage_group": "vkitti-2.0.3:Scene01"
+      },
+      "geometry_sha256": "2694302575732da943cf1c9731264cc5a409ce236b52d1aa2e1a337935306040",
+      "status": "PASS",
+      "tested_transitions": 80,
+      "minimum_static_cold_fraction": 0.9988975692081553,
+      "minimum_static_pixels": 300290,
+      "minimum_valid_pixels": 384959,
+      "first_failure": null
+    },
+    {
+      "candidate": {
+        "sample_id": "Task_574_vkitti2_monocular_world_motion_magnitude_heatmap_000000003",
+        "scene": "Scene01",
+        "variation": "15-deg-left",
+        "split": "train",
+        "start": 162,
+        "input_last": 242,
+        "target_last": 241,
+        "source_sample_id": "Scene01/15-deg-left/Camera_0/00162-00242",
+        "leakage_group": "vkitti-2.0.3:Scene01"
+      },
+      "geometry_sha256": "9ea54ea41ce4bf54dc4c79028837e240ce1e5991d7e97665bac05810ac5891d5",
+      "status": "PASS",
+      "tested_transitions": 80,
+      "minimum_static_cold_fraction": 0.9999677429760331,
+      "minimum_static_pixels": 290597,
+      "minimum_valid_pixels": 380527,
+      "first_failure": null
+    },
+    {
+      "candidate": {
+        "sample_id": "Task_574_vkitti2_monocular_world_motion_magnitude_heatmap_000000004",
+        "scene": "Scene01",
+        "variation": "15-deg-left",
+        "split": "train",
+        "start": 243,
+        "input_last": 323,
+        "target_last": 322,
+        "source_sample_id": "Scene01/15-deg-left/Camera_0/00243-00323",
+        "leakage_group": "vkitti-2.0.3:Scene01"
+      },
+      "geometry_sha256": "cb26ab448bfb6dbe4215cb667e4b7ea17eb950a61f44d9c1016530c8a3037ee9",
+      "status": "PASS",
+      "tested_transitions": 80,
+      "minimum_static_cold_fraction": 0.9999924804962872,
+      "minimum_static_pixels": 258065,
+      "minimum_valid_pixels": 349443,
+      "first_failure": null
+    },
+    {
+      "candidate": {
+        "sample_id": "Task_574_vkitti2_monocular_world_motion_magnitude_heatmap_000000005",
+        "scene": "Scene01",
+        "variation": "15-deg-left",
+        "split": "train",
+        "start": 324,
+        "input_last": 404,
+        "target_last": 403,
+        "source_sample_id": "Scene01/15-deg-left/Camera_0/00324-00404",
+        "leakage_group": "vkitti-2.0.3:Scene01"
+      },
+      "geometry_sha256": "e93707ee90a29aff08c9acee8ff2ae324fe39b0ca9e6aa5ac62cb77ce339eb29",
+      "status": "PASS",
+      "tested_transitions": 80,
+      "minimum_static_cold_fraction": 0.9956225504974374,
+      "minimum_static_pixels": 298006,
+      "minimum_valid_pixels": 361809,
+      "first_failure": null
+    },
+    {
+      "candidate": {
+        "sample_id": "Task_574_vkitti2_monocular_world_motion_magnitude_heatmap_000000006",
+        "scene": "Scene01",
+        "variation": "15-deg-right",
+        "split": "train",
+        "start": 0,
+        "input_last": 80,
+        "target_last": 79,
+        "source_sample_id": "Scene01/15-deg-right/Camera_0/00000-00080",
+        "leakage_group": "vkitti-2.0.3:Scene01"
+      },
+      "geometry_sha256": "90fe9791e918f11642924ddca9cbba03efbe20cff4ec1e4a35278ac7b209f7ec",
+      "status": "PASS",
+      "tested_transitions": 80,
+      "minimum_static_cold_fraction": 0.998874300076664,
+      "minimum_static_pixels": 306239,
+      "minimum_valid_pixels": 367104,
+      "first_failure": null
+    },
+    {
+      "candidate": {
+        "sample_id": "Task_574_vkitti2_monocular_world_motion_magnitude_heatmap_000000007",
+        "scene": "Scene01",
+        "variation": "15-deg-right",
+        "split": "train",
+        "start": 81,
+        "input_last": 161,
+        "target_last": 160,
+        "source_sample_id": "Scene01/15-deg-right/Camera_0/00081-00161",
+        "leakage_group": "vkitti-2.0.3:Scene01"
+      },
+      "geometry_sha256": "3c2b47ab4ccf5fe2ba0525e06c259621d333aaecc991d8f97da43b26f5ee6695",
+      "status": "PASS",
+      "tested_transitions": 80,
+      "minimum_static_cold_fraction": 0.9987677760511962,
+      "minimum_static_pixels": 289892,
+      "minimum_valid_pixels": 394802,
+      "first_failure": null
+    },
+    {
+      "candidate": {
+        "sample_id": "Task_574_vkitti2_monocular_world_motion_magnitude_heatmap_000000008",
+        "scene": "Scene01",
+        "variation": "15-deg-right",
+        "split": "train",
+        "start": 162,
+        "input_last": 242,
+        "target_last": 241,
+        "source_sample_id": "Scene01/15-deg-right/Camera_0/00162-00242",
+        "leakage_group": "vkitti-2.0.3:Scene01"
+      },
+      "geometry_sha256": "6187a0a1d44f4c9b2a5fbc6feb18909cb0b5b4ef0637a9561d5984190a6e129a",
+      "status": "PASS",
+      "tested_transitions": 80,
+      "minimum_static_cold_fraction": 0.9999801484893001,
+      "minimum_static_pixels": 257678,
+      "minimum_valid_pixels": 387732,
+      "first_failure": null
+    },
+    {
+      "candidate": {
+        "sample_id": "Task_574_vkitti2_monocular_world_motion_magnitude_heatmap_000000009",
+        "scene": "Scene01",
+        "variation": "15-deg-right",
+        "split": "train",
+        "start": 243,
+        "input_last": 323,
+        "target_last": 322,
+        "source_sample_id": "Scene01/15-deg-right/Camera_0/00243-00323",
+        "leakage_group": "vkitti-2.0.3:Scene01"
+      },
+      "geometry_sha256": "a342644ed4a2f4ceb6bc8269be052e50157b50afcb372fc9b6fda8bdb7f97437",
+      "status": "PASS",
+      "tested_transitions": 80,
+      "minimum_static_cold_fraction": 0.9999918992919982,
+      "minimum_static_pixels": 290934,
+      "minimum_valid_pixels": 380163,
+      "first_failure": null
+    },
+    {
+      "candidate": {
+        "sample_id": "Task_574_vkitti2_monocular_world_motion_magnitude_heatmap_000000010",
+        "scene": "Scene01",
+        "variation": "15-deg-right",
+        "split": "train",
+        "start": 324,
+        "input_last": 404,
+        "target_last": 403,
+        "source_sample_id": "Scene01/15-deg-right/Camera_0/00324-00404",
+        "leakage_group": "vkitti-2.0.3:Scene01"
+      },
+      "geometry_sha256": "d8422a9978a7c0606f9be41ba5c0a2869097da081799724352743ce7042c677b",
+      "status": "FAIL",
+      "tested_transitions": 16,
+      "minimum_static_cold_fraction": 0.9921199207506262,
+      "minimum_static_pixels": 267510,
+      "minimum_valid_pixels": 381584,
+      "first_failure": {
+        "source_frame": 339,
+        "static_cold_fraction": 0.9921199207506262,
+        "static_pixels": 267510,
+        "valid_pixels": 381584,
+        "reason": "inconsistent-background-motion"
+      }
+    },
+    {
+      "candidate": {
+        "sample_id": "Task_574_vkitti2_monocular_world_motion_magnitude_heatmap_000000011",
+        "scene": "Scene01",
+        "variation": "30-deg-left",
+        "split": "train",
+        "start": 0,
+        "input_last": 80,
+        "target_last": 79,
+        "source_sample_id": "Scene01/30-deg-left/Camera_0/00000-00080",
+        "leakage_group": "vkitti-2.0.3:Scene01"
+      },
+      "geometry_sha256": "5893b6e6985069a92eb0429e2f9479918964028ffed6ff2a59986ef91b0770ad",
+      "status": "PASS",
+      "tested_transitions": 80,
+      "minimum_static_cold_fraction": 0.9988386484032645,
+      "minimum_static_pixels": 334833,
+      "minimum_valid_pixels": 364562,
+      "first_failure": null
+    },
+    {
+      "candidate": {
+        "sample_id": "Task_574_vkitti2_monocular_world_motion_magnitude_heatmap_000000012",
+        "scene": "Scene01",
+        "variation": "30-deg-left",
+        "split": "train",
+        "start": 81,
+        "input_last": 161,
+        "target_last": 160,
+        "source_sample_id": "Scene01/30-deg-left/Camera_0/00081-00161",
+        "leakage_group": "vkitti-2.0.3:Scene01"
+      },
+      "geometry_sha256": "89f79056f05c7124de6b1ab872a65d70837c189995e975ec9bee9af3378e17d1",
+      "status": "PASS",
+      "tested_transitions": 80,
+      "minimum_static_cold_fraction": 0.9983972347189906,
+      "minimum_static_pixels": 325242,
+      "minimum_valid_pixels": 391966,
+      "first_failure": null
+    },
+    {
+      "candidate": {
+        "sample_id": "Task_574_vkitti2_monocular_world_motion_magnitude_heatmap_000000013",
+        "scene": "Scene01",
+        "variation": "30-deg-left",
+        "split": "train",
+        "start": 162,
+        "input_last": 242,
+        "target_last": 241,
+        "source_sample_id": "Scene01/30-deg-left/Camera_0/00162-00242",
+        "leakage_group": "vkitti-2.0.3:Scene01"
+      },
+      "geometry_sha256": "b73c8c6c8626d497ae01284ec1251a559740ca934598532829409e44275f2457",
+      "status": "PASS",
+      "tested_transitions": 80,
+      "minimum_static_cold_fraction": 0.9999760885044157,
+      "minimum_static_pixels": 302686,
+      "minimum_valid_pixels": 382377,
+      "first_failure": null
+    },
+    {
+      "candidate": {
+        "sample_id": "Task_574_vkitti2_monocular_world_motion_magnitude_heatmap_000000014",
+        "scene": "Scene01",
+        "variation": "30-deg-left",
+        "split": "train",
+        "start": 243,
+        "input_last": 323,
+        "target_last": 322,
+        "source_sample_id": "Scene01/30-deg-left/Camera_0/00243-00323",
+        "leakage_group": "vkitti-2.0.3:Scene01"
+      },
+      "geometry_sha256": "3e097924a75a652ce6583171c98fe7e2f441debb35da7334477407433504259c",
+      "status": "PASS",
+      "tested_transitions": 80,
+      "minimum_static_cold_fraction": 0.9999695790886656,
+      "minimum_static_pixels": 230659,
+      "minimum_valid_pixels": 321141,
+      "first_failure": null
+    },
+    {
+      "candidate": {
+        "sample_id": "Task_574_vkitti2_monocular_world_motion_magnitude_heatmap_000000015",
+        "scene": "Scene01",
+        "variation": "30-deg-left",
+        "split": "train",
+        "start": 324,
+        "input_last": 404,
+        "target_last": 403,
+        "source_sample_id": "Scene01/30-deg-left/Camera_0/00324-00404",
+        "leakage_group": "vkitti-2.0.3:Scene01"
+      },
+      "geometry_sha256": "8433fe33952ffc192c558bd796bb73125dc6995e5a4f09bd5aaedb682c443e95",
+      "status": "PASS",
+      "tested_transitions": 80,
+      "minimum_static_cold_fraction": 0.9952717577083475,
+      "minimum_static_pixels": 275711,
+      "minimum_valid_pixels": 337269,
+      "first_failure": null
+    },
+    {
+      "candidate": {
+        "sample_id": "Task_574_vkitti2_monocular_world_motion_magnitude_heatmap_000000016",
+        "scene": "Scene01",
+        "variation": "30-deg-right",
+        "split": "train",
+        "start": 0,
+        "input_last": 80,
+        "target_last": 79,
+        "source_sample_id": "Scene01/30-deg-right/Camera_0/00000-00080",
+        "leakage_group": "vkitti-2.0.3:Scene01"
+      },
+      "geometry_sha256": "02fc8f7a9140675c4da89c58e0179454a3773db3b1e8b929312d093ee1a9140e",
+      "status": "PASS",
+      "tested_transitions": 80,
+      "minimum_static_cold_fraction": 0.9981116149620929,
+      "minimum_static_pixels": 289023,
+      "minimum_valid_pixels": 328704,
+      "first_failure": null
+    },
+    {
+      "candidate": {
+        "sample_id": "Task_574_vkitti2_monocular_world_motion_magnitude_heatmap_000000017",
+        "scene": "Scene01",
+        "variation": "30-deg-right",
+        "split": "train",
+        "start": 81,
+        "input_last": 161,
+        "target_last": 160,
+        "source_sample_id": "Scene01/30-deg-right/Camera_0/00081-00161",
+        "leakage_group": "vkitti-2.0.3:Scene01"
+      },
+      "geometry_sha256": "e84a5053cb698c53bfe6047e2da569127a9e4363bd9c316485520c38a69eaa6d",
+      "status": "PASS",
+      "tested_transitions": 80,
+      "minimum_static_cold_fraction": 0.998103323699422,
+      "minimum_static_pixels": 264987,
+      "minimum_valid_pixels": 349305,
+      "first_failure": null
+    },
+    {
+      "candidate": {
+        "sample_id": "Task_574_vkitti2_monocular_world_motion_magnitude_heatmap_000000018",
+        "scene": "Scene01",
+        "variation": "30-deg-right",
+        "split": "train",
+        "start": 162,
+        "input_last": 242,
+        "target_last": 241,
+        "source_sample_id": "Scene01/30-deg-right/Camera_0/00162-00242",
+        "leakage_group": "vkitti-2.0.3:Scene01"
+      },
+      "geometry_sha256": "23a7abc1cd4097d5816fc830954e4d9b1208d117434190de766ea6638712a3e6",
+      "status": "PASS",
+      "tested_transitions": 80,
+      "minimum_static_cold_fraction": 0.9999744457931387,
+      "minimum_static_pixels": 258589,
+      "minimum_valid_pixels": 359453,
+      "first_failure": null
+    },
+    {
+      "candidate": {
+        "sample_id": "Task_574_vkitti2_monocular_world_motion_magnitude_heatmap_000000019",
+        "scene": "Scene01",
+        "variation": "30-deg-right",
+        "split": "train",
+        "start": 243,
+        "input_last": 323,
+        "target_last": 322,
+        "source_sample_id": "Scene01/30-deg-right/Camera_0/00243-00323",
+        "leakage_group": "vkitti-2.0.3:Scene01"
+      },
+      "geometry_sha256": "af8a149fbaa52297921888d32f82ebd2020262ccf23d6b9840b2831229e6e362",
+      "status": "PASS",
+      "tested_transitions": 80,
+      "minimum_static_cold_fraction": 0.9999925108405583,
+      "minimum_static_pixels": 245435,
+      "minimum_valid_pixels": 371948,
+      "first_failure": null
+    },
+    {
+      "candidate": {
+        "sample_id": "Task_574_vkitti2_monocular_world_motion_magnitude_heatmap_000000020",
+        "scene": "Scene01",
+        "variation": "30-deg-right",
+        "split": "train",
+        "start": 324,
+        "input_last": 404,
+        "target_last": 403,
+        "source_sample_id": "Scene01/30-deg-right/Camera_0/00324-00404",
+        "leakage_group": "vkitti-2.0.3:Scene01"
+      },
+      "geometry_sha256": "d7e37fde2ff8100ffe7a30ba33aa81a0d1de2578d80433dbb893001728ee0629",
+      "status": "FAIL",
+      "tested_transitions": 11,
+      "minimum_static_cold_fraction": 0.9944397398820841,
+      "minimum_static_pixels": 308079,
+      "minimum_valid_pixels": 424303,
+      "first_failure": {
+        "source_frame": 334,
+        "static_cold_fraction": 0.9944397398820841,
+        "static_pixels": 312935,
+        "valid_pixels": 424303,
+        "reason": "inconsistent-background-motion"
+      }
+    },
+    {
+      "candidate": {
+        "sample_id": "Task_574_vkitti2_monocular_world_motion_magnitude_heatmap_000000021",
+        "scene": "Scene01",
+        "variation": "clone",
+        "split": "train",
+        "start": 0,
+        "input_last": 80,
+        "target_last": 79,
+        "source_sample_id": "Scene01/clone/Camera_0/00000-00080",
+        "leakage_group": "vkitti-2.0.3:Scene01"
+      },
+      "geometry_sha256": "d443e5724ed21afd3ddccfdfb769d77e032d8152916f725c6f7aeff400ff6137",
+      "status": "PASS",
+      "tested_transitions": 80,
+      "minimum_static_cold_fraction": 0.999052800128298,
+      "minimum_static_pixels": 279584,
+      "minimum_valid_pixels": 376366,
+      "first_failure": null
+    },
+    {
+      "candidate": {
+        "sample_id": "Task_574_vkitti2_monocular_world_motion_magnitude_heatmap_000000022",
+        "scene": "Scene01",
+        "variation": "clone",
+        "split": "train",
+        "start": 81,
+        "input_last": 161,
+        "target_last": 160,
+        "source_sample_id": "Scene01/clone/Camera_0/00081-00161",
+        "leakage_group": "vkitti-2.0.3:Scene01"
+      },
+      "geometry_sha256": "fdba237f45d5c39544d1f299760dd3be8fb5abac2bf82bd476431c755fab3c3d",
+      "status": "PASS",
+      "tested_transitions": 80,
+      "minimum_static_cold_fraction": 0.9989645125222382,
+      "minimum_static_pixels": 272499,
+      "minimum_valid_pixels": 393799,
+      "first_failure": null
+    },
+    {
+      "candidate": {
+        "sample_id": "Task_574_vkitti2_monocular_world_motion_magnitude_heatmap_000000023",
+        "scene": "Scene01",
+        "variation": "clone",
+        "split": "train",
+        "start": 162,
+        "input_last": 242,
+        "target_last": 241,
+        "source_sample_id": "Scene01/clone/Camera_0/00162-00242",
+        "leakage_group": "vkitti-2.0.3:Scene01"
+      },
+      "geometry_sha256": "463c13ee99f94e4ab60deaf68a80d4c9df703090d1618b5155635945de16ec4f",
+      "status": "PASS",
+      "tested_transitions": 80,
+      "minimum_static_cold_fraction": 0.9999768442285526,
+      "minimum_static_pixels": 256136,
+      "minimum_valid_pixels": 378947,
+      "first_failure": null
+    },
+    {
+      "candidate": {
+        "sample_id": "Task_574_vkitti2_monocular_world_motion_magnitude_heatmap_000000024",
+        "scene": "Scene01",
+        "variation": "clone",
+        "split": "train",
+        "start": 243,
+        "input_last": 323,
+        "target_last": 322,
+        "source_sample_id": "Scene01/clone/Camera_0/00243-00323",
+        "leakage_group": "vkitti-2.0.3:Scene01"
+      },
+      "geometry_sha256": "0daeb07c42ec4f7f826f454547d3bc718f4b9c5714a053a5f9c3728600668791",
+      "status": "PASS",
+      "tested_transitions": 80,
+      "minimum_static_cold_fraction": 0.9999906658369633,
+      "minimum_static_pixels": 294069,
+      "minimum_valid_pixels": 369288,
+      "first_failure": null
+    },
+    {
+      "candidate": {
+        "sample_id": "Task_574_vkitti2_monocular_world_motion_magnitude_heatmap_000000025",
+        "scene": "Scene01",
+        "variation": "clone",
+        "split": "train",
+        "start": 324,
+        "input_last": 404,
+        "target_last": 403,
+        "source_sample_id": "Scene01/clone/Camera_0/00324-00404",
+        "leakage_group": "vkitti-2.0.3:Scene01"
+      },
+      "geometry_sha256": "246e57ef62d80934b88cdf2f1334954b8519c322f08db0b3a99645f8d80d1136",
+      "status": "FAIL",
+      "tested_transitions": 16,
+      "minimum_static_cold_fraction": 0.9943119372893816,
+      "minimum_static_pixels": 274617,
+      "minimum_valid_pixels": 382789,
+      "first_failure": {
+        "source_frame": 339,
+        "static_cold_fraction": 0.9943119372893816,
+        "static_pixels": 274786,
+        "valid_pixels": 382789,
+        "reason": "inconsistent-background-motion"
+      }
+    },
+    {
+      "candidate": {
+        "sample_id": "Task_574_vkitti2_monocular_world_motion_magnitude_heatmap_000000026",
+        "scene": "Scene01",
+        "variation": "fog",
+        "split": "train",
+        "start": 0,
+        "input_last": 80,
+        "target_last": 79,
+        "source_sample_id": "Scene01/fog/Camera_0/00000-00080",
+        "leakage_group": "vkitti-2.0.3:Scene01"
+      },
+      "geometry_sha256": "d443e5724ed21afd3ddccfdfb769d77e032d8152916f725c6f7aeff400ff6137",
+      "status": "PASS",
+      "tested_transitions": 80,
+      "minimum_static_cold_fraction": 0.999052800128298,
+      "minimum_static_pixels": 279584,
+      "minimum_valid_pixels": 376366,
+      "first_failure": null
+    },
+    {
+      "candidate": {
+        "sample_id": "Task_574_vkitti2_monocular_world_motion_magnitude_heatmap_000000027",
+        "scene": "Scene01",
+        "variation": "fog",
+        "split": "train",
+        "start": 81,
+        "input_last": 161,
+        "target_last": 160,
+        "source_sample_id": "Scene01/fog/Camera_0/00081-00161",
+        "leakage_group": "vkitti-2.0.3:Scene01"
+      },
+      "geometry_sha256": "fdba237f45d5c39544d1f299760dd3be8fb5abac2bf82bd476431c755fab3c3d",
+      "status": "PASS",
+      "tested_transitions": 80,
+      "minimum_static_cold_fraction": 0.9989645125222382,
+      "minimum_static_pixels": 272499,
+      "minimum_valid_pixels": 393799,
+      "first_failure": null
+    },
+    {
+      "candidate": {
+        "sample_id": "Task_574_vkitti2_monocular_world_motion_magnitude_heatmap_000000028",
+        "scene": "Scene01",
+        "variation": "fog",
+        "split": "train",
+        "start": 162,
+        "input_last": 242,
+        "target_last": 241,
+        "source_sample_id": "Scene01/fog/Camera_0/00162-00242",
+        "leakage_group": "vkitti-2.0.3:Scene01"
+      },
+      "geometry_sha256": "463c13ee99f94e4ab60deaf68a80d4c9df703090d1618b5155635945de16ec4f",
+      "status": "PASS",
+      "tested_transitions": 80,
+      "minimum_static_cold_fraction": 0.9999768442285526,
+      "minimum_static_pixels": 256136,
+      "minimum_valid_pixels": 378947,
+      "first_failure": null
+    },
+    {
+      "candidate": {
+        "sample_id": "Task_574_vkitti2_monocular_world_motion_magnitude_heatmap_000000029",
+        "scene": "Scene01",
+        "variation": "fog",
+        "split": "train",
+        "start": 243,
+        "input_last": 323,
+        "target_last": 322,
+        "source_sample_id": "Scene01/fog/Camera_0/00243-00323",
+        "leakage_group": "vkitti-2.0.3:Scene01"
+      },
+      "geometry_sha256": "b4c15dc528963fd9db726bacdc0e937646a4cecfd1e5362c90af43b12dc95c3f",
+      "status": "PASS",
+      "tested_transitions": 80,
+      "minimum_static_cold_fraction": 0.9999906658369633,
+      "minimum_static_pixels": 294069,
+      "minimum_valid_pixels": 369288,
+      "first_failure": null
+    },
+    {
+      "candidate": {
+        "sample_id": "Task_574_vkitti2_monocular_world_motion_magnitude_heatmap_000000030",
+        "scene": "Scene01",
+        "variation": "fog",
+        "split": "train",
+        "start": 324,
+        "input_last": 404,
+        "target_last": 403,
+        "source_sample_id": "Scene01/fog/Camera_0/00324-00404",
+        "leakage_group": "vkitti-2.0.3:Scene01"
+      },
+      "geometry_sha256": "246e57ef62d80934b88cdf2f1334954b8519c322f08db0b3a99645f8d80d1136",
+      "status": "FAIL",
+      "tested_transitions": 16,
+      "minimum_static_cold_fraction": 0.9943119372893816,
+      "minimum_static_pixels": 274617,
+      "minimum_valid_pixels": 382789,
+      "first_failure": {
+        "source_frame": 339,
+        "static_cold_fraction": 0.9943119372893816,
+        "static_pixels": 274786,
+        "valid_pixels": 382789,
+        "reason": "inconsistent-background-motion"
+      }
+    },
+    {
+      "candidate": {
+        "sample_id": "Task_574_vkitti2_monocular_world_motion_magnitude_heatmap_000000031",
+        "scene": "Scene01",
+        "variation": "morning",
+        "split": "train",
+        "start": 0,
+        "input_last": 80,
+        "target_last": 79,
+        "source_sample_id": "Scene01/morning/Camera_0/00000-00080",
+        "leakage_group": "vkitti-2.0.3:Scene01"
+      },
+      "geometry_sha256": "d443e5724ed21afd3ddccfdfb769d77e032d8152916f725c6f7aeff400ff6137",
+      "status": "PASS",
+      "tested_transitions": 80,
+      "minimum_static_cold_fraction": 0.999052800128298,
+      "minimum_static_pixels": 279584,
+      "minimum_valid_pixels": 376366,
+      "first_failure": null
+    },
+    {
+      "candidate": {
+        "sample_id": "Task_574_vkitti2_monocular_world_motion_magnitude_heatmap_000000032",
+        "scene": "Scene01",
+        "variation": "morning",
+        "split": "train",
+        "start": 81,
+        "input_last": 161,
+        "target_last": 160,
+        "source_sample_id": "Scene01/morning/Camera_0/00081-00161",
+        "leakage_group": "vkitti-2.0.3:Scene01"
+      },
+      "geometry_sha256": "fdba237f45d5c39544d1f299760dd3be8fb5abac2bf82bd476431c755fab3c3d",
+      "status": "PASS",
+      "tested_transitions": 80,
+      "minimum_static_cold_fraction": 0.9989645125222382,
+      "minimum_static_pixels": 272499,
+      "minimum_valid_pixels": 393799,
+      "first_failure": null
+    },
+    {
+      "candidate": {
+        "sample_id": "Task_574_vkitti2_monocular_world_motion_magnitude_heatmap_000000033",
+        "scene": "Scene01",
+        "variation": "morning",
+        "split": "train",
+        "start": 162,
+        "input_last": 242,
+        "target_last": 241,
+        "source_sample_id": "Scene01/morning/Camera_0/00162-00242",
+        "leakage_group": "vkitti-2.0.3:Scene01"
+      },
+      "geometry_sha256": "463c13ee99f94e4ab60deaf68a80d4c9df703090d1618b5155635945de16ec4f",
+      "status": "PASS",
+      "tested_transitions": 80,
+      "minimum_static_cold_fraction": 0.9999768442285526,
+      "minimum_static_pixels": 256136,
+      "minimum_valid_pixels": 378947,
+      "first_failure": null
+    },
+    {
+      "candidate": {
+        "sample_id": "Task_574_vkitti2_monocular_world_motion_magnitude_heatmap_000000034",
+        "scene": "Scene01",
+        "variation": "morning",
+        "split": "train",
+        "start": 243,
+        "input_last": 323,
+        "target_last": 322,
+        "source_sample_id": "Scene01/morning/Camera_0/00243-00323",
+        "leakage_group": "vkitti-2.0.3:Scene01"
+      },
+      "geometry_sha256": "0daeb07c42ec4f7f826f454547d3bc718f4b9c5714a053a5f9c3728600668791",
+      "status": "PASS",
+      "tested_transitions": 80,
+      "minimum_static_cold_fraction": 0.9999906658369633,
+      "minimum_static_pixels": 294069,
+      "minimum_valid_pixels": 369288,
+      "first_failure": null
+    },
+    {
+      "candidate": {
+        "sample_id": "Task_574_vkitti2_monocular_world_motion_magnitude_heatmap_000000035",
+        "scene": "Scene01",
+        "variation": "morning",
+        "split": "train",
+        "start": 324,
+        "input_last": 404,
+        "target_last": 403,
+        "source_sample_id": "Scene01/morning/Camera_0/00324-00404",
+        "leakage_group": "vkitti-2.0.3:Scene01"
+      },
+      "geometry_sha256": "246e57ef62d80934b88cdf2f1334954b8519c322f08db0b3a99645f8d80d1136",
+      "status": "FAIL",
+      "tested_transitions": 16,
+      "minimum_static_cold_fraction": 0.9943119372893816,
+      "minimum_static_pixels": 274617,
+      "minimum_valid_pixels": 382789,
+      "first_failure": {
+        "source_frame": 339,
+        "static_cold_fraction": 0.9943119372893816,
+        "static_pixels": 274786,
+        "valid_pixels": 382789,
+        "reason": "inconsistent-background-motion"
+      }
+    },
+    {
+      "candidate": {
+        "sample_id": "Task_574_vkitti2_monocular_world_motion_magnitude_heatmap_000000036",
+        "scene": "Scene01",
+        "variation": "overcast",
+        "split": "train",
+        "start": 0,
+        "input_last": 80,
+        "target_last": 79,
+        "source_sample_id": "Scene01/overcast/Camera_0/00000-00080",
+        "leakage_group": "vkitti-2.0.3:Scene01"
+      },
+      "geometry_sha256": "d443e5724ed21afd3ddccfdfb769d77e032d8152916f725c6f7aeff400ff6137",
+      "status": "PASS",
+      "tested_transitions": 80,
+      "minimum_static_cold_fraction": 0.999052800128298,
+      "minimum_static_pixels": 279584,
+      "minimum_valid_pixels": 376366,
+      "first_failure": null
+    },
+    {
+      "candidate": {
+        "sample_id": "Task_574_vkitti2_monocular_world_motion_magnitude_heatmap_000000037",
+        "scene": "Scene01",
+        "variation": "overcast",
+        "split": "train",
+        "start": 81,
+        "input_last": 161,
+        "target_last": 160,
+        "source_sample_id": "Scene01/overcast/Camera_0/00081-00161",
+        "leakage_group": "vkitti-2.0.3:Scene01"
+      },
+      "geometry_sha256": "fdba237f45d5c39544d1f299760dd3be8fb5abac2bf82bd476431c755fab3c3d",
+      "status": "PASS",
+      "tested_transitions": 80,
+      "minimum_static_cold_fraction": 0.9989645125222382,
+      "minimum_static_pixels": 272499,
+      "minimum_valid_pixels": 393799,
+      "first_failure": null
+    },
+    {
+      "candidate": {
+        "sample_id": "Task_574_vkitti2_monocular_world_motion_magnitude_heatmap_000000038",
+        "scene": "Scene01",
+        "variation": "overcast",
+        "split": "train",
+        "start": 162,
+        "input_last": 242,
+        "target_last": 241,
+        "source_sample_id": "Scene01/overcast/Camera_0/00162-00242",
+        "leakage_group": "vkitti-2.0.3:Scene01"
+      },
+      "geometry_sha256": "463c13ee99f94e4ab60deaf68a80d4c9df703090d1618b5155635945de16ec4f",
+      "status": "PASS",
+      "tested_transitions": 80,
+      "minimum_static_cold_fraction": 0.9999768442285526,
+      "minimum_static_pixels": 256136,
+      "minimum_valid_pixels": 378947,
+      "first_failure": null
+    },
+    {
+      "candidate": {
+        "sample_id": "Task_574_vkitti2_monocular_world_motion_magnitude_heatmap_000000039",
+        "scene": "Scene01",
+        "variation": "overcast",
+        "split": "train",
+        "start": 243,
+        "input_last": 323,
+        "target_last": 322,
+        "source_sample_id": "Scene01/overcast/Camera_0/00243-00323",
+        "leakage_group": "vkitti-2.0.3:Scene01"
+      },
+      "geometry_sha256": "b4c15dc528963fd9db726bacdc0e937646a4cecfd1e5362c90af43b12dc95c3f",
+      "status": "PASS",
+      "tested_transitions": 80,
+      "minimum_static_cold_fraction": 0.9999906658369633,
+      "minimum_static_pixels": 294069,
+      "minimum_valid_pixels": 369288,
+      "first_failure": null
+    },
+    {
+      "candidate": {
+        "sample_id": "Task_574_vkitti2_monocular_world_motion_magnitude_heatmap_000000040",
+        "scene": "Scene01",
+        "variation": "overcast",
+        "split": "train",
+        "start": 324,
+        "input_last": 404,
+        "target_last": 403,
+        "source_sample_id": "Scene01/overcast/Camera_0/00324-00404",
+        "leakage_group": "vkitti-2.0.3:Scene01"
+      },
+      "geometry_sha256": "246e57ef62d80934b88cdf2f1334954b8519c322f08db0b3a99645f8d80d1136",
+      "status": "FAIL",
+      "tested_transitions": 16,
+      "minimum_static_cold_fraction": 0.9943119372893816,
+      "minimum_static_pixels": 274617,
+      "minimum_valid_pixels": 382789,
+      "first_failure": {
+        "source_frame": 339,
+        "static_cold_fraction": 0.9943119372893816,
+        "static_pixels": 274786,
+        "valid_pixels": 382789,
+        "reason": "inconsistent-background-motion"
+      }
+    },
+    {
+      "candidate": {
+        "sample_id": "Task_574_vkitti2_monocular_world_motion_magnitude_heatmap_000000041",
+        "scene": "Scene01",
+        "variation": "rain",
+        "split": "train",
+        "start": 0,
+        "input_last": 80,
+        "target_last": 79,
+        "source_sample_id": "Scene01/rain/Camera_0/00000-00080",
+        "leakage_group": "vkitti-2.0.3:Scene01"
+      },
+      "geometry_sha256": "d443e5724ed21afd3ddccfdfb769d77e032d8152916f725c6f7aeff400ff6137",
+      "status": "PASS",
+      "tested_transitions": 80,
+      "minimum_static_cold_fraction": 0.999052800128298,
+      "minimum_static_pixels": 279584,
+      "minimum_valid_pixels": 376366,
+      "first_failure": null
+    },
+    {
+      "candidate": {
+        "sample_id": "Task_574_vkitti2_monocular_world_motion_magnitude_heatmap_000000042",
+        "scene": "Scene01",
+        "variation": "rain",
+        "split": "train",
+        "start": 81,
+        "input_last": 161,
+        "target_last": 160,
+        "source_sample_id": "Scene01/rain/Camera_0/00081-00161",
+        "leakage_group": "vkitti-2.0.3:Scene01"
+      },
+      "geometry_sha256": "fdba237f45d5c39544d1f299760dd3be8fb5abac2bf82bd476431c755fab3c3d",
+      "status": "PASS",
+      "tested_transitions": 80,
+      "minimum_static_cold_fraction": 0.9989645125222382,
+      "minimum_static_pixels": 272499,
+      "minimum_valid_pixels": 393799,
+      "first_failure": null
+    },
+    {
+      "candidate": {
+        "sample_id": "Task_574_vkitti2_monocular_world_motion_magnitude_heatmap_000000043",
+        "scene": "Scene01",
+        "variation": "rain",
+        "split": "train",
+        "start": 162,
+        "input_last": 242,
+        "target_last": 241,
+        "source_sample_id": "Scene01/rain/Camera_0/00162-00242",
+        "leakage_group": "vkitti-2.0.3:Scene01"
+      },
+      "geometry_sha256": "463c13ee99f94e4ab60deaf68a80d4c9df703090d1618b5155635945de16ec4f",
+      "status": "PASS",
+      "tested_transitions": 80,
+      "minimum_static_cold_fraction": 0.9999768442285526,
+      "minimum_static_pixels": 256136,
+      "minimum_valid_pixels": 378947,
+      "first_failure": null
+    },
+    {
+      "candidate": {
+        "sample_id": "Task_574_vkitti2_monocular_world_motion_magnitude_heatmap_000000044",
+        "scene": "Scene01",
+        "variation": "rain",
+        "split": "train",
+        "start": 243,
+        "input_last": 323,
+        "target_last": 322,
+        "source_sample_id": "Scene01/rain/Camera_0/00243-00323",
+        "leakage_group": "vkitti-2.0.3:Scene01"
+      },
+      "geometry_sha256": "b4c15dc528963fd9db726bacdc0e937646a4cecfd1e5362c90af43b12dc95c3f",
+      "status": "PASS",
+      "tested_transitions": 80,
+      "minimum_static_cold_fraction": 0.9999906658369633,
+      "minimum_static_pixels": 294069,
+      "minimum_valid_pixels": 369288,
+      "first_failure": null
+    },
+    {
+      "candidate": {
+        "sample_id": "Task_574_vkitti2_monocular_world_motion_magnitude_heatmap_000000045",
+        "scene": "Scene01",
+        "variation": "rain",
+        "split": "train",
+        "start": 324,
+        "input_last": 404,
+        "target_last": 403,
+        "source_sample_id": "Scene01/rain/Camera_0/00324-00404",
+        "leakage_group": "vkitti-2.0.3:Scene01"
+      },
+      "geometry_sha256": "246e57ef62d80934b88cdf2f1334954b8519c322f08db0b3a99645f8d80d1136",
+      "status": "FAIL",
+      "tested_transitions": 16,
+      "minimum_static_cold_fraction": 0.9943119372893816,
+      "minimum_static_pixels": 274617,
+      "minimum_valid_pixels": 382789,
+      "first_failure": {
+        "source_frame": 339,
+        "static_cold_fraction": 0.9943119372893816,
+        "static_pixels": 274786,
+        "valid_pixels": 382789,
+        "reason": "inconsistent-background-motion"
+      }
+    },
+    {
+      "candidate": {
+        "sample_id": "Task_574_vkitti2_monocular_world_motion_magnitude_heatmap_000000046",
+        "scene": "Scene01",
+        "variation": "sunset",
+        "split": "train",
+        "start": 0,
+        "input_last": 80,
+        "target_last": 79,
+        "source_sample_id": "Scene01/sunset/Camera_0/00000-00080",
+        "leakage_group": "vkitti-2.0.3:Scene01"
+      },
+      "geometry_sha256": "d443e5724ed21afd3ddccfdfb769d77e032d8152916f725c6f7aeff400ff6137",
+      "status": "PASS",
+      "tested_transitions": 80,
+      "minimum_static_cold_fraction": 0.999052800128298,
+      "minimum_static_pixels": 279584,
+      "minimum_valid_pixels": 376366,
+      "first_failure": null
+    },
+    {
+      "candidate": {
+        "sample_id": "Task_574_vkitti2_monocular_world_motion_magnitude_heatmap_000000047",
+        "scene": "Scene01",
+        "variation": "sunset",
+        "split": "train",
+        "start": 81,
+        "input_last": 161,
+        "target_last": 160,
+        "source_sample_id": "Scene01/sunset/Camera_0/00081-00161",
+        "leakage_group": "vkitti-2.0.3:Scene01"
+      },
+      "geometry_sha256": "fdba237f45d5c39544d1f299760dd3be8fb5abac2bf82bd476431c755fab3c3d",
+      "status": "PASS",
+      "tested_transitions": 80,
+      "minimum_static_cold_fraction": 0.9989645125222382,
+      "minimum_static_pixels": 272499,
+      "minimum_valid_pixels": 393799,
+      "first_failure": null
+    },
+    {
+      "candidate": {
+        "sample_id": "Task_574_vkitti2_monocular_world_motion_magnitude_heatmap_000000048",
+        "scene": "Scene01",
+        "variation": "sunset",
+        "split": "train",
+        "start": 162,
+        "input_last": 242,
+        "target_last": 241,
+        "source_sample_id": "Scene01/sunset/Camera_0/00162-00242",
+        "leakage_group": "vkitti-2.0.3:Scene01"
+      },
+      "geometry_sha256": "463c13ee99f94e4ab60deaf68a80d4c9df703090d1618b5155635945de16ec4f",
+      "status": "PASS",
+      "tested_transitions": 80,
+      "minimum_static_cold_fraction": 0.9999768442285526,
+      "minimum_static_pixels": 256136,
+      "minimum_valid_pixels": 378947,
+      "first_failure": null
+    },
+    {
+      "candidate": {
+        "sample_id": "Task_574_vkitti2_monocular_world_motion_magnitude_heatmap_000000049",
+        "scene": "Scene01",
+        "variation": "sunset",
+        "split": "train",
+        "start": 243,
+        "input_last": 323,
+        "target_last": 322,
+        "source_sample_id": "Scene01/sunset/Camera_0/00243-00323",
+        "leakage_group": "vkitti-2.0.3:Scene01"
+      },
+      "geometry_sha256": "0daeb07c42ec4f7f826f454547d3bc718f4b9c5714a053a5f9c3728600668791",
+      "status": "PASS",
+      "tested_transitions": 80,
+      "minimum_static_cold_fraction": 0.9999906658369633,
+      "minimum_static_pixels": 294069,
+      "minimum_valid_pixels": 369288,
+      "first_failure": null
+    },
+    {
+      "candidate": {
+        "sample_id": "Task_574_vkitti2_monocular_world_motion_magnitude_heatmap_000000050",
+        "scene": "Scene01",
+        "variation": "sunset",
+        "split": "train",
+        "start": 324,
+        "input_last": 404,
+        "target_last": 403,
+        "source_sample_id": "Scene01/sunset/Camera_0/00324-00404",
+        "leakage_group": "vkitti-2.0.3:Scene01"
+      },
+      "geometry_sha256": "246e57ef62d80934b88cdf2f1334954b8519c322f08db0b3a99645f8d80d1136",
+      "status": "FAIL",
+      "tested_transitions": 16,
+      "minimum_static_cold_fraction": 0.9943119372893816,
+      "minimum_static_pixels": 274617,
+      "minimum_valid_pixels": 382789,
+      "first_failure": {
+        "source_frame": 339,
+        "static_cold_fraction": 0.9943119372893816,
+        "static_pixels": 274786,
+        "valid_pixels": 382789,
+        "reason": "inconsistent-background-motion"
+      }
+    },
+    {
+      "candidate": {
+        "sample_id": "Task_574_vkitti2_monocular_world_motion_magnitude_heatmap_000000051",
+        "scene": "Scene02",
+        "variation": "15-deg-left",
+        "split": "validation",
+        "start": 0,
+        "input_last": 80,
+        "target_last": 79,
+        "source_sample_id": "Scene02/15-deg-left/Camera_0/00000-00080",
+        "leakage_group": "vkitti-2.0.3:Scene02"
+      },
+      "geometry_sha256": "71428706552404691352e6d418ca232bba44652177f17bd065501fd429737c3c",
+      "status": "PASS",
+      "tested_transitions": 80,
+      "minimum_static_cold_fraction": 0.9984086052781724,
+      "minimum_static_pixels": 353325,
+      "minimum_valid_pixels": 360098,
+      "first_failure": null
+    },
+    {
+      "candidate": {
+        "sample_id": "Task_574_vkitti2_monocular_world_motion_magnitude_heatmap_000000052",
+        "scene": "Scene02",
+        "variation": "15-deg-left",
+        "split": "validation",
+        "start": 81,
+        "input_last": 161,
+        "target_last": 160,
+        "source_sample_id": "Scene02/15-deg-left/Camera_0/00081-00161",
+        "leakage_group": "vkitti-2.0.3:Scene02"
+      },
+      "geometry_sha256": "155dfbb56934e41187e72cd1fff4b281dc2402f5e54eee647c92c7a2cd768c82",
+      "status": "PASS",
+      "tested_transitions": 80,
+      "minimum_static_cold_fraction": 0.9982209521797506,
+      "minimum_static_pixels": 323470,
+      "minimum_valid_pixels": 358520,
+      "first_failure": null
+    },
+    {
+      "candidate": {
+        "sample_id": "Task_574_vkitti2_monocular_world_motion_magnitude_heatmap_000000053",
+        "scene": "Scene02",
+        "variation": "15-deg-right",
+        "split": "validation",
+        "start": 0,
+        "input_last": 80,
+        "target_last": 79,
+        "source_sample_id": "Scene02/15-deg-right/Camera_0/00000-00080",
+        "leakage_group": "vkitti-2.0.3:Scene02"
+      },
+      "geometry_sha256": "309f1de6f5f99f4197f0d7c978a8f8031735caafdff51e36a94a85046d307c9a",
+      "status": "FAIL",
+      "tested_transitions": 62,
+      "minimum_static_cold_fraction": 0.9663742854887989,
+      "minimum_static_pixels": 354788,
+      "minimum_valid_pixels": 361208,
+      "first_failure": {
+        "source_frame": 61,
+        "static_cold_fraction": 0.9663742854887989,
+        "static_pixels": 354788,
+        "valid_pixels": 361208,
+        "reason": "inconsistent-background-motion"
+      }
+    },
+    {
+      "candidate": {
+        "sample_id": "Task_574_vkitti2_monocular_world_motion_magnitude_heatmap_000000054",
+        "scene": "Scene02",
+        "variation": "15-deg-right",
+        "split": "validation",
+        "start": 81,
+        "input_last": 161,
+        "target_last": 160,
+        "source_sample_id": "Scene02/15-deg-right/Camera_0/00081-00161",
+        "leakage_group": "vkitti-2.0.3:Scene02"
+      },
+      "geometry_sha256": "6b700b540aa5211959d6ca04c06cc2b322ea19251ffd3342301cab4797ac4114",
+      "status": "FAIL",
+      "tested_transitions": 52,
+      "minimum_static_cold_fraction": 0.9887847618154264,
+      "minimum_static_pixels": 257900,
+      "minimum_valid_pixels": 339560,
+      "first_failure": {
+        "source_frame": 132,
+        "static_cold_fraction": 0.9887847618154264,
+        "static_pixels": 341143,
+        "valid_pixels": 351900,
+        "reason": "inconsistent-background-motion"
+      }
+    },
+    {
+      "candidate": {
+        "sample_id": "Task_574_vkitti2_monocular_world_motion_magnitude_heatmap_000000055",
+        "scene": "Scene02",
+        "variation": "30-deg-left",
+        "split": "validation",
+        "start": 0,
+        "input_last": 80,
+        "target_last": 79,
+        "source_sample_id": "Scene02/30-deg-left/Camera_0/00000-00080",
+        "leakage_group": "vkitti-2.0.3:Scene02"
+      },
+      "geometry_sha256": "afe2bcb4cbb12dab91bf641c1dcbfab19864df12a49e049091b30c4c77124b1b",
+      "status": "PASS",
+      "tested_transitions": 80,
+      "minimum_static_cold_fraction": 0.9984312573897051,
+      "minimum_static_pixels": 377595,
+      "minimum_valid_pixels": 378991,
+      "first_failure": null
+    },
+    {
+      "candidate": {
+        "sample_id": "Task_574_vkitti2_monocular_world_motion_magnitude_heatmap_000000056",
+        "scene": "Scene02",
+        "variation": "30-deg-left",
+        "split": "validation",
+        "start": 81,
+        "input_last": 161,
+        "target_last": 160,
+        "source_sample_id": "Scene02/30-deg-left/Camera_0/00081-00161",
+        "leakage_group": "vkitti-2.0.3:Scene02"
+      },
+      "geometry_sha256": "b45317ad48efcfbf91a736deac4ddf0b2b1ebb31cbb1a204b2c4daaa063894c8",
+      "status": "PASS",
+      "tested_transitions": 80,
+      "minimum_static_cold_fraction": 0.9982532189680856,
+      "minimum_static_pixels": 325487,
+      "minimum_valid_pixels": 355245,
+      "first_failure": null
+    },
+    {
+      "candidate": {
+        "sample_id": "Task_574_vkitti2_monocular_world_motion_magnitude_heatmap_000000057",
+        "scene": "Scene02",
+        "variation": "30-deg-right",
+        "split": "validation",
+        "start": 0,
+        "input_last": 80,
+        "target_last": 79,
+        "source_sample_id": "Scene02/30-deg-right/Camera_0/00000-00080",
+        "leakage_group": "vkitti-2.0.3:Scene02"
+      },
+      "geometry_sha256": "7ffe8f65773aaf6c8dde1d4abb3e638821d9127e69bbe541333af14de41fddc5",
+      "status": "FAIL",
+      "tested_transitions": 62,
+      "minimum_static_cold_fraction": 0.9713387481445654,
+      "minimum_static_pixels": 358134,
+      "minimum_valid_pixels": 360256,
+      "first_failure": {
+        "source_frame": 61,
+        "static_cold_fraction": 0.9713387481445654,
+        "static_pixels": 359754,
+        "valid_pixels": 362001,
+        "reason": "inconsistent-background-motion"
+      }
+    },
+    {
+      "candidate": {
+        "sample_id": "Task_574_vkitti2_monocular_world_motion_magnitude_heatmap_000000058",
+        "scene": "Scene02",
+        "variation": "30-deg-right",
+        "split": "validation",
+        "start": 81,
+        "input_last": 161,
+        "target_last": 160,
+        "source_sample_id": "Scene02/30-deg-right/Camera_0/00081-00161",
+        "leakage_group": "vkitti-2.0.3:Scene02"
+      },
+      "geometry_sha256": "8c94609b109e30b86e55e3dba4838d3c5dbad4221ba5b74abea849f6e7c01c51",
+      "status": "FAIL",
+      "tested_transitions": 52,
+      "minimum_static_cold_fraction": 0.9914279239908064,
+      "minimum_static_pixels": 231341,
+      "minimum_valid_pixels": 322641,
+      "first_failure": {
+        "source_frame": 132,
+        "static_cold_fraction": 0.9914279239908064,
+        "static_pixels": 308910,
+        "valid_pixels": 330679,
+        "reason": "inconsistent-background-motion"
+      }
+    },
+    {
+      "candidate": {
+        "sample_id": "Task_574_vkitti2_monocular_world_motion_magnitude_heatmap_000000059",
+        "scene": "Scene02",
+        "variation": "clone",
+        "split": "validation",
+        "start": 0,
+        "input_last": 80,
+        "target_last": 79,
+        "source_sample_id": "Scene02/clone/Camera_0/00000-00080",
+        "leakage_group": "vkitti-2.0.3:Scene02"
+      },
+      "geometry_sha256": "f28b74e2f10ed3a4bc0e5861025198fca09a7d50efdc039f382adac944d3181e",
+      "status": "FAIL",
+      "tested_transitions": 62,
+      "minimum_static_cold_fraction": 0.9529803786499593,
+      "minimum_static_pixels": 365826,
+      "minimum_valid_pixels": 370747,
+      "first_failure": {
+        "source_frame": 61,
+        "static_cold_fraction": 0.9529803786499593,
+        "static_pixels": 365826,
+        "valid_pixels": 370747,
+        "reason": "inconsistent-background-motion"
+      }
+    },
+    {
+      "candidate": {
+        "sample_id": "Task_574_vkitti2_monocular_world_motion_magnitude_heatmap_000000060",
+        "scene": "Scene02",
+        "variation": "clone",
+        "split": "validation",
+        "start": 81,
+        "input_last": 161,
+        "target_last": 160,
+        "source_sample_id": "Scene02/clone/Camera_0/00081-00161",
+        "leakage_group": "vkitti-2.0.3:Scene02"
+      },
+      "geometry_sha256": "d453e4ccc3fab33ecce28ff1d400de7b9a267ecaae607fce004b5f19caff74b0",
+      "status": "PASS",
+      "tested_transitions": 80,
+      "minimum_static_cold_fraction": 0.9975821981918801,
+      "minimum_static_pixels": 297045,
+      "minimum_valid_pixels": 361248,
+      "first_failure": null
+    },
+    {
+      "candidate": {
+        "sample_id": "Task_574_vkitti2_monocular_world_motion_magnitude_heatmap_000000061",
+        "scene": "Scene02",
+        "variation": "fog",
+        "split": "validation",
+        "start": 0,
+        "input_last": 80,
+        "target_last": 79,
+        "source_sample_id": "Scene02/fog/Camera_0/00000-00080",
+        "leakage_group": "vkitti-2.0.3:Scene02"
+      },
+      "geometry_sha256": "628b5ba6d0354aa1b84ea9a672f775392103cf00f3cd25e98dd3e989edc23bc5",
+      "status": "FAIL",
+      "tested_transitions": 62,
+      "minimum_static_cold_fraction": 0.9534820055450136,
+      "minimum_static_pixels": 372587,
+      "minimum_valid_pixels": 377508,
+      "first_failure": {
+        "source_frame": 61,
+        "static_cold_fraction": 0.9534820055450136,
+        "static_pixels": 372587,
+        "valid_pixels": 377508,
+        "reason": "inconsistent-background-motion"
+      }
+    },
+    {
+      "candidate": {
+        "sample_id": "Task_574_vkitti2_monocular_world_motion_magnitude_heatmap_000000062",
+        "scene": "Scene02",
+        "variation": "fog",
+        "split": "validation",
+        "start": 81,
+        "input_last": 161,
+        "target_last": 160,
+        "source_sample_id": "Scene02/fog/Camera_0/00081-00161",
+        "leakage_group": "vkitti-2.0.3:Scene02"
+      },
+      "geometry_sha256": "8d7d8ab755e48700136516c79729945d1f731e023988815bd1065e111810ef73",
+      "status": "PASS",
+      "tested_transitions": 80,
+      "minimum_static_cold_fraction": 0.997654499209459,
+      "minimum_static_pixels": 307135,
+      "minimum_valid_pixels": 371526,
+      "first_failure": null
+    },
+    {
+      "candidate": {
+        "sample_id": "Task_574_vkitti2_monocular_world_motion_magnitude_heatmap_000000063",
+        "scene": "Scene02",
+        "variation": "morning",
+        "split": "validation",
+        "start": 0,
+        "input_last": 80,
+        "target_last": 79,
+        "source_sample_id": "Scene02/morning/Camera_0/00000-00080",
+        "leakage_group": "vkitti-2.0.3:Scene02"
+      },
+      "geometry_sha256": "f28b74e2f10ed3a4bc0e5861025198fca09a7d50efdc039f382adac944d3181e",
+      "status": "FAIL",
+      "tested_transitions": 62,
+      "minimum_static_cold_fraction": 0.9529803786499593,
+      "minimum_static_pixels": 365826,
+      "minimum_valid_pixels": 370747,
+      "first_failure": {
+        "source_frame": 61,
+        "static_cold_fraction": 0.9529803786499593,
+        "static_pixels": 365826,
+        "valid_pixels": 370747,
+        "reason": "inconsistent-background-motion"
+      }
+    },
+    {
+      "candidate": {
+        "sample_id": "Task_574_vkitti2_monocular_world_motion_magnitude_heatmap_000000064",
+        "scene": "Scene02",
+        "variation": "morning",
+        "split": "validation",
+        "start": 81,
+        "input_last": 161,
+        "target_last": 160,
+        "source_sample_id": "Scene02/morning/Camera_0/00081-00161",
+        "leakage_group": "vkitti-2.0.3:Scene02"
+      },
+      "geometry_sha256": "d453e4ccc3fab33ecce28ff1d400de7b9a267ecaae607fce004b5f19caff74b0",
+      "status": "PASS",
+      "tested_transitions": 80,
+      "minimum_static_cold_fraction": 0.9975821981918801,
+      "minimum_static_pixels": 297045,
+      "minimum_valid_pixels": 361248,
+      "first_failure": null
+    },
+    {
+      "candidate": {
+        "sample_id": "Task_574_vkitti2_monocular_world_motion_magnitude_heatmap_000000065",
+        "scene": "Scene02",
+        "variation": "overcast",
+        "split": "validation",
+        "start": 0,
+        "input_last": 80,
+        "target_last": 79,
+        "source_sample_id": "Scene02/overcast/Camera_0/00000-00080",
+        "leakage_group": "vkitti-2.0.3:Scene02"
+      },
+      "geometry_sha256": "628b5ba6d0354aa1b84ea9a672f775392103cf00f3cd25e98dd3e989edc23bc5",
+      "status": "FAIL",
+      "tested_transitions": 62,
+      "minimum_static_cold_fraction": 0.9534820055450136,
+      "minimum_static_pixels": 372587,
+      "minimum_valid_pixels": 377508,
+      "first_failure": {
+        "source_frame": 61,
+        "static_cold_fraction": 0.9534820055450136,
+        "static_pixels": 372587,
+        "valid_pixels": 377508,
+        "reason": "inconsistent-background-motion"
+      }
+    },
+    {
+      "candidate": {
+        "sample_id": "Task_574_vkitti2_monocular_world_motion_magnitude_heatmap_000000066",
+        "scene": "Scene02",
+        "variation": "overcast",
+        "split": "validation",
+        "start": 81,
+        "input_last": 161,
+        "target_last": 160,
+        "source_sample_id": "Scene02/overcast/Camera_0/00081-00161",
+        "leakage_group": "vkitti-2.0.3:Scene02"
+      },
+      "geometry_sha256": "8d7d8ab755e48700136516c79729945d1f731e023988815bd1065e111810ef73",
+      "status": "PASS",
+      "tested_transitions": 80,
+      "minimum_static_cold_fraction": 0.997654499209459,
+      "minimum_static_pixels": 307135,
+      "minimum_valid_pixels": 371526,
+      "first_failure": null
+    },
+    {
+      "candidate": {
+        "sample_id": "Task_574_vkitti2_monocular_world_motion_magnitude_heatmap_000000067",
+        "scene": "Scene02",
+        "variation": "rain",
+        "split": "validation",
+        "start": 0,
+        "input_last": 80,
+        "target_last": 79,
+        "source_sample_id": "Scene02/rain/Camera_0/00000-00080",
+        "leakage_group": "vkitti-2.0.3:Scene02"
+      },
+      "geometry_sha256": "628b5ba6d0354aa1b84ea9a672f775392103cf00f3cd25e98dd3e989edc23bc5",
+      "status": "FAIL",
+      "tested_transitions": 62,
+      "minimum_static_cold_fraction": 0.9534820055450136,
+      "minimum_static_pixels": 372587,
+      "minimum_valid_pixels": 377508,
+      "first_failure": {
+        "source_frame": 61,
+        "static_cold_fraction": 0.9534820055450136,
+        "static_pixels": 372587,
+        "valid_pixels": 377508,
+        "reason": "inconsistent-background-motion"
+      }
+    },
+    {
+      "candidate": {
+        "sample_id": "Task_574_vkitti2_monocular_world_motion_magnitude_heatmap_000000068",
+        "scene": "Scene02",
+        "variation": "rain",
+        "split": "validation",
+        "start": 81,
+        "input_last": 161,
+        "target_last": 160,
+        "source_sample_id": "Scene02/rain/Camera_0/00081-00161",
+        "leakage_group": "vkitti-2.0.3:Scene02"
+      },
+      "geometry_sha256": "8d7d8ab755e48700136516c79729945d1f731e023988815bd1065e111810ef73",
+      "status": "PASS",
+      "tested_transitions": 80,
+      "minimum_static_cold_fraction": 0.997654499209459,
+      "minimum_static_pixels": 307135,
+      "minimum_valid_pixels": 371526,
+      "first_failure": null
+    },
+    {
+      "candidate": {
+        "sample_id": "Task_574_vkitti2_monocular_world_motion_magnitude_heatmap_000000069",
+        "scene": "Scene02",
+        "variation": "sunset",
+        "split": "validation",
+        "start": 0,
+        "input_last": 80,
+        "target_last": 79,
+        "source_sample_id": "Scene02/sunset/Camera_0/00000-00080",
+        "leakage_group": "vkitti-2.0.3:Scene02"
+      },
+      "geometry_sha256": "f28b74e2f10ed3a4bc0e5861025198fca09a7d50efdc039f382adac944d3181e",
+      "status": "FAIL",
+      "tested_transitions": 62,
+      "minimum_static_cold_fraction": 0.9529803786499593,
+      "minimum_static_pixels": 365826,
+      "minimum_valid_pixels": 370747,
+      "first_failure": {
+        "source_frame": 61,
+        "static_cold_fraction": 0.9529803786499593,
+        "static_pixels": 365826,
+        "valid_pixels": 370747,
+        "reason": "inconsistent-background-motion"
+      }
+    },
+    {
+      "candidate": {
+        "sample_id": "Task_574_vkitti2_monocular_world_motion_magnitude_heatmap_000000070",
+        "scene": "Scene02",
+        "variation": "sunset",
+        "split": "validation",
+        "start": 81,
+        "input_last": 161,
+        "target_last": 160,
+        "source_sample_id": "Scene02/sunset/Camera_0/00081-00161",
+        "leakage_group": "vkitti-2.0.3:Scene02"
+      },
+      "geometry_sha256": "d453e4ccc3fab33ecce28ff1d400de7b9a267ecaae607fce004b5f19caff74b0",
+      "status": "PASS",
+      "tested_transitions": 80,
+      "minimum_static_cold_fraction": 0.9975821981918801,
+      "minimum_static_pixels": 297045,
+      "minimum_valid_pixels": 361248,
+      "first_failure": null
+    },
+    {
+      "candidate": {
+        "sample_id": "Task_574_vkitti2_monocular_world_motion_magnitude_heatmap_000000071",
+        "scene": "Scene06",
+        "variation": "15-deg-left",
+        "split": "test",
+        "start": 0,
+        "input_last": 80,
+        "target_last": 79,
+        "source_sample_id": "Scene06/15-deg-left/Camera_0/00000-00080",
+        "leakage_group": "vkitti-2.0.3:Scene06"
+      },
+      "geometry_sha256": "d111655b626378f98e2772a6c9348b4129003ab68517aa84f9874c70bb7a9085",
+      "status": "PASS",
+      "tested_transitions": 80,
+      "minimum_static_cold_fraction": 0.999930709534368,
+      "minimum_static_pixels": 297663,
+      "minimum_valid_pixels": 325478,
+      "first_failure": null
+    },
+    {
+      "candidate": {
+        "sample_id": "Task_574_vkitti2_monocular_world_motion_magnitude_heatmap_000000072",
+        "scene": "Scene06",
+        "variation": "15-deg-left",
+        "split": "test",
+        "start": 81,
+        "input_last": 161,
+        "target_last": 160,
+        "source_sample_id": "Scene06/15-deg-left/Camera_0/00081-00161",
+        "leakage_group": "vkitti-2.0.3:Scene06"
+      },
+      "geometry_sha256": "ee0c021df9770cbe05734bff17fa8580358cd93522339091475a9a76ec197db5",
+      "status": "PASS",
+      "tested_transitions": 80,
+      "minimum_static_cold_fraction": 0.9999155835649933,
+      "minimum_static_pixels": 326352,
+      "minimum_valid_pixels": 375592,
+      "first_failure": null
+    },
+    {
+      "candidate": {
+        "sample_id": "Task_574_vkitti2_monocular_world_motion_magnitude_heatmap_000000073",
+        "scene": "Scene06",
+        "variation": "15-deg-left",
+        "split": "test",
+        "start": 162,
+        "input_last": 242,
+        "target_last": 241,
+        "source_sample_id": "Scene06/15-deg-left/Camera_0/00162-00242",
+        "leakage_group": "vkitti-2.0.3:Scene06"
+      },
+      "geometry_sha256": "45640b834c2c7d142f69ed2818e4e2d8530f8dede2877015f415e07ccba7d335",
+      "status": "PASS",
+      "tested_transitions": 80,
+      "minimum_static_cold_fraction": 0.9998073578595318,
+      "minimum_static_pixels": 361155,
+      "minimum_valid_pixels": 363674,
+      "first_failure": null
+    },
+    {
+      "candidate": {
+        "sample_id": "Task_574_vkitti2_monocular_world_motion_magnitude_heatmap_000000074",
+        "scene": "Scene06",
+        "variation": "15-deg-right",
+        "split": "test",
+        "start": 0,
+        "input_last": 80,
+        "target_last": 79,
+        "source_sample_id": "Scene06/15-deg-right/Camera_0/00000-00080",
+        "leakage_group": "vkitti-2.0.3:Scene06"
+      },
+      "geometry_sha256": "55140ef838dd0985b06d1a590faeb38941194d71820707ac1580d2fd34e49523",
+      "status": "FAIL",
+      "tested_transitions": 4,
+      "minimum_static_cold_fraction": 0.9927489486792145,
+      "minimum_static_pixels": 360357,
+      "minimum_valid_pixels": 379917,
+      "first_failure": {
+        "source_frame": 3,
+        "static_cold_fraction": 0.9927489486792145,
+        "static_pixels": 367395,
+        "valid_pixels": 379917,
+        "reason": "inconsistent-background-motion"
+      }
+    },
+    {
+      "candidate": {
+        "sample_id": "Task_574_vkitti2_monocular_world_motion_magnitude_heatmap_000000075",
+        "scene": "Scene06",
+        "variation": "15-deg-right",
+        "split": "test",
+        "start": 81,
+        "input_last": 161,
+        "target_last": 160,
+        "source_sample_id": "Scene06/15-deg-right/Camera_0/00081-00161",
+        "leakage_group": "vkitti-2.0.3:Scene06"
+      },
+      "geometry_sha256": "fc67cd615363cf10dee4dd1c170e1484e26d8644c5a4ce6dbe61313c7b2eeb22",
+      "status": "FAIL",
+      "tested_transitions": 4,
+      "minimum_static_cold_fraction": 0.8959346763464301,
+      "minimum_static_pixels": 317046,
+      "minimum_valid_pixels": 379911,
+      "first_failure": {
+        "source_frame": 84,
+        "static_cold_fraction": 0.8959346763464301,
+        "static_pixels": 338989,
+        "valid_pixels": 380005,
+        "reason": "inconsistent-background-motion"
+      }
+    },
+    {
+      "candidate": {
+        "sample_id": "Task_574_vkitti2_monocular_world_motion_magnitude_heatmap_000000076",
+        "scene": "Scene06",
+        "variation": "15-deg-right",
+        "split": "test",
+        "start": 162,
+        "input_last": 242,
+        "target_last": 241,
+        "source_sample_id": "Scene06/15-deg-right/Camera_0/00162-00242",
+        "leakage_group": "vkitti-2.0.3:Scene06"
+      },
+      "geometry_sha256": "49efbe15f228f88cf2c4e85aa7408ca17aa7bac0e484c099178bbaf7a0fb39ac",
+      "status": "PASS",
+      "tested_transitions": 80,
+      "minimum_static_cold_fraction": 0.9997250379394766,
+      "minimum_static_pixels": 357719,
+      "minimum_valid_pixels": 359472,
+      "first_failure": null
+    },
+    {
+      "candidate": {
+        "sample_id": "Task_574_vkitti2_monocular_world_motion_magnitude_heatmap_000000077",
+        "scene": "Scene06",
+        "variation": "30-deg-left",
+        "split": "test",
+        "start": 0,
+        "input_last": 80,
+        "target_last": 79,
+        "source_sample_id": "Scene06/30-deg-left/Camera_0/00000-00080",
+        "leakage_group": "vkitti-2.0.3:Scene06"
+      },
+      "geometry_sha256": "780f78340ffc9092559d580fcf820d694ce089e723cd092a4d70e67c08eafa40",
+      "status": "PASS",
+      "tested_transitions": 80,
+      "minimum_static_cold_fraction": 0.9999848592668857,
+      "minimum_static_pixels": 311302,
+      "minimum_valid_pixels": 312854,
+      "first_failure": null
+    },
+    {
+      "candidate": {
+        "sample_id": "Task_574_vkitti2_monocular_world_motion_magnitude_heatmap_000000078",
+        "scene": "Scene06",
+        "variation": "30-deg-left",
+        "split": "test",
+        "start": 81,
+        "input_last": 161,
+        "target_last": 160,
+        "source_sample_id": "Scene06/30-deg-left/Camera_0/00081-00161",
+        "leakage_group": "vkitti-2.0.3:Scene06"
+      },
+      "geometry_sha256": "d3515bbcb9738059f0bd5bc947a3a2dea7afdcbf6f5914c6f75a15fdbd12c1d0",
+      "status": "PASS",
+      "tested_transitions": 80,
+      "minimum_static_cold_fraction": 0.9999970550123689,
+      "minimum_static_pixels": 339265,
+      "minimum_valid_pixels": 351022,
+      "first_failure": null
+    },
+    {
+      "candidate": {
+        "sample_id": "Task_574_vkitti2_monocular_world_motion_magnitude_heatmap_000000079",
+        "scene": "Scene06",
+        "variation": "30-deg-left",
+        "split": "test",
+        "start": 162,
+        "input_last": 242,
+        "target_last": 241,
+        "source_sample_id": "Scene06/30-deg-left/Camera_0/00162-00242",
+        "leakage_group": "vkitti-2.0.3:Scene06"
+      },
+      "geometry_sha256": "475d808731c46846879e493151c35acac131f1263f32794739c4a76772e1ee66",
+      "status": "PASS",
+      "tested_transitions": 80,
+      "minimum_static_cold_fraction": 0.9997304427621014,
+      "minimum_static_pixels": 336793,
+      "minimum_valid_pixels": 338508,
+      "first_failure": null
+    },
+    {
+      "candidate": {
+        "sample_id": "Task_574_vkitti2_monocular_world_motion_magnitude_heatmap_000000080",
+        "scene": "Scene06",
+        "variation": "30-deg-right",
+        "split": "test",
+        "start": 0,
+        "input_last": 80,
+        "target_last": 79,
+        "source_sample_id": "Scene06/30-deg-right/Camera_0/00000-00080",
+        "leakage_group": "vkitti-2.0.3:Scene06"
+      },
+      "geometry_sha256": "fda1a4deb5431af7460bf26eee6409c0d21c9f7f1b14f8c549ccdbdee9d607e4",
+      "status": "FAIL",
+      "tested_transitions": 4,
+      "minimum_static_cold_fraction": 0.9946879866983732,
+      "minimum_static_pixels": 365358,
+      "minimum_valid_pixels": 370471,
+      "first_failure": {
+        "source_frame": 3,
+        "static_cold_fraction": 0.9946879866983732,
+        "static_pixels": 370481,
+        "valid_pixels": 370481,
+        "reason": "inconsistent-background-motion"
+      }
+    },
+    {
+      "candidate": {
+        "sample_id": "Task_574_vkitti2_monocular_world_motion_magnitude_heatmap_000000081",
+        "scene": "Scene06",
+        "variation": "30-deg-right",
+        "split": "test",
+        "start": 81,
+        "input_last": 161,
+        "target_last": 160,
+        "source_sample_id": "Scene06/30-deg-right/Camera_0/00081-00161",
+        "leakage_group": "vkitti-2.0.3:Scene06"
+      },
+      "geometry_sha256": "ed03852ec958e67ef83070536572387e37cf6c90335e4a47cf685c5365bd92fe",
+      "status": "FAIL",
+      "tested_transitions": 4,
+      "minimum_static_cold_fraction": 0.7576404149455787,
+      "minimum_static_pixels": 310804,
+      "minimum_valid_pixels": 370496,
+      "first_failure": {
+        "source_frame": 84,
+        "static_cold_fraction": 0.7576404149455787,
+        "static_pixels": 329007,
+        "valid_pixels": 370507,
+        "reason": "inconsistent-background-motion"
+      }
+    },
+    {
+      "candidate": {
+        "sample_id": "Task_574_vkitti2_monocular_world_motion_magnitude_heatmap_000000082",
+        "scene": "Scene06",
+        "variation": "30-deg-right",
+        "split": "test",
+        "start": 162,
+        "input_last": 242,
+        "target_last": 241,
+        "source_sample_id": "Scene06/30-deg-right/Camera_0/00162-00242",
+        "leakage_group": "vkitti-2.0.3:Scene06"
+      },
+      "geometry_sha256": "93ba514948c37c932a5ff88857daceb02fc72f64a07a951013abe1405e3398be",
+      "status": "PASS",
+      "tested_transitions": 80,
+      "minimum_static_cold_fraction": 0.9995220196840985,
+      "minimum_static_pixels": 352688,
+      "minimum_valid_pixels": 353128,
+      "first_failure": null
+    },
+    {
+      "candidate": {
+        "sample_id": "Task_574_vkitti2_monocular_world_motion_magnitude_heatmap_000000083",
+        "scene": "Scene06",
+        "variation": "clone",
+        "split": "test",
+        "start": 0,
+        "input_last": 80,
+        "target_last": 79,
+        "source_sample_id": "Scene06/clone/Camera_0/00000-00080",
+        "leakage_group": "vkitti-2.0.3:Scene06"
+      },
+      "geometry_sha256": "6b1b2c27ecfae2599de6121ffb06376a4390b38c531b579f0aa6df8f64322543",
+      "status": "PASS",
+      "tested_transitions": 80,
+      "minimum_static_cold_fraction": 0.9951174139421152,
+      "minimum_static_pixels": 282575,
+      "minimum_valid_pixels": 356682,
+      "first_failure": null
+    },
+    {
+      "candidate": {
+        "sample_id": "Task_574_vkitti2_monocular_world_motion_magnitude_heatmap_000000084",
+        "scene": "Scene06",
+        "variation": "clone",
+        "split": "test",
+        "start": 81,
+        "input_last": 161,
+        "target_last": 160,
+        "source_sample_id": "Scene06/clone/Camera_0/00081-00161",
+        "leakage_group": "vkitti-2.0.3:Scene06"
+      },
+      "geometry_sha256": "864d711b16d52785d2d98bdbf87fe2d753aedefd2cc23ab724e1e8eb4162e17c",
+      "status": "FAIL",
+      "tested_transitions": 4,
+      "minimum_static_cold_fraction": 0.9876362247745498,
+      "minimum_static_pixels": 307134,
+      "minimum_valid_pixels": 391124,
+      "first_failure": {
+        "source_frame": 84,
+        "static_cold_fraction": 0.9876362247745498,
+        "static_pixels": 340430,
+        "valid_pixels": 391210,
+        "reason": "inconsistent-background-motion"
+      }
+    },
+    {
+      "candidate": {
+        "sample_id": "Task_574_vkitti2_monocular_world_motion_magnitude_heatmap_000000085",
+        "scene": "Scene06",
+        "variation": "clone",
+        "split": "test",
+        "start": 162,
+        "input_last": 242,
+        "target_last": 241,
+        "source_sample_id": "Scene06/clone/Camera_0/00162-00242",
+        "leakage_group": "vkitti-2.0.3:Scene06"
+      },
+      "geometry_sha256": "3fe02d632bd00791b2fe616af3a87c7debb73efb18b45173f74ad8d130a63c5a",
+      "status": "PASS",
+      "tested_transitions": 80,
+      "minimum_static_cold_fraction": 0.9998049060982247,
+      "minimum_static_pixels": 373973,
+      "minimum_valid_pixels": 377126,
+      "first_failure": null
+    },
+    {
+      "candidate": {
+        "sample_id": "Task_574_vkitti2_monocular_world_motion_magnitude_heatmap_000000086",
+        "scene": "Scene06",
+        "variation": "fog",
+        "split": "test",
+        "start": 0,
+        "input_last": 80,
+        "target_last": 79,
+        "source_sample_id": "Scene06/fog/Camera_0/00000-00080",
+        "leakage_group": "vkitti-2.0.3:Scene06"
+      },
+      "geometry_sha256": "068c1a22ef3a935bd28f4a857b9aba4373e592cc9fbdea52c7714076c1fde4c1",
+      "status": "PASS",
+      "tested_transitions": 80,
+      "minimum_static_cold_fraction": 0.9951174139421152,
+      "minimum_static_pixels": 282575,
+      "minimum_valid_pixels": 356682,
+      "first_failure": null
+    },
+    {
+      "candidate": {
+        "sample_id": "Task_574_vkitti2_monocular_world_motion_magnitude_heatmap_000000087",
+        "scene": "Scene06",
+        "variation": "fog",
+        "split": "test",
+        "start": 81,
+        "input_last": 161,
+        "target_last": 160,
+        "source_sample_id": "Scene06/fog/Camera_0/00081-00161",
+        "leakage_group": "vkitti-2.0.3:Scene06"
+      },
+      "geometry_sha256": "5a453d4d5864a17aad4051354de3528e34a4acaf4cb0cfdfa41af9fab0492570",
+      "status": "FAIL",
+      "tested_transitions": 4,
+      "minimum_static_cold_fraction": 0.9876362247745498,
+      "minimum_static_pixels": 307134,
+      "minimum_valid_pixels": 391124,
+      "first_failure": {
+        "source_frame": 84,
+        "static_cold_fraction": 0.9876362247745498,
+        "static_pixels": 340430,
+        "valid_pixels": 391210,
+        "reason": "inconsistent-background-motion"
+      }
+    },
+    {
+      "candidate": {
+        "sample_id": "Task_574_vkitti2_monocular_world_motion_magnitude_heatmap_000000088",
+        "scene": "Scene06",
+        "variation": "fog",
+        "split": "test",
+        "start": 162,
+        "input_last": 242,
+        "target_last": 241,
+        "source_sample_id": "Scene06/fog/Camera_0/00162-00242",
+        "leakage_group": "vkitti-2.0.3:Scene06"
+      },
+      "geometry_sha256": "924291b49c832ea2857807c6a85b4c6610307c0af3a94ccddd29a631a088353a",
+      "status": "PASS",
+      "tested_transitions": 80,
+      "minimum_static_cold_fraction": 0.9998049060982247,
+      "minimum_static_pixels": 373973,
+      "minimum_valid_pixels": 377126,
+      "first_failure": null
+    },
+    {
+      "candidate": {
+        "sample_id": "Task_574_vkitti2_monocular_world_motion_magnitude_heatmap_000000089",
+        "scene": "Scene06",
+        "variation": "morning",
+        "split": "test",
+        "start": 0,
+        "input_last": 80,
+        "target_last": 79,
+        "source_sample_id": "Scene06/morning/Camera_0/00000-00080",
+        "leakage_group": "vkitti-2.0.3:Scene06"
+      },
+      "geometry_sha256": "207848e1d76b5829011d4fa78268d2cf9af8bde77425f31571fac029f4609652",
+      "status": "PASS",
+      "tested_transitions": 80,
+      "minimum_static_cold_fraction": 0.9951174139421152,
+      "minimum_static_pixels": 282575,
+      "minimum_valid_pixels": 356682,
+      "first_failure": null
+    },
+    {
+      "candidate": {
+        "sample_id": "Task_574_vkitti2_monocular_world_motion_magnitude_heatmap_000000090",
+        "scene": "Scene06",
+        "variation": "morning",
+        "split": "test",
+        "start": 81,
+        "input_last": 161,
+        "target_last": 160,
+        "source_sample_id": "Scene06/morning/Camera_0/00081-00161",
+        "leakage_group": "vkitti-2.0.3:Scene06"
+      },
+      "geometry_sha256": "864d711b16d52785d2d98bdbf87fe2d753aedefd2cc23ab724e1e8eb4162e17c",
+      "status": "FAIL",
+      "tested_transitions": 4,
+      "minimum_static_cold_fraction": 0.9876362247745498,
+      "minimum_static_pixels": 307134,
+      "minimum_valid_pixels": 391124,
+      "first_failure": {
+        "source_frame": 84,
+        "static_cold_fraction": 0.9876362247745498,
+        "static_pixels": 340430,
+        "valid_pixels": 391210,
+        "reason": "inconsistent-background-motion"
+      }
+    },
+    {
+      "candidate": {
+        "sample_id": "Task_574_vkitti2_monocular_world_motion_magnitude_heatmap_000000091",
+        "scene": "Scene06",
+        "variation": "morning",
+        "split": "test",
+        "start": 162,
+        "input_last": 242,
+        "target_last": 241,
+        "source_sample_id": "Scene06/morning/Camera_0/00162-00242",
+        "leakage_group": "vkitti-2.0.3:Scene06"
+      },
+      "geometry_sha256": "3fe02d632bd00791b2fe616af3a87c7debb73efb18b45173f74ad8d130a63c5a",
+      "status": "PASS",
+      "tested_transitions": 80,
+      "minimum_static_cold_fraction": 0.9998049060982247,
+      "minimum_static_pixels": 373973,
+      "minimum_valid_pixels": 377126,
+      "first_failure": null
+    },
+    {
+      "candidate": {
+        "sample_id": "Task_574_vkitti2_monocular_world_motion_magnitude_heatmap_000000092",
+        "scene": "Scene06",
+        "variation": "overcast",
+        "split": "test",
+        "start": 0,
+        "input_last": 80,
+        "target_last": 79,
+        "source_sample_id": "Scene06/overcast/Camera_0/00000-00080",
+        "leakage_group": "vkitti-2.0.3:Scene06"
+      },
+      "geometry_sha256": "068c1a22ef3a935bd28f4a857b9aba4373e592cc9fbdea52c7714076c1fde4c1",
+      "status": "PASS",
+      "tested_transitions": 80,
+      "minimum_static_cold_fraction": 0.9951174139421152,
+      "minimum_static_pixels": 282575,
+      "minimum_valid_pixels": 356682,
+      "first_failure": null
+    },
+    {
+      "candidate": {
+        "sample_id": "Task_574_vkitti2_monocular_world_motion_magnitude_heatmap_000000093",
+        "scene": "Scene06",
+        "variation": "overcast",
+        "split": "test",
+        "start": 81,
+        "input_last": 161,
+        "target_last": 160,
+        "source_sample_id": "Scene06/overcast/Camera_0/00081-00161",
+        "leakage_group": "vkitti-2.0.3:Scene06"
+      },
+      "geometry_sha256": "5a453d4d5864a17aad4051354de3528e34a4acaf4cb0cfdfa41af9fab0492570",
+      "status": "FAIL",
+      "tested_transitions": 4,
+      "minimum_static_cold_fraction": 0.9876362247745498,
+      "minimum_static_pixels": 307134,
+      "minimum_valid_pixels": 391124,
+      "first_failure": {
+        "source_frame": 84,
+        "static_cold_fraction": 0.9876362247745498,
+        "static_pixels": 340430,
+        "valid_pixels": 391210,
+        "reason": "inconsistent-background-motion"
+      }
+    },
+    {
+      "candidate": {
+        "sample_id": "Task_574_vkitti2_monocular_world_motion_magnitude_heatmap_000000094",
+        "scene": "Scene06",
+        "variation": "overcast",
+        "split": "test",
+        "start": 162,
+        "input_last": 242,
+        "target_last": 241,
+        "source_sample_id": "Scene06/overcast/Camera_0/00162-00242",
+        "leakage_group": "vkitti-2.0.3:Scene06"
+      },
+      "geometry_sha256": "924291b49c832ea2857807c6a85b4c6610307c0af3a94ccddd29a631a088353a",
+      "status": "PASS",
+      "tested_transitions": 80,
+      "minimum_static_cold_fraction": 0.9998049060982247,
+      "minimum_static_pixels": 373973,
+      "minimum_valid_pixels": 377126,
+      "first_failure": null
+    },
+    {
+      "candidate": {
+        "sample_id": "Task_574_vkitti2_monocular_world_motion_magnitude_heatmap_000000095",
+        "scene": "Scene06",
+        "variation": "rain",
+        "split": "test",
+        "start": 0,
+        "input_last": 80,
+        "target_last": 79,
+        "source_sample_id": "Scene06/rain/Camera_0/00000-00080",
+        "leakage_group": "vkitti-2.0.3:Scene06"
+      },
+      "geometry_sha256": "068c1a22ef3a935bd28f4a857b9aba4373e592cc9fbdea52c7714076c1fde4c1",
+      "status": "PASS",
+      "tested_transitions": 80,
+      "minimum_static_cold_fraction": 0.9951174139421152,
+      "minimum_static_pixels": 282575,
+      "minimum_valid_pixels": 356682,
+      "first_failure": null
+    },
+    {
+      "candidate": {
+        "sample_id": "Task_574_vkitti2_monocular_world_motion_magnitude_heatmap_000000096",
+        "scene": "Scene06",
+        "variation": "rain",
+        "split": "test",
+        "start": 81,
+        "input_last": 161,
+        "target_last": 160,
+        "source_sample_id": "Scene06/rain/Camera_0/00081-00161",
+        "leakage_group": "vkitti-2.0.3:Scene06"
+      },
+      "geometry_sha256": "5a453d4d5864a17aad4051354de3528e34a4acaf4cb0cfdfa41af9fab0492570",
+      "status": "FAIL",
+      "tested_transitions": 4,
+      "minimum_static_cold_fraction": 0.9876362247745498,
+      "minimum_static_pixels": 307134,
+      "minimum_valid_pixels": 391124,
+      "first_failure": {
+        "source_frame": 84,
+        "static_cold_fraction": 0.9876362247745498,
+        "static_pixels": 340430,
+        "valid_pixels": 391210,
+        "reason": "inconsistent-background-motion"
+      }
+    },
+    {
+      "candidate": {
+        "sample_id": "Task_574_vkitti2_monocular_world_motion_magnitude_heatmap_000000097",
+        "scene": "Scene06",
+        "variation": "rain",
+        "split": "test",
+        "start": 162,
+        "input_last": 242,
+        "target_last": 241,
+        "source_sample_id": "Scene06/rain/Camera_0/00162-00242",
+        "leakage_group": "vkitti-2.0.3:Scene06"
+      },
+      "geometry_sha256": "924291b49c832ea2857807c6a85b4c6610307c0af3a94ccddd29a631a088353a",
+      "status": "PASS",
+      "tested_transitions": 80,
+      "minimum_static_cold_fraction": 0.9998049060982247,
+      "minimum_static_pixels": 373973,
+      "minimum_valid_pixels": 377126,
+      "first_failure": null
+    },
+    {
+      "candidate": {
+        "sample_id": "Task_574_vkitti2_monocular_world_motion_magnitude_heatmap_000000098",
+        "scene": "Scene06",
+        "variation": "sunset",
+        "split": "test",
+        "start": 0,
+        "input_last": 80,
+        "target_last": 79,
+        "source_sample_id": "Scene06/sunset/Camera_0/00000-00080",
+        "leakage_group": "vkitti-2.0.3:Scene06"
+      },
+      "geometry_sha256": "207848e1d76b5829011d4fa78268d2cf9af8bde77425f31571fac029f4609652",
+      "status": "PASS",
+      "tested_transitions": 80,
+      "minimum_static_cold_fraction": 0.9951174139421152,
+      "minimum_static_pixels": 282575,
+      "minimum_valid_pixels": 356682,
+      "first_failure": null
+    },
+    {
+      "candidate": {
+        "sample_id": "Task_574_vkitti2_monocular_world_motion_magnitude_heatmap_000000099",
+        "scene": "Scene06",
+        "variation": "sunset",
+        "split": "test",
+        "start": 81,
+        "input_last": 161,
+        "target_last": 160,
+        "source_sample_id": "Scene06/sunset/Camera_0/00081-00161",
+        "leakage_group": "vkitti-2.0.3:Scene06"
+      },
+      "geometry_sha256": "e945697eb2fd2d2a8723238c4c4c6ecbfc4d8d62414d7b70d8f2f336cb19ad8f",
+      "status": "FAIL",
+      "tested_transitions": 4,
+      "minimum_static_cold_fraction": 0.9876362247745498,
+      "minimum_static_pixels": 307134,
+      "minimum_valid_pixels": 391124,
+      "first_failure": {
+        "source_frame": 84,
+        "static_cold_fraction": 0.9876362247745498,
+        "static_pixels": 340430,
+        "valid_pixels": 391210,
+        "reason": "inconsistent-background-motion"
+      }
+    },
+    {
+      "candidate": {
+        "sample_id": "Task_574_vkitti2_monocular_world_motion_magnitude_heatmap_000000100",
+        "scene": "Scene06",
+        "variation": "sunset",
+        "split": "test",
+        "start": 162,
+        "input_last": 242,
+        "target_last": 241,
+        "source_sample_id": "Scene06/sunset/Camera_0/00162-00242",
+        "leakage_group": "vkitti-2.0.3:Scene06"
+      },
+      "geometry_sha256": "3fe02d632bd00791b2fe616af3a87c7debb73efb18b45173f74ad8d130a63c5a",
+      "status": "PASS",
+      "tested_transitions": 80,
+      "minimum_static_cold_fraction": 0.9998049060982247,
+      "minimum_static_pixels": 373973,
+      "minimum_valid_pixels": 377126,
+      "first_failure": null
+    },
+    {
+      "candidate": {
+        "sample_id": "Task_574_vkitti2_monocular_world_motion_magnitude_heatmap_000000101",
+        "scene": "Scene18",
+        "variation": "15-deg-left",
+        "split": "train",
+        "start": 0,
+        "input_last": 80,
+        "target_last": 79,
+        "source_sample_id": "Scene18/15-deg-left/Camera_0/00000-00080",
+        "leakage_group": "vkitti-2.0.3:Scene18"
+      },
+      "geometry_sha256": "4dde49c36fb008ac9ff97ed2f15c84309c41826dad89c3bd7c01a74622644b41",
+      "status": "PASS",
+      "tested_transitions": 80,
+      "minimum_static_cold_fraction": 0.998213051157727,
+      "minimum_static_pixels": 384533,
+      "minimum_valid_pixels": 432916,
+      "first_failure": null
+    },
+    {
+      "candidate": {
+        "sample_id": "Task_574_vkitti2_monocular_world_motion_magnitude_heatmap_000000102",
+        "scene": "Scene18",
+        "variation": "15-deg-left",
+        "split": "train",
+        "start": 81,
+        "input_last": 161,
+        "target_last": 160,
+        "source_sample_id": "Scene18/15-deg-left/Camera_0/00081-00161",
+        "leakage_group": "vkitti-2.0.3:Scene18"
+      },
+      "geometry_sha256": "eef3e7f4d7baf3a1aafeff4843c3877df8452813f868339d93af33f90d90db6e",
+      "status": "PASS",
+      "tested_transitions": 80,
+      "minimum_static_cold_fraction": 0.9985076637125232,
+      "minimum_static_pixels": 358265,
+      "minimum_valid_pixels": 430554,
+      "first_failure": null
+    },
+    {
+      "candidate": {
+        "sample_id": "Task_574_vkitti2_monocular_world_motion_magnitude_heatmap_000000103",
+        "scene": "Scene18",
+        "variation": "15-deg-left",
+        "split": "train",
+        "start": 162,
+        "input_last": 242,
+        "target_last": 241,
+        "source_sample_id": "Scene18/15-deg-left/Camera_0/00162-00242",
+        "leakage_group": "vkitti-2.0.3:Scene18"
+      },
+      "geometry_sha256": "dae772a33b51ef70b670e20d9ffc7449e22446d0a8d9993d9ed7e417140e2baa",
+      "status": "PASS",
+      "tested_transitions": 80,
+      "minimum_static_cold_fraction": 0.9977998743576049,
+      "minimum_static_pixels": 330941,
+      "minimum_valid_pixels": 431951,
+      "first_failure": null
+    },
+    {
+      "candidate": {
+        "sample_id": "Task_574_vkitti2_monocular_world_motion_magnitude_heatmap_000000104",
+        "scene": "Scene18",
+        "variation": "15-deg-left",
+        "split": "train",
+        "start": 243,
+        "input_last": 323,
+        "target_last": 322,
+        "source_sample_id": "Scene18/15-deg-left/Camera_0/00243-00323",
+        "leakage_group": "vkitti-2.0.3:Scene18"
+      },
+      "geometry_sha256": "2ed89563e944522213e195fcba5b0404cd888ab63438b88063dfd239849e8340",
+      "status": "PASS",
+      "tested_transitions": 80,
+      "minimum_static_cold_fraction": 0.9976880111758359,
+      "minimum_static_pixels": 342349,
+      "minimum_valid_pixels": 433438,
+      "first_failure": null
+    },
+    {
+      "candidate": {
+        "sample_id": "Task_574_vkitti2_monocular_world_motion_magnitude_heatmap_000000105",
+        "scene": "Scene18",
+        "variation": "15-deg-right",
+        "split": "train",
+        "start": 0,
+        "input_last": 80,
+        "target_last": 79,
+        "source_sample_id": "Scene18/15-deg-right/Camera_0/00000-00080",
+        "leakage_group": "vkitti-2.0.3:Scene18"
+      },
+      "geometry_sha256": "2dee7d790db1c9069a5afde64b1b1d193f975e77a528d74019e8e13e609fd6a0",
+      "status": "PASS",
+      "tested_transitions": 80,
+      "minimum_static_cold_fraction": 0.9981874862381068,
+      "minimum_static_pixels": 414443,
+      "minimum_valid_pixels": 428887,
+      "first_failure": null
+    },
+    {
+      "candidate": {
+        "sample_id": "Task_574_vkitti2_monocular_world_motion_magnitude_heatmap_000000106",
+        "scene": "Scene18",
+        "variation": "15-deg-right",
+        "split": "train",
+        "start": 81,
+        "input_last": 161,
+        "target_last": 160,
+        "source_sample_id": "Scene18/15-deg-right/Camera_0/00081-00161",
+        "leakage_group": "vkitti-2.0.3:Scene18"
+      },
+      "geometry_sha256": "7d81bf24848750fbd87b406737589ca0e73b34ae6569d70b012aa0717293914e",
+      "status": "PASS",
+      "tested_transitions": 80,
+      "minimum_static_cold_fraction": 0.9982840765959,
+      "minimum_static_pixels": 377594,
+      "minimum_valid_pixels": 421448,
+      "first_failure": null
+    },
+    {
+      "candidate": {
+        "sample_id": "Task_574_vkitti2_monocular_world_motion_magnitude_heatmap_000000107",
+        "scene": "Scene18",
+        "variation": "15-deg-right",
+        "split": "train",
+        "start": 162,
+        "input_last": 242,
+        "target_last": 241,
+        "source_sample_id": "Scene18/15-deg-right/Camera_0/00162-00242",
+        "leakage_group": "vkitti-2.0.3:Scene18"
+      },
+      "geometry_sha256": "355669f41535d2a3c551e5b72f9708251159b1e813282172a0176891d24bc49c",
+      "status": "PASS",
+      "tested_transitions": 80,
+      "minimum_static_cold_fraction": 0.9975224327018943,
+      "minimum_static_pixels": 383993,
+      "minimum_valid_pixels": 421898,
+      "first_failure": null
+    },
+    {
+      "candidate": {
+        "sample_id": "Task_574_vkitti2_monocular_world_motion_magnitude_heatmap_000000108",
+        "scene": "Scene18",
+        "variation": "15-deg-right",
+        "split": "train",
+        "start": 243,
+        "input_last": 323,
+        "target_last": 322,
+        "source_sample_id": "Scene18/15-deg-right/Camera_0/00243-00323",
+        "leakage_group": "vkitti-2.0.3:Scene18"
+      },
+      "geometry_sha256": "f049fb8fa86f52931014e68c4cd87da59f62feb2c737b409602fd0a6396f2243",
+      "status": "PASS",
+      "tested_transitions": 80,
+      "minimum_static_cold_fraction": 0.9969387985915458,
+      "minimum_static_pixels": 392525,
+      "minimum_valid_pixels": 425341,
+      "first_failure": null
+    },
+    {
+      "candidate": {
+        "sample_id": "Task_574_vkitti2_monocular_world_motion_magnitude_heatmap_000000109",
+        "scene": "Scene18",
+        "variation": "30-deg-left",
+        "split": "train",
+        "start": 0,
+        "input_last": 80,
+        "target_last": 79,
+        "source_sample_id": "Scene18/30-deg-left/Camera_0/00000-00080",
+        "leakage_group": "vkitti-2.0.3:Scene18"
+      },
+      "geometry_sha256": "43f596bf41abbadd0d52cc403b24a2d0c75248e45c58624d065d5af61c39ecea",
+      "status": "PASS",
+      "tested_transitions": 80,
+      "minimum_static_cold_fraction": 0.9975220712003756,
+      "minimum_static_pixels": 388402,
+      "minimum_valid_pixels": 435567,
+      "first_failure": null
+    },
+    {
+      "candidate": {
+        "sample_id": "Task_574_vkitti2_monocular_world_motion_magnitude_heatmap_000000110",
+        "scene": "Scene18",
+        "variation": "30-deg-left",
+        "split": "train",
+        "start": 81,
+        "input_last": 161,
+        "target_last": 160,
+        "source_sample_id": "Scene18/30-deg-left/Camera_0/00081-00161",
+        "leakage_group": "vkitti-2.0.3:Scene18"
+      },
+      "geometry_sha256": "20fca038819c6c9ae562ec319db6ba2348a2fb83e9b1437a945c380dedf2a803",
+      "status": "PASS",
+      "tested_transitions": 80,
+      "minimum_static_cold_fraction": 0.9981105604351893,
+      "minimum_static_pixels": 357242,
+      "minimum_valid_pixels": 434823,
+      "first_failure": null
+    },
+    {
+      "candidate": {
+        "sample_id": "Task_574_vkitti2_monocular_world_motion_magnitude_heatmap_000000111",
+        "scene": "Scene18",
+        "variation": "30-deg-left",
+        "split": "train",
+        "start": 162,
+        "input_last": 242,
+        "target_last": 241,
+        "source_sample_id": "Scene18/30-deg-left/Camera_0/00162-00242",
+        "leakage_group": "vkitti-2.0.3:Scene18"
+      },
+      "geometry_sha256": "6f15b83cd96d3eeea41f7aa6cf596378cd5c28edb2f2ff82ef4b194babca3dda",
+      "status": "PASS",
+      "tested_transitions": 80,
+      "minimum_static_cold_fraction": 0.9971898504008596,
+      "minimum_static_pixels": 327242,
+      "minimum_valid_pixels": 434624,
+      "first_failure": null
+    },
+    {
+      "candidate": {
+        "sample_id": "Task_574_vkitti2_monocular_world_motion_magnitude_heatmap_000000112",
+        "scene": "Scene18",
+        "variation": "30-deg-left",
+        "split": "train",
+        "start": 243,
+        "input_last": 323,
+        "target_last": 322,
+        "source_sample_id": "Scene18/30-deg-left/Camera_0/00243-00323",
+        "leakage_group": "vkitti-2.0.3:Scene18"
+      },
+      "geometry_sha256": "72405a0f56ff7771fcdbdff9963acb963c107bc5ef62f41ab974cd4441e4055c",
+      "status": "PASS",
+      "tested_transitions": 80,
+      "minimum_static_cold_fraction": 0.9972279293464819,
+      "minimum_static_pixels": 346917,
+      "minimum_valid_pixels": 435616,
+      "first_failure": null
+    },
+    {
+      "candidate": {
+        "sample_id": "Task_574_vkitti2_monocular_world_motion_magnitude_heatmap_000000113",
+        "scene": "Scene18",
+        "variation": "30-deg-right",
+        "split": "train",
+        "start": 0,
+        "input_last": 80,
+        "target_last": 79,
+        "source_sample_id": "Scene18/30-deg-right/Camera_0/00000-00080",
+        "leakage_group": "vkitti-2.0.3:Scene18"
+      },
+      "geometry_sha256": "9080a6d89cbfad3710124b5cefab3397ffd28fa9eb34cf89f3b2458aa4e77d5e",
+      "status": "PASS",
+      "tested_transitions": 80,
+      "minimum_static_cold_fraction": 0.9974529775960714,
+      "minimum_static_pixels": 416158,
+      "minimum_valid_pixels": 421847,
+      "first_failure": null
+    },
+    {
+      "candidate": {
+        "sample_id": "Task_574_vkitti2_monocular_world_motion_magnitude_heatmap_000000114",
+        "scene": "Scene18",
+        "variation": "30-deg-right",
+        "split": "train",
+        "start": 81,
+        "input_last": 161,
+        "target_last": 160,
+        "source_sample_id": "Scene18/30-deg-right/Camera_0/00081-00161",
+        "leakage_group": "vkitti-2.0.3:Scene18"
+      },
+      "geometry_sha256": "d7fd7fb68ec1eb741b4d2792c7c4123e0c21831fdb4a59f737aa1ddc4a548bda",
+      "status": "PASS",
+      "tested_transitions": 80,
+      "minimum_static_cold_fraction": 0.9974619164377222,
+      "minimum_static_pixels": 401622,
+      "minimum_valid_pixels": 415477,
+      "first_failure": null
+    },
+    {
+      "candidate": {
+        "sample_id": "Task_574_vkitti2_monocular_world_motion_magnitude_heatmap_000000115",
+        "scene": "Scene18",
+        "variation": "30-deg-right",
+        "split": "train",
+        "start": 162,
+        "input_last": 242,
+        "target_last": 241,
+        "source_sample_id": "Scene18/30-deg-right/Camera_0/00162-00242",
+        "leakage_group": "vkitti-2.0.3:Scene18"
+      },
+      "geometry_sha256": "3b968c732f13f0fe29dc02df96756de821fae2761a54006937d8cb9d32780504",
+      "status": "PASS",
+      "tested_transitions": 80,
+      "minimum_static_cold_fraction": 0.9962093025503251,
+      "minimum_static_pixels": 403306,
+      "minimum_valid_pixels": 417285,
+      "first_failure": null
+    },
+    {
+      "candidate": {
+        "sample_id": "Task_574_vkitti2_monocular_world_motion_magnitude_heatmap_000000116",
+        "scene": "Scene18",
+        "variation": "30-deg-right",
+        "split": "train",
+        "start": 243,
+        "input_last": 323,
+        "target_last": 322,
+        "source_sample_id": "Scene18/30-deg-right/Camera_0/00243-00323",
+        "leakage_group": "vkitti-2.0.3:Scene18"
+      },
+      "geometry_sha256": "c566bd71fd5971f7e5cd4fd4f5cb46e386344dd3a483a07f74fb7e7475ea6149",
+      "status": "PASS",
+      "tested_transitions": 80,
+      "minimum_static_cold_fraction": 0.995717571611196,
+      "minimum_static_pixels": 420004,
+      "minimum_valid_pixels": 427134,
+      "first_failure": null
+    },
+    {
+      "candidate": {
+        "sample_id": "Task_574_vkitti2_monocular_world_motion_magnitude_heatmap_000000117",
+        "scene": "Scene18",
+        "variation": "clone",
+        "split": "train",
+        "start": 0,
+        "input_last": 80,
+        "target_last": 79,
+        "source_sample_id": "Scene18/clone/Camera_0/00000-00080",
+        "leakage_group": "vkitti-2.0.3:Scene18"
+      },
+      "geometry_sha256": "f74bf03025c525e23a859e37120c87ffa903f6fe43836504389c1d481f7f6345",
+      "status": "PASS",
+      "tested_transitions": 80,
+      "minimum_static_cold_fraction": 0.9983954326231339,
+      "minimum_static_pixels": 398043,
+      "minimum_valid_pixels": 431989,
+      "first_failure": null
+    },
+    {
+      "candidate": {
+        "sample_id": "Task_574_vkitti2_monocular_world_motion_magnitude_heatmap_000000118",
+        "scene": "Scene18",
+        "variation": "clone",
+        "split": "train",
+        "start": 81,
+        "input_last": 161,
+        "target_last": 160,
+        "source_sample_id": "Scene18/clone/Camera_0/00081-00161",
+        "leakage_group": "vkitti-2.0.3:Scene18"
+      },
+      "geometry_sha256": "69a6575f85cd360600aa3ccb7d3379bd27f5181b3039d50ff3ba313a0ee3bdfd",
+      "status": "PASS",
+      "tested_transitions": 80,
+      "minimum_static_cold_fraction": 0.998494498498597,
+      "minimum_static_pixels": 364401,
+      "minimum_valid_pixels": 426470,
+      "first_failure": null
+    },
+    {
+      "candidate": {
+        "sample_id": "Task_574_vkitti2_monocular_world_motion_magnitude_heatmap_000000119",
+        "scene": "Scene18",
+        "variation": "clone",
+        "split": "train",
+        "start": 162,
+        "input_last": 242,
+        "target_last": 241,
+        "source_sample_id": "Scene18/clone/Camera_0/00162-00242",
+        "leakage_group": "vkitti-2.0.3:Scene18"
+      },
+      "geometry_sha256": "4cf6f45335483d79abdeeb61571096e1b434e14993f44cdb6197d9370b631865",
+      "status": "PASS",
+      "tested_transitions": 80,
+      "minimum_static_cold_fraction": 0.9979564085628813,
+      "minimum_static_pixels": 360950,
+      "minimum_valid_pixels": 427399,
+      "first_failure": null
+    },
+    {
+      "candidate": {
+        "sample_id": "Task_574_vkitti2_monocular_world_motion_magnitude_heatmap_000000120",
+        "scene": "Scene18",
+        "variation": "clone",
+        "split": "train",
+        "start": 243,
+        "input_last": 323,
+        "target_last": 322,
+        "source_sample_id": "Scene18/clone/Camera_0/00243-00323",
+        "leakage_group": "vkitti-2.0.3:Scene18"
+      },
+      "geometry_sha256": "f5e7ee2d79b13a47332f3b5d378983c561ce1e57ead7e7987d86370c15eb9c0b",
+      "status": "PASS",
+      "tested_transitions": 80,
+      "minimum_static_cold_fraction": 0.9975920252662857,
+      "minimum_static_pixels": 365128,
+      "minimum_valid_pixels": 430141,
+      "first_failure": null
+    },
+    {
+      "candidate": {
+        "sample_id": "Task_574_vkitti2_monocular_world_motion_magnitude_heatmap_000000121",
+        "scene": "Scene18",
+        "variation": "fog",
+        "split": "train",
+        "start": 0,
+        "input_last": 80,
+        "target_last": 79,
+        "source_sample_id": "Scene18/fog/Camera_0/00000-00080",
+        "leakage_group": "vkitti-2.0.3:Scene18"
+      },
+      "geometry_sha256": "e5859348370b59e4a76c604130d9117fe0d7d68197b9e0999df7e9d183424bbe",
+      "status": "PASS",
+      "tested_transitions": 80,
+      "minimum_static_cold_fraction": 0.9984000368336844,
+      "minimum_static_pixels": 398043,
+      "minimum_valid_pixels": 431989,
+      "first_failure": null
+    },
+    {
+      "candidate": {
+        "sample_id": "Task_574_vkitti2_monocular_world_motion_magnitude_heatmap_000000122",
+        "scene": "Scene18",
+        "variation": "fog",
+        "split": "train",
+        "start": 81,
+        "input_last": 161,
+        "target_last": 160,
+        "source_sample_id": "Scene18/fog/Camera_0/00081-00161",
+        "leakage_group": "vkitti-2.0.3:Scene18"
+      },
+      "geometry_sha256": "c2f1334d39b3c3ffa346dfc0b8638341c63c27d2bc7586317cc52a763236aba0",
+      "status": "PASS",
+      "tested_transitions": 80,
+      "minimum_static_cold_fraction": 0.998499963113847,
+      "minimum_static_pixels": 364401,
+      "minimum_valid_pixels": 426470,
+      "first_failure": null
+    },
+    {
+      "candidate": {
+        "sample_id": "Task_574_vkitti2_monocular_world_motion_magnitude_heatmap_000000123",
+        "scene": "Scene18",
+        "variation": "fog",
+        "split": "train",
+        "start": 162,
+        "input_last": 242,
+        "target_last": 241,
+        "source_sample_id": "Scene18/fog/Camera_0/00162-00242",
+        "leakage_group": "vkitti-2.0.3:Scene18"
+      },
+      "geometry_sha256": "ea4a758466001ade7e4a263fe459e6ee06375cbac28aff45346a606e87e0ffee",
+      "status": "PASS",
+      "tested_transitions": 80,
+      "minimum_static_cold_fraction": 0.99795122835645,
+      "minimum_static_pixels": 360950,
+      "minimum_valid_pixels": 427399,
+      "first_failure": null
+    },
+    {
+      "candidate": {
+        "sample_id": "Task_574_vkitti2_monocular_world_motion_magnitude_heatmap_000000124",
+        "scene": "Scene18",
+        "variation": "fog",
+        "split": "train",
+        "start": 243,
+        "input_last": 323,
+        "target_last": 322,
+        "source_sample_id": "Scene18/fog/Camera_0/00243-00323",
+        "leakage_group": "vkitti-2.0.3:Scene18"
+      },
+      "geometry_sha256": "e0d9b70abb124750e5c8bb184c795a7849bd2b6cb30ce3e3c4915a4dbd626ef7",
+      "status": "PASS",
+      "tested_transitions": 80,
+      "minimum_static_cold_fraction": 0.9975920252662857,
+      "minimum_static_pixels": 365128,
+      "minimum_valid_pixels": 430141,
+      "first_failure": null
+    },
+    {
+      "candidate": {
+        "sample_id": "Task_574_vkitti2_monocular_world_motion_magnitude_heatmap_000000125",
+        "scene": "Scene18",
+        "variation": "morning",
+        "split": "train",
+        "start": 0,
+        "input_last": 80,
+        "target_last": 79,
+        "source_sample_id": "Scene18/morning/Camera_0/00000-00080",
+        "leakage_group": "vkitti-2.0.3:Scene18"
+      },
+      "geometry_sha256": "f74bf03025c525e23a859e37120c87ffa903f6fe43836504389c1d481f7f6345",
+      "status": "PASS",
+      "tested_transitions": 80,
+      "minimum_static_cold_fraction": 0.9983954326231339,
+      "minimum_static_pixels": 398043,
+      "minimum_valid_pixels": 431989,
+      "first_failure": null
+    },
+    {
+      "candidate": {
+        "sample_id": "Task_574_vkitti2_monocular_world_motion_magnitude_heatmap_000000126",
+        "scene": "Scene18",
+        "variation": "morning",
+        "split": "train",
+        "start": 81,
+        "input_last": 161,
+        "target_last": 160,
+        "source_sample_id": "Scene18/morning/Camera_0/00081-00161",
+        "leakage_group": "vkitti-2.0.3:Scene18"
+      },
+      "geometry_sha256": "69a6575f85cd360600aa3ccb7d3379bd27f5181b3039d50ff3ba313a0ee3bdfd",
+      "status": "PASS",
+      "tested_transitions": 80,
+      "minimum_static_cold_fraction": 0.998494498498597,
+      "minimum_static_pixels": 364401,
+      "minimum_valid_pixels": 426470,
+      "first_failure": null
+    },
+    {
+      "candidate": {
+        "sample_id": "Task_574_vkitti2_monocular_world_motion_magnitude_heatmap_000000127",
+        "scene": "Scene18",
+        "variation": "morning",
+        "split": "train",
+        "start": 162,
+        "input_last": 242,
+        "target_last": 241,
+        "source_sample_id": "Scene18/morning/Camera_0/00162-00242",
+        "leakage_group": "vkitti-2.0.3:Scene18"
+      },
+      "geometry_sha256": "4cf6f45335483d79abdeeb61571096e1b434e14993f44cdb6197d9370b631865",
+      "status": "PASS",
+      "tested_transitions": 80,
+      "minimum_static_cold_fraction": 0.9979564085628813,
+      "minimum_static_pixels": 360950,
+      "minimum_valid_pixels": 427399,
+      "first_failure": null
+    },
+    {
+      "candidate": {
+        "sample_id": "Task_574_vkitti2_monocular_world_motion_magnitude_heatmap_000000128",
+        "scene": "Scene18",
+        "variation": "morning",
+        "split": "train",
+        "start": 243,
+        "input_last": 323,
+        "target_last": 322,
+        "source_sample_id": "Scene18/morning/Camera_0/00243-00323",
+        "leakage_group": "vkitti-2.0.3:Scene18"
+      },
+      "geometry_sha256": "f5e7ee2d79b13a47332f3b5d378983c561ce1e57ead7e7987d86370c15eb9c0b",
+      "status": "PASS",
+      "tested_transitions": 80,
+      "minimum_static_cold_fraction": 0.9975920252662857,
+      "minimum_static_pixels": 365128,
+      "minimum_valid_pixels": 430141,
+      "first_failure": null
+    },
+    {
+      "candidate": {
+        "sample_id": "Task_574_vkitti2_monocular_world_motion_magnitude_heatmap_000000129",
+        "scene": "Scene18",
+        "variation": "overcast",
+        "split": "train",
+        "start": 0,
+        "input_last": 80,
+        "target_last": 79,
+        "source_sample_id": "Scene18/overcast/Camera_0/00000-00080",
+        "leakage_group": "vkitti-2.0.3:Scene18"
+      },
+      "geometry_sha256": "e5859348370b59e4a76c604130d9117fe0d7d68197b9e0999df7e9d183424bbe",
+      "status": "PASS",
+      "tested_transitions": 80,
+      "minimum_static_cold_fraction": 0.9984000368336844,
+      "minimum_static_pixels": 398043,
+      "minimum_valid_pixels": 431989,
+      "first_failure": null
+    },
+    {
+      "candidate": {
+        "sample_id": "Task_574_vkitti2_monocular_world_motion_magnitude_heatmap_000000130",
+        "scene": "Scene18",
+        "variation": "overcast",
+        "split": "train",
+        "start": 81,
+        "input_last": 161,
+        "target_last": 160,
+        "source_sample_id": "Scene18/overcast/Camera_0/00081-00161",
+        "leakage_group": "vkitti-2.0.3:Scene18"
+      },
+      "geometry_sha256": "c2f1334d39b3c3ffa346dfc0b8638341c63c27d2bc7586317cc52a763236aba0",
+      "status": "PASS",
+      "tested_transitions": 80,
+      "minimum_static_cold_fraction": 0.998499963113847,
+      "minimum_static_pixels": 364401,
+      "minimum_valid_pixels": 426470,
+      "first_failure": null
+    },
+    {
+      "candidate": {
+        "sample_id": "Task_574_vkitti2_monocular_world_motion_magnitude_heatmap_000000131",
+        "scene": "Scene18",
+        "variation": "overcast",
+        "split": "train",
+        "start": 162,
+        "input_last": 242,
+        "target_last": 241,
+        "source_sample_id": "Scene18/overcast/Camera_0/00162-00242",
+        "leakage_group": "vkitti-2.0.3:Scene18"
+      },
+      "geometry_sha256": "ea4a758466001ade7e4a263fe459e6ee06375cbac28aff45346a606e87e0ffee",
+      "status": "PASS",
+      "tested_transitions": 80,
+      "minimum_static_cold_fraction": 0.99795122835645,
+      "minimum_static_pixels": 360950,
+      "minimum_valid_pixels": 427399,
+      "first_failure": null
+    },
+    {
+      "candidate": {
+        "sample_id": "Task_574_vkitti2_monocular_world_motion_magnitude_heatmap_000000132",
+        "scene": "Scene18",
+        "variation": "overcast",
+        "split": "train",
+        "start": 243,
+        "input_last": 323,
+        "target_last": 322,
+        "source_sample_id": "Scene18/overcast/Camera_0/00243-00323",
+        "leakage_group": "vkitti-2.0.3:Scene18"
+      },
+      "geometry_sha256": "e0d9b70abb124750e5c8bb184c795a7849bd2b6cb30ce3e3c4915a4dbd626ef7",
+      "status": "PASS",
+      "tested_transitions": 80,
+      "minimum_static_cold_fraction": 0.9975920252662857,
+      "minimum_static_pixels": 365128,
+      "minimum_valid_pixels": 430141,
+      "first_failure": null
+    },
+    {
+      "candidate": {
+        "sample_id": "Task_574_vkitti2_monocular_world_motion_magnitude_heatmap_000000133",
+        "scene": "Scene18",
+        "variation": "rain",
+        "split": "train",
+        "start": 0,
+        "input_last": 80,
+        "target_last": 79,
+        "source_sample_id": "Scene18/rain/Camera_0/00000-00080",
+        "leakage_group": "vkitti-2.0.3:Scene18"
+      },
+      "geometry_sha256": "e5859348370b59e4a76c604130d9117fe0d7d68197b9e0999df7e9d183424bbe",
+      "status": "PASS",
+      "tested_transitions": 80,
+      "minimum_static_cold_fraction": 0.9984000368336844,
+      "minimum_static_pixels": 398043,
+      "minimum_valid_pixels": 431989,
+      "first_failure": null
+    },
+    {
+      "candidate": {
+        "sample_id": "Task_574_vkitti2_monocular_world_motion_magnitude_heatmap_000000134",
+        "scene": "Scene18",
+        "variation": "rain",
+        "split": "train",
+        "start": 81,
+        "input_last": 161,
+        "target_last": 160,
+        "source_sample_id": "Scene18/rain/Camera_0/00081-00161",
+        "leakage_group": "vkitti-2.0.3:Scene18"
+      },
+      "geometry_sha256": "c2f1334d39b3c3ffa346dfc0b8638341c63c27d2bc7586317cc52a763236aba0",
+      "status": "PASS",
+      "tested_transitions": 80,
+      "minimum_static_cold_fraction": 0.998499963113847,
+      "minimum_static_pixels": 364401,
+      "minimum_valid_pixels": 426470,
+      "first_failure": null
+    },
+    {
+      "candidate": {
+        "sample_id": "Task_574_vkitti2_monocular_world_motion_magnitude_heatmap_000000135",
+        "scene": "Scene18",
+        "variation": "rain",
+        "split": "train",
+        "start": 162,
+        "input_last": 242,
+        "target_last": 241,
+        "source_sample_id": "Scene18/rain/Camera_0/00162-00242",
+        "leakage_group": "vkitti-2.0.3:Scene18"
+      },
+      "geometry_sha256": "ea4a758466001ade7e4a263fe459e6ee06375cbac28aff45346a606e87e0ffee",
+      "status": "PASS",
+      "tested_transitions": 80,
+      "minimum_static_cold_fraction": 0.99795122835645,
+      "minimum_static_pixels": 360950,
+      "minimum_valid_pixels": 427399,
+      "first_failure": null
+    },
+    {
+      "candidate": {
+        "sample_id": "Task_574_vkitti2_monocular_world_motion_magnitude_heatmap_000000136",
+        "scene": "Scene18",
+        "variation": "rain",
+        "split": "train",
+        "start": 243,
+        "input_last": 323,
+        "target_last": 322,
+        "source_sample_id": "Scene18/rain/Camera_0/00243-00323",
+        "leakage_group": "vkitti-2.0.3:Scene18"
+      },
+      "geometry_sha256": "e0d9b70abb124750e5c8bb184c795a7849bd2b6cb30ce3e3c4915a4dbd626ef7",
+      "status": "PASS",
+      "tested_transitions": 80,
+      "minimum_static_cold_fraction": 0.9975920252662857,
+      "minimum_static_pixels": 365128,
+      "minimum_valid_pixels": 430141,
+      "first_failure": null
+    },
+    {
+      "candidate": {
+        "sample_id": "Task_574_vkitti2_monocular_world_motion_magnitude_heatmap_000000137",
+        "scene": "Scene18",
+        "variation": "sunset",
+        "split": "train",
+        "start": 0,
+        "input_last": 80,
+        "target_last": 79,
+        "source_sample_id": "Scene18/sunset/Camera_0/00000-00080",
+        "leakage_group": "vkitti-2.0.3:Scene18"
+      },
+      "geometry_sha256": "f74bf03025c525e23a859e37120c87ffa903f6fe43836504389c1d481f7f6345",
+      "status": "PASS",
+      "tested_transitions": 80,
+      "minimum_static_cold_fraction": 0.9983954326231339,
+      "minimum_static_pixels": 398043,
+      "minimum_valid_pixels": 431989,
+      "first_failure": null
+    },
+    {
+      "candidate": {
+        "sample_id": "Task_574_vkitti2_monocular_world_motion_magnitude_heatmap_000000138",
+        "scene": "Scene18",
+        "variation": "sunset",
+        "split": "train",
+        "start": 81,
+        "input_last": 161,
+        "target_last": 160,
+        "source_sample_id": "Scene18/sunset/Camera_0/00081-00161",
+        "leakage_group": "vkitti-2.0.3:Scene18"
+      },
+      "geometry_sha256": "69a6575f85cd360600aa3ccb7d3379bd27f5181b3039d50ff3ba313a0ee3bdfd",
+      "status": "PASS",
+      "tested_transitions": 80,
+      "minimum_static_cold_fraction": 0.998494498498597,
+      "minimum_static_pixels": 364401,
+      "minimum_valid_pixels": 426470,
+      "first_failure": null
+    },
+    {
+      "candidate": {
+        "sample_id": "Task_574_vkitti2_monocular_world_motion_magnitude_heatmap_000000139",
+        "scene": "Scene18",
+        "variation": "sunset",
+        "split": "train",
+        "start": 162,
+        "input_last": 242,
+        "target_last": 241,
+        "source_sample_id": "Scene18/sunset/Camera_0/00162-00242",
+        "leakage_group": "vkitti-2.0.3:Scene18"
+      },
+      "geometry_sha256": "4cf6f45335483d79abdeeb61571096e1b434e14993f44cdb6197d9370b631865",
+      "status": "PASS",
+      "tested_transitions": 80,
+      "minimum_static_cold_fraction": 0.9979564085628813,
+      "minimum_static_pixels": 360950,
+      "minimum_valid_pixels": 427399,
+      "first_failure": null
+    },
+    {
+      "candidate": {
+        "sample_id": "Task_574_vkitti2_monocular_world_motion_magnitude_heatmap_000000140",
+        "scene": "Scene18",
+        "variation": "sunset",
+        "split": "train",
+        "start": 243,
+        "input_last": 323,
+        "target_last": 322,
+        "source_sample_id": "Scene18/sunset/Camera_0/00243-00323",
+        "leakage_group": "vkitti-2.0.3:Scene18"
+      },
+      "geometry_sha256": "f5e7ee2d79b13a47332f3b5d378983c561ce1e57ead7e7987d86370c15eb9c0b",
+      "status": "PASS",
+      "tested_transitions": 80,
+      "minimum_static_cold_fraction": 0.9975920252662857,
+      "minimum_static_pixels": 365128,
+      "minimum_valid_pixels": 430141,
+      "first_failure": null
+    },
+    {
+      "candidate": {
+        "sample_id": "Task_574_vkitti2_monocular_world_motion_magnitude_heatmap_000000141",
+        "scene": "Scene20",
+        "variation": "15-deg-left",
+        "split": "train",
+        "start": 0,
+        "input_last": 80,
+        "target_last": 79,
+        "source_sample_id": "Scene20/15-deg-left/Camera_0/00000-00080",
+        "leakage_group": "vkitti-2.0.3:Scene20"
+      },
+      "geometry_sha256": "ea8bd23fc57f1fb1a463f3e61bb12f574dae59a032af7f0e63024ba98c0cda20",
+      "status": "PASS",
+      "tested_transitions": 80,
+      "minimum_static_cold_fraction": 0.9970933358049866,
+      "minimum_static_pixels": 229440,
+      "minimum_valid_pixels": 313557,
+      "first_failure": null
+    },
+    {
+      "candidate": {
+        "sample_id": "Task_574_vkitti2_monocular_world_motion_magnitude_heatmap_000000142",
+        "scene": "Scene20",
+        "variation": "15-deg-left",
+        "split": "train",
+        "start": 81,
+        "input_last": 161,
+        "target_last": 160,
+        "source_sample_id": "Scene20/15-deg-left/Camera_0/00081-00161",
+        "leakage_group": "vkitti-2.0.3:Scene20"
+      },
+      "geometry_sha256": "c988528ccbed7748340e38140d5d03fedfc2100f417f57bc1919406bcb936a32",
+      "status": "PASS",
+      "tested_transitions": 80,
+      "minimum_static_cold_fraction": 0.9964044174300145,
+      "minimum_static_pixels": 216489,
+      "minimum_valid_pixels": 318669,
+      "first_failure": null
+    },
+    {
+      "candidate": {
+        "sample_id": "Task_574_vkitti2_monocular_world_motion_magnitude_heatmap_000000143",
+        "scene": "Scene20",
+        "variation": "15-deg-left",
+        "split": "train",
+        "start": 162,
+        "input_last": 242,
+        "target_last": 241,
+        "source_sample_id": "Scene20/15-deg-left/Camera_0/00162-00242",
+        "leakage_group": "vkitti-2.0.3:Scene20"
+      },
+      "geometry_sha256": "cb38cde233d9cea1b1c444b0344403b0978f268a7aa73403a9523f6225d2767a",
+      "status": "PASS",
+      "tested_transitions": 80,
+      "minimum_static_cold_fraction": 0.9988819035102345,
+      "minimum_static_pixels": 222456,
+      "minimum_valid_pixels": 320093,
+      "first_failure": null
+    },
+    {
+      "candidate": {
+        "sample_id": "Task_574_vkitti2_monocular_world_motion_magnitude_heatmap_000000144",
+        "scene": "Scene20",
+        "variation": "15-deg-left",
+        "split": "train",
+        "start": 243,
+        "input_last": 323,
+        "target_last": 322,
+        "source_sample_id": "Scene20/15-deg-left/Camera_0/00243-00323",
+        "leakage_group": "vkitti-2.0.3:Scene20"
+      },
+      "geometry_sha256": "0c71020ea9754d78d35377c5aaab45b16a19822e24a78100e90c509846ce8975",
+      "status": "FAIL",
+      "tested_transitions": 23,
+      "minimum_static_cold_fraction": 0.9943338226460792,
+      "minimum_static_pixels": 253051,
+      "minimum_valid_pixels": 341345,
+      "first_failure": {
+        "source_frame": 265,
+        "static_cold_fraction": 0.9943338226460792,
+        "static_pixels": 311321,
+        "valid_pixels": 344624,
+        "reason": "inconsistent-background-motion"
+      }
+    },
+    {
+      "candidate": {
+        "sample_id": "Task_574_vkitti2_monocular_world_motion_magnitude_heatmap_000000145",
+        "scene": "Scene20",
+        "variation": "15-deg-left",
+        "split": "train",
+        "start": 324,
+        "input_last": 404,
+        "target_last": 403,
+        "source_sample_id": "Scene20/15-deg-left/Camera_0/00324-00404",
+        "leakage_group": "vkitti-2.0.3:Scene20"
+      },
+      "geometry_sha256": "f901996a98fb233f331373981415b6a859a60752c6da4fe2bbbeb5631870b1ef",
+      "status": "PASS",
+      "tested_transitions": 80,
+      "minimum_static_cold_fraction": 0.9969888823278678,
+      "minimum_static_pixels": 166277,
+      "minimum_valid_pixels": 357168,
+      "first_failure": null
+    },
+    {
+      "candidate": {
+        "sample_id": "Task_574_vkitti2_monocular_world_motion_magnitude_heatmap_000000146",
+        "scene": "Scene20",
+        "variation": "15-deg-left",
+        "split": "train",
+        "start": 405,
+        "input_last": 485,
+        "target_last": 484,
+        "source_sample_id": "Scene20/15-deg-left/Camera_0/00405-00485",
+        "leakage_group": "vkitti-2.0.3:Scene20"
+      },
+      "geometry_sha256": "49e4e580bc43b216f4f61122b73bc2f2e686050c5b035935f5713238bcacee7d",
+      "status": "PASS",
+      "tested_transitions": 80,
+      "minimum_static_cold_fraction": 0.9961253124623423,
+      "minimum_static_pixels": 225080,
+      "minimum_valid_pixels": 375333,
+      "first_failure": null
+    },
+    {
+      "candidate": {
+        "sample_id": "Task_574_vkitti2_monocular_world_motion_magnitude_heatmap_000000147",
+        "scene": "Scene20",
+        "variation": "15-deg-left",
+        "split": "train",
+        "start": 486,
+        "input_last": 566,
+        "target_last": 565,
+        "source_sample_id": "Scene20/15-deg-left/Camera_0/00486-00566",
+        "leakage_group": "vkitti-2.0.3:Scene20"
+      },
+      "geometry_sha256": "874d2051ec2aa8f79cec8c29ca82b96eef4c1689fe3b87dd88661fc0f35293fc",
+      "status": "PASS",
+      "tested_transitions": 80,
+      "minimum_static_cold_fraction": 0.9981191755972909,
+      "minimum_static_pixels": 214255,
+      "minimum_valid_pixels": 374256,
+      "first_failure": null
+    },
+    {
+      "candidate": {
+        "sample_id": "Task_574_vkitti2_monocular_world_motion_magnitude_heatmap_000000148",
+        "scene": "Scene20",
+        "variation": "15-deg-left",
+        "split": "train",
+        "start": 567,
+        "input_last": 647,
+        "target_last": 646,
+        "source_sample_id": "Scene20/15-deg-left/Camera_0/00567-00647",
+        "leakage_group": "vkitti-2.0.3:Scene20"
+      },
+      "geometry_sha256": "cee6cf9baa7e7249a27219417893d2be1bb55159e5d4f81abc8fe6b371434418",
+      "status": "PASS",
+      "tested_transitions": 80,
+      "minimum_static_cold_fraction": 0.9979954026945518,
+      "minimum_static_pixels": 278859,
+      "minimum_valid_pixels": 359575,
+      "first_failure": null
+    },
+    {
+      "candidate": {
+        "sample_id": "Task_574_vkitti2_monocular_world_motion_magnitude_heatmap_000000149",
+        "scene": "Scene20",
+        "variation": "15-deg-left",
+        "split": "train",
+        "start": 648,
+        "input_last": 728,
+        "target_last": 727,
+        "source_sample_id": "Scene20/15-deg-left/Camera_0/00648-00728",
+        "leakage_group": "vkitti-2.0.3:Scene20"
+      },
+      "geometry_sha256": "bb33d6a485aefb67e810c77250115214f3d80655cad4767ea0b8b9d58669b8c7",
+      "status": "PASS",
+      "tested_transitions": 80,
+      "minimum_static_cold_fraction": 0.999982210837158,
+      "minimum_static_pixels": 392306,
+      "minimum_valid_pixels": 394539,
+      "first_failure": null
+    },
+    {
+      "candidate": {
+        "sample_id": "Task_574_vkitti2_monocular_world_motion_magnitude_heatmap_000000150",
+        "scene": "Scene20",
+        "variation": "15-deg-left",
+        "split": "train",
+        "start": 729,
+        "input_last": 809,
+        "target_last": 808,
+        "source_sample_id": "Scene20/15-deg-left/Camera_0/00729-00809",
+        "leakage_group": "vkitti-2.0.3:Scene20"
+      },
+      "geometry_sha256": "7da62b677f3aff0cf15ec49f8ff2ddd6e1f09bb642a020fe875028c96567eba6",
+      "status": "PASS",
+      "tested_transitions": 80,
+      "minimum_static_cold_fraction": 0.9992651739002189,
+      "minimum_static_pixels": 338227,
+      "minimum_valid_pixels": 365085,
+      "first_failure": null
+    },
+    {
+      "candidate": {
+        "sample_id": "Task_574_vkitti2_monocular_world_motion_magnitude_heatmap_000000151",
+        "scene": "Scene20",
+        "variation": "15-deg-right",
+        "split": "train",
+        "start": 0,
+        "input_last": 80,
+        "target_last": 79,
+        "source_sample_id": "Scene20/15-deg-right/Camera_0/00000-00080",
+        "leakage_group": "vkitti-2.0.3:Scene20"
+      },
+      "geometry_sha256": "38f96b0d3c92027182be8f4e2e3b2c2fb79e16b572009e988c0b227f9c12c965",
+      "status": "PASS",
+      "tested_transitions": 80,
+      "minimum_static_cold_fraction": 0.9954167036369589,
+      "minimum_static_pixels": 320198,
+      "minimum_valid_pixels": 362323,
+      "first_failure": null
+    },
+    {
+      "candidate": {
+        "sample_id": "Task_574_vkitti2_monocular_world_motion_magnitude_heatmap_000000152",
+        "scene": "Scene20",
+        "variation": "15-deg-right",
+        "split": "train",
+        "start": 81,
+        "input_last": 161,
+        "target_last": 160,
+        "source_sample_id": "Scene20/15-deg-right/Camera_0/00081-00161",
+        "leakage_group": "vkitti-2.0.3:Scene20"
+      },
+      "geometry_sha256": "0d3eab894a1eb00735665ef0c1b62fca98f237e41a809fcc1ed452aea27513c1",
+      "status": "FAIL",
+      "tested_transitions": 71,
+      "minimum_static_cold_fraction": 0.936204037318953,
+      "minimum_static_pixels": 321966,
+      "minimum_valid_pixels": 368906,
+      "first_failure": {
+        "source_frame": 151,
+        "static_cold_fraction": 0.936204037318953,
+        "static_pixels": 335272,
+        "valid_pixels": 369708,
+        "reason": "inconsistent-background-motion"
+      }
+    },
+    {
+      "candidate": {
+        "sample_id": "Task_574_vkitti2_monocular_world_motion_magnitude_heatmap_000000153",
+        "scene": "Scene20",
+        "variation": "15-deg-right",
+        "split": "train",
+        "start": 162,
+        "input_last": 242,
+        "target_last": 241,
+        "source_sample_id": "Scene20/15-deg-right/Camera_0/00162-00242",
+        "leakage_group": "vkitti-2.0.3:Scene20"
+      },
+      "geometry_sha256": "5ca738a9f246325bc6a42afde867e842a99f85d9ad90d6cdaa840133de2bc491",
+      "status": "PASS",
+      "tested_transitions": 80,
+      "minimum_static_cold_fraction": 0.9982290945585663,
+      "minimum_static_pixels": 300038,
+      "minimum_valid_pixels": 367689,
+      "first_failure": null
+    },
+    {
+      "candidate": {
+        "sample_id": "Task_574_vkitti2_monocular_world_motion_magnitude_heatmap_000000154",
+        "scene": "Scene20",
+        "variation": "15-deg-right",
+        "split": "train",
+        "start": 243,
+        "input_last": 323,
+        "target_last": 322,
+        "source_sample_id": "Scene20/15-deg-right/Camera_0/00243-00323",
+        "leakage_group": "vkitti-2.0.3:Scene20"
+      },
+      "geometry_sha256": "0fcd6f5cc4ecba17a0d9aff7ba5b91cf3a0b087c214eea9f9cf2d8c25e63435c",
+      "status": "FAIL",
+      "tested_transitions": 23,
+      "minimum_static_cold_fraction": 0.9938154021901621,
+      "minimum_static_pixels": 365683,
+      "minimum_valid_pixels": 384488,
+      "first_failure": {
+        "source_frame": 265,
+        "static_cold_fraction": 0.9938154021901621,
+        "static_pixels": 365909,
+        "valid_pixels": 388162,
+        "reason": "inconsistent-background-motion"
+      }
+    },
+    {
+      "candidate": {
+        "sample_id": "Task_574_vkitti2_monocular_world_motion_magnitude_heatmap_000000155",
+        "scene": "Scene20",
+        "variation": "15-deg-right",
+        "split": "train",
+        "start": 324,
+        "input_last": 404,
+        "target_last": 403,
+        "source_sample_id": "Scene20/15-deg-right/Camera_0/00324-00404",
+        "leakage_group": "vkitti-2.0.3:Scene20"
+      },
+      "geometry_sha256": "a16f81ae9d28068cc614e11d1b8254ee2eb82267a383aa1f8ce3f095a6b87693",
+      "status": "PASS",
+      "tested_transitions": 80,
+      "minimum_static_cold_fraction": 0.9956074871971783,
+      "minimum_static_pixels": 320975,
+      "minimum_valid_pixels": 385650,
+      "first_failure": null
+    },
+    {
+      "candidate": {
+        "sample_id": "Task_574_vkitti2_monocular_world_motion_magnitude_heatmap_000000156",
+        "scene": "Scene20",
+        "variation": "15-deg-right",
+        "split": "train",
+        "start": 405,
+        "input_last": 485,
+        "target_last": 484,
+        "source_sample_id": "Scene20/15-deg-right/Camera_0/00405-00485",
+        "leakage_group": "vkitti-2.0.3:Scene20"
+      },
+      "geometry_sha256": "de23f7bd4c3aff1538efaa318a357bde93c35300df73fbe420a47766db798908",
+      "status": "FAIL",
+      "tested_transitions": 66,
+      "minimum_static_cold_fraction": 0.9940966486702216,
+      "minimum_static_pixels": 351403,
+      "minimum_valid_pixels": 386320,
+      "first_failure": {
+        "source_frame": 470,
+        "static_cold_fraction": 0.9940966486702216,
+        "static_pixels": 360812,
+        "valid_pixels": 389297,
+        "reason": "inconsistent-background-motion"
+      }
+    },
+    {
+      "candidate": {
+        "sample_id": "Task_574_vkitti2_monocular_world_motion_magnitude_heatmap_000000157",
+        "scene": "Scene20",
+        "variation": "15-deg-right",
+        "split": "train",
+        "start": 486,
+        "input_last": 566,
+        "target_last": 565,
+        "source_sample_id": "Scene20/15-deg-right/Camera_0/00486-00566",
+        "leakage_group": "vkitti-2.0.3:Scene20"
+      },
+      "geometry_sha256": "51cd8810a2ec93cd25baa2a6448f43e5ec52538e6e63686545244340b1e3e56b",
+      "status": "PASS",
+      "tested_transitions": 80,
+      "minimum_static_cold_fraction": 0.9973551492451498,
+      "minimum_static_pixels": 339724,
+      "minimum_valid_pixels": 385308,
+      "first_failure": null
+    },
+    {
+      "candidate": {
+        "sample_id": "Task_574_vkitti2_monocular_world_motion_magnitude_heatmap_000000158",
+        "scene": "Scene20",
+        "variation": "15-deg-right",
+        "split": "train",
+        "start": 567,
+        "input_last": 647,
+        "target_last": 646,
+        "source_sample_id": "Scene20/15-deg-right/Camera_0/00567-00647",
+        "leakage_group": "vkitti-2.0.3:Scene20"
+      },
+      "geometry_sha256": "f5df7035cdf3da76a0ca4e7252c5e618bf93b87204a6c89a402f7735e92c7c8a",
+      "status": "PASS",
+      "tested_transitions": 80,
+      "minimum_static_cold_fraction": 0.9970317693874036,
+      "minimum_static_pixels": 350206,
+      "minimum_valid_pixels": 367257,
+      "first_failure": null
+    },
+    {
+      "candidate": {
+        "sample_id": "Task_574_vkitti2_monocular_world_motion_magnitude_heatmap_000000159",
+        "scene": "Scene20",
+        "variation": "15-deg-right",
+        "split": "train",
+        "start": 648,
+        "input_last": 728,
+        "target_last": 727,
+        "source_sample_id": "Scene20/15-deg-right/Camera_0/00648-00728",
+        "leakage_group": "vkitti-2.0.3:Scene20"
+      },
+      "geometry_sha256": "1910750c21d1b054d96dd316b95ed190604e284ff6a7379f258805268f75b74c",
+      "status": "PASS",
+      "tested_transitions": 80,
+      "minimum_static_cold_fraction": 0.9999877879599054,
+      "minimum_static_pixels": 405721,
+      "minimum_valid_pixels": 408359,
+      "first_failure": null
+    },
+    {
+      "candidate": {
+        "sample_id": "Task_574_vkitti2_monocular_world_motion_magnitude_heatmap_000000160",
+        "scene": "Scene20",
+        "variation": "15-deg-right",
+        "split": "train",
+        "start": 729,
+        "input_last": 809,
+        "target_last": 808,
+        "source_sample_id": "Scene20/15-deg-right/Camera_0/00729-00809",
+        "leakage_group": "vkitti-2.0.3:Scene20"
+      },
+      "geometry_sha256": "fc9094649b57e6c8f4b169056a2e5384c0137764c107dca60dbee71714ca660a",
+      "status": "PASS",
+      "tested_transitions": 80,
+      "minimum_static_cold_fraction": 0.9991971547765539,
+      "minimum_static_pixels": 342613,
+      "minimum_valid_pixels": 367947,
+      "first_failure": null
+    },
+    {
+      "candidate": {
+        "sample_id": "Task_574_vkitti2_monocular_world_motion_magnitude_heatmap_000000161",
+        "scene": "Scene20",
+        "variation": "30-deg-left",
+        "split": "train",
+        "start": 0,
+        "input_last": 80,
+        "target_last": 79,
+        "source_sample_id": "Scene20/30-deg-left/Camera_0/00000-00080",
+        "leakage_group": "vkitti-2.0.3:Scene20"
+      },
+      "geometry_sha256": "045593dd83ad1f85cfbcd579aa73ae5de435bb77225f271f931e940e0ddd8127",
+      "status": "PASS",
+      "tested_transitions": 80,
+      "minimum_static_cold_fraction": 0.9969248882657764,
+      "minimum_static_pixels": 206781,
+      "minimum_valid_pixels": 298791,
+      "first_failure": null
+    },
+    {
+      "candidate": {
+        "sample_id": "Task_574_vkitti2_monocular_world_motion_magnitude_heatmap_000000162",
+        "scene": "Scene20",
+        "variation": "30-deg-left",
+        "split": "train",
+        "start": 81,
+        "input_last": 161,
+        "target_last": 160,
+        "source_sample_id": "Scene20/30-deg-left/Camera_0/00081-00161",
+        "leakage_group": "vkitti-2.0.3:Scene20"
+      },
+      "geometry_sha256": "1022bce0259176548c7c6e2ca2e42ee9fdc787706d5006e8683602a5d4dddd1b",
+      "status": "PASS",
+      "tested_transitions": 80,
+      "minimum_static_cold_fraction": 0.9954881265424993,
+      "minimum_static_pixels": 180667,
+      "minimum_valid_pixels": 306322,
+      "first_failure": null
+    },
+    {
+      "candidate": {
+        "sample_id": "Task_574_vkitti2_monocular_world_motion_magnitude_heatmap_000000163",
+        "scene": "Scene20",
+        "variation": "30-deg-left",
+        "split": "train",
+        "start": 162,
+        "input_last": 242,
+        "target_last": 241,
+        "source_sample_id": "Scene20/30-deg-left/Camera_0/00162-00242",
+        "leakage_group": "vkitti-2.0.3:Scene20"
+      },
+      "geometry_sha256": "2e0ebb21ca31f1c8c9ffb4e55ea9e64777c7b3b3d53042b81d42f900fd42e228",
+      "status": "PASS",
+      "tested_transitions": 80,
+      "minimum_static_cold_fraction": 0.9987909330492318,
+      "minimum_static_pixels": 184386,
+      "minimum_valid_pixels": 307803,
+      "first_failure": null
+    },
+    {
+      "candidate": {
+        "sample_id": "Task_574_vkitti2_monocular_world_motion_magnitude_heatmap_000000164",
+        "scene": "Scene20",
+        "variation": "30-deg-left",
+        "split": "train",
+        "start": 243,
+        "input_last": 323,
+        "target_last": 322,
+        "source_sample_id": "Scene20/30-deg-left/Camera_0/00243-00323",
+        "leakage_group": "vkitti-2.0.3:Scene20"
+      },
+      "geometry_sha256": "28dd950c923ac97fde43fba52abb25c6352ca62069de79e7c722fa1bdaf9af80",
+      "status": "FAIL",
+      "tested_transitions": 23,
+      "minimum_static_cold_fraction": 0.9926113711960429,
+      "minimum_static_pixels": 195512,
+      "minimum_valid_pixels": 317928,
+      "first_failure": {
+        "source_frame": 265,
+        "static_cold_fraction": 0.9926113711960429,
+        "static_pixels": 290717,
+        "valid_pixels": 329221,
+        "reason": "inconsistent-background-motion"
+      }
+    },
+    {
+      "candidate": {
+        "sample_id": "Task_574_vkitti2_monocular_world_motion_magnitude_heatmap_000000165",
+        "scene": "Scene20",
+        "variation": "30-deg-left",
+        "split": "train",
+        "start": 324,
+        "input_last": 404,
+        "target_last": 403,
+        "source_sample_id": "Scene20/30-deg-left/Camera_0/00324-00404",
+        "leakage_group": "vkitti-2.0.3:Scene20"
+      },
+      "geometry_sha256": "da54b24565f75820904ce286f64d66648743d78160dee6c260b5970b2c587300",
+      "status": "PASS",
+      "tested_transitions": 80,
+      "minimum_static_cold_fraction": 0.9956753033028436,
+      "minimum_static_pixels": 89873,
+      "minimum_valid_pixels": 336675,
+      "first_failure": null
+    },
+    {
+      "candidate": {
+        "sample_id": "Task_574_vkitti2_monocular_world_motion_magnitude_heatmap_000000166",
+        "scene": "Scene20",
+        "variation": "30-deg-left",
+        "split": "train",
+        "start": 405,
+        "input_last": 485,
+        "target_last": 484,
+        "source_sample_id": "Scene20/30-deg-left/Camera_0/00405-00485",
+        "leakage_group": "vkitti-2.0.3:Scene20"
+      },
+      "geometry_sha256": "e7e9455c733a13fb3e2a51badafde5113d678912486c24c11509442f586aaa4d",
+      "status": "PASS",
+      "tested_transitions": 80,
+      "minimum_static_cold_fraction": 0.9958362924462489,
+      "minimum_static_pixels": 162921,
+      "minimum_valid_pixels": 360500,
+      "first_failure": null
+    },
+    {
+      "candidate": {
+        "sample_id": "Task_574_vkitti2_monocular_world_motion_magnitude_heatmap_000000167",
+        "scene": "Scene20",
+        "variation": "30-deg-left",
+        "split": "train",
+        "start": 486,
+        "input_last": 566,
+        "target_last": 565,
+        "source_sample_id": "Scene20/30-deg-left/Camera_0/00486-00566",
+        "leakage_group": "vkitti-2.0.3:Scene20"
+      },
+      "geometry_sha256": "16226124eb62db9892c8134b63f792152e203de2ff9b58bd9ebd06c9e7f6fe90",
+      "status": "PASS",
+      "tested_transitions": 80,
+      "minimum_static_cold_fraction": 0.9978692858465339,
+      "minimum_static_pixels": 155292,
+      "minimum_valid_pixels": 378040,
+      "first_failure": null
+    },
+    {
+      "candidate": {
+        "sample_id": "Task_574_vkitti2_monocular_world_motion_magnitude_heatmap_000000168",
+        "scene": "Scene20",
+        "variation": "30-deg-left",
+        "split": "train",
+        "start": 567,
+        "input_last": 647,
+        "target_last": 646,
+        "source_sample_id": "Scene20/30-deg-left/Camera_0/00567-00647",
+        "leakage_group": "vkitti-2.0.3:Scene20"
+      },
+      "geometry_sha256": "b5061cf8079227def556baa8c26b059c4e674cf50835b0c68c65e897872d543b",
+      "status": "PASS",
+      "tested_transitions": 80,
+      "minimum_static_cold_fraction": 0.9977239269214331,
+      "minimum_static_pixels": 250872,
+      "minimum_valid_pixels": 377788,
+      "first_failure": null
+    },
+    {
+      "candidate": {
+        "sample_id": "Task_574_vkitti2_monocular_world_motion_magnitude_heatmap_000000169",
+        "scene": "Scene20",
+        "variation": "30-deg-left",
+        "split": "train",
+        "start": 648,
+        "input_last": 728,
+        "target_last": 727,
+        "source_sample_id": "Scene20/30-deg-left/Camera_0/00648-00728",
+        "leakage_group": "vkitti-2.0.3:Scene20"
+      },
+      "geometry_sha256": "65609f90b4d6d646e52bfcf1c7e53fc0e19fe47c69f0f3d82e75965412ecd6b0",
+      "status": "PASS",
+      "tested_transitions": 80,
+      "minimum_static_cold_fraction": 0.9999821568767397,
+      "minimum_static_pixels": 384201,
+      "minimum_valid_pixels": 386975,
+      "first_failure": null
+    },
+    {
+      "candidate": {
+        "sample_id": "Task_574_vkitti2_monocular_world_motion_magnitude_heatmap_000000170",
+        "scene": "Scene20",
+        "variation": "30-deg-left",
+        "split": "train",
+        "start": 729,
+        "input_last": 809,
+        "target_last": 808,
+        "source_sample_id": "Scene20/30-deg-left/Camera_0/00729-00809",
+        "leakage_group": "vkitti-2.0.3:Scene20"
+      },
+      "geometry_sha256": "f25abac31f1a0ad7c97658e69eae5fd20514610338f5f1c5dc3a97034848441e",
+      "status": "PASS",
+      "tested_transitions": 80,
+      "minimum_static_cold_fraction": 0.9990732661817018,
+      "minimum_static_pixels": 347198,
+      "minimum_valid_pixels": 383593,
+      "first_failure": null
+    },
+    {
+      "candidate": {
+        "sample_id": "Task_574_vkitti2_monocular_world_motion_magnitude_heatmap_000000171",
+        "scene": "Scene20",
+        "variation": "30-deg-right",
+        "split": "train",
+        "start": 0,
+        "input_last": 80,
+        "target_last": 79,
+        "source_sample_id": "Scene20/30-deg-right/Camera_0/00000-00080",
+        "leakage_group": "vkitti-2.0.3:Scene20"
+      },
+      "geometry_sha256": "56a729456f958bc902d062a8346a234f524fd11414657d268eb048688b8d3a37",
+      "status": "PASS",
+      "tested_transitions": 80,
+      "minimum_static_cold_fraction": 0.9996598986497977,
+      "minimum_static_pixels": 372238,
+      "minimum_valid_pixels": 390559,
+      "first_failure": null
+    },
+    {
+      "candidate": {
+        "sample_id": "Task_574_vkitti2_monocular_world_motion_magnitude_heatmap_000000172",
+        "scene": "Scene20",
+        "variation": "30-deg-right",
+        "split": "train",
+        "start": 81,
+        "input_last": 161,
+        "target_last": 160,
+        "source_sample_id": "Scene20/30-deg-right/Camera_0/00081-00161",
+        "leakage_group": "vkitti-2.0.3:Scene20"
+      },
+      "geometry_sha256": "dabe3ebc633b5133f5322ec6a6ba82e6f9a68c5a3e1de483ed6d76854271d30e",
+      "status": "FAIL",
+      "tested_transitions": 71,
+      "minimum_static_cold_fraction": 0.8533223078211355,
+      "minimum_static_pixels": 381732,
+      "minimum_valid_pixels": 391485,
+      "first_failure": {
+        "source_frame": 151,
+        "static_cold_fraction": 0.8533223078211355,
+        "static_pixels": 382144,
+        "valid_pixels": 391485,
+        "reason": "inconsistent-background-motion"
+      }
+    },
+    {
+      "candidate": {
+        "sample_id": "Task_574_vkitti2_monocular_world_motion_magnitude_heatmap_000000173",
+        "scene": "Scene20",
+        "variation": "30-deg-right",
+        "split": "train",
+        "start": 162,
+        "input_last": 242,
+        "target_last": 241,
+        "source_sample_id": "Scene20/30-deg-right/Camera_0/00162-00242",
+        "leakage_group": "vkitti-2.0.3:Scene20"
+      },
+      "geometry_sha256": "1415b6850a08f63958fb73b337b4497076c5678b4ee295cad2993dafef188aab",
+      "status": "PASS",
+      "tested_transitions": 80,
+      "minimum_static_cold_fraction": 0.9996428779662994,
+      "minimum_static_pixels": 349585,
+      "minimum_valid_pixels": 392114,
+      "first_failure": null
+    },
+    {
+      "candidate": {
+        "sample_id": "Task_574_vkitti2_monocular_world_motion_magnitude_heatmap_000000174",
+        "scene": "Scene20",
+        "variation": "30-deg-right",
+        "split": "train",
+        "start": 243,
+        "input_last": 323,
+        "target_last": 322,
+        "source_sample_id": "Scene20/30-deg-right/Camera_0/00243-00323",
+        "leakage_group": "vkitti-2.0.3:Scene20"
+      },
+      "geometry_sha256": "83b6d92b75f5900ea7697bcc451889c3aee993a44e5ea50a664db55fa72d3040",
+      "status": "FAIL",
+      "tested_transitions": 23,
+      "minimum_static_cold_fraction": 0.9914705772324268,
+      "minimum_static_pixels": 399852,
+      "minimum_valid_pixels": 408839,
+      "first_failure": {
+        "source_frame": 265,
+        "static_cold_fraction": 0.9914705772324268,
+        "static_pixels": 400965,
+        "valid_pixels": 413000,
+        "reason": "inconsistent-background-motion"
+      }
+    },
+    {
+      "candidate": {
+        "sample_id": "Task_574_vkitti2_monocular_world_motion_magnitude_heatmap_000000175",
+        "scene": "Scene20",
+        "variation": "30-deg-right",
+        "split": "train",
+        "start": 324,
+        "input_last": 404,
+        "target_last": 403,
+        "source_sample_id": "Scene20/30-deg-right/Camera_0/00324-00404",
+        "leakage_group": "vkitti-2.0.3:Scene20"
+      },
+      "geometry_sha256": "5ea8b7ba8ac70a0dbe066cbc0dfa151a36a63c53e5ebdd7263d24b32b37d1d46",
+      "status": "PASS",
+      "tested_transitions": 80,
+      "minimum_static_cold_fraction": 0.9986115992970123,
+      "minimum_static_pixels": 396835,
+      "minimum_valid_pixels": 410222,
+      "first_failure": null
+    },
+    {
+      "candidate": {
+        "sample_id": "Task_574_vkitti2_monocular_world_motion_magnitude_heatmap_000000176",
+        "scene": "Scene20",
+        "variation": "30-deg-right",
+        "split": "train",
+        "start": 405,
+        "input_last": 485,
+        "target_last": 484,
+        "source_sample_id": "Scene20/30-deg-right/Camera_0/00405-00485",
+        "leakage_group": "vkitti-2.0.3:Scene20"
+      },
+      "geometry_sha256": "141be9551eb200acdfff80bfa9f2ce3514d12f5a654e757d36e0a10e96d15a62",
+      "status": "PASS",
+      "tested_transitions": 80,
+      "minimum_static_cold_fraction": 0.9987160870092249,
+      "minimum_static_pixels": 396714,
+      "minimum_valid_pixels": 405220,
+      "first_failure": null
+    },
+    {
+      "candidate": {
+        "sample_id": "Task_574_vkitti2_monocular_world_motion_magnitude_heatmap_000000177",
+        "scene": "Scene20",
+        "variation": "30-deg-right",
+        "split": "train",
+        "start": 486,
+        "input_last": 566,
+        "target_last": 565,
+        "source_sample_id": "Scene20/30-deg-right/Camera_0/00486-00566",
+        "leakage_group": "vkitti-2.0.3:Scene20"
+      },
+      "geometry_sha256": "809ad58c020736bd53a43ab97317b8ac52006c6bbc0c3344934059a632c3c5f5",
+      "status": "PASS",
+      "tested_transitions": 80,
+      "minimum_static_cold_fraction": 0.9987995745327458,
+      "minimum_static_pixels": 390569,
+      "minimum_valid_pixels": 402912,
+      "first_failure": null
+    },
+    {
+      "candidate": {
+        "sample_id": "Task_574_vkitti2_monocular_world_motion_magnitude_heatmap_000000178",
+        "scene": "Scene20",
+        "variation": "30-deg-right",
+        "split": "train",
+        "start": 567,
+        "input_last": 647,
+        "target_last": 646,
+        "source_sample_id": "Scene20/30-deg-right/Camera_0/00567-00647",
+        "leakage_group": "vkitti-2.0.3:Scene20"
+      },
+      "geometry_sha256": "1396d1f445143a7c8d2a72618ce2a2d6516e5711388e35e1f75648255ec3e0c9",
+      "status": "PASS",
+      "tested_transitions": 80,
+      "minimum_static_cold_fraction": 0.9972790157490364,
+      "minimum_static_pixels": 389883,
+      "minimum_valid_pixels": 395595,
+      "first_failure": null
+    },
+    {
+      "candidate": {
+        "sample_id": "Task_574_vkitti2_monocular_world_motion_magnitude_heatmap_000000179",
+        "scene": "Scene20",
+        "variation": "30-deg-right",
+        "split": "train",
+        "start": 648,
+        "input_last": 728,
+        "target_last": 727,
+        "source_sample_id": "Scene20/30-deg-right/Camera_0/00648-00728",
+        "leakage_group": "vkitti-2.0.3:Scene20"
+      },
+      "geometry_sha256": "c63711988c36e431663ebfa1a8bcdd985cf8916cf0af0522a0783b3d81d1ed3d",
+      "status": "PASS",
+      "tested_transitions": 80,
+      "minimum_static_cold_fraction": 0.9999906345995355,
+      "minimum_static_pixels": 417678,
+      "minimum_valid_pixels": 419382,
+      "first_failure": null
+    },
+    {
+      "candidate": {
+        "sample_id": "Task_574_vkitti2_monocular_world_motion_magnitude_heatmap_000000180",
+        "scene": "Scene20",
+        "variation": "30-deg-right",
+        "split": "train",
+        "start": 729,
+        "input_last": 809,
+        "target_last": 808,
+        "source_sample_id": "Scene20/30-deg-right/Camera_0/00729-00809",
+        "leakage_group": "vkitti-2.0.3:Scene20"
+      },
+      "geometry_sha256": "0be20bd5ef701f4a99a9c29d58dac9888b997017b63f2ae94953be4a51bd4911",
+      "status": "PASS",
+      "tested_transitions": 80,
+      "minimum_static_cold_fraction": 0.9988609909616423,
+      "minimum_static_pixels": 354300,
+      "minimum_valid_pixels": 387995,
+      "first_failure": null
+    },
+    {
+      "candidate": {
+        "sample_id": "Task_574_vkitti2_monocular_world_motion_magnitude_heatmap_000000181",
+        "scene": "Scene20",
+        "variation": "clone",
+        "split": "train",
+        "start": 0,
+        "input_last": 80,
+        "target_last": 79,
+        "source_sample_id": "Scene20/clone/Camera_0/00000-00080",
+        "leakage_group": "vkitti-2.0.3:Scene20"
+      },
+      "geometry_sha256": "8b7f6b9281469b8dfe09ae2c16659e9a778ff1b717978e16824e5c672f7d8fe7",
+      "status": "PASS",
+      "tested_transitions": 80,
+      "minimum_static_cold_fraction": 0.9967154811004159,
+      "minimum_static_pixels": 268537,
+      "minimum_valid_pixels": 337622,
+      "first_failure": null
+    },
+    {
+      "candidate": {
+        "sample_id": "Task_574_vkitti2_monocular_world_motion_magnitude_heatmap_000000182",
+        "scene": "Scene20",
+        "variation": "clone",
+        "split": "train",
+        "start": 81,
+        "input_last": 161,
+        "target_last": 160,
+        "source_sample_id": "Scene20/clone/Camera_0/00081-00161",
+        "leakage_group": "vkitti-2.0.3:Scene20"
+      },
+      "geometry_sha256": "478ab927b9980203a5d39ba9fe5e35d9673e7ba21afd9a43477d4b49670064d4",
+      "status": "PASS",
+      "tested_transitions": 80,
+      "minimum_static_cold_fraction": 0.9966638182724489,
+      "minimum_static_pixels": 239594,
+      "minimum_valid_pixels": 342351,
+      "first_failure": null
+    },
+    {
+      "candidate": {
+        "sample_id": "Task_574_vkitti2_monocular_world_motion_magnitude_heatmap_000000183",
+        "scene": "Scene20",
+        "variation": "clone",
+        "split": "train",
+        "start": 162,
+        "input_last": 242,
+        "target_last": 241,
+        "source_sample_id": "Scene20/clone/Camera_0/00162-00242",
+        "leakage_group": "vkitti-2.0.3:Scene20"
+      },
+      "geometry_sha256": "f86125fe99e2400bfe88d9b33dbe4e78d787df4f30df26a7218c2fe9b00282ad",
+      "status": "PASS",
+      "tested_transitions": 80,
+      "minimum_static_cold_fraction": 0.998729611818948,
+      "minimum_static_pixels": 256362,
+      "minimum_valid_pixels": 345234,
+      "first_failure": null
+    },
+    {
+      "candidate": {
+        "sample_id": "Task_574_vkitti2_monocular_world_motion_magnitude_heatmap_000000184",
+        "scene": "Scene20",
+        "variation": "clone",
+        "split": "train",
+        "start": 243,
+        "input_last": 323,
+        "target_last": 322,
+        "source_sample_id": "Scene20/clone/Camera_0/00243-00323",
+        "leakage_group": "vkitti-2.0.3:Scene20"
+      },
+      "geometry_sha256": "730013fb1ec717d026a38131100031ba63512a2d31a6e3f51621a941987009c5",
+      "status": "FAIL",
+      "tested_transitions": 23,
+      "minimum_static_cold_fraction": 0.994780923535743,
+      "minimum_static_pixels": 311912,
+      "minimum_valid_pixels": 364829,
+      "first_failure": {
+        "source_frame": 265,
+        "static_cold_fraction": 0.994780923535743,
+        "static_pixels": 344697,
+        "valid_pixels": 371057,
+        "reason": "inconsistent-background-motion"
+      }
+    },
+    {
+      "candidate": {
+        "sample_id": "Task_574_vkitti2_monocular_world_motion_magnitude_heatmap_000000185",
+        "scene": "Scene20",
+        "variation": "clone",
+        "split": "train",
+        "start": 324,
+        "input_last": 404,
+        "target_last": 403,
+        "source_sample_id": "Scene20/clone/Camera_0/00324-00404",
+        "leakage_group": "vkitti-2.0.3:Scene20"
+      },
+      "geometry_sha256": "7db0db1f782260ae059714ae34a21300de155e171d8c50d028cb2dd48738fabd",
+      "status": "PASS",
+      "tested_transitions": 80,
+      "minimum_static_cold_fraction": 0.9965628136721433,
+      "minimum_static_pixels": 243194,
+      "minimum_valid_pixels": 379897,
+      "first_failure": null
+    },
+    {
+      "candidate": {
+        "sample_id": "Task_574_vkitti2_monocular_world_motion_magnitude_heatmap_000000186",
+        "scene": "Scene20",
+        "variation": "clone",
+        "split": "train",
+        "start": 405,
+        "input_last": 485,
+        "target_last": 484,
+        "source_sample_id": "Scene20/clone/Camera_0/00405-00485",
+        "leakage_group": "vkitti-2.0.3:Scene20"
+      },
+      "geometry_sha256": "574c034abee760bc54e3f72f35474bd6afae7eab40cc2b1c36f0d89478c21ea1",
+      "status": "PASS",
+      "tested_transitions": 80,
+      "minimum_static_cold_fraction": 0.995771492254024,
+      "minimum_static_pixels": 293999,
+      "minimum_valid_pixels": 382957,
+      "first_failure": null
+    },
+    {
+      "candidate": {
+        "sample_id": "Task_574_vkitti2_monocular_world_motion_magnitude_heatmap_000000187",
+        "scene": "Scene20",
+        "variation": "clone",
+        "split": "train",
+        "start": 486,
+        "input_last": 566,
+        "target_last": 565,
+        "source_sample_id": "Scene20/clone/Camera_0/00486-00566",
+        "leakage_group": "vkitti-2.0.3:Scene20"
+      },
+      "geometry_sha256": "a46cb5487e8a5883847280893515022b2c1f0821ee74b51ca825e9882bb6b575",
+      "status": "PASS",
+      "tested_transitions": 80,
+      "minimum_static_cold_fraction": 0.9978367353762309,
+      "minimum_static_pixels": 276840,
+      "minimum_valid_pixels": 380734,
+      "first_failure": null
+    },
+    {
+      "candidate": {
+        "sample_id": "Task_574_vkitti2_monocular_world_motion_magnitude_heatmap_000000188",
+        "scene": "Scene20",
+        "variation": "clone",
+        "split": "train",
+        "start": 567,
+        "input_last": 647,
+        "target_last": 646,
+        "source_sample_id": "Scene20/clone/Camera_0/00567-00647",
+        "leakage_group": "vkitti-2.0.3:Scene20"
+      },
+      "geometry_sha256": "89c3972a0572bb0cbd2b2cb6c5617bef5cb61eb8c99a3f943b8216856eede5fd",
+      "status": "PASS",
+      "tested_transitions": 80,
+      "minimum_static_cold_fraction": 0.9980883400275071,
+      "minimum_static_pixels": 314452,
+      "minimum_valid_pixels": 360231,
+      "first_failure": null
+    },
+    {
+      "candidate": {
+        "sample_id": "Task_574_vkitti2_monocular_world_motion_magnitude_heatmap_000000189",
+        "scene": "Scene20",
+        "variation": "clone",
+        "split": "train",
+        "start": 648,
+        "input_last": 728,
+        "target_last": 727,
+        "source_sample_id": "Scene20/clone/Camera_0/00648-00728",
+        "leakage_group": "vkitti-2.0.3:Scene20"
+      },
+      "geometry_sha256": "55c45d331ed32666238c0e476dab86bb6ed31694c37a4de4acdc06249d4ef3f1",
+      "status": "PASS",
+      "tested_transitions": 80,
+      "minimum_static_cold_fraction": 0.9999798616495323,
+      "minimum_static_pixels": 395742,
+      "minimum_valid_pixels": 397952,
+      "first_failure": null
+    },
+    {
+      "candidate": {
+        "sample_id": "Task_574_vkitti2_monocular_world_motion_magnitude_heatmap_000000190",
+        "scene": "Scene20",
+        "variation": "clone",
+        "split": "train",
+        "start": 729,
+        "input_last": 809,
+        "target_last": 808,
+        "source_sample_id": "Scene20/clone/Camera_0/00729-00809",
+        "leakage_group": "vkitti-2.0.3:Scene20"
+      },
+      "geometry_sha256": "1be9c136805b39e97565c62f4e1448843e2f4d0f998ba4499465a1ff4593a2d7",
+      "status": "PASS",
+      "tested_transitions": 80,
+      "minimum_static_cold_fraction": 0.9993113246288168,
+      "minimum_static_pixels": 319450,
+      "minimum_valid_pixels": 342820,
+      "first_failure": null
+    },
+    {
+      "candidate": {
+        "sample_id": "Task_574_vkitti2_monocular_world_motion_magnitude_heatmap_000000191",
+        "scene": "Scene20",
+        "variation": "fog",
+        "split": "train",
+        "start": 0,
+        "input_last": 80,
+        "target_last": 79,
+        "source_sample_id": "Scene20/fog/Camera_0/00000-00080",
+        "leakage_group": "vkitti-2.0.3:Scene20"
+      },
+      "geometry_sha256": "237e452434cb8df4798ce8911f5818179d7517b3b2983abcc50ed3c13f26de32",
+      "status": "PASS",
+      "tested_transitions": 80,
+      "minimum_static_cold_fraction": 0.9967154811004159,
+      "minimum_static_pixels": 268537,
+      "minimum_valid_pixels": 337622,
+      "first_failure": null
+    },
+    {
+      "candidate": {
+        "sample_id": "Task_574_vkitti2_monocular_world_motion_magnitude_heatmap_000000192",
+        "scene": "Scene20",
+        "variation": "fog",
+        "split": "train",
+        "start": 81,
+        "input_last": 161,
+        "target_last": 160,
+        "source_sample_id": "Scene20/fog/Camera_0/00081-00161",
+        "leakage_group": "vkitti-2.0.3:Scene20"
+      },
+      "geometry_sha256": "910dbedabb38102be16d136e1dc4dbcac12228a9f4c9392318e7c04896d9757c",
+      "status": "PASS",
+      "tested_transitions": 80,
+      "minimum_static_cold_fraction": 0.9966638182724489,
+      "minimum_static_pixels": 239594,
+      "minimum_valid_pixels": 342351,
+      "first_failure": null
+    },
+    {
+      "candidate": {
+        "sample_id": "Task_574_vkitti2_monocular_world_motion_magnitude_heatmap_000000193",
+        "scene": "Scene20",
+        "variation": "fog",
+        "split": "train",
+        "start": 162,
+        "input_last": 242,
+        "target_last": 241,
+        "source_sample_id": "Scene20/fog/Camera_0/00162-00242",
+        "leakage_group": "vkitti-2.0.3:Scene20"
+      },
+      "geometry_sha256": "ccf1be581c84c1b621e93c42c9510f8201975df59432e83595635ebaf4f0bc14",
+      "status": "PASS",
+      "tested_transitions": 80,
+      "minimum_static_cold_fraction": 0.998729611818948,
+      "minimum_static_pixels": 256362,
+      "minimum_valid_pixels": 345234,
+      "first_failure": null
+    },
+    {
+      "candidate": {
+        "sample_id": "Task_574_vkitti2_monocular_world_motion_magnitude_heatmap_000000194",
+        "scene": "Scene20",
+        "variation": "fog",
+        "split": "train",
+        "start": 243,
+        "input_last": 323,
+        "target_last": 322,
+        "source_sample_id": "Scene20/fog/Camera_0/00243-00323",
+        "leakage_group": "vkitti-2.0.3:Scene20"
+      },
+      "geometry_sha256": "73b8e4df3a4675a2c2731f3395ce2f3809d47152dfb6ec5f6fe737563ef5e627",
+      "status": "FAIL",
+      "tested_transitions": 23,
+      "minimum_static_cold_fraction": 0.994780923535743,
+      "minimum_static_pixels": 311912,
+      "minimum_valid_pixels": 364829,
+      "first_failure": {
+        "source_frame": 265,
+        "static_cold_fraction": 0.994780923535743,
+        "static_pixels": 344697,
+        "valid_pixels": 371057,
+        "reason": "inconsistent-background-motion"
+      }
+    },
+    {
+      "candidate": {
+        "sample_id": "Task_574_vkitti2_monocular_world_motion_magnitude_heatmap_000000195",
+        "scene": "Scene20",
+        "variation": "fog",
+        "split": "train",
+        "start": 324,
+        "input_last": 404,
+        "target_last": 403,
+        "source_sample_id": "Scene20/fog/Camera_0/00324-00404",
+        "leakage_group": "vkitti-2.0.3:Scene20"
+      },
+      "geometry_sha256": "01b73c4617266ce8c5e7de98f6a6757e54b88ab53f6b4c876af08400c31fcb76",
+      "status": "PASS",
+      "tested_transitions": 80,
+      "minimum_static_cold_fraction": 0.9965628136721433,
+      "minimum_static_pixels": 243194,
+      "minimum_valid_pixels": 379897,
+      "first_failure": null
+    },
+    {
+      "candidate": {
+        "sample_id": "Task_574_vkitti2_monocular_world_motion_magnitude_heatmap_000000196",
+        "scene": "Scene20",
+        "variation": "fog",
+        "split": "train",
+        "start": 405,
+        "input_last": 485,
+        "target_last": 484,
+        "source_sample_id": "Scene20/fog/Camera_0/00405-00485",
+        "leakage_group": "vkitti-2.0.3:Scene20"
+      },
+      "geometry_sha256": "8b1e992518a04ac70861e6aff390709a69c3f7e5b50cf0986a7ead0499e178ee",
+      "status": "PASS",
+      "tested_transitions": 80,
+      "minimum_static_cold_fraction": 0.995771492254024,
+      "minimum_static_pixels": 293999,
+      "minimum_valid_pixels": 382957,
+      "first_failure": null
+    },
+    {
+      "candidate": {
+        "sample_id": "Task_574_vkitti2_monocular_world_motion_magnitude_heatmap_000000197",
+        "scene": "Scene20",
+        "variation": "fog",
+        "split": "train",
+        "start": 486,
+        "input_last": 566,
+        "target_last": 565,
+        "source_sample_id": "Scene20/fog/Camera_0/00486-00566",
+        "leakage_group": "vkitti-2.0.3:Scene20"
+      },
+      "geometry_sha256": "6fcf19f58d9f333595aede1fc17c8b2b6c20cec15257af8f9fadd4c9da9455a3",
+      "status": "PASS",
+      "tested_transitions": 80,
+      "minimum_static_cold_fraction": 0.9978367353762309,
+      "minimum_static_pixels": 276840,
+      "minimum_valid_pixels": 380734,
+      "first_failure": null
+    },
+    {
+      "candidate": {
+        "sample_id": "Task_574_vkitti2_monocular_world_motion_magnitude_heatmap_000000198",
+        "scene": "Scene20",
+        "variation": "fog",
+        "split": "train",
+        "start": 567,
+        "input_last": 647,
+        "target_last": 646,
+        "source_sample_id": "Scene20/fog/Camera_0/00567-00647",
+        "leakage_group": "vkitti-2.0.3:Scene20"
+      },
+      "geometry_sha256": "deb42d4a05bebe7ba6a733de744fa57afa18bca14f37f8f35ceb3608a930e2eb",
+      "status": "PASS",
+      "tested_transitions": 80,
+      "minimum_static_cold_fraction": 0.9980883400275071,
+      "minimum_static_pixels": 314452,
+      "minimum_valid_pixels": 360231,
+      "first_failure": null
+    },
+    {
+      "candidate": {
+        "sample_id": "Task_574_vkitti2_monocular_world_motion_magnitude_heatmap_000000199",
+        "scene": "Scene20",
+        "variation": "fog",
+        "split": "train",
+        "start": 648,
+        "input_last": 728,
+        "target_last": 727,
+        "source_sample_id": "Scene20/fog/Camera_0/00648-00728",
+        "leakage_group": "vkitti-2.0.3:Scene20"
+      },
+      "geometry_sha256": "4ab9b0eaf4fe04b2291dab35c01292e0b1553aabeff4dd63014ff2f0e064ca56",
+      "status": "PASS",
+      "tested_transitions": 80,
+      "minimum_static_cold_fraction": 0.9999798616495323,
+      "minimum_static_pixels": 395742,
+      "minimum_valid_pixels": 397952,
+      "first_failure": null
+    },
+    {
+      "candidate": {
+        "sample_id": "Task_574_vkitti2_monocular_world_motion_magnitude_heatmap_000000200",
+        "scene": "Scene20",
+        "variation": "fog",
+        "split": "train",
+        "start": 729,
+        "input_last": 809,
+        "target_last": 808,
+        "source_sample_id": "Scene20/fog/Camera_0/00729-00809",
+        "leakage_group": "vkitti-2.0.3:Scene20"
+      },
+      "geometry_sha256": "307a048aba5cfc5f6429b81831838957da0c21e0b5fc258d645650b421a8f1dc",
+      "status": "PASS",
+      "tested_transitions": 80,
+      "minimum_static_cold_fraction": 0.9993113246288168,
+      "minimum_static_pixels": 319450,
+      "minimum_valid_pixels": 342820,
+      "first_failure": null
+    },
+    {
+      "candidate": {
+        "sample_id": "Task_574_vkitti2_monocular_world_motion_magnitude_heatmap_000000201",
+        "scene": "Scene20",
+        "variation": "morning",
+        "split": "train",
+        "start": 0,
+        "input_last": 80,
+        "target_last": 79,
+        "source_sample_id": "Scene20/morning/Camera_0/00000-00080",
+        "leakage_group": "vkitti-2.0.3:Scene20"
+      },
+      "geometry_sha256": "4ddef58c90dd7f5ac23f10a23969d70e2765ccc0a56e6a9304fcac03ec44a4ef",
+      "status": "PASS",
+      "tested_transitions": 80,
+      "minimum_static_cold_fraction": 0.9967154811004159,
+      "minimum_static_pixels": 268537,
+      "minimum_valid_pixels": 337622,
+      "first_failure": null
+    },
+    {
+      "candidate": {
+        "sample_id": "Task_574_vkitti2_monocular_world_motion_magnitude_heatmap_000000202",
+        "scene": "Scene20",
+        "variation": "morning",
+        "split": "train",
+        "start": 81,
+        "input_last": 161,
+        "target_last": 160,
+        "source_sample_id": "Scene20/morning/Camera_0/00081-00161",
+        "leakage_group": "vkitti-2.0.3:Scene20"
+      },
+      "geometry_sha256": "b2d7ba3b207e9176f016a21285347c414486af846868ab413f21edea51f7efa0",
+      "status": "PASS",
+      "tested_transitions": 80,
+      "minimum_static_cold_fraction": 0.9966638182724489,
+      "minimum_static_pixels": 239594,
+      "minimum_valid_pixels": 342351,
+      "first_failure": null
+    },
+    {
+      "candidate": {
+        "sample_id": "Task_574_vkitti2_monocular_world_motion_magnitude_heatmap_000000203",
+        "scene": "Scene20",
+        "variation": "morning",
+        "split": "train",
+        "start": 162,
+        "input_last": 242,
+        "target_last": 241,
+        "source_sample_id": "Scene20/morning/Camera_0/00162-00242",
+        "leakage_group": "vkitti-2.0.3:Scene20"
+      },
+      "geometry_sha256": "2f3cc3e1acec0fdd6c77a4ce2e7d1d15d878d74aabf6293af06dc16a5a32f0de",
+      "status": "PASS",
+      "tested_transitions": 80,
+      "minimum_static_cold_fraction": 0.998729611818948,
+      "minimum_static_pixels": 256362,
+      "minimum_valid_pixels": 345234,
+      "first_failure": null
+    },
+    {
+      "candidate": {
+        "sample_id": "Task_574_vkitti2_monocular_world_motion_magnitude_heatmap_000000204",
+        "scene": "Scene20",
+        "variation": "morning",
+        "split": "train",
+        "start": 243,
+        "input_last": 323,
+        "target_last": 322,
+        "source_sample_id": "Scene20/morning/Camera_0/00243-00323",
+        "leakage_group": "vkitti-2.0.3:Scene20"
+      },
+      "geometry_sha256": "a7637d1405cd66d7680b86e254001837211fb2c3422277a82c1426bd615779af",
+      "status": "FAIL",
+      "tested_transitions": 23,
+      "minimum_static_cold_fraction": 0.994780923535743,
+      "minimum_static_pixels": 311912,
+      "minimum_valid_pixels": 364829,
+      "first_failure": {
+        "source_frame": 265,
+        "static_cold_fraction": 0.994780923535743,
+        "static_pixels": 344697,
+        "valid_pixels": 371057,
+        "reason": "inconsistent-background-motion"
+      }
+    },
+    {
+      "candidate": {
+        "sample_id": "Task_574_vkitti2_monocular_world_motion_magnitude_heatmap_000000205",
+        "scene": "Scene20",
+        "variation": "morning",
+        "split": "train",
+        "start": 324,
+        "input_last": 404,
+        "target_last": 403,
+        "source_sample_id": "Scene20/morning/Camera_0/00324-00404",
+        "leakage_group": "vkitti-2.0.3:Scene20"
+      },
+      "geometry_sha256": "1d45924c1c9b8897f2503aa59826513421e8a8517eb2b92c57c534fc241a7ac8",
+      "status": "PASS",
+      "tested_transitions": 80,
+      "minimum_static_cold_fraction": 0.9965628136721433,
+      "minimum_static_pixels": 243194,
+      "minimum_valid_pixels": 379897,
+      "first_failure": null
+    },
+    {
+      "candidate": {
+        "sample_id": "Task_574_vkitti2_monocular_world_motion_magnitude_heatmap_000000206",
+        "scene": "Scene20",
+        "variation": "morning",
+        "split": "train",
+        "start": 405,
+        "input_last": 485,
+        "target_last": 484,
+        "source_sample_id": "Scene20/morning/Camera_0/00405-00485",
+        "leakage_group": "vkitti-2.0.3:Scene20"
+      },
+      "geometry_sha256": "f05083906f6c4f316a83fbf5f11aa8befcf2eaabcd475ad67857e8b3a9195b71",
+      "status": "PASS",
+      "tested_transitions": 80,
+      "minimum_static_cold_fraction": 0.995771492254024,
+      "minimum_static_pixels": 293999,
+      "minimum_valid_pixels": 382957,
+      "first_failure": null
+    },
+    {
+      "candidate": {
+        "sample_id": "Task_574_vkitti2_monocular_world_motion_magnitude_heatmap_000000207",
+        "scene": "Scene20",
+        "variation": "morning",
+        "split": "train",
+        "start": 486,
+        "input_last": 566,
+        "target_last": 565,
+        "source_sample_id": "Scene20/morning/Camera_0/00486-00566",
+        "leakage_group": "vkitti-2.0.3:Scene20"
+      },
+      "geometry_sha256": "581cf25b934b30461c4a6496c027aa23e27f35c80b8522b10d1d6c420855b625",
+      "status": "PASS",
+      "tested_transitions": 80,
+      "minimum_static_cold_fraction": 0.9978367353762309,
+      "minimum_static_pixels": 276840,
+      "minimum_valid_pixels": 380734,
+      "first_failure": null
+    },
+    {
+      "candidate": {
+        "sample_id": "Task_574_vkitti2_monocular_world_motion_magnitude_heatmap_000000208",
+        "scene": "Scene20",
+        "variation": "morning",
+        "split": "train",
+        "start": 567,
+        "input_last": 647,
+        "target_last": 646,
+        "source_sample_id": "Scene20/morning/Camera_0/00567-00647",
+        "leakage_group": "vkitti-2.0.3:Scene20"
+      },
+      "geometry_sha256": "e9ce15aa81732b2ff75f60d3fb8ea4f80eb0d5fb31cd60004585b395e6832773",
+      "status": "PASS",
+      "tested_transitions": 80,
+      "minimum_static_cold_fraction": 0.9980883400275071,
+      "minimum_static_pixels": 314452,
+      "minimum_valid_pixels": 360231,
+      "first_failure": null
+    },
+    {
+      "candidate": {
+        "sample_id": "Task_574_vkitti2_monocular_world_motion_magnitude_heatmap_000000209",
+        "scene": "Scene20",
+        "variation": "morning",
+        "split": "train",
+        "start": 648,
+        "input_last": 728,
+        "target_last": 727,
+        "source_sample_id": "Scene20/morning/Camera_0/00648-00728",
+        "leakage_group": "vkitti-2.0.3:Scene20"
+      },
+      "geometry_sha256": "0743e728c08914d3d0bfb208170cb84a6135631859b072a30da548892fac3dff",
+      "status": "PASS",
+      "tested_transitions": 80,
+      "minimum_static_cold_fraction": 0.9999798616495323,
+      "minimum_static_pixels": 395742,
+      "minimum_valid_pixels": 397952,
+      "first_failure": null
+    },
+    {
+      "candidate": {
+        "sample_id": "Task_574_vkitti2_monocular_world_motion_magnitude_heatmap_000000210",
+        "scene": "Scene20",
+        "variation": "morning",
+        "split": "train",
+        "start": 729,
+        "input_last": 809,
+        "target_last": 808,
+        "source_sample_id": "Scene20/morning/Camera_0/00729-00809",
+        "leakage_group": "vkitti-2.0.3:Scene20"
+      },
+      "geometry_sha256": "640f50f21e02626e8ff48be8779f7a84a0b11f6c151f15100bef54f3e03faa17",
+      "status": "PASS",
+      "tested_transitions": 80,
+      "minimum_static_cold_fraction": 0.9993113246288168,
+      "minimum_static_pixels": 319450,
+      "minimum_valid_pixels": 342820,
+      "first_failure": null
+    },
+    {
+      "candidate": {
+        "sample_id": "Task_574_vkitti2_monocular_world_motion_magnitude_heatmap_000000211",
+        "scene": "Scene20",
+        "variation": "overcast",
+        "split": "train",
+        "start": 0,
+        "input_last": 80,
+        "target_last": 79,
+        "source_sample_id": "Scene20/overcast/Camera_0/00000-00080",
+        "leakage_group": "vkitti-2.0.3:Scene20"
+      },
+      "geometry_sha256": "237e452434cb8df4798ce8911f5818179d7517b3b2983abcc50ed3c13f26de32",
+      "status": "PASS",
+      "tested_transitions": 80,
+      "minimum_static_cold_fraction": 0.9967154811004159,
+      "minimum_static_pixels": 268537,
+      "minimum_valid_pixels": 337622,
+      "first_failure": null
+    },
+    {
+      "candidate": {
+        "sample_id": "Task_574_vkitti2_monocular_world_motion_magnitude_heatmap_000000212",
+        "scene": "Scene20",
+        "variation": "overcast",
+        "split": "train",
+        "start": 81,
+        "input_last": 161,
+        "target_last": 160,
+        "source_sample_id": "Scene20/overcast/Camera_0/00081-00161",
+        "leakage_group": "vkitti-2.0.3:Scene20"
+      },
+      "geometry_sha256": "910dbedabb38102be16d136e1dc4dbcac12228a9f4c9392318e7c04896d9757c",
+      "status": "PASS",
+      "tested_transitions": 80,
+      "minimum_static_cold_fraction": 0.9966638182724489,
+      "minimum_static_pixels": 239594,
+      "minimum_valid_pixels": 342351,
+      "first_failure": null
+    },
+    {
+      "candidate": {
+        "sample_id": "Task_574_vkitti2_monocular_world_motion_magnitude_heatmap_000000213",
+        "scene": "Scene20",
+        "variation": "overcast",
+        "split": "train",
+        "start": 162,
+        "input_last": 242,
+        "target_last": 241,
+        "source_sample_id": "Scene20/overcast/Camera_0/00162-00242",
+        "leakage_group": "vkitti-2.0.3:Scene20"
+      },
+      "geometry_sha256": "ccf1be581c84c1b621e93c42c9510f8201975df59432e83595635ebaf4f0bc14",
+      "status": "PASS",
+      "tested_transitions": 80,
+      "minimum_static_cold_fraction": 0.998729611818948,
+      "minimum_static_pixels": 256362,
+      "minimum_valid_pixels": 345234,
+      "first_failure": null
+    },
+    {
+      "candidate": {
+        "sample_id": "Task_574_vkitti2_monocular_world_motion_magnitude_heatmap_000000214",
+        "scene": "Scene20",
+        "variation": "overcast",
+        "split": "train",
+        "start": 243,
+        "input_last": 323,
+        "target_last": 322,
+        "source_sample_id": "Scene20/overcast/Camera_0/00243-00323",
+        "leakage_group": "vkitti-2.0.3:Scene20"
+      },
+      "geometry_sha256": "73b8e4df3a4675a2c2731f3395ce2f3809d47152dfb6ec5f6fe737563ef5e627",
+      "status": "FAIL",
+      "tested_transitions": 23,
+      "minimum_static_cold_fraction": 0.994780923535743,
+      "minimum_static_pixels": 311912,
+      "minimum_valid_pixels": 364829,
+      "first_failure": {
+        "source_frame": 265,
+        "static_cold_fraction": 0.994780923535743,
+        "static_pixels": 344697,
+        "valid_pixels": 371057,
+        "reason": "inconsistent-background-motion"
+      }
+    },
+    {
+      "candidate": {
+        "sample_id": "Task_574_vkitti2_monocular_world_motion_magnitude_heatmap_000000215",
+        "scene": "Scene20",
+        "variation": "overcast",
+        "split": "train",
+        "start": 324,
+        "input_last": 404,
+        "target_last": 403,
+        "source_sample_id": "Scene20/overcast/Camera_0/00324-00404",
+        "leakage_group": "vkitti-2.0.3:Scene20"
+      },
+      "geometry_sha256": "01b73c4617266ce8c5e7de98f6a6757e54b88ab53f6b4c876af08400c31fcb76",
+      "status": "PASS",
+      "tested_transitions": 80,
+      "minimum_static_cold_fraction": 0.9965628136721433,
+      "minimum_static_pixels": 243194,
+      "minimum_valid_pixels": 379897,
+      "first_failure": null
+    },
+    {
+      "candidate": {
+        "sample_id": "Task_574_vkitti2_monocular_world_motion_magnitude_heatmap_000000216",
+        "scene": "Scene20",
+        "variation": "overcast",
+        "split": "train",
+        "start": 405,
+        "input_last": 485,
+        "target_last": 484,
+        "source_sample_id": "Scene20/overcast/Camera_0/00405-00485",
+        "leakage_group": "vkitti-2.0.3:Scene20"
+      },
+      "geometry_sha256": "8b1e992518a04ac70861e6aff390709a69c3f7e5b50cf0986a7ead0499e178ee",
+      "status": "PASS",
+      "tested_transitions": 80,
+      "minimum_static_cold_fraction": 0.995771492254024,
+      "minimum_static_pixels": 293999,
+      "minimum_valid_pixels": 382957,
+      "first_failure": null
+    },
+    {
+      "candidate": {
+        "sample_id": "Task_574_vkitti2_monocular_world_motion_magnitude_heatmap_000000217",
+        "scene": "Scene20",
+        "variation": "overcast",
+        "split": "train",
+        "start": 486,
+        "input_last": 566,
+        "target_last": 565,
+        "source_sample_id": "Scene20/overcast/Camera_0/00486-00566",
+        "leakage_group": "vkitti-2.0.3:Scene20"
+      },
+      "geometry_sha256": "6fcf19f58d9f333595aede1fc17c8b2b6c20cec15257af8f9fadd4c9da9455a3",
+      "status": "PASS",
+      "tested_transitions": 80,
+      "minimum_static_cold_fraction": 0.9978367353762309,
+      "minimum_static_pixels": 276840,
+      "minimum_valid_pixels": 380734,
+      "first_failure": null
+    },
+    {
+      "candidate": {
+        "sample_id": "Task_574_vkitti2_monocular_world_motion_magnitude_heatmap_000000218",
+        "scene": "Scene20",
+        "variation": "overcast",
+        "split": "train",
+        "start": 567,
+        "input_last": 647,
+        "target_last": 646,
+        "source_sample_id": "Scene20/overcast/Camera_0/00567-00647",
+        "leakage_group": "vkitti-2.0.3:Scene20"
+      },
+      "geometry_sha256": "deb42d4a05bebe7ba6a733de744fa57afa18bca14f37f8f35ceb3608a930e2eb",
+      "status": "PASS",
+      "tested_transitions": 80,
+      "minimum_static_cold_fraction": 0.9980883400275071,
+      "minimum_static_pixels": 314452,
+      "minimum_valid_pixels": 360231,
+      "first_failure": null
+    },
+    {
+      "candidate": {
+        "sample_id": "Task_574_vkitti2_monocular_world_motion_magnitude_heatmap_000000219",
+        "scene": "Scene20",
+        "variation": "overcast",
+        "split": "train",
+        "start": 648,
+        "input_last": 728,
+        "target_last": 727,
+        "source_sample_id": "Scene20/overcast/Camera_0/00648-00728",
+        "leakage_group": "vkitti-2.0.3:Scene20"
+      },
+      "geometry_sha256": "4ab9b0eaf4fe04b2291dab35c01292e0b1553aabeff4dd63014ff2f0e064ca56",
+      "status": "PASS",
+      "tested_transitions": 80,
+      "minimum_static_cold_fraction": 0.9999798616495323,
+      "minimum_static_pixels": 395742,
+      "minimum_valid_pixels": 397952,
+      "first_failure": null
+    },
+    {
+      "candidate": {
+        "sample_id": "Task_574_vkitti2_monocular_world_motion_magnitude_heatmap_000000220",
+        "scene": "Scene20",
+        "variation": "overcast",
+        "split": "train",
+        "start": 729,
+        "input_last": 809,
+        "target_last": 808,
+        "source_sample_id": "Scene20/overcast/Camera_0/00729-00809",
+        "leakage_group": "vkitti-2.0.3:Scene20"
+      },
+      "geometry_sha256": "307a048aba5cfc5f6429b81831838957da0c21e0b5fc258d645650b421a8f1dc",
+      "status": "PASS",
+      "tested_transitions": 80,
+      "minimum_static_cold_fraction": 0.9993113246288168,
+      "minimum_static_pixels": 319450,
+      "minimum_valid_pixels": 342820,
+      "first_failure": null
+    },
+    {
+      "candidate": {
+        "sample_id": "Task_574_vkitti2_monocular_world_motion_magnitude_heatmap_000000221",
+        "scene": "Scene20",
+        "variation": "rain",
+        "split": "train",
+        "start": 0,
+        "input_last": 80,
+        "target_last": 79,
+        "source_sample_id": "Scene20/rain/Camera_0/00000-00080",
+        "leakage_group": "vkitti-2.0.3:Scene20"
+      },
+      "geometry_sha256": "237e452434cb8df4798ce8911f5818179d7517b3b2983abcc50ed3c13f26de32",
+      "status": "PASS",
+      "tested_transitions": 80,
+      "minimum_static_cold_fraction": 0.9967154811004159,
+      "minimum_static_pixels": 268537,
+      "minimum_valid_pixels": 337622,
+      "first_failure": null
+    },
+    {
+      "candidate": {
+        "sample_id": "Task_574_vkitti2_monocular_world_motion_magnitude_heatmap_000000222",
+        "scene": "Scene20",
+        "variation": "rain",
+        "split": "train",
+        "start": 81,
+        "input_last": 161,
+        "target_last": 160,
+        "source_sample_id": "Scene20/rain/Camera_0/00081-00161",
+        "leakage_group": "vkitti-2.0.3:Scene20"
+      },
+      "geometry_sha256": "910dbedabb38102be16d136e1dc4dbcac12228a9f4c9392318e7c04896d9757c",
+      "status": "PASS",
+      "tested_transitions": 80,
+      "minimum_static_cold_fraction": 0.9966638182724489,
+      "minimum_static_pixels": 239594,
+      "minimum_valid_pixels": 342351,
+      "first_failure": null
+    },
+    {
+      "candidate": {
+        "sample_id": "Task_574_vkitti2_monocular_world_motion_magnitude_heatmap_000000223",
+        "scene": "Scene20",
+        "variation": "rain",
+        "split": "train",
+        "start": 162,
+        "input_last": 242,
+        "target_last": 241,
+        "source_sample_id": "Scene20/rain/Camera_0/00162-00242",
+        "leakage_group": "vkitti-2.0.3:Scene20"
+      },
+      "geometry_sha256": "ccf1be581c84c1b621e93c42c9510f8201975df59432e83595635ebaf4f0bc14",
+      "status": "PASS",
+      "tested_transitions": 80,
+      "minimum_static_cold_fraction": 0.998729611818948,
+      "minimum_static_pixels": 256362,
+      "minimum_valid_pixels": 345234,
+      "first_failure": null
+    },
+    {
+      "candidate": {
+        "sample_id": "Task_574_vkitti2_monocular_world_motion_magnitude_heatmap_000000224",
+        "scene": "Scene20",
+        "variation": "rain",
+        "split": "train",
+        "start": 243,
+        "input_last": 323,
+        "target_last": 322,
+        "source_sample_id": "Scene20/rain/Camera_0/00243-00323",
+        "leakage_group": "vkitti-2.0.3:Scene20"
+      },
+      "geometry_sha256": "73b8e4df3a4675a2c2731f3395ce2f3809d47152dfb6ec5f6fe737563ef5e627",
+      "status": "FAIL",
+      "tested_transitions": 23,
+      "minimum_static_cold_fraction": 0.994780923535743,
+      "minimum_static_pixels": 311912,
+      "minimum_valid_pixels": 364829,
+      "first_failure": {
+        "source_frame": 265,
+        "static_cold_fraction": 0.994780923535743,
+        "static_pixels": 344697,
+        "valid_pixels": 371057,
+        "reason": "inconsistent-background-motion"
+      }
+    },
+    {
+      "candidate": {
+        "sample_id": "Task_574_vkitti2_monocular_world_motion_magnitude_heatmap_000000225",
+        "scene": "Scene20",
+        "variation": "rain",
+        "split": "train",
+        "start": 324,
+        "input_last": 404,
+        "target_last": 403,
+        "source_sample_id": "Scene20/rain/Camera_0/00324-00404",
+        "leakage_group": "vkitti-2.0.3:Scene20"
+      },
+      "geometry_sha256": "01b73c4617266ce8c5e7de98f6a6757e54b88ab53f6b4c876af08400c31fcb76",
+      "status": "PASS",
+      "tested_transitions": 80,
+      "minimum_static_cold_fraction": 0.9965628136721433,
+      "minimum_static_pixels": 243194,
+      "minimum_valid_pixels": 379897,
+      "first_failure": null
+    },
+    {
+      "candidate": {
+        "sample_id": "Task_574_vkitti2_monocular_world_motion_magnitude_heatmap_000000226",
+        "scene": "Scene20",
+        "variation": "rain",
+        "split": "train",
+        "start": 405,
+        "input_last": 485,
+        "target_last": 484,
+        "source_sample_id": "Scene20/rain/Camera_0/00405-00485",
+        "leakage_group": "vkitti-2.0.3:Scene20"
+      },
+      "geometry_sha256": "8b1e992518a04ac70861e6aff390709a69c3f7e5b50cf0986a7ead0499e178ee",
+      "status": "PASS",
+      "tested_transitions": 80,
+      "minimum_static_cold_fraction": 0.995771492254024,
+      "minimum_static_pixels": 293999,
+      "minimum_valid_pixels": 382957,
+      "first_failure": null
+    },
+    {
+      "candidate": {
+        "sample_id": "Task_574_vkitti2_monocular_world_motion_magnitude_heatmap_000000227",
+        "scene": "Scene20",
+        "variation": "rain",
+        "split": "train",
+        "start": 486,
+        "input_last": 566,
+        "target_last": 565,
+        "source_sample_id": "Scene20/rain/Camera_0/00486-00566",
+        "leakage_group": "vkitti-2.0.3:Scene20"
+      },
+      "geometry_sha256": "6fcf19f58d9f333595aede1fc17c8b2b6c20cec15257af8f9fadd4c9da9455a3",
+      "status": "PASS",
+      "tested_transitions": 80,
+      "minimum_static_cold_fraction": 0.9978367353762309,
+      "minimum_static_pixels": 276840,
+      "minimum_valid_pixels": 380734,
+      "first_failure": null
+    },
+    {
+      "candidate": {
+        "sample_id": "Task_574_vkitti2_monocular_world_motion_magnitude_heatmap_000000228",
+        "scene": "Scene20",
+        "variation": "rain",
+        "split": "train",
+        "start": 567,
+        "input_last": 647,
+        "target_last": 646,
+        "source_sample_id": "Scene20/rain/Camera_0/00567-00647",
+        "leakage_group": "vkitti-2.0.3:Scene20"
+      },
+      "geometry_sha256": "deb42d4a05bebe7ba6a733de744fa57afa18bca14f37f8f35ceb3608a930e2eb",
+      "status": "PASS",
+      "tested_transitions": 80,
+      "minimum_static_cold_fraction": 0.9980883400275071,
+      "minimum_static_pixels": 314452,
+      "minimum_valid_pixels": 360231,
+      "first_failure": null
+    },
+    {
+      "candidate": {
+        "sample_id": "Task_574_vkitti2_monocular_world_motion_magnitude_heatmap_000000229",
+        "scene": "Scene20",
+        "variation": "rain",
+        "split": "train",
+        "start": 648,
+        "input_last": 728,
+        "target_last": 727,
+        "source_sample_id": "Scene20/rain/Camera_0/00648-00728",
+        "leakage_group": "vkitti-2.0.3:Scene20"
+      },
+      "geometry_sha256": "4ab9b0eaf4fe04b2291dab35c01292e0b1553aabeff4dd63014ff2f0e064ca56",
+      "status": "PASS",
+      "tested_transitions": 80,
+      "minimum_static_cold_fraction": 0.9999798616495323,
+      "minimum_static_pixels": 395742,
+      "minimum_valid_pixels": 397952,
+      "first_failure": null
+    },
+    {
+      "candidate": {
+        "sample_id": "Task_574_vkitti2_monocular_world_motion_magnitude_heatmap_000000230",
+        "scene": "Scene20",
+        "variation": "rain",
+        "split": "train",
+        "start": 729,
+        "input_last": 809,
+        "target_last": 808,
+        "source_sample_id": "Scene20/rain/Camera_0/00729-00809",
+        "leakage_group": "vkitti-2.0.3:Scene20"
+      },
+      "geometry_sha256": "307a048aba5cfc5f6429b81831838957da0c21e0b5fc258d645650b421a8f1dc",
+      "status": "PASS",
+      "tested_transitions": 80,
+      "minimum_static_cold_fraction": 0.9993113246288168,
+      "minimum_static_pixels": 319450,
+      "minimum_valid_pixels": 342820,
+      "first_failure": null
+    },
+    {
+      "candidate": {
+        "sample_id": "Task_574_vkitti2_monocular_world_motion_magnitude_heatmap_000000231",
+        "scene": "Scene20",
+        "variation": "sunset",
+        "split": "train",
+        "start": 0,
+        "input_last": 80,
+        "target_last": 79,
+        "source_sample_id": "Scene20/sunset/Camera_0/00000-00080",
+        "leakage_group": "vkitti-2.0.3:Scene20"
+      },
+      "geometry_sha256": "4ddef58c90dd7f5ac23f10a23969d70e2765ccc0a56e6a9304fcac03ec44a4ef",
+      "status": "PASS",
+      "tested_transitions": 80,
+      "minimum_static_cold_fraction": 0.9967154811004159,
+      "minimum_static_pixels": 268537,
+      "minimum_valid_pixels": 337622,
+      "first_failure": null
+    },
+    {
+      "candidate": {
+        "sample_id": "Task_574_vkitti2_monocular_world_motion_magnitude_heatmap_000000232",
+        "scene": "Scene20",
+        "variation": "sunset",
+        "split": "train",
+        "start": 81,
+        "input_last": 161,
+        "target_last": 160,
+        "source_sample_id": "Scene20/sunset/Camera_0/00081-00161",
+        "leakage_group": "vkitti-2.0.3:Scene20"
+      },
+      "geometry_sha256": "b2d7ba3b207e9176f016a21285347c414486af846868ab413f21edea51f7efa0",
+      "status": "PASS",
+      "tested_transitions": 80,
+      "minimum_static_cold_fraction": 0.9966638182724489,
+      "minimum_static_pixels": 239594,
+      "minimum_valid_pixels": 342351,
+      "first_failure": null
+    },
+    {
+      "candidate": {
+        "sample_id": "Task_574_vkitti2_monocular_world_motion_magnitude_heatmap_000000233",
+        "scene": "Scene20",
+        "variation": "sunset",
+        "split": "train",
+        "start": 162,
+        "input_last": 242,
+        "target_last": 241,
+        "source_sample_id": "Scene20/sunset/Camera_0/00162-00242",
+        "leakage_group": "vkitti-2.0.3:Scene20"
+      },
+      "geometry_sha256": "2f3cc3e1acec0fdd6c77a4ce2e7d1d15d878d74aabf6293af06dc16a5a32f0de",
+      "status": "PASS",
+      "tested_transitions": 80,
+      "minimum_static_cold_fraction": 0.998729611818948,
+      "minimum_static_pixels": 256362,
+      "minimum_valid_pixels": 345234,
+      "first_failure": null
+    },
+    {
+      "candidate": {
+        "sample_id": "Task_574_vkitti2_monocular_world_motion_magnitude_heatmap_000000234",
+        "scene": "Scene20",
+        "variation": "sunset",
+        "split": "train",
+        "start": 243,
+        "input_last": 323,
+        "target_last": 322,
+        "source_sample_id": "Scene20/sunset/Camera_0/00243-00323",
+        "leakage_group": "vkitti-2.0.3:Scene20"
+      },
+      "geometry_sha256": "a7637d1405cd66d7680b86e254001837211fb2c3422277a82c1426bd615779af",
+      "status": "FAIL",
+      "tested_transitions": 23,
+      "minimum_static_cold_fraction": 0.994780923535743,
+      "minimum_static_pixels": 311912,
+      "minimum_valid_pixels": 364829,
+      "first_failure": {
+        "source_frame": 265,
+        "static_cold_fraction": 0.994780923535743,
+        "static_pixels": 344697,
+        "valid_pixels": 371057,
+        "reason": "inconsistent-background-motion"
+      }
+    },
+    {
+      "candidate": {
+        "sample_id": "Task_574_vkitti2_monocular_world_motion_magnitude_heatmap_000000235",
+        "scene": "Scene20",
+        "variation": "sunset",
+        "split": "train",
+        "start": 324,
+        "input_last": 404,
+        "target_last": 403,
+        "source_sample_id": "Scene20/sunset/Camera_0/00324-00404",
+        "leakage_group": "vkitti-2.0.3:Scene20"
+      },
+      "geometry_sha256": "1d45924c1c9b8897f2503aa59826513421e8a8517eb2b92c57c534fc241a7ac8",
+      "status": "PASS",
+      "tested_transitions": 80,
+      "minimum_static_cold_fraction": 0.9965628136721433,
+      "minimum_static_pixels": 243194,
+      "minimum_valid_pixels": 379897,
+      "first_failure": null
+    },
+    {
+      "candidate": {
+        "sample_id": "Task_574_vkitti2_monocular_world_motion_magnitude_heatmap_000000236",
+        "scene": "Scene20",
+        "variation": "sunset",
+        "split": "train",
+        "start": 405,
+        "input_last": 485,
+        "target_last": 484,
+        "source_sample_id": "Scene20/sunset/Camera_0/00405-00485",
+        "leakage_group": "vkitti-2.0.3:Scene20"
+      },
+      "geometry_sha256": "f05083906f6c4f316a83fbf5f11aa8befcf2eaabcd475ad67857e8b3a9195b71",
+      "status": "PASS",
+      "tested_transitions": 80,
+      "minimum_static_cold_fraction": 0.995771492254024,
+      "minimum_static_pixels": 293999,
+      "minimum_valid_pixels": 382957,
+      "first_failure": null
+    },
+    {
+      "candidate": {
+        "sample_id": "Task_574_vkitti2_monocular_world_motion_magnitude_heatmap_000000237",
+        "scene": "Scene20",
+        "variation": "sunset",
+        "split": "train",
+        "start": 486,
+        "input_last": 566,
+        "target_last": 565,
+        "source_sample_id": "Scene20/sunset/Camera_0/00486-00566",
+        "leakage_group": "vkitti-2.0.3:Scene20"
+      },
+      "geometry_sha256": "581cf25b934b30461c4a6496c027aa23e27f35c80b8522b10d1d6c420855b625",
+      "status": "PASS",
+      "tested_transitions": 80,
+      "minimum_static_cold_fraction": 0.9978367353762309,
+      "minimum_static_pixels": 276840,
+      "minimum_valid_pixels": 380734,
+      "first_failure": null
+    },
+    {
+      "candidate": {
+        "sample_id": "Task_574_vkitti2_monocular_world_motion_magnitude_heatmap_000000238",
+        "scene": "Scene20",
+        "variation": "sunset",
+        "split": "train",
+        "start": 567,
+        "input_last": 647,
+        "target_last": 646,
+        "source_sample_id": "Scene20/sunset/Camera_0/00567-00647",
+        "leakage_group": "vkitti-2.0.3:Scene20"
+      },
+      "geometry_sha256": "e9ce15aa81732b2ff75f60d3fb8ea4f80eb0d5fb31cd60004585b395e6832773",
+      "status": "PASS",
+      "tested_transitions": 80,
+      "minimum_static_cold_fraction": 0.9980883400275071,
+      "minimum_static_pixels": 314452,
+      "minimum_valid_pixels": 360231,
+      "first_failure": null
+    },
+    {
+      "candidate": {
+        "sample_id": "Task_574_vkitti2_monocular_world_motion_magnitude_heatmap_000000239",
+        "scene": "Scene20",
+        "variation": "sunset",
+        "split": "train",
+        "start": 648,
+        "input_last": 728,
+        "target_last": 727,
+        "source_sample_id": "Scene20/sunset/Camera_0/00648-00728",
+        "leakage_group": "vkitti-2.0.3:Scene20"
+      },
+      "geometry_sha256": "0743e728c08914d3d0bfb208170cb84a6135631859b072a30da548892fac3dff",
+      "status": "PASS",
+      "tested_transitions": 80,
+      "minimum_static_cold_fraction": 0.9999798616495323,
+      "minimum_static_pixels": 395742,
+      "minimum_valid_pixels": 397952,
+      "first_failure": null
+    },
+    {
+      "candidate": {
+        "sample_id": "Task_574_vkitti2_monocular_world_motion_magnitude_heatmap_000000240",
+        "scene": "Scene20",
+        "variation": "sunset",
+        "split": "train",
+        "start": 729,
+        "input_last": 809,
+        "target_last": 808,
+        "source_sample_id": "Scene20/sunset/Camera_0/00729-00809",
+        "leakage_group": "vkitti-2.0.3:Scene20"
+      },
+      "geometry_sha256": "640f50f21e02626e8ff48be8779f7a84a0b11f6c151f15100bef54f3e03faa17",
+      "status": "PASS",
+      "tested_transitions": 80,
+      "minimum_static_cold_fraction": 0.9993113246288168,
+      "minimum_static_pixels": 319450,
+      "minimum_valid_pixels": 342820,
+      "first_failure": null
+    }
+  ]
+}

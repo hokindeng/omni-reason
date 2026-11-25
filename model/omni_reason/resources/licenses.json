@@ -1,0 +1,35 @@
+{
+  "schema": "omni-model-notices/1",
+  "files": [
+    {
+      "path": "licenses/GEMMA-PROHIBITED-USE.txt",
+      "resource": "licenses/GEMMA-PROHIBITED-USE.txt",
+      "bytes": 3734,
+      "sha256": "466eff6466de42669c2aed017b74ec0b39a8a3ca7542673d01eeb7cce85d9d06"
+    },
+    {
+      "path": "licenses/LICENSE-APACHE-2.0.txt",
+      "resource": "licenses/LICENSE-APACHE-2.0.txt",
+      "bytes": 11358,
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+    },
+    {
+      "path": "licenses/LICENSE-GEMMA.txt",
+      "resource": "licenses/LICENSE-GEMMA.txt",
+      "bytes": 10171,
+      "sha256": "3749ff895a011493a5b820d1fc196d7239d64ecea522225e8139ad1c10ad06cc"
+    },
+    {
+      "path": "licenses/LICENSE-LTX.txt",
+      "resource": "licenses/LICENSE-LTX.txt",
+      "bytes": 21467,
+      "sha256": "7c8ef302fa1444a3a5650c2dfa09c6927a52b233202431023abb32519f354397"
+    },
+    {
+      "path": "NOTICE",
+      "resource": "licenses/NOTICE.txt",
+      "bytes": 1732,
+      "sha256": "09914e1e667e913ed9525374d9fa7d222fae2a52f2c149a4420756da903c137b"
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+[
+  {"file":"C_KT_6_7507_7604.mp4","subset":"CreativeQA","task":"C4","question":"Please give this creative video a title and score its creativity from 0 to 20.","answer":"The title is The Startled Concert, and the creativity score is 19 out of 20."},
+  {"file":"H_T_481_0000_0225.mp4","subset":"HumorQA","task":"H2","question":"What happened during the entertaining segment of this video?","answer":"A man tried to get some ketchup and could not pour it out, so he shook the ketchup bottle and accidentally splattered the person eating a burger with ketchup."},
+  {"file":"H_T_716_0000_0285.mp4","subset":"HumorQA","task":"H2","question":"Can you describe the humorous segment of this video?","answer":"A small black and white cat reaches for its toy from behind a bathroom door with its paws."},
+  {"file":"M_Z_239_6603_6800.mp4","subset":"MagicQA","task":"M2","question":"Can you describe the magical segment of this video?","answer":"A man reaches toward the sky, takes a cloud, and puts it into his mouth."}
+]

@@ -1,0 +1,18 @@
+{
+  "schema_version": "task-303-gate-b-selection/1",
+  "source_pair_id": "43",
+  "candidate_rule": "all 15 actions at least 6 seconds plus end-aligned windows for actions at least 12 seconds, excluding redundant probe-check action 43_29",
+  "candidate_count": 24,
+  "formal_validation_count": 8,
+  "coverage_limitation": "The available verified Raw source contains one synchronized pair, so scene, participant, and camera-pair coverage are not diverse.",
+  "formal_validation": [
+    {"clip_id": "43_1", "window": "start", "strata": ["early", "locomotion", "workspace-entry"]},
+    {"clip_id": "43_3", "window": "start", "strata": ["early", "tool-use", "screw-removal"]},
+    {"clip_id": "43_4", "window": "end", "strata": ["early", "tool-use", "card-fixation"]},
+    {"clip_id": "43_10", "window": "start", "strata": ["middle", "fine-control", "power-supply"]},
+    {"clip_id": "43_11", "window": "end", "strata": ["middle", "cable-connection", "occlusion"]},
+    {"clip_id": "43_14", "window": "start", "strata": ["middle", "probe-contact", "fine-control"]},
+    {"clip_id": "43_33", "window": "end", "strata": ["late", "tool-use", "screw-insertion"]},
+    {"clip_id": "43_37", "window": "end", "strata": ["late", "documentation", "workspace-exit"]}
+  ]
+}

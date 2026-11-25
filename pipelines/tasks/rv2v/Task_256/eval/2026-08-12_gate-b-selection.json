@@ -1,0 +1,98 @@
+{
+  "schema_version": "rv2v-task256-validation-selection/1",
+  "task": "Task_256_lane_topology_annotation",
+  "source_scene_count": 850,
+  "source_candidate_count": 1712,
+  "formal_validation_sample_count": 8,
+  "selection_policy": "Retain the old Gate B train/val and scene-complexity anchors, add the omitted middle clip of the three-clip val scene, and add the first clip from the full-population maximum-lane-count train scene.",
+  "samples": [
+    {
+      "candidate_index": 0,
+      "sample_id": "Task_256_lane_topology_annotation_000000000",
+      "split": "train",
+      "segment_id": "00000",
+      "clip_index": 0,
+      "unique_lane_count": 64,
+      "topology_edge_union_count": 57,
+      "strata": ["split-train", "complexity-baseline", "scene-start"],
+      "selection_reason": "Train baseline and first temporal half of scene 00000."
+    },
+    {
+      "candidate_index": 1,
+      "sample_id": "Task_256_lane_topology_annotation_000000001",
+      "split": "train",
+      "segment_id": "00000",
+      "clip_index": 1,
+      "unique_lane_count": 64,
+      "topology_edge_union_count": 57,
+      "strata": ["split-train", "complexity-baseline", "scene-end"],
+      "selection_reason": "Train baseline and second temporal half of scene 00000."
+    },
+    {
+      "candidate_index": 208,
+      "sample_id": "Task_256_lane_topology_annotation_000000208",
+      "split": "train",
+      "segment_id": "00104",
+      "clip_index": 0,
+      "unique_lane_count": 114,
+      "topology_edge_union_count": 143,
+      "strata": ["split-train", "topology-edge-maximum", "scene-start"],
+      "selection_reason": "Full-population maximum topology-edge scene, first half."
+    },
+    {
+      "candidate_index": 209,
+      "sample_id": "Task_256_lane_topology_annotation_000000209",
+      "split": "train",
+      "segment_id": "00104",
+      "clip_index": 1,
+      "unique_lane_count": 114,
+      "topology_edge_union_count": 143,
+      "strata": ["split-train", "topology-edge-maximum", "scene-end"],
+      "selection_reason": "Full-population maximum topology-edge scene, second half."
+    },
+    {
+      "candidate_index": 1404,
+      "sample_id": "Task_256_lane_topology_annotation_000001404",
+      "split": "train",
+      "segment_id": "00697",
+      "clip_index": 0,
+      "unique_lane_count": 125,
+      "topology_edge_union_count": 122,
+      "strata": ["split-train", "lane-count-maximum", "scene-start"],
+      "selection_reason": "Full-population maximum unique-lane-count scene."
+    },
+    {
+      "candidate_index": 1455,
+      "sample_id": "Task_256_lane_topology_annotation_000001455",
+      "split": "val",
+      "segment_id": "10022",
+      "clip_index": 0,
+      "unique_lane_count": 120,
+      "topology_edge_union_count": 128,
+      "strata": ["split-val", "long-scene", "scene-start"],
+      "selection_reason": "Highest-observation val scene, first of three clips."
+    },
+    {
+      "candidate_index": 1456,
+      "sample_id": "Task_256_lane_topology_annotation_000001456",
+      "split": "val",
+      "segment_id": "10022",
+      "clip_index": 1,
+      "unique_lane_count": 120,
+      "topology_edge_union_count": 128,
+      "strata": ["split-val", "long-scene", "scene-middle"],
+      "selection_reason": "Highest-observation val scene, previously omitted middle clip."
+    },
+    {
+      "candidate_index": 1457,
+      "sample_id": "Task_256_lane_topology_annotation_000001457",
+      "split": "val",
+      "segment_id": "10022",
+      "clip_index": 2,
+      "unique_lane_count": 120,
+      "topology_edge_union_count": 128,
+      "strata": ["split-val", "long-scene", "scene-end"],
+      "selection_reason": "Highest-observation val scene, last of three clips."
+    }
+  ]
+}

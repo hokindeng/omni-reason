@@ -1,0 +1,4 @@
+boto3==1.40.21
+numpy==2.2.6
+opencv-python-headless==4.12.0.88
+# System dependency: ffmpeg with libx264 support.

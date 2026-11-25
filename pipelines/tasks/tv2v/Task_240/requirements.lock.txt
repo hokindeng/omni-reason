@@ -1,0 +1,3 @@
+imageio-ffmpeg==0.6.0
+ijson==3.4.0
+pillow==10.4.0

@@ -1,0 +1,10 @@
+# Formal builder: CPython 3.11.15 on the standard Task 316 CPU worker.
+Cython==3.3.0
+numba==0.61.2
+numpy==2.2.6
+opencv-python-headless==4.11.0.86
+imageio-ffmpeg==0.6.0
+python-fcl==0.7.0.11
+rtree==1.4.1
+scipy==1.15.3
+trimesh==4.7.4

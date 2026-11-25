@@ -1,0 +1,1 @@
+Overlay each visible mouse click and drag destination at its time and screen position. Use a cyan square for a single click, nested cyan squares for a double click, and a magenta square for a drag destination. Keep the original video timing and scene unchanged elsewhere; do not show typed content.

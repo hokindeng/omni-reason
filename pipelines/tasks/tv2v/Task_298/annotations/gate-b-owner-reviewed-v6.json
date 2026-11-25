@@ -1,0 +1,768 @@
+{
+  "schema_version": "task298-video-annotations/3",
+  "task": {
+    "id": "Task_298",
+    "name": "droid_language_conditioned_robot_task_completion"
+  },
+  "annotation_policy": {
+    "prompt_policy": "dense_video_grounded_action_sequence/v4",
+    "direction_coordinate_convention": "camera_image_plane/v2: every rendered Prompt explicitly states that left and right are the left and right sides of the current camera image, and up and down are its top and bottom; directional action phrases repeat that image-plane binding; monocular forward/backward depth labels are prohibited; direction is null only when concrete source and destination uniquely specify motion",
+    "model_id": "/opt/models/Qwen2.5-VL-32B-Instruct-AWQ-66c370b",
+    "model_revision": "66c370b74a18e7b1e871c97918f032ed3578dfef",
+    "sampling_policy": "32_uniform_full_video_frames_plus_8_edge_frames/v1",
+    "inference_prompt_sha256": "6fc356e446fa00399e15309b7748f4943d75a044740b601e2f52ca3d469f7274",
+    "review_policy": "owner_agent_dense_visual_review/v1",
+    "reviewer_role": "owner_agent"
+  },
+  "records": [
+    {
+      "source_uuid": "GuptaLab+553d1bd5+2023-04-20-14h-33m-41s",
+      "camera_role": "ext1",
+      "video_version_id": "LMOSV4gy5xmYXM.NZbQfmSesr57pvkBo",
+      "action_steps": [
+        {
+          "verb": "move",
+          "moving_entity": "green marker with red cap",
+          "source_location": "center of wooden tabletop",
+          "destination_location": "inside small blue bowl near left table edge",
+          "direction": "leftward",
+          "repetitions": 1
+        }
+      ],
+      "quality": {
+        "robot_arm_visibility": "full",
+        "robot_arm_visible_action_fraction": 1.0,
+        "person_or_body_part_visible": false,
+        "unrelated_nonrobot_motion_detected": false,
+        "camera_motion_detected": false,
+        "task_relevant_moving_entities": [
+          "green marker with red cap"
+        ]
+      },
+      "video_frame_count": 231,
+      "frame_evidence": [
+        0,
+        7,
+        15,
+        22,
+        30,
+        37,
+        45,
+        52,
+        59,
+        67,
+        74,
+        82,
+        89,
+        96,
+        104,
+        111,
+        119,
+        126,
+        134,
+        141,
+        148,
+        156,
+        163,
+        171,
+        178,
+        185,
+        193,
+        200,
+        208,
+        215,
+        223,
+        230
+      ],
+      "annotation_record_digest": "5878249cc357038a9b7e9134f0ec87c330b3baa06210ab066bd2448ba23e9987"
+    },
+    {
+      "source_uuid": "GuptaLab+553d1bd5+2023-04-20-14h-33m-41s",
+      "camera_role": "ext2",
+      "video_version_id": ".QizEleEUXhIKwIbQglBoGb1siLc2o2I",
+      "action_steps": [
+        {
+          "verb": "move",
+          "moving_entity": "green marker with red cap",
+          "source_location": "center of wooden tabletop",
+          "destination_location": "inside small blue bowl near left table edge",
+          "direction": "leftward",
+          "repetitions": 1
+        }
+      ],
+      "quality": {
+        "robot_arm_visibility": "full",
+        "robot_arm_visible_action_fraction": 1.0,
+        "person_or_body_part_visible": false,
+        "unrelated_nonrobot_motion_detected": false,
+        "camera_motion_detected": false,
+        "task_relevant_moving_entities": [
+          "green marker with red cap"
+        ]
+      },
+      "video_frame_count": 231,
+      "frame_evidence": [
+        0,
+        7,
+        15,
+        22,
+        30,
+        37,
+        45,
+        52,
+        59,
+        67,
+        74,
+        82,
+        89,
+        96,
+        104,
+        111,
+        119,
+        126,
+        134,
+        141,
+        148,
+        156,
+        163,
+        171,
+        178,
+        185,
+        193,
+        200,
+        208,
+        215,
+        223,
+        230
+      ],
+      "annotation_record_digest": "6614206a14fbea59740ae5ea6caa3d8c357690b7e80cd4be37c178b879ab6e34"
+    },
+    {
+      "source_uuid": "PennPAL+acda9df3+2023-06-15-17h-19m-30s",
+      "camera_role": "ext1",
+      "video_version_id": "Gw7zImWhVG2EGsW9SEtqt_kNztiQ0kNP",
+      "action_steps": [
+        {
+          "verb": "move",
+          "moving_entity": "orange plastic food toy",
+          "source_location": "white tabletop immediately right of red mesh basket",
+          "destination_location": "inside red mesh basket near table center",
+          "direction": "leftward",
+          "repetitions": 1
+        }
+      ],
+      "quality": {
+        "robot_arm_visibility": "most",
+        "robot_arm_visible_action_fraction": 0.95,
+        "person_or_body_part_visible": false,
+        "unrelated_nonrobot_motion_detected": false,
+        "camera_motion_detected": false,
+        "task_relevant_moving_entities": [
+          "orange plastic food toy"
+        ]
+      },
+      "video_frame_count": 205,
+      "frame_evidence": [
+        0,
+        7,
+        13,
+        20,
+        26,
+        33,
+        39,
+        46,
+        53,
+        59,
+        66,
+        72,
+        79,
+        86,
+        92,
+        99,
+        105,
+        112,
+        118,
+        125,
+        132,
+        138,
+        145,
+        151,
+        158,
+        165,
+        171,
+        178,
+        184,
+        191,
+        197,
+        204
+      ],
+      "annotation_record_digest": "d667d9be25942173f90705640644337b53aceaaabbd8013b06fb35bb9866cb97"
+    },
+    {
+      "source_uuid": "PennPAL+acda9df3+2023-06-15-17h-19m-30s",
+      "camera_role": "ext2",
+      "video_version_id": "hTDFJ56vFQLgFBdxdQDANr6CIQhkCeVp",
+      "action_steps": [
+        {
+          "verb": "move",
+          "moving_entity": "orange plastic food toy",
+          "source_location": "white tabletop immediately right of red mesh basket",
+          "destination_location": "inside red mesh basket near table center",
+          "direction": "leftward",
+          "repetitions": 1
+        }
+      ],
+      "quality": {
+        "robot_arm_visibility": "most",
+        "robot_arm_visible_action_fraction": 0.95,
+        "person_or_body_part_visible": false,
+        "unrelated_nonrobot_motion_detected": false,
+        "camera_motion_detected": false,
+        "task_relevant_moving_entities": [
+          "orange plastic food toy"
+        ]
+      },
+      "video_frame_count": 205,
+      "frame_evidence": [
+        0,
+        7,
+        13,
+        20,
+        26,
+        33,
+        39,
+        46,
+        53,
+        59,
+        66,
+        72,
+        79,
+        86,
+        92,
+        99,
+        105,
+        112,
+        118,
+        125,
+        132,
+        138,
+        145,
+        151,
+        158,
+        165,
+        171,
+        178,
+        184,
+        191,
+        197,
+        204
+      ],
+      "annotation_record_digest": "c013f65b13897b8df4f0e270ac6a02a04ac7fe1097510a5346aad386177443c1"
+    },
+    {
+      "source_uuid": "RAD+c6cf6b42+2023-08-31-14h-00m-21s",
+      "camera_role": "ext2",
+      "video_version_id": "kaMlUszG.GNQPc_LHCkZRpv4Ka.5Pa4i",
+      "action_steps": [
+        {
+          "verb": "move",
+          "moving_entity": "yellow rectangular block",
+          "source_location": "inside gray bowl on round white table",
+          "destination_location": "near the lower visible edge of the white tabletop, directly below the gray bowl in the image",
+          "direction": null,
+          "repetitions": 1
+        }
+      ],
+      "quality": {
+        "robot_arm_visibility": "most",
+        "robot_arm_visible_action_fraction": 0.95,
+        "person_or_body_part_visible": false,
+        "unrelated_nonrobot_motion_detected": false,
+        "camera_motion_detected": false,
+        "task_relevant_moving_entities": [
+          "yellow rectangular block"
+        ]
+      },
+      "video_frame_count": 233,
+      "frame_evidence": [
+        0,
+        7,
+        15,
+        22,
+        30,
+        37,
+        45,
+        52,
+        60,
+        67,
+        75,
+        82,
+        90,
+        97,
+        105,
+        112,
+        120,
+        127,
+        135,
+        142,
+        150,
+        157,
+        165,
+        172,
+        180,
+        187,
+        195,
+        202,
+        210,
+        217,
+        225,
+        232
+      ],
+      "annotation_record_digest": "bc92fb455f1fbd21f6c7f418a6fdd4b78d89f77717d3b8d2c4ad996f12729ffc"
+    },
+    {
+      "source_uuid": "RAD+c6cf6b42+2023-08-31-14h-00m-21s",
+      "camera_role": "ext1",
+      "video_version_id": "D5zKzdDB2cGE.UE5.TfDXX0731OQIAn8",
+      "action_steps": [
+        {
+          "verb": "move",
+          "moving_entity": "yellow rectangular block",
+          "source_location": "inside gray bowl on round white table",
+          "destination_location": "white tabletop left of gray bowl",
+          "direction": "leftward",
+          "repetitions": 1
+        }
+      ],
+      "quality": {
+        "robot_arm_visibility": "most",
+        "robot_arm_visible_action_fraction": 0.95,
+        "person_or_body_part_visible": false,
+        "unrelated_nonrobot_motion_detected": false,
+        "camera_motion_detected": false,
+        "task_relevant_moving_entities": [
+          "yellow rectangular block"
+        ]
+      },
+      "video_frame_count": 233,
+      "frame_evidence": [
+        0,
+        7,
+        15,
+        22,
+        30,
+        37,
+        45,
+        52,
+        60,
+        67,
+        75,
+        82,
+        90,
+        97,
+        105,
+        112,
+        120,
+        127,
+        135,
+        142,
+        150,
+        157,
+        165,
+        172,
+        180,
+        187,
+        195,
+        202,
+        210,
+        217,
+        225,
+        232
+      ],
+      "annotation_record_digest": "89ce680e0c37ca3849f220e20b9591182e9f2323d6beee1330ffe55bd6e62211"
+    },
+    {
+      "source_uuid": "RPL+cb4f6842+2023-05-25-12h-13m-46s",
+      "camera_role": "ext1",
+      "video_version_id": "MwM2ahEou.GKEbyDmTAKoKZUDB.rLi.J",
+      "action_steps": [
+        {
+          "verb": "move",
+          "moving_entity": "green beverage can",
+          "source_location": "left basin of stainless steel sink",
+          "destination_location": "top surface of blue wall cabinet",
+          "direction": "upward",
+          "repetitions": 1
+        }
+      ],
+      "quality": {
+        "robot_arm_visibility": "most",
+        "robot_arm_visible_action_fraction": 0.95,
+        "person_or_body_part_visible": false,
+        "unrelated_nonrobot_motion_detected": false,
+        "camera_motion_detected": false,
+        "task_relevant_moving_entities": [
+          "green beverage can"
+        ]
+      },
+      "video_frame_count": 658,
+      "frame_evidence": [
+        0,
+        21,
+        42,
+        64,
+        85,
+        106,
+        127,
+        148,
+        170,
+        191,
+        212,
+        233,
+        254,
+        276,
+        297,
+        318,
+        339,
+        360,
+        381,
+        403,
+        424,
+        445,
+        466,
+        487,
+        509,
+        530,
+        551,
+        572,
+        593,
+        615,
+        636,
+        657
+      ],
+      "annotation_record_digest": "8f140a7310e6b9663e965446abc000fbd5172ab9550dc69c7771109f3dd5b845"
+    },
+    {
+      "source_uuid": "RPL+cb4f6842+2023-05-25-12h-13m-46s",
+      "camera_role": "ext2",
+      "video_version_id": "FY9Uen7ZS1qJbUez11pHjX7_7ZE_sg7Y",
+      "action_steps": [
+        {
+          "verb": "move",
+          "moving_entity": "green beverage can",
+          "source_location": "left basin of stainless steel sink",
+          "destination_location": "top surface of blue wall cabinet",
+          "direction": "upward",
+          "repetitions": 1
+        }
+      ],
+      "quality": {
+        "robot_arm_visibility": "most",
+        "robot_arm_visible_action_fraction": 0.95,
+        "person_or_body_part_visible": false,
+        "unrelated_nonrobot_motion_detected": false,
+        "camera_motion_detected": false,
+        "task_relevant_moving_entities": [
+          "green beverage can"
+        ]
+      },
+      "video_frame_count": 658,
+      "frame_evidence": [
+        0,
+        21,
+        42,
+        64,
+        85,
+        106,
+        127,
+        148,
+        170,
+        191,
+        212,
+        233,
+        254,
+        276,
+        297,
+        318,
+        339,
+        360,
+        381,
+        403,
+        424,
+        445,
+        466,
+        487,
+        509,
+        530,
+        551,
+        572,
+        593,
+        615,
+        636,
+        657
+      ],
+      "annotation_record_digest": "ce33f39c2d04054fabce7fd9e89817c8c04f46811bbca92a94ca73153a441883"
+    },
+    {
+      "source_uuid": "CLVR+236539bc+2023-05-09-01h-31m-33s",
+      "camera_role": "ext2",
+      "video_version_id": "VqxZO30K7SKQGVOfEhY6YYTPDPkig44M",
+      "action_steps": [
+        {
+          "verb": "move",
+          "moving_entity": "yellow ceramic mug",
+          "source_location": "near center of visible white tabletop",
+          "destination_location": "near-center point slightly left of its starting position on visible white tabletop",
+          "direction": "leftward",
+          "repetitions": 1
+        },
+        {
+          "verb": "move",
+          "moving_entity": "yellow ceramic mug",
+          "source_location": "near-center point slightly left of its starting position on visible white tabletop",
+          "destination_location": "center-left area of visible white tabletop farther left in the image",
+          "direction": "leftward",
+          "repetitions": 1
+        }
+      ],
+      "quality": {
+        "robot_arm_visibility": "most",
+        "robot_arm_visible_action_fraction": 0.95,
+        "person_or_body_part_visible": false,
+        "unrelated_nonrobot_motion_detected": false,
+        "camera_motion_detected": false,
+        "task_relevant_moving_entities": [
+          "yellow ceramic mug"
+        ]
+      },
+      "video_frame_count": 212,
+      "frame_evidence": [
+        0,
+        7,
+        14,
+        20,
+        27,
+        34,
+        41,
+        48,
+        54,
+        61,
+        68,
+        75,
+        82,
+        88,
+        95,
+        102,
+        109,
+        116,
+        123,
+        129,
+        136,
+        143,
+        150,
+        157,
+        163,
+        170,
+        177,
+        184,
+        191,
+        197,
+        204,
+        211
+      ],
+      "annotation_record_digest": "d35111e354b4a6629b911ce34a70315184a63db7a5412d27a728704dc065fa9c"
+    },
+    {
+      "source_uuid": "CLVR+236539bc+2023-05-09-01h-31m-33s",
+      "camera_role": "ext1",
+      "video_version_id": "MpCfYs3chpEnLKrDhxH1rsIK4SO8c4aE",
+      "action_steps": [
+        {
+          "verb": "move",
+          "moving_entity": "yellow ceramic mug",
+          "source_location": "center-right area of visible white tabletop",
+          "destination_location": "near center of visible white tabletop",
+          "direction": "leftward",
+          "repetitions": 1
+        },
+        {
+          "verb": "move",
+          "moving_entity": "yellow ceramic mug",
+          "source_location": "near center of visible white tabletop",
+          "destination_location": "center-left area of visible white tabletop",
+          "direction": "leftward",
+          "repetitions": 1
+        }
+      ],
+      "quality": {
+        "robot_arm_visibility": "most",
+        "robot_arm_visible_action_fraction": 0.95,
+        "person_or_body_part_visible": false,
+        "unrelated_nonrobot_motion_detected": false,
+        "camera_motion_detected": false,
+        "task_relevant_moving_entities": [
+          "yellow ceramic mug"
+        ]
+      },
+      "video_frame_count": 212,
+      "frame_evidence": [
+        0,
+        7,
+        14,
+        20,
+        27,
+        34,
+        41,
+        48,
+        54,
+        61,
+        68,
+        75,
+        82,
+        88,
+        95,
+        102,
+        109,
+        116,
+        123,
+        129,
+        136,
+        143,
+        150,
+        157,
+        163,
+        170,
+        177,
+        184,
+        191,
+        197,
+        204,
+        211
+      ],
+      "annotation_record_digest": "42d9f80d6cb99d7279e036e8a4d016ee7ba95fb0916ee56a71db7f26feb71661"
+    },
+    {
+      "source_uuid": "RPL+cb4f6842+2023-05-29-15h-45m-47s",
+      "camera_role": "ext1",
+      "video_version_id": "KdRrSrD27xcTixpRocUIiM7Ea_0i7hg5",
+      "action_steps": [
+        {
+          "verb": "move",
+          "moving_entity": "green snack bag",
+          "source_location": "white countertop left of stainless steel sink",
+          "destination_location": "top surface of blue wall cabinet",
+          "direction": "upward",
+          "repetitions": 1
+        }
+      ],
+      "quality": {
+        "robot_arm_visibility": "most",
+        "robot_arm_visible_action_fraction": 0.95,
+        "person_or_body_part_visible": false,
+        "unrelated_nonrobot_motion_detected": false,
+        "camera_motion_detected": false,
+        "task_relevant_moving_entities": [
+          "green snack bag"
+        ]
+      },
+      "video_frame_count": 309,
+      "frame_evidence": [
+        0,
+        10,
+        20,
+        30,
+        40,
+        50,
+        60,
+        70,
+        79,
+        89,
+        99,
+        109,
+        119,
+        129,
+        139,
+        149,
+        159,
+        169,
+        179,
+        189,
+        199,
+        209,
+        219,
+        229,
+        238,
+        248,
+        258,
+        268,
+        278,
+        288,
+        298,
+        308
+      ],
+      "annotation_record_digest": "b35607efe1e90b1dc2e5e664f7627611fcacad11d7d6acda4b7f7166c4ef7efc"
+    },
+    {
+      "source_uuid": "RPL+cb4f6842+2023-05-29-15h-45m-47s",
+      "camera_role": "ext2",
+      "video_version_id": "zYouZuRPiQMjbp93CErqQ5QnfWu9OqGx",
+      "action_steps": [
+        {
+          "verb": "move",
+          "moving_entity": "green snack bag",
+          "source_location": "white countertop left of stainless steel sink",
+          "destination_location": "top surface of blue wall cabinet",
+          "direction": "upward",
+          "repetitions": 1
+        }
+      ],
+      "quality": {
+        "robot_arm_visibility": "most",
+        "robot_arm_visible_action_fraction": 0.95,
+        "person_or_body_part_visible": false,
+        "unrelated_nonrobot_motion_detected": false,
+        "camera_motion_detected": false,
+        "task_relevant_moving_entities": [
+          "green snack bag"
+        ]
+      },
+      "video_frame_count": 309,
+      "frame_evidence": [
+        0,
+        10,
+        20,
+        30,
+        40,
+        50,
+        60,
+        70,
+        79,
+        89,
+        99,
+        109,
+        119,
+        129,
+        139,
+        149,
+        159,
+        169,
+        179,
+        189,
+        199,
+        209,
+        219,
+        229,
+        238,
+        248,
+        258,
+        268,
+        278,
+        288,
+        298,
+        308
+      ],
+      "annotation_record_digest": "c2cdda59787f77f6a9e4e7bad9cea1dff9ebf79d30318c0abfd53d3810978eee"
+    }
+  ],
+  "manifest_digest": "80828129cf319cfcc88d3ce7ca9822c9005bd10c0f9da4394eabbab16da8f543"
+}

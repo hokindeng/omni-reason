@@ -1,0 +1,2206 @@
+{
+  "admitted_targets": 29582,
+  "algorithm_count": 30,
+  "algorithms": [
+    {
+      "admitted_targets": 992,
+      "algorithm": "articulation_points",
+      "anchor_or_duplicate_exclusions": 8,
+      "anchors": [
+        {
+          "input_tensor_sha256": "e794a9f32933f91c161d78a8b07fc3f35b36f29c7a01ebafa09cfa009188eacf",
+          "near_input_tensor_sha256": "e794a9f32933f91c161d78a8b07fc3f35b36f29c7a01ebafa09cfa009188eacf",
+          "record_index": 0,
+          "source_sample_id": "articulation_points/train/0",
+          "trajectory_length": 57
+        },
+        {
+          "input_tensor_sha256": "2e479904266784db391847f9fc083f7d87774d43247472f5ead8b98927f307f4",
+          "near_input_tensor_sha256": "2e479904266784db391847f9fc083f7d87774d43247472f5ead8b98927f307f4",
+          "record_index": 1,
+          "source_sample_id": "articulation_points/train/1",
+          "trajectory_length": 66
+        },
+        {
+          "input_tensor_sha256": "5576a98cb19b378c1d42b842333e05d49e00cae5234eb19cd2625eda612204d9",
+          "near_input_tensor_sha256": "5576a98cb19b378c1d42b842333e05d49e00cae5234eb19cd2625eda612204d9",
+          "record_index": 2,
+          "source_sample_id": "articulation_points/train/2",
+          "trajectory_length": 53
+        },
+        {
+          "input_tensor_sha256": "081a340dc59fe39656ecf5a489a4f1a7133449986af4c25d2d87df9db58c9bee",
+          "near_input_tensor_sha256": "081a340dc59fe39656ecf5a489a4f1a7133449986af4c25d2d87df9db58c9bee",
+          "record_index": 3,
+          "source_sample_id": "articulation_points/train/3",
+          "trajectory_length": 56
+        },
+        {
+          "input_tensor_sha256": "39312f3e875c123f26d423f9a10769aec2385a95461bd6c238c62411fd082959",
+          "near_input_tensor_sha256": "39312f3e875c123f26d423f9a10769aec2385a95461bd6c238c62411fd082959",
+          "record_index": 4,
+          "source_sample_id": "articulation_points/train/4",
+          "trajectory_length": 53
+        },
+        {
+          "input_tensor_sha256": "b5f549b8496b4300764faafa0b34838e8843faaded1aef9bdcc983f02c77e767",
+          "near_input_tensor_sha256": "b5f549b8496b4300764faafa0b34838e8843faaded1aef9bdcc983f02c77e767",
+          "record_index": 5,
+          "source_sample_id": "articulation_points/train/5",
+          "trajectory_length": 53
+        },
+        {
+          "input_tensor_sha256": "9cae1ead645b059bcbb6876e70fd1d1e94bbcb28b850479c6e095d41b40933f5",
+          "near_input_tensor_sha256": "9cae1ead645b059bcbb6876e70fd1d1e94bbcb28b850479c6e095d41b40933f5",
+          "record_index": 6,
+          "source_sample_id": "articulation_points/train/6",
+          "trajectory_length": 54
+        },
+        {
+          "input_tensor_sha256": "8dcd71bb950823cb56509efb03c00ea525505233cb8dfce3a34afb645875f8c7",
+          "near_input_tensor_sha256": "8dcd71bb950823cb56509efb03c00ea525505233cb8dfce3a34afb645875f8c7",
+          "record_index": 7,
+          "source_sample_id": "articulation_points/train/7",
+          "trajectory_length": 60
+        }
+      ],
+      "cut_ratio_counts": {
+        "35": 332,
+        "50": 345,
+        "65": 315
+      },
+      "eligible_length_ge_4": 1000,
+      "length_lt_4": 0,
+      "max_length": 73,
+      "min_length": 48,
+      "total": 1000
+    },
+    {
+      "admitted_targets": 992,
+      "algorithm": "activity_selector",
+      "anchor_or_duplicate_exclusions": 8,
+      "anchors": [
+        {
+          "input_tensor_sha256": "5d9e73fd698956292da73465157619018e54667e95fb52aad600a47487b22869",
+          "near_input_tensor_sha256": "97f131ede95b8faeab5e6112812fd0449dbdc434221e0209d85390c3436a262e",
+          "record_index": 0,
+          "source_sample_id": "activity_selector/train/0",
+          "trajectory_length": 17
+        },
+        {
+          "input_tensor_sha256": "b83a26d1d6095896477b51d7443317e4ceddf641fb84619130f2e4f77b99eeb9",
+          "near_input_tensor_sha256": "98ff57f70fba311affae17ebbacd5ddfb5b328ab1955b7503f69e0409097d971",
+          "record_index": 1,
+          "source_sample_id": "activity_selector/train/1",
+          "trajectory_length": 17
+        },
+        {
+          "input_tensor_sha256": "b5e26fc30eb40f18df53cd9d275496127399b2e3a685aae1eecd509193a26b92",
+          "near_input_tensor_sha256": "bc417ddeff0ab48336884ac7587d43630a8d1022a4974f2a6c5406ff6d06beff",
+          "record_index": 2,
+          "source_sample_id": "activity_selector/train/2",
+          "trajectory_length": 17
+        },
+        {
+          "input_tensor_sha256": "0458192b0440558888556d14e93ec5c2e525af4b94a024dbcb0461f44611bddc",
+          "near_input_tensor_sha256": "30bf5576b44ab88fc287a0721dc8327ddd9ab78f94bfaaf8ce81c53c19614042",
+          "record_index": 3,
+          "source_sample_id": "activity_selector/train/3",
+          "trajectory_length": 17
+        },
+        {
+          "input_tensor_sha256": "4e761b6c0b823550a14fc76bb3466166b8e56ebc35361209b4e07529b3ff76a3",
+          "near_input_tensor_sha256": "a25a94f7fc18f29b6c29e5c0f64d69610c32bb260d3e32621b4d138285516d72",
+          "record_index": 4,
+          "source_sample_id": "activity_selector/train/4",
+          "trajectory_length": 17
+        },
+        {
+          "input_tensor_sha256": "0983ffff7a4075c5ede497e4ebe78bc11247fbdaf90bb4478da81fac5aa536f7",
+          "near_input_tensor_sha256": "b5e9149588929204e61f3531f297154e5e1724616898b4f0ec1195c59debba78",
+          "record_index": 5,
+          "source_sample_id": "activity_selector/train/5",
+          "trajectory_length": 17
+        },
+        {
+          "input_tensor_sha256": "e6b257f89d2208dfdd6d1bc7151d7f32b55b8d50c35d36ff64e7f6a4da62327e",
+          "near_input_tensor_sha256": "37de3cb8b756853c36a39abcdfb8216edaca4ba5e150462cfccb936e364c0bc0",
+          "record_index": 6,
+          "source_sample_id": "activity_selector/train/6",
+          "trajectory_length": 17
+        },
+        {
+          "input_tensor_sha256": "c356c85e0b21c5ee113545dc085baaa4f525e3ac1064d371790f17ed3e37bf6d",
+          "near_input_tensor_sha256": "9aa50a698ae946ce51c54116a966989aea6f5e3c2c368a380943c267a87ce0d2",
+          "record_index": 7,
+          "source_sample_id": "activity_selector/train/7",
+          "trajectory_length": 17
+        }
+      ],
+      "cut_ratio_counts": {
+        "35": 301,
+        "50": 354,
+        "65": 337
+      },
+      "eligible_length_ge_4": 1000,
+      "length_lt_4": 0,
+      "max_length": 17,
+      "min_length": 17,
+      "total": 1000
+    },
+    {
+      "admitted_targets": 975,
+      "algorithm": "bellman_ford",
+      "anchor_or_duplicate_exclusions": 8,
+      "anchors": [
+        {
+          "input_tensor_sha256": "b2cbbfabd5098fab39a34bc9c34f074828974e8296af34580f33c792853e0761",
+          "near_input_tensor_sha256": "011e5d2bd36e586e7b247ff6afbbfebecfa89e9a1f57a3baed5ed9ff02abede8",
+          "record_index": 0,
+          "source_sample_id": "bellman_ford/train/0",
+          "trajectory_length": 7
+        },
+        {
+          "input_tensor_sha256": "ee8bf422cd9fa98bafd9c884aa00d369582b16266b631c7acb27fd7ed8d8f692",
+          "near_input_tensor_sha256": "3c567c549a03df7ee9d03b1a5be3bb02fbd60f0db38092cfe20008561cef20ee",
+          "record_index": 1,
+          "source_sample_id": "bellman_ford/train/1",
+          "trajectory_length": 5
+        },
+        {
+          "input_tensor_sha256": "2e126355679becea68132e9c18fd6590b7ba8586c9a828ceedb6cc01b8a9a21d",
+          "near_input_tensor_sha256": "b2ee4dfabc6b2d2b9cb742ea06aafedc716b864ccc79d5cea468290436d964aa",
+          "record_index": 2,
+          "source_sample_id": "bellman_ford/train/2",
+          "trajectory_length": 4
+        },
+        {
+          "input_tensor_sha256": "449056c3dae73e96a6dfd34ed008726a66e229345133f18c381318e749b1ab49",
+          "near_input_tensor_sha256": "751982b49cb52bc37a8c0538e7faa2acb393251600d2e4d922fb4bf55eca4d4d",
+          "record_index": 3,
+          "source_sample_id": "bellman_ford/train/3",
+          "trajectory_length": 5
+        },
+        {
+          "input_tensor_sha256": "da985aab460783e44b60f0478aaff29662817010b19322846ed7acb644216f95",
+          "near_input_tensor_sha256": "2ddad07ee144f9a1ef37a1e63b9497be5a2d5d1c42dca86af7d9fb121f5842e9",
+          "record_index": 4,
+          "source_sample_id": "bellman_ford/train/4",
+          "trajectory_length": 5
+        },
+        {
+          "input_tensor_sha256": "d9a516e7827a2e42682a03692b1be2231459bc0386dfd3c09c31798d612f4654",
+          "near_input_tensor_sha256": "180ef36325d6357f5581feb9bc14eca2de80a87c669b4a551e67fc23e76d6888",
+          "record_index": 5,
+          "source_sample_id": "bellman_ford/train/5",
+          "trajectory_length": 5
+        },
+        {
+          "input_tensor_sha256": "245d4632838c57d9f7179b820af2d28197b98fadeef67ddcb8184dc16a32751e",
+          "near_input_tensor_sha256": "0e57c97ae12b9d9ea42a38626999135501bb952a5e24f79992094886d4f282a1",
+          "record_index": 6,
+          "source_sample_id": "bellman_ford/train/6",
+          "trajectory_length": 6
+        },
+        {
+          "input_tensor_sha256": "f7f2bf1bf741e24d075614ac1364efeec934f29839ac0b7fc5f7a6517315f9ab",
+          "near_input_tensor_sha256": "2622736b07ec2e2862fbaf09c840de4e1c2f4f171feb33dacefa74bdfd172743",
+          "record_index": 7,
+          "source_sample_id": "bellman_ford/train/7",
+          "trajectory_length": 4
+        }
+      ],
+      "cut_ratio_counts": {
+        "35": 317,
+        "50": 336,
+        "65": 322
+      },
+      "eligible_length_ge_4": 983,
+      "length_lt_4": 17,
+      "max_length": 8,
+      "min_length": 1,
+      "total": 1000
+    },
+    {
+      "admitted_targets": 904,
+      "algorithm": "bfs",
+      "anchor_or_duplicate_exclusions": 8,
+      "anchors": [
+        {
+          "input_tensor_sha256": "3a8541987a27998bad6496732d208d48e9825d529a6a310b90c98f8cda542735",
+          "near_input_tensor_sha256": "3a8541987a27998bad6496732d208d48e9825d529a6a310b90c98f8cda542735",
+          "record_index": 0,
+          "source_sample_id": "bfs/train/0",
+          "trajectory_length": 4
+        },
+        {
+          "input_tensor_sha256": "274871e067e53e1a62d2186e4bc2bc299e36f383cb74cf7e93c700a53e10f4ca",
+          "near_input_tensor_sha256": "274871e067e53e1a62d2186e4bc2bc299e36f383cb74cf7e93c700a53e10f4ca",
+          "record_index": 1,
+          "source_sample_id": "bfs/train/1",
+          "trajectory_length": 4
+        },
+        {
+          "input_tensor_sha256": "16a54ca2e880e49f2871f3c4c99d42d4e2b99b40b0aff9a5b9b6d0df6786a782",
+          "near_input_tensor_sha256": "16a54ca2e880e49f2871f3c4c99d42d4e2b99b40b0aff9a5b9b6d0df6786a782",
+          "record_index": 2,
+          "source_sample_id": "bfs/train/2",
+          "trajectory_length": 4
+        },
+        {
+          "input_tensor_sha256": "df85350492ba54c8dfb6dde8d34a13ce1bbc73661574aefed583a459683ac7e4",
+          "near_input_tensor_sha256": "df85350492ba54c8dfb6dde8d34a13ce1bbc73661574aefed583a459683ac7e4",
+          "record_index": 3,
+          "source_sample_id": "bfs/train/3",
+          "trajectory_length": 4
+        },
+        {
+          "input_tensor_sha256": "ae5991fe5281cda868c8944194414070879b31c62677a582b826d035485390c5",
+          "near_input_tensor_sha256": "ae5991fe5281cda868c8944194414070879b31c62677a582b826d035485390c5",
+          "record_index": 5,
+          "source_sample_id": "bfs/train/5",
+          "trajectory_length": 4
+        },
+        {
+          "input_tensor_sha256": "c6a552d9dee41d2b42ef83ba0d074bafbb5090e22cd565f6ef64089ff50e5784",
+          "near_input_tensor_sha256": "c6a552d9dee41d2b42ef83ba0d074bafbb5090e22cd565f6ef64089ff50e5784",
+          "record_index": 6,
+          "source_sample_id": "bfs/train/6",
+          "trajectory_length": 4
+        },
+        {
+          "input_tensor_sha256": "b57d1314c6eb6caa5f94bde51a5036ea8f6af0d8e404729bc7cc2aa6f4dfe43d",
+          "near_input_tensor_sha256": "b57d1314c6eb6caa5f94bde51a5036ea8f6af0d8e404729bc7cc2aa6f4dfe43d",
+          "record_index": 7,
+          "source_sample_id": "bfs/train/7",
+          "trajectory_length": 4
+        },
+        {
+          "input_tensor_sha256": "b87e6d6bb6f469db81b6624afdf9ea90084cc328243fae18b52bca1f5ff15aff",
+          "near_input_tensor_sha256": "b87e6d6bb6f469db81b6624afdf9ea90084cc328243fae18b52bca1f5ff15aff",
+          "record_index": 8,
+          "source_sample_id": "bfs/train/8",
+          "trajectory_length": 4
+        }
+      ],
+      "cut_ratio_counts": {
+        "35": 283,
+        "50": 306,
+        "65": 315
+      },
+      "eligible_length_ge_4": 912,
+      "length_lt_4": 88,
+      "max_length": 7,
+      "min_length": 1,
+      "total": 1000
+    },
+    {
+      "admitted_targets": 992,
+      "algorithm": "binary_search",
+      "anchor_or_duplicate_exclusions": 8,
+      "anchors": [
+        {
+          "input_tensor_sha256": "dbd4821ffa1ee07f5af1fde5f83a8b6c53be51d38f68ee26e87419a9198d726a",
+          "near_input_tensor_sha256": "303c49b41ea70f512cac57cbb9d851e5cb77ff277def8d463b350ed8ef9828c6",
+          "record_index": 0,
+          "source_sample_id": "binary_search/train/0",
+          "trajectory_length": 5
+        },
+        {
+          "input_tensor_sha256": "547bae765b3e21db2a31924d1b24352be0e5d90fca9dce777fb1ba645f0e3be6",
+          "near_input_tensor_sha256": "7972072c9432faf78a99c05122471096ad1f0e0327df44ce8ab2f3afe76ae3a9",
+          "record_index": 1,
+          "source_sample_id": "binary_search/train/1",
+          "trajectory_length": 5
+        },
+        {
+          "input_tensor_sha256": "e116a6dcbc0f0dbd55e316a2e620d02ead987d3260ee5d465998bf8eed67d804",
+          "near_input_tensor_sha256": "f7544b7d8b6eecdeefe5dda302ae8023c1b9ceaab7df353da3048a72b26e64da",
+          "record_index": 2,
+          "source_sample_id": "binary_search/train/2",
+          "trajectory_length": 5
+        },
+        {
+          "input_tensor_sha256": "89124319b77a352accec15fb92273ee4be098eb1278a6937c5fdf608202b5752",
+          "near_input_tensor_sha256": "964086fcd0e72fa3fc410231cb1cf9ab4d67991dffd4676700642fcf09e24f53",
+          "record_index": 3,
+          "source_sample_id": "binary_search/train/3",
+          "trajectory_length": 5
+        },
+        {
+          "input_tensor_sha256": "d718426cedae07cd4e12dd714bad43877dbcc2a4594b3c54da55b0f7b4798b9d",
+          "near_input_tensor_sha256": "06b4396a857577a660fc7ad51ccfa5cca93ef63f7cfc1ea88a80aa1b0af953b2",
+          "record_index": 4,
+          "source_sample_id": "binary_search/train/4",
+          "trajectory_length": 5
+        },
+        {
+          "input_tensor_sha256": "3c638e701760c769a2d019026586b6ccdaf07f8b8492e4c1858a594ce04c0e3f",
+          "near_input_tensor_sha256": "c6e5ec724ed400f98698ec50c718a90d2a11358b790f2053012adc67fcda3cd3",
+          "record_index": 5,
+          "source_sample_id": "binary_search/train/5",
+          "trajectory_length": 5
+        },
+        {
+          "input_tensor_sha256": "3379b2701949abcea402a061d9b416c8cfc2162d4d66813755fe7524e101b6b4",
+          "near_input_tensor_sha256": "253efc5a1aee5e82052d6eaf3f249618be7b6d2aeaa9f856bfe6a498fa5a95be",
+          "record_index": 6,
+          "source_sample_id": "binary_search/train/6",
+          "trajectory_length": 5
+        },
+        {
+          "input_tensor_sha256": "dc21f36545e731576ac738f133199b9e557d783093fe754608f43db851ae24a2",
+          "near_input_tensor_sha256": "70d6ef0622ab9004179cb87cf9c3d933ac15cd160c967443152ee4ef1e81cec7",
+          "record_index": 7,
+          "source_sample_id": "binary_search/train/7",
+          "trajectory_length": 5
+        }
+      ],
+      "cut_ratio_counts": {
+        "35": 325,
+        "50": 356,
+        "65": 311
+      },
+      "eligible_length_ge_4": 1000,
+      "length_lt_4": 0,
+      "max_length": 5,
+      "min_length": 5,
+      "total": 1000
+    },
+    {
+      "admitted_targets": 992,
+      "algorithm": "bridges",
+      "anchor_or_duplicate_exclusions": 8,
+      "anchors": [
+        {
+          "input_tensor_sha256": "e794a9f32933f91c161d78a8b07fc3f35b36f29c7a01ebafa09cfa009188eacf",
+          "near_input_tensor_sha256": "e794a9f32933f91c161d78a8b07fc3f35b36f29c7a01ebafa09cfa009188eacf",
+          "record_index": 0,
+          "source_sample_id": "bridges/train/0",
+          "trajectory_length": 57
+        },
+        {
+          "input_tensor_sha256": "2e479904266784db391847f9fc083f7d87774d43247472f5ead8b98927f307f4",
+          "near_input_tensor_sha256": "2e479904266784db391847f9fc083f7d87774d43247472f5ead8b98927f307f4",
+          "record_index": 1,
+          "source_sample_id": "bridges/train/1",
+          "trajectory_length": 66
+        },
+        {
+          "input_tensor_sha256": "5576a98cb19b378c1d42b842333e05d49e00cae5234eb19cd2625eda612204d9",
+          "near_input_tensor_sha256": "5576a98cb19b378c1d42b842333e05d49e00cae5234eb19cd2625eda612204d9",
+          "record_index": 2,
+          "source_sample_id": "bridges/train/2",
+          "trajectory_length": 53
+        },
+        {
+          "input_tensor_sha256": "081a340dc59fe39656ecf5a489a4f1a7133449986af4c25d2d87df9db58c9bee",
+          "near_input_tensor_sha256": "081a340dc59fe39656ecf5a489a4f1a7133449986af4c25d2d87df9db58c9bee",
+          "record_index": 3,
+          "source_sample_id": "bridges/train/3",
+          "trajectory_length": 56
+        },
+        {
+          "input_tensor_sha256": "39312f3e875c123f26d423f9a10769aec2385a95461bd6c238c62411fd082959",
+          "near_input_tensor_sha256": "39312f3e875c123f26d423f9a10769aec2385a95461bd6c238c62411fd082959",
+          "record_index": 4,
+          "source_sample_id": "bridges/train/4",
+          "trajectory_length": 53
+        },
+        {
+          "input_tensor_sha256": "b5f549b8496b4300764faafa0b34838e8843faaded1aef9bdcc983f02c77e767",
+          "near_input_tensor_sha256": "b5f549b8496b4300764faafa0b34838e8843faaded1aef9bdcc983f02c77e767",
+          "record_index": 5,
+          "source_sample_id": "bridges/train/5",
+          "trajectory_length": 53
+        },
+        {
+          "input_tensor_sha256": "9cae1ead645b059bcbb6876e70fd1d1e94bbcb28b850479c6e095d41b40933f5",
+          "near_input_tensor_sha256": "9cae1ead645b059bcbb6876e70fd1d1e94bbcb28b850479c6e095d41b40933f5",
+          "record_index": 6,
+          "source_sample_id": "bridges/train/6",
+          "trajectory_length": 54
+        },
+        {
+          "input_tensor_sha256": "8dcd71bb950823cb56509efb03c00ea525505233cb8dfce3a34afb645875f8c7",
+          "near_input_tensor_sha256": "8dcd71bb950823cb56509efb03c00ea525505233cb8dfce3a34afb645875f8c7",
+          "record_index": 7,
+          "source_sample_id": "bridges/train/7",
+          "trajectory_length": 60
+        }
+      ],
+      "cut_ratio_counts": {
+        "35": 353,
+        "50": 323,
+        "65": 316
+      },
+      "eligible_length_ge_4": 1000,
+      "length_lt_4": 0,
+      "max_length": 73,
+      "min_length": 48,
+      "total": 1000
+    },
+    {
+      "admitted_targets": 992,
+      "algorithm": "bubble_sort",
+      "anchor_or_duplicate_exclusions": 8,
+      "anchors": [
+        {
+          "input_tensor_sha256": "c6843600c408434922dd11ef72c12d99e290eae48bf60f136f427afb46b85a9c",
+          "near_input_tensor_sha256": "aae44ba8b37a06c8c310b952ef20b8954205e3455647890b986618a5e57bea03",
+          "record_index": 0,
+          "source_sample_id": "bubble_sort/train/0",
+          "trajectory_length": 121
+        },
+        {
+          "input_tensor_sha256": "03faaac74415da17b4040e44ac61b6ea1b335f916091fb0210ae3a23b76d1f8a",
+          "near_input_tensor_sha256": "62d3686b66a99d9c55b8ae6a4bcf93a8a8a4154603324b063409bffa42b2e9bb",
+          "record_index": 1,
+          "source_sample_id": "bubble_sort/train/1",
+          "trajectory_length": 121
+        },
+        {
+          "input_tensor_sha256": "d6e4f4e01a3f636dc579b596c3d2b860a936918ad0b19e53da2dda403c1fd12f",
+          "near_input_tensor_sha256": "1dcac5ffc0447d9aa081f5a4a4c2ec0683c73eeeeba06e58cda23abb76ae2206",
+          "record_index": 2,
+          "source_sample_id": "bubble_sort/train/2",
+          "trajectory_length": 121
+        },
+        {
+          "input_tensor_sha256": "f5585a04ba15cad9e3bbd19f4e69ca30e2694af7bd103c715e4c6884a33a68a2",
+          "near_input_tensor_sha256": "a5ab233f659e7f08c8d09c8efea6d0136e03a2021805cc777d4129f80785c434",
+          "record_index": 3,
+          "source_sample_id": "bubble_sort/train/3",
+          "trajectory_length": 121
+        },
+        {
+          "input_tensor_sha256": "19721f6cafccda80f5a7b1506a1244351f607ccd42f61f7f2bfacfc8fa418191",
+          "near_input_tensor_sha256": "4a6dcf85afeab355b0ca6ed0b6ba832e7cfb4a8020a4ac5ced2dd5f75663ae80",
+          "record_index": 4,
+          "source_sample_id": "bubble_sort/train/4",
+          "trajectory_length": 121
+        },
+        {
+          "input_tensor_sha256": "e5dd8d76ba6e332133f44e36c0af45cee4956f5264ce0970670eea71666b8233",
+          "near_input_tensor_sha256": "18c1842979bc53bdff90f9e1c699ee1f783a0c42592277f21d42ed53583c21d7",
+          "record_index": 5,
+          "source_sample_id": "bubble_sort/train/5",
+          "trajectory_length": 121
+        },
+        {
+          "input_tensor_sha256": "e266c65bab940a333e509389e0b56ff0e0223ad7c6a5d0d32f8f7faabd6d8822",
+          "near_input_tensor_sha256": "67c216f5e591db8a50c87ee7752a47d803391e351fe9406a2abb09db7d29a2d8",
+          "record_index": 6,
+          "source_sample_id": "bubble_sort/train/6",
+          "trajectory_length": 121
+        },
+        {
+          "input_tensor_sha256": "51962c22a9d316fa22947c0e66a827ae7aa38bef5b6547cd2f5c1cf93f23ad02",
+          "near_input_tensor_sha256": "679e5b353de2531b3f85f21f56fce4b9fceb0a84ba41b030a5df20064a9aae2d",
+          "record_index": 7,
+          "source_sample_id": "bubble_sort/train/7",
+          "trajectory_length": 121
+        }
+      ],
+      "cut_ratio_counts": {
+        "35": 351,
+        "50": 312,
+        "65": 329
+      },
+      "eligible_length_ge_4": 1000,
+      "length_lt_4": 0,
+      "max_length": 121,
+      "min_length": 121,
+      "total": 1000
+    },
+    {
+      "admitted_targets": 992,
+      "algorithm": "dag_shortest_paths",
+      "anchor_or_duplicate_exclusions": 8,
+      "anchors": [
+        {
+          "input_tensor_sha256": "948f328602fa45f1fae5189821de97acafc295397911cdbf7cdad17586d65b70",
+          "near_input_tensor_sha256": "3c12ae11f6e1f2ba2eab0796d4f0bf3a4bf9c9de43d8ee9d3bfa782f492ee047",
+          "record_index": 0,
+          "source_sample_id": "dag_shortest_paths/train/0",
+          "trajectory_length": 34
+        },
+        {
+          "input_tensor_sha256": "78072efda61fffbb26a47115fe63772e863b7f365937d135ed92fa23f2bf9d33",
+          "near_input_tensor_sha256": "8e2372a126db96c2f7815ad19d43e8674600fbf324453d79a55ee610a582ad8e",
+          "record_index": 1,
+          "source_sample_id": "dag_shortest_paths/train/1",
+          "trajectory_length": 4
+        },
+        {
+          "input_tensor_sha256": "00a59d0c1c91bbc6fb84e3dcd57a734c205406e77fdc6c8ae807498836a7cfd3",
+          "near_input_tensor_sha256": "6742ac644d1d8179e0c337c635536f1e4ad9d3bb881ad429f47e6a181d2bedf2",
+          "record_index": 2,
+          "source_sample_id": "dag_shortest_paths/train/2",
+          "trajectory_length": 43
+        },
+        {
+          "input_tensor_sha256": "a5fbb6447175200c7afe26ec65380a2121c3e02cad848e30679b450fda2542dd",
+          "near_input_tensor_sha256": "1fd043d41e6b713a32514cbfb854243c23d5c59b6760be1830951c030c46b7fe",
+          "record_index": 3,
+          "source_sample_id": "dag_shortest_paths/train/3",
+          "trajectory_length": 16
+        },
+        {
+          "input_tensor_sha256": "cc99dcc1b00c8bc0da127ff2b244e25cf06231acb9929d449346e9aa4856c52a",
+          "near_input_tensor_sha256": "f2d2737f64c17be5701832affc30a8884fd661a0d39928fc50244cb8905fc269",
+          "record_index": 4,
+          "source_sample_id": "dag_shortest_paths/train/4",
+          "trajectory_length": 7
+        },
+        {
+          "input_tensor_sha256": "18162b290ba69f3487c277e36ab47c09ef2e5a45543219647e86d8018b2536cb",
+          "near_input_tensor_sha256": "054d3420fb18eab7fb1eb85893a6bbd479da69f3d6d48739146751fd53761b35",
+          "record_index": 5,
+          "source_sample_id": "dag_shortest_paths/train/5",
+          "trajectory_length": 34
+        },
+        {
+          "input_tensor_sha256": "ded6b8ea1e65b52bc4c6b1d53320aff21efdaba84392420ae75f6653b896b087",
+          "near_input_tensor_sha256": "988a831556d680c16a7af03715c9b8d321c6a40dc7995dee3430ac49d7f755a8",
+          "record_index": 6,
+          "source_sample_id": "dag_shortest_paths/train/6",
+          "trajectory_length": 31
+        },
+        {
+          "input_tensor_sha256": "c59923018e7ce481e388be7e5d89312d76c4752f9841f7986c2622e08f574ac5",
+          "near_input_tensor_sha256": "cd20dfb310172930879d93855dc93d529364a6266356f5f47547b99b1c84917f",
+          "record_index": 7,
+          "source_sample_id": "dag_shortest_paths/train/7",
+          "trajectory_length": 25
+        }
+      ],
+      "cut_ratio_counts": {
+        "35": 313,
+        "50": 334,
+        "65": 345
+      },
+      "eligible_length_ge_4": 1000,
+      "length_lt_4": 0,
+      "max_length": 49,
+      "min_length": 4,
+      "total": 1000
+    },
+    {
+      "admitted_targets": 992,
+      "algorithm": "dfs",
+      "anchor_or_duplicate_exclusions": 8,
+      "anchors": [
+        {
+          "input_tensor_sha256": "a38a13befcdfd110ee53d4d7c42fb6498a95f8c0e57edc7ab1af3657c2c9814b",
+          "near_input_tensor_sha256": "a38a13befcdfd110ee53d4d7c42fb6498a95f8c0e57edc7ab1af3657c2c9814b",
+          "record_index": 0,
+          "source_sample_id": "dfs/train/0",
+          "trajectory_length": 48
+        },
+        {
+          "input_tensor_sha256": "85fd87c7de72fc2d76b20a14d449f98d490d186a63c034a2bd4c9e4f03f6336a",
+          "near_input_tensor_sha256": "85fd87c7de72fc2d76b20a14d449f98d490d186a63c034a2bd4c9e4f03f6336a",
+          "record_index": 1,
+          "source_sample_id": "dfs/train/1",
+          "trajectory_length": 48
+        },
+        {
+          "input_tensor_sha256": "b1a6ec926559226e3a09928229f47eccccb65d1b1213f7343f61c63e58bdb304",
+          "near_input_tensor_sha256": "b1a6ec926559226e3a09928229f47eccccb65d1b1213f7343f61c63e58bdb304",
+          "record_index": 2,
+          "source_sample_id": "dfs/train/2",
+          "trajectory_length": 48
+        },
+        {
+          "input_tensor_sha256": "442040c1cdf5dbc47fe5b0f3a1218f0da52a22e585f8c10bb18e882b160a4a00",
+          "near_input_tensor_sha256": "442040c1cdf5dbc47fe5b0f3a1218f0da52a22e585f8c10bb18e882b160a4a00",
+          "record_index": 3,
+          "source_sample_id": "dfs/train/3",
+          "trajectory_length": 48
+        },
+        {
+          "input_tensor_sha256": "821c75d2116a3e528ace890fa36f09164a650e4008f81d5325b0a1abecf83de0",
+          "near_input_tensor_sha256": "821c75d2116a3e528ace890fa36f09164a650e4008f81d5325b0a1abecf83de0",
+          "record_index": 4,
+          "source_sample_id": "dfs/train/4",
+          "trajectory_length": 48
+        },
+        {
+          "input_tensor_sha256": "8054a287592c139ea33e36bc42234da35e0d03c1d33a7da057f4c558ffa477b0",
+          "near_input_tensor_sha256": "8054a287592c139ea33e36bc42234da35e0d03c1d33a7da057f4c558ffa477b0",
+          "record_index": 5,
+          "source_sample_id": "dfs/train/5",
+          "trajectory_length": 48
+        },
+        {
+          "input_tensor_sha256": "db452fe2d627fd12f43d12355fef2c634a47f4ca8dc164fd4416d001f291dd8d",
+          "near_input_tensor_sha256": "db452fe2d627fd12f43d12355fef2c634a47f4ca8dc164fd4416d001f291dd8d",
+          "record_index": 6,
+          "source_sample_id": "dfs/train/6",
+          "trajectory_length": 48
+        },
+        {
+          "input_tensor_sha256": "c4ff359f18d75001aa879326605c367002164534a1b73e6393bf8cfe8aa31887",
+          "near_input_tensor_sha256": "c4ff359f18d75001aa879326605c367002164534a1b73e6393bf8cfe8aa31887",
+          "record_index": 7,
+          "source_sample_id": "dfs/train/7",
+          "trajectory_length": 48
+        }
+      ],
+      "cut_ratio_counts": {
+        "35": 337,
+        "50": 302,
+        "65": 353
+      },
+      "eligible_length_ge_4": 1000,
+      "length_lt_4": 0,
+      "max_length": 48,
+      "min_length": 48,
+      "total": 1000
+    },
+    {
+      "admitted_targets": 979,
+      "algorithm": "dijkstra",
+      "anchor_or_duplicate_exclusions": 8,
+      "anchors": [
+        {
+          "input_tensor_sha256": "b2cbbfabd5098fab39a34bc9c34f074828974e8296af34580f33c792853e0761",
+          "near_input_tensor_sha256": "011e5d2bd36e586e7b247ff6afbbfebecfa89e9a1f57a3baed5ed9ff02abede8",
+          "record_index": 0,
+          "source_sample_id": "dijkstra/train/0",
+          "trajectory_length": 17
+        },
+        {
+          "input_tensor_sha256": "ee8bf422cd9fa98bafd9c884aa00d369582b16266b631c7acb27fd7ed8d8f692",
+          "near_input_tensor_sha256": "3c567c549a03df7ee9d03b1a5be3bb02fbd60f0db38092cfe20008561cef20ee",
+          "record_index": 1,
+          "source_sample_id": "dijkstra/train/1",
+          "trajectory_length": 17
+        },
+        {
+          "input_tensor_sha256": "2e126355679becea68132e9c18fd6590b7ba8586c9a828ceedb6cc01b8a9a21d",
+          "near_input_tensor_sha256": "b2ee4dfabc6b2d2b9cb742ea06aafedc716b864ccc79d5cea468290436d964aa",
+          "record_index": 2,
+          "source_sample_id": "dijkstra/train/2",
+          "trajectory_length": 17
+        },
+        {
+          "input_tensor_sha256": "449056c3dae73e96a6dfd34ed008726a66e229345133f18c381318e749b1ab49",
+          "near_input_tensor_sha256": "751982b49cb52bc37a8c0538e7faa2acb393251600d2e4d922fb4bf55eca4d4d",
+          "record_index": 3,
+          "source_sample_id": "dijkstra/train/3",
+          "trajectory_length": 17
+        },
+        {
+          "input_tensor_sha256": "da985aab460783e44b60f0478aaff29662817010b19322846ed7acb644216f95",
+          "near_input_tensor_sha256": "2ddad07ee144f9a1ef37a1e63b9497be5a2d5d1c42dca86af7d9fb121f5842e9",
+          "record_index": 4,
+          "source_sample_id": "dijkstra/train/4",
+          "trajectory_length": 17
+        },
+        {
+          "input_tensor_sha256": "d9a516e7827a2e42682a03692b1be2231459bc0386dfd3c09c31798d612f4654",
+          "near_input_tensor_sha256": "180ef36325d6357f5581feb9bc14eca2de80a87c669b4a551e67fc23e76d6888",
+          "record_index": 5,
+          "source_sample_id": "dijkstra/train/5",
+          "trajectory_length": 17
+        },
+        {
+          "input_tensor_sha256": "245d4632838c57d9f7179b820af2d28197b98fadeef67ddcb8184dc16a32751e",
+          "near_input_tensor_sha256": "0e57c97ae12b9d9ea42a38626999135501bb952a5e24f79992094886d4f282a1",
+          "record_index": 6,
+          "source_sample_id": "dijkstra/train/6",
+          "trajectory_length": 17
+        },
+        {
+          "input_tensor_sha256": "f7f2bf1bf741e24d075614ac1364efeec934f29839ac0b7fc5f7a6517315f9ab",
+          "near_input_tensor_sha256": "2622736b07ec2e2862fbaf09c840de4e1c2f4f171feb33dacefa74bdfd172743",
+          "record_index": 7,
+          "source_sample_id": "dijkstra/train/7",
+          "trajectory_length": 17
+        }
+      ],
+      "cut_ratio_counts": {
+        "35": 333,
+        "50": 305,
+        "65": 341
+      },
+      "eligible_length_ge_4": 987,
+      "length_lt_4": 13,
+      "max_length": 17,
+      "min_length": 2,
+      "total": 1000
+    },
+    {
+      "admitted_targets": 992,
+      "algorithm": "find_maximum_subarray_kadane",
+      "anchor_or_duplicate_exclusions": 8,
+      "anchors": [
+        {
+          "input_tensor_sha256": "691773d9eb35e928ec83bebbaeb080cc32ea55e7fecd115db525c8ec675d4aee",
+          "near_input_tensor_sha256": "d803d0f0312a41be1e259cab142056dbff04c2dc173b950fd4a615e3eef9da9f",
+          "record_index": 0,
+          "source_sample_id": "find_maximum_subarray_kadane/train/0",
+          "trajectory_length": 16
+        },
+        {
+          "input_tensor_sha256": "ee36e82c6cac79592ab612284105ebb541edfd8ca20862298ef52d6ed945491f",
+          "near_input_tensor_sha256": "a2915a2c405b2aeef935f60c96316dc8d571953faf9b02bde8a521db67706c47",
+          "record_index": 1,
+          "source_sample_id": "find_maximum_subarray_kadane/train/1",
+          "trajectory_length": 16
+        },
+        {
+          "input_tensor_sha256": "b267cf94c6a7b28923487e51d4c4cecd39700bd69d99e0251e6857564a01f44c",
+          "near_input_tensor_sha256": "5d542a726f84e27e77a5592af7f56a8a70244a2b9f6b42b359e5c372a3e89594",
+          "record_index": 2,
+          "source_sample_id": "find_maximum_subarray_kadane/train/2",
+          "trajectory_length": 16
+        },
+        {
+          "input_tensor_sha256": "bcbb45e6d26075981dd9c69517a99999fd4e8377a7551bff617572e1708e3fb0",
+          "near_input_tensor_sha256": "652acbfe152a06a169611a079a1f8f15e2879e014ecd93aa8d9ad7d6e1a40200",
+          "record_index": 3,
+          "source_sample_id": "find_maximum_subarray_kadane/train/3",
+          "trajectory_length": 16
+        },
+        {
+          "input_tensor_sha256": "6f1c8003fbfc56862e14b1afee26e8d08ae027dff9425868d98c500604377089",
+          "near_input_tensor_sha256": "53cfa2571e2a6a0afd942317f3d4fd9726452680b5eb5af62b57f0af271686ba",
+          "record_index": 4,
+          "source_sample_id": "find_maximum_subarray_kadane/train/4",
+          "trajectory_length": 16
+        },
+        {
+          "input_tensor_sha256": "509a94640b3e70986bc81e291c72efbe9fee8d06625945a1ddfafe56e8e82450",
+          "near_input_tensor_sha256": "5447631734c664e67625cd663d69b21ede26d148e5825bf2523843bebb893046",
+          "record_index": 5,
+          "source_sample_id": "find_maximum_subarray_kadane/train/5",
+          "trajectory_length": 16
+        },
+        {
+          "input_tensor_sha256": "ccd0f4216c0025257c0eb33a2c322acb2318a6f42167d7f2a5950afb7ae89719",
+          "near_input_tensor_sha256": "8f36b098f4082831747d605f2c7cdc337488956c6faa7a75f9d49e46bf7c3da9",
+          "record_index": 6,
+          "source_sample_id": "find_maximum_subarray_kadane/train/6",
+          "trajectory_length": 16
+        },
+        {
+          "input_tensor_sha256": "16a7dfbf3f25f8edab605efa7c20f6b87dc40cc861f8cf96254032a69dcec4da",
+          "near_input_tensor_sha256": "b3fac24b9bd3004b1515773477009633826fc71cddccf31b4adf9e9b43f24b33",
+          "record_index": 7,
+          "source_sample_id": "find_maximum_subarray_kadane/train/7",
+          "trajectory_length": 16
+        }
+      ],
+      "cut_ratio_counts": {
+        "35": 326,
+        "50": 347,
+        "65": 319
+      },
+      "eligible_length_ge_4": 1000,
+      "length_lt_4": 0,
+      "max_length": 16,
+      "min_length": 16,
+      "total": 1000
+    },
+    {
+      "admitted_targets": 992,
+      "algorithm": "floyd_warshall",
+      "anchor_or_duplicate_exclusions": 8,
+      "anchors": [
+        {
+          "input_tensor_sha256": "92564fd51587ca06e9dbf38086add0d4b43dea31c049b18b6eb0154d29dd0a63",
+          "near_input_tensor_sha256": "6e0e9e50306ef91d165b75c63681b61fe8e1cd69e8f618dd1ff11e2839fb81da",
+          "record_index": 0,
+          "source_sample_id": "floyd_warshall/train/0",
+          "trajectory_length": 16
+        },
+        {
+          "input_tensor_sha256": "8b2ae8d00ae969b7eb708a09c96ccb5b08dc9abb23c3aed27ff1a6884bcbed90",
+          "near_input_tensor_sha256": "8fdf6e0cd075124d7b47613d644ad171ff6468b96c283426e2d89abb365b250b",
+          "record_index": 1,
+          "source_sample_id": "floyd_warshall/train/1",
+          "trajectory_length": 16
+        },
+        {
+          "input_tensor_sha256": "2e9250100099ce67564d878a0596cff552fe27b6c0b3fe4480107680876ac092",
+          "near_input_tensor_sha256": "a0524df32197326441962cdbeac29a40174df560394f1053cc14d6493df0f237",
+          "record_index": 2,
+          "source_sample_id": "floyd_warshall/train/2",
+          "trajectory_length": 16
+        },
+        {
+          "input_tensor_sha256": "60cf1145b059fedfdf9bba524f46f9bf15212b6c2b79450a47fb04351b424abd",
+          "near_input_tensor_sha256": "01089742d978f4db8eb2200854783e9815c70d8a5e54f6c611f22cb807c2c3fc",
+          "record_index": 3,
+          "source_sample_id": "floyd_warshall/train/3",
+          "trajectory_length": 16
+        },
+        {
+          "input_tensor_sha256": "285fe319194b7db01e26d728a398757d10140f18c5f60889fa596b38e0ec8218",
+          "near_input_tensor_sha256": "f57fe6427d427c148387c0e104f6a89e2ea3824da7e56b6a735a5354a1bcb949",
+          "record_index": 4,
+          "source_sample_id": "floyd_warshall/train/4",
+          "trajectory_length": 16
+        },
+        {
+          "input_tensor_sha256": "73aba4864c6479272820548a516f193295d1e699cf77831dacca87a46905f0e4",
+          "near_input_tensor_sha256": "5595ea7456509affce2fd7c965a416674f37c01a231d2944ea89ab6b374bc32b",
+          "record_index": 5,
+          "source_sample_id": "floyd_warshall/train/5",
+          "trajectory_length": 16
+        },
+        {
+          "input_tensor_sha256": "91a7c5478d7170d6a03612c48e352ef71827130ee55dfa49d4106fb15fe9f932",
+          "near_input_tensor_sha256": "035da1bbe7f303e50fc176b56f4be7113368fd0d0c0cbf76980a0a353dedf048",
+          "record_index": 6,
+          "source_sample_id": "floyd_warshall/train/6",
+          "trajectory_length": 16
+        },
+        {
+          "input_tensor_sha256": "b7db7d53d4bc917e3a57a50a1cb31b8b550f1c5d26259393d6f4efc595359d5d",
+          "near_input_tensor_sha256": "d5a824f5e6425050875c98635bbae9c73606a969466f4a6646b68187e693e130",
+          "record_index": 7,
+          "source_sample_id": "floyd_warshall/train/7",
+          "trajectory_length": 16
+        }
+      ],
+      "cut_ratio_counts": {
+        "35": 342,
+        "50": 315,
+        "65": 335
+      },
+      "eligible_length_ge_4": 1000,
+      "length_lt_4": 0,
+      "max_length": 16,
+      "min_length": 16,
+      "total": 1000
+    },
+    {
+      "admitted_targets": 992,
+      "algorithm": "graham_scan",
+      "anchor_or_duplicate_exclusions": 8,
+      "anchors": [
+        {
+          "input_tensor_sha256": "0818b27d5ffe8d05588b8fe35d2a9a325ff4cc5f44b4886b0227799639711d2d",
+          "near_input_tensor_sha256": "76d7f09ebb5117a2d326d5ad4508a3820d2db2969b6d424f3cdfcbc36cd3c853",
+          "record_index": 0,
+          "source_sample_id": "graham_scan/train/0",
+          "trajectory_length": 26
+        },
+        {
+          "input_tensor_sha256": "6393b6eb95449a72e73b4953890f25605bf25f106993af71dd069d63e9422b5e",
+          "near_input_tensor_sha256": "3132dda75ad4a2ce0a5a485cce3c4fd708504c25993225761c26bbdb9ef08e5a",
+          "record_index": 1,
+          "source_sample_id": "graham_scan/train/1",
+          "trajectory_length": 27
+        },
+        {
+          "input_tensor_sha256": "536e3e6b5e6d6f9aca50641d4f81c30b8be3dfa823b51487fb27084dd5702456",
+          "near_input_tensor_sha256": "19282bda726f8cb5a43dfaea83dc0d24c12ab6d38b990ab25350d70829a028b9",
+          "record_index": 2,
+          "source_sample_id": "graham_scan/train/2",
+          "trajectory_length": 27
+        },
+        {
+          "input_tensor_sha256": "fef17016d92c2e5bf85287518a55bdfa2b4041a33a3e67ea1b50f8486878e393",
+          "near_input_tensor_sha256": "97a94c0fd8bd63c6c89a4c36f04b37b99a4511f19ef3c333e199a22955fc4582",
+          "record_index": 3,
+          "source_sample_id": "graham_scan/train/3",
+          "trajectory_length": 26
+        },
+        {
+          "input_tensor_sha256": "b8e8a756318e69880f79bf97f9060a39fe94e694cd35e6a464d01736a3465008",
+          "near_input_tensor_sha256": "af114892f8e13a57f73f82f6811fb7450b317ff4aa6bb2169964702d2d9c3723",
+          "record_index": 4,
+          "source_sample_id": "graham_scan/train/4",
+          "trajectory_length": 28
+        },
+        {
+          "input_tensor_sha256": "d71361ebcd88e86484b96f398ed29c1a1fffdbaade6dbcaeef5efb2609dfc7b4",
+          "near_input_tensor_sha256": "da729802593a1334d2ac6cd3a1394ce35dc33e3823eba406802b823e67067ff6",
+          "record_index": 5,
+          "source_sample_id": "graham_scan/train/5",
+          "trajectory_length": 27
+        },
+        {
+          "input_tensor_sha256": "63f63d3d54723869667a404d90fc6ab9a2830b9e52e49bec6ad2a54eabe4c170",
+          "near_input_tensor_sha256": "565c03ba88610cef055c4889c2a3857e2fd6d95437853c3adadcf79a78c0e8b4",
+          "record_index": 6,
+          "source_sample_id": "graham_scan/train/6",
+          "trajectory_length": 28
+        },
+        {
+          "input_tensor_sha256": "f0befe9a00828f3db7e745071506ba2c1b3b2979a0a08f7b5962a6a525f08c5b",
+          "near_input_tensor_sha256": "93fe1dab080714b56a74b0c2bbf46e19aefe318008802ad80ab4346c32466ba4",
+          "record_index": 7,
+          "source_sample_id": "graham_scan/train/7",
+          "trajectory_length": 25
+        }
+      ],
+      "cut_ratio_counts": {
+        "35": 326,
+        "50": 352,
+        "65": 314
+      },
+      "eligible_length_ge_4": 1000,
+      "length_lt_4": 0,
+      "max_length": 29,
+      "min_length": 23,
+      "total": 1000
+    },
+    {
+      "admitted_targets": 992,
+      "algorithm": "heapsort",
+      "anchor_or_duplicate_exclusions": 8,
+      "anchors": [
+        {
+          "input_tensor_sha256": "c6843600c408434922dd11ef72c12d99e290eae48bf60f136f427afb46b85a9c",
+          "near_input_tensor_sha256": "aae44ba8b37a06c8c310b952ef20b8954205e3455647890b986618a5e57bea03",
+          "record_index": 0,
+          "source_sample_id": "heapsort/train/0",
+          "trajectory_length": 83
+        },
+        {
+          "input_tensor_sha256": "03faaac74415da17b4040e44ac61b6ea1b335f916091fb0210ae3a23b76d1f8a",
+          "near_input_tensor_sha256": "62d3686b66a99d9c55b8ae6a4bcf93a8a8a4154603324b063409bffa42b2e9bb",
+          "record_index": 1,
+          "source_sample_id": "heapsort/train/1",
+          "trajectory_length": 89
+        },
+        {
+          "input_tensor_sha256": "d6e4f4e01a3f636dc579b596c3d2b860a936918ad0b19e53da2dda403c1fd12f",
+          "near_input_tensor_sha256": "1dcac5ffc0447d9aa081f5a4a4c2ec0683c73eeeeba06e58cda23abb76ae2206",
+          "record_index": 2,
+          "source_sample_id": "heapsort/train/2",
+          "trajectory_length": 85
+        },
+        {
+          "input_tensor_sha256": "f5585a04ba15cad9e3bbd19f4e69ca30e2694af7bd103c715e4c6884a33a68a2",
+          "near_input_tensor_sha256": "a5ab233f659e7f08c8d09c8efea6d0136e03a2021805cc777d4129f80785c434",
+          "record_index": 3,
+          "source_sample_id": "heapsort/train/3",
+          "trajectory_length": 87
+        },
+        {
+          "input_tensor_sha256": "19721f6cafccda80f5a7b1506a1244351f607ccd42f61f7f2bfacfc8fa418191",
+          "near_input_tensor_sha256": "4a6dcf85afeab355b0ca6ed0b6ba832e7cfb4a8020a4ac5ced2dd5f75663ae80",
+          "record_index": 4,
+          "source_sample_id": "heapsort/train/4",
+          "trajectory_length": 81
+        },
+        {
+          "input_tensor_sha256": "e5dd8d76ba6e332133f44e36c0af45cee4956f5264ce0970670eea71666b8233",
+          "near_input_tensor_sha256": "18c1842979bc53bdff90f9e1c699ee1f783a0c42592277f21d42ed53583c21d7",
+          "record_index": 5,
+          "source_sample_id": "heapsort/train/5",
+          "trajectory_length": 83
+        },
+        {
+          "input_tensor_sha256": "e266c65bab940a333e509389e0b56ff0e0223ad7c6a5d0d32f8f7faabd6d8822",
+          "near_input_tensor_sha256": "67c216f5e591db8a50c87ee7752a47d803391e351fe9406a2abb09db7d29a2d8",
+          "record_index": 6,
+          "source_sample_id": "heapsort/train/6",
+          "trajectory_length": 86
+        },
+        {
+          "input_tensor_sha256": "51962c22a9d316fa22947c0e66a827ae7aa38bef5b6547cd2f5c1cf93f23ad02",
+          "near_input_tensor_sha256": "679e5b353de2531b3f85f21f56fce4b9fceb0a84ba41b030a5df20064a9aae2d",
+          "record_index": 7,
+          "source_sample_id": "heapsort/train/7",
+          "trajectory_length": 85
+        }
+      ],
+      "cut_ratio_counts": {
+        "35": 340,
+        "50": 350,
+        "65": 302
+      },
+      "eligible_length_ge_4": 1000,
+      "length_lt_4": 0,
+      "max_length": 91,
+      "min_length": 75,
+      "total": 1000
+    },
+    {
+      "admitted_targets": 992,
+      "algorithm": "insertion_sort",
+      "anchor_or_duplicate_exclusions": 8,
+      "anchors": [
+        {
+          "input_tensor_sha256": "c6843600c408434922dd11ef72c12d99e290eae48bf60f136f427afb46b85a9c",
+          "near_input_tensor_sha256": "aae44ba8b37a06c8c310b952ef20b8954205e3455647890b986618a5e57bea03",
+          "record_index": 0,
+          "source_sample_id": "insertion_sort/train/0",
+          "trajectory_length": 16
+        },
+        {
+          "input_tensor_sha256": "03faaac74415da17b4040e44ac61b6ea1b335f916091fb0210ae3a23b76d1f8a",
+          "near_input_tensor_sha256": "62d3686b66a99d9c55b8ae6a4bcf93a8a8a4154603324b063409bffa42b2e9bb",
+          "record_index": 1,
+          "source_sample_id": "insertion_sort/train/1",
+          "trajectory_length": 16
+        },
+        {
+          "input_tensor_sha256": "d6e4f4e01a3f636dc579b596c3d2b860a936918ad0b19e53da2dda403c1fd12f",
+          "near_input_tensor_sha256": "1dcac5ffc0447d9aa081f5a4a4c2ec0683c73eeeeba06e58cda23abb76ae2206",
+          "record_index": 2,
+          "source_sample_id": "insertion_sort/train/2",
+          "trajectory_length": 16
+        },
+        {
+          "input_tensor_sha256": "f5585a04ba15cad9e3bbd19f4e69ca30e2694af7bd103c715e4c6884a33a68a2",
+          "near_input_tensor_sha256": "a5ab233f659e7f08c8d09c8efea6d0136e03a2021805cc777d4129f80785c434",
+          "record_index": 3,
+          "source_sample_id": "insertion_sort/train/3",
+          "trajectory_length": 16
+        },
+        {
+          "input_tensor_sha256": "19721f6cafccda80f5a7b1506a1244351f607ccd42f61f7f2bfacfc8fa418191",
+          "near_input_tensor_sha256": "4a6dcf85afeab355b0ca6ed0b6ba832e7cfb4a8020a4ac5ced2dd5f75663ae80",
+          "record_index": 4,
+          "source_sample_id": "insertion_sort/train/4",
+          "trajectory_length": 16
+        },
+        {
+          "input_tensor_sha256": "e5dd8d76ba6e332133f44e36c0af45cee4956f5264ce0970670eea71666b8233",
+          "near_input_tensor_sha256": "18c1842979bc53bdff90f9e1c699ee1f783a0c42592277f21d42ed53583c21d7",
+          "record_index": 5,
+          "source_sample_id": "insertion_sort/train/5",
+          "trajectory_length": 16
+        },
+        {
+          "input_tensor_sha256": "e266c65bab940a333e509389e0b56ff0e0223ad7c6a5d0d32f8f7faabd6d8822",
+          "near_input_tensor_sha256": "67c216f5e591db8a50c87ee7752a47d803391e351fe9406a2abb09db7d29a2d8",
+          "record_index": 6,
+          "source_sample_id": "insertion_sort/train/6",
+          "trajectory_length": 16
+        },
+        {
+          "input_tensor_sha256": "51962c22a9d316fa22947c0e66a827ae7aa38bef5b6547cd2f5c1cf93f23ad02",
+          "near_input_tensor_sha256": "679e5b353de2531b3f85f21f56fce4b9fceb0a84ba41b030a5df20064a9aae2d",
+          "record_index": 7,
+          "source_sample_id": "insertion_sort/train/7",
+          "trajectory_length": 16
+        }
+      ],
+      "cut_ratio_counts": {
+        "35": 327,
+        "50": 336,
+        "65": 329
+      },
+      "eligible_length_ge_4": 1000,
+      "length_lt_4": 0,
+      "max_length": 16,
+      "min_length": 16,
+      "total": 1000
+    },
+    {
+      "admitted_targets": 992,
+      "algorithm": "jarvis_march",
+      "anchor_or_duplicate_exclusions": 8,
+      "anchors": [
+        {
+          "input_tensor_sha256": "0818b27d5ffe8d05588b8fe35d2a9a325ff4cc5f44b4886b0227799639711d2d",
+          "near_input_tensor_sha256": "76d7f09ebb5117a2d326d5ad4508a3820d2db2969b6d424f3cdfcbc36cd3c853",
+          "record_index": 0,
+          "source_sample_id": "jarvis_march/train/0",
+          "trajectory_length": 137
+        },
+        {
+          "input_tensor_sha256": "6393b6eb95449a72e73b4953890f25605bf25f106993af71dd069d63e9422b5e",
+          "near_input_tensor_sha256": "3132dda75ad4a2ce0a5a485cce3c4fd708504c25993225761c26bbdb9ef08e5a",
+          "record_index": 1,
+          "source_sample_id": "jarvis_march/train/1",
+          "trajectory_length": 120
+        },
+        {
+          "input_tensor_sha256": "536e3e6b5e6d6f9aca50641d4f81c30b8be3dfa823b51487fb27084dd5702456",
+          "near_input_tensor_sha256": "19282bda726f8cb5a43dfaea83dc0d24c12ab6d38b990ab25350d70829a028b9",
+          "record_index": 2,
+          "source_sample_id": "jarvis_march/train/2",
+          "trajectory_length": 120
+        },
+        {
+          "input_tensor_sha256": "fef17016d92c2e5bf85287518a55bdfa2b4041a33a3e67ea1b50f8486878e393",
+          "near_input_tensor_sha256": "97a94c0fd8bd63c6c89a4c36f04b37b99a4511f19ef3c333e199a22955fc4582",
+          "record_index": 3,
+          "source_sample_id": "jarvis_march/train/3",
+          "trajectory_length": 137
+        },
+        {
+          "input_tensor_sha256": "b8e8a756318e69880f79bf97f9060a39fe94e694cd35e6a464d01736a3465008",
+          "near_input_tensor_sha256": "af114892f8e13a57f73f82f6811fb7450b317ff4aa6bb2169964702d2d9c3723",
+          "record_index": 4,
+          "source_sample_id": "jarvis_march/train/4",
+          "trajectory_length": 103
+        },
+        {
+          "input_tensor_sha256": "d71361ebcd88e86484b96f398ed29c1a1fffdbaade6dbcaeef5efb2609dfc7b4",
+          "near_input_tensor_sha256": "da729802593a1334d2ac6cd3a1394ce35dc33e3823eba406802b823e67067ff6",
+          "record_index": 5,
+          "source_sample_id": "jarvis_march/train/5",
+          "trajectory_length": 120
+        },
+        {
+          "input_tensor_sha256": "63f63d3d54723869667a404d90fc6ab9a2830b9e52e49bec6ad2a54eabe4c170",
+          "near_input_tensor_sha256": "565c03ba88610cef055c4889c2a3857e2fd6d95437853c3adadcf79a78c0e8b4",
+          "record_index": 6,
+          "source_sample_id": "jarvis_march/train/6",
+          "trajectory_length": 103
+        },
+        {
+          "input_tensor_sha256": "f0befe9a00828f3db7e745071506ba2c1b3b2979a0a08f7b5962a6a525f08c5b",
+          "near_input_tensor_sha256": "93fe1dab080714b56a74b0c2bbf46e19aefe318008802ad80ab4346c32466ba4",
+          "record_index": 7,
+          "source_sample_id": "jarvis_march/train/7",
+          "trajectory_length": 154
+        }
+      ],
+      "cut_ratio_counts": {
+        "35": 315,
+        "50": 317,
+        "65": 360
+      },
+      "eligible_length_ge_4": 1000,
+      "length_lt_4": 0,
+      "max_length": 188,
+      "min_length": 86,
+      "total": 1000
+    },
+    {
+      "admitted_targets": 992,
+      "algorithm": "kmp_matcher",
+      "anchor_or_duplicate_exclusions": 8,
+      "anchors": [
+        {
+          "input_tensor_sha256": "29f8a1873e3965c30ede07b965203231eb811948fcf40fdc5ae522f05a0e9f3b",
+          "near_input_tensor_sha256": "29f8a1873e3965c30ede07b965203231eb811948fcf40fdc5ae522f05a0e9f3b",
+          "record_index": 0,
+          "source_sample_id": "kmp_matcher/train/0",
+          "trajectory_length": 13
+        },
+        {
+          "input_tensor_sha256": "198191e4b1f18f801960d5fa38d2008df6276d9a9feba90e9b96d1091a6d7baa",
+          "near_input_tensor_sha256": "198191e4b1f18f801960d5fa38d2008df6276d9a9feba90e9b96d1091a6d7baa",
+          "record_index": 1,
+          "source_sample_id": "kmp_matcher/train/1",
+          "trajectory_length": 23
+        },
+        {
+          "input_tensor_sha256": "d1e71e8195556a35284af1bb71756de4308748208e812170206d2385002fea7f",
+          "near_input_tensor_sha256": "d1e71e8195556a35284af1bb71756de4308748208e812170206d2385002fea7f",
+          "record_index": 2,
+          "source_sample_id": "kmp_matcher/train/2",
+          "trajectory_length": 15
+        },
+        {
+          "input_tensor_sha256": "f19bd2d0b037794251eb5a8612703f40f19f8fb3a57aa5529e2352daf105815e",
+          "near_input_tensor_sha256": "f19bd2d0b037794251eb5a8612703f40f19f8fb3a57aa5529e2352daf105815e",
+          "record_index": 3,
+          "source_sample_id": "kmp_matcher/train/3",
+          "trajectory_length": 21
+        },
+        {
+          "input_tensor_sha256": "5dc540c7ee1fcb66f391aa78dbc3cf953a704760140c66aa307b807b418a5bf5",
+          "near_input_tensor_sha256": "5dc540c7ee1fcb66f391aa78dbc3cf953a704760140c66aa307b807b418a5bf5",
+          "record_index": 4,
+          "source_sample_id": "kmp_matcher/train/4",
+          "trajectory_length": 21
+        },
+        {
+          "input_tensor_sha256": "55e81cb487da13f4b9e3cae1589199ac5476ab5a4404efbc4a6cbe6198a253b9",
+          "near_input_tensor_sha256": "55e81cb487da13f4b9e3cae1589199ac5476ab5a4404efbc4a6cbe6198a253b9",
+          "record_index": 5,
+          "source_sample_id": "kmp_matcher/train/5",
+          "trajectory_length": 11
+        },
+        {
+          "input_tensor_sha256": "879ec3cb5d52536de61f09c2454607a3b7478331cac5ee1c315411a4d11ce683",
+          "near_input_tensor_sha256": "879ec3cb5d52536de61f09c2454607a3b7478331cac5ee1c315411a4d11ce683",
+          "record_index": 6,
+          "source_sample_id": "kmp_matcher/train/6",
+          "trajectory_length": 16
+        },
+        {
+          "input_tensor_sha256": "58c23f13e99bbc1c7d4ceb00ac23a72c63273328af94e6b87cab432ec4eb6a05",
+          "near_input_tensor_sha256": "58c23f13e99bbc1c7d4ceb00ac23a72c63273328af94e6b87cab432ec4eb6a05",
+          "record_index": 7,
+          "source_sample_id": "kmp_matcher/train/7",
+          "trajectory_length": 12
+        }
+      ],
+      "cut_ratio_counts": {
+        "35": 337,
+        "50": 327,
+        "65": 328
+      },
+      "eligible_length_ge_4": 1000,
+      "length_lt_4": 0,
+      "max_length": 25,
+      "min_length": 8,
+      "total": 1000
+    },
+    {
+      "admitted_targets": 991,
+      "algorithm": "lcs_length",
+      "anchor_or_duplicate_exclusions": 8,
+      "anchors": [
+        {
+          "input_tensor_sha256": "e8ef387888cec72ae6211ebbd8b8f9beb418aaf244ef0b7745a357545d4f0e95",
+          "near_input_tensor_sha256": "e8ef387888cec72ae6211ebbd8b8f9beb418aaf244ef0b7745a357545d4f0e95",
+          "record_index": 0,
+          "source_sample_id": "lcs_length/train/0",
+          "trajectory_length": 7
+        },
+        {
+          "input_tensor_sha256": "1522979a56669ac682244ace894174386ab92b26da5bf19b2340e434ca2314a0",
+          "near_input_tensor_sha256": "1522979a56669ac682244ace894174386ab92b26da5bf19b2340e434ca2314a0",
+          "record_index": 1,
+          "source_sample_id": "lcs_length/train/1",
+          "trajectory_length": 10
+        },
+        {
+          "input_tensor_sha256": "71e68d3d3404aedbc3b86d352fa3ee4f42508749a0f88318f44faf6cbb335a3c",
+          "near_input_tensor_sha256": "71e68d3d3404aedbc3b86d352fa3ee4f42508749a0f88318f44faf6cbb335a3c",
+          "record_index": 2,
+          "source_sample_id": "lcs_length/train/2",
+          "trajectory_length": 8
+        },
+        {
+          "input_tensor_sha256": "ad0c3a081cb4adae156651e90cdc1c295e98a48b8636e019d53693ce65245e5d",
+          "near_input_tensor_sha256": "ad0c3a081cb4adae156651e90cdc1c295e98a48b8636e019d53693ce65245e5d",
+          "record_index": 3,
+          "source_sample_id": "lcs_length/train/3",
+          "trajectory_length": 9
+        },
+        {
+          "input_tensor_sha256": "372cd7f3fcf812a36af8fe05617fb2426b829d5108948cb00a9c3e3d94109105",
+          "near_input_tensor_sha256": "372cd7f3fcf812a36af8fe05617fb2426b829d5108948cb00a9c3e3d94109105",
+          "record_index": 4,
+          "source_sample_id": "lcs_length/train/4",
+          "trajectory_length": 7
+        },
+        {
+          "input_tensor_sha256": "3276baf6da5e1613d7276e7206489dc759cd351c9900f4ea32c710ca6e7e11d2",
+          "near_input_tensor_sha256": "3276baf6da5e1613d7276e7206489dc759cd351c9900f4ea32c710ca6e7e11d2",
+          "record_index": 5,
+          "source_sample_id": "lcs_length/train/5",
+          "trajectory_length": 10
+        },
+        {
+          "input_tensor_sha256": "88f79d70afdafe88ea51b4cd8b8c9c478884689c9e4c44afa7b615434d248f79",
+          "near_input_tensor_sha256": "88f79d70afdafe88ea51b4cd8b8c9c478884689c9e4c44afa7b615434d248f79",
+          "record_index": 6,
+          "source_sample_id": "lcs_length/train/6",
+          "trajectory_length": 10
+        },
+        {
+          "input_tensor_sha256": "8df252d294a08d826a1a73ef5c21d35921ec6e754e656357b5b1a69ec6a22a9e",
+          "near_input_tensor_sha256": "8df252d294a08d826a1a73ef5c21d35921ec6e754e656357b5b1a69ec6a22a9e",
+          "record_index": 7,
+          "source_sample_id": "lcs_length/train/7",
+          "trajectory_length": 8
+        }
+      ],
+      "cut_ratio_counts": {
+        "35": 335,
+        "50": 306,
+        "65": 350
+      },
+      "eligible_length_ge_4": 999,
+      "length_lt_4": 1,
+      "max_length": 12,
+      "min_length": 1,
+      "total": 1000
+    },
+    {
+      "admitted_targets": 992,
+      "algorithm": "matrix_chain_order",
+      "anchor_or_duplicate_exclusions": 8,
+      "anchors": [
+        {
+          "input_tensor_sha256": "c6c20d034cc459b15156fc3021d39f35d051f3c6c54214aa50ca28541c8890f4",
+          "near_input_tensor_sha256": "1845f9881ab0417b61016b4a8afdc7a4328038990d1134d7e8ac0c2db60d8775",
+          "record_index": 0,
+          "source_sample_id": "matrix_chain_order/train/0",
+          "trajectory_length": 9
+        },
+        {
+          "input_tensor_sha256": "4683c91e4de4a338c0ec1583b23aad104dae8c4c852335f871278b389c9ab99d",
+          "near_input_tensor_sha256": "4339d4f34bc5789961d3b54baf29f44cfd4fb3046811753ffa2e037ae212ce1f",
+          "record_index": 1,
+          "source_sample_id": "matrix_chain_order/train/1",
+          "trajectory_length": 15
+        },
+        {
+          "input_tensor_sha256": "fc5c4bb13e49d04f89b3e1e7d2f9913bb6182796ba56bc33ec3075fbae1e708e",
+          "near_input_tensor_sha256": "d5b1006829e8269920373130769348df8bd01dd9f0796b9cdaa14537ab775fd6",
+          "record_index": 2,
+          "source_sample_id": "matrix_chain_order/train/2",
+          "trajectory_length": 9
+        },
+        {
+          "input_tensor_sha256": "58026df60d9ad73e635f9370d10782152d5ad7cd7ac193fa4ccd3252aacc14b7",
+          "near_input_tensor_sha256": "189b0da2562c2575af95c28f3343c085c0f969b6680d3fddc180835598e3f095",
+          "record_index": 3,
+          "source_sample_id": "matrix_chain_order/train/3",
+          "trajectory_length": 12
+        },
+        {
+          "input_tensor_sha256": "83f497ff742c81ba5dfd63ed171368f1e04700a61118f0ef33081cccb01ed10a",
+          "near_input_tensor_sha256": "07b4d45cc3ad0a06907a47dd7d68ea0ef784833f8f80db62cfe5243b08686e4e",
+          "record_index": 4,
+          "source_sample_id": "matrix_chain_order/train/4",
+          "trajectory_length": 13
+        },
+        {
+          "input_tensor_sha256": "c559ca072bb28f9491a9065267a561cc1933ffe57e3518d8bbf93859f08f4ded",
+          "near_input_tensor_sha256": "9ec0f601c78a1a3ee3be3d100e2613c7f5497a30dd610ecfc33201eaec123261",
+          "record_index": 5,
+          "source_sample_id": "matrix_chain_order/train/5",
+          "trajectory_length": 9
+        },
+        {
+          "input_tensor_sha256": "ed34e82e761c70156ad01d8178371ed0ea8eadd39d408032cbc288bf7d855def",
+          "near_input_tensor_sha256": "94bcf0d53ae8fe2375a0ba9cc9fc98e41a1553f443de1614652dbb0749bb53c4",
+          "record_index": 6,
+          "source_sample_id": "matrix_chain_order/train/6",
+          "trajectory_length": 12
+        },
+        {
+          "input_tensor_sha256": "ce8fa9b89bd2651e85f5fe5083e704285e54d4b14270277ea29f285f30daa3a7",
+          "near_input_tensor_sha256": "4bfba12494bb725eee14c6ed20d439ee28b1f705fdd0cc13557bbc3c1c4af8c7",
+          "record_index": 7,
+          "source_sample_id": "matrix_chain_order/train/7",
+          "trajectory_length": 9
+        }
+      ],
+      "cut_ratio_counts": {
+        "35": 322,
+        "50": 365,
+        "65": 305
+      },
+      "eligible_length_ge_4": 1000,
+      "length_lt_4": 0,
+      "max_length": 15,
+      "min_length": 8,
+      "total": 1000
+    },
+    {
+      "admitted_targets": 992,
+      "algorithm": "minimum",
+      "anchor_or_duplicate_exclusions": 8,
+      "anchors": [
+        {
+          "input_tensor_sha256": "c6843600c408434922dd11ef72c12d99e290eae48bf60f136f427afb46b85a9c",
+          "near_input_tensor_sha256": "aae44ba8b37a06c8c310b952ef20b8954205e3455647890b986618a5e57bea03",
+          "record_index": 0,
+          "source_sample_id": "minimum/train/0",
+          "trajectory_length": 16
+        },
+        {
+          "input_tensor_sha256": "03faaac74415da17b4040e44ac61b6ea1b335f916091fb0210ae3a23b76d1f8a",
+          "near_input_tensor_sha256": "62d3686b66a99d9c55b8ae6a4bcf93a8a8a4154603324b063409bffa42b2e9bb",
+          "record_index": 1,
+          "source_sample_id": "minimum/train/1",
+          "trajectory_length": 16
+        },
+        {
+          "input_tensor_sha256": "d6e4f4e01a3f636dc579b596c3d2b860a936918ad0b19e53da2dda403c1fd12f",
+          "near_input_tensor_sha256": "1dcac5ffc0447d9aa081f5a4a4c2ec0683c73eeeeba06e58cda23abb76ae2206",
+          "record_index": 2,
+          "source_sample_id": "minimum/train/2",
+          "trajectory_length": 16
+        },
+        {
+          "input_tensor_sha256": "f5585a04ba15cad9e3bbd19f4e69ca30e2694af7bd103c715e4c6884a33a68a2",
+          "near_input_tensor_sha256": "a5ab233f659e7f08c8d09c8efea6d0136e03a2021805cc777d4129f80785c434",
+          "record_index": 3,
+          "source_sample_id": "minimum/train/3",
+          "trajectory_length": 16
+        },
+        {
+          "input_tensor_sha256": "19721f6cafccda80f5a7b1506a1244351f607ccd42f61f7f2bfacfc8fa418191",
+          "near_input_tensor_sha256": "4a6dcf85afeab355b0ca6ed0b6ba832e7cfb4a8020a4ac5ced2dd5f75663ae80",
+          "record_index": 4,
+          "source_sample_id": "minimum/train/4",
+          "trajectory_length": 16
+        },
+        {
+          "input_tensor_sha256": "e5dd8d76ba6e332133f44e36c0af45cee4956f5264ce0970670eea71666b8233",
+          "near_input_tensor_sha256": "18c1842979bc53bdff90f9e1c699ee1f783a0c42592277f21d42ed53583c21d7",
+          "record_index": 5,
+          "source_sample_id": "minimum/train/5",
+          "trajectory_length": 16
+        },
+        {
+          "input_tensor_sha256": "e266c65bab940a333e509389e0b56ff0e0223ad7c6a5d0d32f8f7faabd6d8822",
+          "near_input_tensor_sha256": "67c216f5e591db8a50c87ee7752a47d803391e351fe9406a2abb09db7d29a2d8",
+          "record_index": 6,
+          "source_sample_id": "minimum/train/6",
+          "trajectory_length": 16
+        },
+        {
+          "input_tensor_sha256": "51962c22a9d316fa22947c0e66a827ae7aa38bef5b6547cd2f5c1cf93f23ad02",
+          "near_input_tensor_sha256": "679e5b353de2531b3f85f21f56fce4b9fceb0a84ba41b030a5df20064a9aae2d",
+          "record_index": 7,
+          "source_sample_id": "minimum/train/7",
+          "trajectory_length": 16
+        }
+      ],
+      "cut_ratio_counts": {
+        "35": 330,
+        "50": 328,
+        "65": 334
+      },
+      "eligible_length_ge_4": 1000,
+      "length_lt_4": 0,
+      "max_length": 16,
+      "min_length": 16,
+      "total": 1000
+    },
+    {
+      "admitted_targets": 946,
+      "algorithm": "mst_kruskal",
+      "anchor_or_duplicate_exclusions": 8,
+      "anchors": [
+        {
+          "input_tensor_sha256": "ef0ff4c1ce9b282e63bae3ed0062c39f38b09d26e29858cb68865e8bbd1185ba",
+          "near_input_tensor_sha256": "bc9ef49fad614c49e29f388bd319182570085330137952c36efc3124e19c34a0",
+          "record_index": 0,
+          "source_sample_id": "mst_kruskal/train/0",
+          "trajectory_length": 9
+        },
+        {
+          "input_tensor_sha256": "38ac471e0ffc0ba3c30e0c5536d5e62d6270f22243d6ef79d5d9d8f3e2233bc9",
+          "near_input_tensor_sha256": "bdaaf8f4bffed4665d325b695678347b7d91bea5ce46ba492ec1132029bac750",
+          "record_index": 1,
+          "source_sample_id": "mst_kruskal/train/1",
+          "trajectory_length": 14
+        },
+        {
+          "input_tensor_sha256": "4768a4a80b6bdab87c5b0b9f93c48de68433456739798ee323806762e2dde1f3",
+          "near_input_tensor_sha256": "94645cf4c597824d903b2dff9e6ab021c555054968d4999f9b61d30fc5264bb7",
+          "record_index": 2,
+          "source_sample_id": "mst_kruskal/train/2",
+          "trajectory_length": 14
+        },
+        {
+          "input_tensor_sha256": "732cdbfdaf537aff2799ddfdc296073d4b3bc797da62ac2370d2116a442dc673",
+          "near_input_tensor_sha256": "1ed6bb683a0047797de60c6329966725ac15232bfd03965a523132df2bcc6e67",
+          "record_index": 3,
+          "source_sample_id": "mst_kruskal/train/3",
+          "trajectory_length": 9
+        },
+        {
+          "input_tensor_sha256": "1a9d0eed75b08e91844197a450a4aead6f2990ad31dabcbb5325085fa6edc863",
+          "near_input_tensor_sha256": "bb9cbbc03f427b32063da35565fad18e606b3487d29a28bb6394b389867161ee",
+          "record_index": 4,
+          "source_sample_id": "mst_kruskal/train/4",
+          "trajectory_length": 10
+        },
+        {
+          "input_tensor_sha256": "9e521c97d381ec4432ba085502daa7925653fe84b9cea2826421ade815ba1f22",
+          "near_input_tensor_sha256": "517baef1fa8e614c5a9268d3496976ffde6e8ac0355e649829d64fb0c71a2476",
+          "record_index": 5,
+          "source_sample_id": "mst_kruskal/train/5",
+          "trajectory_length": 13
+        },
+        {
+          "input_tensor_sha256": "4018ac97818768955c3788afe3f4f74353355fe63556e4325d19b93dadd38f6b",
+          "near_input_tensor_sha256": "082c2df696b5c7af4668a806a2d14088c6525b071ba128bdaf41db6f7fbe0d90",
+          "record_index": 6,
+          "source_sample_id": "mst_kruskal/train/6",
+          "trajectory_length": 14
+        },
+        {
+          "input_tensor_sha256": "fe826874333f7dfdd25b95a7bdfffbd753d56f03cbd0513bd161ec2f7634422d",
+          "near_input_tensor_sha256": "14b0522849ecc27f7b44738ace5c466fd40335c003e141320cdb18aee59b1831",
+          "record_index": 7,
+          "source_sample_id": "mst_kruskal/train/7",
+          "trajectory_length": 13
+        }
+      ],
+      "cut_ratio_counts": {
+        "35": 309,
+        "50": 308,
+        "65": 329
+      },
+      "eligible_length_ge_4": 954,
+      "length_lt_4": 46,
+      "max_length": 38,
+      "min_length": 1,
+      "total": 1000
+    },
+    {
+      "admitted_targets": 979,
+      "algorithm": "mst_prim",
+      "anchor_or_duplicate_exclusions": 8,
+      "anchors": [
+        {
+          "input_tensor_sha256": "b2cbbfabd5098fab39a34bc9c34f074828974e8296af34580f33c792853e0761",
+          "near_input_tensor_sha256": "011e5d2bd36e586e7b247ff6afbbfebecfa89e9a1f57a3baed5ed9ff02abede8",
+          "record_index": 0,
+          "source_sample_id": "mst_prim/train/0",
+          "trajectory_length": 17
+        },
+        {
+          "input_tensor_sha256": "ee8bf422cd9fa98bafd9c884aa00d369582b16266b631c7acb27fd7ed8d8f692",
+          "near_input_tensor_sha256": "3c567c549a03df7ee9d03b1a5be3bb02fbd60f0db38092cfe20008561cef20ee",
+          "record_index": 1,
+          "source_sample_id": "mst_prim/train/1",
+          "trajectory_length": 17
+        },
+        {
+          "input_tensor_sha256": "2e126355679becea68132e9c18fd6590b7ba8586c9a828ceedb6cc01b8a9a21d",
+          "near_input_tensor_sha256": "b2ee4dfabc6b2d2b9cb742ea06aafedc716b864ccc79d5cea468290436d964aa",
+          "record_index": 2,
+          "source_sample_id": "mst_prim/train/2",
+          "trajectory_length": 17
+        },
+        {
+          "input_tensor_sha256": "449056c3dae73e96a6dfd34ed008726a66e229345133f18c381318e749b1ab49",
+          "near_input_tensor_sha256": "751982b49cb52bc37a8c0538e7faa2acb393251600d2e4d922fb4bf55eca4d4d",
+          "record_index": 3,
+          "source_sample_id": "mst_prim/train/3",
+          "trajectory_length": 17
+        },
+        {
+          "input_tensor_sha256": "da985aab460783e44b60f0478aaff29662817010b19322846ed7acb644216f95",
+          "near_input_tensor_sha256": "2ddad07ee144f9a1ef37a1e63b9497be5a2d5d1c42dca86af7d9fb121f5842e9",
+          "record_index": 4,
+          "source_sample_id": "mst_prim/train/4",
+          "trajectory_length": 17
+        },
+        {
+          "input_tensor_sha256": "d9a516e7827a2e42682a03692b1be2231459bc0386dfd3c09c31798d612f4654",
+          "near_input_tensor_sha256": "180ef36325d6357f5581feb9bc14eca2de80a87c669b4a551e67fc23e76d6888",
+          "record_index": 5,
+          "source_sample_id": "mst_prim/train/5",
+          "trajectory_length": 17
+        },
+        {
+          "input_tensor_sha256": "245d4632838c57d9f7179b820af2d28197b98fadeef67ddcb8184dc16a32751e",
+          "near_input_tensor_sha256": "0e57c97ae12b9d9ea42a38626999135501bb952a5e24f79992094886d4f282a1",
+          "record_index": 6,
+          "source_sample_id": "mst_prim/train/6",
+          "trajectory_length": 17
+        },
+        {
+          "input_tensor_sha256": "f7f2bf1bf741e24d075614ac1364efeec934f29839ac0b7fc5f7a6517315f9ab",
+          "near_input_tensor_sha256": "2622736b07ec2e2862fbaf09c840de4e1c2f4f171feb33dacefa74bdfd172743",
+          "record_index": 7,
+          "source_sample_id": "mst_prim/train/7",
+          "trajectory_length": 17
+        }
+      ],
+      "cut_ratio_counts": {
+        "35": 323,
+        "50": 339,
+        "65": 317
+      },
+      "eligible_length_ge_4": 987,
+      "length_lt_4": 13,
+      "max_length": 17,
+      "min_length": 2,
+      "total": 1000
+    },
+    {
+      "admitted_targets": 992,
+      "algorithm": "naive_string_matcher",
+      "anchor_or_duplicate_exclusions": 8,
+      "anchors": [
+        {
+          "input_tensor_sha256": "29f8a1873e3965c30ede07b965203231eb811948fcf40fdc5ae522f05a0e9f3b",
+          "near_input_tensor_sha256": "29f8a1873e3965c30ede07b965203231eb811948fcf40fdc5ae522f05a0e9f3b",
+          "record_index": 0,
+          "source_sample_id": "naive_string_matcher/train/0",
+          "trajectory_length": 8
+        },
+        {
+          "input_tensor_sha256": "198191e4b1f18f801960d5fa38d2008df6276d9a9feba90e9b96d1091a6d7baa",
+          "near_input_tensor_sha256": "198191e4b1f18f801960d5fa38d2008df6276d9a9feba90e9b96d1091a6d7baa",
+          "record_index": 1,
+          "source_sample_id": "naive_string_matcher/train/1",
+          "trajectory_length": 18
+        },
+        {
+          "input_tensor_sha256": "d1e71e8195556a35284af1bb71756de4308748208e812170206d2385002fea7f",
+          "near_input_tensor_sha256": "d1e71e8195556a35284af1bb71756de4308748208e812170206d2385002fea7f",
+          "record_index": 2,
+          "source_sample_id": "naive_string_matcher/train/2",
+          "trajectory_length": 10
+        },
+        {
+          "input_tensor_sha256": "f19bd2d0b037794251eb5a8612703f40f19f8fb3a57aa5529e2352daf105815e",
+          "near_input_tensor_sha256": "f19bd2d0b037794251eb5a8612703f40f19f8fb3a57aa5529e2352daf105815e",
+          "record_index": 3,
+          "source_sample_id": "naive_string_matcher/train/3",
+          "trajectory_length": 16
+        },
+        {
+          "input_tensor_sha256": "5dc540c7ee1fcb66f391aa78dbc3cf953a704760140c66aa307b807b418a5bf5",
+          "near_input_tensor_sha256": "5dc540c7ee1fcb66f391aa78dbc3cf953a704760140c66aa307b807b418a5bf5",
+          "record_index": 4,
+          "source_sample_id": "naive_string_matcher/train/4",
+          "trajectory_length": 19
+        },
+        {
+          "input_tensor_sha256": "55e81cb487da13f4b9e3cae1589199ac5476ab5a4404efbc4a6cbe6198a253b9",
+          "near_input_tensor_sha256": "55e81cb487da13f4b9e3cae1589199ac5476ab5a4404efbc4a6cbe6198a253b9",
+          "record_index": 5,
+          "source_sample_id": "naive_string_matcher/train/5",
+          "trajectory_length": 6
+        },
+        {
+          "input_tensor_sha256": "879ec3cb5d52536de61f09c2454607a3b7478331cac5ee1c315411a4d11ce683",
+          "near_input_tensor_sha256": "879ec3cb5d52536de61f09c2454607a3b7478331cac5ee1c315411a4d11ce683",
+          "record_index": 6,
+          "source_sample_id": "naive_string_matcher/train/6",
+          "trajectory_length": 13
+        },
+        {
+          "input_tensor_sha256": "58c23f13e99bbc1c7d4ceb00ac23a72c63273328af94e6b87cab432ec4eb6a05",
+          "near_input_tensor_sha256": "58c23f13e99bbc1c7d4ceb00ac23a72c63273328af94e6b87cab432ec4eb6a05",
+          "record_index": 7,
+          "source_sample_id": "naive_string_matcher/train/7",
+          "trajectory_length": 8
+        }
+      ],
+      "cut_ratio_counts": {
+        "35": 318,
+        "50": 370,
+        "65": 304
+      },
+      "eligible_length_ge_4": 1000,
+      "length_lt_4": 0,
+      "max_length": 23,
+      "min_length": 4,
+      "total": 1000
+    },
+    {
+      "admitted_targets": 992,
+      "algorithm": "optimal_bst",
+      "anchor_or_duplicate_exclusions": 8,
+      "anchors": [
+        {
+          "input_tensor_sha256": "3e9c7fc3bc77d9688e803a554022622b67c7e2f7edc180ad9441d8aeb867f415",
+          "near_input_tensor_sha256": "8673dbbeb2abae01ad28d801dea1381b5386f587de93178c349262aff8fd592c",
+          "record_index": 0,
+          "source_sample_id": "optimal_bst/train/0",
+          "trajectory_length": 17
+        },
+        {
+          "input_tensor_sha256": "1dac2dd618d5063f72d3e4a9dfb0832d9c3ce6f98408fd7460c900034a754771",
+          "near_input_tensor_sha256": "c0550011201bb0354122cf51199bc420517ad7f16de4fec205a9efb80cb76c30",
+          "record_index": 1,
+          "source_sample_id": "optimal_bst/train/1",
+          "trajectory_length": 17
+        },
+        {
+          "input_tensor_sha256": "6db578dec99c121f83a7981160f151cf0f4d129f6ca9425d71ebf5eca0e5b838",
+          "near_input_tensor_sha256": "dcd1979249da698651db5ffe0d20774b64d58d249fae9ebc47ce803e72c2147f",
+          "record_index": 2,
+          "source_sample_id": "optimal_bst/train/2",
+          "trajectory_length": 17
+        },
+        {
+          "input_tensor_sha256": "44bebe3b5013489c624a73fd696b76f9f3012036549e5919c5051af0d654a76a",
+          "near_input_tensor_sha256": "1c6b05c719648bda621e155db0439a00972c42fe2c30febcec431a3beb311969",
+          "record_index": 3,
+          "source_sample_id": "optimal_bst/train/3",
+          "trajectory_length": 17
+        },
+        {
+          "input_tensor_sha256": "09a14f2e5ad93f9ae254ea594adbe3fe77c7efac2d26db91cf5dbe2e63998ac5",
+          "near_input_tensor_sha256": "77fb9ca8398c5a3c660059474fe8e99950aa01e0ba44d939e72eba8f02690684",
+          "record_index": 4,
+          "source_sample_id": "optimal_bst/train/4",
+          "trajectory_length": 17
+        },
+        {
+          "input_tensor_sha256": "41da6a788c7abfa0f013ce8cade4e24fbfab50bc82f0feed55b8062714899cb7",
+          "near_input_tensor_sha256": "a59c083b5aec4419dd01899edddf4506022ca899563edde4951bd62e7810b492",
+          "record_index": 5,
+          "source_sample_id": "optimal_bst/train/5",
+          "trajectory_length": 17
+        },
+        {
+          "input_tensor_sha256": "2dee46faea8a2431ac9138ed2c28620fd03c8be059199b114916f21afc95c5f4",
+          "near_input_tensor_sha256": "e253f5f9b717f50c87ebc59a00e2f2b634ba72972913c1ee185990729922694d",
+          "record_index": 6,
+          "source_sample_id": "optimal_bst/train/6",
+          "trajectory_length": 17
+        },
+        {
+          "input_tensor_sha256": "ffedaf877918b14f5b2622e06752c17909dc96851398d6f8ff4d82035ba7ac31",
+          "near_input_tensor_sha256": "02e7b0ea007446b23d4219e96c09cac756e344a74cfbf6586e7af7b096450682",
+          "record_index": 7,
+          "source_sample_id": "optimal_bst/train/7",
+          "trajectory_length": 17
+        }
+      ],
+      "cut_ratio_counts": {
+        "35": 330,
+        "50": 331,
+        "65": 331
+      },
+      "eligible_length_ge_4": 1000,
+      "length_lt_4": 0,
+      "max_length": 17,
+      "min_length": 17,
+      "total": 1000
+    },
+    {
+      "admitted_targets": 992,
+      "algorithm": "quickselect",
+      "anchor_or_duplicate_exclusions": 8,
+      "anchors": [
+        {
+          "input_tensor_sha256": "c6843600c408434922dd11ef72c12d99e290eae48bf60f136f427afb46b85a9c",
+          "near_input_tensor_sha256": "aae44ba8b37a06c8c310b952ef20b8954205e3455647890b986618a5e57bea03",
+          "record_index": 0,
+          "source_sample_id": "quickselect/train/0",
+          "trajectory_length": 30
+        },
+        {
+          "input_tensor_sha256": "03faaac74415da17b4040e44ac61b6ea1b335f916091fb0210ae3a23b76d1f8a",
+          "near_input_tensor_sha256": "62d3686b66a99d9c55b8ae6a4bcf93a8a8a4154603324b063409bffa42b2e9bb",
+          "record_index": 1,
+          "source_sample_id": "quickselect/train/1",
+          "trajectory_length": 57
+        },
+        {
+          "input_tensor_sha256": "d6e4f4e01a3f636dc579b596c3d2b860a936918ad0b19e53da2dda403c1fd12f",
+          "near_input_tensor_sha256": "1dcac5ffc0447d9aa081f5a4a4c2ec0683c73eeeeba06e58cda23abb76ae2206",
+          "record_index": 2,
+          "source_sample_id": "quickselect/train/2",
+          "trajectory_length": 40
+        },
+        {
+          "input_tensor_sha256": "f5585a04ba15cad9e3bbd19f4e69ca30e2694af7bd103c715e4c6884a33a68a2",
+          "near_input_tensor_sha256": "a5ab233f659e7f08c8d09c8efea6d0136e03a2021805cc777d4129f80785c434",
+          "record_index": 3,
+          "source_sample_id": "quickselect/train/3",
+          "trajectory_length": 50
+        },
+        {
+          "input_tensor_sha256": "19721f6cafccda80f5a7b1506a1244351f607ccd42f61f7f2bfacfc8fa418191",
+          "near_input_tensor_sha256": "4a6dcf85afeab355b0ca6ed0b6ba832e7cfb4a8020a4ac5ced2dd5f75663ae80",
+          "record_index": 4,
+          "source_sample_id": "quickselect/train/4",
+          "trajectory_length": 51
+        },
+        {
+          "input_tensor_sha256": "e5dd8d76ba6e332133f44e36c0af45cee4956f5264ce0970670eea71666b8233",
+          "near_input_tensor_sha256": "18c1842979bc53bdff90f9e1c699ee1f783a0c42592277f21d42ed53583c21d7",
+          "record_index": 5,
+          "source_sample_id": "quickselect/train/5",
+          "trajectory_length": 27
+        },
+        {
+          "input_tensor_sha256": "e266c65bab940a333e509389e0b56ff0e0223ad7c6a5d0d32f8f7faabd6d8822",
+          "near_input_tensor_sha256": "67c216f5e591db8a50c87ee7752a47d803391e351fe9406a2abb09db7d29a2d8",
+          "record_index": 6,
+          "source_sample_id": "quickselect/train/6",
+          "trajectory_length": 40
+        },
+        {
+          "input_tensor_sha256": "51962c22a9d316fa22947c0e66a827ae7aa38bef5b6547cd2f5c1cf93f23ad02",
+          "near_input_tensor_sha256": "679e5b353de2531b3f85f21f56fce4b9fceb0a84ba41b030a5df20064a9aae2d",
+          "record_index": 7,
+          "source_sample_id": "quickselect/train/7",
+          "trajectory_length": 48
+        }
+      ],
+      "cut_ratio_counts": {
+        "35": 322,
+        "50": 322,
+        "65": 348
+      },
+      "eligible_length_ge_4": 1000,
+      "length_lt_4": 0,
+      "max_length": 83,
+      "min_length": 16,
+      "total": 1000
+    },
+    {
+      "admitted_targets": 992,
+      "algorithm": "quicksort",
+      "anchor_or_duplicate_exclusions": 8,
+      "anchors": [
+        {
+          "input_tensor_sha256": "c6843600c408434922dd11ef72c12d99e290eae48bf60f136f427afb46b85a9c",
+          "near_input_tensor_sha256": "aae44ba8b37a06c8c310b952ef20b8954205e3455647890b986618a5e57bea03",
+          "record_index": 0,
+          "source_sample_id": "quicksort/train/0",
+          "trajectory_length": 64
+        },
+        {
+          "input_tensor_sha256": "03faaac74415da17b4040e44ac61b6ea1b335f916091fb0210ae3a23b76d1f8a",
+          "near_input_tensor_sha256": "62d3686b66a99d9c55b8ae6a4bcf93a8a8a4154603324b063409bffa42b2e9bb",
+          "record_index": 1,
+          "source_sample_id": "quicksort/train/1",
+          "trajectory_length": 64
+        },
+        {
+          "input_tensor_sha256": "d6e4f4e01a3f636dc579b596c3d2b860a936918ad0b19e53da2dda403c1fd12f",
+          "near_input_tensor_sha256": "1dcac5ffc0447d9aa081f5a4a4c2ec0683c73eeeeba06e58cda23abb76ae2206",
+          "record_index": 2,
+          "source_sample_id": "quicksort/train/2",
+          "trajectory_length": 63
+        },
+        {
+          "input_tensor_sha256": "f5585a04ba15cad9e3bbd19f4e69ca30e2694af7bd103c715e4c6884a33a68a2",
+          "near_input_tensor_sha256": "a5ab233f659e7f08c8d09c8efea6d0136e03a2021805cc777d4129f80785c434",
+          "record_index": 3,
+          "source_sample_id": "quicksort/train/3",
+          "trajectory_length": 61
+        },
+        {
+          "input_tensor_sha256": "19721f6cafccda80f5a7b1506a1244351f607ccd42f61f7f2bfacfc8fa418191",
+          "near_input_tensor_sha256": "4a6dcf85afeab355b0ca6ed0b6ba832e7cfb4a8020a4ac5ced2dd5f75663ae80",
+          "record_index": 4,
+          "source_sample_id": "quicksort/train/4",
+          "trajectory_length": 62
+        },
+        {
+          "input_tensor_sha256": "e5dd8d76ba6e332133f44e36c0af45cee4956f5264ce0970670eea71666b8233",
+          "near_input_tensor_sha256": "18c1842979bc53bdff90f9e1c699ee1f783a0c42592277f21d42ed53583c21d7",
+          "record_index": 5,
+          "source_sample_id": "quicksort/train/5",
+          "trajectory_length": 57
+        },
+        {
+          "input_tensor_sha256": "e266c65bab940a333e509389e0b56ff0e0223ad7c6a5d0d32f8f7faabd6d8822",
+          "near_input_tensor_sha256": "67c216f5e591db8a50c87ee7752a47d803391e351fe9406a2abb09db7d29a2d8",
+          "record_index": 6,
+          "source_sample_id": "quicksort/train/6",
+          "trajectory_length": 62
+        },
+        {
+          "input_tensor_sha256": "51962c22a9d316fa22947c0e66a827ae7aa38bef5b6547cd2f5c1cf93f23ad02",
+          "near_input_tensor_sha256": "679e5b353de2531b3f85f21f56fce4b9fceb0a84ba41b030a5df20064a9aae2d",
+          "record_index": 7,
+          "source_sample_id": "quicksort/train/7",
+          "trajectory_length": 58
+        }
+      ],
+      "cut_ratio_counts": {
+        "35": 322,
+        "50": 324,
+        "65": 346
+      },
+      "eligible_length_ge_4": 1000,
+      "length_lt_4": 0,
+      "max_length": 92,
+      "min_length": 48,
+      "total": 1000
+    },
+    {
+      "admitted_targets": 992,
+      "algorithm": "segments_intersect",
+      "anchor_or_duplicate_exclusions": 8,
+      "anchors": [
+        {
+          "input_tensor_sha256": "9f9782bc962fc2584b77fac722a147b25cfded6d2d56acb31728de85d2391dd6",
+          "near_input_tensor_sha256": "4a372a8ded457150ff4f2115d3cb8e373238e80c29b7ba7942f0858a79100ca1",
+          "record_index": 0,
+          "source_sample_id": "segments_intersect/train/0",
+          "trajectory_length": 5
+        },
+        {
+          "input_tensor_sha256": "40af415fd4999b1669837bcf86e4601693ee056dd4c52928d19fc795fd961ddb",
+          "near_input_tensor_sha256": "a3b033e065db0520dde89ab70a2d35867bad441bd0b077c1cc02c8cda83e9412",
+          "record_index": 1,
+          "source_sample_id": "segments_intersect/train/1",
+          "trajectory_length": 5
+        },
+        {
+          "input_tensor_sha256": "6a66980e39a4cd01eea663ddd2729397bbbb264bd87be2d9865086e786ce8005",
+          "near_input_tensor_sha256": "a623c84ba325b0732f4447eda5db510911e62bce4f3672f461037ec105531342",
+          "record_index": 2,
+          "source_sample_id": "segments_intersect/train/2",
+          "trajectory_length": 5
+        },
+        {
+          "input_tensor_sha256": "bbccd4c1b4532fd889ceac70d2adc43b54b010ec31cd8137816e18ffe748f267",
+          "near_input_tensor_sha256": "2a3ce99b6fc557fd541486545b91ed28e59bce90592b01f402700cf7abb95d7a",
+          "record_index": 3,
+          "source_sample_id": "segments_intersect/train/3",
+          "trajectory_length": 5
+        },
+        {
+          "input_tensor_sha256": "a8000cdac3850806c4e002d14ec76ce1f8cbccc4d5dbe17ff4a93ad79fa090d6",
+          "near_input_tensor_sha256": "fb8a0ed084a2af9c1cdce96db5d15d51f1d0d0a8ac3215ef8b44203b6691b89e",
+          "record_index": 4,
+          "source_sample_id": "segments_intersect/train/4",
+          "trajectory_length": 5
+        },
+        {
+          "input_tensor_sha256": "6a9e85660bfdf9e240931e4f75a6574e05f40fa6d88115a2c04ee5506f3fa7c4",
+          "near_input_tensor_sha256": "4620bcee72cca3f94752af8f093693fd9e39a8ae0f2bbcaf538d3fe74b4ce7cb",
+          "record_index": 5,
+          "source_sample_id": "segments_intersect/train/5",
+          "trajectory_length": 5
+        },
+        {
+          "input_tensor_sha256": "ad6792beb6103e4e67c4ea438ff56e2a2fcb02a46cba4bbf5fc14057f00fe2d4",
+          "near_input_tensor_sha256": "a756752478c717d1593dc8ce552a0adafc4e03bc9c2c8d436590d801e309adab",
+          "record_index": 6,
+          "source_sample_id": "segments_intersect/train/6",
+          "trajectory_length": 5
+        },
+        {
+          "input_tensor_sha256": "ef7717011ca3cd33b9ecc6ecbf639ef0ea0c7619ec83d981f5435b61afbb6756",
+          "near_input_tensor_sha256": "8783b4612dcc5f9d6a69d50200ea452b958ce4f3269c066f80655371849464fa",
+          "record_index": 7,
+          "source_sample_id": "segments_intersect/train/7",
+          "trajectory_length": 5
+        }
+      ],
+      "cut_ratio_counts": {
+        "35": 313,
+        "50": 325,
+        "65": 354
+      },
+      "eligible_length_ge_4": 1000,
+      "length_lt_4": 0,
+      "max_length": 5,
+      "min_length": 5,
+      "total": 1000
+    },
+    {
+      "admitted_targets": 992,
+      "algorithm": "strongly_connected_components",
+      "anchor_or_duplicate_exclusions": 8,
+      "anchors": [
+        {
+          "input_tensor_sha256": "8d4628af1bc01726085420b5e35c71576c5af26469424c7ab9b2878dc15394ab",
+          "near_input_tensor_sha256": "8d4628af1bc01726085420b5e35c71576c5af26469424c7ab9b2878dc15394ab",
+          "record_index": 0,
+          "source_sample_id": "strongly_connected_components/train/0",
+          "trajectory_length": 85
+        },
+        {
+          "input_tensor_sha256": "cc69343713da57a1c29cc11dd3271a57b24b19273422201959a6f1896f853de3",
+          "near_input_tensor_sha256": "cc69343713da57a1c29cc11dd3271a57b24b19273422201959a6f1896f853de3",
+          "record_index": 1,
+          "source_sample_id": "strongly_connected_components/train/1",
+          "trajectory_length": 88
+        },
+        {
+          "input_tensor_sha256": "5c69b21524e38769983206051cc0e38f878eeb93bb17df65945a6b03cfd49ff9",
+          "near_input_tensor_sha256": "5c69b21524e38769983206051cc0e38f878eeb93bb17df65945a6b03cfd49ff9",
+          "record_index": 2,
+          "source_sample_id": "strongly_connected_components/train/2",
+          "trajectory_length": 94
+        },
+        {
+          "input_tensor_sha256": "603f8db8e1af1486062109591426dc89e29ad15573e619ddd10776055b75cfe3",
+          "near_input_tensor_sha256": "603f8db8e1af1486062109591426dc89e29ad15573e619ddd10776055b75cfe3",
+          "record_index": 3,
+          "source_sample_id": "strongly_connected_components/train/3",
+          "trajectory_length": 88
+        },
+        {
+          "input_tensor_sha256": "3e77215284a2fdf8d864903cdbc19a6a64203a248ed3bccc0ee225ea0857be4c",
+          "near_input_tensor_sha256": "3e77215284a2fdf8d864903cdbc19a6a64203a248ed3bccc0ee225ea0857be4c",
+          "record_index": 4,
+          "source_sample_id": "strongly_connected_components/train/4",
+          "trajectory_length": 89
+        },
+        {
+          "input_tensor_sha256": "6112165fc276a12bfd0de4468c0c249ab0c79bab2806190f1525b6b426af3b2d",
+          "near_input_tensor_sha256": "6112165fc276a12bfd0de4468c0c249ab0c79bab2806190f1525b6b426af3b2d",
+          "record_index": 5,
+          "source_sample_id": "strongly_connected_components/train/5",
+          "trajectory_length": 90
+        },
+        {
+          "input_tensor_sha256": "f50779e6d03cfa3084ceb5a2d58f5e8a36c672d7ed175203ece0766fcf42ee9e",
+          "near_input_tensor_sha256": "f50779e6d03cfa3084ceb5a2d58f5e8a36c672d7ed175203ece0766fcf42ee9e",
+          "record_index": 6,
+          "source_sample_id": "strongly_connected_components/train/6",
+          "trajectory_length": 87
+        },
+        {
+          "input_tensor_sha256": "9d24f7a070fad94cf2b7a6d11d6a902fea59638531975fa166a3dfd386b03ef2",
+          "near_input_tensor_sha256": "9d24f7a070fad94cf2b7a6d11d6a902fea59638531975fa166a3dfd386b03ef2",
+          "record_index": 7,
+          "source_sample_id": "strongly_connected_components/train/7",
+          "trajectory_length": 87
+        }
+      ],
+      "cut_ratio_counts": {
+        "35": 347,
+        "50": 344,
+        "65": 301
+      },
+      "eligible_length_ge_4": 1000,
+      "length_lt_4": 0,
+      "max_length": 96,
+      "min_length": 84,
+      "total": 1000
+    },
+    {
+      "admitted_targets": 992,
+      "algorithm": "task_scheduling",
+      "anchor_or_duplicate_exclusions": 8,
+      "anchors": [
+        {
+          "input_tensor_sha256": "cf3dc715023a766931e6373be5d16c23c004c7ce14f51932a3f5a4669c2c0c5c",
+          "near_input_tensor_sha256": "e70d9d30133ce40be3816628cf36b8c7cdc5cf6d40a8ae0941f54d1091d7aae7",
+          "record_index": 0,
+          "source_sample_id": "task_scheduling/train/0",
+          "trajectory_length": 17
+        },
+        {
+          "input_tensor_sha256": "6b342715d806b7372806f096afa3122e692acc9d035ad3edff59065f36887eae",
+          "near_input_tensor_sha256": "6b05a4137658ae6abd6f088de03e62be02299efab2b30fcc6d8f5dd568972bbd",
+          "record_index": 1,
+          "source_sample_id": "task_scheduling/train/1",
+          "trajectory_length": 17
+        },
+        {
+          "input_tensor_sha256": "017b2b86d675ef71d24b91fd5ffa53049c1e9f3884be9fdb4224844ddb43cd72",
+          "near_input_tensor_sha256": "aee069dd9cb269123ba003f3441767ad69eb6bcfd12c461da6ccfdcf240f5ad7",
+          "record_index": 2,
+          "source_sample_id": "task_scheduling/train/2",
+          "trajectory_length": 17
+        },
+        {
+          "input_tensor_sha256": "2562bed52fb6fee84c98f5e7dc988088440ebc9984ef5c6b7548f827ba6cd039",
+          "near_input_tensor_sha256": "034c22aadd4dea7b5a51ead7adaf2133131f72c9c9fa53615a90b75dc36d7f9b",
+          "record_index": 3,
+          "source_sample_id": "task_scheduling/train/3",
+          "trajectory_length": 17
+        },
+        {
+          "input_tensor_sha256": "a5ad9ec6b1176553f5bffc7da24061f00ba53275fff3705bd82f9993f0a96ead",
+          "near_input_tensor_sha256": "53928357b5b1b9937e1aede26ed58fc6841f3f8139e7e5c01c8dd1206653272b",
+          "record_index": 4,
+          "source_sample_id": "task_scheduling/train/4",
+          "trajectory_length": 17
+        },
+        {
+          "input_tensor_sha256": "5636d116fdd73a64f5239c57f8e8940fe2835d98e4e023b4613f855167c73588",
+          "near_input_tensor_sha256": "2e5212df899265aff394206ace99dabce7f825eb7a35e7f1dbf26faa2abe5248",
+          "record_index": 5,
+          "source_sample_id": "task_scheduling/train/5",
+          "trajectory_length": 17
+        },
+        {
+          "input_tensor_sha256": "88eea4f5507df833a5ac1cd9c172fc970f525db6848e1dd9fa9a3103b5b0f055",
+          "near_input_tensor_sha256": "93b9f2d93524270d641422432c94e56fbb671f05548610561e1da8f96053f3a7",
+          "record_index": 6,
+          "source_sample_id": "task_scheduling/train/6",
+          "trajectory_length": 17
+        },
+        {
+          "input_tensor_sha256": "8d8e9755bbe04f25e86ecc588365d9c7edf105b2c169de8d1ccf20c982446876",
+          "near_input_tensor_sha256": "9e031689f517ce3e5a4f27657f04fb6265560c78e9b40e92824eda0c689d3493",
+          "record_index": 7,
+          "source_sample_id": "task_scheduling/train/7",
+          "trajectory_length": 17
+        }
+      ],
+      "cut_ratio_counts": {
+        "35": 344,
+        "50": 343,
+        "65": 305
+      },
+      "eligible_length_ge_4": 1000,
+      "length_lt_4": 0,
+      "max_length": 17,
+      "min_length": 17,
+      "total": 1000
+    },
+    {
+      "admitted_targets": 992,
+      "algorithm": "topological_sort",
+      "anchor_or_duplicate_exclusions": 8,
+      "anchors": [
+        {
+          "input_tensor_sha256": "6219cedafa3cfd1ae9ae8b38f9f7ab3a4d733403db11209fac48671d6d72dfcb",
+          "near_input_tensor_sha256": "6219cedafa3cfd1ae9ae8b38f9f7ab3a4d733403db11209fac48671d6d72dfcb",
+          "record_index": 0,
+          "source_sample_id": "topological_sort/train/0",
+          "trajectory_length": 37
+        },
+        {
+          "input_tensor_sha256": "008b05282287515ea32c30dce0a1f2b3e105d0c8487eaf0f19fd61607605d7d5",
+          "near_input_tensor_sha256": "008b05282287515ea32c30dce0a1f2b3e105d0c8487eaf0f19fd61607605d7d5",
+          "record_index": 1,
+          "source_sample_id": "topological_sort/train/1",
+          "trajectory_length": 37
+        },
+        {
+          "input_tensor_sha256": "9a4039855e42b1f284aa2df3352dcb8411badd8a5c820d077737bc80a5520b1e",
+          "near_input_tensor_sha256": "9a4039855e42b1f284aa2df3352dcb8411badd8a5c820d077737bc80a5520b1e",
+          "record_index": 2,
+          "source_sample_id": "topological_sort/train/2",
+          "trajectory_length": 33
+        },
+        {
+          "input_tensor_sha256": "e1d0d7e736c1f9b2d27efb8cf1e9a8dca2637e8b01b044d4e37f4204f095ea3a",
+          "near_input_tensor_sha256": "e1d0d7e736c1f9b2d27efb8cf1e9a8dca2637e8b01b044d4e37f4204f095ea3a",
+          "record_index": 3,
+          "source_sample_id": "topological_sort/train/3",
+          "trajectory_length": 36
+        },
+        {
+          "input_tensor_sha256": "a81dd41b6ba1683f531ecdac117da5e7a6abb2715cbdf0536e499a2d7439d4c8",
+          "near_input_tensor_sha256": "a81dd41b6ba1683f531ecdac117da5e7a6abb2715cbdf0536e499a2d7439d4c8",
+          "record_index": 4,
+          "source_sample_id": "topological_sort/train/4",
+          "trajectory_length": 39
+        },
+        {
+          "input_tensor_sha256": "02961c977d86e87d774733ee608e443ed25e9fcf3a36dc7296111450f9f21a07",
+          "near_input_tensor_sha256": "02961c977d86e87d774733ee608e443ed25e9fcf3a36dc7296111450f9f21a07",
+          "record_index": 5,
+          "source_sample_id": "topological_sort/train/5",
+          "trajectory_length": 40
+        },
+        {
+          "input_tensor_sha256": "6dfa585a2379c358784692f7a000296e0905e333d0561c0f6f50c34f54960a44",
+          "near_input_tensor_sha256": "6dfa585a2379c358784692f7a000296e0905e333d0561c0f6f50c34f54960a44",
+          "record_index": 6,
+          "source_sample_id": "topological_sort/train/6",
+          "trajectory_length": 36
+        },
+        {
+          "input_tensor_sha256": "d1830141775b1b3a057f82fb2e40ae0929c177994ddcd98ec3e5a8b70be6ae67",
+          "near_input_tensor_sha256": "d1830141775b1b3a057f82fb2e40ae0929c177994ddcd98ec3e5a8b70be6ae67",
+          "record_index": 7,
+          "source_sample_id": "topological_sort/train/7",
+          "trajectory_length": 36
+        }
+      ],
+      "cut_ratio_counts": {
+        "35": 328,
+        "50": 321,
+        "65": 343
+      },
+      "eligible_length_ge_4": 1000,
+      "length_lt_4": 0,
+      "max_length": 43,
+      "min_length": 33,
+      "total": 1000
+    }
+  ],
+  "anchor_count": 240,
+  "anchor_or_duplicate_exclusions": 240,
+  "eligible_length_ge_4": 29822,
+  "length_lt_4": 178,
+  "schema": "task241-rv2v-gate-b-census/1",
+  "source_archive_sha256": "7743b2f14459c34eb25f1eb6a70047924634bfd00f2ddf5872456b75f73c93b3",
+  "source_records": 30000,
+  "source_revision": "CLRS30_v1.0.0",
+  "split": "train",
+  "writes_external_state": false
+}

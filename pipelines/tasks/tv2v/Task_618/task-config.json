@@ -1,0 +1,29 @@
+{
+  "task": {
+    "id": "Task_618",
+    "name": "calibrated_product_metric_dimension_visualization",
+    "modality": "v2v",
+    "work_type": "generator"
+  },
+  "source": {
+    "type": "procedural-no-assets",
+    "version": "0.1.0",
+    "candidate_count": 1024
+  },
+  "media": {
+    "width": 512,
+    "height": 512,
+    "fps": 12,
+    "num_frames": 48,
+    "codec": "libx264_yuv420p_crf0_all_intra_bitexact"
+  },
+  "sampling": {
+    "pilot_count": 8,
+    "pilot_indices": [0, 161, 330, 491, 532, 693, 862, 1023]
+  },
+  "storage": {
+    "raw_prefix": "s3://__OMNI_TV2V_BUCKET__/raw/taxonomy/Task_618_calibrated_product_metric_dimension_visualization/procedural-no-assets/",
+    "validation_root": "s3://__OMNI_TV2V_BUCKET__/validation/Task_618_calibrated_product_metric_dimension_visualization/runs",
+    "final_prefix": "s3://__OMNI_TV2V_BUCKET__/final/taxonomy/Task_618_calibrated_product_metric_dimension_visualization/"
+  }
+}

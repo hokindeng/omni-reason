@@ -1,0 +1,111 @@
+{
+  "schema": "task308-raw-source-receipt/1",
+  "observed_at_utc": "2026-08-18T18:51:22Z",
+  "dataset": "RepCount Part-A",
+  "publisher": {
+    "dataset_page": "https://svip-lab.github.io/dataset/RepCount_dataset.html",
+    "code_repository": "https://github.com/SvipRepetitionCounting/TransRAC",
+    "archive_transport": "official OneDrive/SharePoint folder linked by the dataset page",
+    "archive": {
+      "name": "RepCountA.tar.gz",
+      "unique_id": "35aedaf2-71a6-4491-8d82-0de8f66c5895",
+      "etag": "{35AEDAF2-71A6-4491-8D82-0DE8F66C5895},2",
+      "created_at_utc": "2022-03-21T09:06:09Z",
+      "modified_at_utc": "2022-03-21T09:38:57Z",
+      "bytes": 9465215262,
+      "sha256": "d3bee69bad9b1bc428eb2ea9fe6a7e468d1f51da21dbc6839bd02bb580d1552e"
+    },
+    "file_tree": {
+      "name": "RepCountA_file_tree.txt",
+      "unique_id": "0579ccc1-22e9-4265-8b8a-1e52cf3ff578",
+      "etag": "{0579CCC1-22E9-4265-8B8A-1E52CF3FF578},1",
+      "created_at_utc": "2022-03-21T09:06:09Z",
+      "modified_at_utc": "2022-03-21T09:06:09Z",
+      "bytes": 989,
+      "sha256": "da101c732be940aa3d600e8e69b0208fb7f5cfbe73ce75a009ba6c6ce21c2ddc"
+    },
+    "access": "The publisher prints the public extraction code; no application was required.",
+    "license_status": "No dataset-specific license or blanket redistribution/commercial-use grant is stated on the publisher page. Apache-2.0 applies only to TransRAC code."
+  },
+  "local_intake": {
+    "gzip_integrity": "PASS",
+    "publisher_archive_root": "LLSP",
+    "materialized_root": "RepCountA",
+    "file_count": 1057,
+    "video_count": 1041,
+    "file_types": {
+      "csv": 3,
+      "mp4": 1041,
+      "txt": 12,
+      "xlsx_non_macro": 1
+    },
+    "archive_member_safety": "PASS: no absolute/path-traversal member, symlink, hard link, device, or executable payload is accepted by materialization."
+  },
+  "population": {
+    "official_annotation_rows": 1041,
+    "official_split_videos": {
+      "train": 758,
+      "valid": 131,
+      "test": 152
+    },
+    "raw_boundary_pairs": 15588,
+    "eligible_videos": 1035,
+    "eligible_cycles": 15513,
+    "eligible_split_videos": {
+      "train": 753,
+      "valid": 131,
+      "test": 151
+    },
+    "excluded_videos": 6,
+    "source_inventory_sha256": "18f93497a72d5b272f53eaadba49dce38ca607f3087306f7f0dc5ab04f6e8bb3",
+    "complete_source_audit_sha256": "1c4258d03721b33faf139e9a47b354689c5f55ab1fca2bc402cd301fb64c8f27",
+    "complete_source_audit_status": "PASS"
+  },
+  "s3": {
+    "bucket": "__OMNI_TV2V_BUCKET__",
+    "region": "us-east-2",
+    "prefix": "s3://__OMNI_TV2V_BUCKET__/raw/taxonomy/Task_308_repetitive_action_counting_annotation_data-pipeline/",
+    "bucket_versioning": "Enabled",
+    "preflight": {
+      "object_version_count": 0,
+      "delete_marker_count": 0,
+      "multipart_upload_count": 0
+    },
+    "objects": [
+      {
+        "key": "raw/taxonomy/Task_308_repetitive_action_counting_annotation_data-pipeline/RepCountA.tar.gz",
+        "version_id": "pbTRFOeFdghCIZ.EFk7s0Gh2z5sDp.Ag",
+        "is_latest": true,
+        "last_modified_utc": "2026-08-18T17:44:09.000Z",
+        "bytes": 9465215262,
+        "etag": "a054cc67b417c80dd6e3dac04d7fbae7-1129",
+        "checksum_sha256": "dpXqF1rFvVDYY/DqfZPSwOt30Lpi479O4NKs1ag+ucQ=-1129",
+        "server_side_encryption": "AES256",
+        "metadata_sha256": "d3bee69bad9b1bc428eb2ea9fe6a7e468d1f51da21dbc6839bd02bb580d1552e",
+        "full_stream_readback_sha256": "d3bee69bad9b1bc428eb2ea9fe6a7e468d1f51da21dbc6839bd02bb580d1552e",
+        "full_stream_readback_status": "PASS"
+      },
+      {
+        "key": "raw/taxonomy/Task_308_repetitive_action_counting_annotation_data-pipeline/RepCountA_file_tree.txt",
+        "version_id": "MyAx3Z8lRH1Noglnnltlrz4BcQA6dwDN",
+        "is_latest": true,
+        "last_modified_utc": "2026-08-18T18:09:41.000Z",
+        "bytes": 989,
+        "etag": "c8d08fc32ab540a498335135cd0efa9f",
+        "checksum_sha256": "2hAccyvpQKo9YA6OabAgj7f1z75zznWgCbpsbOIcLdw=",
+        "server_side_encryption": "AES256",
+        "metadata_sha256": "da101c732be940aa3d600e8e69b0208fb7f5cfbe73ce75a009ba6c6ce21c2ddc",
+        "full_stream_readback_sha256": "da101c732be940aa3d600e8e69b0208fb7f5cfbe73ce75a009ba6c6ce21c2ddc",
+        "full_stream_readback_status": "PASS"
+      }
+    ],
+    "postflight": {
+      "object_version_count": 2,
+      "latest_object_count": 2,
+      "delete_marker_count": 0,
+      "multipart_upload_count": 0,
+      "unexpected_key_count": 0,
+      "status": "PASS"
+    }
+  }
+}

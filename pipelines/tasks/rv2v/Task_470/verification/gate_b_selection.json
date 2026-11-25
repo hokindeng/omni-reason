@@ -1,0 +1,104 @@
+{
+  "schema_version": "task470-rv2v-unique-route-gate-b-selection/2",
+  "candidate_inventory_sha256": "8c94e169e211bb4d63063f6cde8c0fef5bbcf08fc10e6fa83270c39ebddf6d27",
+  "selection_policy": "eight-deterministic-source-risk-strata/2",
+  "selected_count": 8,
+  "selected": [
+    {
+      "risk_case": "left_to_right",
+      "candidate_index": 1,
+      "episode_index": 1,
+      "episode_length": 78,
+      "source_future_frames": 62,
+      "source_crossing_step": 33,
+      "source_crossing_offset_in_future": 17,
+      "source_crossing_y": 51.152954,
+      "direction": "left-to-right",
+      "final_goal_distance": 14.359294
+    },
+    {
+      "risk_case": "right_to_left",
+      "candidate_index": 0,
+      "episode_index": 0,
+      "episode_length": 61,
+      "source_future_frames": 45,
+      "source_crossing_step": 17,
+      "source_crossing_offset_in_future": 1,
+      "source_crossing_y": 50.720501,
+      "direction": "right-to-left",
+      "final_goal_distance": 11.908064
+    },
+    {
+      "risk_case": "shortest_source_future",
+      "candidate_index": 3274,
+      "episode_index": 3274,
+      "episode_length": 31,
+      "source_future_frames": 15,
+      "source_crossing_step": 22,
+      "source_crossing_offset_in_future": 6,
+      "source_crossing_y": 60.879349,
+      "direction": "left-to-right",
+      "final_goal_distance": 15.307745
+    },
+    {
+      "risk_case": "longest_source_future",
+      "candidate_index": 5,
+      "episode_index": 5,
+      "episode_length": 99,
+      "source_future_frames": 80,
+      "source_crossing_step": 92,
+      "source_crossing_offset_in_future": 73,
+      "source_crossing_y": 55.849613,
+      "direction": "left-to-right",
+      "final_goal_distance": 11.374308
+    },
+    {
+      "risk_case": "earliest_source_crossing",
+      "candidate_index": 313,
+      "episode_index": 313,
+      "episode_length": 71,
+      "source_future_frames": 55,
+      "source_crossing_step": 16,
+      "source_crossing_offset_in_future": 0,
+      "source_crossing_y": 49.093098,
+      "direction": "right-to-left",
+      "final_goal_distance": 14.580819
+    },
+    {
+      "risk_case": "latest_source_crossing",
+      "candidate_index": 5645,
+      "episode_index": 5645,
+      "episode_length": 98,
+      "source_future_frames": 80,
+      "source_crossing_step": 97,
+      "source_crossing_offset_in_future": 79,
+      "source_crossing_y": 54.521622,
+      "direction": "left-to-right",
+      "final_goal_distance": 15.410173
+    },
+    {
+      "risk_case": "source_doorway_edge",
+      "candidate_index": 7213,
+      "episode_index": 7213,
+      "episode_length": 73,
+      "source_future_frames": 57,
+      "source_crossing_step": 40,
+      "source_crossing_offset_in_future": 24,
+      "source_crossing_y": 64.737,
+      "direction": "right-to-left",
+      "final_goal_distance": 13.784728
+    },
+    {
+      "risk_case": "largest_success_distance",
+      "candidate_index": 6771,
+      "episode_index": 6771,
+      "episode_length": 45,
+      "source_future_frames": 29,
+      "source_crossing_step": 42,
+      "source_crossing_offset_in_future": 26,
+      "source_crossing_y": 57.971531,
+      "direction": "left-to-right",
+      "final_goal_distance": 15.995979
+    }
+  ]
+}

@@ -1,0 +1,31 @@
+{
+  "schema_version": "rv2v-task88-validation-selection/1",
+  "task": "Task_88_radar_echo_and_initial_sky_to_ground_sky",
+  "source_sample_count": 12222,
+  "formal_validation_sample_count": 8,
+  "selection_policy": "Retain the Gate A falsification set spanning canonical boundaries, all source years, camera-member boundaries, and radar-tolerance risks.",
+  "source_audit": {
+    "inventory_sha256": "dde9dbc2a638048b98ac1e5f5aa7510fcd1f94153dda5436a671dd554978e331",
+    "audit_sha256": "a0494d943e333cdd61cefad49141bc578fde6fe6f541a7a30dd64b43157331e5"
+  },
+  "sample_ids": [
+    "Task_88_radar_echo_to_ground_sky_000000000",
+    "Task_88_radar_echo_to_ground_sky_000000091",
+    "Task_88_radar_echo_to_ground_sky_000003772",
+    "Task_88_radar_echo_to_ground_sky_000003969",
+    "Task_88_radar_echo_to_ground_sky_000007258",
+    "Task_88_radar_echo_to_ground_sky_000007532",
+    "Task_88_radar_echo_to_ground_sky_000012155",
+    "Task_88_radar_echo_to_ground_sky_000012221"
+  ],
+  "samples": [
+    {"source_sample_id": "Task_88_radar_echo_to_ground_sky_000000000", "sample_id": "Task_88_radar_echo_and_initial_sky_to_ground_sky_000000000", "strata": ["2017", "canonical-first", "single-member"]},
+    {"source_sample_id": "Task_88_radar_echo_to_ground_sky_000000091", "sample_id": "Task_88_radar_echo_and_initial_sky_to_ground_sky_000000091", "strata": ["2017", "five-member-boundary", "gap-risk"]},
+    {"source_sample_id": "Task_88_radar_echo_to_ground_sky_000003772", "sample_id": "Task_88_radar_echo_and_initial_sky_to_ground_sky_000003772", "strata": ["2018", "high-radar-delta", "single-member"]},
+    {"source_sample_id": "Task_88_radar_echo_to_ground_sky_000003969", "sample_id": "Task_88_radar_echo_and_initial_sky_to_ground_sky_000003969", "strata": ["2018", "maximum-radar-tolerance", "single-member"]},
+    {"source_sample_id": "Task_88_radar_echo_to_ground_sky_000007258", "sample_id": "Task_88_radar_echo_and_initial_sky_to_ground_sky_000007258", "strata": ["2019", "two-member-boundary", "winter"]},
+    {"source_sample_id": "Task_88_radar_echo_to_ground_sky_000007532", "sample_id": "Task_88_radar_echo_and_initial_sky_to_ground_sky_000007532", "strata": ["2019", "high-radar-delta", "single-member"]},
+    {"source_sample_id": "Task_88_radar_echo_to_ground_sky_000012155", "sample_id": "Task_88_radar_echo_and_initial_sky_to_ground_sky_000012155", "strata": ["2019", "high-radar-delta", "two-member-boundary"]},
+    {"source_sample_id": "Task_88_radar_echo_to_ground_sky_000012221", "sample_id": "Task_88_radar_echo_and_initial_sky_to_ground_sky_000012221", "strata": ["2019", "canonical-final", "two-member-boundary"]}
+  ]
+}

@@ -1,0 +1,13 @@
+--extra-index-url https://download.pytorch.org/whl/cu128
+torch==2.11.0+cu128
+torchvision==0.26.0+cu128
+numpy==1.26.4
+opencv-python-headless==4.10.0.84
+Pillow==11.3.0
+matplotlib==3.10.5
+tqdm==4.67.1
+scipy==1.15.3
+scikit-image==0.25.2
+imageio==2.37.0
+imageio-ffmpeg==0.6.0
+opt_einsum==3.4.0

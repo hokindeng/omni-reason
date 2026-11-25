@@ -1,0 +1,1301 @@
+{
+  "schema": "task475-nine-frame-gate-a-census/1",
+  "task_id": "Task_475",
+  "task_name": "front_rgb_to_automotive_radar_return_power",
+  "workflow": "engineering-workflow/3.6.1",
+  "metadata_contract": "1.2",
+  "source": "official Boreas applanix camera_poses.csv and radar_poses.csv timestamps",
+  "sequence_count": 31,
+  "source_metadata_inventory": [
+    {
+      "sensor": "camera",
+      "sequence": "boreas-2020-11-26-13-58",
+      "relative_path": "projects/2026-09-08_task475-gate-a/work/all_camera_poses/boreas-2020-11-26-13-58.csv",
+      "bytes": 5302421,
+      "sha256": "509cd0c93319d3a6d2539f78cb485a30fc581a115b7d67daddd991f316c3f0df"
+    },
+    {
+      "sensor": "radar",
+      "sequence": "boreas-2020-11-26-13-58",
+      "relative_path": "projects/2026-09-08_task475-gate-a/work/all_radar_poses/boreas-2020-11-26-13-58.csv",
+      "bytes": 1066501,
+      "sha256": "8daf584a7ccab1ef55525efa38fabf74fec18bbe07e7f3e2e28023e162c3ef52"
+    },
+    {
+      "sensor": "camera",
+      "sequence": "boreas-2020-12-01-13-26",
+      "relative_path": "projects/2026-09-08_task475-gate-a/work/all_camera_poses/boreas-2020-12-01-13-26.csv",
+      "bytes": 4893957,
+      "sha256": "e8e5b7edc8f7688113d34e84b6c7fddc62977cb1f42b820e11cbe2b79ba4bdc0"
+    },
+    {
+      "sensor": "radar",
+      "sequence": "boreas-2020-12-01-13-26",
+      "relative_path": "projects/2026-09-08_task475-gate-a/work/all_radar_poses/boreas-2020-12-01-13-26.csv",
+      "bytes": 988588,
+      "sha256": "a2f17b1204b7f59834f1fcc62d86afc6ce785f7e1db70d73e83fb8720d722df8"
+    },
+    {
+      "sensor": "camera",
+      "sequence": "boreas-2020-12-18-13-44",
+      "relative_path": "projects/2026-09-08_task475-gate-a/work/all_camera_poses/boreas-2020-12-18-13-44.csv",
+      "bytes": 2559297,
+      "sha256": "b0ed6a8d2347c1b6536152e09eb047e7ed7d4035803f16be3c3bb8ff27ed679d"
+    },
+    {
+      "sensor": "radar",
+      "sequence": "boreas-2020-12-18-13-44",
+      "relative_path": "projects/2026-09-08_task475-gate-a/work/all_radar_poses/boreas-2020-12-18-13-44.csv",
+      "bytes": 1024662,
+      "sha256": "a81dc02ca959b909e66b4e3701dce76a418a1b23b9279276e82b876e3807601f"
+    },
+    {
+      "sensor": "camera",
+      "sequence": "boreas-2021-01-15-12-17",
+      "relative_path": "projects/2026-09-08_task475-gate-a/work/all_camera_poses/boreas-2021-01-15-12-17.csv",
+      "bytes": 2378560,
+      "sha256": "004ac3c65e21fb494fafa7766a26f874ef7165366e4b2e32564777c9bdc1153c"
+    },
+    {
+      "sensor": "radar",
+      "sequence": "boreas-2021-01-15-12-17",
+      "relative_path": "projects/2026-09-08_task475-gate-a/work/all_radar_poses/boreas-2021-01-15-12-17.csv",
+      "bytes": 952527,
+      "sha256": "60a8991debfc7227baf89dc742f66b3ee812a96d81b7d3b20d195922f3c7f94f"
+    },
+    {
+      "sensor": "camera",
+      "sequence": "boreas-2021-01-19-15-08",
+      "relative_path": "projects/2026-09-08_task475-gate-a/work/all_camera_poses/boreas-2021-01-19-15-08.csv",
+      "bytes": 2428134,
+      "sha256": "1ff25288634faffc3e84445c6740b8e721b4dd543362f6ab3b8784cf585c2ad7"
+    },
+    {
+      "sensor": "radar",
+      "sequence": "boreas-2021-01-19-15-08",
+      "relative_path": "projects/2026-09-08_task475-gate-a/work/all_radar_poses/boreas-2021-01-19-15-08.csv",
+      "bytes": 970985,
+      "sha256": "d9ce9237c5ee8f2360e14481d0a290ff9f185725a8976ff2aab4de59973cec6d"
+    },
+    {
+      "sensor": "camera",
+      "sequence": "boreas-2021-01-26-11-22",
+      "relative_path": "projects/2026-09-08_task475-gate-a/work/all_camera_poses/boreas-2021-01-26-11-22.csv",
+      "bytes": 3645810,
+      "sha256": "add7ab001aa72b2e9e2eb3cd03468c5db7d46180d81432a560c1fed1f99545af"
+    },
+    {
+      "sensor": "radar",
+      "sequence": "boreas-2021-01-26-11-22",
+      "relative_path": "projects/2026-09-08_task475-gate-a/work/all_radar_poses/boreas-2021-01-26-11-22.csv",
+      "bytes": 1460283,
+      "sha256": "5c389db1d7994db8b10fce690cb65cb2a9cf3eaaeece65f6e73fbd651db7fd88"
+    },
+    {
+      "sensor": "camera",
+      "sequence": "boreas-2021-02-02-14-07",
+      "relative_path": "projects/2026-09-08_task475-gate-a/work/all_camera_poses/boreas-2021-02-02-14-07.csv",
+      "bytes": 2851582,
+      "sha256": "9687b229650d0bc5c74ca65d11f20149b3a0e28eb720589edd62ea1f6efd5a3c"
+    },
+    {
+      "sensor": "radar",
+      "sequence": "boreas-2021-02-02-14-07",
+      "relative_path": "projects/2026-09-08_task475-gate-a/work/all_radar_poses/boreas-2021-02-02-14-07.csv",
+      "bytes": 1141790,
+      "sha256": "080530fda2a31644dbb84d6b9906faccb4084f0ec8c2da0e3c23081e49232fe9"
+    },
+    {
+      "sensor": "camera",
+      "sequence": "boreas-2021-03-02-13-38",
+      "relative_path": "projects/2026-09-08_task475-gate-a/work/all_camera_poses/boreas-2021-03-02-13-38.csv",
+      "bytes": 2783813,
+      "sha256": "731eaf5a85ab3ec754402b46b513493ed739e6cd333f48124d3653c191fdfe84"
+    },
+    {
+      "sensor": "radar",
+      "sequence": "boreas-2021-03-02-13-38",
+      "relative_path": "projects/2026-09-08_task475-gate-a/work/all_radar_poses/boreas-2021-03-02-13-38.csv",
+      "bytes": 1112805,
+      "sha256": "1cbf0179fb9c507548307700740f8402b4ad7d8588667b4f500110593f767d9f"
+    },
+    {
+      "sensor": "camera",
+      "sequence": "boreas-2021-03-23-12-43",
+      "relative_path": "projects/2026-09-08_task475-gate-a/work/all_camera_poses/boreas-2021-03-23-12-43.csv",
+      "bytes": 2573118,
+      "sha256": "93c71eecd9ab26cfa1da2040d09fbadb9ab363eb3eec4e7bc0b1d2e0f3b6ea68"
+    },
+    {
+      "sensor": "radar",
+      "sequence": "boreas-2021-03-23-12-43",
+      "relative_path": "projects/2026-09-08_task475-gate-a/work/all_radar_poses/boreas-2021-03-23-12-43.csv",
+      "bytes": 1031459,
+      "sha256": "f3b7342b906721721dbfe6d6c1d79f6f5add6d2abd212a0b52fe5ac00087385a"
+    },
+    {
+      "sensor": "camera",
+      "sequence": "boreas-2021-03-30-14-23",
+      "relative_path": "projects/2026-09-08_task475-gate-a/work/all_camera_poses/boreas-2021-03-30-14-23.csv",
+      "bytes": 2989760,
+      "sha256": "2725617f1d51b1bb2790d2638d0ac9ed8dcb36802cc68f8b4ba178ca7be7fbc5"
+    },
+    {
+      "sensor": "radar",
+      "sequence": "boreas-2021-03-30-14-23",
+      "relative_path": "projects/2026-09-08_task475-gate-a/work/all_radar_poses/boreas-2021-03-30-14-23.csv",
+      "bytes": 1196319,
+      "sha256": "6d1d85e0ef3b333a80f45c5d7b331114b79eb78a90bb368e549c486433832908"
+    },
+    {
+      "sensor": "camera",
+      "sequence": "boreas-2021-04-08-12-44",
+      "relative_path": "projects/2026-09-08_task475-gate-a/work/all_camera_poses/boreas-2021-04-08-12-44.csv",
+      "bytes": 2354972,
+      "sha256": "9e2348684413eeeb0b4db6e092c4e1f0dafc493d6d62ccd606a895fe971b55e3"
+    },
+    {
+      "sensor": "radar",
+      "sequence": "boreas-2021-04-08-12-44",
+      "relative_path": "projects/2026-09-08_task475-gate-a/work/all_radar_poses/boreas-2021-04-08-12-44.csv",
+      "bytes": 943727,
+      "sha256": "8ea09374e92748c689b8636b58f68b39f520bb3555021b2f8759b1df6458ce85"
+    },
+    {
+      "sensor": "camera",
+      "sequence": "boreas-2021-04-13-14-49",
+      "relative_path": "projects/2026-09-08_task475-gate-a/work/all_camera_poses/boreas-2021-04-13-14-49.csv",
+      "bytes": 2730640,
+      "sha256": "875eec88af53b88227a076f152d7a57708f8b8b55397c6bdbab87142c616b9a0"
+    },
+    {
+      "sensor": "radar",
+      "sequence": "boreas-2021-04-13-14-49",
+      "relative_path": "projects/2026-09-08_task475-gate-a/work/all_radar_poses/boreas-2021-04-13-14-49.csv",
+      "bytes": 1093390,
+      "sha256": "2d1bf0650c8a5934df8c76d87530148b18728bc614c75ab5aa323e331daa94dc"
+    },
+    {
+      "sensor": "camera",
+      "sequence": "boreas-2021-04-15-18-55",
+      "relative_path": "projects/2026-09-08_task475-gate-a/work/all_camera_poses/boreas-2021-04-15-18-55.csv",
+      "bytes": 2512715,
+      "sha256": "efdfdf7805962b0357facc2d71f618a68fb9ccd2258f18fc626b02ebe4bf9e38"
+    },
+    {
+      "sensor": "radar",
+      "sequence": "boreas-2021-04-15-18-55",
+      "relative_path": "projects/2026-09-08_task475-gate-a/work/all_radar_poses/boreas-2021-04-15-18-55.csv",
+      "bytes": 1006439,
+      "sha256": "b42e0e7b2476013d40d69b583b30ae4dec7d16d7379a8f40c6e69597458e9a21"
+    },
+    {
+      "sensor": "camera",
+      "sequence": "boreas-2021-04-20-14-11",
+      "relative_path": "projects/2026-09-08_task475-gate-a/work/all_camera_poses/boreas-2021-04-20-14-11.csv",
+      "bytes": 2521255,
+      "sha256": "2d4f30a61dd6b7f7647e9380b056f8b42ebeede87229d789d7673c4e6ca085e5"
+    },
+    {
+      "sensor": "radar",
+      "sequence": "boreas-2021-04-20-14-11",
+      "relative_path": "projects/2026-09-08_task475-gate-a/work/all_radar_poses/boreas-2021-04-20-14-11.csv",
+      "bytes": 1009749,
+      "sha256": "710a92cfe7c796d304b33fe437d45bfdb8de6d113f3ab5c2db64315d3172f646"
+    },
+    {
+      "sensor": "camera",
+      "sequence": "boreas-2021-04-29-15-55",
+      "relative_path": "projects/2026-09-08_task475-gate-a/work/all_camera_poses/boreas-2021-04-29-15-55.csv",
+      "bytes": 2763388,
+      "sha256": "ed290e164e74be73453a76c97dbd96eee0679913da98f2a7ca5ff7e478843111"
+    },
+    {
+      "sensor": "radar",
+      "sequence": "boreas-2021-04-29-15-55",
+      "relative_path": "projects/2026-09-08_task475-gate-a/work/all_radar_poses/boreas-2021-04-29-15-55.csv",
+      "bytes": 1105646,
+      "sha256": "d74a0f7e6c28dce304c4a8de7f476c0c0601e1dd34a449eba06975c7ccf9773c"
+    },
+    {
+      "sensor": "camera",
+      "sequence": "boreas-2021-05-06-13-19",
+      "relative_path": "projects/2026-09-08_task475-gate-a/work/all_camera_poses/boreas-2021-05-06-13-19.csv",
+      "bytes": 2712081,
+      "sha256": "78c19a12067f7252726f401dd6ba1cdbfae81740cea2aa9fccf145d783f10dba"
+    },
+    {
+      "sensor": "radar",
+      "sequence": "boreas-2021-05-06-13-19",
+      "relative_path": "projects/2026-09-08_task475-gate-a/work/all_radar_poses/boreas-2021-05-06-13-19.csv",
+      "bytes": 1084991,
+      "sha256": "ac81429bdef8eddf6bbd9b126980eca6465e2d8aca5098f6fc87070a0d8be148"
+    },
+    {
+      "sensor": "camera",
+      "sequence": "boreas-2021-05-13-16-11",
+      "relative_path": "projects/2026-09-08_task475-gate-a/work/all_camera_poses/boreas-2021-05-13-16-11.csv",
+      "bytes": 2852471,
+      "sha256": "c6d5f812c9f9f495144ea2c39fc84d082ed22d7bca3d9affe060845f2f20575f"
+    },
+    {
+      "sensor": "radar",
+      "sequence": "boreas-2021-05-13-16-11",
+      "relative_path": "projects/2026-09-08_task475-gate-a/work/all_radar_poses/boreas-2021-05-13-16-11.csv",
+      "bytes": 1140281,
+      "sha256": "6870fdbb7f6afd8e31d253bdb4bea39912b58938504c317238ea42223f5668b3"
+    },
+    {
+      "sensor": "camera",
+      "sequence": "boreas-2021-06-03-16-00",
+      "relative_path": "projects/2026-09-08_task475-gate-a/work/all_camera_poses/boreas-2021-06-03-16-00.csv",
+      "bytes": 2698091,
+      "sha256": "008ae69987282c229cfaa0b5d1c048645ff8eeacecbf6b0a5be09cc416570ef7"
+    },
+    {
+      "sensor": "radar",
+      "sequence": "boreas-2021-06-03-16-00",
+      "relative_path": "projects/2026-09-08_task475-gate-a/work/all_radar_poses/boreas-2021-06-03-16-00.csv",
+      "bytes": 1079939,
+      "sha256": "3c39525cae94926dd2a093f130ad629cb6b70189fb59c600846b51f88afb2d21"
+    },
+    {
+      "sensor": "camera",
+      "sequence": "boreas-2021-06-17-17-52",
+      "relative_path": "projects/2026-09-08_task475-gate-a/work/all_camera_poses/boreas-2021-06-17-17-52.csv",
+      "bytes": 3200289,
+      "sha256": "b08c426bf347e1e51f7f162336f9666ec120163ff186906269464c29295082b3"
+    },
+    {
+      "sensor": "radar",
+      "sequence": "boreas-2021-06-17-17-52",
+      "relative_path": "projects/2026-09-08_task475-gate-a/work/all_radar_poses/boreas-2021-06-17-17-52.csv",
+      "bytes": 1278155,
+      "sha256": "439ecf44224b7f33a7808ebcd214b3bca4e998d297c865acba3f98ed802698d3"
+    },
+    {
+      "sensor": "camera",
+      "sequence": "boreas-2021-07-20-17-33",
+      "relative_path": "projects/2026-09-08_task475-gate-a/work/all_camera_poses/boreas-2021-07-20-17-33.csv",
+      "bytes": 2911211,
+      "sha256": "21009a7047147077e19ecb8ef520b0cbe1818d72c99934b78a771f76a256f09e"
+    },
+    {
+      "sensor": "radar",
+      "sequence": "boreas-2021-07-20-17-33",
+      "relative_path": "projects/2026-09-08_task475-gate-a/work/all_radar_poses/boreas-2021-07-20-17-33.csv",
+      "bytes": 1163895,
+      "sha256": "480c66b2ae0ac5861638dcf32b1fba1beee9bccfac51640dbc177bce6f7ef3d1"
+    },
+    {
+      "sensor": "camera",
+      "sequence": "boreas-2021-07-27-14-43",
+      "relative_path": "projects/2026-09-08_task475-gate-a/work/all_camera_poses/boreas-2021-07-27-14-43.csv",
+      "bytes": 2583378,
+      "sha256": "34b6ec026853ef344025eb18d21afe7762b5bec5c0b84e9faadfcc56e6db1368"
+    },
+    {
+      "sensor": "radar",
+      "sequence": "boreas-2021-07-27-14-43",
+      "relative_path": "projects/2026-09-08_task475-gate-a/work/all_radar_poses/boreas-2021-07-27-14-43.csv",
+      "bytes": 1032496,
+      "sha256": "b3de1073626ed1d3bac5590b07f70ec874bdc1ed96cfe20de5d9fed53c958708"
+    },
+    {
+      "sensor": "camera",
+      "sequence": "boreas-2021-08-05-13-34",
+      "relative_path": "projects/2026-09-08_task475-gate-a/work/all_camera_poses/boreas-2021-08-05-13-34.csv",
+      "bytes": 2888677,
+      "sha256": "44672ae3624aa37b9b0bb219d447277ecba8d35929699eb4f8faf5852c5c8cc5"
+    },
+    {
+      "sensor": "radar",
+      "sequence": "boreas-2021-08-05-13-34",
+      "relative_path": "projects/2026-09-08_task475-gate-a/work/all_radar_poses/boreas-2021-08-05-13-34.csv",
+      "bytes": 1154776,
+      "sha256": "3b26495714027e96c635d4d088e85043c46d10f5969aa3d80ccb6f2bcedb7559"
+    },
+    {
+      "sensor": "camera",
+      "sequence": "boreas-2021-09-02-11-42",
+      "relative_path": "projects/2026-09-08_task475-gate-a/work/all_camera_poses/boreas-2021-09-02-11-42.csv",
+      "bytes": 2646376,
+      "sha256": "1e82af7c6d3a68ed99aeec4f13bf048b119200c1ba5c9613af345c568c752625"
+    },
+    {
+      "sensor": "radar",
+      "sequence": "boreas-2021-09-02-11-42",
+      "relative_path": "projects/2026-09-08_task475-gate-a/work/all_radar_poses/boreas-2021-09-02-11-42.csv",
+      "bytes": 1062949,
+      "sha256": "510df5215facd12a44cb294a440e5bbe70921ef76c0afca2910a445c4c3c1258"
+    },
+    {
+      "sensor": "camera",
+      "sequence": "boreas-2021-09-07-09-35",
+      "relative_path": "projects/2026-09-08_task475-gate-a/work/all_camera_poses/boreas-2021-09-07-09-35.csv",
+      "bytes": 2295198,
+      "sha256": "66f067f6d131dd320b03f59b67f528aa9aa9a3a33a33c81406e91526fa544b44"
+    },
+    {
+      "sensor": "radar",
+      "sequence": "boreas-2021-09-07-09-35",
+      "relative_path": "projects/2026-09-08_task475-gate-a/work/all_radar_poses/boreas-2021-09-07-09-35.csv",
+      "bytes": 918230,
+      "sha256": "f8f879fecfac1dc74039c53c6916e8471319f7911eedfde5a9ba1783da9a40e9"
+    },
+    {
+      "sensor": "camera",
+      "sequence": "boreas-2021-09-14-20-00",
+      "relative_path": "projects/2026-09-08_task475-gate-a/work/all_camera_poses/boreas-2021-09-14-20-00.csv",
+      "bytes": 2496794,
+      "sha256": "6eed6e45cbb5ac9f636a2246daac0de266bad349618963f23fb233558841b2db"
+    },
+    {
+      "sensor": "radar",
+      "sequence": "boreas-2021-09-14-20-00",
+      "relative_path": "projects/2026-09-08_task475-gate-a/work/all_radar_poses/boreas-2021-09-14-20-00.csv",
+      "bytes": 1003056,
+      "sha256": "2e0f4e753cb9c185e9526ab7fb5c64784a54352a4b45130293e5b626310489e9"
+    },
+    {
+      "sensor": "camera",
+      "sequence": "boreas-2021-10-15-12-35",
+      "relative_path": "projects/2026-09-08_task475-gate-a/work/all_camera_poses/boreas-2021-10-15-12-35.csv",
+      "bytes": 2546731,
+      "sha256": "cd6d4f849dc94c1088a97027862816e197c8a7be580514e651f1d4e0d278fa5c"
+    },
+    {
+      "sensor": "radar",
+      "sequence": "boreas-2021-10-15-12-35",
+      "relative_path": "projects/2026-09-08_task475-gate-a/work/all_radar_poses/boreas-2021-10-15-12-35.csv",
+      "bytes": 1023578,
+      "sha256": "347aff8327dad79ec54c711e39dcc151e6d280413e3478444cc63c48f8a1431d"
+    },
+    {
+      "sensor": "camera",
+      "sequence": "boreas-2021-10-22-11-36",
+      "relative_path": "projects/2026-09-08_task475-gate-a/work/all_camera_poses/boreas-2021-10-22-11-36.csv",
+      "bytes": 2593933,
+      "sha256": "ea2f3659a0c27a7d0dbfde6e30aea705a6625614252a82b53c81b52975102fa3"
+    },
+    {
+      "sensor": "radar",
+      "sequence": "boreas-2021-10-22-11-36",
+      "relative_path": "projects/2026-09-08_task475-gate-a/work/all_radar_poses/boreas-2021-10-22-11-36.csv",
+      "bytes": 1040457,
+      "sha256": "09d281fc3113d4b050411fa41e54ba498bff73ac38838ee14c364583a4b0e131"
+    },
+    {
+      "sensor": "camera",
+      "sequence": "boreas-2021-11-02-11-16",
+      "relative_path": "projects/2026-09-08_task475-gate-a/work/all_camera_poses/boreas-2021-11-02-11-16.csv",
+      "bytes": 2548980,
+      "sha256": "4dc858b53bc5ff6a135b33dd51bb537111a57a5ff714b15e4197663a63a514bd"
+    },
+    {
+      "sensor": "radar",
+      "sequence": "boreas-2021-11-02-11-16",
+      "relative_path": "projects/2026-09-08_task475-gate-a/work/all_radar_poses/boreas-2021-11-02-11-16.csv",
+      "bytes": 1024434,
+      "sha256": "7cf1d3726ad2477b289a77565d4e99340da6523f1819eb4ad348b9a9f446c7ce"
+    },
+    {
+      "sensor": "camera",
+      "sequence": "boreas-2021-11-14-09-47",
+      "relative_path": "projects/2026-09-08_task475-gate-a/work/all_camera_poses/boreas-2021-11-14-09-47.csv",
+      "bytes": 2627816,
+      "sha256": "395802c300d455dd18ef35bec0e151784360203602c3c6c891f97e49e454037b"
+    },
+    {
+      "sensor": "radar",
+      "sequence": "boreas-2021-11-14-09-47",
+      "relative_path": "projects/2026-09-08_task475-gate-a/work/all_radar_poses/boreas-2021-11-14-09-47.csv",
+      "bytes": 1055320,
+      "sha256": "615619c577bf16ff66a0dc77c5d9776026d53b62813006df8b36d15fc8a21ce5"
+    },
+    {
+      "sensor": "camera",
+      "sequence": "boreas-2021-11-16-14-10",
+      "relative_path": "projects/2026-09-08_task475-gate-a/work/all_camera_poses/boreas-2021-11-16-14-10.csv",
+      "bytes": 2637124,
+      "sha256": "01da214fd7839bb4d772be37d0ffc180ae1a6c21518611b0fa39fb6402e62469"
+    },
+    {
+      "sensor": "radar",
+      "sequence": "boreas-2021-11-16-14-10",
+      "relative_path": "projects/2026-09-08_task475-gate-a/work/all_radar_poses/boreas-2021-11-16-14-10.csv",
+      "bytes": 1061991,
+      "sha256": "d566703ecbb7eab6921e0e71babadc74a6d043fcfed7cb4e74a2d99b8c579e29"
+    },
+    {
+      "sensor": "camera",
+      "sequence": "boreas-2021-11-23-14-27",
+      "relative_path": "projects/2026-09-08_task475-gate-a/work/all_camera_poses/boreas-2021-11-23-14-27.csv",
+      "bytes": 2648006,
+      "sha256": "e986909af3ce611ea8737864690f3266ddc69e940718debb303b561c44f62a98"
+    },
+    {
+      "sensor": "radar",
+      "sequence": "boreas-2021-11-23-14-27",
+      "relative_path": "projects/2026-09-08_task475-gate-a/work/all_radar_poses/boreas-2021-11-23-14-27.csv",
+      "bytes": 1065335,
+      "sha256": "26fe2f688281675558322a03d0607f056524dc94736149c0bae6c2b9494cbadd"
+    }
+  ],
+  "source_metadata_inventory_digest_sha256": "8d7428b7cba0262d6749655f359c06fe91505967397b0b9536f9663fd839023a",
+  "clip_policy": {
+    "radar_frames": 9,
+    "stride": 9,
+    "overlap": 0,
+    "padding_or_wrap": false,
+    "camera_pairing": "minimum absolute UTC delta; exact tie chooses earlier timestamp",
+    "pair_threshold_us": 50000,
+    "radar_period_us": 250000,
+    "radar_period_tolerance_us": 25000,
+    "window_acceptance": "all nine pair deltas and all eight radar gaps must pass"
+  },
+  "split_policy": {
+    "rule": "chronological sequence index modulo 10: 8=val, 9=test, otherwise train",
+    "selection": "balanced round-robin by window ordinal, then chronological sequence ID",
+    "primary": {
+      "train": 8000,
+      "val": 1000,
+      "test": 1000
+    },
+    "reserve": {
+      "train": 480,
+      "val": 60,
+      "test": 60
+    },
+    "no_reroll": true,
+    "target_qc_driven_selection": false
+  },
+  "pre_qc_capacity": {
+    "train": 11430,
+    "val": 1449,
+    "test": 1470,
+    "total": 14349
+  },
+  "strict_capacity": {
+    "train": 11142,
+    "val": 1429,
+    "test": 1443,
+    "total": 14014
+  },
+  "excluded_windows": {
+    "train": 288,
+    "val": 20,
+    "test": 27
+  },
+  "selected": {
+    "primary": {
+      "train": 8000,
+      "val": 1000,
+      "test": 1000
+    },
+    "reserve": {
+      "train": 480,
+      "val": 60,
+      "test": 60
+    },
+    "primary_total": 10000,
+    "reserve_total": 600,
+    "all_total": 10600,
+    "unique_sample_identities": 10600,
+    "primary_unique_media_objects": 180000,
+    "all_unique_media_objects": 190800,
+    "selection_identity_digest_sha256": "59f09bd13ca95e70389948d3800e448a198d6beed4717f5f4ca2d3322a6b2ecd",
+    "dataset_identity_sha256": "350b3aa64a4c3c582709140b953338d8fb657adce775a0c206c3c4de5627e063"
+  },
+  "selected_count_by_sequence": {
+    "train": {
+      "boreas-2020-11-26-13-58": 345,
+      "boreas-2020-12-01-13-26": 345,
+      "boreas-2020-12-18-13-44": 345,
+      "boreas-2021-01-15-12-17": 345,
+      "boreas-2021-01-19-15-08": 344,
+      "boreas-2021-01-26-11-22": 344,
+      "boreas-2021-02-02-14-07": 344,
+      "boreas-2021-03-02-13-38": 344,
+      "boreas-2021-04-08-12-44": 344,
+      "boreas-2021-04-13-14-49": 344,
+      "boreas-2021-04-15-18-55": 344,
+      "boreas-2021-04-20-14-11": 344,
+      "boreas-2021-04-29-15-55": 344,
+      "boreas-2021-05-06-13-19": 344,
+      "boreas-2021-05-13-16-11": 344,
+      "boreas-2021-06-03-16-00": 344,
+      "boreas-2021-07-27-14-43": 344,
+      "boreas-2021-08-05-13-34": 344,
+      "boreas-2021-09-02-11-42": 344,
+      "boreas-2021-09-07-09-35": 344,
+      "boreas-2021-09-14-20-00": 220,
+      "boreas-2021-10-15-12-35": 344,
+      "boreas-2021-10-22-11-36": 344,
+      "boreas-2021-11-02-11-16": 344,
+      "boreas-2021-11-23-14-27": 344
+    },
+    "val": {
+      "boreas-2021-03-23-12-43": 354,
+      "boreas-2021-06-17-17-52": 353,
+      "boreas-2021-11-14-09-47": 353
+    },
+    "test": {
+      "boreas-2021-03-30-14-23": 354,
+      "boreas-2021-07-20-17-33": 353,
+      "boreas-2021-11-16-14-10": 353
+    }
+  },
+  "sequence_records": [
+    {
+      "sequence": "boreas-2020-11-26-13-58",
+      "split": "train",
+      "radar_frames": 4142,
+      "camera_frames": 20624,
+      "camera_exact_duplicate_pose_rows_removed": 0,
+      "radar_exact_duplicate_pose_rows_removed": 0,
+      "pre_qc_capacity": 460,
+      "strict_capacity": 460,
+      "excluded_windows": 0,
+      "nearest_camera_abs_delta_us": {
+        "p50": 14639.0,
+        "p95": 18422.9,
+        "p99": 19094.18,
+        "max": 20218
+      },
+      "radar_interframe_gap_us": {
+        "p50": 250004.0,
+        "p95": 250630.0,
+        "p99": 250637.0,
+        "max": 251258
+      },
+      "unique_paired_camera_frames": 4142
+    },
+    {
+      "sequence": "boreas-2020-12-01-13-26",
+      "split": "train",
+      "radar_frames": 3848,
+      "camera_frames": 19091,
+      "camera_exact_duplicate_pose_rows_removed": 0,
+      "radar_exact_duplicate_pose_rows_removed": 0,
+      "pre_qc_capacity": 427,
+      "strict_capacity": 427,
+      "excluded_windows": 0,
+      "nearest_camera_abs_delta_us": {
+        "p50": 8892.5,
+        "p95": 21683.0,
+        "p99": 22832.9,
+        "max": 33139
+      },
+      "radar_interframe_gap_us": {
+        "p50": 250003.0,
+        "p95": 250634.0,
+        "p99": 251255.0,
+        "max": 251883
+      },
+      "unique_paired_camera_frames": 3848
+    },
+    {
+      "sequence": "boreas-2020-12-18-13-44",
+      "split": "train",
+      "radar_frames": 3986,
+      "camera_frames": 9965,
+      "camera_exact_duplicate_pose_rows_removed": 0,
+      "radar_exact_duplicate_pose_rows_removed": 0,
+      "pre_qc_capacity": 442,
+      "strict_capacity": 442,
+      "excluded_windows": 0,
+      "nearest_camera_abs_delta_us": {
+        "p50": 25276.5,
+        "p95": 43546.75,
+        "p99": 44780.55,
+        "max": 45681
+      },
+      "radar_interframe_gap_us": {
+        "p50": 250003.0,
+        "p95": 250630.0,
+        "p99": 250640.0,
+        "max": 251880
+      },
+      "unique_paired_camera_frames": 3986
+    },
+    {
+      "sequence": "boreas-2021-01-15-12-17",
+      "split": "train",
+      "radar_frames": 3710,
+      "camera_frames": 9275,
+      "camera_exact_duplicate_pose_rows_removed": 0,
+      "radar_exact_duplicate_pose_rows_removed": 0,
+      "pre_qc_capacity": 412,
+      "strict_capacity": 412,
+      "excluded_windows": 0,
+      "nearest_camera_abs_delta_us": {
+        "p50": 22306.0,
+        "p95": 37215.2,
+        "p99": 38106.1,
+        "max": 38641
+      },
+      "radar_interframe_gap_us": {
+        "p50": 250003.0,
+        "p95": 250631.0,
+        "p99": 250640.92,
+        "max": 251268
+      },
+      "unique_paired_camera_frames": 3710
+    },
+    {
+      "sequence": "boreas-2021-01-19-15-08",
+      "split": "train",
+      "radar_frames": 3780,
+      "camera_frames": 9452,
+      "camera_exact_duplicate_pose_rows_removed": 8,
+      "radar_exact_duplicate_pose_rows_removed": 0,
+      "pre_qc_capacity": 420,
+      "strict_capacity": 420,
+      "excluded_windows": 0,
+      "nearest_camera_abs_delta_us": {
+        "p50": 25325.5,
+        "p95": 34035.6,
+        "p99": 35489.89,
+        "max": 37692
+      },
+      "radar_interframe_gap_us": {
+        "p50": 250003.0,
+        "p95": 250634.0,
+        "p99": 251254.0,
+        "max": 251886
+      },
+      "unique_paired_camera_frames": 3780
+    },
+    {
+      "sequence": "boreas-2021-01-26-11-22",
+      "split": "train",
+      "radar_frames": 5652,
+      "camera_frames": 14129,
+      "camera_exact_duplicate_pose_rows_removed": 0,
+      "radar_exact_duplicate_pose_rows_removed": 0,
+      "pre_qc_capacity": 628,
+      "strict_capacity": 626,
+      "excluded_windows": 2,
+      "nearest_camera_abs_delta_us": {
+        "p50": 40597.5,
+        "p95": 49354.9,
+        "p99": 49880.49,
+        "max": 108958
+      },
+      "radar_interframe_gap_us": {
+        "p50": 250001.0,
+        "p95": 251245.0,
+        "p99": 251258.5,
+        "max": 251879
+      },
+      "unique_paired_camera_frames": 5652
+    },
+    {
+      "sequence": "boreas-2021-02-02-14-07",
+      "split": "train",
+      "radar_frames": 4425,
+      "camera_frames": 11064,
+      "camera_exact_duplicate_pose_rows_removed": 0,
+      "radar_exact_duplicate_pose_rows_removed": 0,
+      "pre_qc_capacity": 491,
+      "strict_capacity": 491,
+      "excluded_windows": 0,
+      "nearest_camera_abs_delta_us": {
+        "p50": 15822.0,
+        "p95": 49365.4,
+        "p99": 49895.0,
+        "max": 49993
+      },
+      "radar_interframe_gap_us": {
+        "p50": 250003.0,
+        "p95": 250633.0,
+        "p99": 251252.0,
+        "max": 251878
+      },
+      "unique_paired_camera_frames": 4425
+    },
+    {
+      "sequence": "boreas-2021-03-02-13-38",
+      "split": "train",
+      "radar_frames": 4319,
+      "camera_frames": 10798,
+      "camera_exact_duplicate_pose_rows_removed": 0,
+      "radar_exact_duplicate_pose_rows_removed": 0,
+      "pre_qc_capacity": 479,
+      "strict_capacity": 478,
+      "excluded_windows": 1,
+      "nearest_camera_abs_delta_us": {
+        "p50": 25253.0,
+        "p95": 35535.3,
+        "p99": 36569.32,
+        "max": 66608
+      },
+      "radar_interframe_gap_us": {
+        "p50": 250003.0,
+        "p95": 250633.0,
+        "p99": 251254.0,
+        "max": 251886
+      },
+      "unique_paired_camera_frames": 4319
+    },
+    {
+      "sequence": "boreas-2021-03-23-12-43",
+      "split": "val",
+      "radar_frames": 4008,
+      "camera_frames": 10022,
+      "camera_exact_duplicate_pose_rows_removed": 0,
+      "radar_exact_duplicate_pose_rows_removed": 0,
+      "pre_qc_capacity": 445,
+      "strict_capacity": 441,
+      "excluded_windows": 4,
+      "nearest_camera_abs_delta_us": {
+        "p50": 39047.0,
+        "p95": 48569.0,
+        "p99": 49721.0,
+        "max": 54853
+      },
+      "radar_interframe_gap_us": {
+        "p50": 250004.0,
+        "p95": 250642.0,
+        "p99": 251258.0,
+        "max": 251878
+      },
+      "unique_paired_camera_frames": 4008
+    },
+    {
+      "sequence": "boreas-2021-03-30-14-23",
+      "split": "test",
+      "radar_frames": 4630,
+      "camera_frames": 11576,
+      "camera_exact_duplicate_pose_rows_removed": 0,
+      "radar_exact_duplicate_pose_rows_removed": 0,
+      "pre_qc_capacity": 514,
+      "strict_capacity": 514,
+      "excluded_windows": 0,
+      "nearest_camera_abs_delta_us": {
+        "p50": 13413.0,
+        "p95": 46557.0,
+        "p99": 47757.07,
+        "max": 49057
+      },
+      "radar_interframe_gap_us": {
+        "p50": 250004.0,
+        "p95": 250632.0,
+        "p99": 250639.0,
+        "max": 251287
+      },
+      "unique_paired_camera_frames": 4630
+    },
+    {
+      "sequence": "boreas-2021-04-08-12-44",
+      "split": "train",
+      "radar_frames": 3678,
+      "camera_frames": 9195,
+      "camera_exact_duplicate_pose_rows_removed": 0,
+      "radar_exact_duplicate_pose_rows_removed": 0,
+      "pre_qc_capacity": 408,
+      "strict_capacity": 408,
+      "excluded_windows": 0,
+      "nearest_camera_abs_delta_us": {
+        "p50": 25201.5,
+        "p95": 38010.6,
+        "p99": 38997.44,
+        "max": 39866
+      },
+      "radar_interframe_gap_us": {
+        "p50": 250004.0,
+        "p95": 250637.0,
+        "p99": 251255.24,
+        "max": 251296
+      },
+      "unique_paired_camera_frames": 3678
+    },
+    {
+      "sequence": "boreas-2021-04-13-14-49",
+      "split": "train",
+      "radar_frames": 4244,
+      "camera_frames": 10612,
+      "camera_exact_duplicate_pose_rows_removed": 0,
+      "radar_exact_duplicate_pose_rows_removed": 0,
+      "pre_qc_capacity": 471,
+      "strict_capacity": 471,
+      "excluded_windows": 0,
+      "nearest_camera_abs_delta_us": {
+        "p50": 25007.0,
+        "p95": 39957.55,
+        "p99": 41228.42,
+        "max": 42408
+      },
+      "radar_interframe_gap_us": {
+        "p50": 250004.0,
+        "p95": 250634.0,
+        "p99": 251254.0,
+        "max": 251880
+      },
+      "unique_paired_camera_frames": 4244
+    },
+    {
+      "sequence": "boreas-2021-04-15-18-55",
+      "split": "train",
+      "radar_frames": 3915,
+      "camera_frames": 9787,
+      "camera_exact_duplicate_pose_rows_removed": 0,
+      "radar_exact_duplicate_pose_rows_removed": 0,
+      "pre_qc_capacity": 435,
+      "strict_capacity": 429,
+      "excluded_windows": 6,
+      "nearest_camera_abs_delta_us": {
+        "p50": 22034.0,
+        "p95": 35911.8,
+        "p99": 36716.02,
+        "max": 68592
+      },
+      "radar_interframe_gap_us": {
+        "p50": 250003.0,
+        "p95": 250632.0,
+        "p99": 251251.0,
+        "max": 251876
+      },
+      "unique_paired_camera_frames": 3915
+    },
+    {
+      "sequence": "boreas-2021-04-20-14-11",
+      "split": "train",
+      "radar_frames": 3931,
+      "camera_frames": 9827,
+      "camera_exact_duplicate_pose_rows_removed": 0,
+      "radar_exact_duplicate_pose_rows_removed": 0,
+      "pre_qc_capacity": 436,
+      "strict_capacity": 435,
+      "excluded_windows": 1,
+      "nearest_camera_abs_delta_us": {
+        "p50": 37290.0,
+        "p95": 46739.5,
+        "p99": 47426.7,
+        "max": 94305
+      },
+      "radar_interframe_gap_us": {
+        "p50": 250003.0,
+        "p95": 250631.0,
+        "p99": 250645.0,
+        "max": 251880
+      },
+      "unique_paired_camera_frames": 3931
+    },
+    {
+      "sequence": "boreas-2021-04-29-15-55",
+      "split": "train",
+      "radar_frames": 4287,
+      "camera_frames": 10719,
+      "camera_exact_duplicate_pose_rows_removed": 0,
+      "radar_exact_duplicate_pose_rows_removed": 0,
+      "pre_qc_capacity": 476,
+      "strict_capacity": 475,
+      "excluded_windows": 1,
+      "nearest_camera_abs_delta_us": {
+        "p50": 11012.0,
+        "p95": 49653.7,
+        "p99": 49922.14,
+        "max": 52959
+      },
+      "radar_interframe_gap_us": {
+        "p50": 250004.0,
+        "p95": 250630.75,
+        "p99": 250637.15,
+        "max": 251921
+      },
+      "unique_paired_camera_frames": 4287
+    },
+    {
+      "sequence": "boreas-2021-05-06-13-19",
+      "split": "train",
+      "radar_frames": 4208,
+      "camera_frames": 10519,
+      "camera_exact_duplicate_pose_rows_removed": 0,
+      "radar_exact_duplicate_pose_rows_removed": 0,
+      "pre_qc_capacity": 467,
+      "strict_capacity": 465,
+      "excluded_windows": 2,
+      "nearest_camera_abs_delta_us": {
+        "p50": 25022.5,
+        "p95": 35472.65,
+        "p99": 36673.86,
+        "max": 65190
+      },
+      "radar_interframe_gap_us": {
+        "p50": 250004.0,
+        "p95": 250632.0,
+        "p99": 250639.94,
+        "max": 251264
+      },
+      "unique_paired_camera_frames": 4208
+    },
+    {
+      "sequence": "boreas-2021-05-13-16-11",
+      "split": "train",
+      "radar_frames": 4426,
+      "camera_frames": 11064,
+      "camera_exact_duplicate_pose_rows_removed": 0,
+      "radar_exact_duplicate_pose_rows_removed": 0,
+      "pre_qc_capacity": 491,
+      "strict_capacity": 489,
+      "excluded_windows": 2,
+      "nearest_camera_abs_delta_us": {
+        "p50": 25007.0,
+        "p95": 32641.0,
+        "p99": 33875.0,
+        "max": 75195
+      },
+      "radar_interframe_gap_us": {
+        "p50": 250003.0,
+        "p95": 250641.0,
+        "p99": 251258.0,
+        "max": 251882
+      },
+      "unique_paired_camera_frames": 4426
+    },
+    {
+      "sequence": "boreas-2021-06-03-16-00",
+      "split": "train",
+      "radar_frames": 4191,
+      "camera_frames": 10477,
+      "camera_exact_duplicate_pose_rows_removed": 0,
+      "radar_exact_duplicate_pose_rows_removed": 0,
+      "pre_qc_capacity": 465,
+      "strict_capacity": 464,
+      "excluded_windows": 1,
+      "nearest_camera_abs_delta_us": {
+        "p50": 39975.0,
+        "p95": 49213.5,
+        "p99": 49842.2,
+        "max": 52613
+      },
+      "radar_interframe_gap_us": {
+        "p50": 250004.0,
+        "p95": 250632.0,
+        "p99": 251253.0,
+        "max": 251307
+      },
+      "unique_paired_camera_frames": 4191
+    },
+    {
+      "sequence": "boreas-2021-06-17-17-52",
+      "split": "val",
+      "radar_frames": 4939,
+      "camera_frames": 12349,
+      "camera_exact_duplicate_pose_rows_removed": 0,
+      "radar_exact_duplicate_pose_rows_removed": 0,
+      "pre_qc_capacity": 548,
+      "strict_capacity": 547,
+      "excluded_windows": 1,
+      "nearest_camera_abs_delta_us": {
+        "p50": 22410.0,
+        "p95": 38452.1,
+        "p99": 39525.5,
+        "max": 64210
+      },
+      "radar_interframe_gap_us": {
+        "p50": 250004.0,
+        "p95": 250634.0,
+        "p99": 251228.75,
+        "max": 251295
+      },
+      "unique_paired_camera_frames": 4939
+    },
+    {
+      "sequence": "boreas-2021-07-20-17-33",
+      "split": "test",
+      "radar_frames": 4498,
+      "camera_frames": 11245,
+      "camera_exact_duplicate_pose_rows_removed": 0,
+      "radar_exact_duplicate_pose_rows_removed": 0,
+      "pre_qc_capacity": 499,
+      "strict_capacity": 494,
+      "excluded_windows": 5,
+      "nearest_camera_abs_delta_us": {
+        "p50": 25008.5,
+        "p95": 34053.65,
+        "p99": 35485.21,
+        "max": 74704
+      },
+      "radar_interframe_gap_us": {
+        "p50": 250004.0,
+        "p95": 250633.0,
+        "p99": 250641.0,
+        "max": 251271
+      },
+      "unique_paired_camera_frames": 4498
+    },
+    {
+      "sequence": "boreas-2021-07-27-14-43",
+      "split": "train",
+      "radar_frames": 4006,
+      "camera_frames": 10013,
+      "camera_exact_duplicate_pose_rows_removed": 0,
+      "radar_exact_duplicate_pose_rows_removed": 0,
+      "pre_qc_capacity": 445,
+      "strict_capacity": 444,
+      "excluded_windows": 1,
+      "nearest_camera_abs_delta_us": {
+        "p50": 25003.5,
+        "p95": 32807.0,
+        "p99": 33769.55,
+        "max": 175090
+      },
+      "radar_interframe_gap_us": {
+        "p50": 250004.0,
+        "p95": 250632.0,
+        "p99": 250638.0,
+        "max": 251259
+      },
+      "unique_paired_camera_frames": 4006
+    },
+    {
+      "sequence": "boreas-2021-08-05-13-34",
+      "split": "train",
+      "radar_frames": 4477,
+      "camera_frames": 11192,
+      "camera_exact_duplicate_pose_rows_removed": 0,
+      "radar_exact_duplicate_pose_rows_removed": 0,
+      "pre_qc_capacity": 497,
+      "strict_capacity": 497,
+      "excluded_windows": 0,
+      "nearest_camera_abs_delta_us": {
+        "p50": 18974.0,
+        "p95": 41461.8,
+        "p99": 42502.68,
+        "max": 43659
+      },
+      "radar_interframe_gap_us": {
+        "p50": 250004.0,
+        "p95": 250631.0,
+        "p99": 250637.0,
+        "max": 251259
+      },
+      "unique_paired_camera_frames": 4477
+    },
+    {
+      "sequence": "boreas-2021-09-02-11-42",
+      "split": "train",
+      "radar_frames": 4134,
+      "camera_frames": 10293,
+      "camera_exact_duplicate_pose_rows_removed": 0,
+      "radar_exact_duplicate_pose_rows_removed": 0,
+      "pre_qc_capacity": 459,
+      "strict_capacity": 437,
+      "excluded_windows": 22,
+      "nearest_camera_abs_delta_us": {
+        "p50": 24998.5,
+        "p95": 31163.95,
+        "p99": 68566.91,
+        "max": 420006
+      },
+      "radar_interframe_gap_us": {
+        "p50": 250002.0,
+        "p95": 250630.0,
+        "p99": 250641.68,
+        "max": 251261
+      },
+      "unique_paired_camera_frames": 4132
+    },
+    {
+      "sequence": "boreas-2021-09-07-09-35",
+      "split": "train",
+      "radar_frames": 3576,
+      "camera_frames": 8942,
+      "camera_exact_duplicate_pose_rows_removed": 0,
+      "radar_exact_duplicate_pose_rows_removed": 0,
+      "pre_qc_capacity": 397,
+      "strict_capacity": 397,
+      "excluded_windows": 0,
+      "nearest_camera_abs_delta_us": {
+        "p50": 24963.0,
+        "p95": 48555.0,
+        "p99": 49694.5,
+        "max": 50000
+      },
+      "radar_interframe_gap_us": {
+        "p50": 250006.0,
+        "p95": 250642.0,
+        "p99": 251259.0,
+        "max": 251281
+      },
+      "unique_paired_camera_frames": 3576
+    },
+    {
+      "sequence": "boreas-2021-09-14-20-00",
+      "split": "train",
+      "radar_frames": 3902,
+      "camera_frames": 9723,
+      "camera_exact_duplicate_pose_rows_removed": 0,
+      "radar_exact_duplicate_pose_rows_removed": 0,
+      "pre_qc_capacity": 433,
+      "strict_capacity": 220,
+      "excluded_windows": 213,
+      "nearest_camera_abs_delta_us": {
+        "p50": 27862.5,
+        "p95": 66813.15,
+        "p99": 73959.85,
+        "max": 282577
+      },
+      "radar_interframe_gap_us": {
+        "p50": 249998.0,
+        "p95": 250651.0,
+        "p99": 250685.0,
+        "max": 251304
+      },
+      "unique_paired_camera_frames": 3900
+    },
+    {
+      "sequence": "boreas-2021-10-15-12-35",
+      "split": "train",
+      "radar_frames": 3980,
+      "camera_frames": 9909,
+      "camera_exact_duplicate_pose_rows_removed": 0,
+      "radar_exact_duplicate_pose_rows_removed": 0,
+      "pre_qc_capacity": 442,
+      "strict_capacity": 442,
+      "excluded_windows": 0,
+      "nearest_camera_abs_delta_us": {
+        "p50": 24934.0,
+        "p95": 47498.9,
+        "p99": 49566.04,
+        "max": 49993
+      },
+      "radar_interframe_gap_us": {
+        "p50": 248951.0,
+        "p95": 249310.0,
+        "p99": 249477.22,
+        "max": 250054
+      },
+      "unique_paired_camera_frames": 3980
+    },
+    {
+      "sequence": "boreas-2021-10-22-11-36",
+      "split": "train",
+      "radar_frames": 4042,
+      "camera_frames": 10104,
+      "camera_exact_duplicate_pose_rows_removed": 0,
+      "radar_exact_duplicate_pose_rows_removed": 0,
+      "pre_qc_capacity": 449,
+      "strict_capacity": 449,
+      "excluded_windows": 0,
+      "nearest_camera_abs_delta_us": {
+        "p50": 25056.5,
+        "p95": 47264.95,
+        "p99": 49043.02,
+        "max": 49958
+      },
+      "radar_interframe_gap_us": {
+        "p50": 249968.0,
+        "p95": 250343.0,
+        "p99": 250487.0,
+        "max": 251150
+      },
+      "unique_paired_camera_frames": 4042
+    },
+    {
+      "sequence": "boreas-2021-11-02-11-16",
+      "split": "train",
+      "radar_frames": 3980,
+      "camera_frames": 9910,
+      "camera_exact_duplicate_pose_rows_removed": 0,
+      "radar_exact_duplicate_pose_rows_removed": 0,
+      "pre_qc_capacity": 442,
+      "strict_capacity": 420,
+      "excluded_windows": 22,
+      "nearest_camera_abs_delta_us": {
+        "p50": 25197.0,
+        "p95": 48366.2,
+        "p99": 49937.0,
+        "max": 185027
+      },
+      "radar_interframe_gap_us": {
+        "p50": 249466.0,
+        "p95": 250085.2,
+        "p99": 250245.44,
+        "max": 250557
+      },
+      "unique_paired_camera_frames": 3980
+    },
+    {
+      "sequence": "boreas-2021-11-14-09-47",
+      "split": "val",
+      "radar_frames": 4110,
+      "camera_frames": 10245,
+      "camera_exact_duplicate_pose_rows_removed": 0,
+      "radar_exact_duplicate_pose_rows_removed": 0,
+      "pre_qc_capacity": 456,
+      "strict_capacity": 441,
+      "excluded_windows": 15,
+      "nearest_camera_abs_delta_us": {
+        "p50": 25218.5,
+        "p95": 47687.0,
+        "p99": 49844.46,
+        "max": 107247
+      },
+      "radar_interframe_gap_us": {
+        "p50": 249407.0,
+        "p95": 249903.0,
+        "p99": 250079.84,
+        "max": 250562
+      },
+      "unique_paired_camera_frames": 4110
+    },
+    {
+      "sequence": "boreas-2021-11-16-14-10",
+      "split": "test",
+      "radar_frames": 4115,
+      "camera_frames": 10244,
+      "camera_exact_duplicate_pose_rows_removed": 0,
+      "radar_exact_duplicate_pose_rows_removed": 0,
+      "pre_qc_capacity": 457,
+      "strict_capacity": 435,
+      "excluded_windows": 22,
+      "nearest_camera_abs_delta_us": {
+        "p50": 25143.0,
+        "p95": 47981.0,
+        "p99": 49914.06,
+        "max": 242532
+      },
+      "radar_interframe_gap_us": {
+        "p50": 249527.0,
+        "p95": 250014.35,
+        "p99": 250152.87,
+        "max": 250417
+      },
+      "unique_paired_camera_frames": 4114
+    },
+    {
+      "sequence": "boreas-2021-11-23-14-27",
+      "split": "train",
+      "radar_frames": 4129,
+      "camera_frames": 10273,
+      "camera_exact_duplicate_pose_rows_removed": 0,
+      "radar_exact_duplicate_pose_rows_removed": 0,
+      "pre_qc_capacity": 458,
+      "strict_capacity": 444,
+      "excluded_windows": 14,
+      "nearest_camera_abs_delta_us": {
+        "p50": 25064.0,
+        "p95": 47638.4,
+        "p99": 49739.0,
+        "max": 165730
+      },
+      "radar_interframe_gap_us": {
+        "p50": 249236.5,
+        "p95": 249892.3,
+        "p99": 250108.46,
+        "max": 250432
+      },
+      "unique_paired_camera_frames": 4129
+    }
+  ],
+  "sequence_exclusive_split": true,
+  "deterministic_pairing": true,
+  "random_reroll": false,
+  "target_qc_driven_selection": false,
+  "learned_pseudo_ground_truth": false,
+  "overall": "PASS"
+}

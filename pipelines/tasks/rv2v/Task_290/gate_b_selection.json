@@ -1,0 +1,166 @@
+{
+  "schema_version": "task290-rv2v-gate-b-selection/2",
+  "source_inventory": {
+    "sha256": "1cb623fb003dca28a38cb5031a3c2e93eb41dc1a25942a13c25e549cd34b5ecd",
+    "scene_count": 3400,
+    "candidate_count": 30600
+  },
+  "formal_validation_sample_count": 17,
+  "selection_policy": "Reuse the deterministic SynCam candidate identities previously inspected for Task 290, but regenerate them under the RV2V five-part contract. The set contains one complete nine-target same-Input scene plus numeric boundaries and global or scene-local translation/rotation extrema.",
+  "candidate_ordinals": [2, 1698, 4248, 4249, 4250, 4251, 4252, 4253, 4254, 4255, 4256, 7645, 15297, 17260, 22944, 23249, 30599],
+  "samples": [
+    {
+      "candidate_ordinal": 2,
+      "sample_id": "Task_290_camera_conditioned_novel_view_video_rerendering_000000002",
+      "scene_id": "scene1",
+      "target_camera": "cam04",
+      "strata": ["numeric-beginning", "scene-local-near", "scene1-large-rotation", "target-cam04", "translation-near", "rotation-standard"],
+      "selection_reason": "Covers the numeric beginning and scene1's nearest target, which is also its largest rotation.",
+      "viewing_cues": ["Open camera_pose.json and confirm it declares stationary cam04 relative to cam01.", "Play the complete synchronized Input and Target and verify identical action and timing.", "Check geometry and identities remain coherent across the viewpoint change."]
+    },
+    {
+      "candidate_ordinal": 1698,
+      "sample_id": "Task_290_camera_conditioned_novel_view_video_rerendering_000001698",
+      "scene_id": "scene189",
+      "target_camera": "cam08",
+      "strata": ["global-maximum-translation", "target-cam08", "translation-far", "rotation-large"],
+      "selection_reason": "Covers the sealed inventory's global maximum normalized translation.",
+      "viewing_cues": ["Open camera_pose.json and confirm it declares stationary cam08 relative to cam01.", "Play the complete synchronized Input and Target and verify identical action and timing.", "Inspect scene geometry and subject identity at the largest translation baseline."]
+    },
+    {
+      "candidate_ordinal": 4248,
+      "sample_id": "Task_290_camera_conditioned_novel_view_video_rerendering_000004248",
+      "scene_id": "scene473",
+      "target_camera": "cam02",
+      "strata": ["complete-nine-target-set", "scene473", "target-cam02", "translation-mid", "rotation-standard"],
+      "selection_reason": "Completes the shared-input scene473 set so every target-camera identity is directly reviewable.",
+      "viewing_cues": ["Open camera_pose.json and confirm it declares stationary cam02 relative to cam01.", "Compare this Target with the other eight scene473 target views.", "Verify Input and Target preserve identical action and timing."]
+    },
+    {
+      "candidate_ordinal": 4249,
+      "sample_id": "Task_290_camera_conditioned_novel_view_video_rerendering_000004249",
+      "scene_id": "scene473",
+      "target_camera": "cam03",
+      "strata": ["complete-nine-target-set", "scene473", "target-cam03", "translation-mid", "rotation-standard"],
+      "selection_reason": "Completes the shared-input scene473 set so every target-camera identity is directly reviewable.",
+      "viewing_cues": ["Open camera_pose.json and confirm it declares stationary cam03 relative to cam01.", "Compare this Target with the other eight scene473 target views.", "Verify Input and Target preserve identical action and timing."]
+    },
+    {
+      "candidate_ordinal": 4250,
+      "sample_id": "Task_290_camera_conditioned_novel_view_video_rerendering_000004250",
+      "scene_id": "scene473",
+      "target_camera": "cam04",
+      "strata": ["complete-nine-target-set", "scene473", "target-cam04", "translation-mid", "rotation-standard"],
+      "selection_reason": "Completes the shared-input scene473 set so every target-camera identity is directly reviewable.",
+      "viewing_cues": ["Open camera_pose.json and confirm it declares stationary cam04 relative to cam01.", "Compare this Target with the other eight scene473 target views.", "Verify Input and Target preserve identical action and timing."]
+    },
+    {
+      "candidate_ordinal": 4251,
+      "sample_id": "Task_290_camera_conditioned_novel_view_video_rerendering_000004251",
+      "scene_id": "scene473",
+      "target_camera": "cam05",
+      "strata": ["complete-nine-target-set", "scene473", "target-cam05", "translation-mid", "rotation-large"],
+      "selection_reason": "Completes the shared-input scene473 set so every target-camera identity is directly reviewable.",
+      "viewing_cues": ["Open camera_pose.json and confirm it declares stationary cam05 relative to cam01.", "Compare this Target with the other eight scene473 target views.", "Inspect geometry continuity through this larger rotation."]
+    },
+    {
+      "candidate_ordinal": 4252,
+      "sample_id": "Task_290_camera_conditioned_novel_view_video_rerendering_000004252",
+      "scene_id": "scene473",
+      "target_camera": "cam06",
+      "strata": ["complete-nine-target-set", "scene473", "target-cam06", "translation-mid", "rotation-standard"],
+      "selection_reason": "Completes the shared-input scene473 set so every target-camera identity is directly reviewable.",
+      "viewing_cues": ["Open camera_pose.json and confirm it declares stationary cam06 relative to cam01.", "Compare this Target with the other eight scene473 target views.", "Verify Input and Target preserve identical action and timing."]
+    },
+    {
+      "candidate_ordinal": 4253,
+      "sample_id": "Task_290_camera_conditioned_novel_view_video_rerendering_000004253",
+      "scene_id": "scene473",
+      "target_camera": "cam07",
+      "strata": ["complete-nine-target-set", "scene473", "target-cam07", "translation-far", "rotation-large"],
+      "selection_reason": "Completes the shared-input scene473 set so every target-camera identity is directly reviewable.",
+      "viewing_cues": ["Open camera_pose.json and confirm it declares stationary cam07 relative to cam01.", "Compare this Target with the other eight scene473 target views.", "Inspect scene coherence through the far, large-rotation view."]
+    },
+    {
+      "candidate_ordinal": 4254,
+      "sample_id": "Task_290_camera_conditioned_novel_view_video_rerendering_000004254",
+      "scene_id": "scene473",
+      "target_camera": "cam08",
+      "strata": ["complete-nine-target-set", "scene473", "target-cam08", "translation-near", "rotation-standard"],
+      "selection_reason": "Completes the shared-input scene473 set so every target-camera identity is directly reviewable.",
+      "viewing_cues": ["Open camera_pose.json and confirm it declares stationary cam08 relative to cam01.", "Compare this Target with the other eight scene473 target views.", "Verify the subtle near-baseline view remains visibly consistent with the Reference."]
+    },
+    {
+      "candidate_ordinal": 4255,
+      "sample_id": "Task_290_camera_conditioned_novel_view_video_rerendering_000004255",
+      "scene_id": "scene473",
+      "target_camera": "cam09",
+      "strata": ["complete-nine-target-set", "scene473", "target-cam09", "translation-mid", "rotation-large"],
+      "selection_reason": "Completes the shared-input scene473 set so every target-camera identity is directly reviewable.",
+      "viewing_cues": ["Open camera_pose.json and confirm it declares stationary cam09 relative to cam01.", "Compare this Target with the other eight scene473 target views.", "Inspect geometry continuity through this larger rotation."]
+    },
+    {
+      "candidate_ordinal": 4256,
+      "sample_id": "Task_290_camera_conditioned_novel_view_video_rerendering_000004256",
+      "scene_id": "scene473",
+      "target_camera": "cam10",
+      "strata": ["complete-nine-target-set", "scene473", "target-cam10", "translation-mid", "rotation-standard"],
+      "selection_reason": "Completes the shared-input scene473 set so every target-camera identity is directly reviewable.",
+      "viewing_cues": ["Open camera_pose.json and confirm it declares stationary cam10 relative to cam01.", "Compare this Target with the other eight scene473 target views.", "Verify Input and Target preserve identical action and timing."]
+    },
+    {
+      "candidate_ordinal": 7645,
+      "sample_id": "Task_290_camera_conditioned_novel_view_video_rerendering_000007645",
+      "scene_id": "scene850",
+      "target_camera": "cam06",
+      "strata": ["numeric-quarter", "scene-local-far", "target-cam06", "translation-far", "rotation-standard"],
+      "selection_reason": "Covers the numeric quarter checkpoint and scene850's farthest target.",
+      "viewing_cues": ["Open camera_pose.json and confirm it declares stationary cam06 relative to cam01.", "Play both complete videos and verify synchronized action and timing.", "Inspect geometry and identities at the scene-local far baseline."]
+    },
+    {
+      "candidate_ordinal": 15297,
+      "sample_id": "Task_290_camera_conditioned_novel_view_video_rerendering_000015297",
+      "scene_id": "scene1700",
+      "target_camera": "cam08",
+      "strata": ["numeric-middle", "scene-local-maximum-rotation", "target-cam08", "translation-mid", "rotation-standard"],
+      "selection_reason": "Covers the numeric middle and scene1700's largest target rotation.",
+      "viewing_cues": ["Open camera_pose.json and confirm it declares stationary cam08 relative to cam01.", "Play both complete videos and verify synchronized action and timing.", "Inspect geometry through the scene-local maximum rotation."]
+    },
+    {
+      "candidate_ordinal": 17260,
+      "sample_id": "Task_290_camera_conditioned_novel_view_video_rerendering_000017260",
+      "scene_id": "scene1918",
+      "target_camera": "cam09",
+      "strata": ["global-minimum-translation", "target-cam09", "translation-near", "rotation-standard"],
+      "selection_reason": "Covers the sealed inventory's global minimum nonzero normalized translation.",
+      "viewing_cues": ["Open camera_pose.json and confirm it declares stationary cam09 relative to cam01.", "Confirm the near-baseline Target is still a distinct synchronized view.", "Check subtle geometry changes agree with the declared camera Reference."]
+    },
+    {
+      "candidate_ordinal": 22944,
+      "sample_id": "Task_290_camera_conditioned_novel_view_video_rerendering_000022944",
+      "scene_id": "scene2550",
+      "target_camera": "cam05",
+      "strata": ["numeric-three-quarter", "scene-local-near", "target-cam05", "translation-mid", "rotation-standard"],
+      "selection_reason": "Covers the numeric three-quarter checkpoint and scene2550's nearest target.",
+      "viewing_cues": ["Open camera_pose.json and confirm it declares stationary cam05 relative to cam01.", "Play both complete videos and verify synchronized action and timing.", "Inspect the nearest target view for coherent geometry and identities."]
+    },
+    {
+      "candidate_ordinal": 23249,
+      "sample_id": "Task_290_camera_conditioned_novel_view_video_rerendering_000023249",
+      "scene_id": "scene2584",
+      "target_camera": "cam04",
+      "strata": ["global-maximum-rotation", "target-cam04", "translation-mid", "rotation-large"],
+      "selection_reason": "Covers the sealed inventory's global maximum target rotation.",
+      "viewing_cues": ["Open camera_pose.json and confirm it declares stationary cam04 relative to cam01.", "Play both complete videos and verify synchronized action and timing.", "Inspect identity, geometry, and lighting continuity at the global maximum rotation."]
+    },
+    {
+      "candidate_ordinal": 30599,
+      "sample_id": "Task_290_camera_conditioned_novel_view_video_rerendering_000030599",
+      "scene_id": "scene3400",
+      "target_camera": "cam10",
+      "strata": ["numeric-end", "scene-local-far", "target-cam10", "translation-far", "rotation-standard"],
+      "selection_reason": "Covers the numeric end and scene3400's farthest target.",
+      "viewing_cues": ["Open camera_pose.json and confirm it declares stationary cam10 relative to cam01.", "Play both complete videos and verify synchronized action and timing.", "Inspect geometry and identities at the final candidate boundary."]
+    }
+  ]
+}

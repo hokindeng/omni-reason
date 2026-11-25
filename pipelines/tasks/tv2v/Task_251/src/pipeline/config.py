@@ -1,0 +1,15 @@
+TASK_ID = "Task_251"
+TASK_NAME = "real_robot_cross_view_translation"
+PIPELINE_NAME = TASK_NAME
+PIPELINE_VERSION = "0.1.0"
+FPS = 15
+FRAME_COUNT = 60
+WIDTH = 320
+HEIGHT = 180
+REPO = "cadene/droid"
+REVISION = "c8fbc029c9786fd4377ea20d9535e86d88199c0f"
+INPUT_VIEW = "observation.images.exterior_image_2_left"
+TARGET_VIEW = "observation.images.wrist_image_left"
+RAW_PREFIX = "s3://__OMNI_TV2V_BUCKET__/raw/taxonomy/Task_251_real_robot_cross_view_translation"
+VALIDATION_PREFIX = "s3://__OMNI_TV2V_BUCKET__/validation/Task_251_real_robot_cross_view_translation"
+PROMPT = "Translate the external-camera video into the synchronized wrist-camera view of the same robot episode."

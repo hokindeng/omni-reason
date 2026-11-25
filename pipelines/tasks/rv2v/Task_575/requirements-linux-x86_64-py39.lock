@@ -1,0 +1,4 @@
+# Formal runtime: Linux x86_64, CPython 3.9; exact official PyPI wheel hashes.
+numpy==2.0.2 --hash=sha256:f26b258c385842546006213344c50655ff1555a9338e2e5e02a0756dc3e803dd
+Pillow==11.3.0 --hash=sha256:cadc9e0ea0a2431124cde7e1697106471fc4c1da01530e679b2391c37d3fbb3a
+imageio-ffmpeg==0.6.0 --hash=sha256:c7e46fcec401dd990405049d2e2f475e2b397779df2519b544b8aab515195282

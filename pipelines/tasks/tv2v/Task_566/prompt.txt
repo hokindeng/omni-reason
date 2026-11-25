@@ -1,0 +1,8 @@
+Choose the one option that best describes the visible video.
+
+A. <caption option A>
+B. <caption option B>
+C. <caption option C>
+D. <caption option D>
+
+Add only the exact text of that option to the bottom caption band. Preserve the complete source video, including its timing, framing, and scene. Do not add, remove, or alter anything else.

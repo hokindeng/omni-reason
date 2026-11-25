@@ -1,0 +1,9 @@
+{
+  "uri": "s3://__OMNI_RV2V_BUCKET__/raw/taxonomy/Task_494_robot_multiview_reproduction/manifests/cf5f5cb3edca0cbe3c829cddac5279c8d3e7af2ea5b9784ae362b41cf3ca7a7b-inventory.json",
+  "version_id": "XeN8jzQ1raGXS4YaXdQQYcweNbZx9iqp",
+  "sha256": "cf5f5cb3edca0cbe3c829cddac5279c8d3e7af2ea5b9784ae362b41cf3ca7a7b",
+  "bytes": 117484265,
+  "expected_full_units": 1567038,
+  "accepted_trajectories": 100679,
+  "source_trajectory_count": 162417
+}

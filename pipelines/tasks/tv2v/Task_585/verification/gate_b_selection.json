@@ -1,0 +1,14 @@
+{
+  "schema": "task585-gate-b-selection/1",
+  "sample_indices": [0, 53, 54, 134, 5646, 5897, 11243, 11271],
+  "coverage": {
+    "source_ids": [
+      "D001_Town04_R03",
+      "D001_Town10_R01",
+      "D017_Town01_R01",
+      "D031_Town06_R01"
+    ],
+    "towns": ["Town01", "Town04", "Town06", "Town10"],
+    "positions_per_group": ["first-complete-window", "last-complete-window"]
+  }
+}

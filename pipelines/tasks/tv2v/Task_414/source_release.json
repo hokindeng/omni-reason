@@ -1,0 +1,29 @@
+{
+  "schema": "epose-figshare-release/1",
+  "dataset": "E-POSE: A Large Scale Event Camera Dataset for Object Pose Estimation",
+  "article_id": 28106717,
+  "release_version": 1,
+  "doi": "10.6084/m9.figshare.28106717.v1",
+  "license": "CC BY 4.0",
+  "published_at": "2025-02-12T08:02:05Z",
+  "files": [
+    {"id": 51410588, "name": "bleach.rar", "size": 1748674174, "md5": "a413172c1ff4a8680bf39822329242ac"},
+    {"id": 51410642, "name": "block.rar", "size": 1598413652, "md5": "b8f57cf62c3ebe68c6071da380b7e046"},
+    {"id": 51410648, "name": "cracker box.rar", "size": 1930107435, "md5": "613b7abd42c9bb5d862d9d2527c2c1ca"},
+    {"id": 51410657, "name": "drill.rar", "size": 1706833076, "md5": "c646896983e1c7cbaea36c5470cfe498"},
+    {"id": 51410663, "name": "five_obj.rar", "size": 1542444783, "md5": "7cd86c523a5499d1f41d35cc1cf3bbe2"},
+    {"id": 51410690, "name": "five_obj_clut.rar", "size": 1467091974, "md5": "b49f0bf7486bfb80058bca72feb842ed"},
+    {"id": 51410714, "name": "hammer.rar", "size": 1688225528, "md5": "f352b934f667ffc1d0bc53951cd0f35f"},
+    {"id": 51410735, "name": "mustard.rar", "size": 1676531958, "md5": "3e3353850eebd1454603ab8c546c6b0f"},
+    {"id": 51410804, "name": "nine_hole_peg.rar", "size": 1549450593, "md5": "1696b7a82954b68434fc135068d26489"},
+    {"id": 51410981, "name": "original_data.rar", "size": 2757067308, "md5": "854e9714d29ca99e5876bdb04d318c2c"},
+    {"id": 51411125, "name": "potted_meat_can.rar", "size": 1594966376, "md5": "61ef62974108c0269a9cec222f634d30"},
+    {"id": 51411209, "name": "rubik.rar", "size": 1484823297, "md5": "6096f33830c27293632ee879020f0131"},
+    {"id": 51411212, "name": "scissors.rar", "size": 1549904834, "md5": "bd10c7b2db13413732b56c0bfc0d5763"},
+    {"id": 51411221, "name": "sugar_box.rar", "size": 1699665564, "md5": "84b027fa401adeef494f518928728da7"},
+    {"id": 51411224, "name": "three_obj.rar", "size": 1387031367, "md5": "ce17525b05b680e810e3f68bde0fffdd"},
+    {"id": 51411230, "name": "three_obj_clut.rar", "size": 1286863593, "md5": "35dbbec2ee73636593b81c804dddd51a"},
+    {"id": 51411233, "name": "timer.rar", "size": 1519747880, "md5": "227ed95fff58b4cc9f55bb70a947c9c9"},
+    {"id": 51411236, "name": "wrench.rar", "size": 1571310083, "md5": "307be496bc212f0801d6a62b9ed9afe1"}
+  ]
+}

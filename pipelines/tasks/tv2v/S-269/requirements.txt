@@ -1,0 +1,20 @@
+# Host orchestration and the pinned CALVIN/PyBullet replay runtime.
+# Use Python 3.10; CALVIN's original Python 3.8 environment is no longer
+# available on every supported host.
+setuptools==57.5.0
+wheel==0.45.1
+numpy==1.23.5
+scipy==1.10.1
+gym==0.23.1
+hydra-core==1.1.1
+omegaconf==2.1.2
+pybullet==3.2.6
+numpy-quaternion==2022.4.3
+opencv-python==4.8.1.78
+cloudpickle==2.2.1
+GitPython==3.1.43
+matplotlib==3.7.5
+numba==0.57.1
+pandas==2.0.3
+rich==13.7.1
+hydra-colorlog==1.2.0

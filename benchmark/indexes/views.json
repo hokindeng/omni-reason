@@ -1,0 +1,20 @@
+{
+  "full/main": {
+    "tasks": 170,
+    "samples": 850,
+    "shards": 13,
+    "asset_bytes": 12436980734
+  },
+  "full/transfer": {
+    "tasks": 170,
+    "samples": 849,
+    "shards": 9,
+    "asset_bytes": 8645855150
+  },
+  "mini": {
+    "tasks": 170,
+    "samples": 170,
+    "shards": 3,
+    "asset_bytes": 2220882022
+  }
+}

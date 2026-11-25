@@ -1,0 +1,2 @@
+boto3==1.40.1
+huggingface-hub==0.34.3

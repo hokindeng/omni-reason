@@ -1,0 +1,38 @@
+"""Frozen Task 154 identities and source-native media contract."""
+
+from __future__ import annotations
+
+TASK_ID = "Task_154"
+TASK_NAME = "instruction_guided_video_stylization"
+TASK_SLUG = f"{TASK_ID}_{TASK_NAME}"
+PIPELINE_NAME = TASK_NAME
+PIPELINE_VERSION = "0.1.0"
+DATASET = "HiDream-ai/ReCo-Data"
+SOURCE_REVISION = "63c6481a4aedae39ec602ce8e17a836cc07b4ca9"
+
+BUCKET = "__OMNI_TV2V_BUCKET__"
+REGION = "us-east-2"
+OWNER_TAG_VALUE = "task-owner"
+RAW_PREFIX = (
+    "raw/taxonomy/Task_151_instruction_guided_video_object_addition/"
+    "ReCo-Data/"
+)
+RAW_S3_URI = f"s3://{BUCKET}/{RAW_PREFIX}"
+CONFIG_KEY = f"{RAW_PREFIX}style/style_data_configs.json"
+SRC_ARCHIVE_PREFIX = f"{RAW_PREFIX}style/src_videos/"
+TARGET_ARCHIVE_PREFIX = f"{RAW_PREFIX}style/tar_videos/"
+
+EXPECTED_CONFIG_ROWS = 130_657
+EXPECTED_UNIQUE_MEDIA_PAIRS = 130_657
+EXPECTED_UNIQUE_SOURCE_MEMBERS = 13_070
+EXPECTED_UNIQUE_TARGET_MEMBERS = 130_657
+EXPECTED_ELIGIBLE_SAMPLES = 130_657
+EXPECTED_SRC_ARCHIVES = 88
+EXPECTED_TARGET_ARCHIVES = 88
+EXPECTED_WIDTH = 832
+EXPECTED_HEIGHT = 480
+EXPECTED_FPS = 16.0
+EXPECTED_FRAMES = 81
+
+VALIDATION_MIN_SAMPLES = 6
+VALIDATION_MAX_SAMPLES = 8

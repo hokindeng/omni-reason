@@ -1,0 +1,173 @@
+{
+  "schema": "task428-review-candidate-plans/2",
+  "selected": [
+    {
+      "candidate_id": "bigfish-t01-f162-d1",
+      "scene": "dry desert landscape",
+      "reason": "Independent bigfish window with visible aquatic backdrop and static seabed scenery",
+      "source_scene_group": "bigfish-level428000097-actions1428000193",
+      "source_scene_evidence_sha256": "e59b3bcf008808af587cd744fef4c6f02e3ebad9965074b393fa06517f4d7f5d",
+      "changes": [
+        ["background", "underwater green water backdrop", "far background", "pale blue desert sky with bright sun", "flat sky gradient with distant haze", "dry atmospheric matte", "pale blue and warm white"],
+        ["static_scenery", "aquatic plants and coral-like scenery", "midground", "sparse dry shrubs, leafless branches, and desert rocks", "angular low scrub silhouettes", "baked clay and dusty stone", "ochre, tan, and muted brown"],
+        ["static_surface", "underwater seabed surface", "foreground", "rolling sand and cracked clay ground", "layered dunes with visible fissures", "sun-baked sand and cracked clay", "sand, ochre, and rust" ]
+      ],
+      "background": {
+        "source_environment": "underwater green world with water, plants, coral-like scenery, and seabed",
+        "layers": [
+          {"depth": "sky", "instruction": "Use a pale blue sky with a bright sun and dry atmospheric haze", "feature_ids": ["feature-0"]},
+          {"depth": "midground", "instruction": "Place layered tan rock formations, low dunes, sparse dry shrubs, leafless branches, and scattered rocks behind the subjects", "feature_ids": ["feature-1"]},
+          {"depth": "foreground", "instruction": "Build the foreground from rolling sand and ochre cracked clay with visible earth fissures", "feature_ids": ["feature-2"]}
+        ],
+        "removal_instruction": "Remove water, seaweed, coral-like scenery, and any anchor-like static decoration"
+      }
+    },
+    {
+      "candidate_id": "caveflyer-t05-f162-d2",
+      "scene": "cold snowy mountain landscape",
+      "reason": "Independent caveflyer window with rock surfaces and static cave formations",
+      "source_scene_group": "caveflyer-level428202499-actions1428202979",
+      "source_scene_evidence_sha256": "4d79475228bcd6c755597dd9c10fe98c3fde8c9bb9733409f504a1dd3e82444f",
+      "changes": [
+        ["background", "dark cave void and rock backdrop", "far background", "pale blue-gray sky behind layered snowy peaks", "jagged mountain silhouettes", "snow and cold atmospheric mist", "blue-gray and white"],
+        ["static_scenery", "cave stalactites and rock formations", "midground", "snow-covered mountain ridges and dark evergreen trees", "angular ridges with pointed tree crowns", "packed snow and dark bark", "white, slate, and deep green"],
+        ["static_surface", "dark cave floor and walls", "foreground", "broad snow-covered slopes with partially buried rocks", "rounded slope planes and exposed stone edges", "powder snow and frozen rock", "white, blue, and charcoal" ]
+      ],
+      "background": {
+        "source_environment": "dark cave with rock walls, void-like backdrop, and hanging formations",
+        "layers": [
+          {"depth": "sky", "instruction": "Use a pale blue-gray sky with cold mist behind the scene", "feature_ids": ["feature-0"]},
+          {"depth": "distance", "instruction": "Show multiple layers of tall jagged mountains with snow-covered peaks and scattered dark evergreens", "feature_ids": ["feature-1"]},
+          {"depth": "foreground", "instruction": "Replace cave surfaces with broad snow-covered slopes, icy rock edges, and small half-buried stones", "feature_ids": ["feature-2"]}
+        ],
+        "removal_instruction": "Remove the cave void, stalactite look, and bare rock-only styling"
+      }
+    },
+    {
+      "candidate_id": "climber-t07-f081-d3",
+      "scene": "amber autumn woodland landscape",
+      "reason": "Independent climber window with outdoor surfaces and static vegetation",
+      "source_scene_group": "climber-level428404707-actions1428405379",
+      "source_scene_evidence_sha256": "b31434fb27ca0e9c9fd9756d5783a49476433e7b2f84177b070a302a97319f5e",
+      "changes": [
+        ["background", "lush green distant background", "far background", "amber sky with layered autumn hills", "soft rolling hill silhouettes", "dry haze and autumn foliage", "gold, amber, and muted blue"],
+        ["static_scenery", "green bushes and leafy plant scenery", "midground", "orange-red deciduous trees, fallen leaves, and bare branches", "branching crowns and scattered leaf shapes", "dry leaves and rough bark", "rust, orange, and brown"],
+        ["static_surface", "green grassy platforms and ground", "foreground", "dry earth and leaf-covered woodland ground", "layered soil ledges with leaf litter", "packed earth and dry leaves", "umber, ochre, and dark brown" ]
+      ],
+      "background": {
+        "source_environment": "lush green outdoor scene with leafy vegetation and grassy surfaces",
+        "layers": [
+          {"depth": "sky", "instruction": "Use a warm amber sky with soft late-season haze", "feature_ids": ["feature-0"]},
+          {"depth": "midground", "instruction": "Add layered autumn hills, orange-red deciduous trees, bare branches, and drifting leaf clusters", "feature_ids": ["feature-1"]},
+          {"depth": "foreground", "instruction": "Replace green ground with dry soil ledges covered in ochre and rust-colored leaves", "feature_ids": ["feature-2"]}
+        ],
+        "removal_instruction": "Remove lush green foliage and grass coloration"
+      }
+    },
+    {
+      "candidate_id": "coinrun-t00-f162-d4",
+      "scene": "rocky industrial landscape",
+      "reason": "Independent coinrun window with visible platform surfaces and static background",
+      "source_scene_group": "coinrun-level428505035-actions1428505035",
+      "source_scene_evidence_sha256": "8faf9148187cb4052de492bb666fe45d5799b16ee52cf5c09917834f9b28bef7",
+      "changes": [
+        ["background", "bright green outdoor backdrop", "far background", "smoky gray industrial sky with distant steel structures", "layered factory silhouettes and haze", "weathered metal and smoke haze", "slate gray, rust, and dull orange"],
+        ["static_scenery", "grass tufts and leafy decorative scenery", "midground", "pipes, gantries, warning plates, and compact metal crates", "blocky beams and cylindrical pipe silhouettes", "brushed steel and oxidized metal", "gray, rust, and safety orange"],
+        ["static_surface", "green grassy platform tops", "foreground", "rock-and-metal platforms with worn concrete edges", "hard angular ledges with riveted faces", "concrete, dark rock, and steel", "charcoal, gray, and orange" ]
+      ],
+      "background": {
+        "source_environment": "green grassy platform world with plant-like static scenery",
+        "layers": [
+          {"depth": "sky", "instruction": "Use a smoky gray sky with a muted industrial glow", "feature_ids": ["feature-0"]},
+          {"depth": "distance", "instruction": "Show distant steel towers, pipes, gantries, and rust-colored haze behind the route", "feature_ids": ["feature-1"]},
+          {"depth": "foreground", "instruction": "Redesign platform surfaces as worn concrete, dark rock, and riveted steel ledges", "feature_ids": ["feature-2"]}
+        ],
+        "removal_instruction": "Remove grass and plant-like decoration"
+      }
+    },
+    {
+      "candidate_id": "dodgeball-t01-f243-d3",
+      "scene": "autumn leaf-covered arena",
+      "reason": "Independent dodgeball window with a distinct top-down arena scene",
+      "source_scene_group": "dodgeball-level428606139-actions1428606235",
+      "source_scene_evidence_sha256": "727d1057f7e14ecd7c8ffbfa4692693bd3e7729fa59dc3f189a488fe0dc20367",
+      "changes": [
+        ["background", "flat green arena backdrop", "far background", "warm overcast amber arena surround", "soft perimeter haze without a false horizon", "matte autumn air", "amber, tan, and gray"],
+        ["static_scenery", "green perimeter vegetation and decorative blocks", "midground", "bare branches, leaf piles, and weathered wooden barriers", "low angular piles and branch silhouettes", "dry leaves and rough timber", "rust, ochre, and brown"],
+        ["static_surface", "green arena floor", "foreground", "leaf-covered clay court with worn boundary markings", "flat court plane with scattered leaf patches", "packed clay and dry leaves", "ochre, rust, and dark umber" ]
+      ],
+      "background": {
+        "source_environment": "top-down green arena with a flat grassy floor and perimeter scenery",
+        "layers": [
+          {"depth": "midground", "instruction": "Use a warm overcast amber surround and keep the top-down framing without inventing a horizon", "feature_ids": ["feature-0"]},
+          {"depth": "foreground", "instruction": "Place bare branches, leaf piles, and weathered wooden barriers around the arena perimeter", "feature_ids": ["feature-1"]},
+          {"depth": "details", "instruction": "Replace the green court with packed ochre clay, dry leaves, and worn boundary markings", "feature_ids": ["feature-2"]}
+        ],
+        "removal_instruction": "Remove grass-like arena styling"
+      }
+    },
+    {
+      "candidate_id": "heist-t05-f000-d4",
+      "scene": "rocky industrial interior",
+      "reason": "Independent heist window with static interior surfaces and props",
+      "source_scene_group": "heist-level428808541-actions1428809021",
+      "source_scene_evidence_sha256": "707300e5b79ebeeada96bd3185f771cd47b18bf5d605f8b9eb9e4080384f8677",
+      "changes": [
+        ["background", "plain interior background", "far background", "dim steel workshop walls with overhead industrial haze", "panelled wall planes and distant beams", "painted steel and concrete", "slate, charcoal, and rust"],
+        ["static_scenery", "decorative interior trim and furniture", "midground", "pipes, cable trays, warning signs, and stacked metal crates", "rectangular panels and cylindrical conduits", "brushed steel and oxidized paint", "gray, rust, and safety yellow"],
+        ["static_surface", "smooth interior floor and wall surfaces", "foreground", "worn concrete floor with steel plates and oil-dark seams", "flat slabs with hard seams", "concrete, steel, and grime", "charcoal, gray, and ochre" ]
+      ],
+      "background": {
+        "source_environment": "indoor game scene with plain walls, floor, and static interior scenery",
+        "layers": [
+          {"depth": "midground", "instruction": "Use dim slate steel wall panels, overhead beams, and a restrained industrial haze", "feature_ids": ["feature-0"]},
+          {"depth": "foreground", "instruction": "Add pipes, cable trays, warning signs, and stacked metal crates as static set dressing", "feature_ids": ["feature-1"]},
+          {"depth": "details", "instruction": "Use worn concrete slabs, steel plates, and dark seams for the floor and fixed surfaces", "feature_ids": ["feature-2"]}
+        ],
+        "removal_instruction": "Replace the plain interior styling with the described industrial materials"
+      }
+    },
+    {
+      "candidate_id": "miner-t01-f243-d2",
+      "scene": "frozen cavern landscape",
+      "reason": "Independent miner window with cave surfaces and static rock scenery",
+      "source_scene_group": "miner-level429200181-actions1429200277",
+      "source_scene_evidence_sha256": "8bfb5b2d50aff31e95aa9dfe1b9e5f44ade553a3e2b34ad26262723733d997f2",
+      "changes": [
+        ["background", "dark mine cavern backdrop", "far background", "blue-white frozen cavern with distant ice walls", "layered icy void and faceted ridges", "translucent ice and cold mist", "blue-white and slate"],
+        ["static_scenery", "bare rock outcrops and mine decoration", "midground", "icicles, snow-dusted stone, and frozen timber supports", "sharp icicle clusters and angular supports", "ice, packed snow, and frosted wood", "white, cyan, and dark brown"],
+        ["static_surface", "brown mine floor and rock walls", "foreground", "hard-packed snow and blue ice ledges", "faceted ledges with snow caps", "frozen soil, ice, and stone", "white, pale blue, and charcoal" ]
+      ],
+      "background": {
+        "source_environment": "dark mine cavern with brown rock floor, walls, and mining scenery",
+        "layers": [
+          {"depth": "midground", "instruction": "Use a blue-white frozen cavern backdrop with distant faceted ice walls and cold mist", "feature_ids": ["feature-0"]},
+          {"depth": "foreground", "instruction": "Replace mine decoration with icicle clusters, snow-dusted stone, and frosted timber supports", "feature_ids": ["feature-1"]},
+          {"depth": "details", "instruction": "Build the fixed ground and walls from hard-packed snow, blue ice, and dark stone ledges", "feature_ids": ["feature-2"]}
+        ],
+        "removal_instruction": "Remove warm brown mine styling"
+      }
+    },
+    {
+      "candidate_id": "starpilot-t02-f162-d1",
+      "scene": "dry desert atmosphere",
+      "reason": "Independent starpilot window with a distinct moving backdrop and fixed scenery layer",
+      "source_scene_group": "starpilot-level429503199-actions1429503391",
+      "source_scene_evidence_sha256": "471ab139c9d57248f762df9a10fcbc2075dc0abb83e9fa95dbc5f4d4e76a5751",
+      "changes": [
+        ["background", "dark starfield backdrop", "far background", "hazy pale-blue desert sky with a bright sun and distant mesas", "layered atmospheric bands and mesa silhouettes", "dry haze and sandstone", "pale blue, tan, and ochre"],
+        ["static_scenery", "space-like fixed decorative silhouettes", "midground", "sandstone mesas, dry shrubs, and weathered signal poles", "blocky mesa forms and sparse branch silhouettes", "sandstone, dry wood, and oxidized metal", "tan, rust, and muted brown"],
+        ["static_surface", "dark lower backdrop surface", "foreground", "rolling dune bands with cracked clay patches", "sweeping dune ridges and fissured flats", "sun-baked sand and cracked clay", "sand, ochre, and rust" ]
+      ],
+      "background": {
+        "source_environment": "dark space-like backdrop with fixed decorative silhouettes",
+        "layers": [
+          {"depth": "sky", "instruction": "Use a pale blue desert sky, bright sun, and dry atmospheric haze instead of a starfield", "feature_ids": ["feature-0"]},
+          {"depth": "midground", "instruction": "Add layered sandstone mesas, sparse dry shrubs, and weathered signal poles behind the subject", "feature_ids": ["feature-1"]},
+          {"depth": "foreground", "instruction": "Use rolling sand dunes and cracked clay flats as the fixed lower scenery", "feature_ids": ["feature-2"]}
+        ],
+        "removal_instruction": "Remove stars and space-only styling from static scenery"
+      }
+    }
+  ]
+}

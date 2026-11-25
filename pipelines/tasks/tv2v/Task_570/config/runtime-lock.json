@@ -1,0 +1,6 @@
+{
+  "python": "3.10.12",
+  "ffmpeg_sha256": "36d94a605d612e4090d1b8aec889d0c0801c6eafb1593c90f5c0dfd2e2966a45",
+  "ffprobe_sha256": "d4f3ef9c12be756793cad83dd2004d89f49c1c4094053bfbbe7e28925c8fa4fd",
+  "ffmpeg_package": "7:4.4.2-0ubuntu0.22.04.1"
+}

@@ -1,0 +1,230 @@
+{
+  "schema_version": "task488-config/1",
+  "task_id": "Task_488",
+  "task_name": "urban_traffic_flow_nowcasting",
+  "version": "0.3.0",
+  "encoding_frozen": true,
+  "raw_manifest": {
+    "bytes": 41518090,
+    "readback": "PASS",
+    "sha256": "eb7b8e511d2bb17df7efeadfc35af309abc3f1e85e73cb5657af52e80ee3cd55",
+    "uri": "s3://__OMNI_TV2V_BUCKET__/raw/taxonomy/Task_488_urban_traffic_flow_nowcasting_data-pipeline/manifests/eb7b8e511d2bb17df7efeadfc35af309abc3f1e85e73cb5657af52e80ee3cd55.json.gz",
+    "version_id": "DU9lSswNlwE8z2LQ7Jhtd6SithrWBfKr"
+  },
+  "ffmpeg_sha256": "e7e7fb30477f717e6f55f9180a70386c62677ef8a4d4d1a5d948f4098aa3eb99",
+  "source": {
+    "grid": [
+      495,
+      436,
+      8
+    ],
+    "direction_order": [
+      "NE",
+      "SE",
+      "SW",
+      "NW"
+    ],
+    "physical_bin_seconds": 300,
+    "zero_speed_is_valid": true,
+    "release_channel_indices": {
+      "2020": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "2021": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "2022": [
+        0,
+        1,
+        4,
+        5,
+        6,
+        7,
+        2,
+        3
+      ]
+    }
+  },
+  "windows": {
+    "input": 12,
+    "target": 12,
+    "stride": 1,
+    "within_day": true,
+    "exclusion": "any of 24 frames has no nonzero volume across all grid cells and headings"
+  },
+  "rendering": {
+    "width": 1744,
+    "height": 1980,
+    "map_height": 1980,
+    "legend_height": 132,
+    "source_cell_size": 4,
+    "direction_block_size": 2,
+    "quadrants": [
+      [
+        "NW",
+        "NE"
+      ],
+      [
+        "SW",
+        "SE"
+      ]
+    ],
+    "brightness": "0 if volume==0 else 64+isqrt(volume*191*191//255)",
+    "speed_bins": [
+      0,
+      32,
+      64,
+      96,
+      128,
+      160,
+      192,
+      224,
+      256
+    ],
+    "palette": [
+      [
+        255,
+        32,
+        0
+      ],
+      [
+        255,
+        96,
+        0
+      ],
+      [
+        255,
+        192,
+        0
+      ],
+      [
+        160,
+        255,
+        0
+      ],
+      [
+        32,
+        255,
+        16
+      ],
+      [
+        0,
+        255,
+        160
+      ],
+      [
+        32,
+        160,
+        255
+      ],
+      [
+        144,
+        64,
+        255
+      ]
+    ],
+    "rgb_quantization": "(palette*brightness+127)//255",
+    "per_window_normalization": false,
+    "model_visible_fixed_legend": true,
+    "legend_location": "reference/traffic_legend.png"
+  },
+  "media": {
+    "fps": 1,
+    "frames_each": 12,
+    "codec": "libx264",
+    "crf": 12,
+    "preset": "medium",
+    "pixel_format": "yuv420p",
+    "sws_flags": "neighbor+bitexact",
+    "threads": 1,
+    "keyint": 12,
+    "bframes": 0
+  },
+  "split": {
+    "heldout_city": "BERLIN",
+    "date_grouping": true,
+    "overlapping_release_cities_training": [
+      "ISTANBUL",
+      "MOSCOW"
+    ],
+    "reason": "2020/2021 repeat physical observations with shifted time labels; these shared cities cannot span train/validation; BERLIN stays fully test",
+    "date_component_rule": "union city/date groups sharing any exact normalized active observation frame; non-forced components use SHA256 date split of earliest member date"
+  },
+  "review": {
+    "gate_b_count": 8,
+    "gate_c_count": 8,
+    "evaluator_login": "human-reviewer",
+    "selection_version": "owner-retained-five-plus-three-visible-supplements-2026-09-08",
+    "ordinals": [
+      657722,
+      382366,
+      342523,
+      499426,
+      421635,
+      304893,
+      422996,
+      636075
+    ]
+  },
+  "audit_limits": {
+    "whole_frame_rgb_mae": 3,
+    "minimum_speed_bin_accuracy": 0.999,
+    "active_rgb_mae": 3,
+    "brightness_mae": 4,
+    "inactive_rgb_max": 12
+  },
+  "expected_eligible_count": 684621,
+  "population_role": "all-offered-compatible-HERE-2020-2021-2022-source-days",
+  "full_population_frozen": true,
+  "full_candidate_count": 818320,
+  "pilot_raw_manifest": {
+    "bytes": 1552731,
+    "readback": "PASS",
+    "sha256": "75b37ca28caad7b739a30c0bf722b6b57f1dc4d93277d194e371d54da42dabe2",
+    "uri": "s3://__OMNI_TV2V_BUCKET__/raw/taxonomy/Task_488_urban_traffic_flow_nowcasting_data-pipeline/manifests/75b37ca28caad7b739a30c0bf722b6b57f1dc4d93277d194e371d54da42dabe2.json",
+    "version_id": "PhoB2URn08941Scr7yKtPTEs89CGvezP"
+  },
+  "full_source_days": 3088,
+  "full_source_plan_sha256": "75cdaee9556796310f644574d0db72ccc1b8ca252cffdf2b751265501466b426",
+  "day_audit_ledger": {
+    "uri": "s3://__OMNI_TV2V_BUCKET__/raw/taxonomy/Task_488_urban_traffic_flow_nowcasting_data-pipeline/manifests/day-audits/b1c9f806747b3e7bd3909d2be5cc2ddf089e6fe92252567c22f5cfce6c892f59.jsonl.gz",
+    "version_id": "qrUkzErWziao3x2yZ3KSQG9Bd3ggYMzS",
+    "bytes": 12008444,
+    "sha256": "b1c9f806747b3e7bd3909d2be5cc2ddf089e6fe92252567c22f5cfce6c892f59",
+    "readback": "PASS"
+  },
+  "deduplication": {
+    "version": "sha256-of-24-normalized-frame-digests-v1",
+    "release_preference": [
+      2021,
+      2022,
+      2020
+    ],
+    "exact_full_sequence_only": true,
+    "retain_nonidentical_sequences": true
+  },
+  "bootstrap_2021_day_audit_ledger": {
+    "uri": "s3://__OMNI_TV2V_BUCKET__/raw/taxonomy/Task_488_urban_traffic_flow_nowcasting_data-pipeline/manifests/day-audits/b1c9f806747b3e7bd3909d2be5cc2ddf089e6fe92252567c22f5cfce6c892f59.jsonl.gz",
+    "version_id": "qrUkzErWziao3x2yZ3KSQG9Bd3ggYMzS",
+    "bytes": 12008444,
+    "sha256": "b1c9f806747b3e7bd3909d2be5cc2ddf089e6fe92252567c22f5cfce6c892f59",
+    "readback": "PASS"
+  },
+  "all_release_source_plan_sha256": "14485ce93c9ad5a006715ed3d9759272eb82746c7214b815f85cf88c0f64e1ac",
+  "quality_excluded_count": 2040,
+  "exact_duplicate_count": 131659
+}

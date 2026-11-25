@@ -1,0 +1,159 @@
+{
+  "status": "FROZEN_AFTER_FULL_PIXEL_CENSUS",
+  "task_id": "Task_493",
+  "public_inventory_sha256": "772bf6eb809d0f6c052247b6ba33ca7787e5d1d843cb198f0ee464dad998fa8d",
+  "raw_manifest": {
+    "key": "raw/taxonomy/Task_493_hmi_vector_magnetic_field_to_aia_171_euv_translation_data-pipeline/_audit/20260908/census/800de5373e62228e-raw-manifest.jsonl.gz",
+    "version_id": "l0lDZ6CbHl1uzzcRfIx65s9gMWZCF0Yd",
+    "sha256": "800de5373e62228e70b5bc86813b2f9374551062fa3ade7dd43313155c88b6c7",
+    "bytes": 21059845,
+    "full_readback_verified": true,
+    "created": true
+  },
+  "candidate_index": {
+    "key": "raw/taxonomy/Task_493_hmi_vector_magnetic_field_to_aia_171_euv_translation_data-pipeline/_audit/20260908/census/79b64b9c7cdf919a-candidate-index.json.gz",
+    "version_id": "SBC8rIFwkS05JPpGD4p6FYfI58qoxfUW",
+    "sha256": "79b64b9c7cdf919afa1eb9fe17b91b66938408c7dc96718eb8567e09225ba172",
+    "bytes": 5917057,
+    "full_readback_verified": true,
+    "created": true
+  },
+  "source_census_manifest": {
+    "key": "raw/taxonomy/Task_493_hmi_vector_magnetic_field_to_aia_171_euv_translation_data-pipeline/_audit/20260908/census/61ee61ce7132e2a0-source-census-manifest.jsonl.gz",
+    "version_id": "GzUCaw.wSfbu4c.hQMDSI8Ryjd9E3nC0",
+    "sha256": "61ee61ce7132e2a081beb7ebffdd63d7e3494bfb4e1b8947e0ea9f50aa9edbfd",
+    "bytes": 22301623,
+    "full_readback_verified": true,
+    "created": true
+  },
+  "census_report": {
+    "key": "raw/taxonomy/Task_493_hmi_vector_magnetic_field_to_aia_171_euv_translation_data-pipeline/_audit/20260908/census/ec3f0794c8a7bef7-census-report.json",
+    "version_id": "hvvTS3pffkFJM06Y0bIlw4bMhso_1k88",
+    "sha256": "ec3f0794c8a7bef70637ac2e547b5f18746f6ccea6f1a7c672b4db1478f63416",
+    "bytes": 23396,
+    "full_readback_verified": true,
+    "created": true
+  },
+  "metadata_census": {
+    "key": "raw/taxonomy/Task_493_hmi_vector_magnetic_field_to_aia_171_euv_translation_data-pipeline/_audit/20260908/census/ad972199991ae564-metadata-census.json",
+    "version_id": "Rf_zOGVntRyTIDF9yI0XT.MHt77FP78G",
+    "sha256": "ad972199991ae5644d7796c04673b297976b7dd90a53c50cfa6a548763d53d0a",
+    "bytes": 69212,
+    "full_readback_verified": true,
+    "created": true
+  },
+  "wavelength_audit": {
+    "key": "raw/taxonomy/Task_493_hmi_vector_magnetic_field_to_aia_171_euv_translation_data-pipeline/_audit/20260908/census/7aa85e04d61affc9-wavelength-audit.json",
+    "version_id": "_uEw5f2RTW_DPOYx.EQIssPRMIS3.BTn",
+    "sha256": "7aa85e04d61affc96d59bac682b1281c2a38a5b5b268119c33940c666675e612",
+    "bytes": 6683,
+    "full_readback_verified": true,
+    "created": true
+  },
+  "timestamp_equivalence": {
+    "key": "raw/taxonomy/Task_493_hmi_vector_magnetic_field_to_aia_171_euv_translation_data-pipeline/_audit/20260908/census/af9670827e20a4b2-time-normalization-equivalence.json",
+    "version_id": "C9zymgsI3YF5i0HIHsqba7hEeMRRtdks",
+    "sha256": "af9670827e20a4b26d4bb9e12fb78e913754338319fc335067417166a016f290",
+    "bytes": 14823,
+    "full_readback_verified": true,
+    "created": true
+  },
+  "raw_object_count": 133490,
+  "raw_bytes": 1228159807679,
+  "candidate_count": 4344,
+  "year_counts": [
+    {
+      "year": 2010,
+      "metadata_pairs": 20749,
+      "pre_pixel_windows": 210,
+      "accepted_windows": 210,
+      "rejected_windows": 0
+    },
+    {
+      "year": 2011,
+      "metadata_pairs": 35087,
+      "pre_pixel_windows": 375,
+      "accepted_windows": 375,
+      "rejected_windows": 0
+    },
+    {
+      "year": 2012,
+      "metadata_pairs": 35511,
+      "pre_pixel_windows": 389,
+      "accepted_windows": 389,
+      "rejected_windows": 0
+    },
+    {
+      "year": 2013,
+      "metadata_pairs": 36810,
+      "pre_pixel_windows": 420,
+      "accepted_windows": 420,
+      "rejected_windows": 0
+    },
+    {
+      "year": 2014,
+      "metadata_pairs": 34441,
+      "pre_pixel_windows": 374,
+      "accepted_windows": 374,
+      "rejected_windows": 0
+    },
+    {
+      "year": 2015,
+      "metadata_pairs": 38898,
+      "pre_pixel_windows": 446,
+      "accepted_windows": 446,
+      "rejected_windows": 0
+    },
+    {
+      "year": 2016,
+      "metadata_pairs": 38572,
+      "pre_pixel_windows": 444,
+      "accepted_windows": 444,
+      "rejected_windows": 0
+    },
+    {
+      "year": 2017,
+      "metadata_pairs": 40340,
+      "pre_pixel_windows": 471,
+      "accepted_windows": 471,
+      "rejected_windows": 0
+    },
+    {
+      "year": 2018,
+      "metadata_pairs": 24932,
+      "pre_pixel_windows": 289,
+      "accepted_windows": 289,
+      "rejected_windows": 0
+    },
+    {
+      "year": 2019,
+      "metadata_pairs": 38888,
+      "pre_pixel_windows": 453,
+      "accepted_windows": 453,
+      "rejected_windows": 0
+    },
+    {
+      "year": 2020,
+      "metadata_pairs": 40546,
+      "pre_pixel_windows": 473,
+      "accepted_windows": 473,
+      "rejected_windows": 0
+    }
+  ],
+  "candidate_analysis": {
+    "key": "raw/taxonomy/Task_493_hmi_vector_magnetic_field_to_aia_171_euv_translation_data-pipeline/_audit/20260908/census/1a7164abd4dc1e46-candidate-analysis.json",
+    "version_id": "jZ0ox.6GlD2eslORc8WYgTMhbPUoMfmr",
+    "sha256": "1a7164abd4dc1e468d8fed4761a6d18e620b7aa4864674ae50459d31b9e62032",
+    "bytes": 136341,
+    "full_readback_verified": true,
+    "created": true
+  },
+  "raw_codec_inspection": {
+    "key": "raw/taxonomy/Task_493_hmi_vector_magnetic_field_to_aia_171_euv_translation_data-pipeline/_audit/20260908/census/f238043118bff1e3-raw-codec-inspection.json",
+    "version_id": "OH4q9ct2e..64Esbwxtda7pQ23NBmxyN",
+    "sha256": "f238043118bff1e3737299d6192f767140acfcb29d81b3ae542b529f3ca52bbd",
+    "bytes": 591,
+    "full_readback_verified": true,
+    "created": true
+  }
+}

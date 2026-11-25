@@ -1,0 +1,10 @@
+# Exact Python runtime used for Task_428 Gate B. Procgen itself is installed from
+# the immutable git commit and repository patch recorded in DATA_MANIFEST.md.
+numpy==1.23.5
+gym==0.26.2
+gym3==0.3.3
+filelock==3.20.0
+imageio-ffmpeg==0.3.0
+setuptools==59.6.0
+wheel==0.45.1
+Pillow==10.4.0

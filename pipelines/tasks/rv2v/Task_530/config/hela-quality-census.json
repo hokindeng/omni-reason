@@ -1,0 +1,115 @@
+{
+  "schema": "task530-hela-quality-census/1",
+  "task_id": "Task_530",
+  "status": "SOURCE_PIXEL_CENSUS_COMPLETE_NOT_FULL_OR_GATE_PASS",
+  "policy": {
+    "version": "task530-hela-census/2",
+    "source": "CTC_Fluo-N2DL-HeLa",
+    "source_split": "official-training-only",
+    "one_query_per": "sequence + mother track ID; no sliding windows",
+    "pre_division_frames": 8,
+    "post_division_frames": 16,
+    "recursive_extension": "if possible extend to 8 frames after first descendant division",
+    "maximum_frames": 48,
+    "source_end_policy": "shift a 24-frame window left at sequence end; retain >=8 frames after division",
+    "extended_QC_fallback": "if extension fails pixel QA, try the single base window; never emit both",
+    "minimum_lineage_gray": 60,
+    "minimum_initial_unrelated_centroid_distance_exclusive": 28,
+    "minimum_pairwise_lineage_centroid_distance": 23,
+    "relevant_marker_connected_components": 1,
+    "split_group": "entire source sequence, not random samples or windows",
+    "formal_human_review_inferred": false
+  },
+  "source_ledger_sha256": "30856c8b8a25c50c2f246ed4c01361279ff49cd17230a456498acee272676274",
+  "selection_sha256": "35b2d4abfbb4f9202b2437ed503ae3b328b21bc111c57ab0fe830a9d2209e6a0",
+  "code_sha256": {
+    "scripts/census.py": "93658f53ac2a1df4b330c918841ae759b04ef058197af531ab54e60eaa55c08f",
+    "src/census.py": "b90384dfdcaba2789551473f597dff7263eeb3f5eff45cb7d9b9bc3272727249",
+    "src/source.py": "408bbc630aade176bb7db0f9aaf9abb5b3279f1ff5a4f7e0170072c3ec6c989f",
+    "src/config.py": "e941406d20b79b125677614a81fb6572c79fd5937086a818f61a36f79a94a9fb",
+    "core/io.py": "8d73cb91a46788b2ab1ab4a82f156ecd1f61aa94ba421cedd3a4d1acb9522692"
+  },
+  "base_commit": "525782c77ec7b826b3a82bd9d25dcc4940ac6d26",
+  "working_tree_dirty": true,
+  "summary": {
+    "annotated_parents": 306,
+    "annotation_eligible": 245,
+    "pixel_QC_pass": 112,
+    "pixel_QC_reject": 133,
+    "annotation_rejections": {
+      "insufficient_predivision_lifetime": 38,
+      "incomplete_or_nonbinary_visible_branch": 15,
+      "incomplete_source_or_TRA_window": 8
+    },
+    "pixel_rejection_reasons_overlapping": {
+      "low_lineage_visibility": 72,
+      "ambiguous_initial_query": 17,
+      "severe_lineage_circle_overlap": 73,
+      "disconnected_relevant_TRA_marker": 3,
+      "rounded_centroid_outside_official_marker": 1
+    },
+    "unique_windows_passing": 68,
+    "recursive_queries_passing": 9,
+    "source_frame_pairs_in_passing_queries": 2877
+  },
+  "sequences": [
+    {
+      "annotated_parents": 94,
+      "annotation_eligible": 78,
+      "pixel_QC_pass": 34,
+      "pixel_QC_reject": 44,
+      "annotation_rejections": {
+        "insufficient_predivision_lifetime": 7,
+        "incomplete_or_nonbinary_visible_branch": 2,
+        "incomplete_source_or_TRA_window": 7
+      },
+      "pixel_rejection_reasons_overlapping": {
+        "low_lineage_visibility": 25,
+        "ambiguous_initial_query": 7,
+        "severe_lineage_circle_overlap": 21,
+        "disconnected_relevant_TRA_marker": 2
+      },
+      "unique_windows_passing": 25,
+      "recursive_queries_passing": 2,
+      "source_frame_pairs_in_passing_queries": 859,
+      "sequence": "01",
+      "audited_source_frame_pairs": 92,
+      "tracks": 265
+    },
+    {
+      "annotated_parents": 212,
+      "annotation_eligible": 167,
+      "pixel_QC_pass": 78,
+      "pixel_QC_reject": 89,
+      "annotation_rejections": {
+        "insufficient_predivision_lifetime": 31,
+        "incomplete_or_nonbinary_visible_branch": 13,
+        "incomplete_source_or_TRA_window": 1
+      },
+      "pixel_rejection_reasons_overlapping": {
+        "low_lineage_visibility": 47,
+        "severe_lineage_circle_overlap": 52,
+        "disconnected_relevant_TRA_marker": 1,
+        "rounded_centroid_outside_official_marker": 1,
+        "ambiguous_initial_query": 10
+      },
+      "unique_windows_passing": 43,
+      "recursive_queries_passing": 7,
+      "source_frame_pairs_in_passing_queries": 2018,
+      "sequence": "02",
+      "audited_source_frame_pairs": 92,
+      "tracks": 674
+    }
+  ],
+  "formal_validation_samples": 0,
+  "full_samples_generated": 0,
+  "cloud_writes": 0,
+  "full_source_scope_is_proposal": true,
+  "limitations": [
+    "Technical source-pixel QC only, not human acceptance.",
+    "Do not mix source sequences across downstream splits.",
+    "Two source sequences are not an independent large benchmark.",
+    "Other CTC subsets and TOIAM are not covered by this pixel census.",
+    "No rendered Full videos or encoded-video audits performed here."
+  ]
+}

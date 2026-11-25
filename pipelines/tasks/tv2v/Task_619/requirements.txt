@@ -1,0 +1,7 @@
+boto3>=1.43,<2
+imageio>=2.37,<3
+imageio-ffmpeg>=0.6,<1
+lz4>=4.4,<5
+numpy>=2.3,<3
+Pillow>=12,<13
+sketchgraphs @ git+https://github.com/PrincetonLIPS/SketchGraphs.git@1f27f5f9459926d38318007c71b72697083b2f3c

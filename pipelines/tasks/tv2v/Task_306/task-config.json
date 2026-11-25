@@ -1,0 +1,93 @@
+{
+  "schema_version": "build-tv2v-dataset-task/1",
+  "task": {
+    "id": "Task_306",
+    "slug": "laser_reflection_path_prediction",
+    "modality": "tv2v",
+    "route": "simulation_renderer",
+    "behavior_summary": "After the visible emitter-on event, cumulatively draw the unique analytical laser ray at constant speed through one to six specular reflections, stop at an absorber or boundary, and light the target only on a true hit while preserving every other scene element."
+  },
+  "contract": {
+    "input": "A 32-frame fixed-camera 256x256 top-down procedural scene at 10 FPS; frames 0-7 show an off emitter and frames 8-31 show its indicator on, while the laser beam remains invisible throughout Input.",
+    "reference": "none",
+    "prompt": "The frozen English instruction requests constant-speed cumulative beam propagation, specular reflection, absorption or boundary termination, conditional target activation, and preservation of everything else.",
+    "target": "The same aligned scene and indicator timing, with the ray visible cumulatively from frame 8, reflected by analytical line-segment intersections, terminated by the first absorber/target/boundary intersection, and the target lit from its hit frame onward only for positive cases.",
+    "metadata": "Metadata Contract 1.2 with the exact producing commit; optional records seed, stratum, complete scene layout, every ray segment/reflection point, terminal result, raw-frame digests, target activation frame, and changed-pixel counts.",
+    "evaluation": "Exact package/Metadata/identity reconstruction, unique finite ray tracing, reflection-law error at most 1e-7 degrees, complete media decode, minimum decoded PSNR 30 dB, outside-overlay mean absolute difference at most 0.75, event timing, target state, full distribution, no-overwrite/resume, and complete-playback human review.",
+    "retained_from_input": [
+      "all scene geometry, colors, camera, timing, emitter indicator state, mirrors, absorbers, target position, and background outside the beam/target-light support"
+    ],
+    "transferred_from_reference": [],
+    "reference_required": false,
+    "reference_rationale": "Input visibly contains the complete deterministic geometry and the emitter-on event, so Input plus Prompt uniquely determine the analytical Target behavior.",
+    "target_leakage_control": "Input never shows beam pixels, target activation, reflection order, hit status, path coordinates, or any answer overlay; metadata is audit evidence and is not an additional model-visible input.",
+    "identical_target_policy": "forbid"
+  },
+  "source": {
+    "name": "Task_306 analytical procedural scene generator",
+    "official_url": "https://github.com/hokindeng/omni-reason",
+    "paper_url": "none",
+    "version": "0.2.0",
+    "access_method": "Repository-contained deterministic code; no external or retained per-sample Raw asset.",
+    "license_status": "Verified external-asset status: no external visual asset or recorded media participates; generated primitives are an internal engineering artifact and this record grants no separate commercial or training clearance.",
+    "license_url": "https://github.com/hokindeng/omni-reason",
+    "provenance_status": "Verified and documented provenance: analytical geometry, Pillow primitives, and a pinned imageio-ffmpeg binary; every candidate is reconstructible from its index and seed.",
+    "declared_scale": "10,000 canonical procedural candidates",
+    "eligible_scale": "10,000 deterministically constructed and analytically valid candidates",
+    "split_source": "One deterministic generated population; outcome and difficulty are stratified by candidate index.",
+    "group_key": "metadata.source.sample_id (one unique seed scene per sample)"
+  },
+  "media": {
+    "view": "fixed top-down 2D",
+    "clip_seconds": 3.2,
+    "fps": 10.0,
+    "width": 256,
+    "height": 256,
+    "codec": "libx264_yuv420p_crf0_all_intra_bitexact",
+    "temporal_relationship": "frame-aligned; only beam support and post-hit target illumination may differ"
+  },
+  "sampling": {
+    "smoke_count": 3,
+    "pilot_count": 8,
+    "full_expected_count": 10000,
+    "seed": 306000000,
+    "order": "candidate_index ascending; seed = 306000000 + candidate_index; one candidate maps to one zero-based nine-digit sample ID",
+    "split_names": [
+      "generated"
+    ]
+  },
+  "storage": {
+    "raw_prefix": "s3://__OMNI_TV2V_BUCKET__/raw/taxonomy/Task_306_laser_reflection_path_prediction/procedural-no-assets/",
+    "validation_prefix": "s3://__OMNI_TV2V_BUCKET__/validation/Task_306_laser_reflection_path_prediction/runs/{generation_run_id}/gate-b/",
+    "final_prefix": "s3://__OMNI_TV2V_BUCKET__/final/taxonomy/Task_306_laser_reflection_path_prediction/"
+  },
+  "thresholds": {
+    "max_duration_delta_seconds": 0.0,
+    "max_frame_count_delta": 0,
+    "min_reference_assets": 0,
+    "required_human_review_fraction": 1.0,
+    "negative_fraction": 0.2,
+    "mirror_count_range": [
+      2,
+      8
+    ],
+    "reflection_count_range": [
+      1,
+      6
+    ],
+    "angle_precision_degrees": [
+      15.0,
+      5.0,
+      1.0
+    ],
+    "minimum_decoded_psnr_db": 30.0,
+    "maximum_outside_overlay_mean_abs": 0.75
+  },
+  "gates": {
+    "workflow_name": "engineering-workflow/3.6.0 implementation with engineering-workflow/3.5.0 evidence protocol",
+    "gate_a_policy": "design-record-only",
+    "owner": "human-reviewer",
+    "evaluator": "human-reviewer",
+    "publish_review_mode": "public HTTPS through the authorized task harness"
+  }
+}

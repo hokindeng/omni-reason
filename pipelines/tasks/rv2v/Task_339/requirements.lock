@@ -1,0 +1,9 @@
+# Task 339 full-scope Gate B dependency lock
+python==3.9.25
+ffmpeg==n7.1.5-12-g1fdbca85aa-20260813
+ffmpeg.sha256==6f471a852bb8730bd7ed901aa454ca6ca41400ae65861dcb68644b6be3e2765f
+ffprobe.sha256==e0e56a7dc99d5531936baddd96c53e465be3b52bae346249e7e11a2a3e01a5ab
+numpy==2.3.2
+pyarrow==21.0.0
+rv2v-metadata==1.0
+rv2v-stage==2

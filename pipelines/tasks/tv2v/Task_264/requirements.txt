@@ -1,0 +1,6 @@
+# Task264 uses four frozen teacher virtual environments.
+# Exact package sets, source revisions, and asset hashes are sealed in:
+# DEPENDENCIES.lock.json
+#
+# Do not install a merged environment: RobotSeg, SAM3, URDF projection, and
+# Genesis intentionally remain isolated to preserve the validated ABI set.

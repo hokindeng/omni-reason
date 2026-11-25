@@ -1,0 +1,4 @@
+h5py==3.14.0
+imageio-ffmpeg==0.6.0
+numpy==2.3.2
+Pillow==11.3.0

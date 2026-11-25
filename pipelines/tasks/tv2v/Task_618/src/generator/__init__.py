@@ -1,0 +1,1 @@
+"""Deterministic calibrated-product generator."""

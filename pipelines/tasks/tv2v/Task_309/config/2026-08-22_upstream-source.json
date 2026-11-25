@@ -1,0 +1,90 @@
+{
+  "schema": "task309-upstream-source/1",
+  "observed_at_utc": "2026-08-22T09:34:28Z",
+  "dataset": "VidOR",
+  "publisher_page": "https://xdshang.github.io/docs/vidor.html",
+  "distribution": {
+    "repository": "shangxd/vidor",
+    "url": "https://huggingface.co/datasets/shangxd/vidor",
+    "revision": "ada7e5ceebdeccea3840c98a41e67bf74804b77e",
+    "private": false,
+    "gated": false,
+    "declared_license_tag": "cc-by-sa-4.0"
+  },
+  "included_bytes": 29147736613,
+  "included_objects": [
+    {
+      "name": "training-annotation.zip",
+      "bytes": 150728902,
+      "sha256": "3c4024dfa09c4cbfb3a5cd91768f6fc1ec06c851b1101ebcbc66a7cb9a6d1325",
+      "kind": "annotation"
+    },
+    {
+      "name": "training-video-part1.zip",
+      "bytes": 3602231715,
+      "sha256": "384aef16ab5be7691a3cee3fd5e43757dd85803e1928371f44bab9bf29030dc1",
+      "kind": "video"
+    },
+    {
+      "name": "training-video-part2.zip",
+      "bytes": 3635852964,
+      "sha256": "c69dc59a0b8fe58df4de729fbfb815605f50b72b32f90712e756a45a8c1e21a3",
+      "kind": "video"
+    },
+    {
+      "name": "training-video-part3.zip",
+      "bytes": 3493516581,
+      "sha256": "959eda0e269de1bf79827d22f615a90c66cc59ec369ff64cae63837cd1ec743f",
+      "kind": "video"
+    },
+    {
+      "name": "training-video-part4.zip",
+      "bytes": 3606226538,
+      "sha256": "8b1ea2f402b3929b237ff35e0f03e316e4dc816f6c600ebdf946edafd08a2a17",
+      "kind": "video"
+    },
+    {
+      "name": "training-video-part5.zip",
+      "bytes": 3416530361,
+      "sha256": "94206199a24214390c1a5602249c75d20912512a8869c1e405dd3ca7a69755c3",
+      "kind": "video"
+    },
+    {
+      "name": "training-video-part6.zip",
+      "bytes": 3693821332,
+      "sha256": "8a5776e5bdf14533db25e43be795210637b6b4d6abdb67efa84cf312562d7c91",
+      "kind": "video"
+    },
+    {
+      "name": "training-video-part7.zip",
+      "bytes": 3481183960,
+      "sha256": "1cff42b9cfcb254050ed4c2490f1eab8e2595a383d9a347ad4f4802b9b4eaee0",
+      "kind": "video"
+    },
+    {
+      "name": "training-video-part8.zip",
+      "bytes": 993667473,
+      "sha256": "fbd6ee0a1ee7e8b92ad07b2a486ed7c60b74567625ea34d1ea9b9010b68dfa9b",
+      "kind": "video"
+    },
+    {
+      "name": "validation-annotation.zip",
+      "bytes": 17212872,
+      "sha256": "65a06594c7735d8a0c384144ec2acb2227f715ccac2d03a6dee4a507de201516",
+      "kind": "annotation"
+    },
+    {
+      "name": "validation-video.zip",
+      "bytes": 3056763915,
+      "sha256": "40dd102b43ecd2ed70f2dc38ee08258315e25919d2f1fb8f43bb235740a83a25",
+      "kind": "video"
+    }
+  ],
+  "excluded_repository_objects": [
+    {
+      "name": "ffmpeg-3.3.4.zip",
+      "reason": "publisher tooling, not VidOR source data or annotation authority"
+    }
+  ],
+  "raw_prefix": "s3://__OMNI_TV2V_BUCKET__/raw/taxonomy/Task_309_video_object_relation_annotation_data-pipeline/"
+}

@@ -1,0 +1,72 @@
+{
+  "schema_version": "task453-gate-b-selection/1",
+  "candidate_inventory_sha256": "d2a580fb1a63ed6605c08516beb76c99a1691dc577331c94a40c88e3d52c0864",
+  "selection_policy": "eight-deterministic-risk-strata/1",
+  "selected_count": 8,
+  "selected": [
+    {
+      "risk_case": "shortest_episode",
+      "candidate_index": 16766,
+      "episode_index": 16766,
+      "episode_length": 49,
+      "history_end_step": 15,
+      "pose_change_score": 114.628094
+    },
+    {
+      "risk_case": "longest_episode",
+      "candidate_index": 2929,
+      "episode_index": 2929,
+      "episode_length": 246,
+      "history_end_step": 49,
+      "pose_change_score": 194.270797
+    },
+    {
+      "risk_case": "lowest_pose_change",
+      "candidate_index": 8682,
+      "episode_index": 8682,
+      "episode_length": 115,
+      "history_end_step": 52,
+      "pose_change_score": 5.233657
+    },
+    {
+      "risk_case": "highest_pose_change",
+      "candidate_index": 1574,
+      "episode_index": 1574,
+      "episode_length": 137,
+      "history_end_step": 33,
+      "pose_change_score": 366.403582
+    },
+    {
+      "risk_case": "highest_translation",
+      "candidate_index": 1602,
+      "episode_index": 1602,
+      "episode_length": 137,
+      "history_end_step": 34,
+      "pose_change_score": 356.288318
+    },
+    {
+      "risk_case": "highest_angle",
+      "candidate_index": 1402,
+      "episode_index": 1402,
+      "episode_length": 159,
+      "history_end_step": 61,
+      "pose_change_score": 172.78542
+    },
+    {
+      "risk_case": "earliest_boundary",
+      "candidate_index": 80,
+      "episode_index": 80,
+      "episode_length": 109,
+      "history_end_step": 15,
+      "pose_change_score": 33.753157
+    },
+    {
+      "risk_case": "latest_normalized_boundary",
+      "candidate_index": 16258,
+      "episode_index": 16258,
+      "episode_length": 229,
+      "history_end_step": 203,
+      "pose_change_score": 94.957437
+    }
+  ]
+}

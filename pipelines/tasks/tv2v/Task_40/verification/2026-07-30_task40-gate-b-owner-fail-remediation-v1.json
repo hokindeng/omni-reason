@@ -1,0 +1,39 @@
+{
+  "schema_version": "task40-gate-b-owner-fail-remediation/1.0.0",
+  "workflow": "engineering-workflow/3.5.0",
+  "pull_request_number": 307,
+  "failed_evidence_digest": "114173a6ed40aad06716c1aa04134b5f4e194cab99edf1e72213774afeced5f1",
+  "owner_attestation_digest": "b7956037bef6499c3310c7767b7736f4dfad33bf0c86d3dc378a93b3db097259",
+  "dispositions": [
+    {
+      "sample_id": "Task_40_metamorphic_timelapse_prediction_000000001",
+      "disposition": "exclude_from_candidate_plan",
+      "reason": "Owner-observed edited overlay transition: Input shows WAIT 3 WEEKS and Target changes to SUBSCRIBE FOR MORE.",
+      "source_scope": {
+        "video_id": "\u2728How to Grow Magic Mushrooms\u2728 The Easy Way #fungi #howto #mushroom #mycology #shroomers #timelapse - 005 SPAWN YOUR BOOMBOX 9iucK61sb3s_0001",
+        "start_frame": 0,
+        "input_frame_range": [0, 81],
+        "target_frame_range": [81, 162]
+      }
+    }
+  ],
+  "replacement_review_subset": [
+    "Task_40_metamorphic_timelapse_prediction_000000198",
+    "Task_40_metamorphic_timelapse_prediction_000000199",
+    "Task_40_metamorphic_timelapse_prediction_000000409",
+    "Task_40_metamorphic_timelapse_prediction_000000437",
+    "Task_40_metamorphic_timelapse_prediction_000000616",
+    "Task_40_metamorphic_timelapse_prediction_000000617",
+    "Task_40_metamorphic_timelapse_prediction_000000618",
+    "Task_40_metamorphic_timelapse_prediction_000000962"
+  ],
+  "selection_invariants": {
+    "sample_count": 8,
+    "unique_sample_ids": true,
+    "all_samples_accepted_by_frozen_candidate_plan": true,
+    "failed_samples_absent": true,
+    "preserves_encoded_rejection_boundary_coverage": true,
+    "preserves_generic_and_source_grounded_prompt_coverage": true,
+    "preserves_last_accepted_order_coverage": true
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "schema": "task681-beta-existing-s3-source/1",
+  "status": "VERIFIED",
+  "dataset": "AgiBotWorld-Beta",
+  "source_raw_prefix": "s3://__OMNI_TV2V_BUCKET__/raw/taxonomy/Task_321_language_state_conditioned_multiview_robot_video_continuation_data-pipeline/episodes/",
+  "census": {
+    "bucket": "tv2v-data",
+    "key": "raw/taxonomy/Task_674_robot_manipulation_local_temporal_corruption_restoration_data-pipeline/_preflight/agibot-full-census-sha256-b5e5aa94887a69c66578e246083b356354c6ffc1cde479d8dfff99dc3bc18b0f.jsonl",
+    "version_id": "NCGrd8oAPGSHvkAn3Z2H_1uu_WwF8Lxh",
+    "bytes": 94769975,
+    "sha256": "b5e5aa94887a69c66578e246083b356354c6ffc1cde479d8dfff99dc3bc18b0f"
+  },
+  "source_video_count": 164986,
+  "source_video_bytes": 3527361895567,
+  "stride_frames": 300,
+  "media_contract_window_count": 891595,
+  "selected_source_objects": [
+    {
+      "task_id": 549,
+      "episode_id": 794338,
+      "key": "raw/taxonomy/Task_321_language_state_conditioned_multiview_robot_video_continuation_data-pipeline/episodes/549/794338/videos/head_color.mp4",
+      "version_id": "GLNsicGo5O1epKxjO4ArOinURApeh7Gv",
+      "sha256": "e0a7583b872d08e8a86aba906d7a8e89864e797211b58948ca226ae188d152d8",
+      "bytes": 23864062,
+      "frame_count": 1840
+    },
+    {
+      "task_id": 558,
+      "episode_id": 792737,
+      "key": "raw/taxonomy/Task_321_language_state_conditioned_multiview_robot_video_continuation_data-pipeline/episodes/558/792737/videos/head_color.mp4",
+      "version_id": "RiBHKmYsmS5p5yb9t0._pE7Tgd53sMvT",
+      "sha256": "9af5540bfe69b9a076e7b82d2ddb635df591d01e3b560a18e94bd9323ff1197f",
+      "bytes": 13578062,
+      "frame_count": 1269
+    },
+    {
+      "task_id": 688,
+      "episode_id": 861771,
+      "key": "raw/taxonomy/Task_321_language_state_conditioned_multiview_robot_video_continuation_data-pipeline/episodes/688/861771/videos/head_color.mp4",
+      "version_id": "R_Ls8ykL260Hjo0tQpPjSGcRFPWJ_hPh",
+      "sha256": "d3a2ca8760a2bcaba068820b0a9547c708384163a18774fa309068d4ee38618d",
+      "bytes": 6134286,
+      "frame_count": 782
+    }
+  ]
+}

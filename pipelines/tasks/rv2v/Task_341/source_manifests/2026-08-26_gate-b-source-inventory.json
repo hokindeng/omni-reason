@@ -1,0 +1,164 @@
+{
+  "schema": "task341-droid-source-inventory/2",
+  "dataset": "DROID droid_100/1.0.0 RGB plus droid_raw/1.0.1 physical timestamps",
+  "versioned": true,
+  "objects": [
+    {
+      "kind": "rlds",
+      "local_path": "r2d2_faceblur-train.tfrecord-00000-of-00031",
+      "source_uri": "gs://gresearch/robotics/droid_100/1.0.0/r2d2_faceblur-train.tfrecord-00000-of-00031",
+      "generation": "1710528095074666",
+      "bytes": 27488816,
+      "sha256": "37d04d3586fbde386d14122320d8f7d866b37007ff7a8d96625e72a3994dda70"
+    },
+    {
+      "kind": "rlds",
+      "local_path": "r2d2_faceblur-train.tfrecord-00001-of-00031",
+      "source_uri": "gs://gresearch/robotics/droid_100/1.0.0/r2d2_faceblur-train.tfrecord-00001-of-00031",
+      "generation": "1710528095926443",
+      "bytes": 53215423,
+      "sha256": "52e9f59da4f5739316219a011d0fa611e84d51934868f3947e3947097eaf9e8a"
+    },
+    {
+      "kind": "rlds",
+      "local_path": "r2d2_faceblur-train.tfrecord-00002-of-00031",
+      "source_uri": "gs://gresearch/robotics/droid_100/1.0.0/r2d2_faceblur-train.tfrecord-00002-of-00031",
+      "generation": "1710528096188384",
+      "bytes": 104176382,
+      "sha256": "7621455799c6aed1b770fef5d11909b7deccd225cf459fce0c4741c6296c174c"
+    },
+    {
+      "kind": "raw", "episode_index": 0, "role": "metadata",
+      "local_path": "episode-000/metadata.json",
+      "source_uri": "gs://gresearch/robotics/droid_raw/1.0.1/RAIL/success/2023-04-17/Mon_Apr_17_14:48:05_2023/metadata_RAIL+80edfcb1+2023-04-17-14h-48m-05s.json",
+      "generation": "1710758953741438",
+      "bytes": 1782, "sha256": "5d69d62ee557cc6f902339390118f562f2a02b7e112380b6d58dbe39684a28ca"
+    },
+    {
+      "kind": "raw", "episode_index": 0, "role": "trajectory_h5",
+      "local_path": "episode-000/trajectory.h5",
+      "source_uri": "gs://gresearch/robotics/droid_raw/1.0.1/RAIL/success/2023-04-17/Mon_Apr_17_14:48:05_2023/trajectory.h5",
+      "generation": "1710758953771654",
+      "bytes": 1069889, "sha256": "a78cb687680a9fcc9fa78f7355d00203cd08173a118936d72f306657321ba864"
+    },
+    {
+      "kind": "raw", "episode_index": 1, "role": "metadata",
+      "local_path": "episode-001/metadata.json",
+      "source_uri": "gs://gresearch/robotics/droid_raw/1.0.1/RPL/success/2023-06-05/Mon_Jun__5_20:15:38_2023/metadata_RPL+cb4f6842+2023-06-05-20h-15m-38s.json",
+      "generation": "1710759821908523",
+      "bytes": 1734, "sha256": "de287350df32b38f42ef3aeaecd9e658b1817fe023d4f12664fa81a9719dbc6e"
+    },
+    {
+      "kind": "raw", "episode_index": 1, "role": "trajectory_h5",
+      "local_path": "episode-001/trajectory.h5",
+      "source_uri": "gs://gresearch/robotics/droid_raw/1.0.1/RPL/success/2023-06-05/Mon_Jun__5_20:15:38_2023/trajectory.h5",
+      "generation": "1710759821987319",
+      "bytes": 1559689, "sha256": "a95f0b8be9c97b1996e5c6675f1a6cb00a8e4fc1756edac3a2f51a7c323d9a8d"
+    },
+    {
+      "kind": "raw", "episode_index": 2, "role": "metadata",
+      "local_path": "episode-002/metadata.json",
+      "source_uri": "gs://gresearch/robotics/droid_raw/1.0.1/TRI/success/2023-10-18/Wed_Oct_18_15:39:19_2023/metadata_TRI+52ca9b6a+2023-10-18-15h-39m-19s.json",
+      "generation": "1710760239125148",
+      "bytes": 2020, "sha256": "05c0dc095de56fc7c3e8bfe738041db7d2b42c142e2c881fc973db822f2b1a97"
+    },
+    {
+      "kind": "raw", "episode_index": 2, "role": "trajectory_h5",
+      "local_path": "episode-002/trajectory.h5",
+      "source_uri": "gs://gresearch/robotics/droid_raw/1.0.1/TRI/success/2023-10-18/Wed_Oct_18_15:39:19_2023/trajectory.h5",
+      "generation": "1710760239164999",
+      "bytes": 1020521, "sha256": "6bea3f94200fbbfd7c23b86e43cee14e217f62b0031bbfccb901676674bc1284"
+    },
+    {
+      "kind": "raw", "episode_index": 3, "role": "metadata",
+      "local_path": "episode-003/metadata.json",
+      "source_uri": "gs://gresearch/robotics/droid_raw/1.0.1/RPL/success/2023-06-05/Mon_Jun__5_16:11:49_2023/metadata_RPL+cb4f6842+2023-06-05-16h-11m-49s.json",
+      "generation": "1710759797597123",
+      "bytes": 1733, "sha256": "f8f41ea1547814fab39912969e0c055bb314a535bf9a4cbc5c5a10a3bf0abddf"
+    },
+    {
+      "kind": "raw", "episode_index": 3, "role": "trajectory_h5",
+      "local_path": "episode-003/trajectory.h5",
+      "source_uri": "gs://gresearch/robotics/droid_raw/1.0.1/RPL/success/2023-06-05/Mon_Jun__5_16:11:49_2023/trajectory.h5",
+      "generation": "1710759797666207",
+      "bytes": 1320930, "sha256": "5ce0884c31b3b1c08ed4e12cace21e6b3ac29ae66252a9c2521c3973c3b9e222"
+    },
+    {
+      "kind": "raw", "episode_index": 4, "role": "metadata",
+      "local_path": "episode-004/metadata.json",
+      "source_uri": "gs://gresearch/robotics/droid_raw/1.0.1/TRI/success/2023-09-21/Thu_Sep_21_17:26:41_2023/metadata_TRI+22cb038f+2023-09-21-17h-26m-41s.json",
+      "generation": "1710760159879349",
+      "bytes": 1770, "sha256": "481bc5671f170882a2fac67901b5cfc4b393914dd190dbf0e547169573c21204"
+    },
+    {
+      "kind": "raw", "episode_index": 4, "role": "trajectory_h5",
+      "local_path": "episode-004/trajectory.h5",
+      "source_uri": "gs://gresearch/robotics/droid_raw/1.0.1/TRI/success/2023-09-21/Thu_Sep_21_17:26:41_2023/trajectory.h5",
+      "generation": "1710760159995809",
+      "bytes": 1289730, "sha256": "6239730fa4fb51db9212066a474bfd18f58161a8e564ed55e811bf4040a16a6e"
+    },
+    {
+      "kind": "raw", "episode_index": 7, "role": "metadata",
+      "local_path": "episode-007/metadata.json",
+      "source_uri": "gs://gresearch/robotics/droid_raw/1.0.1/WEIRD/success/2024-01-11/Thu_Jan_11_20:16:02_2024/metadata_WEIRD+b0440f67+2024-01-11-20h-16m-02s.json",
+      "generation": "1710761217129600",
+      "bytes": 1784, "sha256": "fd9f1fde35ea30ad709ab2fd2cf644f2c9e734c7ddc0e55cbf4d94d01a887b94"
+    },
+    {
+      "kind": "raw", "episode_index": 7, "role": "trajectory_h5",
+      "local_path": "episode-007/trajectory.h5",
+      "source_uri": "gs://gresearch/robotics/droid_raw/1.0.1/WEIRD/success/2024-01-11/Thu_Jan_11_20:16:02_2024/trajectory.h5",
+      "generation": "1710761217163059",
+      "bytes": 3319763, "sha256": "6ebcbab8ff380fe48652c8460dd7cd7546867bed48ee176139ed8717ea745c03"
+    },
+    {
+      "kind": "raw", "episode_index": 8, "role": "metadata",
+      "local_path": "episode-008/metadata.json",
+      "source_uri": "gs://gresearch/robotics/droid_raw/1.0.1/AUTOLab/success/2023-10-13/Fri_Oct_13_18:55:06_2023/metadata_AUTOLab+84bd5053+2023-10-13-18h-55m-06s.json",
+      "generation": "1710756612239594",
+      "bytes": 1731, "sha256": "db448aff1188fe96f6caa2448087effa253b52cc2ab58903c27dc7ae49bb8101"
+    },
+    {
+      "kind": "raw", "episode_index": 8, "role": "trajectory_h5",
+      "local_path": "episode-008/trajectory.h5",
+      "source_uri": "gs://gresearch/robotics/droid_raw/1.0.1/AUTOLab/success/2023-10-13/Fri_Oct_13_18:55:06_2023/trajectory.h5",
+      "generation": "1710756612250070",
+      "bytes": 710069, "sha256": "b02dd816af5178ea78d77d59fb073ee6404712c2fecf323f9ab00d0c14fbd3a8"
+    },
+    {
+      "kind": "raw", "episode_index": 10, "role": "metadata",
+      "local_path": "episode-010/metadata.json",
+      "source_uri": "gs://gresearch/robotics/droid_raw/1.0.1/TRI/success/2023-12-05/Tue_Dec__5_10:40:25_2023/metadata_TRI+52ca9b6a+2023-12-05-10h-40m-25s.json",
+      "generation": "1710760641977780",
+      "bytes": 1746, "sha256": "7e7068c735c80a427200d46a134db6bda368343176de5bd90694623bafbf36d9"
+    },
+    {
+      "kind": "raw", "episode_index": 10, "role": "trajectory_h5",
+      "local_path": "episode-010/trajectory.h5",
+      "source_uri": "gs://gresearch/robotics/droid_raw/1.0.1/TRI/success/2023-12-05/Tue_Dec__5_10:40:25_2023/trajectory.h5",
+      "generation": "1710760642009492",
+      "bytes": 2068602, "sha256": "fbdbda4ffcec5ba1b748e5621bb138664fa7d24ba981df817c9abfec14305031"
+    },
+    {
+      "kind": "raw-pilot", "episode_index": 0, "role": "exterior2_mp4",
+      "local_path": "episode-000/exterior2.mp4",
+      "source_uri": "gs://gresearch/robotics/droid_raw/1.0.1/RAIL/success/2023-04-17/Mon_Apr_17_14:48:05_2023/recordings/MP4/24259877.mp4",
+      "generation": "1710758953753507",
+      "bytes": 5192366, "sha256": "eff132c2a33460aa476263b2efc10fd5b36fe8c0a6e9bd00bd9eb3e3736041f0"
+    },
+    {
+      "kind": "raw-pilot", "episode_index": 1, "role": "exterior2_mp4",
+      "local_path": "episode-001/exterior2.mp4",
+      "source_uri": "gs://gresearch/robotics/droid_raw/1.0.1/RPL/success/2023-06-05/Mon_Jun__5_20:15:38_2023/recordings/MP4/25047636.mp4",
+      "generation": "1710759821958901",
+      "bytes": 4515269, "sha256": "b85366e76bb7171191d3ebb1b5eb340ea3aba28ca18a91f12bf3d4ce3edb3153"
+    },
+    {
+      "kind": "raw-pilot", "episode_index": 2, "role": "exterior2_mp4",
+      "local_path": "episode-002/exterior2.mp4",
+      "source_uri": "gs://gresearch/robotics/droid_raw/1.0.1/TRI/success/2023-10-18/Wed_Oct_18_15:39:19_2023/recordings/MP4/29513368.mp4",
+      "generation": "1710760239143118",
+      "bytes": 3076768, "sha256": "e8eaf200a1bee0ba9ddc4bb8f622b4b2778c831c5aa8ad656d3d4a2e7c230732"
+    }
+  ]
+}

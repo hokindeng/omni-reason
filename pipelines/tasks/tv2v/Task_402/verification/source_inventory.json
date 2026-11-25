@@ -1,0 +1,1063 @@
+{
+  "schema_version": "task402-coinve-source-inventory/1",
+  "task_id": "Task_402",
+  "task_name": "compositional_multi_instruction_video_editing",
+  "dataset": "FireCRT/CoinVE-200K",
+  "revision": "7989adca1088928414242c57dd62ce485f740889",
+  "license": "CC BY-NC-SA 4.0",
+  "commercial_use_cleared": false,
+  "metadata": {
+    "path": "metadata_coinve200k.jsonl",
+    "bytes": 181369238,
+    "sha256": "d1f0b643d2c5cc1cfe855351d2642fb1b6c0cb403f5301002111ac8c2246a5a6",
+    "rows": 200916,
+    "selected_rows_sha256": "8b5a77ccaf01090a205d5042a9ae577483d660e2101e39378a4b857a9b30f4d9",
+    "selected_rows_s3": {
+      "uri": "s3://__OMNI_TV2V_BUCKET__/raw/taxonomy/Task_402_compositional_multi_instruction_video_editing_data-pipeline/coinve-200k/7989adca1088928414242c57dd62ce485f740889/gate-b/eligible-v2/selected_metadata.jsonl?versionId=.R6e6MMeHDTG6UYUbbVSiKf9ROws8gKC",
+      "bucket": "tv2v-data",
+      "key": "raw/taxonomy/Task_402_compositional_multi_instruction_video_editing_data-pipeline/coinve-200k/7989adca1088928414242c57dd62ce485f740889/gate-b/eligible-v2/selected_metadata.jsonl",
+      "version_id": ".R6e6MMeHDTG6UYUbbVSiKf9ROws8gKC",
+      "etag": "815802ef6088cdc8f6d07073c27524a2",
+      "size": 8509,
+      "sha256": "8b5a77ccaf01090a205d5042a9ae577483d660e2101e39378a4b857a9b30f4d9",
+      "encryption": "AES256",
+      "owner_tag": "task-owner"
+    }
+  },
+  "archives": {
+    "input": {
+      "path": "src_videos/src_video_069.tar",
+      "bytes": 8209838080,
+      "lfs_sha256": "6351b8e790076d623b31410c8e594ea3f68138482baea60c275a9b17001048ee",
+      "xet_hash": "b618ea2324e9c52f8f112cad0f9f6077b3ffba997fc4ddcb34c541bae8d6a668"
+    },
+    "target": {
+      "path": "tgt_videos/tgt_video_040.tar",
+      "bytes": 14115041280,
+      "lfs_sha256": "ab41b8bbaea07274e8fcfe28769ba2e8f05dc1bc163e5fad28323798264781cf",
+      "xet_hash": "9064b73f1eab256bb25782e450866bf3bcea239c7dda588d36bff448ed6f709e"
+    }
+  },
+  "scope": "gate-b",
+  "selection_policy": "two exact publisher rows for each instruction count 2, 3, 4, and 5",
+  "sample_count": 8,
+  "samples": [
+    {
+      "candidate_index": 7,
+      "metadata_line_number": 8,
+      "metadata_line_sha256": "6bb9988df2817898a89e84ce706726d73ffd2e2130ab84ab52b3afef54a5bd31",
+      "source_video_path": "src_videos/src_video_069/lcqqEToS1Dg_43_17to128.mp4",
+      "edited_video_path": "tgt_videos/tgt_video_040/lcqqEToS1Dg_43_17to128_57a84514.mp4",
+      "instruction": [
+        "Remove the smartphone held in the man's hand.",
+        "Replace the gray and black hoodie worn by the man with a bright red zip-up jacket with white stripes on the sleeves."
+      ],
+      "instruction_operation": [
+        "Remove",
+        "Replace"
+      ],
+      "instruction_object": [
+        "subject",
+        "subject"
+      ],
+      "instruction_mask_video_paths": [
+        "instruction_masks/instruction_masks_008/lcqqEToS1Dg_43_17to128_57a84514/instr_mask_01.mp4",
+        "instruction_masks/instruction_masks_008/lcqqEToS1Dg_43_17to128_57a84514/instr_mask_02.mp4"
+      ],
+      "combined_mask_video_path": "combined_masks/combined_masks_006/lcqqEToS1Dg_43_17to128_57a84514_combined_mask.mp4",
+      "instruction_count": 2,
+      "prompt_sha256": "ab49866ebf1227225c5aaffb9432b58ae5011995820ce7a34941ceb4740feaff",
+      "input": {
+        "logical_path": "src_videos/src_video_069/lcqqEToS1Dg_43_17to128.mp4",
+        "member": {
+          "archive_path": "src_videos/src_video_069.tar",
+          "archive_bytes": 8209838080,
+          "archive_lfs_sha256": "6351b8e790076d623b31410c8e594ea3f68138482baea60c275a9b17001048ee",
+          "archive_xet_hash": "b618ea2324e9c52f8f112cad0f9f6077b3ffba997fc4ddcb34c541bae8d6a668",
+          "member_id": "src_videos/src_video_069.tar#4069:lcqqEToS1Dg_43_17to128.mp4@6258738176+1522354",
+          "member_index": 4069,
+          "member_path": "lcqqEToS1Dg_43_17to128.mp4",
+          "header_offset": 6258737664,
+          "data_offset": 6258738176,
+          "size": 1522354,
+          "sha256": "c71584125f5c9104165b187289a7b5ec13323b9088881090bc2eff5e6f2334ea"
+        },
+        "media": {
+          "codec": "mpeg4",
+          "pixel_format": "yuv420p",
+          "width": 1920,
+          "height": 1080,
+          "avg_frame_rate": "2997/100",
+          "num_frames": 90,
+          "stream_duration": "3.003003",
+          "format_duration": "3.003003",
+          "timeline_sha256": "19d19e7ee695ac5b3d79fac60f9b24e2018077d39270a413d66673ed546f65e0",
+          "sha256": "c71584125f5c9104165b187289a7b5ec13323b9088881090bc2eff5e6f2334ea",
+          "size": 1522354,
+          "full_decode": "PASS"
+        },
+        "raw_s3": {
+          "uri": "s3://__OMNI_TV2V_BUCKET__/raw/taxonomy/Task_402_compositional_multi_instruction_video_editing_data-pipeline/coinve-200k/7989adca1088928414242c57dd62ce485f740889/gate-b/eligible-v2/src_videos/src_video_069/lcqqEToS1Dg_43_17to128.mp4?versionId=hlQ0CZOBNlLPCqP6bXWPflDIMrHfc_Kc",
+          "bucket": "tv2v-data",
+          "key": "raw/taxonomy/Task_402_compositional_multi_instruction_video_editing_data-pipeline/coinve-200k/7989adca1088928414242c57dd62ce485f740889/gate-b/eligible-v2/src_videos/src_video_069/lcqqEToS1Dg_43_17to128.mp4",
+          "version_id": "hlQ0CZOBNlLPCqP6bXWPflDIMrHfc_Kc",
+          "etag": "b65fc4710c2fec0da7fe96f448802696",
+          "size": 1522354,
+          "sha256": "c71584125f5c9104165b187289a7b5ec13323b9088881090bc2eff5e6f2334ea",
+          "encryption": "AES256",
+          "owner_tag": "task-owner"
+        }
+      },
+      "target": {
+        "logical_path": "tgt_videos/tgt_video_040/lcqqEToS1Dg_43_17to128_57a84514.mp4",
+        "member": {
+          "archive_path": "tgt_videos/tgt_video_040.tar",
+          "archive_bytes": 14115041280,
+          "archive_lfs_sha256": "ab41b8bbaea07274e8fcfe28769ba2e8f05dc1bc163e5fad28323798264781cf",
+          "archive_xet_hash": "9064b73f1eab256bb25782e450866bf3bcea239c7dda588d36bff448ed6f709e",
+          "member_id": "tgt_videos/tgt_video_040.tar#7685:lcqqEToS1Dg_43_17to128_57a84514.mp4@10930259456+1256951",
+          "member_index": 7685,
+          "member_path": "lcqqEToS1Dg_43_17to128_57a84514.mp4",
+          "header_offset": 10930258944,
+          "data_offset": 10930259456,
+          "size": 1256951,
+          "sha256": "538ba295c07721fffa7b6db2547c90998d63029be2e441c449cc0997cb1c8b7a"
+        },
+        "media": {
+          "codec": "h264",
+          "pixel_format": "yuv420p",
+          "width": 1920,
+          "height": 1080,
+          "avg_frame_rate": "2997/100",
+          "num_frames": 90,
+          "stream_duration": "3.003003",
+          "format_duration": "3.003003",
+          "timeline_sha256": "19d19e7ee695ac5b3d79fac60f9b24e2018077d39270a413d66673ed546f65e0",
+          "sha256": "538ba295c07721fffa7b6db2547c90998d63029be2e441c449cc0997cb1c8b7a",
+          "size": 1256951,
+          "full_decode": "PASS"
+        },
+        "raw_s3": {
+          "uri": "s3://__OMNI_TV2V_BUCKET__/raw/taxonomy/Task_402_compositional_multi_instruction_video_editing_data-pipeline/coinve-200k/7989adca1088928414242c57dd62ce485f740889/gate-b/eligible-v2/tgt_videos/tgt_video_040/lcqqEToS1Dg_43_17to128_57a84514.mp4?versionId=D8RyrYCB7M7lHE7lWCOtvkPOJsgIpsiO",
+          "bucket": "tv2v-data",
+          "key": "raw/taxonomy/Task_402_compositional_multi_instruction_video_editing_data-pipeline/coinve-200k/7989adca1088928414242c57dd62ce485f740889/gate-b/eligible-v2/tgt_videos/tgt_video_040/lcqqEToS1Dg_43_17to128_57a84514.mp4",
+          "version_id": "D8RyrYCB7M7lHE7lWCOtvkPOJsgIpsiO",
+          "etag": "f613440f80b1866fe31f34c4b0880be1",
+          "size": 1256951,
+          "sha256": "538ba295c07721fffa7b6db2547c90998d63029be2e441c449cc0997cb1c8b7a",
+          "encryption": "AES256",
+          "owner_tag": "task-owner"
+        }
+      },
+      "pair_validation": {
+        "same_metadata_row": true,
+        "publisher_target_not_generated": true,
+        "native_full_media_copied": true,
+        "native_minimum_81_frames": true,
+        "frame_count_equal": true,
+        "timeline_equal": true,
+        "geometry_equal": true,
+        "no_reference": true,
+        "no_transcode": true,
+        "no_interpolation": true,
+        "no_repeated_frame_padding": true
+      }
+    },
+    {
+      "candidate_index": 45,
+      "metadata_line_number": 46,
+      "metadata_line_sha256": "65977e22f31db290c95611cc23584e3fe547b01e006a22085c46c41229c37e19",
+      "source_video_path": "src_videos/src_video_069/-zgm0q9x4WQ_17_16to134.mp4",
+      "edited_video_path": "tgt_videos/tgt_video_040/-zgm0q9x4WQ_17_16to134_9f637b6b.mp4",
+      "instruction": [
+        "Add a white sheep standing in the green grass field to the left of the man.",
+        "Remove the black pen held in the man's hand.",
+        "Replace the brown shirt worn by the man with a bright blue button-down shirt."
+      ],
+      "instruction_operation": [
+        "Add",
+        "Remove",
+        "Replace"
+      ],
+      "instruction_object": [
+        "subject",
+        "object",
+        "subject"
+      ],
+      "instruction_mask_video_paths": [
+        "instruction_masks/instruction_masks_008/-zgm0q9x4WQ_17_16to134_9f637b6b/instr_mask_01.mp4",
+        "instruction_masks/instruction_masks_008/-zgm0q9x4WQ_17_16to134_9f637b6b/instr_mask_02.mp4",
+        "instruction_masks/instruction_masks_008/-zgm0q9x4WQ_17_16to134_9f637b6b/instr_mask_03.mp4"
+      ],
+      "combined_mask_video_path": "combined_masks/combined_masks_006/-zgm0q9x4WQ_17_16to134_9f637b6b_combined_mask.mp4",
+      "instruction_count": 3,
+      "prompt_sha256": "5f349c2365266d349cdb9688cb73c5c26bfbf17f3e7c08187af6f2de7cc80800",
+      "input": {
+        "logical_path": "src_videos/src_video_069/-zgm0q9x4WQ_17_16to134.mp4",
+        "member": {
+          "archive_path": "src_videos/src_video_069.tar",
+          "archive_bytes": 8209838080,
+          "archive_lfs_sha256": "6351b8e790076d623b31410c8e594ea3f68138482baea60c275a9b17001048ee",
+          "archive_xet_hash": "b618ea2324e9c52f8f112cad0f9f6077b3ffba997fc4ddcb34c541bae8d6a668",
+          "member_id": "src_videos/src_video_069.tar#71:-zgm0q9x4WQ_17_16to134.mp4@108025344+1664459",
+          "member_index": 71,
+          "member_path": "-zgm0q9x4WQ_17_16to134.mp4",
+          "header_offset": 108024832,
+          "data_offset": 108025344,
+          "size": 1664459,
+          "sha256": "4152740f86c635e8be7b76abb8d9e9460c5310e12a2c2653136c05754e2f3b9b"
+        },
+        "media": {
+          "codec": "mpeg4",
+          "pixel_format": "yuv420p",
+          "width": 1920,
+          "height": 1080,
+          "avg_frame_rate": "25/1",
+          "num_frames": 97,
+          "stream_duration": "3.880000",
+          "format_duration": "3.880000",
+          "timeline_sha256": "badeb2cabcaeb6e4738d28acb73a18971029a5f597a0570f6532d90e4fd00866",
+          "sha256": "4152740f86c635e8be7b76abb8d9e9460c5310e12a2c2653136c05754e2f3b9b",
+          "size": 1664459,
+          "full_decode": "PASS"
+        },
+        "raw_s3": {
+          "uri": "s3://__OMNI_TV2V_BUCKET__/raw/taxonomy/Task_402_compositional_multi_instruction_video_editing_data-pipeline/coinve-200k/7989adca1088928414242c57dd62ce485f740889/gate-b/eligible-v2/src_videos/src_video_069/-zgm0q9x4WQ_17_16to134.mp4?versionId=B9swX3dJ0SiPf8jbIxIiQZ6uFgArK6NW",
+          "bucket": "tv2v-data",
+          "key": "raw/taxonomy/Task_402_compositional_multi_instruction_video_editing_data-pipeline/coinve-200k/7989adca1088928414242c57dd62ce485f740889/gate-b/eligible-v2/src_videos/src_video_069/-zgm0q9x4WQ_17_16to134.mp4",
+          "version_id": "B9swX3dJ0SiPf8jbIxIiQZ6uFgArK6NW",
+          "etag": "d7973c43b23d616f6f13c7187cc79af4",
+          "size": 1664459,
+          "sha256": "4152740f86c635e8be7b76abb8d9e9460c5310e12a2c2653136c05754e2f3b9b",
+          "encryption": "AES256",
+          "owner_tag": "task-owner"
+        }
+      },
+      "target": {
+        "logical_path": "tgt_videos/tgt_video_040/-zgm0q9x4WQ_17_16to134_9f637b6b.mp4",
+        "member": {
+          "archive_path": "tgt_videos/tgt_video_040.tar",
+          "archive_bytes": 14115041280,
+          "archive_lfs_sha256": "ab41b8bbaea07274e8fcfe28769ba2e8f05dc1bc163e5fad28323798264781cf",
+          "archive_xet_hash": "9064b73f1eab256bb25782e450866bf3bcea239c7dda588d36bff448ed6f709e",
+          "member_id": "tgt_videos/tgt_video_040.tar#132:-zgm0q9x4WQ_17_16to134_9f637b6b.mp4@189433344+1549106",
+          "member_index": 132,
+          "member_path": "-zgm0q9x4WQ_17_16to134_9f637b6b.mp4",
+          "header_offset": 189432832,
+          "data_offset": 189433344,
+          "size": 1549106,
+          "sha256": "919a24423990d5b8f216b3246015ef93590ebebec881bfda785f30441986fa41"
+        },
+        "media": {
+          "codec": "h264",
+          "pixel_format": "yuv420p",
+          "width": 1920,
+          "height": 1080,
+          "avg_frame_rate": "25/1",
+          "num_frames": 97,
+          "stream_duration": "3.880000",
+          "format_duration": "3.880000",
+          "timeline_sha256": "badeb2cabcaeb6e4738d28acb73a18971029a5f597a0570f6532d90e4fd00866",
+          "sha256": "919a24423990d5b8f216b3246015ef93590ebebec881bfda785f30441986fa41",
+          "size": 1549106,
+          "full_decode": "PASS"
+        },
+        "raw_s3": {
+          "uri": "s3://__OMNI_TV2V_BUCKET__/raw/taxonomy/Task_402_compositional_multi_instruction_video_editing_data-pipeline/coinve-200k/7989adca1088928414242c57dd62ce485f740889/gate-b/eligible-v2/tgt_videos/tgt_video_040/-zgm0q9x4WQ_17_16to134_9f637b6b.mp4?versionId=BsXped3r5LYs5Y7VZiR6sMw2xbcXy6G0",
+          "bucket": "tv2v-data",
+          "key": "raw/taxonomy/Task_402_compositional_multi_instruction_video_editing_data-pipeline/coinve-200k/7989adca1088928414242c57dd62ce485f740889/gate-b/eligible-v2/tgt_videos/tgt_video_040/-zgm0q9x4WQ_17_16to134_9f637b6b.mp4",
+          "version_id": "BsXped3r5LYs5Y7VZiR6sMw2xbcXy6G0",
+          "etag": "dc6f0b7be1396160d0d57a9eb31ecafd",
+          "size": 1549106,
+          "sha256": "919a24423990d5b8f216b3246015ef93590ebebec881bfda785f30441986fa41",
+          "encryption": "AES256",
+          "owner_tag": "task-owner"
+        }
+      },
+      "pair_validation": {
+        "same_metadata_row": true,
+        "publisher_target_not_generated": true,
+        "native_full_media_copied": true,
+        "native_minimum_81_frames": true,
+        "frame_count_equal": true,
+        "timeline_equal": true,
+        "geometry_equal": true,
+        "no_reference": true,
+        "no_transcode": true,
+        "no_interpolation": true,
+        "no_repeated_frame_padding": true
+      }
+    },
+    {
+      "candidate_index": 58,
+      "metadata_line_number": 59,
+      "metadata_line_sha256": "c9343ec7104ba863e328056688a92d54971212d429fcdb8c6600f6351a172df8",
+      "source_video_path": "src_videos/src_video_069/vFw2jgqoRjE_40_17to128.mp4",
+      "edited_video_path": "tgt_videos/tgt_video_040/vFw2jgqoRjE_40_17to128_7699de09.mp4",
+      "instruction": [
+        "Restyle the entire prepared meal (baked potato with toppings) centered on the plate into cel-shaded anime.",
+        "Add a red napkin ring at the metal fork tines visible in the bottom left corner.",
+        "Remove the clear glass of water located in the upper left background.",
+        "Replace the large white round plate holding the meal with a rustic brown wooden cutting board."
+      ],
+      "instruction_operation": [
+        "Stylize",
+        "Add",
+        "Remove",
+        "Replace"
+      ],
+      "instruction_object": [
+        "subject",
+        "object",
+        "background",
+        "object"
+      ],
+      "instruction_mask_video_paths": [
+        "instruction_masks/instruction_masks_007/vFw2jgqoRjE_40_17to128_7699de09/instr_mask_01.mp4",
+        "instruction_masks/instruction_masks_007/vFw2jgqoRjE_40_17to128_7699de09/instr_mask_02.mp4",
+        "instruction_masks/instruction_masks_007/vFw2jgqoRjE_40_17to128_7699de09/instr_mask_03.mp4",
+        "instruction_masks/instruction_masks_007/vFw2jgqoRjE_40_17to128_7699de09/instr_mask_04.mp4"
+      ],
+      "combined_mask_video_path": "combined_masks/combined_masks_004/vFw2jgqoRjE_40_17to128_7699de09_combined_mask.mp4",
+      "instruction_count": 4,
+      "prompt_sha256": "2c4bd44faa86f3e2eeea3e12c7ddb1e10a540ac2009d5d8b34b3d182843a28b0",
+      "input": {
+        "logical_path": "src_videos/src_video_069/vFw2jgqoRjE_40_17to128.mp4",
+        "member": {
+          "archive_path": "src_videos/src_video_069.tar",
+          "archive_bytes": 8209838080,
+          "archive_lfs_sha256": "6351b8e790076d623b31410c8e594ea3f68138482baea60c275a9b17001048ee",
+          "archive_xet_hash": "b618ea2324e9c52f8f112cad0f9f6077b3ffba997fc4ddcb34c541bae8d6a668",
+          "member_id": "src_videos/src_video_069.tar#4947:vFw2jgqoRjE_40_17to128.mp4@7561610240+1426126",
+          "member_index": 4947,
+          "member_path": "vFw2jgqoRjE_40_17to128.mp4",
+          "header_offset": 7561609728,
+          "data_offset": 7561610240,
+          "size": 1426126,
+          "sha256": "9869318b43081fc5bf0667a41791d83c84b56718f70e35d4de876b6b534da1da"
+        },
+        "media": {
+          "codec": "mpeg4",
+          "pixel_format": "yuv420p",
+          "width": 1920,
+          "height": 1080,
+          "avg_frame_rate": "25/1",
+          "num_frames": 90,
+          "stream_duration": "3.600000",
+          "format_duration": "3.600000",
+          "timeline_sha256": "2b4958d186fb8a92b8babd35378175440d5fb993645b376f8980cc409c43eb38",
+          "sha256": "9869318b43081fc5bf0667a41791d83c84b56718f70e35d4de876b6b534da1da",
+          "size": 1426126,
+          "full_decode": "PASS"
+        },
+        "raw_s3": {
+          "uri": "s3://__OMNI_TV2V_BUCKET__/raw/taxonomy/Task_402_compositional_multi_instruction_video_editing_data-pipeline/coinve-200k/7989adca1088928414242c57dd62ce485f740889/gate-b/eligible-v2/src_videos/src_video_069/vFw2jgqoRjE_40_17to128.mp4?versionId=mGIsTfJTiX32FWgY_5IEmBQ3MECSEnde",
+          "bucket": "tv2v-data",
+          "key": "raw/taxonomy/Task_402_compositional_multi_instruction_video_editing_data-pipeline/coinve-200k/7989adca1088928414242c57dd62ce485f740889/gate-b/eligible-v2/src_videos/src_video_069/vFw2jgqoRjE_40_17to128.mp4",
+          "version_id": "mGIsTfJTiX32FWgY_5IEmBQ3MECSEnde",
+          "etag": "d1515aef1ea805a6649eed9d4390bed8",
+          "size": 1426126,
+          "sha256": "9869318b43081fc5bf0667a41791d83c84b56718f70e35d4de876b6b534da1da",
+          "encryption": "AES256",
+          "owner_tag": "task-owner"
+        }
+      },
+      "target": {
+        "logical_path": "tgt_videos/tgt_video_040/vFw2jgqoRjE_40_17to128_7699de09.mp4",
+        "member": {
+          "archive_path": "tgt_videos/tgt_video_040.tar",
+          "archive_bytes": 14115041280,
+          "archive_lfs_sha256": "ab41b8bbaea07274e8fcfe28769ba2e8f05dc1bc163e5fad28323798264781cf",
+          "archive_xet_hash": "9064b73f1eab256bb25782e450866bf3bcea239c7dda588d36bff448ed6f709e",
+          "member_id": "tgt_videos/tgt_video_040.tar#9239:vFw2jgqoRjE_40_17to128_7699de09.mp4@13134744064+1261070",
+          "member_index": 9239,
+          "member_path": "vFw2jgqoRjE_40_17to128_7699de09.mp4",
+          "header_offset": 13134743552,
+          "data_offset": 13134744064,
+          "size": 1261070,
+          "sha256": "d68a5838e543dc6d48ac1c7b7d05638481bdbc0af053bd2886c0efd0780555c0"
+        },
+        "media": {
+          "codec": "h264",
+          "pixel_format": "yuv420p",
+          "width": 1920,
+          "height": 1080,
+          "avg_frame_rate": "25/1",
+          "num_frames": 90,
+          "stream_duration": "3.600000",
+          "format_duration": "3.600000",
+          "timeline_sha256": "2b4958d186fb8a92b8babd35378175440d5fb993645b376f8980cc409c43eb38",
+          "sha256": "d68a5838e543dc6d48ac1c7b7d05638481bdbc0af053bd2886c0efd0780555c0",
+          "size": 1261070,
+          "full_decode": "PASS"
+        },
+        "raw_s3": {
+          "uri": "s3://__OMNI_TV2V_BUCKET__/raw/taxonomy/Task_402_compositional_multi_instruction_video_editing_data-pipeline/coinve-200k/7989adca1088928414242c57dd62ce485f740889/gate-b/eligible-v2/tgt_videos/tgt_video_040/vFw2jgqoRjE_40_17to128_7699de09.mp4?versionId=h1DPUeknTKATiPvRx2lHu_ZapgdIRzwZ",
+          "bucket": "tv2v-data",
+          "key": "raw/taxonomy/Task_402_compositional_multi_instruction_video_editing_data-pipeline/coinve-200k/7989adca1088928414242c57dd62ce485f740889/gate-b/eligible-v2/tgt_videos/tgt_video_040/vFw2jgqoRjE_40_17to128_7699de09.mp4",
+          "version_id": "h1DPUeknTKATiPvRx2lHu_ZapgdIRzwZ",
+          "etag": "2194c45048e415da2f1e90900ccfea7c",
+          "size": 1261070,
+          "sha256": "d68a5838e543dc6d48ac1c7b7d05638481bdbc0af053bd2886c0efd0780555c0",
+          "encryption": "AES256",
+          "owner_tag": "task-owner"
+        }
+      },
+      "pair_validation": {
+        "same_metadata_row": true,
+        "publisher_target_not_generated": true,
+        "native_full_media_copied": true,
+        "native_minimum_81_frames": true,
+        "frame_count_equal": true,
+        "timeline_equal": true,
+        "geometry_equal": true,
+        "no_reference": true,
+        "no_transcode": true,
+        "no_interpolation": true,
+        "no_repeated_frame_padding": true
+      }
+    },
+    {
+      "candidate_index": 289,
+      "metadata_line_number": 290,
+      "metadata_line_sha256": "c473ab8edff34846b350e6a99ebecdeb688b5ea8d971d8953ae723a08b3249e7",
+      "source_video_path": "src_videos/src_video_069/z8aZOBNW0DU_13_30to137.mp4",
+      "edited_video_path": "tgt_videos/tgt_video_040/z8aZOBNW0DU_13_30to137_f55de343.mp4",
+      "instruction": [
+        "Add a small black cat sitting on the man's left shoulder.",
+        "Replace the man's black v-neck t-shirt with a bright red polo shirt.",
+        "Remove the laptop on the desk to the left.",
+        "Replace the framed posters on the wall behind the man with a large window showing a sunny beach scene."
+      ],
+      "instruction_operation": [
+        "Add",
+        "Replace",
+        "Remove",
+        "Replace"
+      ],
+      "instruction_object": [
+        "subject",
+        "subject",
+        "object",
+        "background"
+      ],
+      "instruction_mask_video_paths": [
+        "instruction_masks/instruction_masks_007/z8aZOBNW0DU_13_30to137_f55de343/instr_mask_01.mp4",
+        "instruction_masks/instruction_masks_007/z8aZOBNW0DU_13_30to137_f55de343/instr_mask_02.mp4",
+        "instruction_masks/instruction_masks_007/z8aZOBNW0DU_13_30to137_f55de343/instr_mask_03.mp4",
+        "instruction_masks/instruction_masks_007/z8aZOBNW0DU_13_30to137_f55de343/instr_mask_04.mp4"
+      ],
+      "combined_mask_video_path": "combined_masks/combined_masks_006/z8aZOBNW0DU_13_30to137_f55de343_combined_mask.mp4",
+      "instruction_count": 4,
+      "prompt_sha256": "6fb3e3e4dbc8d4ab8a03f2db587a4a210275b2f8ea200ab7f03be06de474c1fe",
+      "input": {
+        "logical_path": "src_videos/src_video_069/z8aZOBNW0DU_13_30to137.mp4",
+        "member": {
+          "archive_path": "src_videos/src_video_069.tar",
+          "archive_bytes": 8209838080,
+          "archive_lfs_sha256": "6351b8e790076d623b31410c8e594ea3f68138482baea60c275a9b17001048ee",
+          "archive_xet_hash": "b618ea2324e9c52f8f112cad0f9f6077b3ffba997fc4ddcb34c541bae8d6a668",
+          "member_id": "src_videos/src_video_069.tar#5299:z8aZOBNW0DU_13_30to137.mp4@8110357504+1696607",
+          "member_index": 5299,
+          "member_path": "z8aZOBNW0DU_13_30to137.mp4",
+          "header_offset": 8110356992,
+          "data_offset": 8110357504,
+          "size": 1696607,
+          "sha256": "f8d871076b8e4bbe1e1b75c6cb77d317656d1b8ed1958c2aeb3f238a1c1bcf97"
+        },
+        "media": {
+          "codec": "mpeg4",
+          "pixel_format": "yuv420p",
+          "width": 1920,
+          "height": 1080,
+          "avg_frame_rate": "2997/100",
+          "num_frames": 86,
+          "stream_duration": "2.869536",
+          "format_duration": "2.869536",
+          "timeline_sha256": "49d49f5e6c82fd2e54cdabdaa8bc07db103a9065a440d18d66e0d03122e31339",
+          "sha256": "f8d871076b8e4bbe1e1b75c6cb77d317656d1b8ed1958c2aeb3f238a1c1bcf97",
+          "size": 1696607,
+          "full_decode": "PASS"
+        },
+        "raw_s3": {
+          "uri": "s3://__OMNI_TV2V_BUCKET__/raw/taxonomy/Task_402_compositional_multi_instruction_video_editing_data-pipeline/coinve-200k/7989adca1088928414242c57dd62ce485f740889/gate-b/eligible-v2/src_videos/src_video_069/z8aZOBNW0DU_13_30to137.mp4?versionId=hba9N30DGWjdMURcMLhK1O8kJjCELZc8",
+          "bucket": "tv2v-data",
+          "key": "raw/taxonomy/Task_402_compositional_multi_instruction_video_editing_data-pipeline/coinve-200k/7989adca1088928414242c57dd62ce485f740889/gate-b/eligible-v2/src_videos/src_video_069/z8aZOBNW0DU_13_30to137.mp4",
+          "version_id": "hba9N30DGWjdMURcMLhK1O8kJjCELZc8",
+          "etag": "9f3f58f30c28bcc6c76ac0a2d816ba96",
+          "size": 1696607,
+          "sha256": "f8d871076b8e4bbe1e1b75c6cb77d317656d1b8ed1958c2aeb3f238a1c1bcf97",
+          "encryption": "AES256",
+          "owner_tag": "task-owner"
+        }
+      },
+      "target": {
+        "logical_path": "tgt_videos/tgt_video_040/z8aZOBNW0DU_13_30to137_f55de343.mp4",
+        "member": {
+          "archive_path": "tgt_videos/tgt_video_040.tar",
+          "archive_bytes": 14115041280,
+          "archive_lfs_sha256": "ab41b8bbaea07274e8fcfe28769ba2e8f05dc1bc163e5fad28323798264781cf",
+          "archive_xet_hash": "9064b73f1eab256bb25782e450866bf3bcea239c7dda588d36bff448ed6f709e",
+          "member_id": "tgt_videos/tgt_video_040.tar#9815:z8aZOBNW0DU_13_30to137_f55de343.mp4@13955051520+1261248",
+          "member_index": 9815,
+          "member_path": "z8aZOBNW0DU_13_30to137_f55de343.mp4",
+          "header_offset": 13955051008,
+          "data_offset": 13955051520,
+          "size": 1261248,
+          "sha256": "2a3a845f6a025be9b5bd83d2565ddc9d936ea7f7b5bc78988f28723f28260740"
+        },
+        "media": {
+          "codec": "h264",
+          "pixel_format": "yuv420p",
+          "width": 1920,
+          "height": 1080,
+          "avg_frame_rate": "2997/100",
+          "num_frames": 86,
+          "stream_duration": "2.869536",
+          "format_duration": "2.869536",
+          "timeline_sha256": "49d49f5e6c82fd2e54cdabdaa8bc07db103a9065a440d18d66e0d03122e31339",
+          "sha256": "2a3a845f6a025be9b5bd83d2565ddc9d936ea7f7b5bc78988f28723f28260740",
+          "size": 1261248,
+          "full_decode": "PASS"
+        },
+        "raw_s3": {
+          "uri": "s3://__OMNI_TV2V_BUCKET__/raw/taxonomy/Task_402_compositional_multi_instruction_video_editing_data-pipeline/coinve-200k/7989adca1088928414242c57dd62ce485f740889/gate-b/eligible-v2/tgt_videos/tgt_video_040/z8aZOBNW0DU_13_30to137_f55de343.mp4?versionId=nL0Kcn2juLCTZSA7FE2lRrXbE8WtP7yH",
+          "bucket": "tv2v-data",
+          "key": "raw/taxonomy/Task_402_compositional_multi_instruction_video_editing_data-pipeline/coinve-200k/7989adca1088928414242c57dd62ce485f740889/gate-b/eligible-v2/tgt_videos/tgt_video_040/z8aZOBNW0DU_13_30to137_f55de343.mp4",
+          "version_id": "nL0Kcn2juLCTZSA7FE2lRrXbE8WtP7yH",
+          "etag": "930d5146142fc71bf6ecad4779c3d83a",
+          "size": 1261248,
+          "sha256": "2a3a845f6a025be9b5bd83d2565ddc9d936ea7f7b5bc78988f28723f28260740",
+          "encryption": "AES256",
+          "owner_tag": "task-owner"
+        }
+      },
+      "pair_validation": {
+        "same_metadata_row": true,
+        "publisher_target_not_generated": true,
+        "native_full_media_copied": true,
+        "native_minimum_81_frames": true,
+        "frame_count_equal": true,
+        "timeline_equal": true,
+        "geometry_equal": true,
+        "no_reference": true,
+        "no_transcode": true,
+        "no_interpolation": true,
+        "no_repeated_frame_padding": true
+      }
+    },
+    {
+      "candidate_index": 1791,
+      "metadata_line_number": 1792,
+      "metadata_line_sha256": "b806224cb62c23f6e2d7af0c044baacb1187b234c4d8fea9eddb2c17c03428a4",
+      "source_video_path": "src_videos/src_video_069/TlvXaIsnPSk_20_0to107.mp4",
+      "edited_video_path": "tgt_videos/tgt_video_040/TlvXaIsnPSk_20_0to107_28c8e75c.mp4",
+      "instruction": [
+        "Replace the man's light blue long-sleeved shirt with a bright red t-shirt.",
+        "Add a white ceramic coffee mug on the desk surface to the right of the laptop.",
+        "Replace the exposed brick wall behind the man with a plain smooth white wall."
+      ],
+      "instruction_operation": [
+        "Replace",
+        "Add",
+        "Replace"
+      ],
+      "instruction_object": [
+        "subject",
+        "object",
+        "background"
+      ],
+      "instruction_mask_video_paths": [
+        "instruction_masks/instruction_masks_007/TlvXaIsnPSk_20_0to107_28c8e75c/instr_mask_01.mp4",
+        "instruction_masks/instruction_masks_007/TlvXaIsnPSk_20_0to107_28c8e75c/instr_mask_02.mp4",
+        "instruction_masks/instruction_masks_007/TlvXaIsnPSk_20_0to107_28c8e75c/instr_mask_03.mp4"
+      ],
+      "combined_mask_video_path": "combined_masks/combined_masks_006/TlvXaIsnPSk_20_0to107_28c8e75c_combined_mask.mp4",
+      "instruction_count": 3,
+      "prompt_sha256": "8a24142372ba0fbb04b3c5d6a937fca99aff82c20ba7b5a2c4078fd22ef8c829",
+      "input": {
+        "logical_path": "src_videos/src_video_069/TlvXaIsnPSk_20_0to107.mp4",
+        "member": {
+          "archive_path": "src_videos/src_video_069.tar",
+          "archive_bytes": 8209838080,
+          "archive_lfs_sha256": "6351b8e790076d623b31410c8e594ea3f68138482baea60c275a9b17001048ee",
+          "archive_xet_hash": "b618ea2324e9c52f8f112cad0f9f6077b3ffba997fc4ddcb34c541bae8d6a668",
+          "member_id": "src_videos/src_video_069.tar#2490:TlvXaIsnPSk_20_0to107.mp4@3839393280+1757224",
+          "member_index": 2490,
+          "member_path": "TlvXaIsnPSk_20_0to107.mp4",
+          "header_offset": 3839392768,
+          "data_offset": 3839393280,
+          "size": 1757224,
+          "sha256": "aa3a7c149dca8763b947c889fef2652db5cd9a07bff4690f7e31965fb717b945"
+        },
+        "media": {
+          "codec": "mpeg4",
+          "pixel_format": "yuv420p",
+          "width": 1920,
+          "height": 1080,
+          "avg_frame_rate": "25/1",
+          "num_frames": 107,
+          "stream_duration": "4.280000",
+          "format_duration": "4.280000",
+          "timeline_sha256": "1c77452add366fd09e5f1aa52f14b873dafb4f10ad1ed19feecc603f5f38341a",
+          "sha256": "aa3a7c149dca8763b947c889fef2652db5cd9a07bff4690f7e31965fb717b945",
+          "size": 1757224,
+          "full_decode": "PASS"
+        },
+        "raw_s3": {
+          "uri": "s3://__OMNI_TV2V_BUCKET__/raw/taxonomy/Task_402_compositional_multi_instruction_video_editing_data-pipeline/coinve-200k/7989adca1088928414242c57dd62ce485f740889/gate-b/eligible-v2/src_videos/src_video_069/TlvXaIsnPSk_20_0to107.mp4?versionId=25jWCHp3e4fmZSvB99z4TYjI_PsoNMQm",
+          "bucket": "tv2v-data",
+          "key": "raw/taxonomy/Task_402_compositional_multi_instruction_video_editing_data-pipeline/coinve-200k/7989adca1088928414242c57dd62ce485f740889/gate-b/eligible-v2/src_videos/src_video_069/TlvXaIsnPSk_20_0to107.mp4",
+          "version_id": "25jWCHp3e4fmZSvB99z4TYjI_PsoNMQm",
+          "etag": "4e1c2a5a73eb15ffd5315ffb14c90b60",
+          "size": 1757224,
+          "sha256": "aa3a7c149dca8763b947c889fef2652db5cd9a07bff4690f7e31965fb717b945",
+          "encryption": "AES256",
+          "owner_tag": "task-owner"
+        }
+      },
+      "target": {
+        "logical_path": "tgt_videos/tgt_video_040/TlvXaIsnPSk_20_0to107_28c8e75c.mp4",
+        "member": {
+          "archive_path": "tgt_videos/tgt_video_040.tar",
+          "archive_bytes": 14115041280,
+          "archive_lfs_sha256": "ab41b8bbaea07274e8fcfe28769ba2e8f05dc1bc163e5fad28323798264781cf",
+          "archive_xet_hash": "9064b73f1eab256bb25782e450866bf3bcea239c7dda588d36bff448ed6f709e",
+          "member_id": "tgt_videos/tgt_video_040.tar#4749:TlvXaIsnPSk_20_0to107_28c8e75c.mp4@6756930560+1316993",
+          "member_index": 4749,
+          "member_path": "TlvXaIsnPSk_20_0to107_28c8e75c.mp4",
+          "header_offset": 6756930048,
+          "data_offset": 6756930560,
+          "size": 1316993,
+          "sha256": "4821fcce04a8258e9f3512d1215b9099c4d6d63c6b4006dabb68b07e44025482"
+        },
+        "media": {
+          "codec": "h264",
+          "pixel_format": "yuv420p",
+          "width": 1920,
+          "height": 1080,
+          "avg_frame_rate": "25/1",
+          "num_frames": 107,
+          "stream_duration": "4.280000",
+          "format_duration": "4.280000",
+          "timeline_sha256": "1c77452add366fd09e5f1aa52f14b873dafb4f10ad1ed19feecc603f5f38341a",
+          "sha256": "4821fcce04a8258e9f3512d1215b9099c4d6d63c6b4006dabb68b07e44025482",
+          "size": 1316993,
+          "full_decode": "PASS"
+        },
+        "raw_s3": {
+          "uri": "s3://__OMNI_TV2V_BUCKET__/raw/taxonomy/Task_402_compositional_multi_instruction_video_editing_data-pipeline/coinve-200k/7989adca1088928414242c57dd62ce485f740889/gate-b/eligible-v2/tgt_videos/tgt_video_040/TlvXaIsnPSk_20_0to107_28c8e75c.mp4?versionId=VYpAme7zPFXUDKyFJc_ZPck3ZcRTy4BP",
+          "bucket": "tv2v-data",
+          "key": "raw/taxonomy/Task_402_compositional_multi_instruction_video_editing_data-pipeline/coinve-200k/7989adca1088928414242c57dd62ce485f740889/gate-b/eligible-v2/tgt_videos/tgt_video_040/TlvXaIsnPSk_20_0to107_28c8e75c.mp4",
+          "version_id": "VYpAme7zPFXUDKyFJc_ZPck3ZcRTy4BP",
+          "etag": "bdaa8ac1951fcd73c19b762c9efd500f",
+          "size": 1316993,
+          "sha256": "4821fcce04a8258e9f3512d1215b9099c4d6d63c6b4006dabb68b07e44025482",
+          "encryption": "AES256",
+          "owner_tag": "task-owner"
+        }
+      },
+      "pair_validation": {
+        "same_metadata_row": true,
+        "publisher_target_not_generated": true,
+        "native_full_media_copied": true,
+        "native_minimum_81_frames": true,
+        "frame_count_equal": true,
+        "timeline_equal": true,
+        "geometry_equal": true,
+        "no_reference": true,
+        "no_transcode": true,
+        "no_interpolation": true,
+        "no_repeated_frame_padding": true
+      }
+    },
+    {
+      "candidate_index": 3669,
+      "metadata_line_number": 3670,
+      "metadata_line_sha256": "c7d83447cd2d1caf016f2cadc81a5b7e810b8b6d408ea2d67b0c08c4f307ca49",
+      "source_video_path": "src_videos/src_video_069/6eBuil10dpo_315_24to143.mp4",
+      "edited_video_path": "tgt_videos/tgt_video_040/6eBuil10dpo_315_24to143_71ac8d3f.mp4",
+      "instruction": [
+        "Restyle The green potted plant visible in the background to the right into claymation.",
+        "Replace The black flat cap worn by the man on top of his head with a bright red baseball cap.",
+        "Remove The yellow banana held in the man's hands near his mouth.",
+        "Add a dark leather jacket at The red t-shirt worn by the man covering his torso.",
+        "Replace The dark grey chair back visible in the lower right foreground with a white wicker chair."
+      ],
+      "instruction_operation": [
+        "Stylize",
+        "Replace",
+        "Remove",
+        "Add",
+        "Replace"
+      ],
+      "instruction_object": [
+        "background",
+        "subject",
+        "subject",
+        "subject",
+        "object"
+      ],
+      "instruction_mask_video_paths": [
+        "instruction_masks/instruction_masks_007/6eBuil10dpo_315_24to143_71ac8d3f/instr_mask_01.mp4",
+        "instruction_masks/instruction_masks_007/6eBuil10dpo_315_24to143_71ac8d3f/instr_mask_02.mp4",
+        "instruction_masks/instruction_masks_007/6eBuil10dpo_315_24to143_71ac8d3f/instr_mask_03.mp4",
+        "instruction_masks/instruction_masks_007/6eBuil10dpo_315_24to143_71ac8d3f/instr_mask_04.mp4",
+        "instruction_masks/instruction_masks_007/6eBuil10dpo_315_24to143_71ac8d3f/instr_mask_05.mp4"
+      ],
+      "combined_mask_video_path": "combined_masks/combined_masks_006/6eBuil10dpo_315_24to143_71ac8d3f_combined_mask.mp4",
+      "instruction_count": 5,
+      "prompt_sha256": "046dbeab5143c83899fcf50d724b6d09e09035858245a8ace66045699ba8013d",
+      "input": {
+        "logical_path": "src_videos/src_video_069/6eBuil10dpo_315_24to143.mp4",
+        "member": {
+          "archive_path": "src_videos/src_video_069.tar",
+          "archive_bytes": 8209838080,
+          "archive_lfs_sha256": "6351b8e790076d623b31410c8e594ea3f68138482baea60c275a9b17001048ee",
+          "archive_xet_hash": "b618ea2324e9c52f8f112cad0f9f6077b3ffba997fc4ddcb34c541bae8d6a668",
+          "member_id": "src_videos/src_video_069.tar#610:6eBuil10dpo_315_24to143.mp4@939123712+1524577",
+          "member_index": 610,
+          "member_path": "6eBuil10dpo_315_24to143.mp4",
+          "header_offset": 939123200,
+          "data_offset": 939123712,
+          "size": 1524577,
+          "sha256": "9d677f026901036345404e88095faa106aa1efa22f59de6d58a99fd61102da69"
+        },
+        "media": {
+          "codec": "mpeg4",
+          "pixel_format": "yuv420p",
+          "width": 1920,
+          "height": 1080,
+          "avg_frame_rate": "25/1",
+          "num_frames": 98,
+          "stream_duration": "3.920000",
+          "format_duration": "3.920000",
+          "timeline_sha256": "1b2f9b65aac3c16c49a3edaf5f53b2d6be0e17ff8e6110ad183b6be057f8975e",
+          "sha256": "9d677f026901036345404e88095faa106aa1efa22f59de6d58a99fd61102da69",
+          "size": 1524577,
+          "full_decode": "PASS"
+        },
+        "raw_s3": {
+          "uri": "s3://__OMNI_TV2V_BUCKET__/raw/taxonomy/Task_402_compositional_multi_instruction_video_editing_data-pipeline/coinve-200k/7989adca1088928414242c57dd62ce485f740889/gate-b/eligible-v2/src_videos/src_video_069/6eBuil10dpo_315_24to143.mp4?versionId=ArFFgvgqNtDG.9oWHb6PP6mY63AkSLIJ",
+          "bucket": "tv2v-data",
+          "key": "raw/taxonomy/Task_402_compositional_multi_instruction_video_editing_data-pipeline/coinve-200k/7989adca1088928414242c57dd62ce485f740889/gate-b/eligible-v2/src_videos/src_video_069/6eBuil10dpo_315_24to143.mp4",
+          "version_id": "ArFFgvgqNtDG.9oWHb6PP6mY63AkSLIJ",
+          "etag": "d6976ee1413442deedf3951e17a16390",
+          "size": 1524577,
+          "sha256": "9d677f026901036345404e88095faa106aa1efa22f59de6d58a99fd61102da69",
+          "encryption": "AES256",
+          "owner_tag": "task-owner"
+        }
+      },
+      "target": {
+        "logical_path": "tgt_videos/tgt_video_040/6eBuil10dpo_315_24to143_71ac8d3f.mp4",
+        "member": {
+          "archive_path": "tgt_videos/tgt_video_040.tar",
+          "archive_bytes": 14115041280,
+          "archive_lfs_sha256": "ab41b8bbaea07274e8fcfe28769ba2e8f05dc1bc163e5fad28323798264781cf",
+          "archive_xet_hash": "9064b73f1eab256bb25782e450866bf3bcea239c7dda588d36bff448ed6f709e",
+          "member_id": "tgt_videos/tgt_video_040.tar#1209:6eBuil10dpo_315_24to143_71ac8d3f.mp4@1721254912+1402674",
+          "member_index": 1209,
+          "member_path": "6eBuil10dpo_315_24to143_71ac8d3f.mp4",
+          "header_offset": 1721254400,
+          "data_offset": 1721254912,
+          "size": 1402674,
+          "sha256": "a598c1bbf991d32a94d460219995026084422750148ab3f80d8834e7fd0eba5c"
+        },
+        "media": {
+          "codec": "h264",
+          "pixel_format": "yuv420p",
+          "width": 1920,
+          "height": 1080,
+          "avg_frame_rate": "25/1",
+          "num_frames": 98,
+          "stream_duration": "3.920000",
+          "format_duration": "3.920000",
+          "timeline_sha256": "1b2f9b65aac3c16c49a3edaf5f53b2d6be0e17ff8e6110ad183b6be057f8975e",
+          "sha256": "a598c1bbf991d32a94d460219995026084422750148ab3f80d8834e7fd0eba5c",
+          "size": 1402674,
+          "full_decode": "PASS"
+        },
+        "raw_s3": {
+          "uri": "s3://__OMNI_TV2V_BUCKET__/raw/taxonomy/Task_402_compositional_multi_instruction_video_editing_data-pipeline/coinve-200k/7989adca1088928414242c57dd62ce485f740889/gate-b/eligible-v2/tgt_videos/tgt_video_040/6eBuil10dpo_315_24to143_71ac8d3f.mp4?versionId=Y_69AFICsj74S_nNXyBL0uVFuCubgdjZ",
+          "bucket": "tv2v-data",
+          "key": "raw/taxonomy/Task_402_compositional_multi_instruction_video_editing_data-pipeline/coinve-200k/7989adca1088928414242c57dd62ce485f740889/gate-b/eligible-v2/tgt_videos/tgt_video_040/6eBuil10dpo_315_24to143_71ac8d3f.mp4",
+          "version_id": "Y_69AFICsj74S_nNXyBL0uVFuCubgdjZ",
+          "etag": "044575cdd4e04a1c2776f6dc737c2537",
+          "size": 1402674,
+          "sha256": "a598c1bbf991d32a94d460219995026084422750148ab3f80d8834e7fd0eba5c",
+          "encryption": "AES256",
+          "owner_tag": "task-owner"
+        }
+      },
+      "pair_validation": {
+        "same_metadata_row": true,
+        "publisher_target_not_generated": true,
+        "native_full_media_copied": true,
+        "native_minimum_81_frames": true,
+        "frame_count_equal": true,
+        "timeline_equal": true,
+        "geometry_equal": true,
+        "no_reference": true,
+        "no_transcode": true,
+        "no_interpolation": true,
+        "no_repeated_frame_padding": true
+      }
+    },
+    {
+      "candidate_index": 25906,
+      "metadata_line_number": 25907,
+      "metadata_line_sha256": "74af191aeaa8d6025bfd73dfcb42f438b3dd7e3d24d41ce8efa5f82d51572683",
+      "source_video_path": "src_videos/src_video_069/TlvXaIsnPSk_20_0to107.mp4",
+      "edited_video_path": "tgt_videos/tgt_video_040/TlvXaIsnPSk_20_0to107_1944a280.mp4",
+      "instruction": [
+        "Restyle the grey laptop in the bottom left foreground into ghibli style.",
+        "Replace the man's light blue long-sleeved shirt with a red t-shirt.",
+        "Add a potted plant near the entire body of the man sitting at the desk.",
+        "Remove the man's facial hair (beard).",
+        "Replace the dark quilted jacket draped over the chair back to the right of the man with a bright yellow raincoat."
+      ],
+      "instruction_operation": [
+        "Stylize",
+        "Replace",
+        "Add",
+        "Remove",
+        "Replace"
+      ],
+      "instruction_object": [
+        "object",
+        "subject",
+        "subject",
+        "subject",
+        "object"
+      ],
+      "instruction_mask_video_paths": [
+        "instruction_masks/instruction_masks_007/TlvXaIsnPSk_20_0to107_1944a280/instr_mask_01.mp4",
+        "instruction_masks/instruction_masks_007/TlvXaIsnPSk_20_0to107_1944a280/instr_mask_02.mp4",
+        "instruction_masks/instruction_masks_007/TlvXaIsnPSk_20_0to107_1944a280/instr_mask_03.mp4",
+        "instruction_masks/instruction_masks_007/TlvXaIsnPSk_20_0to107_1944a280/instr_mask_04.mp4",
+        "instruction_masks/instruction_masks_007/TlvXaIsnPSk_20_0to107_1944a280/instr_mask_05.mp4"
+      ],
+      "combined_mask_video_path": "combined_masks/combined_masks_006/TlvXaIsnPSk_20_0to107_1944a280_combined_mask.mp4",
+      "instruction_count": 5,
+      "prompt_sha256": "382430392dea3846d3bec5a8148468ed59ef56f6908de068cc0229d0e14d3edb",
+      "input": {
+        "logical_path": "src_videos/src_video_069/TlvXaIsnPSk_20_0to107.mp4",
+        "member": {
+          "archive_path": "src_videos/src_video_069.tar",
+          "archive_bytes": 8209838080,
+          "archive_lfs_sha256": "6351b8e790076d623b31410c8e594ea3f68138482baea60c275a9b17001048ee",
+          "archive_xet_hash": "b618ea2324e9c52f8f112cad0f9f6077b3ffba997fc4ddcb34c541bae8d6a668",
+          "member_id": "src_videos/src_video_069.tar#2490:TlvXaIsnPSk_20_0to107.mp4@3839393280+1757224",
+          "member_index": 2490,
+          "member_path": "TlvXaIsnPSk_20_0to107.mp4",
+          "header_offset": 3839392768,
+          "data_offset": 3839393280,
+          "size": 1757224,
+          "sha256": "aa3a7c149dca8763b947c889fef2652db5cd9a07bff4690f7e31965fb717b945"
+        },
+        "media": {
+          "codec": "mpeg4",
+          "pixel_format": "yuv420p",
+          "width": 1920,
+          "height": 1080,
+          "avg_frame_rate": "25/1",
+          "num_frames": 107,
+          "stream_duration": "4.280000",
+          "format_duration": "4.280000",
+          "timeline_sha256": "1c77452add366fd09e5f1aa52f14b873dafb4f10ad1ed19feecc603f5f38341a",
+          "sha256": "aa3a7c149dca8763b947c889fef2652db5cd9a07bff4690f7e31965fb717b945",
+          "size": 1757224,
+          "full_decode": "PASS"
+        },
+        "raw_s3": {
+          "uri": "s3://__OMNI_TV2V_BUCKET__/raw/taxonomy/Task_402_compositional_multi_instruction_video_editing_data-pipeline/coinve-200k/7989adca1088928414242c57dd62ce485f740889/gate-b/eligible-v2/src_videos/src_video_069/TlvXaIsnPSk_20_0to107.mp4?versionId=25jWCHp3e4fmZSvB99z4TYjI_PsoNMQm",
+          "bucket": "tv2v-data",
+          "key": "raw/taxonomy/Task_402_compositional_multi_instruction_video_editing_data-pipeline/coinve-200k/7989adca1088928414242c57dd62ce485f740889/gate-b/eligible-v2/src_videos/src_video_069/TlvXaIsnPSk_20_0to107.mp4",
+          "version_id": "25jWCHp3e4fmZSvB99z4TYjI_PsoNMQm",
+          "etag": "4e1c2a5a73eb15ffd5315ffb14c90b60",
+          "size": 1757224,
+          "sha256": "aa3a7c149dca8763b947c889fef2652db5cd9a07bff4690f7e31965fb717b945",
+          "encryption": "AES256",
+          "owner_tag": "task-owner"
+        }
+      },
+      "target": {
+        "logical_path": "tgt_videos/tgt_video_040/TlvXaIsnPSk_20_0to107_1944a280.mp4",
+        "member": {
+          "archive_path": "tgt_videos/tgt_video_040.tar",
+          "archive_bytes": 14115041280,
+          "archive_lfs_sha256": "ab41b8bbaea07274e8fcfe28769ba2e8f05dc1bc163e5fad28323798264781cf",
+          "archive_xet_hash": "9064b73f1eab256bb25782e450866bf3bcea239c7dda588d36bff448ed6f709e",
+          "member_id": "tgt_videos/tgt_video_040.tar#4748:TlvXaIsnPSk_20_0to107_1944a280.mp4@6755264000+1664590",
+          "member_index": 4748,
+          "member_path": "TlvXaIsnPSk_20_0to107_1944a280.mp4",
+          "header_offset": 6755263488,
+          "data_offset": 6755264000,
+          "size": 1664590,
+          "sha256": "a14d5bc35d25958450881e4786fbcf9b1ede7d17cb7a589ce80135bec428e5a8"
+        },
+        "media": {
+          "codec": "h264",
+          "pixel_format": "yuv420p",
+          "width": 1920,
+          "height": 1080,
+          "avg_frame_rate": "25/1",
+          "num_frames": 107,
+          "stream_duration": "4.280000",
+          "format_duration": "4.280000",
+          "timeline_sha256": "1c77452add366fd09e5f1aa52f14b873dafb4f10ad1ed19feecc603f5f38341a",
+          "sha256": "a14d5bc35d25958450881e4786fbcf9b1ede7d17cb7a589ce80135bec428e5a8",
+          "size": 1664590,
+          "full_decode": "PASS"
+        },
+        "raw_s3": {
+          "uri": "s3://__OMNI_TV2V_BUCKET__/raw/taxonomy/Task_402_compositional_multi_instruction_video_editing_data-pipeline/coinve-200k/7989adca1088928414242c57dd62ce485f740889/gate-b/eligible-v2/tgt_videos/tgt_video_040/TlvXaIsnPSk_20_0to107_1944a280.mp4?versionId=2QFBqz95d_b2ZH_Ax4Dct2IaHWNIXIO2",
+          "bucket": "tv2v-data",
+          "key": "raw/taxonomy/Task_402_compositional_multi_instruction_video_editing_data-pipeline/coinve-200k/7989adca1088928414242c57dd62ce485f740889/gate-b/eligible-v2/tgt_videos/tgt_video_040/TlvXaIsnPSk_20_0to107_1944a280.mp4",
+          "version_id": "2QFBqz95d_b2ZH_Ax4Dct2IaHWNIXIO2",
+          "etag": "4c60d326e2cf886da9b1835eeafe7f79",
+          "size": 1664590,
+          "sha256": "a14d5bc35d25958450881e4786fbcf9b1ede7d17cb7a589ce80135bec428e5a8",
+          "encryption": "AES256",
+          "owner_tag": "task-owner"
+        }
+      },
+      "pair_validation": {
+        "same_metadata_row": true,
+        "publisher_target_not_generated": true,
+        "native_full_media_copied": true,
+        "native_minimum_81_frames": true,
+        "frame_count_equal": true,
+        "timeline_equal": true,
+        "geometry_equal": true,
+        "no_reference": true,
+        "no_transcode": true,
+        "no_interpolation": true,
+        "no_repeated_frame_padding": true
+      }
+    },
+    {
+      "candidate_index": 174367,
+      "metadata_line_number": 174368,
+      "metadata_line_sha256": "46a432f5ca6ec0c19341daea7c683e9e649f8d584639ca47f557dc480f8016e9",
+      "source_video_path": "src_videos/src_video_069/6eBuil10dpo_315_24to143.mp4",
+      "edited_video_path": "tgt_videos/tgt_video_040/6eBuil10dpo_315_24to143_6dbff9ca.mp4",
+      "instruction": [
+        "Replace the red t-shirt worn by the man with a bright blue polo shirt.",
+        "Replace the blurred outdoor cafe patio background with a busy indoor library setting featuring rows of bookshelves."
+      ],
+      "instruction_operation": [
+        "Replace",
+        "Replace"
+      ],
+      "instruction_object": [
+        "subject",
+        "background"
+      ],
+      "instruction_mask_video_paths": [
+        "instruction_masks/instruction_masks_007/6eBuil10dpo_315_24to143_6dbff9ca/instr_mask_01.mp4",
+        "instruction_masks/instruction_masks_007/6eBuil10dpo_315_24to143_6dbff9ca/instr_mask_02.mp4"
+      ],
+      "combined_mask_video_path": "combined_masks/combined_masks_006/6eBuil10dpo_315_24to143_6dbff9ca_combined_mask.mp4",
+      "instruction_count": 2,
+      "prompt_sha256": "56b837671d555c1b67aedf91e510c4a22118520152455538200eb4fb717c9f85",
+      "input": {
+        "logical_path": "src_videos/src_video_069/6eBuil10dpo_315_24to143.mp4",
+        "member": {
+          "archive_path": "src_videos/src_video_069.tar",
+          "archive_bytes": 8209838080,
+          "archive_lfs_sha256": "6351b8e790076d623b31410c8e594ea3f68138482baea60c275a9b17001048ee",
+          "archive_xet_hash": "b618ea2324e9c52f8f112cad0f9f6077b3ffba997fc4ddcb34c541bae8d6a668",
+          "member_id": "src_videos/src_video_069.tar#610:6eBuil10dpo_315_24to143.mp4@939123712+1524577",
+          "member_index": 610,
+          "member_path": "6eBuil10dpo_315_24to143.mp4",
+          "header_offset": 939123200,
+          "data_offset": 939123712,
+          "size": 1524577,
+          "sha256": "9d677f026901036345404e88095faa106aa1efa22f59de6d58a99fd61102da69"
+        },
+        "media": {
+          "codec": "mpeg4",
+          "pixel_format": "yuv420p",
+          "width": 1920,
+          "height": 1080,
+          "avg_frame_rate": "25/1",
+          "num_frames": 98,
+          "stream_duration": "3.920000",
+          "format_duration": "3.920000",
+          "timeline_sha256": "1b2f9b65aac3c16c49a3edaf5f53b2d6be0e17ff8e6110ad183b6be057f8975e",
+          "sha256": "9d677f026901036345404e88095faa106aa1efa22f59de6d58a99fd61102da69",
+          "size": 1524577,
+          "full_decode": "PASS"
+        },
+        "raw_s3": {
+          "uri": "s3://__OMNI_TV2V_BUCKET__/raw/taxonomy/Task_402_compositional_multi_instruction_video_editing_data-pipeline/coinve-200k/7989adca1088928414242c57dd62ce485f740889/gate-b/eligible-v2/src_videos/src_video_069/6eBuil10dpo_315_24to143.mp4?versionId=ArFFgvgqNtDG.9oWHb6PP6mY63AkSLIJ",
+          "bucket": "tv2v-data",
+          "key": "raw/taxonomy/Task_402_compositional_multi_instruction_video_editing_data-pipeline/coinve-200k/7989adca1088928414242c57dd62ce485f740889/gate-b/eligible-v2/src_videos/src_video_069/6eBuil10dpo_315_24to143.mp4",
+          "version_id": "ArFFgvgqNtDG.9oWHb6PP6mY63AkSLIJ",
+          "etag": "d6976ee1413442deedf3951e17a16390",
+          "size": 1524577,
+          "sha256": "9d677f026901036345404e88095faa106aa1efa22f59de6d58a99fd61102da69",
+          "encryption": "AES256",
+          "owner_tag": "task-owner"
+        }
+      },
+      "target": {
+        "logical_path": "tgt_videos/tgt_video_040/6eBuil10dpo_315_24to143_6dbff9ca.mp4",
+        "member": {
+          "archive_path": "tgt_videos/tgt_video_040.tar",
+          "archive_bytes": 14115041280,
+          "archive_lfs_sha256": "ab41b8bbaea07274e8fcfe28769ba2e8f05dc1bc163e5fad28323798264781cf",
+          "archive_xet_hash": "9064b73f1eab256bb25782e450866bf3bcea239c7dda588d36bff448ed6f709e",
+          "member_id": "tgt_videos/tgt_video_040.tar#1208:6eBuil10dpo_315_24to143_6dbff9ca.mp4@1719873536+1379607",
+          "member_index": 1208,
+          "member_path": "6eBuil10dpo_315_24to143_6dbff9ca.mp4",
+          "header_offset": 1719873024,
+          "data_offset": 1719873536,
+          "size": 1379607,
+          "sha256": "e4ee27f44f4b2b2af9768fd143fc505851762960b734010a6611da62a7d6d039"
+        },
+        "media": {
+          "codec": "h264",
+          "pixel_format": "yuv420p",
+          "width": 1920,
+          "height": 1080,
+          "avg_frame_rate": "25/1",
+          "num_frames": 98,
+          "stream_duration": "3.920000",
+          "format_duration": "3.920000",
+          "timeline_sha256": "1b2f9b65aac3c16c49a3edaf5f53b2d6be0e17ff8e6110ad183b6be057f8975e",
+          "sha256": "e4ee27f44f4b2b2af9768fd143fc505851762960b734010a6611da62a7d6d039",
+          "size": 1379607,
+          "full_decode": "PASS"
+        },
+        "raw_s3": {
+          "uri": "s3://__OMNI_TV2V_BUCKET__/raw/taxonomy/Task_402_compositional_multi_instruction_video_editing_data-pipeline/coinve-200k/7989adca1088928414242c57dd62ce485f740889/gate-b/eligible-v2/tgt_videos/tgt_video_040/6eBuil10dpo_315_24to143_6dbff9ca.mp4?versionId=iR8yAHScJZRjDcttUnL00dtuxojn_3j6",
+          "bucket": "tv2v-data",
+          "key": "raw/taxonomy/Task_402_compositional_multi_instruction_video_editing_data-pipeline/coinve-200k/7989adca1088928414242c57dd62ce485f740889/gate-b/eligible-v2/tgt_videos/tgt_video_040/6eBuil10dpo_315_24to143_6dbff9ca.mp4",
+          "version_id": "iR8yAHScJZRjDcttUnL00dtuxojn_3j6",
+          "etag": "26fdea839e15bbf6c767e4e199a08d67",
+          "size": 1379607,
+          "sha256": "e4ee27f44f4b2b2af9768fd143fc505851762960b734010a6611da62a7d6d039",
+          "encryption": "AES256",
+          "owner_tag": "task-owner"
+        }
+      },
+      "pair_validation": {
+        "same_metadata_row": true,
+        "publisher_target_not_generated": true,
+        "native_full_media_copied": true,
+        "native_minimum_81_frames": true,
+        "frame_count_equal": true,
+        "timeline_equal": true,
+        "geometry_equal": true,
+        "no_reference": true,
+        "no_transcode": true,
+        "no_interpolation": true,
+        "no_repeated_frame_padding": true
+      }
+    }
+  ],
+  "inventory_sha256": "4aef75510f8606c1fab183f78825ffccbf29ae0139a9f1983f326a5ceecc2815"
+}

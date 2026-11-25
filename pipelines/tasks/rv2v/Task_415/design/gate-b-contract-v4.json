@@ -1,0 +1,135 @@
+{
+  "schema": "task415-gate-b-contract/4",
+  "task": {
+    "id": "Task_415",
+    "name": "event_guided_synchronized_depth_video_reconstruction",
+    "modality": "rv2v",
+    "work_type": "pipeline",
+    "pipeline_version": "2.0.0"
+  },
+  "dataset": {
+    "name": "EventKitchen",
+    "full_name": "Multimodal Event-based Kitchen Activities",
+    "doi": "10.4121/583f8a2f-5448-4a9f-84c7-caaca92b1835.v2",
+    "revision": 2,
+    "license": "CC BY 4.0"
+  },
+  "source_activity_mapping": {
+    "semantic_authority": "digest-pinned publisher toolkit depth roster",
+    "archive_authority": "official EventKitchen v2 ZIP member paths",
+    "toolkit_to_archive": {
+      "Session_03/tea_2": "Session_03/tea_1"
+    },
+    "undeclared_aliases_forbidden": true
+  },
+  "sample": {
+    "frame_count": 81,
+    "clock": "publisher DEPTH global timestamp",
+    "target": "publisher-measured uint16 DEPTH at every target timestamp",
+    "prompt_file": "prompt_v3.txt",
+    "prompt": "Reconstruct the synchronized measured depth sequence from the RGB video, using the paired event stream only as the declared reference and preserving exact timestamps. Render valid depth in millimetres with the frozen linear OpenCV 4.11.0 TURBO scale: 200 mm = LUT 0 / #30123B, 525 mm = LUT 64 / #28BCEB, 850 mm = LUT 128 / #A4FC3C, 1175 mm = LUT 191 / #FB8122, and 1500 mm = LUT 255 / #7A0403; intermediate valid depths use the same linear LUT mapping. Render 0, 65535, and all values outside 200–1500 mm as black (#000000), without adaptive normalization or depth completion.",
+    "input_join": "nearest same-sequence DRGB global timestamp; earlier index wins exact ties; repeats rejected",
+    "reference_event_interval": "[depth_timestamp_us - 33333, depth_timestamp_us)",
+    "media_roles": {
+      "input": {
+        "stream": "DRGB",
+        "path": "input_video.mp4"
+      },
+      "reference": {
+        "stream": "LeftEvent",
+        "path": "reference/reference_video.mp4"
+      },
+      "target": {
+        "stream": "DEPTH",
+        "path": "target_video.mp4"
+      }
+    }
+  },
+  "depth": {
+    "unit": "millimeter",
+    "valid_range_mm": [
+      200,
+      1500
+    ],
+    "invalid_sentinels": [
+      0,
+      65535
+    ],
+    "out_of_range_policy": "invalid-and-black",
+    "invalid_rgb_hex": "#000000",
+    "colormap": "OpenCV 4.11.0 COLORMAP_TURBO; fixed linear 200 mm..1500 mm to LUT 0..255",
+    "color_legend": [
+      {
+        "depth_mm": 200,
+        "lut_index": 0,
+        "rgb_hex": "#30123B"
+      },
+      {
+        "depth_mm": 525,
+        "lut_index": 64,
+        "rgb_hex": "#28BCEB"
+      },
+      {
+        "depth_mm": 850,
+        "lut_index": 128,
+        "rgb_hex": "#A4FC3C"
+      },
+      {
+        "depth_mm": 1175,
+        "lut_index": 191,
+        "rgb_hex": "#FB8122"
+      },
+      {
+        "depth_mm": 1500,
+        "lut_index": 255,
+        "rgb_hex": "#7A0403"
+      }
+    ],
+    "adaptive_normalization": false
+  },
+  "forbidden": [
+    "future events",
+    "padding",
+    "interpolation",
+    "repeated source frames",
+    "cross-sequence concatenation",
+    "website MP4 substitution",
+    "learned depth completion",
+    "undeclared activity aliases"
+  ],
+  "gate_b": {
+    "validation_default": 8,
+    "expected_full_units": {
+      "count": 32,
+      "derivation": "one deterministic 81-frame unit for each canonical sequence in the digest-pinned publisher depth roster; Session_03/tea_2 is byte-bound to the official Raw Session_03/tea_1 member root; Gate C requires a complete 32-sequence census before Full"
+    },
+    "coverage_axes": [
+      "session",
+      "canonical toolkit activity",
+      "official Raw member activity",
+      "publisher split",
+      "event density",
+      "invalid depth ratio",
+      "motion speed",
+      "DRGB join offset"
+    ],
+    "stop": "GATE_B_OWNER_REVIEW_REQUIRED"
+  },
+  "correction": {
+    "reason": "publisher toolkit test_depth_map.csv calls the Session_03 activity tea_2 while the official v2 archive central directory and annotations use tea_1",
+    "silent_substitution": false,
+    "gate_b_revalidation_required": true,
+    "immutable_preflight_evidence": {
+      "key": "evidence/Task_415_event_guided_synchronized_depth_video_reconstruction/gate-c-preflight/f6ec12ede3edc2dfe5e2aa76ab8cb2ac36bdbb8f/session03-tea-roster-mismatch/evidence-e178a2443157671b293d0ffed56294f5a02aeb10d0d077a5b632c218f26a34de.tar",
+      "version_id": "ApNVf2NCkxaOJm48BXK7_7frmYWar0_f",
+      "sha256": "e178a2443157671b293d0ffed56294f5a02aeb10d0d077a5b632c218f26a34de"
+    }
+  },
+  "role_revision": {
+    "reason": "Owner explicitly requested RGB Reference to become Input, and event Input to become Reference",
+    "supersedes_contract": "gate-b-contract-v3.json",
+    "previous_producing_commit": "311a0fda4ce82ef980a63427285ff1b5ceeb2838",
+    "target_and_timestamp_selection_unchanged": true,
+    "old_owner_and_evaluator_decisions_not_carried_forward": true
+  }
+}

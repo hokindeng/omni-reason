@@ -1,0 +1,414 @@
+{
+  "schema": "task474-gate-b-selection/1",
+  "dataset": "StereoGenBench",
+  "release": "1.2.0",
+  "revision": "ae4aad824b88e7076172d8901cbe70fd649583bc",
+  "pipeline_version": "0.1.0",
+  "selection_frozen_before_target_generation": true,
+  "selection_basis": "Deterministic source-only SHA rank within predeclared split/offset/start strata; excludes all Gate A demo scenes; no target QC, replacement, or reroll.",
+  "count": 8,
+  "split_counts": {
+    "train": 4,
+    "val": 2,
+    "test": 2
+  },
+  "offsets_covered": [
+    -4,
+    -3,
+    -2,
+    2,
+    3,
+    4
+  ],
+  "window_starts_covered": [
+    4,
+    32
+  ],
+  "samples": [
+    {
+      "sample_ordinal": 1263,
+      "sample_id": "Task_474_stereo_pair_temporal_desynchronization_correction_000001263",
+      "task_split": "train",
+      "source_role": "primary",
+      "scene_path": "train/IPD_Gaussian/Car_Dealer/scene_000248",
+      "window_start": 4,
+      "offset": -4,
+      "selection_rank": "0025b4e36e354bb51f5241ad6c3e335d6f2ffda8dfdd93d3fe582bbac3f6b9db",
+      "selection_reason": "train; offset -4; start 4; fresh from Gate A demo; source-only deterministic selection",
+      "assets": {
+        "_scene_complete.json": {
+          "path": "train/IPD_Gaussian/Car_Dealer/scene_000248/_scene_complete.json",
+          "size": 239,
+          "git_oid": "5300abaf67c1eb3313e21db177c824ed04b7e891",
+          "lfs_oid": null,
+          "xet_hash": null
+        },
+        "baseline.json": {
+          "path": "train/IPD_Gaussian/Car_Dealer/scene_000248/baseline.json",
+          "size": 5419,
+          "git_oid": "4af0f0a7e4ade1cb33f1b01246b38bf094cc7e54",
+          "lfs_oid": null,
+          "xet_hash": null
+        },
+        "cam_00_rgb.mp4": {
+          "path": "train/IPD_Gaussian/Car_Dealer/scene_000248/cam_00_rgb.mp4",
+          "size": 2991415,
+          "git_oid": "564349987435e8a08b7d1f70cc87dc63ed818135",
+          "lfs_oid": "4e2f87365142d8c9350c3d19a3ada3e0046e4046e8cbbc8bb853ff32298d3c0f",
+          "xet_hash": "4b1944fecc0beeba5d971eecad649f24d53bb79fe96db5a8ffe52b8d4cf3cc44"
+        },
+        "cam_01_rgb.mp4": {
+          "path": "train/IPD_Gaussian/Car_Dealer/scene_000248/cam_01_rgb.mp4",
+          "size": 3005220,
+          "git_oid": "27c7f9507603af8da189406967ebdd55cbfc84cd",
+          "lfs_oid": "759af437415054dec60b14b2c5734d70ccc2e058b0c1a8a31cce11c747cd2001",
+          "xet_hash": "bed28f2c634b31883e92b3651c25f1d92394e9acbe4be6ee70c04e99885a9d60"
+        },
+        "trajectory.json": {
+          "path": "train/IPD_Gaussian/Car_Dealer/scene_000248/trajectory.json",
+          "size": 316008,
+          "git_oid": "5f4e6e6a1a9d9697d524403d88d613bb8b3bb394",
+          "lfs_oid": null,
+          "xet_hash": null
+        }
+      }
+    },
+    {
+      "sample_ordinal": 6440,
+      "sample_id": "Task_474_stereo_pair_temporal_desynchronization_correction_000006440",
+      "task_split": "train",
+      "source_role": "primary",
+      "scene_path": "train/Pairwise_Uniform/ProceduralNtr_vol2/scene_000163",
+      "window_start": 32,
+      "offset": -3,
+      "selection_rank": "001bc59f27b47ffe4569e641acd67a1fc2505ca075aa4d3dd6abfdc61adba2eb",
+      "selection_reason": "train; offset -3; start 32; fresh from Gate A demo; source-only deterministic selection",
+      "assets": {
+        "_scene_complete.json": {
+          "path": "train/Pairwise_Uniform/ProceduralNtr_vol2/scene_000163/_scene_complete.json",
+          "size": 269,
+          "git_oid": "0a406104935c07fb6e7ba95822bf33ff2d4f5bbb",
+          "lfs_oid": null,
+          "xet_hash": null
+        },
+        "baseline.json": {
+          "path": "train/Pairwise_Uniform/ProceduralNtr_vol2/scene_000163/baseline.json",
+          "size": 6077,
+          "git_oid": "02a1e322b06c6998190298f488f0c9d32dda4535",
+          "lfs_oid": null,
+          "xet_hash": null
+        },
+        "cam_00_rgb.mp4": {
+          "path": "train/Pairwise_Uniform/ProceduralNtr_vol2/scene_000163/cam_00_rgb.mp4",
+          "size": 7255404,
+          "git_oid": "3f5909a0446f6b80d320d1b2f88a11e88f74b672",
+          "lfs_oid": "549dd9cf377a39364fc4f9fac8b7003d914f5cc381c83eb6a8454df92d3bb8fd",
+          "xet_hash": "c263bfde084043eb282aae5ada1532084a920f4e6df50929d803813322bf0357"
+        },
+        "cam_01_rgb.mp4": {
+          "path": "train/Pairwise_Uniform/ProceduralNtr_vol2/scene_000163/cam_01_rgb.mp4",
+          "size": 7151535,
+          "git_oid": "ef8526c48d64d433a6e3dab9d5a6ecf28660b57d",
+          "lfs_oid": "e9b1ccff401df8adb93cb3bf4dc70938c0fb33ac3b12446f41d0187c041c8897",
+          "xet_hash": "8bc7ae90e2af6bc3ceb10ce3eb3a5d35d6668e061f01a713e212cadba619ba30"
+        },
+        "trajectory.json": {
+          "path": "train/Pairwise_Uniform/ProceduralNtr_vol2/scene_000163/trajectory.json",
+          "size": 320773,
+          "git_oid": "36942408b891a6a575790fed965212c79168c6dc",
+          "lfs_oid": null,
+          "xet_hash": null
+        }
+      }
+    },
+    {
+      "sample_ordinal": 6431,
+      "sample_id": "Task_474_stereo_pair_temporal_desynchronization_correction_000006431",
+      "task_split": "train",
+      "source_role": "primary",
+      "scene_path": "train/Pairwise_Uniform/ProceduralNtr_vol2/scene_000489",
+      "window_start": 4,
+      "offset": 2,
+      "selection_rank": "005922a513ad15bb9566d3ae4c4f75c6794b6237e9c95b4d48281576754ff8ea",
+      "selection_reason": "train; offset +2; start 4; fresh from Gate A demo; source-only deterministic selection",
+      "assets": {
+        "_scene_complete.json": {
+          "path": "train/Pairwise_Uniform/ProceduralNtr_vol2/scene_000489/_scene_complete.json",
+          "size": 269,
+          "git_oid": "a695d94ee1630bfeba31353e4032450363f64e7d",
+          "lfs_oid": null,
+          "xet_hash": null
+        },
+        "baseline.json": {
+          "path": "train/Pairwise_Uniform/ProceduralNtr_vol2/scene_000489/baseline.json",
+          "size": 6118,
+          "git_oid": "947a592a7248ddddd0100cd76b6b9c15a0d5a23c",
+          "lfs_oid": null,
+          "xet_hash": null
+        },
+        "cam_00_rgb.mp4": {
+          "path": "train/Pairwise_Uniform/ProceduralNtr_vol2/scene_000489/cam_00_rgb.mp4",
+          "size": 4357803,
+          "git_oid": "2ff0c85744f2d48eccda051964fdfa3158a08192",
+          "lfs_oid": "97ef42366d305a4dc2578c21f60a094df6b115a8663de1e7eecca5c68aec13d6",
+          "xet_hash": "96dc599802c8971de2bc78a2af166e93bf062e96d0a046fe8b3e4400b3e93fb6"
+        },
+        "cam_01_rgb.mp4": {
+          "path": "train/Pairwise_Uniform/ProceduralNtr_vol2/scene_000489/cam_01_rgb.mp4",
+          "size": 4365729,
+          "git_oid": "fdc4dfe8cb5ff5e05a6f55d551455d0f22881625",
+          "lfs_oid": "023dfa816c30d0aea70f0ed5e22b99944b7bea3fdc5acc3a2fafe72938ef5117",
+          "xet_hash": "17eaefdfb6647f4901921c71e4456439d62782ffed6a0e37c2f7adaa539e7661"
+        },
+        "trajectory.json": {
+          "path": "train/Pairwise_Uniform/ProceduralNtr_vol2/scene_000489/trajectory.json",
+          "size": 319424,
+          "git_oid": "c1165afb0698d34369f7d2a3818ca4d50385daf2",
+          "lfs_oid": null,
+          "xet_hash": null
+        }
+      }
+    },
+    {
+      "sample_ordinal": 1802,
+      "sample_id": "Task_474_stereo_pair_temporal_desynchronization_correction_000001802",
+      "task_split": "train",
+      "source_role": "primary",
+      "scene_path": "train/Pairwise_Uniform/ProceduralNtr_vol2/scene_000071",
+      "window_start": 32,
+      "offset": 4,
+      "selection_rank": "00454e09a7ebdc70e28a98f4a536862c7887d98202a95701eed87f7dcfc064c7",
+      "selection_reason": "train; offset +4; start 32; fresh from Gate A demo; source-only deterministic selection",
+      "assets": {
+        "_scene_complete.json": {
+          "path": "train/Pairwise_Uniform/ProceduralNtr_vol2/scene_000071/_scene_complete.json",
+          "size": 269,
+          "git_oid": "cf39cc3bd1c8a0cfcbbe574e557c762b2b75e018",
+          "lfs_oid": null,
+          "xet_hash": null
+        },
+        "baseline.json": {
+          "path": "train/Pairwise_Uniform/ProceduralNtr_vol2/scene_000071/baseline.json",
+          "size": 6103,
+          "git_oid": "f48fdf402b6464d255af9c107af24bc6fee52568",
+          "lfs_oid": null,
+          "xet_hash": null
+        },
+        "cam_00_rgb.mp4": {
+          "path": "train/Pairwise_Uniform/ProceduralNtr_vol2/scene_000071/cam_00_rgb.mp4",
+          "size": 11040002,
+          "git_oid": "35dbd06c5ed8b4e8b69d28c2124fa23bb791f564",
+          "lfs_oid": "1675a41479b2ed6d76509457345222f44941a260f7df2ffbdbdb7298e232f436",
+          "xet_hash": "7b3b7396aee396d36c1ab983ba01a71acccd3e29b75d24ffa691f281bb44b0e5"
+        },
+        "cam_01_rgb.mp4": {
+          "path": "train/Pairwise_Uniform/ProceduralNtr_vol2/scene_000071/cam_01_rgb.mp4",
+          "size": 11378702,
+          "git_oid": "25417a4ec87b35c17f1db760e6b773e76adc4813",
+          "lfs_oid": "a3a100d92b1a5ff0ba34bf942ce8fda53da350869e56f4271d06cf029b34577f",
+          "xet_hash": "adeb043426c105075db5a45168a4752213fc84a6efc912e2483d4c4089fd9a70"
+        },
+        "trajectory.json": {
+          "path": "train/Pairwise_Uniform/ProceduralNtr_vol2/scene_000071/trajectory.json",
+          "size": 320648,
+          "git_oid": "f4c5f8b4ebef4511432da4f43f2c40ee9f323bf9",
+          "lfs_oid": null,
+          "xet_hash": null
+        }
+      }
+    },
+    {
+      "sample_ordinal": 8715,
+      "sample_id": "Task_474_stereo_pair_temporal_desynchronization_correction_000008715",
+      "task_split": "val",
+      "source_role": "primary",
+      "scene_path": "train/IPD_Gaussian/GangnyeongieonComplex/scene_000123",
+      "window_start": 4,
+      "offset": -2,
+      "selection_rank": "03bfe0076b0886e051884b9791090e004ec5103c021d47200f2f164247f7da2a",
+      "selection_reason": "val; offset -2; start 4; fresh from Gate A demo; source-only deterministic selection",
+      "assets": {
+        "_scene_complete.json": {
+          "path": "train/IPD_Gaussian/GangnyeongieonComplex/scene_000123/_scene_complete.json",
+          "size": 319,
+          "git_oid": "299f40a9b827f9ef1c42902df64ed6294ceed117",
+          "lfs_oid": null,
+          "xet_hash": null
+        },
+        "baseline.json": {
+          "path": "train/IPD_Gaussian/GangnyeongieonComplex/scene_000123/baseline.json",
+          "size": 5918,
+          "git_oid": "f6439840de742213def39c0ce935dbae83c975e3",
+          "lfs_oid": null,
+          "xet_hash": null
+        },
+        "cam_00_rgb.mp4": {
+          "path": "train/IPD_Gaussian/GangnyeongieonComplex/scene_000123/cam_00_rgb.mp4",
+          "size": 5260958,
+          "git_oid": "7a6f466118fa8006cbe74e57788d176c722637a5",
+          "lfs_oid": "2dcdaf8c9f33e472b8046594499d47a6e008da5f115f45f4e321efb34ffddf2c",
+          "xet_hash": "855ea45e0206763e7aee7609f340e17e40460c9d818e6e7a1a3491e89013ac00"
+        },
+        "cam_01_rgb.mp4": {
+          "path": "train/IPD_Gaussian/GangnyeongieonComplex/scene_000123/cam_01_rgb.mp4",
+          "size": 5297000,
+          "git_oid": "05f21cca502b19608e75153e85129cc662200a28",
+          "lfs_oid": "57a6c07069bdd0e7c85b67908d3162b2f4aae801dd6f6f206ab2e62eb8bec3e0",
+          "xet_hash": "fa56e88690b1d1f9e6c91e93e031172a2141ea529330cfbaf2af58b19b16b945"
+        },
+        "trajectory.json": {
+          "path": "train/IPD_Gaussian/GangnyeongieonComplex/scene_000123/trajectory.json",
+          "size": 321412,
+          "git_oid": "2af740203f73765ff00c1af6a8cebb9adc5d18c1",
+          "lfs_oid": null,
+          "xet_hash": null
+        }
+      }
+    },
+    {
+      "sample_ordinal": 8200,
+      "sample_id": "Task_474_stereo_pair_temporal_desynchronization_correction_000008200",
+      "task_split": "val",
+      "source_role": "primary",
+      "scene_path": "train/Pairwise_Uniform/JapaneseStyleRoom/scene_000064",
+      "window_start": 32,
+      "offset": 3,
+      "selection_rank": "03b0f604d9b9ca8c499db9700887c054c591618292a122fdf0ecf2b148d16af6",
+      "selection_reason": "val; offset +3; start 32; fresh from Gate A demo; source-only deterministic selection",
+      "assets": {
+        "_scene_complete.json": {
+          "path": "train/Pairwise_Uniform/JapaneseStyleRoom/scene_000064/_scene_complete.json",
+          "size": 266,
+          "git_oid": "b613177528139196da6df8efa1aa070c709d2ecd",
+          "lfs_oid": null,
+          "xet_hash": null
+        },
+        "baseline.json": {
+          "path": "train/Pairwise_Uniform/JapaneseStyleRoom/scene_000064/baseline.json",
+          "size": 6065,
+          "git_oid": "338e12cfa979e3dd736e4afab415d8f45a115c6c",
+          "lfs_oid": null,
+          "xet_hash": null
+        },
+        "cam_00_rgb.mp4": {
+          "path": "train/Pairwise_Uniform/JapaneseStyleRoom/scene_000064/cam_00_rgb.mp4",
+          "size": 22466090,
+          "git_oid": "8ebbf425bd9def1727b3a31a446c0463aa3b46d9",
+          "lfs_oid": "b2b69f09c7f28b22abac88428d43cdc363d6f1098d10f59fc40db3fbcc80f315",
+          "xet_hash": "2adbe964f9cbdaed3c7c49da777a58e1630272147b0330cdba927b2aca60eb30"
+        },
+        "cam_01_rgb.mp4": {
+          "path": "train/Pairwise_Uniform/JapaneseStyleRoom/scene_000064/cam_01_rgb.mp4",
+          "size": 22212839,
+          "git_oid": "7c995b51a652add4673e16099b0ee4ff7e590dc0",
+          "lfs_oid": "158d62daf71a050f0004124729ba5a5adbe3ef4b9f1e410afd50d561713aada3",
+          "xet_hash": "0b62741a3c216d44ed2c14d11a9b8a8f65237d38b69d34d8385b1b17095000a4"
+        },
+        "trajectory.json": {
+          "path": "train/Pairwise_Uniform/JapaneseStyleRoom/scene_000064/trajectory.json",
+          "size": 320658,
+          "git_oid": "5f94f63ac1a5c258b4aa8ee31a8daa99ae7ea84f",
+          "lfs_oid": null,
+          "xet_hash": null
+        }
+      }
+    },
+    {
+      "sample_ordinal": 9816,
+      "sample_id": "Task_474_stereo_pair_temporal_desynchronization_correction_000009816",
+      "task_split": "test",
+      "source_role": "primary",
+      "scene_path": "eval/MapUnseenInTrain/Uniform/DeepWaterStation_DemoMapScalabilityEpic/scene_000008",
+      "window_start": 32,
+      "offset": -4,
+      "selection_rank": "06729f5423f1069cf85517d2568c5e1d509465910f7f6ca7e1cccc84b644fe07",
+      "selection_reason": "test; offset -4; start 32; fresh from Gate A demo; source-only deterministic selection",
+      "assets": {
+        "_scene_complete.json": {
+          "path": "eval/MapUnseenInTrain/Uniform/DeepWaterStation_DemoMapScalabilityEpic/scene_000008/_scene_complete.json",
+          "size": 225,
+          "git_oid": "cc612b4cc2e48b1c21cb033b3048b536a60d1b60",
+          "lfs_oid": null,
+          "xet_hash": null
+        },
+        "baseline.json": {
+          "path": "eval/MapUnseenInTrain/Uniform/DeepWaterStation_DemoMapScalabilityEpic/scene_000008/baseline.json",
+          "size": 6995,
+          "git_oid": "8f0231c68759ed17d105bcf8f67c49b9b964fc43",
+          "lfs_oid": null,
+          "xet_hash": null
+        },
+        "cam_00_rgb.mp4": {
+          "path": "eval/MapUnseenInTrain/Uniform/DeepWaterStation_DemoMapScalabilityEpic/scene_000008/cam_00_rgb.mp4",
+          "size": 5477568,
+          "git_oid": "85923c4d439e5669b98b5936f9216b3e4333d46c",
+          "lfs_oid": "536031952d7fa30453d3278abe9c81fe9115afe9393e708a2acd692068c9d707",
+          "xet_hash": "74f7ce06d5a4033263842731f42423f47725045dc17578ce13c0bd08c7b1a8ba"
+        },
+        "cam_01_rgb.mp4": {
+          "path": "eval/MapUnseenInTrain/Uniform/DeepWaterStation_DemoMapScalabilityEpic/scene_000008/cam_01_rgb.mp4",
+          "size": 5549494,
+          "git_oid": "fabffc944ba0b7ad3eca02ecc747ecf8e666293e",
+          "lfs_oid": "e784871902fa61a06a4a4f1c442eb0affa579f76b36daaffe3b1cbc54dc90e3a",
+          "xet_hash": "2210d9f59322d0da05a6d9a401977483d5aa115cbeca246c9316d95d6e5afe3b"
+        },
+        "trajectory.json": {
+          "path": "eval/MapUnseenInTrain/Uniform/DeepWaterStation_DemoMapScalabilityEpic/scene_000008/trajectory.json",
+          "size": 329018,
+          "git_oid": "f5bb7f8efdea04b9fec02cefd6da6398fc43d064",
+          "lfs_oid": null,
+          "xet_hash": null
+        }
+      }
+    },
+    {
+      "sample_ordinal": 9147,
+      "sample_id": "Task_474_stereo_pair_temporal_desynchronization_correction_000009147",
+      "task_split": "test",
+      "source_role": "primary",
+      "scene_path": "eval/MapUnseenInTrain/Uniform/DeepWaterStation_DemoMapScalabilityEpic/scene_000014",
+      "window_start": 4,
+      "offset": 4,
+      "selection_rank": "04019e34feef1cbe394d783fbed97e478732c8b7827f3e35e7dd07b823892e05",
+      "selection_reason": "test; offset +4; start 4; fresh from Gate A demo; source-only deterministic selection",
+      "assets": {
+        "_scene_complete.json": {
+          "path": "eval/MapUnseenInTrain/Uniform/DeepWaterStation_DemoMapScalabilityEpic/scene_000014/_scene_complete.json",
+          "size": 225,
+          "git_oid": "59a170f96fd7d3f21dea4bb177e8c1c7bba071a2",
+          "lfs_oid": null,
+          "xet_hash": null
+        },
+        "baseline.json": {
+          "path": "eval/MapUnseenInTrain/Uniform/DeepWaterStation_DemoMapScalabilityEpic/scene_000014/baseline.json",
+          "size": 6960,
+          "git_oid": "4204562524a0a49978f8bf084faedfba63489e13",
+          "lfs_oid": null,
+          "xet_hash": null
+        },
+        "cam_00_rgb.mp4": {
+          "path": "eval/MapUnseenInTrain/Uniform/DeepWaterStation_DemoMapScalabilityEpic/scene_000014/cam_00_rgb.mp4",
+          "size": 3636240,
+          "git_oid": "fd3d59b6806a06ce3e1c00abb9dd8819476d8b15",
+          "lfs_oid": "ee193b5ea719d18bd4aab030cedf4092ba645da12004f52392fbe7b64b2523ff",
+          "xet_hash": "c646795ec7b8418f2d70fa0eb89a9aaf8a0d523ab2204744d3dec4c7a71f734a"
+        },
+        "cam_01_rgb.mp4": {
+          "path": "eval/MapUnseenInTrain/Uniform/DeepWaterStation_DemoMapScalabilityEpic/scene_000014/cam_01_rgb.mp4",
+          "size": 3500217,
+          "git_oid": "062e14974bc6b18dfe432963373d185a8d87689b",
+          "lfs_oid": "f204e8fa2df4ee2208a2cc36fde52b617fd47a9fd0f8179e7d671fd4ec724d4a",
+          "xet_hash": "f86ac8658863cc2c93d1046730309f23b1ff031a64da75e79d8533e6be4fb18b"
+        },
+        "trajectory.json": {
+          "path": "eval/MapUnseenInTrain/Uniform/DeepWaterStation_DemoMapScalabilityEpic/scene_000014/trajectory.json",
+          "size": 330966,
+          "git_oid": "4dfc7ef526c2011e580a98cf1b7793a90fa648b3",
+          "lfs_oid": null,
+          "xet_hash": null
+        }
+      }
+    }
+  ],
+  "selection_sha256": "77fbd2b7d976cd803e309a02aea0f4096a4f69f78848b9201fd933d2bf99d550"
+}

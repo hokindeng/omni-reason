@@ -1,0 +1,4 @@
+imageio-ffmpeg>=0.6,<1
+numpy>=2.0,<3
+opencv-python-headless>=4.10,<5.1
+PyYAML>=6.0,<7

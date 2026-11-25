@@ -1,0 +1,12 @@
+# Resolved on the approved Amazon Linux 2023 Python 3.9 x86_64 compute profile.
+boto3==1.42.97
+botocore==1.42.97
+ijson==3.5.1
+jmespath==1.1.0
+numpy==2.0.2
+opencv-python-headless==4.14.0.94
+pillow==11.3.0
+python-dateutil==2.9.0.post0
+s3transfer==0.16.1
+six==1.17.0
+urllib3==1.26.20

@@ -1,0 +1,172 @@
+{
+  "schema_version": "task-380-mars-s3-inventory/1",
+  "bucket": "tv2v-data",
+  "archives": [
+    {
+      "split": "train",
+      "uri": "s3://__OMNI_TV2V_BUCKET__/raw/taxonomy/Task_380_dyadic_mouse_social_behavior_role_visualization_data-pipeline/upstream/caltechdata-v1.0/train.zip",
+      "version_id": "oJMpVUuRYRZz7WfdljZMHSBjNJTBkeJZ",
+      "etag": "e7e332904890a1a4b6a1ca8967d77324-428",
+      "size_bytes": 57316732146,
+      "md5": "7f7db823e7abb33958449f4071f56577",
+      "sha256": "101ae106fc87aeda829f5348520f9fe70094bb62404eac550e52b37510d643de"
+    },
+    {
+      "split": "validation",
+      "uri": "s3://__OMNI_TV2V_BUCKET__/raw/taxonomy/Task_380_dyadic_mouse_social_behavior_role_visualization_data-pipeline/upstream/caltechdata-v1.0/validation.zip",
+      "version_id": "uqOGsbkFz5xqWXN7srVlrizrsoB1BEsQ",
+      "etag": "5f330a0eb6510d7a90a84b6151b4bb3e-252",
+      "size_bytes": 33770429880,
+      "md5": "1d5f94e6ee086769ec4b23ff45b36ee0",
+      "sha256": "ab417389dacc1c9703ddecdc4789cfe1f8132d498aec89a9bb48f9333ff687be"
+    },
+    {
+      "split": "test_1",
+      "uri": "s3://__OMNI_TV2V_BUCKET__/raw/taxonomy/Task_380_dyadic_mouse_social_behavior_role_visualization_data-pipeline/upstream/caltechdata-v1.0/test_1.zip",
+      "version_id": "7v40KcMOubdkeX54cMPrBZduii3279sA",
+      "etag": "60a637a65980afff2e81cee3751ef007-198",
+      "size_bytes": 26569765058,
+      "md5": "2c532163cffa26164e301246833ac444",
+      "sha256": "0a90315d0165acd671c1545d1620b23d2b21db3215f25fe96a0764cd69253127"
+    },
+    {
+      "split": "test_2",
+      "uri": "s3://__OMNI_TV2V_BUCKET__/raw/taxonomy/Task_380_dyadic_mouse_social_behavior_role_visualization_data-pipeline/upstream/caltechdata-v1.0/test_2.zip",
+      "version_id": "gIOQU3H2O_tAgHIAooVDEXoFFNB9zCcS",
+      "etag": "2d85e3bed787df7fd54b74b59521a1e5-129",
+      "size_bytes": 17231607156,
+      "md5": "a88009a1bc3863886e3782c70c031afe",
+      "sha256": "ae4d5a933c07ce414c9a39d1b4385a0b122544429791478d4d3229c1be1e5465"
+    }
+  ],
+  "objects": [
+    {
+      "etag": "8fa0960e7105e574a0e98d7d378e6792",
+      "key": "raw/taxonomy/Task_380_dyadic_mouse_social_behavior_role_visualization_data-pipeline/upstream/caltechdata-v1.0/data_reader.py",
+      "metadata": {
+        "source-md5": "8fa0960e7105e574a0e98d7d378e6792",
+        "source-record": "https://data.caltech.edu/records/7mh1s-yph35",
+        "source-sha256": "9e555b88a4b554c8fd4162561425932e81ad27a397bbd6b61158e173c77e9d50"
+      },
+      "name": "data_reader.py",
+      "readback_md5": "8fa0960e7105e574a0e98d7d378e6792",
+      "readback_sha256": "9e555b88a4b554c8fd4162561425932e81ad27a397bbd6b61158e173c77e9d50",
+      "server_side_encryption": "AES256",
+      "size": 32431,
+      "source_md5": "8fa0960e7105e574a0e98d7d378e6792",
+      "source_size": 32431,
+      "verified": true,
+      "version_id": "lElC8fD2Vmo2H3d63e8kxfhUp05HqpKT"
+    },
+    {
+      "etag": "dee6289786194101a8660b2cfaccc077",
+      "key": "raw/taxonomy/Task_380_dyadic_mouse_social_behavior_role_visualization_data-pipeline/upstream/caltechdata-v1.0/metadata.xlsx",
+      "metadata": {
+        "source-md5": "dee6289786194101a8660b2cfaccc077",
+        "source-record": "https://data.caltech.edu/records/7mh1s-yph35",
+        "source-sha256": "e9a8fb272c4557f664d59a8f57bca04946cabaec55b2378692420a01eda73e40"
+      },
+      "name": "metadata.xlsx",
+      "readback_md5": "dee6289786194101a8660b2cfaccc077",
+      "readback_sha256": "e9a8fb272c4557f664d59a8f57bca04946cabaec55b2378692420a01eda73e40",
+      "server_side_encryption": "AES256",
+      "size": 16391,
+      "source_md5": "dee6289786194101a8660b2cfaccc077",
+      "source_size": 16391,
+      "verified": true,
+      "version_id": "BH81Gpkl0zvcDkW2zmnDJDXv1JtB63XM"
+    },
+    {
+      "etag": "05a32cc1c591879a1511c10e1af37ae3",
+      "key": "raw/taxonomy/Task_380_dyadic_mouse_social_behavior_role_visualization_data-pipeline/upstream/caltechdata-v1.0/seq_to_mp4.py",
+      "metadata": {
+        "source-md5": "05a32cc1c591879a1511c10e1af37ae3",
+        "source-record": "https://data.caltech.edu/records/7mh1s-yph35",
+        "source-sha256": "5e31b08beaf57f82caf0ea135f1941e79debb2fd95b88d658377e14cca479325"
+      },
+      "name": "seq_to_mp4.py",
+      "readback_md5": "05a32cc1c591879a1511c10e1af37ae3",
+      "readback_sha256": "5e31b08beaf57f82caf0ea135f1941e79debb2fd95b88d658377e14cca479325",
+      "server_side_encryption": "AES256",
+      "size": 1819,
+      "source_md5": "05a32cc1c591879a1511c10e1af37ae3",
+      "source_size": 1819,
+      "verified": true,
+      "version_id": "Ztqc6m_Qlq5QPRyHYN5kZ9IGJ7w5sFKk"
+    },
+    {
+      "etag": "e7e332904890a1a4b6a1ca8967d77324-428",
+      "key": "raw/taxonomy/Task_380_dyadic_mouse_social_behavior_role_visualization_data-pipeline/upstream/caltechdata-v1.0/train.zip",
+      "metadata": {
+        "source-md5": "7f7db823e7abb33958449f4071f56577",
+        "source-record": "https://data.caltech.edu/records/7mh1s-yph35",
+        "source-sha256": "101ae106fc87aeda829f5348520f9fe70094bb62404eac550e52b37510d643de"
+      },
+      "name": "train.zip",
+      "readback_md5": "7f7db823e7abb33958449f4071f56577",
+      "readback_sha256": "101ae106fc87aeda829f5348520f9fe70094bb62404eac550e52b37510d643de",
+      "server_side_encryption": "AES256",
+      "size": 57316732146,
+      "source_md5": "7f7db823e7abb33958449f4071f56577",
+      "source_size": 57316732146,
+      "verified": true,
+      "version_id": "oJMpVUuRYRZz7WfdljZMHSBjNJTBkeJZ"
+    },
+    {
+      "etag": "5f330a0eb6510d7a90a84b6151b4bb3e-252",
+      "key": "raw/taxonomy/Task_380_dyadic_mouse_social_behavior_role_visualization_data-pipeline/upstream/caltechdata-v1.0/validation.zip",
+      "metadata": {
+        "source-md5": "1d5f94e6ee086769ec4b23ff45b36ee0",
+        "source-record": "https://data.caltech.edu/records/7mh1s-yph35",
+        "source-sha256": "ab417389dacc1c9703ddecdc4789cfe1f8132d498aec89a9bb48f9333ff687be"
+      },
+      "name": "validation.zip",
+      "readback_md5": "1d5f94e6ee086769ec4b23ff45b36ee0",
+      "readback_sha256": "ab417389dacc1c9703ddecdc4789cfe1f8132d498aec89a9bb48f9333ff687be",
+      "server_side_encryption": "AES256",
+      "size": 33770429880,
+      "source_md5": "1d5f94e6ee086769ec4b23ff45b36ee0",
+      "source_size": 33770429880,
+      "verified": true,
+      "version_id": "uqOGsbkFz5xqWXN7srVlrizrsoB1BEsQ"
+    },
+    {
+      "etag": "60a637a65980afff2e81cee3751ef007-198",
+      "key": "raw/taxonomy/Task_380_dyadic_mouse_social_behavior_role_visualization_data-pipeline/upstream/caltechdata-v1.0/test_1.zip",
+      "metadata": {
+        "source-md5": "2c532163cffa26164e301246833ac444",
+        "source-record": "https://data.caltech.edu/records/7mh1s-yph35",
+        "source-sha256": "0a90315d0165acd671c1545d1620b23d2b21db3215f25fe96a0764cd69253127"
+      },
+      "name": "test_1.zip",
+      "readback_md5": "2c532163cffa26164e301246833ac444",
+      "readback_sha256": "0a90315d0165acd671c1545d1620b23d2b21db3215f25fe96a0764cd69253127",
+      "server_side_encryption": "AES256",
+      "size": 26569765058,
+      "source_md5": "2c532163cffa26164e301246833ac444",
+      "source_size": 26569765058,
+      "verified": true,
+      "version_id": "7v40KcMOubdkeX54cMPrBZduii3279sA"
+    },
+    {
+      "etag": "2d85e3bed787df7fd54b74b59521a1e5-129",
+      "key": "raw/taxonomy/Task_380_dyadic_mouse_social_behavior_role_visualization_data-pipeline/upstream/caltechdata-v1.0/test_2.zip",
+      "metadata": {
+        "source-md5": "a88009a1bc3863886e3782c70c031afe",
+        "source-record": "https://data.caltech.edu/records/7mh1s-yph35",
+        "source-sha256": "ae4d5a933c07ce414c9a39d1b4385a0b122544429791478d4d3229c1be1e5465"
+      },
+      "name": "test_2.zip",
+      "readback_md5": "a88009a1bc3863886e3782c70c031afe",
+      "readback_sha256": "ae4d5a933c07ce414c9a39d1b4385a0b122544429791478d4d3229c1be1e5465",
+      "server_side_encryption": "AES256",
+      "size": 17231607156,
+      "source_md5": "a88009a1bc3863886e3782c70c031afe",
+      "source_size": 17231607156,
+      "verified": true,
+      "version_id": "gIOQU3H2O_tAgHIAooVDEXoFFNB9zCcS"
+    }
+  ],
+  "prefix": "raw/taxonomy/Task_380_dyadic_mouse_social_behavior_role_visualization_data-pipeline/upstream/caltechdata-v1.0",
+  "source_record": "https://data.caltech.edu/records/7mh1s-yph35"
+}

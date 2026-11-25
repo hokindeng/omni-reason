@@ -1,0 +1,5 @@
+numpy==1.26.4
+ase==3.23.0
+imageio==2.35.1
+imageio-ffmpeg==0.5.1
+Pillow==10.4.0

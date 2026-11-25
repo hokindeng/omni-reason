@@ -1,0 +1,1849 @@
+{
+  "schema": "omni-video-showcase/1",
+  "model": "Omni-Reason-1",
+  "release": "v1.0.0",
+  "overview": {
+    "en": "assets/overview.svg",
+    "zh": "assets/overview-zh.svg",
+    "role": "Interface diagram with original decoded inputs and recorded CUDA answers; dataset targets are described separately.",
+    "frames": [
+      {
+        "task": "tv2v:Task_264",
+        "role": "input",
+        "source_sha256": "6ac60a272dccbc83b6d33de6af617e53c151d07909cf2dd9523418d057eac708",
+        "display_frame": 16,
+        "frame_sha256": "debba2cf9e860e59e408dfd1289d380f21770b4fe6399feb14661533661ea619"
+      },
+      {
+        "task": "tv2v:Task_264",
+        "role": "answer",
+        "source_sha256": "527f5ca7c1e07357619e0f24aa3c384b48e42da09e9df48636f0a3f4b0898c0c",
+        "display_frame": 16,
+        "frame_sha256": "222b8234391c2ab6db1518554e516e4d7d1d952e5af64128d257e16f1f548420"
+      },
+      {
+        "task": "custom:reference-colorization",
+        "role": "input",
+        "source_sha256": "36063d2c106087ce6178ee8d5f80afb38fd44c4702b48b407136ecc276226032",
+        "display_frame": 16,
+        "frame_sha256": "b2296789edd7e493e1da9542bc55334155c8aa6138e85830da9c6b8689a5b6f5"
+      },
+      {
+        "task": "custom:reference-colorization",
+        "role": "answer",
+        "source_sha256": "4614a8a44995329bf5750450f850d416018737b90a23d26af09bac3cf6e8a223",
+        "display_frame": 16,
+        "frame_sha256": "7a965f9b20a0ff38e863e729d7d0cebcc2473766fb55f6dfdce65c0d624a6a22"
+      },
+      {
+        "task": "custom:reference-colorization",
+        "role": "reference",
+        "source_sha256": "87458dd40eaa4335f3f770f018062344edb46839769cc0ffc7d75c7b0b119fca",
+        "frame_sha256": "f8b04ad5f7c8411a8e3c72d9dad0fbc55da3516e57334ad46b89e78eb6b56fc7"
+      }
+    ],
+    "layout": "Transparent two-row interface with a compact shared model node and orthogonal connections.",
+    "en_dark": "assets/overview-dark.svg",
+    "zh_dark": "assets/overview-zh-dark.svg",
+    "heading": {
+      "en": "Two input types. One model.",
+      "zh": "两种输入类型，同一个模型。"
+    }
+  },
+  "featured": [
+    "robot-highlight",
+    "depth",
+    "rain-removal",
+    "circuit-reasoning",
+    "laser-reasoning",
+    "robot-action"
+  ],
+  "reel": {
+    "file": "model-tour.mp4",
+    "sha256": "33b04986f63212b28e2d09e0df77b2210161514f6a4b056ca6bd71a093cc34bd",
+    "bytes": 4463683,
+    "width": 1440,
+    "height": 640,
+    "fps": "30/1",
+    "frames": 1311,
+    "duration": 43.7,
+    "chapters": [
+      {
+        "id": "tour-264",
+        "start": 0,
+        "instruction": "Highlight the robot in green.",
+        "answer_start": 1.4,
+        "answer_seconds": 13.666666666666666,
+        "observed_input_seconds": 0,
+        "source_output_sha256": "a2d56f977e20bedc7498efaf1e99b8eb8a21786b1f4186b474fbd83703026ca8",
+        "intro_seconds": 1.4,
+        "hold_seconds": 0.5
+      },
+      {
+        "id": "tour-47",
+        "start": 15.6,
+        "instruction": "Show the scene in depth.",
+        "answer_start": 17.0,
+        "answer_seconds": 2.5,
+        "observed_input_seconds": 0,
+        "source_output_sha256": "d5c499ba71303737a19d244aa3c30d913448dcf6dd72b9c997d31a8607589b11",
+        "intro_seconds": 1.4,
+        "hold_seconds": 0.5
+      },
+      {
+        "id": "tour-407",
+        "start": 20.0,
+        "instruction": "Light the connected bulbs in order.",
+        "answer_start": 21.4,
+        "answer_seconds": 6.0,
+        "observed_input_seconds": 0,
+        "source_output_sha256": "b1fa69d55403a4727e612dc61482f13e52092efb289cff43a13fbca282273c87",
+        "intro_seconds": 1.4,
+        "hold_seconds": 0.5
+      },
+      {
+        "id": "tour-406",
+        "start": 27.9,
+        "instruction": "Unfold the paper. Reveal the holes.",
+        "answer_start": 34.216667,
+        "answer_seconds": 3.25,
+        "observed_input_seconds": 4.916666666666667,
+        "source_output_sha256": "29c97b27be506fa1e7d54d11c21454ea9710a2acac741de8da1f8f52bfab5c27",
+        "intro_seconds": 1.4,
+        "hold_seconds": 0.5
+      },
+      {
+        "id": "tour-298",
+        "start": 38.0,
+        "instruction": "Move the green packet into the sink.",
+        "answer_start": 40.4,
+        "answer_seconds": 2.7666666666666666,
+        "observed_input_seconds": 1.0,
+        "source_output_sha256": "8c9e443093719ee476cdff86d124e546213de2a3bca6050378b4845dabacb414",
+        "intro_seconds": 1.4,
+        "hold_seconds": 0.5
+      }
+    ],
+    "selections": [
+      {
+        "id": "tour-264",
+        "task_key": "tv2v:Task_264",
+        "sample_id": "000003",
+        "source_id": "S069",
+        "source_sample_id": "Task_264_robot_masked_action_visualization_000003059",
+        "recorded_outcome": "Pass",
+        "experiment_id": "training/main/a-original-010000",
+        "title": {
+          "en": "Highlight the robot in green.",
+          "zh": "机器人随动标色"
+        },
+        "instruction": "Highlight the complete visible physical robot in green, including the robot arm body, gripper, joints, and physically attached cables. Preserve the original scene, camera view, timing, and every non-robot pixel. Do not highlight furniture, printed robot images, reflections, shadows, screens, rails, pillows, drawers, or unrelated objects. Do not infer or complete robot geometry that is invisible or outside the frame.",
+        "upstream_sample": "DROID 1.0.1; RPL+cb4f6842+2023-05-29-18h-03m-51s",
+        "source_collection": "s3://omni-reason-1/releases/v1.0.0/inference/full/main/omni-reason-1/",
+        "benchmark_collection": "s3://omni-reason-1/releases/v1.0.0/benchmark/full/main/",
+        "sources": [
+          {
+            "role": "input",
+            "sha256": "0facc5844243ca5173e99d601eb6ab224118b386bd3b347517a2ad7c9fd49078",
+            "width": 1280,
+            "height": 720,
+            "fps": "15/1",
+            "frames": 205,
+            "duration": 13.666666666666666
+          },
+          {
+            "role": "model_output",
+            "sha256": "a2d56f977e20bedc7498efaf1e99b8eb8a21786b1f4186b474fbd83703026ca8",
+            "width": 448,
+            "height": 256,
+            "fps": "363/41",
+            "frames": 121,
+            "duration": 13.666666666666666
+          }
+        ],
+        "time_alignment": "shared-elapsed-time",
+        "output": {
+          "file": "model-tour.mp4"
+        }
+      },
+      {
+        "id": "tour-47",
+        "task_key": "tv2v:Task_47",
+        "sample_id": "000004",
+        "source_id": "S249",
+        "source_sample_id": "Task_47_depth_estimation_000004677",
+        "recorded_outcome": "Pass",
+        "experiment_id": "training/main/a-original-010000",
+        "title": {
+          "en": "Show the scene in depth.",
+          "zh": "用深度呈现场景"
+        },
+        "instruction": "Create a frame-aligned depth visualization while preserving the Input video's frame order, camera viewpoint, geometry, and temporal consistency. Within each clip, show the nearest valid surfaces in dark purple or blue. As distance from the camera increases, transition smoothly through cyan, green, and yellow, and show the farthest valid surfaces in dark red. Show missing or invalid depth in black.",
+        "upstream_sample": "SANPO_Synthetic; SANPO_Synthetic:82249a829972256c41cc3489a4a4b7e13bd6e13d9a65044f7d0bc59ccc20b535:segment=0000-of-0001",
+        "source_collection": "s3://omni-reason-1/releases/v1.0.0/inference/full/main/omni-reason-1/",
+        "benchmark_collection": "s3://omni-reason-1/releases/v1.0.0/benchmark/full/main/",
+        "sources": [
+          {
+            "role": "input",
+            "sha256": "fa0feed0b453083ea13dcf756c9b94b5c7cdc7d319e6055d0c3315b2b79eba91",
+            "width": 2208,
+            "height": 1242,
+            "fps": "20/1",
+            "frames": 50,
+            "duration": 2.5
+          },
+          {
+            "role": "model_output",
+            "sha256": "d5c499ba71303737a19d244aa3c30d913448dcf6dd72b9c997d31a8607589b11",
+            "width": 448,
+            "height": 256,
+            "fps": "20/1",
+            "frames": 50,
+            "duration": 2.5
+          }
+        ],
+        "time_alignment": "shared-elapsed-time",
+        "output": {
+          "file": "model-tour.mp4"
+        }
+      },
+      {
+        "id": "tour-407",
+        "task_key": "tv2v:Task_407",
+        "sample_id": "000003",
+        "source_id": "S095",
+        "source_sample_id": "Task_407_circuit_connectivity_reasoning_000002528",
+        "recorded_outcome": "Pass",
+        "experiment_id": "training/main/a-original-010000",
+        "title": {
+          "en": "Light the connected bulbs in order.",
+          "zh": "让连通的灯依次亮起"
+        },
+        "instruction": "One switch in the circuit closes. Predict the result: from the moment the switch finishes closing, light up exactly the bulbs that now have a complete path from the battery through closed switches, turning them on one by one in order of their distance from the battery, and keep every bulb without a complete path dark. Keep everything else in the diagram unchanged.",
+        "upstream_sample": "circuit_connectivity_reasoning_procedural; candidate-000002528",
+        "source_collection": "s3://omni-reason-1/releases/v1.0.0/inference/full/main/omni-reason-1/",
+        "benchmark_collection": "s3://omni-reason-1/releases/v1.0.0/benchmark/full/main/",
+        "sources": [
+          {
+            "role": "input",
+            "sha256": "774eb9e4ac6854e703bcf6dd7558dd1c2163562dafc21f3b09deff3d11e69f97",
+            "width": 960,
+            "height": 640,
+            "fps": "10/1",
+            "frames": 60,
+            "duration": 6.0
+          },
+          {
+            "role": "model_output",
+            "sha256": "b1fa69d55403a4727e612dc61482f13e52092efb289cff43a13fbca282273c87",
+            "width": 384,
+            "height": 288,
+            "fps": "10/1",
+            "frames": 60,
+            "duration": 6.0
+          }
+        ],
+        "time_alignment": "shared-elapsed-time",
+        "output": {
+          "file": "model-tour.mp4"
+        }
+      },
+      {
+        "id": "tour-406",
+        "task_key": "tv2v:Task_406",
+        "sample_id": "000002",
+        "source_id": "S095",
+        "source_sample_id": "Task_406_paper_folding_punch_unfolding_000008068",
+        "recorded_outcome": "Pass",
+        "experiment_id": "training/main/a-original-010000",
+        "title": {
+          "en": "Unfold the paper. Reveal the holes.",
+          "zh": "展开纸张，显示孔洞"
+        },
+        "instruction": "The paper has been folded step by step and punched. Continue the video: unfold the paper step by step in the exact reverse order of the folds, keeping each unfolding motion smooth, until it lies completely flat and reveals the full pattern of holes, with every hole placed at the mirror positions determined by the folds it passed through. Keep everything else in the scene unchanged.",
+        "upstream_sample": "paper_folding_punch_unfolding_procedural; candidate-000008068",
+        "source_collection": "s3://omni-reason-1/releases/v1.0.0/inference/full/main/omni-reason-1/",
+        "benchmark_collection": "s3://omni-reason-1/releases/v1.0.0/benchmark/full/main/",
+        "sources": [
+          {
+            "role": "input",
+            "sha256": "f8a15a26cbc58e9365f9d2893696e4fd996fc19967c03e96873d5e6cb118ff78",
+            "width": 384,
+            "height": 384,
+            "fps": "12/1",
+            "frames": 59,
+            "duration": 4.916666666666667
+          },
+          {
+            "role": "model_output",
+            "sha256": "29c97b27be506fa1e7d54d11c21454ea9710a2acac741de8da1f8f52bfab5c27",
+            "width": 256,
+            "height": 256,
+            "fps": "12/1",
+            "frames": 39,
+            "duration": 3.25
+          }
+        ],
+        "time_alignment": "observed-input-then-future",
+        "output": {
+          "file": "model-tour.mp4"
+        }
+      },
+      {
+        "id": "tour-298",
+        "task_key": "tv2v:Task_298",
+        "sample_id": "000002",
+        "source_id": "S069",
+        "source_sample_id": "Task_298_droid_language_conditioned_robot_task_completion_000014324",
+        "recorded_outcome": "Pass",
+        "experiment_id": "training/main/a-original-010000",
+        "title": {
+          "en": "Move the green packet into the sink.",
+          "zh": "将绿色包装移入水槽"
+        },
+        "instruction": "Complete the robot task. Use the current camera image as the coordinate system: left and right are the left and right sides of this image, and up and down are its top and bottom. Move the green packet from on the table to in the sink, moving toward the bottom of the current camera image once.",
+        "upstream_sample": "DROID 1.0.1 720p subset; RPL+cb4f6842+2023-06-05-16h-05m-19s:ext1",
+        "source_collection": "s3://omni-reason-1/releases/v1.0.0/inference/full/main/omni-reason-1/",
+        "benchmark_collection": "s3://omni-reason-1/releases/v1.0.0/benchmark/full/main/",
+        "sources": [
+          {
+            "role": "input",
+            "sha256": "e7bdbbeea5c32bc752da1ec78616cc37dc86c082a238980ec7f6f3f41d5e885c",
+            "width": 1280,
+            "height": 720,
+            "fps": "60/1",
+            "frames": 60,
+            "duration": 1.0
+          },
+          {
+            "role": "model_output",
+            "sha256": "8c9e443093719ee476cdff86d124e546213de2a3bca6050378b4845dabacb414",
+            "width": 448,
+            "height": 256,
+            "fps": "60/1",
+            "frames": 166,
+            "duration": 2.7666666666666666
+          }
+        ],
+        "time_alignment": "observed-input-then-future",
+        "output": {
+          "file": "model-tour.mp4"
+        }
+      }
+    ],
+    "presentation": "Five complete original-speed examples. Input appears, the instruction types in 0.9 seconds, then the answer plays. Predictions follow the complete observed input. This is edited presentation, not inference latency.",
+    "poster": {
+      "file": "model-tour-poster.jpg",
+      "sha256": "581f2d0e08f4e382d8a18d5fe7c0cb7080f37cfb97c05437c6578762715d9ddb",
+      "bytes": 163703,
+      "source_sha256": "33b04986f63212b28e2d09e0df77b2210161514f6a4b056ca6bd71a093cc34bd"
+    },
+    "display": {
+      "light": {
+        "video": {
+          "file": "model-tour.mp4",
+          "sha256": "33b04986f63212b28e2d09e0df77b2210161514f6a4b056ca6bd71a093cc34bd",
+          "bytes": 4463683,
+          "width": 1440,
+          "height": 640,
+          "fps": "30/1",
+          "frames": 1311,
+          "duration": 43.7
+        },
+        "alpha": {
+          "file": "model-tour-light.webm",
+          "sha256": "7647a637dcb0d328e6a8270b0671e7134e4f5e7b1d230027c3545d88b36aa14c",
+          "bytes": 3287209,
+          "transparent_background": true
+        },
+        "animation": {
+          "file": "model-tour-light.webp",
+          "sha256": "db1b7ef4747a2f86932e249eb0253af63b35f08dce99db93b8d95e5ac039f14d",
+          "bytes": 8761576,
+          "transparent_background": true,
+          "loop": 0
+        },
+        "poster": {
+          "file": "model-tour-light-poster.png",
+          "sha256": "baf31e5a37bb15aaeaf305efa4a975dd71fe27b6ba6425e139666d7a93a441a7",
+          "bytes": 780980
+        }
+      },
+      "dark": {
+        "video": {
+          "file": "model-tour-dark.mp4",
+          "sha256": "10398b0117e517d0efa98471b460b4c14e1286770e16600a977ae66507e2394d",
+          "bytes": 4463255,
+          "width": 1440,
+          "height": 640,
+          "fps": "30/1",
+          "frames": 1311,
+          "duration": 43.7
+        },
+        "alpha": {
+          "file": "model-tour-dark.webm",
+          "sha256": "d403b3ab06c43a3b59bdd49d1be251c9c05df323d916c25f6f33239cd0fd3491",
+          "bytes": 3378746,
+          "transparent_background": true
+        },
+        "animation": {
+          "file": "model-tour-dark.webp",
+          "sha256": "feb74794ca375847d6b14706e85e45a7368e3b77938baf9c7a5ea592f9fa074f",
+          "bytes": 9630510,
+          "transparent_background": true,
+          "loop": 0
+        },
+        "poster": {
+          "file": "model-tour-dark-poster.png",
+          "sha256": "43b95982f74c60210471427557f4ee1bccac42f8066d0d0e704c331710c84759",
+          "bytes": 785143
+        }
+      }
+    }
+  },
+  "display_transform": "Transparent presentation surrounds, with theme-specific foregrounds. Prompt typing is editorial. Original content, elapsed time, and future-observation ordering are preserved. Runtime input uses the documented 24fps 448x256 first-window crop.",
+  "examples": [
+    {
+      "id": "robot-highlight",
+      "kind": "paper-model",
+      "source_id": "S069",
+      "upstream_sample": "DROID 1.0.1; TRI+938130c4+2023-08-09-11h-12m-43s; 23404442.mp4",
+      "task_key": "tv2v:Task_264",
+      "sample_id": "000001",
+      "source_sample_id": "Task_264_robot_masked_action_visualization_000001843",
+      "experiment_id": "training/main/a-original-010000",
+      "recorded_outcome": "Pass",
+      "category": {
+        "en": "Perception",
+        "zh": "感知"
+      },
+      "title": {
+        "en": "Follow the visible robot",
+        "zh": "机器人随动标色"
+      },
+      "caption": {
+        "en": "Highlight the visible robot in green; preserve the scene.",
+        "zh": "将可见机器人标成绿色，保留其他场景。"
+      },
+      "instruction": "Highlight the complete visible physical robot in green, including the robot arm body, gripper, joints, and physically attached cables. Preserve the original scene, camera view, timing, and every non-robot pixel. Do not highlight furniture, printed robot images, reflections, shadows, screens, rails, pillows, drawers, or unrelated objects. Do not infer or complete robot geometry that is invisible or outside the frame.",
+      "output": {
+        "file": "robot-highlight.mp4",
+        "sha256": "d7f0d553254d5de26c2e56941f567db12b68d6b1674fab754a933caeb4a14cfa",
+        "bytes": 1103576,
+        "width": 1440,
+        "height": 640,
+        "fps": "30/1",
+        "frames": 255,
+        "duration": 8.5
+      },
+      "sources": [
+        {
+          "role": "input",
+          "sha256": "6ac60a272dccbc83b6d33de6af617e53c151d07909cf2dd9523418d057eac708",
+          "duration": 6.6,
+          "width": 1280,
+          "height": 720,
+          "fps": "15/1",
+          "frames": 99
+        },
+        {
+          "role": "model_output",
+          "sha256": "ba8c7d5214ee7585381d5cbd716495f33ccd345ff7d06dbf4cfbedf6866863ee",
+          "duration": 6.6,
+          "width": 448,
+          "height": 256,
+          "fps": "15/1",
+          "frames": 99
+        }
+      ],
+      "time_alignment": "shared-elapsed-time",
+      "source_collection": "s3://omni-reason-1/releases/v1.0.0/inference/mini/omni-reason-1/",
+      "benchmark_collection": "s3://omni-reason-1/releases/v1.0.0/benchmark/mini/",
+      "presentation": {
+        "short_instruction": "Highlight the robot in green",
+        "native_fps": true,
+        "replays": 0,
+        "added_intro_seconds": 0,
+        "added_outro_seconds": 0,
+        "min_text_pixels": 28,
+        "layout": "transparent-typed-instruction",
+        "intro_seconds": 1.4,
+        "hold_seconds": 0.5
+      },
+      "display": {
+        "light": {
+          "video": {
+            "file": "robot-highlight.mp4",
+            "sha256": "d7f0d553254d5de26c2e56941f567db12b68d6b1674fab754a933caeb4a14cfa",
+            "bytes": 1103576,
+            "width": 1440,
+            "height": 640,
+            "fps": "30/1",
+            "frames": 255,
+            "duration": 8.5
+          },
+          "alpha": {
+            "file": "robot-highlight-light.webm",
+            "sha256": "54759c450882c9169550f3cc854161b25b4764d385e940a570c37bee81bca85b",
+            "bytes": 582626,
+            "width": 1440,
+            "height": 640,
+            "fps": "30/1",
+            "frames": 255,
+            "duration": 8.5,
+            "transparent_background": true
+          },
+          "animation": {
+            "file": "robot-highlight-light.webp",
+            "sha256": "f284ccf3b86ac3b8f7d0f671427490ec30eb527f0806d1acf82eb613d848a4f6",
+            "bytes": 1971728,
+            "frames": 89,
+            "transparent_background": true,
+            "loop": 0
+          },
+          "poster": {
+            "file": "robot-highlight-light-poster.png",
+            "sha256": "16971fb113e9614e599a669de58d9a37cdf720aae8dfb5dfb5af4a3671b12bf3",
+            "bytes": 408032
+          }
+        },
+        "dark": {
+          "video": {
+            "file": "robot-highlight-dark.mp4",
+            "sha256": "f9452f737b2d4c7da4994e121e530345725d8773a5ef5510928366e1e2e40410",
+            "bytes": 1107610,
+            "width": 1440,
+            "height": 640,
+            "fps": "30/1",
+            "frames": 255,
+            "duration": 8.5
+          },
+          "alpha": {
+            "file": "robot-highlight-dark.webm",
+            "sha256": "cca701b4fd1ee46d16ad5fe35da1ce5b725caf82672a365fc4a17381b164ecae",
+            "bytes": 595856,
+            "width": 1440,
+            "height": 640,
+            "fps": "30/1",
+            "frames": 255,
+            "duration": 8.5,
+            "transparent_background": true
+          },
+          "animation": {
+            "file": "robot-highlight-dark.webp",
+            "sha256": "281fc48694a5548840c369a280cf969dac683b46b467abee729072325369739d",
+            "bytes": 1978138,
+            "frames": 89,
+            "transparent_background": true,
+            "loop": 0
+          },
+          "poster": {
+            "file": "robot-highlight-dark-poster.png",
+            "sha256": "c4d8f6c78a68005fdcf13e9512a1372e43e94bccc0970cb20b1b28bccb52ecb7",
+            "bytes": 410284
+          }
+        }
+      }
+    },
+    {
+      "id": "depth",
+      "kind": "paper-model",
+      "source_id": "S249",
+      "upstream_sample": "SANPO_Synthetic; session 1f4ebaa8a3fbb660cd2d7457b80d5022ad7d3d80c424316b17f763068d0a7a4c; camera_head/left; frames 0–49",
+      "task_key": "tv2v:Task_47",
+      "sample_id": "000001",
+      "source_sample_id": "Task_47_depth_estimation_000003923",
+      "experiment_id": "training/main/a-original-010000",
+      "recorded_outcome": "Pass",
+      "category": {
+        "en": "Geometry",
+        "zh": "几何"
+      },
+      "title": {
+        "en": "See the scene in depth",
+        "zh": "从视频理解深度"
+      },
+      "caption": {
+        "en": "Convert the moving scene into a frame-aligned depth view.",
+        "zh": "将动态场景转换成逐帧对应的深度图。"
+      },
+      "instruction": "Create a frame-aligned depth visualization while preserving the Input video's frame order, camera viewpoint, geometry, and temporal consistency. Within each clip, show the nearest valid surfaces in dark purple or blue. As distance from the camera increases, transition smoothly through cyan, green, and yellow, and show the farthest valid surfaces in dark red. Show missing or invalid depth in black.",
+      "output": {
+        "file": "depth.mp4",
+        "sha256": "509563cf8c1b9160e4ea7419c35544bb763a8c92189ca23671b983fd08647d81",
+        "bytes": 1384791,
+        "width": 1440,
+        "height": 640,
+        "fps": "30/1",
+        "frames": 132,
+        "duration": 4.4
+      },
+      "sources": [
+        {
+          "role": "input",
+          "sha256": "1f7546aadb24025f72a95e116bc66e780747835cf89b0334da71e9c265426c8e",
+          "duration": 2.5,
+          "width": 2208,
+          "height": 1242,
+          "fps": "20/1",
+          "frames": 50
+        },
+        {
+          "role": "model_output",
+          "sha256": "89c87cfad95002092adf820dd32028911212bc4749b032fffefe175ae3520672",
+          "duration": 2.5,
+          "width": 448,
+          "height": 256,
+          "fps": "20/1",
+          "frames": 50
+        }
+      ],
+      "time_alignment": "shared-elapsed-time",
+      "source_collection": "s3://omni-reason-1/releases/v1.0.0/inference/mini/omni-reason-1/",
+      "benchmark_collection": "s3://omni-reason-1/releases/v1.0.0/benchmark/mini/",
+      "presentation": {
+        "short_instruction": "Show the scene in depth",
+        "native_fps": true,
+        "replays": 0,
+        "added_intro_seconds": 0,
+        "added_outro_seconds": 0,
+        "min_text_pixels": 28,
+        "layout": "transparent-typed-instruction",
+        "intro_seconds": 1.4,
+        "hold_seconds": 0.5
+      },
+      "display": {
+        "light": {
+          "video": {
+            "file": "depth.mp4",
+            "sha256": "509563cf8c1b9160e4ea7419c35544bb763a8c92189ca23671b983fd08647d81",
+            "bytes": 1384791,
+            "width": 1440,
+            "height": 640,
+            "fps": "30/1",
+            "frames": 132,
+            "duration": 4.4
+          },
+          "alpha": {
+            "file": "depth-light.webm",
+            "sha256": "7500a482cfca03d3f8c8758aeb0bba34039d864f93332737e38c999839a45506",
+            "bytes": 1046969,
+            "width": 1440,
+            "height": 640,
+            "fps": "30/1",
+            "frames": 132,
+            "duration": 4.4,
+            "transparent_background": true
+          },
+          "animation": {
+            "file": "depth-light.webp",
+            "sha256": "3f96fdbb65f08c82c904ccf3eb8d9c899795833e0f2ecb34ae03cf14da67c9b8",
+            "bytes": 589124,
+            "frames": 43,
+            "transparent_background": true,
+            "loop": 0
+          },
+          "poster": {
+            "file": "depth-light-poster.png",
+            "sha256": "b23e6873f5be427e76609bfa832cbda6ec6a842d5ff2ed3dd5006266255003c7",
+            "bytes": 428381
+          }
+        },
+        "dark": {
+          "video": {
+            "file": "depth-dark.mp4",
+            "sha256": "86f3692388baf42c52a4561d3207e6f87e064cb4467bd643b88547ba9b608ff2",
+            "bytes": 1398556,
+            "width": 1440,
+            "height": 640,
+            "fps": "30/1",
+            "frames": 132,
+            "duration": 4.4
+          },
+          "alpha": {
+            "file": "depth-dark.webm",
+            "sha256": "a43c97d63f975bfd6f9e14e7ea65b6bb84a8337c96f859366b99907cab8f8847",
+            "bytes": 1053997,
+            "width": 1440,
+            "height": 640,
+            "fps": "30/1",
+            "frames": 132,
+            "duration": 4.4,
+            "transparent_background": true
+          },
+          "animation": {
+            "file": "depth-dark.webp",
+            "sha256": "30799f681d2f56954a65696f2ae237d15621cc36616db7ef08510d1cf07cdbd4",
+            "bytes": 594992,
+            "frames": 43,
+            "transparent_background": true,
+            "loop": 0
+          },
+          "poster": {
+            "file": "depth-dark-poster.png",
+            "sha256": "9bb59f361bffc158b1e1add666223a825fa3db5f9f99fa1a4d9471ebaaa54749",
+            "bytes": 430127
+          }
+        }
+      }
+    },
+    {
+      "id": "rain-removal",
+      "kind": "paper-model",
+      "source_id": "S027",
+      "upstream_sample": "Big Buck Bunny, Blender Foundation (2008), frames 3498–3578 at 24 fps. CC BY 3.0. Simulated rain added to the input; the selected answer is the recorded Full/Transfer model output.",
+      "task_key": "tv2v:Task_405",
+      "sample_id": "000001",
+      "source_sample_id": "Task_405_temporally_consistent_rain_restoration_000000462",
+      "experiment_id": "training/additional/a-original-010000",
+      "recorded_outcome": "Pass",
+      "category": {
+        "en": "Restoration",
+        "zh": "恢复"
+      },
+      "title": {
+        "en": "Remove rain from a moving scene",
+        "zh": "去除动态场景中的雨线"
+      },
+      "caption": {
+        "en": "Remove simulated rain while preserving the scene and motion. Recorded Transfer example.",
+        "zh": "去除模拟雨线并保留场景与运动；这是已有 Transfer 输出。"
+      },
+      "instruction": "Remove the temporally consistent rain from the video and restore the clean scene while preserving all objects, motion, framing, and lighting.",
+      "output": {
+        "file": "rain-removal.mp4",
+        "sha256": "c76c7434311cdf6527bb522fe30d683c143f5a4e226f15af774f19122f39985c",
+        "bytes": 2184822,
+        "width": 1440,
+        "height": 640,
+        "fps": "30/1",
+        "frames": 159,
+        "duration": 5.3
+      },
+      "sources": [
+        {
+          "role": "input",
+          "sha256": "a1d6404d04915bf39c1be511e7eca809e130b72e9b1c1ef081df365ef1ab8b80",
+          "frames": 81,
+          "fps": "24/1",
+          "duration": 3.375,
+          "width": 1920,
+          "height": 1080
+        },
+        {
+          "role": "model_output",
+          "sha256": "60001937ca9a8e0194e5033f060ecfe114d40e5a4409a172c92f58a59d9289fa",
+          "frames": 81,
+          "fps": "24/1",
+          "duration": 3.375,
+          "width": 448,
+          "height": 256
+        }
+      ],
+      "time_alignment": "shared-elapsed-time",
+      "source_collection": "full/transfer",
+      "benchmark_collection": "full/transfer",
+      "presentation": {
+        "short_instruction": "Remove rain. Keep the scene and motion.",
+        "native_fps": true,
+        "replays": 0,
+        "added_intro_seconds": 0,
+        "added_outro_seconds": 0,
+        "min_text_pixels": 28,
+        "layout": "transparent-typed-instruction",
+        "intro_seconds": 1.4,
+        "hold_seconds": 0.5
+      },
+      "display": {
+        "light": {
+          "video": {
+            "file": "rain-removal.mp4",
+            "sha256": "c76c7434311cdf6527bb522fe30d683c143f5a4e226f15af774f19122f39985c",
+            "bytes": 2184822,
+            "width": 1440,
+            "height": 640,
+            "fps": "30/1",
+            "frames": 159,
+            "duration": 5.3
+          },
+          "alpha": {
+            "file": "rain-removal-light.webm",
+            "sha256": "3da16ebab2b5d32f3d976b6b6d1bfceed01dbcbc3a2a0831ff52d38d065a82fe",
+            "bytes": 1985408,
+            "width": 1440,
+            "height": 640,
+            "fps": "30/1",
+            "frames": 159,
+            "duration": 5.3,
+            "transparent_background": true
+          },
+          "animation": {
+            "file": "rain-removal-light.webp",
+            "sha256": "d4d756785eec3ff2e63d41d932d72e4d654d745c4281a9bb34ff3a405042d96f",
+            "bytes": 1826056,
+            "frames": 54,
+            "transparent_background": true,
+            "loop": 0
+          },
+          "poster": {
+            "file": "rain-removal-light-poster.png",
+            "sha256": "361b9e326da3334df43a14ebbd9ea8bfc39eb78310ad36a0e7737753ca2865a8",
+            "bytes": 660840
+          }
+        },
+        "dark": {
+          "video": {
+            "file": "rain-removal-dark.mp4",
+            "sha256": "553da54961144536565825582f73defe2f56cf8660acffeeb14ed6be7e1cbd2b",
+            "bytes": 2206742,
+            "width": 1440,
+            "height": 640,
+            "fps": "30/1",
+            "frames": 159,
+            "duration": 5.3
+          },
+          "alpha": {
+            "file": "rain-removal-dark.webm",
+            "sha256": "376831f107119145aa07361d6fb74fb27db6255e1f42f4493632d4496fd11911",
+            "bytes": 2004528,
+            "width": 1440,
+            "height": 640,
+            "fps": "30/1",
+            "frames": 159,
+            "duration": 5.3,
+            "transparent_background": true
+          },
+          "animation": {
+            "file": "rain-removal-dark.webp",
+            "sha256": "9489b10eeb00352ab92f176bb6bde844785ae2c4381980084f85bdce7d7c451b",
+            "bytes": 1833208,
+            "frames": 54,
+            "transparent_background": true,
+            "loop": 0
+          },
+          "poster": {
+            "file": "rain-removal-dark-poster.png",
+            "sha256": "d396c60cb90ee99c6479b12eeafe09250f2dc3e035b3640b6a1cd24aeb1da3c6",
+            "bytes": 663318
+          }
+        }
+      }
+    },
+    {
+      "id": "circuit-reasoning",
+      "kind": "paper-model",
+      "source_id": "S095",
+      "upstream_sample": "Original procedural circuit, candidate-000002528; generator seed 407002528. Five bulbs activate in battery-distance order after the switch closes.",
+      "task_key": "tv2v:Task_407",
+      "sample_id": "000003",
+      "source_sample_id": "Task_407_circuit_connectivity_reasoning_000002528",
+      "experiment_id": "training/main/a-original-010000",
+      "recorded_outcome": "Pass",
+      "category": {
+        "en": "Reasoning",
+        "zh": "推理"
+      },
+      "title": {
+        "en": "Light the bulbs in order",
+        "zh": "让五盏灯依次亮起"
+      },
+      "caption": {
+        "en": "Close the switch, then illuminate the five connected bulbs in order from the battery.",
+        "zh": "开关闭合后，让已连通的五盏灯从电池一端依次亮起。"
+      },
+      "instruction": "One switch in the circuit closes. Predict the result: from the moment the switch finishes closing, light up exactly the bulbs that now have a complete path from the battery through closed switches, turning them on one by one in order of their distance from the battery, and keep every bulb without a complete path dark. Keep everything else in the diagram unchanged.",
+      "output": {
+        "file": "circuit-reasoning.mp4",
+        "sha256": "6ed4358339e9ae65d63c20ee73179122850a54a3e4ef9af42bcfd67ef4058d7b",
+        "bytes": 149989,
+        "width": 1440,
+        "height": 640,
+        "fps": "30/1",
+        "frames": 237,
+        "duration": 7.9
+      },
+      "sources": [
+        {
+          "role": "input",
+          "sha256": "774eb9e4ac6854e703bcf6dd7558dd1c2163562dafc21f3b09deff3d11e69f97",
+          "frames": 60,
+          "fps": "10/1",
+          "duration": 6.0,
+          "width": 960,
+          "height": 640
+        },
+        {
+          "role": "model_output",
+          "sha256": "b1fa69d55403a4727e612dc61482f13e52092efb289cff43a13fbca282273c87",
+          "frames": 60,
+          "fps": "10/1",
+          "duration": 6.0,
+          "width": 384,
+          "height": 288
+        }
+      ],
+      "time_alignment": "shared-elapsed-time",
+      "source_collection": "full/main",
+      "benchmark_collection": "full/main",
+      "presentation": {
+        "short_instruction": "Close the switch. Light the bulbs in order.",
+        "native_fps": true,
+        "replays": 0,
+        "added_intro_seconds": 0,
+        "added_outro_seconds": 0,
+        "min_text_pixels": 28,
+        "layout": "transparent-typed-instruction",
+        "intro_seconds": 1.4,
+        "hold_seconds": 0.5
+      },
+      "display": {
+        "light": {
+          "video": {
+            "file": "circuit-reasoning.mp4",
+            "sha256": "6ed4358339e9ae65d63c20ee73179122850a54a3e4ef9af42bcfd67ef4058d7b",
+            "bytes": 149989,
+            "width": 1440,
+            "height": 640,
+            "fps": "30/1",
+            "frames": 237,
+            "duration": 7.9
+          },
+          "alpha": {
+            "file": "circuit-reasoning-light.webm",
+            "sha256": "adf005f521c668d54bf9a0a42adf9e123d20af13fed50a0d44a4ad01970bfade",
+            "bytes": 173946,
+            "width": 1440,
+            "height": 640,
+            "fps": "30/1",
+            "frames": 237,
+            "duration": 7.9,
+            "transparent_background": true
+          },
+          "animation": {
+            "file": "circuit-reasoning-light.webp",
+            "sha256": "1c7a290ea9ddcbae415efb91f713f9e80229f6141d82f0aec2d41717b5f0568f",
+            "bytes": 241732,
+            "frames": 67,
+            "transparent_background": true,
+            "loop": 0
+          },
+          "poster": {
+            "file": "circuit-reasoning-light-poster.png",
+            "sha256": "a30038c8b200156b077a6f30c1f8a69c891a42d23febcb7bd11090a47ba7c1d4",
+            "bytes": 100647
+          }
+        },
+        "dark": {
+          "video": {
+            "file": "circuit-reasoning-dark.mp4",
+            "sha256": "67f882a8365c68e849e4239ae6d4054df25a1bd1b503e21eaa77aca1eff07c0e",
+            "bytes": 147143,
+            "width": 1440,
+            "height": 640,
+            "fps": "30/1",
+            "frames": 237,
+            "duration": 7.9
+          },
+          "alpha": {
+            "file": "circuit-reasoning-dark.webm",
+            "sha256": "917ae7252796d0f1521788f8bd9a2439a03fd140342abb496a324454279ffc84",
+            "bytes": 186100,
+            "width": 1440,
+            "height": 640,
+            "fps": "30/1",
+            "frames": 237,
+            "duration": 7.9,
+            "transparent_background": true
+          },
+          "animation": {
+            "file": "circuit-reasoning-dark.webp",
+            "sha256": "0bc620a83ff56d2ba33b7b798f70d0c225399835d07699185ade3ea1e739a71c",
+            "bytes": 248544,
+            "frames": 67,
+            "transparent_background": true,
+            "loop": 0
+          },
+          "poster": {
+            "file": "circuit-reasoning-dark-poster.png",
+            "sha256": "c85b4b5867367bd399d7f27dd22a87162ca8f4ba6452546d3ba8573bb124bd60",
+            "bytes": 100842
+          }
+        }
+      }
+    },
+    {
+      "id": "laser-reasoning",
+      "kind": "paper-model",
+      "source_id": "S095",
+      "upstream_sample": "Procedural scene; seed 306001033",
+      "task_key": "tv2v:Task_306",
+      "sample_id": "000001",
+      "source_sample_id": "Task_306_laser_reflection_path_prediction_000001033",
+      "experiment_id": "training/main/a-original-010000",
+      "recorded_outcome": "Pass",
+      "category": {
+        "en": "Reasoning",
+        "zh": "推理"
+      },
+      "title": {
+        "en": "Trace the reflected beam",
+        "zh": "预测激光反射路径"
+      },
+      "caption": {
+        "en": "Predict the laser path through the mirrors to its target.",
+        "zh": "根据镜面布局，预测光路与最终目标。"
+      },
+      "instruction": "The laser emitter lights up and starts firing an invisible beam. Predict the beam's full path: from the moment the emitter turns on, draw the beam propagating at constant speed, reflecting off each mirror with the angle of reflection equal to the angle of incidence, stopping when it is absorbed or leaves the scene, and lighting up the target if it is hit. Keep the traveled path visible and everything else in the scene unchanged.",
+      "output": {
+        "file": "laser-reasoning.mp4",
+        "sha256": "144e56d56152d22c7a70e22d26c12870f76e4e14a02425d1282a57b9eaab0d59",
+        "bytes": 70525,
+        "width": 1440,
+        "height": 640,
+        "fps": "30/1",
+        "frames": 153,
+        "duration": 5.1
+      },
+      "sources": [
+        {
+          "role": "input",
+          "sha256": "7329f25ffca1a3c463adeae2f7b9768fd38abedf660947c044050c6003d5e9f9",
+          "duration": 3.2,
+          "width": 256,
+          "height": 256,
+          "fps": "10/1",
+          "frames": 32
+        },
+        {
+          "role": "model_output",
+          "sha256": "acd4791f89f0e1fe80c6b50faabfe32c31d2fd2d3152434738c82a83c31382b5",
+          "duration": 3.2,
+          "width": 256,
+          "height": 256,
+          "fps": "10/1",
+          "frames": 32
+        }
+      ],
+      "time_alignment": "shared-elapsed-time",
+      "source_collection": "s3://omni-reason-1/releases/v1.0.0/inference/mini/omni-reason-1/",
+      "benchmark_collection": "s3://omni-reason-1/releases/v1.0.0/benchmark/mini/",
+      "presentation": {
+        "short_instruction": "Trace the reflected laser beam",
+        "native_fps": true,
+        "replays": 0,
+        "added_intro_seconds": 0,
+        "added_outro_seconds": 0,
+        "min_text_pixels": 28,
+        "layout": "transparent-typed-instruction",
+        "intro_seconds": 1.4,
+        "hold_seconds": 0.5
+      },
+      "display": {
+        "light": {
+          "video": {
+            "file": "laser-reasoning.mp4",
+            "sha256": "144e56d56152d22c7a70e22d26c12870f76e4e14a02425d1282a57b9eaab0d59",
+            "bytes": 70525,
+            "width": 1440,
+            "height": 640,
+            "fps": "30/1",
+            "frames": 153,
+            "duration": 5.1
+          },
+          "alpha": {
+            "file": "laser-reasoning-light.webm",
+            "sha256": "d1658b48b34a3674506cf65c89df3ccc81a3a18762743ca6a386bc8999052656",
+            "bytes": 110628,
+            "width": 1440,
+            "height": 640,
+            "fps": "30/1",
+            "frames": 153,
+            "duration": 5.1,
+            "transparent_background": true
+          },
+          "animation": {
+            "file": "laser-reasoning-light.webp",
+            "sha256": "7c0f66e0b56b976ba34432dd1070105f623360ae470c17c51f67dfd120bf4dcb",
+            "bytes": 83150,
+            "frames": 44,
+            "transparent_background": true,
+            "loop": 0
+          },
+          "poster": {
+            "file": "laser-reasoning-light-poster.png",
+            "sha256": "9e0f27ed8cf9eb6618e3f70aee6b7bb10f30e4be83949d411ffae569edac696c",
+            "bytes": 117138
+          }
+        },
+        "dark": {
+          "video": {
+            "file": "laser-reasoning-dark.mp4",
+            "sha256": "e35f8b43768716de922ab1b6221507123c93007dc8376d5615b82c928f7df9d2",
+            "bytes": 69654,
+            "width": 1440,
+            "height": 640,
+            "fps": "30/1",
+            "frames": 153,
+            "duration": 5.1
+          },
+          "alpha": {
+            "file": "laser-reasoning-dark.webm",
+            "sha256": "4466e4d580b88bbcf91e799c5b7e71a6f0a2e38434d36946a8d9e182fc20e872",
+            "bytes": 122037,
+            "width": 1440,
+            "height": 640,
+            "fps": "30/1",
+            "frames": 153,
+            "duration": 5.1,
+            "transparent_background": true
+          },
+          "animation": {
+            "file": "laser-reasoning-dark.webp",
+            "sha256": "7b739be19276ca6268eaa38a399a288d3c69c9e52b8758940d563e2c9d886715",
+            "bytes": 89022,
+            "frames": 44,
+            "transparent_background": true,
+            "loop": 0
+          },
+          "poster": {
+            "file": "laser-reasoning-dark-poster.png",
+            "sha256": "31ea6e136831d3bc781418627dd903aa8e6cbf332c4da69bcd34fe95652fe9c5",
+            "bytes": 120850
+          }
+        }
+      }
+    },
+    {
+      "id": "robot-action",
+      "kind": "paper-model",
+      "source_id": "S069",
+      "upstream_sample": "DROID 1.0.1; RPL+cb4f6842+2023-05-23-14h-47m-12s:ext1; 24013089.mp4",
+      "task_key": "tv2v:Task_298",
+      "sample_id": "000001",
+      "source_sample_id": "Task_298_droid_language_conditioned_robot_task_completion_000003356",
+      "experiment_id": "training/main/a-original-010000",
+      "recorded_outcome": "Pass",
+      "category": {
+        "en": "Action prediction",
+        "zh": "动作预测"
+      },
+      "title": {
+        "en": "Continue the robot action",
+        "zh": "预测机器人后续动作"
+      },
+      "caption": {
+        "en": "Play the complete observed input first, then the model continuation; the input end frame stays visible.",
+        "zh": "完整播放观察输入后，再播放模型预测；此时左侧保留输入末帧。"
+      },
+      "instruction": "Complete the robot task. Use the current camera image as the coordinate system: left and right are the left and right sides of this image, and up and down are its top and bottom. Move the green can from blue cabinet to green cup, moving toward the bottom of the current camera image once.",
+      "output": {
+        "file": "robot-action.mp4",
+        "sha256": "e5287f2c754472241766709ca2e1073fd107a25e91a54b151d07a852ea053a52",
+        "bytes": 662294,
+        "width": 1440,
+        "height": 640,
+        "fps": "30/1",
+        "frames": 208,
+        "duration": 6.933333
+      },
+      "sources": [
+        {
+          "role": "input",
+          "sha256": "a0318f80f22b3aaf0ef46ab77236d5dedab2775d90d32fd2e1b70987b4db1fe7",
+          "duration": 1.0,
+          "width": 1280,
+          "height": 720,
+          "fps": "60/1",
+          "frames": 60
+        },
+        {
+          "role": "model_output",
+          "sha256": "5bb13ad4cedc2f09669fad7806229b1d9d91e3c32eccb63d4614cdcc2fd4a3a8",
+          "duration": 4.033333,
+          "width": 448,
+          "height": 256,
+          "fps": "5790/121",
+          "frames": 193
+        }
+      ],
+      "time_alignment": "observed-input-then-future",
+      "source_collection": "s3://omni-reason-1/releases/v1.0.0/inference/mini/omni-reason-1/",
+      "benchmark_collection": "s3://omni-reason-1/releases/v1.0.0/benchmark/mini/",
+      "presentation": {
+        "short_instruction": "Move the green can from the cabinet to the cup.",
+        "native_fps": true,
+        "replays": 0,
+        "added_intro_seconds": 0,
+        "added_outro_seconds": 0,
+        "min_text_pixels": 28,
+        "sequential": true,
+        "observed_input_seconds": 1.0,
+        "model_output_seconds": 4.033333333333333,
+        "layout": "transparent-typed-instruction",
+        "intro_seconds": 1.4,
+        "hold_seconds": 0.5
+      },
+      "display": {
+        "light": {
+          "video": {
+            "file": "robot-action.mp4",
+            "sha256": "e5287f2c754472241766709ca2e1073fd107a25e91a54b151d07a852ea053a52",
+            "bytes": 662294,
+            "width": 1440,
+            "height": 640,
+            "fps": "30/1",
+            "frames": 208,
+            "duration": 6.933333
+          },
+          "alpha": {
+            "file": "robot-action-light.webm",
+            "sha256": "a2c037a953b64674967dca436f4fb78b016055dc51201bb32e631b8562aeb288",
+            "bytes": 528374,
+            "width": 1440,
+            "height": 640,
+            "fps": "30/1",
+            "frames": 208,
+            "duration": 6.933333333333334,
+            "transparent_background": true
+          },
+          "animation": {
+            "file": "robot-action-light.webp",
+            "sha256": "116cfed83a98558525087c455fb21fb959f9b770a22e5912be9e83ef33809ffa",
+            "bytes": 1045702,
+            "frames": 74,
+            "transparent_background": true,
+            "loop": 0
+          },
+          "poster": {
+            "file": "robot-action-light-poster.png",
+            "sha256": "0b1388b00ebd05efb5ad19a10cd9e3ba105f1ebaa42c624870ac90cf0a7b9073",
+            "bytes": 425617
+          }
+        },
+        "dark": {
+          "video": {
+            "file": "robot-action-dark.mp4",
+            "sha256": "9b8bca973854542c490ac7e6986e0e5520acd2bc77ff8e48043d93877359098f",
+            "bytes": 665119,
+            "width": 1440,
+            "height": 640,
+            "fps": "30/1",
+            "frames": 208,
+            "duration": 6.933333
+          },
+          "alpha": {
+            "file": "robot-action-dark.webm",
+            "sha256": "b975ae0ad584e9754906dfab178685035ff9c6678542f4ad15759e825af988f9",
+            "bytes": 539468,
+            "width": 1440,
+            "height": 640,
+            "fps": "30/1",
+            "frames": 208,
+            "duration": 6.933333333333334,
+            "transparent_background": true
+          },
+          "animation": {
+            "file": "robot-action-dark.webp",
+            "sha256": "6f0b3c60f210b4ed231ee11b60fad5435b55d099e6e320f35931ae7407a5034c",
+            "bytes": 1056170,
+            "frames": 74,
+            "transparent_background": true,
+            "loop": 0
+          },
+          "poster": {
+            "file": "robot-action-dark-poster.png",
+            "sha256": "23226d495472e6a2e7e6995aef7d9b20e082d1a86a8c081f5d33656702f0b7e5",
+            "bytes": 421217
+          }
+        }
+      }
+    },
+    {
+      "id": "data-robot-highlighting",
+      "kind": "data",
+      "source_id": "S069",
+      "upstream_sample": "DROID 1.0.1; TRI+938130c4+2023-08-09-11h-12m-43s; 23404442.mp4",
+      "task_key": "tv2v:Task_264",
+      "sample_id": "000001",
+      "source_sample_id": "Task_264_robot_masked_action_visualization_000001843",
+      "category": {
+        "en": "Data format",
+        "zh": "数据范式"
+      },
+      "title": {
+        "en": "Highlight the visible robot",
+        "zh": "标注可见机器人"
+      },
+      "caption": {
+        "en": "Input and dataset supervision; this is not a generated model answer.",
+        "zh": "展示输入与数据监督目标，不是模型生成结果。"
+      },
+      "instruction": "Highlight the complete visible physical robot in green, including the robot arm body, gripper, joints, and physically attached cables. Preserve the original scene, camera view, timing, and every non-robot pixel. Do not highlight furniture, printed robot images, reflections, shadows, screens, rails, pillows, drawers, or unrelated objects. Do not infer or complete robot geometry that is invisible or outside the frame.",
+      "output": {
+        "file": "data-robot-highlighting.mp4",
+        "sha256": "261618ee77117a8f4723b1e7658c8f69fb9d8782e1c059e56cd6c9177b20c6b9",
+        "bytes": 1232467,
+        "width": 1440,
+        "height": 640,
+        "fps": "30/1",
+        "frames": 255,
+        "duration": 8.5
+      },
+      "sources": [
+        {
+          "role": "input",
+          "sha256": "6ac60a272dccbc83b6d33de6af617e53c151d07909cf2dd9523418d057eac708",
+          "frames": 99,
+          "fps": "15/1",
+          "duration": 6.6,
+          "width": 1280,
+          "height": 720
+        },
+        {
+          "role": "data_target",
+          "sha256": "4aabc19ead83e358717f09b39df45339e72754d158f15c67d6903ed6532dbc99",
+          "frames": 99,
+          "fps": "15/1",
+          "duration": 6.6,
+          "width": 1280,
+          "height": 720
+        }
+      ],
+      "time_alignment": "shared-elapsed-time",
+      "benchmark_collection": "s3://omni-reason-1/releases/v1.0.0/benchmark/mini/",
+      "presentation": {
+        "short_instruction": "Highlight the robot in green",
+        "native_fps": true,
+        "replays": 0,
+        "added_intro_seconds": 0,
+        "added_outro_seconds": 0,
+        "min_text_pixels": 28,
+        "layout": "transparent-typed-instruction",
+        "intro_seconds": 1.4,
+        "hold_seconds": 0.5
+      },
+      "display": {
+        "light": {
+          "video": {
+            "file": "data-robot-highlighting.mp4",
+            "sha256": "261618ee77117a8f4723b1e7658c8f69fb9d8782e1c059e56cd6c9177b20c6b9",
+            "bytes": 1232467,
+            "width": 1440,
+            "height": 640,
+            "fps": "30/1",
+            "frames": 255,
+            "duration": 8.5
+          },
+          "alpha": {
+            "file": "data-robot-highlighting-light.webm",
+            "sha256": "205ed16f8b02ceb909c914bcc0da26062d73e497b91ac14e4e3433690dfaa805",
+            "bytes": 656415,
+            "width": 1440,
+            "height": 640,
+            "fps": "30/1",
+            "frames": 255,
+            "duration": 8.5,
+            "transparent_background": true
+          },
+          "animation": {
+            "file": "data-robot-highlighting-light.webp",
+            "sha256": "d458ebb8c4d263b68d3b366d9db33509e8ba00384117f6b51fc09a55e9757f5c",
+            "bytes": 2077154,
+            "frames": 89,
+            "transparent_background": true,
+            "loop": 0
+          },
+          "poster": {
+            "file": "data-robot-highlighting-light-poster.png",
+            "sha256": "337ef6d05683530475e62041e3575e2f8a0c65d49467cd3d1a06bdf15b892d09",
+            "bytes": 403597
+          }
+        },
+        "dark": {
+          "video": {
+            "file": "data-robot-highlighting-dark.mp4",
+            "sha256": "7eb2c0a7197eff670c4896a25f88a8a563ac3b7b8337fce42bfc3f07abe7b6be",
+            "bytes": 1238135,
+            "width": 1440,
+            "height": 640,
+            "fps": "30/1",
+            "frames": 255,
+            "duration": 8.5
+          },
+          "alpha": {
+            "file": "data-robot-highlighting-dark.webm",
+            "sha256": "dcf90b6ee6382604cc41ee4e809e95a5b44f96dd7686d46d3b7668c2d7e5ee40",
+            "bytes": 667539,
+            "width": 1440,
+            "height": 640,
+            "fps": "30/1",
+            "frames": 255,
+            "duration": 8.5,
+            "transparent_background": true
+          },
+          "animation": {
+            "file": "data-robot-highlighting-dark.webp",
+            "sha256": "ceee48dc7d8e84c6ebdb2e61a06f10361a3594a339087f480e02a964e0b44efd",
+            "bytes": 2083620,
+            "frames": 89,
+            "transparent_background": true,
+            "loop": 0
+          },
+          "poster": {
+            "file": "data-robot-highlighting-dark-poster.png",
+            "sha256": "5c2ee732a67f5d9e9e9a1f195e4967beaf9c1ac45865fe749f94f54111076d98",
+            "bytes": 406020
+          }
+        }
+      }
+    },
+    {
+      "id": "data-cross-view",
+      "kind": "data",
+      "source_id": "S069",
+      "upstream_sample": "cadene/droid@c8fbc029c9786fd4377ea20d9535e86d88199c0f; episode_073986. Exterior input, wrist-camera target, and its first frame as the task-declared reference.",
+      "task_key": "rv2v:Task_251",
+      "sample_id": "000001",
+      "source_sample_id": "Task_251_real_robot_cross_view_translation_000073986",
+      "category": {
+        "en": "Data format",
+        "zh": "数据范式"
+      },
+      "title": {
+        "en": "Translate to the reference camera view",
+        "zh": "转换到参考相机视角"
+      },
+      "caption": {
+        "en": "Input and dataset supervision; this is not a generated model answer.",
+        "zh": "展示输入与数据监督目标，不是模型生成结果。"
+      },
+      "instruction": "Using reference_image1 as the initial wrist-camera view, translate the synchronized external-camera video into the wrist-camera view of the same robot episode. Preserve the robot action, scene geometry, and frame-level timing.",
+      "output": {
+        "file": "data-cross-view.mp4",
+        "sha256": "89ca706added5ae311393b011534916141715136bec2858290e2f0b3dd36b805",
+        "bytes": 950943,
+        "width": 1440,
+        "height": 640,
+        "fps": "30/1",
+        "frames": 177,
+        "duration": 5.9
+      },
+      "sources": [
+        {
+          "role": "input",
+          "sha256": "e01ac4515dfe5416cb6c22336e9b844a11b985e8bd50acb639d3ee380db9b374",
+          "width": 320,
+          "height": 180,
+          "fps": "15/1",
+          "frames": 60,
+          "duration": 4.0
+        },
+        {
+          "role": "data_target",
+          "sha256": "3e8bca5b18bf76d6c1ccbe086833fee657706a146384453f1f0eda48571751cf",
+          "width": 320,
+          "height": 180,
+          "fps": "15/1",
+          "frames": 60,
+          "duration": 4.0
+        },
+        {
+          "role": "reference",
+          "sha256": "94f6d76077298a1a625ec611b1f64997aff26ad41f445ff4b4cfc9bb1f98c58c"
+        }
+      ],
+      "time_alignment": "shared-elapsed-time",
+      "benchmark_collection": "s3://omni-reason-1/releases/v1.0.0/benchmark/full/main/",
+      "presentation": {
+        "short_instruction": "Follow the reference camera view",
+        "native_fps": true,
+        "replays": 0,
+        "added_intro_seconds": 0,
+        "added_outro_seconds": 0,
+        "min_text_pixels": 24,
+        "layout": "transparent-typed-instruction",
+        "intro_seconds": 1.4,
+        "hold_seconds": 0.5
+      },
+      "source_collection": "s3://omni-reason-1/releases/v1.0.0/benchmark/full/main/",
+      "display": {
+        "light": {
+          "video": {
+            "file": "data-cross-view.mp4",
+            "sha256": "89ca706added5ae311393b011534916141715136bec2858290e2f0b3dd36b805",
+            "bytes": 950943,
+            "width": 1440,
+            "height": 640,
+            "fps": "30/1",
+            "frames": 177,
+            "duration": 5.9
+          },
+          "alpha": {
+            "file": "data-cross-view-light.webm",
+            "sha256": "b2451cc349d8f912de0a956b6b151e554cf4c55d6f06fbcb651c17fd79c7031e",
+            "bytes": 557142,
+            "width": 1440,
+            "height": 640,
+            "fps": "30/1",
+            "frames": 177,
+            "duration": 5.9,
+            "transparent_background": true
+          },
+          "animation": {
+            "file": "data-cross-view-light.webp",
+            "sha256": "55492e0f3ad078bec557c20cf05021d605f1a5606a5680aa4846b8f9c48e6b83",
+            "bytes": 855940,
+            "frames": 60,
+            "transparent_background": true,
+            "loop": 0
+          },
+          "poster": {
+            "file": "data-cross-view-light-poster.png",
+            "sha256": "00c85b537aa3cdbabefa6080c2f3ea4e9350abcc9fadf59b13bc1d10e465555d",
+            "bytes": 484555
+          }
+        },
+        "dark": {
+          "video": {
+            "file": "data-cross-view-dark.mp4",
+            "sha256": "96060ac7a2bf26fca5e7ba2106362f02920feb0683c35375efe0e5daf88dfb64",
+            "bytes": 957141,
+            "width": 1440,
+            "height": 640,
+            "fps": "30/1",
+            "frames": 177,
+            "duration": 5.9
+          },
+          "alpha": {
+            "file": "data-cross-view-dark.webm",
+            "sha256": "cd202a9be4c9794dda29ea58745b65266a503f33ed75ed4d85443feec840975b",
+            "bytes": 569460,
+            "width": 1440,
+            "height": 640,
+            "fps": "30/1",
+            "frames": 177,
+            "duration": 5.9,
+            "transparent_background": true
+          },
+          "animation": {
+            "file": "data-cross-view-dark.webp",
+            "sha256": "529e5220b33b4b287e3b25c8e04b42e0b0ad6b816ebe756a21219bb01ee84ddd",
+            "bytes": 863250,
+            "frames": 60,
+            "transparent_background": true,
+            "loop": 0
+          },
+          "poster": {
+            "file": "data-cross-view-dark-poster.png",
+            "sha256": "2f7ebd15abe90e96da871dc5424c7a5dd8bcb04eec5a3aef4a9c92b3017a4ce2",
+            "bytes": 486055
+          }
+        }
+      }
+    },
+    {
+      "id": "runtime-robot",
+      "kind": "runtime-model",
+      "source_id": "S069",
+      "upstream_sample": "DROID 1.0.1; TRI+938130c4+2023-08-09-11h-12m-43s; 23404442.mp4",
+      "task_key": "tv2v:Task_264",
+      "sample_id": "000001",
+      "source_sample_id": "Task_264_robot_masked_action_visualization_000001843",
+      "category": {
+        "en": "First run",
+        "zh": "首次运行"
+      },
+      "title": {
+        "en": "Try robot highlighting",
+        "zh": "运行机器人标色示例"
+      },
+      "caption": {
+        "en": "Actual CUDA first-run output / 25 frames at 24 fps",
+        "zh": "实际 CUDA 入门示例输出：24 fps，共 25 帧。"
+      },
+      "instruction": "Highlight the complete visible physical robot in green, including the robot arm body, gripper, joints, and physically attached cables. Preserve the original scene, camera view, timing, and every non-robot pixel. Do not highlight furniture, printed robot images, reflections, shadows, screens, rails, pillows, drawers, or unrelated objects. Do not infer or complete robot geometry that is invisible or outside the frame.",
+      "output": {
+        "file": "runtime-robot.mp4",
+        "sha256": "53d5a200fd7d255bb24f9c608b9769c19cd7f34b0fbe5ad60b1211c22217e6bf",
+        "bytes": 207891,
+        "width": 1440,
+        "height": 640,
+        "fps": "30/1",
+        "frames": 89,
+        "duration": 2.966667
+      },
+      "sources": [
+        {
+          "role": "input",
+          "sha256": "6ac60a272dccbc83b6d33de6af617e53c151d07909cf2dd9523418d057eac708",
+          "duration": 6.6,
+          "width": 1280,
+          "height": 720,
+          "fps": "15/1",
+          "frames": 99
+        },
+        {
+          "role": "model_output",
+          "sha256": "527f5ca7c1e07357619e0f24aa3c384b48e42da09e9df48636f0a3f4b0898c0c",
+          "duration": 1.041667,
+          "width": 448,
+          "height": 256,
+          "fps": "24/1",
+          "frames": 25
+        }
+      ],
+      "time_alignment": "first-runtime-window",
+      "configuration": {
+        "frames": 25,
+        "height": 256,
+        "width": 448,
+        "fps": 24,
+        "steps": 50,
+        "cfg_scale": 1.5,
+        "seed": 42,
+        "input_window": "First 25 frames at 24 fps; aspect-preserving resize and center crop"
+      },
+      "presentation": {
+        "short_instruction": "Highlight the robot in green",
+        "native_fps": true,
+        "replays": 0,
+        "added_intro_seconds": 0,
+        "added_outro_seconds": 0,
+        "min_text_pixels": 28,
+        "layout": "transparent-typed-instruction",
+        "intro_seconds": 1.4,
+        "hold_seconds": 0.5
+      },
+      "display": {
+        "light": {
+          "video": {
+            "file": "runtime-robot.mp4",
+            "sha256": "53d5a200fd7d255bb24f9c608b9769c19cd7f34b0fbe5ad60b1211c22217e6bf",
+            "bytes": 207891,
+            "width": 1440,
+            "height": 640,
+            "fps": "30/1",
+            "frames": 89,
+            "duration": 2.966667
+          },
+          "alpha": {
+            "file": "runtime-robot-light.webm",
+            "sha256": "a1ef0db11d883591b40ed77a7133414fa727f3edc7c0e33e0b1d033e3b7f4883",
+            "bytes": 127220,
+            "width": 1440,
+            "height": 640,
+            "fps": "30/1",
+            "frames": 89,
+            "duration": 2.966666666666667,
+            "transparent_background": true
+          },
+          "animation": {
+            "file": "runtime-robot-light.webp",
+            "sha256": "fa904c340c09047f51e7bc9b6c01e7d688c7cbe8536c144356228f188603b605",
+            "bytes": 285030,
+            "frames": 26,
+            "transparent_background": true,
+            "loop": 0
+          },
+          "poster": {
+            "file": "runtime-robot-light-poster.png",
+            "sha256": "5f52600dc33deda6cbe854c5607eda44fd25eb20f1fe9193e307c12008993638",
+            "bytes": 417185
+          }
+        },
+        "dark": {
+          "video": {
+            "file": "runtime-robot-dark.mp4",
+            "sha256": "a90e7b66ceb66aa87bbee4cb463f916005dc40997e38b043f00e4f2c34b1ff28",
+            "bytes": 206786,
+            "width": 1440,
+            "height": 640,
+            "fps": "30/1",
+            "frames": 89,
+            "duration": 2.966667
+          },
+          "alpha": {
+            "file": "runtime-robot-dark.webm",
+            "sha256": "8634516c01b25347227e32880a8045473d489d45c780f5f822c4bbd106befd48",
+            "bytes": 133308,
+            "width": 1440,
+            "height": 640,
+            "fps": "30/1",
+            "frames": 89,
+            "duration": 2.966666666666667,
+            "transparent_background": true
+          },
+          "animation": {
+            "file": "runtime-robot-dark.webp",
+            "sha256": "f5337b013280423ac2cc0c6f207182f7de3039b3f1034a8573d5323338c4af1e",
+            "bytes": 291082,
+            "frames": 26,
+            "transparent_background": true,
+            "loop": 0
+          },
+          "poster": {
+            "file": "runtime-robot-dark-poster.png",
+            "sha256": "7973947e2371550834a239086c6422523d8d1d3b267a0c6384f85a1256e23816",
+            "bytes": 419931
+          }
+        }
+      }
+    },
+    {
+      "id": "runtime-colorization",
+      "kind": "runtime-model",
+      "source_id": "S027",
+      "upstream_sample": "(c) copyright 2008, Blender Foundation / www.bigbuckbunny.org. Big Buck Bunny film excerpt, CC BY 3.0; frames 3498–3578 at 24 fps. Derived from Task 405 clean footage: grayscale input and RGB first-frame reference. This custom demonstration is not a Benchmark member.",
+      "task_key": "custom:reference-colorization",
+      "sample_id": null,
+      "source_sample_id": "big-buck-bunny-3498-3578-colorization",
+      "category": {
+        "en": "First run",
+        "zh": "首次运行"
+      },
+      "title": {
+        "en": "Try reference-guided colorization",
+        "zh": "运行参考引导上色"
+      },
+      "caption": {
+        "en": "Custom licensed-film example; actual first-window model answer, not a Benchmark score.",
+        "zh": "使用许可影片制作的自定义示例；展示模型首个时间窗输出，不计入 Benchmark 分数。"
+      },
+      "instruction": "Colorize the entire grayscale video using the provided RGB image of its first frame as the color reference. Keep the colors of people, objects, and the scene consistent with the reference and stable over time. Preserve all motion, camera movement, structure, frame timing, and resolution. Return the complete color video.",
+      "output": {
+        "file": "runtime-colorization.mp4",
+        "sha256": "dc740fcbfaaefe62e604633e3f58dd70adf7ea3750dabc47a175ea5aa1de1563",
+        "bytes": 255223,
+        "width": 1440,
+        "height": 640,
+        "fps": "30/1",
+        "frames": 89,
+        "duration": 2.966667
+      },
+      "sources": [
+        {
+          "role": "input",
+          "sha256": "36063d2c106087ce6178ee8d5f80afb38fd44c4702b48b407136ecc276226032",
+          "frames": 81,
+          "fps": "24/1",
+          "duration": 3.375,
+          "width": 1920,
+          "height": 1080
+        },
+        {
+          "role": "model_output",
+          "sha256": "4614a8a44995329bf5750450f850d416018737b90a23d26af09bac3cf6e8a223",
+          "frames": 25,
+          "fps": "24/1",
+          "duration": 1.0416666666666667,
+          "width": 448,
+          "height": 256
+        },
+        {
+          "role": "reference",
+          "sha256": "87458dd40eaa4335f3f770f018062344edb46839769cc0ffc7d75c7b0b119fca",
+          "width": 1920,
+          "height": 1080
+        }
+      ],
+      "time_alignment": "first-runtime-window",
+      "configuration": {
+        "frames": 25,
+        "height": 256,
+        "width": 448,
+        "fps": 24,
+        "steps": 50,
+        "cfg_scale": 1.5,
+        "seed": 42,
+        "input_window": "First 25 frames at 24 fps; aspect-preserving resize and center crop",
+        "model_revision": "c6323c7dea5c407df74fc3c2e1ef708e9470636d"
+      },
+      "presentation": {
+        "short_instruction": "Colorize using the reference",
+        "native_fps": true,
+        "replays": 0,
+        "added_intro_seconds": 0,
+        "added_outro_seconds": 0,
+        "min_text_pixels": 24,
+        "layout": "transparent-typed-instruction",
+        "intro_seconds": 1.4,
+        "hold_seconds": 0.5
+      },
+      "origin_task_key": "tv2v:Task_405",
+      "display": {
+        "light": {
+          "video": {
+            "file": "runtime-colorization.mp4",
+            "sha256": "dc740fcbfaaefe62e604633e3f58dd70adf7ea3750dabc47a175ea5aa1de1563",
+            "bytes": 255223,
+            "width": 1440,
+            "height": 640,
+            "fps": "30/1",
+            "frames": 89,
+            "duration": 2.966667
+          },
+          "alpha": {
+            "file": "runtime-colorization-light.webm",
+            "sha256": "d527bef8f44f4863157497ccda55395c9e927bca0e310a4799239c65d6b49d96",
+            "bytes": 202093,
+            "width": 1440,
+            "height": 640,
+            "fps": "30/1",
+            "frames": 89,
+            "duration": 2.966666666666667,
+            "transparent_background": true
+          },
+          "animation": {
+            "file": "runtime-colorization-light.webp",
+            "sha256": "f157a6a8698c68bf2767135ddc0c50b37bd95fd82ad231dc51ba5da4a6db0b45",
+            "bytes": 534294,
+            "frames": 27,
+            "transparent_background": true,
+            "loop": 0
+          },
+          "poster": {
+            "file": "runtime-colorization-light-poster.png",
+            "sha256": "3961fe30d87d505b375eaa77888c7ab9f438a5583acc5d94362c7473e2b5df65",
+            "bytes": 555144
+          }
+        },
+        "dark": {
+          "video": {
+            "file": "runtime-colorization-dark.mp4",
+            "sha256": "ed492356136f2d3c3f56aaa64284e298ba58585baefbfd25e292e3ee78e6bdc2",
+            "bytes": 255135,
+            "width": 1440,
+            "height": 640,
+            "fps": "30/1",
+            "frames": 89,
+            "duration": 2.966667
+          },
+          "alpha": {
+            "file": "runtime-colorization-dark.webm",
+            "sha256": "14e24145fa7b8a6a7487785e5c483c113f2a331ebbaea10e982098c31f6762e1",
+            "bytes": 209348,
+            "width": 1440,
+            "height": 640,
+            "fps": "30/1",
+            "frames": 89,
+            "duration": 2.966666666666667,
+            "transparent_background": true
+          },
+          "animation": {
+            "file": "runtime-colorization-dark.webp",
+            "sha256": "f571b036b67289c1ec8e3849c983ee86f0f8f9f6298823e56088740a2e16c0e1",
+            "bytes": 540920,
+            "frames": 27,
+            "transparent_background": true,
+            "loop": 0
+          },
+          "poster": {
+            "file": "runtime-colorization-dark-poster.png",
+            "sha256": "ef80f63ab31ac68112ecc1fba5dc78867b232c129b463ed85ae1532d52f8afd6",
+            "bytes": 559438
+          }
+        }
+      }
+    }
+  ]
+}

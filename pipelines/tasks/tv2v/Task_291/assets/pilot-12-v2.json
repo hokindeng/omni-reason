@@ -1,0 +1,21 @@
+{
+  "task": "Task_291",
+  "version": "temporal-background-v2",
+  "source_manifest": "s3://__OMNI_TV2V_BUCKET__/raw/taxonomy/Task_291_celebv_hq_talking_head_data-pipeline/audit/pilot-6.json",
+  "selection": "the six frozen pilot clips, each rendered once in each temporal direction",
+  "render": {"fps": 16, "num_frames": 81, "width": 832, "height": 480},
+  "samples": [
+    {"sample_id":"task_291_0001_future","clip_id":"--Jiv5iYqT8_0","youtube_id":"--Jiv5iYqT8","source_start_sec":3.34,"source_end_sec":7.55,"bbox":{"top":0.0981,"bottom":0.6,"left":0.1651,"right":0.4474},"direction":"to_future"},
+    {"sample_id":"task_291_0002_future","clip_id":"--QCZKgJt6o_0","youtube_id":"--QCZKgJt6o","source_start_sec":152.53,"source_end_sec":156.03,"bbox":{"top":0.0,"bottom":0.8167,"left":0.1698,"right":0.6292},"direction":"to_future"},
+    {"sample_id":"task_291_0003_future","clip_id":"--oCWVOBuvA_0","youtube_id":"--oCWVOBuvA","source_start_sec":99.35,"source_end_sec":103.81,"bbox":{"top":0.0528,"bottom":0.6398,"left":0.5604,"right":0.8906},"direction":"to_future"},
+    {"sample_id":"task_291_0004_future","clip_id":"--uyzf7X_0c_0","youtube_id":"--uyzf7X_0c","source_start_sec":20.02,"source_end_sec":23.52,"bbox":{"top":0.0,"bottom":0.6426,"left":0.2854,"right":0.6469},"direction":"to_future"},
+    {"sample_id":"task_291_0005_future","clip_id":"-1eKufUP5XQ_1","youtube_id":"-1eKufUP5XQ","source_start_sec":69.24,"source_end_sec":72.66,"bbox":{"top":0.0,"bottom":0.8926,"left":0.4302,"right":0.9323},"direction":"to_future"},
+    {"sample_id":"task_291_0006_future","clip_id":"-2KG4lLGEl0_1","youtube_id":"-2KG4lLGEl0","source_start_sec":85.21,"source_end_sec":91.93,"bbox":{"top":0.1083,"bottom":0.6509,"left":0.2229,"right":0.5281},"direction":"to_future"},
+    {"sample_id":"task_291_0001_past","clip_id":"--Jiv5iYqT8_0","youtube_id":"--Jiv5iYqT8","source_start_sec":3.34,"source_end_sec":7.55,"bbox":{"top":0.0981,"bottom":0.6,"left":0.1651,"right":0.4474},"direction":"to_past"},
+    {"sample_id":"task_291_0002_past","clip_id":"--QCZKgJt6o_0","youtube_id":"--QCZKgJt6o","source_start_sec":152.53,"source_end_sec":156.03,"bbox":{"top":0.0,"bottom":0.8167,"left":0.1698,"right":0.6292},"direction":"to_past"},
+    {"sample_id":"task_291_0003_past","clip_id":"--oCWVOBuvA_0","youtube_id":"--oCWVOBuvA","source_start_sec":99.35,"source_end_sec":103.81,"bbox":{"top":0.0528,"bottom":0.6398,"left":0.5604,"right":0.8906},"direction":"to_past"},
+    {"sample_id":"task_291_0004_past","clip_id":"--uyzf7X_0c_0","youtube_id":"--uyzf7X_0c","source_start_sec":20.02,"source_end_sec":23.52,"bbox":{"top":0.0,"bottom":0.6426,"left":0.2854,"right":0.6469},"direction":"to_past"},
+    {"sample_id":"task_291_0005_past","clip_id":"-1eKufUP5XQ_1","youtube_id":"-1eKufUP5XQ","source_start_sec":69.24,"source_end_sec":72.66,"bbox":{"top":0.0,"bottom":0.8926,"left":0.4302,"right":0.9323},"direction":"to_past"},
+    {"sample_id":"task_291_0006_past","clip_id":"-2KG4lLGEl0_1","youtube_id":"-2KG4lLGEl0","source_start_sec":85.21,"source_end_sec":91.93,"bbox":{"top":0.1083,"bottom":0.6509,"left":0.2229,"right":0.5281},"direction":"to_past"}
+  ]
+}

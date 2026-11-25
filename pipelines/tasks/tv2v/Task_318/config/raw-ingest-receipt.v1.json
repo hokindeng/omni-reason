@@ -1,0 +1,23 @@
+{
+  "schema": "task318-raw-ingest-receipt/1",
+  "completed_at": "2026-08-19T14:53:18Z",
+  "worker_instance_id": "__OMNI_RESOURCE_002__",
+  "aws_region": "us-east-2",
+  "raw_prefix": "s3://__OMNI_TV2V_BUCKET__/raw/taxonomy/Task_318_clean_reference_guided_video_lens_flare_removal_data-pipeline/",
+  "source_object_count": 3,
+  "manifest_object_count": 1,
+  "total_bytes": 42525404990,
+  "raw_manifest": {
+    "sha256": "2dac98378ed223529d2ec89da622241e3c6094beca59f8405f7c00c45ed0d609",
+    "s3_uri": "s3://__OMNI_TV2V_BUCKET__/raw/taxonomy/Task_318_clean_reference_guided_video_lens_flare_removal_data-pipeline/manifests/raw-source-manifest.v1.2dac98378ed223529d2ec89da622241e3c6094beca59f8405f7c00c45ed0d609.json",
+    "version_id": "EMMy9cHOCApbklDi..742JqbG1pl6GT1"
+  },
+  "verification": {
+    "source_sha256_verified_before_upload": true,
+    "s3_content_length_verified": true,
+    "s3_sha256_metadata_verified": true,
+    "s3_version_id_recorded": true,
+    "server_side_encryption": "AES256",
+    "bucket_versioning": "Enabled"
+  }
+}

@@ -1,0 +1,22 @@
+{
+  "schema_version": "task410-formal-revision-selection/1",
+  "accepted_candidate_run_id": "5818f35e4c288312525142701911d64709323e4b3eec1983572f20076785769b",
+  "count": 8,
+  "transition_count": 6,
+  "stable_or_terminal_count": 2,
+  "sample_ids": [
+    "task410_000015",
+    "task410_000390",
+    "task410_001425",
+    "task410_001856",
+    "task410_002643",
+    "task410_004036",
+    "task410_004057",
+    "task410_004326"
+  ],
+  "required_transition_types": [
+    "unbudded->small_bud",
+    "small_bud->large_bud",
+    "large_bud->unbudded"
+  ]
+}

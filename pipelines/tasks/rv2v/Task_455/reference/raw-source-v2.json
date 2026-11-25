@@ -1,0 +1,367 @@
+{
+  "schema_version": "task455-raw-source-census/2",
+  "task": {
+    "id": "Task_455",
+    "name": "ogbench_cube_goal_conditioned_manipulation_rollout",
+    "modality": "rv2v"
+  },
+  "raw": {
+    "uri": "s3://__OMNI_TV2V_BUCKET__/raw/taxonomy/Task_455_ogbench_cube_goal_conditioned_manipulation_rollout_data-pipeline/cube_single_expert.tar.zst",
+    "version_id": "po0EKtU.i2o4KxF9lQ.lPqwOULNMSh3r",
+    "archive_bytes": 46184624478,
+    "archive_sha256": "3725d6a01abd492164441ef0a27e588f52b94a118fab56b96987b1a34a6c2600",
+    "archive_etag": "7f611d293c9419a46095a15cabd3f0c0-689",
+    "member": "cube_single_expert.h5",
+    "member_bytes": 101942558720,
+    "member_sha256": "0664d507c4ff12009010644c9ae950836f954e700c172ccf22e7423af1a55625",
+    "source_manifest_uri": "s3://__OMNI_TV2V_BUCKET__/raw/taxonomy/Task_455_ogbench_cube_goal_conditioned_manipulation_rollout_data-pipeline/SOURCE_MANIFEST.json",
+    "source_manifest_version_id": "fSOE188mep1eg8CrG.vUTHBX7Sq7Juh3",
+    "source_manifest_bytes": 1666,
+    "source_manifest_sha256": "baadb54f3b8103f4d573819a7fc068047eb4f37c70cc26ef12c95e7868fd97d8"
+  },
+  "layout": {
+    "pixels_path": "pixels",
+    "position_path": "privileged_block_0_pos",
+    "yaw_path": "privileged_block_0_yaw",
+    "quaternion_path": "privileged_block_0_quat",
+    "success_path": "success",
+    "target_block_path": "privileged_target_block",
+    "target_position_path": "privileged_target_block_pos",
+    "target_yaw_path": "privileged_target_block_yaw",
+    "episode_lengths_path": "ep_len",
+    "episode_offsets_path": "ep_offset",
+    "episode_indices_path": "ep_idx",
+    "step_indices_path": "step_idx",
+    "episode_ids_path": "id",
+    "total_steps": 2010000,
+    "episode_count": 10000,
+    "pixel_height": 224,
+    "pixel_width": 224
+  },
+  "datasets": [
+    {
+      "path": "action",
+      "shape": [
+        2010000,
+        5
+      ],
+      "dtype": "float32"
+    },
+    {
+      "path": "control",
+      "shape": [
+        2010000,
+        7
+      ],
+      "dtype": "float64"
+    },
+    {
+      "path": "ep_idx",
+      "shape": [
+        2010000
+      ],
+      "dtype": "int32"
+    },
+    {
+      "path": "ep_len",
+      "shape": [
+        10000
+      ],
+      "dtype": "int32"
+    },
+    {
+      "path": "ep_offset",
+      "shape": [
+        10000
+      ],
+      "dtype": "int64"
+    },
+    {
+      "path": "id",
+      "shape": [
+        2010000
+      ],
+      "dtype": "int64"
+    },
+    {
+      "path": "observation",
+      "shape": [
+        2010000,
+        28
+      ],
+      "dtype": "float64"
+    },
+    {
+      "path": "pixels",
+      "shape": [
+        2010000,
+        224,
+        224,
+        3
+      ],
+      "dtype": "uint8"
+    },
+    {
+      "path": "prev_qpos",
+      "shape": [
+        2010000,
+        21
+      ],
+      "dtype": "float64"
+    },
+    {
+      "path": "prev_qvel",
+      "shape": [
+        2010000,
+        20
+      ],
+      "dtype": "float64"
+    },
+    {
+      "path": "privileged_block_0_pos",
+      "shape": [
+        2010000,
+        3
+      ],
+      "dtype": "float64"
+    },
+    {
+      "path": "privileged_block_0_quat",
+      "shape": [
+        2010000,
+        4
+      ],
+      "dtype": "float64"
+    },
+    {
+      "path": "privileged_block_0_yaw",
+      "shape": [
+        2010000,
+        1
+      ],
+      "dtype": "float64"
+    },
+    {
+      "path": "privileged_target_block",
+      "shape": [
+        2010000
+      ],
+      "dtype": "int64"
+    },
+    {
+      "path": "privileged_target_block_pos",
+      "shape": [
+        2010000,
+        3
+      ],
+      "dtype": "float64"
+    },
+    {
+      "path": "privileged_target_block_yaw",
+      "shape": [
+        2010000,
+        1
+      ],
+      "dtype": "float64"
+    },
+    {
+      "path": "privileged_target_task",
+      "shape": [
+        2010000
+      ],
+      "dtype": "object"
+    },
+    {
+      "path": "proprio_effector_pos",
+      "shape": [
+        2010000,
+        3
+      ],
+      "dtype": "float64"
+    },
+    {
+      "path": "proprio_effector_yaw",
+      "shape": [
+        2010000,
+        1
+      ],
+      "dtype": "float64"
+    },
+    {
+      "path": "proprio_gripper_contact",
+      "shape": [
+        2010000,
+        1
+      ],
+      "dtype": "float64"
+    },
+    {
+      "path": "proprio_gripper_opening",
+      "shape": [
+        2010000,
+        1
+      ],
+      "dtype": "float64"
+    },
+    {
+      "path": "proprio_gripper_vel",
+      "shape": [
+        2010000,
+        1
+      ],
+      "dtype": "float64"
+    },
+    {
+      "path": "proprio_joint_pos",
+      "shape": [
+        2010000,
+        6
+      ],
+      "dtype": "float64"
+    },
+    {
+      "path": "proprio_joint_vel",
+      "shape": [
+        2010000,
+        6
+      ],
+      "dtype": "float64"
+    },
+    {
+      "path": "qpos",
+      "shape": [
+        2010000,
+        21
+      ],
+      "dtype": "float64"
+    },
+    {
+      "path": "qvel",
+      "shape": [
+        2010000,
+        20
+      ],
+      "dtype": "float64"
+    },
+    {
+      "path": "render_time",
+      "shape": [
+        2010000
+      ],
+      "dtype": "float64"
+    },
+    {
+      "path": "reward",
+      "shape": [
+        2010000
+      ],
+      "dtype": "float64"
+    },
+    {
+      "path": "step_idx",
+      "shape": [
+        2010000
+      ],
+      "dtype": "int64"
+    },
+    {
+      "path": "success",
+      "shape": [
+        2010000
+      ],
+      "dtype": "bool"
+    },
+    {
+      "path": "target",
+      "shape": [
+        2010000,
+        28
+      ],
+      "dtype": "float64"
+    },
+    {
+      "path": "terminated",
+      "shape": [
+        2010000
+      ],
+      "dtype": "bool"
+    },
+    {
+      "path": "time",
+      "shape": [
+        2010000,
+        1
+      ],
+      "dtype": "float64"
+    },
+    {
+      "path": "truncated",
+      "shape": [
+        2010000
+      ],
+      "dtype": "bool"
+    }
+  ],
+  "candidate_rule": {
+    "eligible_count": 5650,
+    "exclusions": {
+      "too_short": 0,
+      "non_finite_pose_or_target": 0,
+      "target_changed_before_minimum_future": 0,
+      "no_successful_material_settled_future_goal": 4167,
+      "goal_position_reached_too_early": 183
+    },
+    "strata": {
+      "long__large_translation__large_yaw": 2,
+      "long__large_translation__moderate_yaw": 1,
+      "long__moderate_translation__large_yaw": 3,
+      "long__moderate_translation__moderate_yaw": 1,
+      "short__large_translation__large_yaw": 282,
+      "short__large_translation__moderate_yaw": 1496,
+      "short__moderate_translation__large_yaw": 645,
+      "short__moderate_translation__moderate_yaw": 3220
+    },
+    "inventory_sha256": "6dfd584bd9d93be1abc79d2eccb8f6f0a4772fd163090d5765765530bd4911a2",
+    "observed_ranges": {
+      "goal_frame": {
+        "min": 68,
+        "max": 162
+      },
+      "target_frames": {
+        "min": 29,
+        "max": 123
+      },
+      "translation_metres": {
+        "min": 0.09995473213320757,
+        "max": 0.6005509175773146
+      },
+      "yaw_radians": {
+        "min": 0.3502983938126656,
+        "max": 2.7193159367261432
+      },
+      "stable_translation_metres": {
+        "min": 0.0001556713620316751,
+        "max": 0.005999941308181839
+      },
+      "stable_yaw_radians": {
+        "min": 5.9205355729119447e-08,
+        "max": 0.11988590325659976
+      },
+      "goal_target_translation_error_metres": {
+        "min": 4.9899233465159393e-05,
+        "max": 0.03548083212651746
+      },
+      "goal_target_yaw_error_radians": {
+        "min": 2.1841638457864576e-06,
+        "max": 3.1415885780269264
+      },
+      "goal_position_settled_lead_frames": {
+        "min": 0,
+        "max": 8
+      }
+    },
+    "first_sample_id": "Task_455_ogbench_cube_goal_conditioned_manipulation_rollout_000000000",
+    "last_sample_id": "Task_455_ogbench_cube_goal_conditioned_manipulation_rollout_000005649"
+  },
+  "census_sha256": "08d4671ebba1ba4563a127ad7d047a5a296b618d3f8ab36ef415b1a6ee3868ef"
+}

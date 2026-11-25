@@ -1,0 +1,494 @@
+{
+  "schema": "task474-gate-b-selection/2",
+  "dataset": "StereoGenBench",
+  "release": "1.2.0",
+  "revision": "ae4aad824b88e7076172d8901cbe70fd649583bc",
+  "pipeline_version": "0.2.0",
+  "selection_frozen_before_target_generation": true,
+  "selection_basis": "Fixed split/start/offset strata and source-only SHA-256 ranking; excludes all revised Gate A demo scenes and all superseded 20-frame Formal scenes; no Target generation, Target QC, replacement, or reroll.",
+  "census_sha256": "4de01c5505c7f18beb68e032dfdd8dcb544c7fa2072be9c79321f92dde1c8942",
+  "count": 8,
+  "split_counts": {
+    "train": 4,
+    "val": 2,
+    "test": 2
+  },
+  "offsets_covered": [
+    -4,
+    -3,
+    -2,
+    2,
+    3,
+    4
+  ],
+  "window_starts_covered": [
+    8,
+    44
+  ],
+  "excluded_gate_a_demo_scenes": [
+    "eval/MapSeenInTrain/Uniform/GeunjeongjeonComplex/scene_000003",
+    "train/IPD_Gaussian/GangnyeongieonComplex/scene_000661",
+    "train/IPD_Gaussian/GeunjeongjeonComplex/scene_000197",
+    "train/IPD_Gaussian/RestaurantScene/scene_000102",
+    "train/Pairwise_Uniform/AssetsvilleTown/scene_000340",
+    "train/Pairwise_Uniform/SeyeonjeongPavilion/scene_000613",
+    "train/Uniform/ProceduralBuildingGenerator/scene_000035"
+  ],
+  "excluded_superseded_formal_scenes": [
+    "eval/MapUnseenInTrain/Uniform/DeepWaterStation_DemoMapScalabilityEpic/scene_000008",
+    "eval/MapUnseenInTrain/Uniform/DeepWaterStation_DemoMapScalabilityEpic/scene_000014",
+    "train/IPD_Gaussian/Car_Dealer/scene_000248",
+    "train/IPD_Gaussian/GangnyeongieonComplex/scene_000123",
+    "train/Pairwise_Uniform/JapaneseStyleRoom/scene_000064",
+    "train/Pairwise_Uniform/ProceduralNtr_vol2/scene_000071",
+    "train/Pairwise_Uniform/ProceduralNtr_vol2/scene_000163",
+    "train/Pairwise_Uniform/ProceduralNtr_vol2/scene_000489"
+  ],
+  "samples": [
+    {
+      "sample_ordinal": 6415,
+      "sample_id": "Task_474_stereo_pair_temporal_desynchronization_correction_000006415",
+      "task_split": "train",
+      "source_role": "primary",
+      "scene_path": "train/Pairwise_Uniform/GangnyeongieonComplex/scene_000096",
+      "window_start": 8,
+      "offset": -4,
+      "selection_rank": "00db1bff480f926137575253f92948d31267d86c65b0a17c63ddd9c00a25f643",
+      "selection_reason": "fixed split/start/offset stratum; lowest source-only SHA-256 rank after excluding revised Gate A demo and superseded Formal scenes",
+      "source_motion_detail_proxy_bytes": 11152505,
+      "source_cross_view_size_delta_proxy_bytes": 38091,
+      "coverage_tags": [
+        "split-train",
+        "target-start-8",
+        "offset--4"
+      ],
+      "assets": {
+        "_scene_complete.json": {
+          "path": "train/Pairwise_Uniform/GangnyeongieonComplex/scene_000096/_scene_complete.json",
+          "size": 320,
+          "git_oid": "11c3495697553ff1418f719ad6d4aa913e0d184e",
+          "lfs_oid": null,
+          "xet_hash": null
+        },
+        "baseline.json": {
+          "path": "train/Pairwise_Uniform/GangnyeongieonComplex/scene_000096/baseline.json",
+          "size": 6276,
+          "git_oid": "144fd8056c199ee8a739f5af0b2f46585e10a4b8",
+          "lfs_oid": null,
+          "xet_hash": null
+        },
+        "cam_00_rgb.mp4": {
+          "path": "train/Pairwise_Uniform/GangnyeongieonComplex/scene_000096/cam_00_rgb.mp4",
+          "size": 5557207,
+          "git_oid": "1e3628186cf3569d56536060f20dcc100f6409e2",
+          "lfs_oid": "c4f595e95330464abdcb821ea186d9dd74b8443da229909afdb7798e5e4e7064",
+          "xet_hash": "463181478ee8dabdcb8a75084fcc5c37748f4dd0bdd6550e790b4463dd621287"
+        },
+        "cam_01_rgb.mp4": {
+          "path": "train/Pairwise_Uniform/GangnyeongieonComplex/scene_000096/cam_01_rgb.mp4",
+          "size": 5595298,
+          "git_oid": "49031a0109da0d6ba527eddba4b754713910fe9d",
+          "lfs_oid": "fa65a71beae96db57f23dc809d5460589450ac94a5c1f7fd49ed234821af34c6",
+          "xet_hash": "c790e0505688fb834cddc5e675836e409ae218a4fdaf6f4d1eca15f3a616eca8"
+        },
+        "trajectory.json": {
+          "path": "train/Pairwise_Uniform/GangnyeongieonComplex/scene_000096/trajectory.json",
+          "size": 323156,
+          "git_oid": "5130f858682930cc3f451349a1d33d682886b9a1",
+          "lfs_oid": null,
+          "xet_hash": null
+        }
+      }
+    },
+    {
+      "sample_ordinal": 5704,
+      "sample_id": "Task_474_stereo_pair_temporal_desynchronization_correction_000005704",
+      "task_split": "train",
+      "source_role": "primary",
+      "scene_path": "train/Pairwise_Uniform/ProceduralNtr_vol2/scene_000155",
+      "window_start": 44,
+      "offset": -3,
+      "selection_rank": "0083d55ad8228256ed3a7c25e104d8b913174e8837748488354f433b1674affb",
+      "selection_reason": "fixed split/start/offset stratum; lowest source-only SHA-256 rank after excluding revised Gate A demo and superseded Formal scenes",
+      "source_motion_detail_proxy_bytes": 9439111,
+      "source_cross_view_size_delta_proxy_bytes": 11577,
+      "coverage_tags": [
+        "split-train",
+        "target-start-44",
+        "offset--3"
+      ],
+      "assets": {
+        "_scene_complete.json": {
+          "path": "train/Pairwise_Uniform/ProceduralNtr_vol2/scene_000155/_scene_complete.json",
+          "size": 269,
+          "git_oid": "f2ef95ec8f058a6c09ac02519dd6d4c6d5ab5c8c",
+          "lfs_oid": null,
+          "xet_hash": null
+        },
+        "baseline.json": {
+          "path": "train/Pairwise_Uniform/ProceduralNtr_vol2/scene_000155/baseline.json",
+          "size": 6103,
+          "git_oid": "0006b7ae40b44aa20df15e9d229a122331872372",
+          "lfs_oid": null,
+          "xet_hash": null
+        },
+        "cam_00_rgb.mp4": {
+          "path": "train/Pairwise_Uniform/ProceduralNtr_vol2/scene_000155/cam_00_rgb.mp4",
+          "size": 4713767,
+          "git_oid": "d403a79812c9576d5993265799924d83690e4c72",
+          "lfs_oid": "916ec0678282672059ad8442e211ebf5aa78090706f0fe618d6f9d5c850bc2f1",
+          "xet_hash": "8dceef639e15fcc6dc9f24325b94068bc3c00d18ff9475e2638dc1093d1a070f"
+        },
+        "cam_01_rgb.mp4": {
+          "path": "train/Pairwise_Uniform/ProceduralNtr_vol2/scene_000155/cam_01_rgb.mp4",
+          "size": 4725344,
+          "git_oid": "3cb14b5f14ceccca6375da261ed7c90ba3336d94",
+          "lfs_oid": "bc195c2dff4cf8d2571770856608145ba922d72b5293163c18f9c05eb591c66f",
+          "xet_hash": "18ecbb897fc564da1c76f196eae30cbe58b9f35221e310f4feab98d3e946ac1e"
+        },
+        "trajectory.json": {
+          "path": "train/Pairwise_Uniform/ProceduralNtr_vol2/scene_000155/trajectory.json",
+          "size": 319646,
+          "git_oid": "6ff4e425efa014175984d1936420ae75d7da7242",
+          "lfs_oid": null,
+          "xet_hash": null
+        }
+      }
+    },
+    {
+      "sample_ordinal": 6007,
+      "sample_id": "Task_474_stereo_pair_temporal_desynchronization_correction_000006007",
+      "task_split": "train",
+      "source_role": "primary",
+      "scene_path": "train/IPD_Gaussian/ProceduralNtr_vol2/scene_000070",
+      "window_start": 8,
+      "offset": 2,
+      "selection_rank": "00715f8c24cc74074d9e63aa25a1a3a704aec188b981eb7b97744339db1be987",
+      "selection_reason": "fixed split/start/offset stratum; lowest source-only SHA-256 rank after excluding revised Gate A demo and superseded Formal scenes",
+      "source_motion_detail_proxy_bytes": 4855263,
+      "source_cross_view_size_delta_proxy_bytes": 71663,
+      "coverage_tags": [
+        "relative-low-motion-detail",
+        "split-train",
+        "target-start-8",
+        "offset-+2"
+      ],
+      "assets": {
+        "_scene_complete.json": {
+          "path": "train/IPD_Gaussian/ProceduralNtr_vol2/scene_000070/_scene_complete.json",
+          "size": 253,
+          "git_oid": "b9bc426eb99362e520477a63b8ae3a5cf1d360cd",
+          "lfs_oid": null,
+          "xet_hash": null
+        },
+        "baseline.json": {
+          "path": "train/IPD_Gaussian/ProceduralNtr_vol2/scene_000070/baseline.json",
+          "size": 5430,
+          "git_oid": "e3cdcda583fa573b659de4ef77ddd45c6c1a69f0",
+          "lfs_oid": null,
+          "xet_hash": null
+        },
+        "cam_00_rgb.mp4": {
+          "path": "train/IPD_Gaussian/ProceduralNtr_vol2/scene_000070/cam_00_rgb.mp4",
+          "size": 2463463,
+          "git_oid": "583172bf670f7256f06da5bd887484d897f17996",
+          "lfs_oid": "479a069d177308aa82a609653f1742fe2c7f29cc4eedcec5a890ef0a9950acb0",
+          "xet_hash": "a4f35954224b96d45f6a1d52f94445363ef1dcc14f17f74ff4942dc6b27dbb2c"
+        },
+        "cam_01_rgb.mp4": {
+          "path": "train/IPD_Gaussian/ProceduralNtr_vol2/scene_000070/cam_01_rgb.mp4",
+          "size": 2391800,
+          "git_oid": "2d938da038a35a3816a8a55da8b6501e8d23af7d",
+          "lfs_oid": "7b9de046229943c75479ca3d37a5d92bb7a65b142826c1e844e0ee7774e0e222",
+          "xet_hash": "3b4cfe5cbf0caf78188cd04da160d45f19c7f42476886477c8432fdc927c09cb"
+        },
+        "trajectory.json": {
+          "path": "train/IPD_Gaussian/ProceduralNtr_vol2/scene_000070/trajectory.json",
+          "size": 312415,
+          "git_oid": "f8eaf964d49000704c7c34c13702710bb53ed294",
+          "lfs_oid": null,
+          "xet_hash": null
+        }
+      }
+    },
+    {
+      "sample_ordinal": 1102,
+      "sample_id": "Task_474_stereo_pair_temporal_desynchronization_correction_000001102",
+      "task_split": "train",
+      "source_role": "primary",
+      "scene_path": "train/IPD_Gaussian/UtopianCity/scene_000013",
+      "window_start": 44,
+      "offset": 4,
+      "selection_rank": "0041bfd8d07f6831f0e73066146ab2bbaa73da50d3c39b3b72762046df76d227",
+      "selection_reason": "fixed split/start/offset stratum; lowest source-only SHA-256 rank after excluding revised Gate A demo and superseded Formal scenes",
+      "source_motion_detail_proxy_bytes": 17490728,
+      "source_cross_view_size_delta_proxy_bytes": 23712,
+      "coverage_tags": [
+        "split-train",
+        "target-start-44",
+        "offset-+4"
+      ],
+      "assets": {
+        "_scene_complete.json": {
+          "path": "train/IPD_Gaussian/UtopianCity/scene_000013/_scene_complete.json",
+          "size": 287,
+          "git_oid": "9d1e3b6c8b39ce8bd49d1a10f1b3be95e4ee0539",
+          "lfs_oid": null,
+          "xet_hash": null
+        },
+        "baseline.json": {
+          "path": "train/IPD_Gaussian/UtopianCity/scene_000013/baseline.json",
+          "size": 5776,
+          "git_oid": "9850d2546325d958557b91a13c50ceb19d033979",
+          "lfs_oid": null,
+          "xet_hash": null
+        },
+        "cam_00_rgb.mp4": {
+          "path": "train/IPD_Gaussian/UtopianCity/scene_000013/cam_00_rgb.mp4",
+          "size": 8733508,
+          "git_oid": "441983b67cd2adea24c7670cb6a3210ae0ff6d0a",
+          "lfs_oid": "5dfe2f99a8b59921dec4782fa57cb5730d73d61b69533770240822d0c4a0b172",
+          "xet_hash": "278ea7386328b2f36fb51991c5060c1edf7b26cd813ec5c5ff8bfabfa4f1074e"
+        },
+        "cam_01_rgb.mp4": {
+          "path": "train/IPD_Gaussian/UtopianCity/scene_000013/cam_01_rgb.mp4",
+          "size": 8757220,
+          "git_oid": "f3b7de9bade170c0ebf610db1f1e282546689d20",
+          "lfs_oid": "1199735406be5b466ad890854d4efae9b92f6699c177378a0f2cb6aef5e4e57e",
+          "xet_hash": "74489583d8145215997fe7eea29b8e3402dd1b1bd21eef8bcd39a8c9cc107945"
+        },
+        "trajectory.json": {
+          "path": "train/IPD_Gaussian/UtopianCity/scene_000013/trajectory.json",
+          "size": 316940,
+          "git_oid": "cbd928a6e159575597780945c055801679e4f3c0",
+          "lfs_oid": null,
+          "xet_hash": null
+        }
+      }
+    },
+    {
+      "sample_ordinal": 8847,
+      "sample_id": "Task_474_stereo_pair_temporal_desynchronization_correction_000008847",
+      "task_split": "val",
+      "source_role": "primary",
+      "scene_path": "train/Uniform/ROCKY_SAND_PACK/scene_000030",
+      "window_start": 8,
+      "offset": -2,
+      "selection_rank": "01fd4e13b96c74b16b4da9adc5f6a3daf45f84e9242a8c6da84f551c8cee5c7e",
+      "selection_reason": "fixed split/start/offset stratum; lowest source-only SHA-256 rank after excluding revised Gate A demo and superseded Formal scenes",
+      "source_motion_detail_proxy_bytes": 6298072,
+      "source_cross_view_size_delta_proxy_bytes": 15766,
+      "coverage_tags": [
+        "split-val",
+        "target-start-8",
+        "offset--2"
+      ],
+      "assets": {
+        "_scene_complete.json": {
+          "path": "train/Uniform/ROCKY_SAND_PACK/scene_000030/_scene_complete.json",
+          "size": 308,
+          "git_oid": "2ea466794fe7374201b123ed93340d542de02904",
+          "lfs_oid": null,
+          "xet_hash": null
+        },
+        "baseline.json": {
+          "path": "train/Uniform/ROCKY_SAND_PACK/scene_000030/baseline.json",
+          "size": 6070,
+          "git_oid": "635aaa155054f8fb7844b48a1a3770fe60d7726e",
+          "lfs_oid": null,
+          "xet_hash": null
+        },
+        "cam_00_rgb.mp4": {
+          "path": "train/Uniform/ROCKY_SAND_PACK/scene_000030/cam_00_rgb.mp4",
+          "size": 3141153,
+          "git_oid": "199cebc5bf9f685437bf75747c127e163c005fd5",
+          "lfs_oid": "2b60b091ea6bf87712d2e09d8c56498d075298234b3e7bf8cb1eb18886e15913",
+          "xet_hash": "18c7fbd020299febc59bfd765ee6f7ecae58e90dfa476c3d493f033bab35c90a"
+        },
+        "cam_01_rgb.mp4": {
+          "path": "train/Uniform/ROCKY_SAND_PACK/scene_000030/cam_01_rgb.mp4",
+          "size": 3156919,
+          "git_oid": "549616e4b32754a0eddd7429fc5a9d654ac5afbb",
+          "lfs_oid": "9f83cf38f98fd1c1d1ce15f65d1e42c6cd84c2b60e34a6bfb9c35817690ac3fa",
+          "xet_hash": "65a025a10c9d81c8b6693a672a345d03798e8aadeaed0d68b5ab0d50dcd30aae"
+        },
+        "trajectory.json": {
+          "path": "train/Uniform/ROCKY_SAND_PACK/scene_000030/trajectory.json",
+          "size": 324314,
+          "git_oid": "d097964c9da111a39540fa8aee27d82c7510a479",
+          "lfs_oid": null,
+          "xet_hash": null
+        }
+      }
+    },
+    {
+      "sample_ordinal": 8872,
+      "sample_id": "Task_474_stereo_pair_temporal_desynchronization_correction_000008872",
+      "task_split": "val",
+      "source_role": "primary",
+      "scene_path": "train/Pairwise_Uniform/JesuhabComplex/scene_000170",
+      "window_start": 44,
+      "offset": 3,
+      "selection_rank": "02ac0d7b9148f4e383a5646495a5902f9e2ef12df7027f94bdc80f4dc7bfef76",
+      "selection_reason": "fixed split/start/offset stratum; lowest source-only SHA-256 rank after excluding revised Gate A demo and superseded Formal scenes",
+      "source_motion_detail_proxy_bytes": 7737149,
+      "source_cross_view_size_delta_proxy_bytes": 86639,
+      "coverage_tags": [
+        "relative-high-cross-view-variation",
+        "split-val",
+        "target-start-44",
+        "offset-+3"
+      ],
+      "assets": {
+        "_scene_complete.json": {
+          "path": "train/Pairwise_Uniform/JesuhabComplex/scene_000170/_scene_complete.json",
+          "size": 299,
+          "git_oid": "1fa2fb4b82364d663315944ee3d2c9c829ec8bad",
+          "lfs_oid": null,
+          "xet_hash": null
+        },
+        "baseline.json": {
+          "path": "train/Pairwise_Uniform/JesuhabComplex/scene_000170/baseline.json",
+          "size": 5891,
+          "git_oid": "d68c635868ff70d3a2e078ccd8b10c6b214e439e",
+          "lfs_oid": null,
+          "xet_hash": null
+        },
+        "cam_00_rgb.mp4": {
+          "path": "train/Pairwise_Uniform/JesuhabComplex/scene_000170/cam_00_rgb.mp4",
+          "size": 3825255,
+          "git_oid": "6c8111c318140ccb7bccec2523bfc896d042b1b0",
+          "lfs_oid": "1477c8d1422ce85b874219dde91029e105c25be04becbea802f1119ff938372b",
+          "xet_hash": "0f29a63972251b3baabb1f6b5c916062198a6b5fb89e9b7e6eca564ad9116697"
+        },
+        "cam_01_rgb.mp4": {
+          "path": "train/Pairwise_Uniform/JesuhabComplex/scene_000170/cam_01_rgb.mp4",
+          "size": 3911894,
+          "git_oid": "118528124355308833f8fff845227cf3945a85dd",
+          "lfs_oid": "d30f7aff9e56578696932a80c63cb2322c1eec42d8a89c02196d168e177f6511",
+          "xet_hash": "f3b4d7a5b381a7db267443cc4fabb27248a2f92328334f282fcb1de229bded52"
+        },
+        "trajectory.json": {
+          "path": "train/Pairwise_Uniform/JesuhabComplex/scene_000170/trajectory.json",
+          "size": 318816,
+          "git_oid": "cfa6f6edf3678bc8d008db35a4a5be1f234d4fae",
+          "lfs_oid": null,
+          "xet_hash": null
+        }
+      }
+    },
+    {
+      "sample_ordinal": 9040,
+      "sample_id": "Task_474_stereo_pair_temporal_desynchronization_correction_000009040",
+      "task_split": "test",
+      "source_role": "primary",
+      "scene_path": "eval/MapUnseenInTrain/IPD_Gaussian/DeepWaterStation_DemoMapScalabilityEpic/scene_000032",
+      "window_start": 44,
+      "offset": -4,
+      "selection_rank": "01958679c14f08196b811769b280a85e88d39ed6fafa9573a92db35d3840b6c6",
+      "selection_reason": "fixed split/start/offset stratum; lowest source-only SHA-256 rank after excluding revised Gate A demo and superseded Formal scenes",
+      "source_motion_detail_proxy_bytes": 6583107,
+      "source_cross_view_size_delta_proxy_bytes": 9331,
+      "coverage_tags": [
+        "relative-low-cross-view-variation",
+        "split-test",
+        "target-start-44",
+        "offset--4"
+      ],
+      "assets": {
+        "_scene_complete.json": {
+          "path": "eval/MapUnseenInTrain/IPD_Gaussian/DeepWaterStation_DemoMapScalabilityEpic/scene_000032/_scene_complete.json",
+          "size": 225,
+          "git_oid": "b6c845bff409fc5347bd4cc7e9a42b9800630abe",
+          "lfs_oid": null,
+          "xet_hash": null
+        },
+        "baseline.json": {
+          "path": "eval/MapUnseenInTrain/IPD_Gaussian/DeepWaterStation_DemoMapScalabilityEpic/scene_000032/baseline.json",
+          "size": 6956,
+          "git_oid": "deb3fa5e7c4d88eb6771763e8ee99cb916fefc84",
+          "lfs_oid": null,
+          "xet_hash": null
+        },
+        "cam_00_rgb.mp4": {
+          "path": "eval/MapUnseenInTrain/IPD_Gaussian/DeepWaterStation_DemoMapScalabilityEpic/scene_000032/cam_00_rgb.mp4",
+          "size": 3296219,
+          "git_oid": "c09a96e89c82a834e9e78be143113735b717ddd1",
+          "lfs_oid": "aea4862f36efcd949dd8749f2392da29eb542d0030f1eaaa52ee9a800d831339",
+          "xet_hash": "37457daf14846afefae8b181839ffff3a82445ca7189fd3157d40ff3609a2eb7"
+        },
+        "cam_01_rgb.mp4": {
+          "path": "eval/MapUnseenInTrain/IPD_Gaussian/DeepWaterStation_DemoMapScalabilityEpic/scene_000032/cam_01_rgb.mp4",
+          "size": 3286888,
+          "git_oid": "0b9413167599598530860d00ef002a04bada5eb8",
+          "lfs_oid": "d0c615b98328c750fc245fbea4f495adc436a4b2089f9b4f19ee67eaf0fab852",
+          "xet_hash": "3e6457009e52e39e01fcfd03e49e63f2e214b0d547a5968585b0f55e7fd947e3"
+        },
+        "trajectory.json": {
+          "path": "eval/MapUnseenInTrain/IPD_Gaussian/DeepWaterStation_DemoMapScalabilityEpic/scene_000032/trajectory.json",
+          "size": 331141,
+          "git_oid": "b3037f7d1ed16e7e726f2cf13b29dced74462930",
+          "lfs_oid": null,
+          "xet_hash": null
+        }
+      }
+    },
+    {
+      "sample_ordinal": 9725,
+      "sample_id": "Task_474_stereo_pair_temporal_desynchronization_correction_000009725",
+      "task_split": "test",
+      "source_role": "primary",
+      "scene_path": "eval/MapSeenInTrain/IPD_Gaussian/OWD_Yucca_Pack/scene_000003",
+      "window_start": 8,
+      "offset": 4,
+      "selection_rank": "018689077b4681611a00d0c3960bed76672d670b526fe61bca4cb84c99972c85",
+      "selection_reason": "fixed split/start/offset stratum; lowest source-only SHA-256 rank after excluding revised Gate A demo and superseded Formal scenes",
+      "source_motion_detail_proxy_bytes": 20914635,
+      "source_cross_view_size_delta_proxy_bytes": 13987,
+      "coverage_tags": [
+        "relative-high-motion-detail",
+        "split-test",
+        "target-start-8",
+        "offset-+4"
+      ],
+      "assets": {
+        "_scene_complete.json": {
+          "path": "eval/MapSeenInTrain/IPD_Gaussian/OWD_Yucca_Pack/scene_000003/_scene_complete.json",
+          "size": 137,
+          "git_oid": "28851c673daf3e372d340ffe3b41028698cde8de",
+          "lfs_oid": null,
+          "xet_hash": null
+        },
+        "baseline.json": {
+          "path": "eval/MapSeenInTrain/IPD_Gaussian/OWD_Yucca_Pack/scene_000003/baseline.json",
+          "size": 5264,
+          "git_oid": "64e9b7ece1e27d6ee1a252b04ef35f06f393980f",
+          "lfs_oid": null,
+          "xet_hash": null
+        },
+        "cam_00_rgb.mp4": {
+          "path": "eval/MapSeenInTrain/IPD_Gaussian/OWD_Yucca_Pack/scene_000003/cam_00_rgb.mp4",
+          "size": 10464311,
+          "git_oid": "125a37b96652ca8842bb6173ba05ee2e12674a46",
+          "lfs_oid": "40935131544afd28068ed22cc6825c24817830a1d6003ecd854c3842b87b2e15",
+          "xet_hash": "3c5a2927dd89358651cf2a018898c5c70466eba57b458895d5389a32ce89d9ef"
+        },
+        "cam_01_rgb.mp4": {
+          "path": "eval/MapSeenInTrain/IPD_Gaussian/OWD_Yucca_Pack/scene_000003/cam_01_rgb.mp4",
+          "size": 10450324,
+          "git_oid": "73199d7b5add9203853413bcecd0251a13da23ec",
+          "lfs_oid": "031bb3fe845a28384ac346b5cba593b3f64083548869f42a6f1bb1fc24c82469",
+          "xet_hash": "f57f031899adf3db1e281a399f4a2ad0cf7ece19a5ff6aef0f787379324e25a2"
+        },
+        "trajectory.json": {
+          "path": "eval/MapSeenInTrain/IPD_Gaussian/OWD_Yucca_Pack/scene_000003/trajectory.json",
+          "size": 310374,
+          "git_oid": "794aed0e36f3a393c8caa8eab3e8d52362b1b1de",
+          "lfs_oid": null,
+          "xet_hash": null
+        }
+      }
+    }
+  ],
+  "selection_sha256": "960454ba8af3b151e7d0a32b9da794d68c166e0674f33478d1360cd4911f451e"
+}

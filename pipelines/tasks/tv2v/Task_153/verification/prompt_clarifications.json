@@ -1,0 +1,35 @@
+{
+  "schema_version": "task153-prompt-clarifications/1",
+  "policy": "Complete only the four publisher instructions truncated mid-sentence. Each replacement is bound to the exact config row and derived from synchronized Input/Target inspection at frames 0, 40, and 80; media, ordering, and all other Prompts remain unchanged.",
+  "coordinate_convention": "Screen directions use the viewer perspective. Descriptions prefer visible identity, clothing, pose, and scene position over unstated identity.",
+  "records": [
+    {
+      "config_row_index": 43816,
+      "expected_publisher_prompt": "Replace the profile of a woman's head in",
+      "clarified_prompt": "Replace the left-facing profile of the woman's face in the foreground with a black dog's face.",
+      "clarification_kind": "complete-truncated-source-location-and-target",
+      "visual_basis": "Across frames 0, 40, and 80, Input shows a left-facing woman's profile in the foreground; Target preserves the pose and hair while replacing the face with a black dog's face."
+    },
+    {
+      "config_row_index": 92115,
+      "expected_publisher_prompt": "Replace the golden retriever dog standing on its hind legs with a",
+      "clarified_prompt": "Replace the golden retriever dog standing on its hind legs with a man wearing sunglasses and a white T-shirt, holding a black helmet.",
+      "clarification_kind": "complete-truncated-target",
+      "visual_basis": "Across frames 0, 40, and 80, Input shows the upright golden retriever beside the helmeted person; Target replaces it with a sunglasses-wearing man in a white T-shirt holding the black helmet."
+    },
+    {
+      "config_row_index": 117796,
+      "expected_publisher_prompt": "Replace the man in",
+      "clarified_prompt": "Replace the man in a blue shirt seated behind the table with a cyan holographic humanoid figure.",
+      "clarification_kind": "complete-truncated-source-and-target",
+      "visual_basis": "Across frames 0, 40, and 80, Input shows a man in a blue shirt seated behind the table; Target replaces him in the same position with a cyan holographic humanoid figure."
+    },
+    {
+      "config_row_index": 152705,
+      "expected_publisher_prompt": "Replace the head of a deer with a white daisy behind its ear in the center of the frame with a",
+      "clarified_prompt": "Replace the deer's head with a white daisy behind its ear in the center of the frame with a woman's head with the same white daisy behind her ear.",
+      "clarification_kind": "complete-truncated-target",
+      "visual_basis": "Across frames 0, 40, and 80, Input shows a deer's head attached to the woman's body with a white daisy by the ear; Target restores a woman's head while preserving the daisy and scene position."
+    }
+  ]
+}

@@ -1,0 +1,96 @@
+{
+  "dataset": "OpenDriveLab/FreeTacMan",
+  "revision": "030316fb41d6fa1e58cccb4bbe0f6fddbb932671",
+  "samples": [
+    {
+      "camera3_path": "ArrangeFruit/ArrangeFruit_100_camera3.mp4",
+      "camera3_sha256": "3de1073f65b0aac5423bed83a961523a37b6eb8e808669cde12ef8848ce95a91",
+      "sample_id": "Task_417_visible_wrist_gripper_opening_state_overlay_000000000",
+      "source_stem": "ArrangeFruit/ArrangeFruit_100",
+      "source_uri": "s3://__OMNI_TV2V_BUCKET__/raw/taxonomy/Task_417_visible_wrist_gripper_opening_state_overlay_data-pipeline/ArrangeFruit/ArrangeFruit_100/",
+      "split": "validation",
+      "task_family": "ArrangeFruit",
+      "trajectory_path": "ArrangeFruit/ArrangeFruit_100_traj.csv",
+      "trajectory_sha256": "974763c4dc971dd76cfeea02f26ce5870fae62562a53bf403a6df584ef766881"
+    },
+    {
+      "camera3_path": "CutBanana/CutBanana_10_camera3.mp4",
+      "camera3_sha256": "7f3bc0de7ac588237c9d0631552da221f81dd073449aad25c7b859b08de507de",
+      "sample_id": "Task_417_visible_wrist_gripper_opening_state_overlay_000000001",
+      "source_stem": "CutBanana/CutBanana_10",
+      "source_uri": "s3://__OMNI_TV2V_BUCKET__/raw/taxonomy/Task_417_visible_wrist_gripper_opening_state_overlay_data-pipeline/CutBanana/CutBanana_10/",
+      "split": "validation",
+      "task_family": "CutBanana",
+      "trajectory_path": "CutBanana/CutBanana_10_traj.csv",
+      "trajectory_sha256": "c0767a2c2137e88d917e59e91a47e92c2078ecb00efb0ce23ecb543ee13cce12"
+    },
+    {
+      "camera3_path": "PourWater/PourWater_100_camera3.mp4",
+      "camera3_sha256": "d225a33eb21cc25a965eb54ff09b7547e4c6cbc3daccb572dc6bc7526aa15d90",
+      "sample_id": "Task_417_visible_wrist_gripper_opening_state_overlay_000000002",
+      "source_stem": "PourWater/PourWater_100",
+      "source_uri": "s3://__OMNI_TV2V_BUCKET__/raw/taxonomy/Task_417_visible_wrist_gripper_opening_state_overlay_data-pipeline/PourWater/PourWater_100/",
+      "split": "validation",
+      "task_family": "PourWater",
+      "trajectory_path": "PourWater/PourWater_100_traj.csv",
+      "trajectory_sha256": "b686e0629f215bfb1da9da0c43510b25cce1be2d76756f388908ec378d26bf72"
+    },
+    {
+      "camera3_path": "ScrewInTheBulb/ScrewInTheBulb_100_camera3.mp4",
+      "camera3_sha256": "1f18ccce06f1d2fe3afc9a15717ed4a16ba689cedd73e93dd856a89eaf5a2647",
+      "sample_id": "Task_417_visible_wrist_gripper_opening_state_overlay_000000003",
+      "source_stem": "ScrewInTheBulb/ScrewInTheBulb_100",
+      "source_uri": "s3://__OMNI_TV2V_BUCKET__/raw/taxonomy/Task_417_visible_wrist_gripper_opening_state_overlay_data-pipeline/ScrewInTheBulb/ScrewInTheBulb_100/",
+      "split": "validation",
+      "task_family": "ScrewInTheBulb",
+      "trajectory_path": "ScrewInTheBulb/ScrewInTheBulb_100_traj.csv",
+      "trajectory_sha256": "1480f58f700f95fda239029d5a1e3f05444285afd609ac53cfa98c9269178e07"
+    },
+    {
+      "camera3_path": "SqueezeToothpaste/SqueezeToothpaste_100_camera3.mp4",
+      "camera3_sha256": "0b7e556d9f2b7da9b1f24e0ea653594d8a05cdab17ad4a6d4a19582e52703b22",
+      "sample_id": "Task_417_visible_wrist_gripper_opening_state_overlay_000000004",
+      "source_stem": "SqueezeToothpaste/SqueezeToothpaste_100",
+      "source_uri": "s3://__OMNI_TV2V_BUCKET__/raw/taxonomy/Task_417_visible_wrist_gripper_opening_state_overlay_data-pipeline/SqueezeToothpaste/SqueezeToothpaste_100/",
+      "split": "validation",
+      "task_family": "SqueezeToothpaste",
+      "trajectory_path": "SqueezeToothpaste/SqueezeToothpaste_100_traj.csv",
+      "trajectory_sha256": "749d9b4988d274a3e675a7d54a8571d6adb5c7fb317b133d1e698307379de93b"
+    },
+    {
+      "camera3_path": "ThreadNeedle/ThreadNeedle_10_camera3.mp4",
+      "camera3_sha256": "4961234a8bb062630caa1fb357e5aba8e46cd988ce8c8a26d07c80e0b71e5e58",
+      "sample_id": "Task_417_visible_wrist_gripper_opening_state_overlay_000000005",
+      "source_stem": "ThreadNeedle/ThreadNeedle_10",
+      "source_uri": "s3://__OMNI_TV2V_BUCKET__/raw/taxonomy/Task_417_visible_wrist_gripper_opening_state_overlay_data-pipeline/ThreadNeedle/ThreadNeedle_10/",
+      "split": "validation",
+      "task_family": "ThreadNeedle",
+      "trajectory_path": "ThreadNeedle/ThreadNeedle_10_traj.csv",
+      "trajectory_sha256": "cd52d91732e7ebae65542e9beb0895d3cae0c5da028292ba3b66060395e77834"
+    },
+    {
+      "camera3_path": "Unzip/Unzip_100_camera3.mp4",
+      "camera3_sha256": "9e53c685b58a7523bec5ff7b29b6b3edb4fdfc0ad6cbfdf2298275e368b33bb3",
+      "sample_id": "Task_417_visible_wrist_gripper_opening_state_overlay_000000006",
+      "source_stem": "Unzip/Unzip_100",
+      "source_uri": "s3://__OMNI_TV2V_BUCKET__/raw/taxonomy/Task_417_visible_wrist_gripper_opening_state_overlay_data-pipeline/Unzip/Unzip_100/",
+      "split": "validation",
+      "task_family": "Unzip",
+      "trajectory_path": "Unzip/Unzip_100_traj.csv",
+      "trajectory_sha256": "c400e943734c32fd5c1ede7b14253a43e96a1ed63414fd7d154b2569727f5983"
+    },
+    {
+      "camera3_path": "WipeBoard/WipeBoard_100_camera3.mp4",
+      "camera3_sha256": "fbb2648bbfd42db2bf2e409b30d3a8a2937d68e7838e491397ea6330db701717",
+      "sample_id": "Task_417_visible_wrist_gripper_opening_state_overlay_000000007",
+      "source_stem": "WipeBoard/WipeBoard_100",
+      "source_uri": "s3://__OMNI_TV2V_BUCKET__/raw/taxonomy/Task_417_visible_wrist_gripper_opening_state_overlay_data-pipeline/WipeBoard/WipeBoard_100/",
+      "split": "validation",
+      "task_family": "WipeBoard",
+      "trajectory_path": "WipeBoard/WipeBoard_100_traj.csv",
+      "trajectory_sha256": "38f59a222dd48668f160ff6d5e2d32699f718af57e00d37e2ecace29576fe583"
+    }
+  ],
+  "schema_version": "task417.source-selection.v1",
+  "selection_policy": "eight distinct task families spanning high, moderate, and near-static jaw motion"
+}

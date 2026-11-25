@@ -1,0 +1,3 @@
+Pillow==12.3.0
+
+# Runtime tools: git, ffmpeg, and ffprobe.

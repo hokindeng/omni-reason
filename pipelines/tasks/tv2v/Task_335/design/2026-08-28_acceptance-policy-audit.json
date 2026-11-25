@@ -1,0 +1,93 @@
+{
+  "schema_version": "task335-acceptance-policy-audit/1",
+  "audited_at": "2026-08-28T04:32:25Z",
+  "owner": "human-reviewer",
+  "task_id": "Task_335",
+  "pipeline_version": "1.3.0",
+  "scope": [
+    "core/**/*.py",
+    "scripts/**/*.py",
+    "src/**/*.py",
+    "design/*.json",
+    "README.md",
+    "DATA_MANIFEST.md",
+    "eval/EVAL.md"
+  ],
+  "policy": "Automated validation may enforce canonical format, provenance, integrity, deterministic reconstruction, and storage safety. Task appearance and codec-quality metrics are observations for human review and must not reject a sample without a governing workflow or metadata contract requirement.",
+  "removed_self_defined_restrictions": [
+    {
+      "name": "minimum_input_luma_reduction_u8",
+      "former_rule": "input_luma_reduction_u8 >= 20.0",
+      "new_behavior": "record metric only"
+    },
+    {
+      "name": "minimum_target_saturation_lift",
+      "former_rule": "target_saturation_lift >= 0.02",
+      "new_behavior": "record metric only"
+    },
+    {
+      "name": "minimum_spatial_edge_correlation",
+      "former_rule": "spatial_edge_correlation >= 0.70",
+      "new_behavior": "record metric only"
+    },
+    {
+      "name": "target_highlight_fraction_relationship",
+      "former_rule": "target_highlight_fraction <= input_highlight_fraction",
+      "new_behavior": "record both metrics only"
+    },
+    {
+      "name": "maximum_encoded_mae_u8",
+      "former_rule": "decoded_mae_to_recipe_u8 <= 8.0",
+      "new_behavior": "record metric only"
+    },
+    {
+      "name": "black_frame_peak_heuristic",
+      "former_rule": "minimum_frame_peak_u8 > 4",
+      "new_behavior": "record per-frame brightness metrics; human reviewers judge black-frame concerns"
+    }
+  ],
+  "removed_self_defined_workarounds": [
+    {
+      "name": "lossless_crf_zero_encoding",
+      "former_behavior": "Version 1.1.0 changed CRF 18 to CRF 0 solely to satisfy the former decoded-quality and edge-correlation gates.",
+      "new_behavior": "Restore the original CRF 18 web-compatible H.264 encoding after removal of those gates; encoded quality remains a human-review observation and never rejects a sample."
+    }
+  ],
+  "retained_contract_or_integrity_checks": [
+    {
+      "name": "canonical_four_file_contract",
+      "basis": "Workflow 3.5 task format and repository contract"
+    },
+    {
+      "name": "metadata_1_2_and_exact_producing_commit",
+      "basis": "Metadata 1.2 and Workflow 3.5 provenance requirements"
+    },
+    {
+      "name": "media_decode_frame_count_fps_resolution",
+      "basis": "Gate B media integrity and declared deterministic task format"
+    },
+    {
+      "name": "raw_manifest_hash_and_source_identity",
+      "basis": "Workflow 3.5 immutable Raw and provenance requirements"
+    },
+    {
+      "name": "deterministic_reconstruction_and_toolchain_identity",
+      "basis": "Workflow 3.5 reproducibility requirement; does not select samples by appearance"
+    },
+    {
+      "name": "duplicate_detection",
+      "basis": "Gate B and Full Generation duplicate checks"
+    },
+    {
+      "name": "create_only_no_overwrite",
+      "basis": "Workflow 3.5 resumable non-overwriting output requirement"
+    },
+    {
+      "name": "finite_decodable_non_degenerate_source",
+      "basis": "Transformation cannot be computed reproducibly from malformed input"
+    }
+  ],
+  "gate_b_required": true,
+  "prior_human_decisions_carry_forward": false,
+  "full_generation_authorized": false
+}

@@ -1,0 +1,21 @@
+{
+  "schema": "task278-training-screening-policy/1",
+  "staging_min_interval_mean_mad": 2.65,
+  "staging_motion_reference": 8.64,
+  "staging_max_dark_frame_fraction": 0.05,
+  "staging_max_flat_frame_fraction": 0.05,
+  "staging_max_histogram_jump": 0.1,
+  "composition_min_mean_luma": 20.0,
+  "composition_max_mean_luma": 220.0,
+  "composition_min_mean_luma_std": 18.0,
+  "composition_contrast_reference": 44.0,
+  "composition_min_edge_energy": 5.0,
+  "composition_edge_reference": 12.6,
+  "scene_distance_threshold": 0.05,
+  "visual_distance_threshold": 0.06,
+  "motion_bin_boundaries": [
+    4.04,
+    8.21
+  ],
+  "policy_id": "dc200d65075ede97d47fe7c71c84b3503e50d04185e4e10889602fadc612a99c"
+}

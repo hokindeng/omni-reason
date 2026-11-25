@@ -1,0 +1,43 @@
+{
+  "kind": "multi-source",
+  "manifest_uri": "audit/2026-08-24_task277-multisource-gate-a/2026-08-24_task277-multi-source-manifest.json",
+  "manifest_sha256": "fa065f9f6b6d2a64387c1ee7fe7ae19ea3815e6164041753c5a038f0776b87f7",
+  "records": [
+    {
+      "source_id": "dsec",
+      "dataset": "DSEC",
+      "inventory_uri": "audit/2026-08-24_task277-multisource-gate-a/2026-08-24_task277-dsec-versioned-inventory.json",
+      "inventory_sha256": "cd574dd2be5179ea2197ce8506eaf961bc6d7444961cfb990007bf3f43e8098e",
+      "object_count": 164,
+      "total_bytes": 183596270129,
+      "versioned": true,
+      "adapter": {
+        "adapter_id": "task277-dsec-event-rgb/2",
+        "semantic_contract_sha256": "b71707838517e9ecad237a76ac6a5547e0ba6d04730c6f0b51bb6b6216af851c"
+      },
+      "census": {
+        "uri": "audit/2026-08-24_task277-multisource-gate-a/2026-08-24_task277-dsec-census.json",
+        "sha256": "bac771a6d941562cfcda7fc868399002d49b6469ac207285ccc87b247a1fff43",
+        "unit_count": 622
+      }
+    },
+    {
+      "source_id": "m3ed",
+      "dataset": "M3ED",
+      "inventory_uri": "audit/2026-08-24_task277-multisource-gate-a/2026-08-24_task277-m3ed-versioned-inventory.json",
+      "inventory_sha256": "d7d35025a7d09ca2c1258c44fdcb008d0d94b488536ec93e74485eb875cedc98",
+      "object_count": 16,
+      "total_bytes": 1122398033382,
+      "versioned": true,
+      "adapter": {
+        "adapter_id": "task277-m3ed-ovc-prophesee-event-rgb/1",
+        "semantic_contract_sha256": "249f2707e4f8e230c6b43247a5bfef5989a8d96f7eed6df91d113112821f154c"
+      },
+      "census": {
+        "uri": "audit/2026-08-24_task277-multisource-gate-a/2026-08-24_task277-m3ed-census.json",
+        "sha256": "97edd7e5a629fc9944772af4cedf412dd34e5c3d5d2b80c35320b17686a515e8",
+        "unit_count": 1051
+      }
+    }
+  ]
+}

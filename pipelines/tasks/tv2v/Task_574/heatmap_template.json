@@ -1,0 +1,81 @@
+{
+  "template_id": "task574-ground-relative-magnitude-heatmap-v1",
+  "modality": "tv2v",
+  "reference_frame": "common world frame; camera translation and rotation removed",
+  "target_size": [
+    1242,
+    376
+  ],
+  "active_roi": [
+    0,
+    0,
+    1242,
+    375
+  ],
+  "source_camera": 0,
+  "target_frames": 80,
+  "fps": 10,
+  "units": "metres per native adjacent transition, not metres per second",
+  "native_camera_flow": "20*q/65535-10",
+  "source_depth": "uint16 axial depth in centimetres; z=0.01*q",
+  "world_displacement": "inverse(E_next)*(P_camera_t + flow) - inverse(E_t)*P_camera_t, with homogeneous point transforms",
+  "magnitude": "sqrt(dx_world^2+dy_world^2+dz_world^2)",
+  "zero_tolerance_m": 0.01,
+  "color_stops_m_rgb": [
+    [
+      0,
+      [
+        18,
+        55,
+        151
+      ]
+    ],
+    [
+      0.1,
+      [
+        24,
+        190,
+        218
+      ]
+    ],
+    [
+      0.3,
+      [
+        249,
+        220,
+        77
+      ]
+    ],
+    [
+      0.6,
+      [
+        249,
+        122,
+        38
+      ]
+    ],
+    [
+      1.0,
+      [
+        217,
+        33,
+        50
+      ]
+    ]
+  ],
+  "color_interpolation": "piecewise linear per RGB channel, round to uint8",
+  "color_mapping_scope": "one fixed mapping across every pixel, frame and sample",
+  "display_saturation_m": 1.0,
+  "invalid_rgb": [
+    48,
+    55,
+    64
+  ],
+  "invalid_policy": "sky/undefined class; nonpositive or far-plane-clipped depth; saturated source scene-flow component; nonpositive next axial depth; nonfinite transform",
+  "invalid_mask_limit": "task-defined source-validity checks, not full native occlusion mask",
+  "target_annotation_text": false,
+  "numeric_labels_in_target": false,
+  "original_image_blended_into_target": false,
+  "spatial_smoothing": false,
+  "target_kind": "dense pixel-aligned heatmap, no sparse arrows or sample markers"
+}

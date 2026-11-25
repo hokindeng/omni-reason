@@ -1,0 +1,3 @@
+boto3==1.43.46
+
+# System dependency: ffmpeg/ffprobe 4.4 or newer with libx264.

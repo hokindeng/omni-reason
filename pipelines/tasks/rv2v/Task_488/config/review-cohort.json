@@ -1,0 +1,170 @@
+[
+  {
+    "base_ordinal": 657722,
+    "base_sample_id": "Task_488_urban_traffic_flow_nowcasting_000657722",
+    "city": "MOSCOW",
+    "date": "2020-03-21",
+    "filtered_ordinal": 200570,
+    "input_mean_active_directional_cells": 62276.916666666664,
+    "input_mean_volume": 219084.25,
+    "passes_visibility_filter": true,
+    "selection_reason": "Owner-named clearer original sample 3",
+    "source_release": 2021,
+    "split": "train",
+    "start_frame": 131,
+    "target_mean_active_directional_cells": 59450.833333333336,
+    "target_mean_volume": 212617.25,
+    "strata": [
+      "source:2021",
+      "split:train",
+      "risk:weekend_change"
+    ]
+  },
+  {
+    "base_ordinal": 382366,
+    "base_sample_id": "Task_488_urban_traffic_flow_nowcasting_000382366",
+    "city": "CHICAGO",
+    "date": "2019-06-07",
+    "filtered_ordinal": 42975,
+    "input_mean_active_directional_cells": 15971.416666666666,
+    "input_mean_volume": 56264.0,
+    "passes_visibility_filter": true,
+    "selection_reason": "Owner-named clearer original sample 4",
+    "source_release": 2021,
+    "split": "train",
+    "start_frame": 175,
+    "target_mean_active_directional_cells": 15882.083333333334,
+    "target_mean_volume": 55672.083333333336,
+    "strata": [
+      "source:2021",
+      "split:train",
+      "risk:opposing_directions"
+    ]
+  },
+  {
+    "base_ordinal": 342523,
+    "base_sample_id": "Task_488_urban_traffic_flow_nowcasting_000342523",
+    "city": "BERLIN",
+    "date": "2019-12-18",
+    "filtered_ordinal": 42860,
+    "input_mean_active_directional_cells": 39795.083333333336,
+    "input_mean_volume": 516221.5833333333,
+    "passes_visibility_filter": true,
+    "selection_reason": "Owner-named clearer original sample 5",
+    "source_release": 2020,
+    "split": "test",
+    "start_frame": 185,
+    "target_mean_active_directional_cells": 37269.5,
+    "target_mean_volume": 473462.25,
+    "strata": [
+      "source:2020",
+      "split:test",
+      "risk:heldout_legacy"
+    ]
+  },
+  {
+    "base_ordinal": 499426,
+    "base_sample_id": "Task_488_urban_traffic_flow_nowcasting_000499426",
+    "city": "MADRID",
+    "date": "2021-12-02",
+    "filtered_ordinal": 119138,
+    "input_mean_active_directional_cells": 43453.0,
+    "input_mean_volume": 299253.9166666667,
+    "passes_visibility_filter": true,
+    "selection_reason": "Owner-named clearer original sample 7",
+    "source_release": 2022,
+    "split": "validation",
+    "start_frame": 205,
+    "target_mean_active_directional_cells": 41769.25,
+    "target_mean_volume": 304465.1666666667,
+    "strata": [
+      "source:2022",
+      "split:validation",
+      "risk:new_city_high_traffic"
+    ]
+  },
+  {
+    "base_ordinal": 421635,
+    "base_sample_id": "Task_488_urban_traffic_flow_nowcasting_000421635",
+    "city": "ISTANBUL",
+    "date": "2019-04-26",
+    "filtered_ordinal": 70196,
+    "input_mean_active_directional_cells": 45555.166666666664,
+    "input_mean_volume": 154067.58333333334,
+    "passes_visibility_filter": true,
+    "selection_reason": "Owner-named clearer original sample 8",
+    "source_release": 2020,
+    "split": "train",
+    "start_frame": 229,
+    "target_mean_active_directional_cells": 36869.5,
+    "target_mean_volume": 122967.33333333333,
+    "strata": [
+      "source:2020",
+      "split:train",
+      "risk:legacy_dispersal"
+    ]
+  },
+  {
+    "base_ordinal": 304893,
+    "base_sample_id": "Task_488_urban_traffic_flow_nowcasting_000304893",
+    "city": "BERLIN",
+    "date": "2019-03-07",
+    "filtered_ordinal": 13207,
+    "input_mean_active_directional_cells": 41813.583333333336,
+    "input_mean_volume": 505432.9166666667,
+    "passes_visibility_filter": true,
+    "selection_reason": "Dense additional source/date example in Owner-accepted city BERLIN; rank by minimum per-role active count, then volume, then base ordinal",
+    "source_release": 2021,
+    "split": "test",
+    "start_frame": 181,
+    "target_mean_active_directional_cells": 41729.666666666664,
+    "target_mean_volume": 526631.75,
+    "strata": [
+      "source:2021",
+      "split:test",
+      "risk:heldout_dense_buildup"
+    ]
+  },
+  {
+    "base_ordinal": 422996,
+    "base_sample_id": "Task_488_urban_traffic_flow_nowcasting_000422996",
+    "city": "ISTANBUL",
+    "date": "2019-04-30",
+    "filtered_ordinal": 71287,
+    "input_mean_active_directional_cells": 89991.25,
+    "input_mean_volume": 482794.9166666667,
+    "passes_visibility_filter": true,
+    "selection_reason": "Dense additional source/date example in Owner-accepted city ISTANBUL; rank by minimum per-role active count, then volume, then base ordinal",
+    "source_release": 2021,
+    "split": "train",
+    "start_frame": 186,
+    "target_mean_active_directional_cells": 89936.33333333333,
+    "target_mean_volume": 511423.3333333333,
+    "strata": [
+      "source:2021",
+      "split:train",
+      "risk:dense_buildup"
+    ]
+  },
+  {
+    "base_ordinal": 636075,
+    "base_sample_id": "Task_488_urban_traffic_flow_nowcasting_000636075",
+    "city": "MOSCOW",
+    "date": "2019-11-28",
+    "filtered_ordinal": 178925,
+    "input_mean_active_directional_cells": 82952.25,
+    "input_mean_volume": 392021.6666666667,
+    "passes_visibility_filter": true,
+    "selection_reason": "Dense additional source/date example in Owner-accepted city MOSCOW; rank by minimum per-role active count, then volume, then base ordinal",
+    "source_release": 2020,
+    "split": "train",
+    "start_frame": 214,
+    "target_mean_active_directional_cells": 83051.83333333333,
+    "target_mean_volume": 418632.0,
+    "strata": [
+      "source:2020",
+      "split:train",
+      "risk:legacy_dense_buildup"
+    ]
+  }
+]

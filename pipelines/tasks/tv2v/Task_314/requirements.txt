@@ -1,0 +1,13 @@
+# Local same-state replay, annotation, and deterministic media environment.
+av==13.1.0
+h5py==3.10.0
+imageio==2.35.1
+imageio-ffmpeg==0.6.0
+mujoco==2.3.2
+numba==0.57.1
+numpy==1.24.4
+opencv-python-headless==4.8.1.78
+Pillow==10.4.0
+pynput==1.7.7
+scipy==1.10.1
+termcolor==2.4.0

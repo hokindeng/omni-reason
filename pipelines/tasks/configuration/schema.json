@@ -1,0 +1,44 @@
+{
+  "settings": {
+    "__OMNI_AWS_ACCOUNT__": {
+      "description": "Optional production-boundary validator account; no deployment is included",
+      "type": "account"
+    },
+    "__OMNI_DATA_ROOT__": {
+      "description": "Local source data directory",
+      "type": "path"
+    },
+    "__OMNI_LEGACY_DATA_BUCKET__": {
+      "description": "Optional source bucket used by a legacy generator",
+      "type": "bucket"
+    },
+    "__OMNI_REPORT_BASE_URL__": {
+      "description": "Optional report hosting base URL",
+      "type": "url"
+    },
+    "__OMNI_RESOURCE_002__": {
+      "description": "Optional infrastructure identity in a retained validation helper",
+      "type": "resource"
+    },
+    "__OMNI_RV2V_BUCKET__": {
+      "description": "RV2V source/output bucket selected by the operator",
+      "type": "bucket"
+    },
+    "__OMNI_TASK389_WORKSPACE__": {
+      "description": "Local Task389 validation workspace",
+      "type": "path"
+    },
+    "__OMNI_TASK521_WORKSPACE__": {
+      "description": "Task521 workspace containing source/output/evidence",
+      "type": "path"
+    },
+    "__OMNI_TV2V_BUCKET__": {
+      "description": "TV2V source/output bucket selected by the operator",
+      "type": "bucket"
+    },
+    "__OMNI_WORKSPACE_HOME__": {
+      "type": "path",
+      "description": "Caller-selected workspace home for historical helper references"
+    }
+  }
+}

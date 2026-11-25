@@ -1,0 +1,394 @@
+{
+  "schema": "omni-download/1",
+  "files": [
+    {
+      "path": "connectors/config.json",
+      "bytes": 2319,
+      "sha256": "35628c2bcae979cc7b6ee0630700a162c3ca29a8558cb3d94b05c545a5d8775a",
+      "source": {
+        "kind": "s3",
+        "bucket": "omni-reason-1",
+        "key": "releases/v1.0.0/models/omni-reason-1/connectors/config.json",
+        "version_id": "LiHoby9FB9qZhuQqK.OFhTqIrQR7Iyxz"
+      },
+      "access": "direct"
+    },
+    {
+      "path": "connectors/diffusion_pytorch_model.safetensors",
+      "bytes": 4766526408,
+      "sha256": "2fd4abd530eddf75d8e428b087e276542a2a768d0189e796ecb516c32a203923",
+      "source": {
+        "kind": "s3",
+        "bucket": "omni-reason-1",
+        "key": "releases/v1.0.0/models/omni-reason-1/connectors/diffusion_pytorch_model.safetensors",
+        "version_id": "c0ogzyaKl.0Ny8cVzM296tbDljFf0LcU"
+      },
+      "access": "direct"
+    },
+    {
+      "path": "model_index.json",
+      "bytes": 640,
+      "sha256": "9a92cf8fdd32f52d19220f25b5de605ff662e4c0daac6ec84128afb01ac79d2e",
+      "source": {
+        "kind": "s3",
+        "bucket": "omni-reason-1",
+        "key": "releases/v1.0.0/models/omni-reason-1/model_index.json",
+        "version_id": "49dkCeTsAA7OizwFWqTBsZSwfmCM8hy6"
+      },
+      "access": "direct"
+    },
+    {
+      "path": "scheduler/scheduler_config.json",
+      "bytes": 158,
+      "sha256": "c6853e07ede81ffa989e3514751a9b94ae4b38b0c50c056ff818455e6fc7e030",
+      "source": {
+        "kind": "s3",
+        "bucket": "omni-reason-1",
+        "key": "releases/v1.0.0/models/omni-reason-1/scheduler/scheduler_config.json",
+        "version_id": "9YyERkLVFIPUgc3f_upBkgL9pi7NgE1S"
+      },
+      "access": "direct"
+    },
+    {
+      "path": "text_encoder/config.json",
+      "bytes": 2125,
+      "sha256": "7507110db3ff8e9e83211019a1799f35f00e660916ae864102059cf028e29a42",
+      "source": {
+        "kind": "s3",
+        "bucket": "omni-reason-1",
+        "key": "releases/v1.0.0/models/omni-reason-1/text_encoder/config.json",
+        "version_id": "BEcTN4G9.Z0_pK0hC.PF6lggVU0jz7bf"
+      },
+      "access": "direct"
+    },
+    {
+      "path": "text_encoder/model-00001-of-00005.safetensors",
+      "bytes": 4915892480,
+      "sha256": "58c7fcd1123da37d9642cfc640febada31dde995588a01da0980d9f8efd1a4f1",
+      "source": {
+        "kind": "s3",
+        "bucket": "omni-reason-1",
+        "key": "releases/v1.0.0/models/omni-reason-1/text_encoder/model-00001-of-00005.safetensors",
+        "version_id": "OLd7YD6nyoV6hMBCWjj1DHdXw1RNZYJ7"
+      },
+      "access": "direct"
+    },
+    {
+      "path": "text_encoder/model-00002-of-00005.safetensors",
+      "bytes": 4931293608,
+      "sha256": "191b845a7088b620a10e73fe8233d843959218e89154465615b98bbec24f034b",
+      "source": {
+        "kind": "s3",
+        "bucket": "omni-reason-1",
+        "key": "releases/v1.0.0/models/omni-reason-1/text_encoder/model-00002-of-00005.safetensors",
+        "version_id": "NadQyoeEyA.PzBvZ4lvkDjTrlpPBlswD"
+      },
+      "access": "direct"
+    },
+    {
+      "path": "text_encoder/model-00003-of-00005.safetensors",
+      "bytes": 4931293664,
+      "sha256": "d674d1ffd75177135be9cba5b0a24403ba98d7208e8fa2fdeefd6e56864bba17",
+      "source": {
+        "kind": "s3",
+        "bucket": "omni-reason-1",
+        "key": "releases/v1.0.0/models/omni-reason-1/text_encoder/model-00003-of-00005.safetensors",
+        "version_id": "r5MATxKqkOyBX4ZlXQ7rqTQXYnKNb3XA"
+      },
+      "access": "direct"
+    },
+    {
+      "path": "text_encoder/model-00004-of-00005.safetensors",
+      "bytes": 4931293664,
+      "sha256": "3c62e7b3e9b2d32284bfa84cb26d85a18166abc144e44bdeeb620df8cdadb13d",
+      "source": {
+        "kind": "s3",
+        "bucket": "omni-reason-1",
+        "key": "releases/v1.0.0/models/omni-reason-1/text_encoder/model-00004-of-00005.safetensors",
+        "version_id": "p_bYC2YDFcMWuGfr8Y_pxLZ9N_3GRGDz"
+      },
+      "access": "direct"
+    },
+    {
+      "path": "text_encoder/model-00005-of-00005.safetensors",
+      "bytes": 3822364144,
+      "sha256": "3dfebc2cd5e0fa6fc45be1b55e75d006a5aa125836c7912772f0ee8d9d4fe2ac",
+      "source": {
+        "kind": "s3",
+        "bucket": "omni-reason-1",
+        "key": "releases/v1.0.0/models/omni-reason-1/text_encoder/model-00005-of-00005.safetensors",
+        "version_id": "2FYPo5Rc9bh8gD4yHxeHdc4LGo8LgFiG"
+      },
+      "access": "direct"
+    },
+    {
+      "path": "text_encoder/model.safetensors.index.json",
+      "bytes": 48869,
+      "sha256": "ae00b34d3e1421029b56970919aa2805e1fe3c9670aa9717727e04c073f9011e",
+      "source": {
+        "kind": "s3",
+        "bucket": "omni-reason-1",
+        "key": "releases/v1.0.0/models/omni-reason-1/text_encoder/model.safetensors.index.json",
+        "version_id": "3gcWTiXz2VjUCfQjiCvQOsJMmV4K6.Xl"
+      },
+      "access": "direct"
+    },
+    {
+      "path": "tokenizer/added_tokens.json",
+      "bytes": 35,
+      "sha256": "50b2f405ba56a26d4913fd772089992252d7f942123cc0a034d96424221ba946",
+      "source": {
+        "kind": "s3",
+        "bucket": "omni-reason-1",
+        "key": "releases/v1.0.0/models/omni-reason-1/tokenizer/added_tokens.json",
+        "version_id": "jJntLhUY0_hYK4ydLaZXp2WbnnzEbtc9"
+      },
+      "access": "direct"
+    },
+    {
+      "path": "tokenizer/chat_template.jinja",
+      "bytes": 1532,
+      "sha256": "7de1c58e208eda46e9c7f86397df37ec49883aeece39fb961e0a6b24088dd3c4",
+      "source": {
+        "kind": "s3",
+        "bucket": "omni-reason-1",
+        "key": "releases/v1.0.0/models/omni-reason-1/tokenizer/chat_template.jinja",
+        "version_id": "KF9VQQ3WuMkyjmnbpFl34.JbSHnil_hq"
+      },
+      "access": "direct"
+    },
+    {
+      "path": "tokenizer/special_tokens_map.json",
+      "bytes": 662,
+      "sha256": "2f7b0adf4fb469770bb1490e3e35df87b1dc578246c5e7e6fc76ecf33213a397",
+      "source": {
+        "kind": "s3",
+        "bucket": "omni-reason-1",
+        "key": "releases/v1.0.0/models/omni-reason-1/tokenizer/special_tokens_map.json",
+        "version_id": "qlmwV8coORtOy5.Gc5q4Q_wcROvjlXvU"
+      },
+      "access": "direct"
+    },
+    {
+      "path": "tokenizer/tokenizer.json",
+      "bytes": 33384568,
+      "sha256": "4667f2089529e8e7657cfb6d1c19910ae71ff5f28aa7ab2ff2763330affad795",
+      "source": {
+        "kind": "s3",
+        "bucket": "omni-reason-1",
+        "key": "releases/v1.0.0/models/omni-reason-1/tokenizer/tokenizer.json",
+        "version_id": "D4qKcUWcEmQjIRyIdViaDfA5Yu4mgkzD"
+      },
+      "access": "direct"
+    },
+    {
+      "path": "tokenizer/tokenizer.model",
+      "bytes": 4689074,
+      "sha256": "1299c11d7cf632ef3b4e11937501358ada021bbdf7c47638d13c0ee982f2e79c",
+      "source": {
+        "kind": "s3",
+        "bucket": "omni-reason-1",
+        "key": "releases/v1.0.0/models/omni-reason-1/tokenizer/tokenizer.model",
+        "version_id": "6YdnFOLF0N.lZbTOWpKw9FSlJkkilf1w"
+      },
+      "access": "direct"
+    },
+    {
+      "path": "tokenizer/tokenizer_config.json",
+      "bytes": 1155387,
+      "sha256": "983c80895e7b188911f5ccfbb4f780a4e73fb3131ed2080a3e847ef8623cfdca",
+      "source": {
+        "kind": "s3",
+        "bucket": "omni-reason-1",
+        "key": "releases/v1.0.0/models/omni-reason-1/tokenizer/tokenizer_config.json",
+        "version_id": "zvysHqyeRNjqrvsoAts_cpLoCVuBscd_"
+      },
+      "access": "direct"
+    },
+    {
+      "path": "transformer/config.json",
+      "bytes": 328,
+      "sha256": "7d339104783e945cb5b6f34b37e0e13dda20e7eb6c65f0a726f703552a514bae",
+      "source": {
+        "kind": "s3",
+        "bucket": "omni-reason-1",
+        "key": "releases/v1.0.0/models/omni-reason-1/transformer/config.json",
+        "version_id": "p.MmOVdy._VBDbw628HdHXqbBsK8qSZ7"
+      },
+      "access": "direct"
+    },
+    {
+      "path": "transformer/diffusion_pytorch_model-00001-of-00006.safetensors",
+      "bytes": 4979094576,
+      "sha256": "31450f1c94f8c2456e209c28d6a590fc46aa45086b8190921320219cf1fe99e2",
+      "source": {
+        "kind": "s3",
+        "bucket": "omni-reason-1",
+        "key": "releases/v1.0.0/models/omni-reason-1/transformer/diffusion_pytorch_model-00001-of-00006.safetensors",
+        "version_id": "ceOigX0sikL2Kjr0HASP0QK_UqZZgC95"
+      },
+      "access": "direct"
+    },
+    {
+      "path": "transformer/diffusion_pytorch_model-00002-of-00006.safetensors",
+      "bytes": 4872475264,
+      "sha256": "9c1aa84b2e2d4eff37cef2a79540a4ef48aadf92869dd6fd3dcdaa6854d7528c",
+      "source": {
+        "kind": "s3",
+        "bucket": "omni-reason-1",
+        "key": "releases/v1.0.0/models/omni-reason-1/transformer/diffusion_pytorch_model-00002-of-00006.safetensors",
+        "version_id": "D8ANQ0jUNGXdx.HrpEQYw8bX0rQllyzv"
+      },
+      "access": "direct"
+    },
+    {
+      "path": "transformer/diffusion_pytorch_model-00003-of-00006.safetensors",
+      "bytes": 4972900776,
+      "sha256": "7b7993f03e4dda5999b6199a9e542aa45c89848e1c78d584ccc413a8ffb8d73b",
+      "source": {
+        "kind": "s3",
+        "bucket": "omni-reason-1",
+        "key": "releases/v1.0.0/models/omni-reason-1/transformer/diffusion_pytorch_model-00003-of-00006.safetensors",
+        "version_id": "XdN4Tv.e3XzxhJB9suDOTSm42Z7J3K4."
+      },
+      "access": "direct"
+    },
+    {
+      "path": "transformer/diffusion_pytorch_model-00004-of-00006.safetensors",
+      "bytes": 4972966512,
+      "sha256": "f4675a64ba081136d31f7c908ca6d210513e410fd75e69ab5bde8f391cc51652",
+      "source": {
+        "kind": "s3",
+        "bucket": "omni-reason-1",
+        "key": "releases/v1.0.0/models/omni-reason-1/transformer/diffusion_pytorch_model-00004-of-00006.safetensors",
+        "version_id": "ibwriEF0B3118uMNEh1wB2qPWNg9AWyt"
+      },
+      "access": "direct"
+    },
+    {
+      "path": "transformer/diffusion_pytorch_model-00005-of-00006.safetensors",
+      "bytes": 4973180368,
+      "sha256": "9036c6b748aa8862b665b4b9f19db4daef693e0dc7938c68bf3eb484c3cc8042",
+      "source": {
+        "kind": "s3",
+        "bucket": "omni-reason-1",
+        "key": "releases/v1.0.0/models/omni-reason-1/transformer/diffusion_pytorch_model-00005-of-00006.safetensors",
+        "version_id": "2mdNG7xDcucQX0x3VF1q.AmRfd5XfWqU"
+      },
+      "access": "direct"
+    },
+    {
+      "path": "transformer/diffusion_pytorch_model-00006-of-00006.safetensors",
+      "bytes": 1479311632,
+      "sha256": "161905cf2f4105d1ed8838886932b9b4f44c162559649470433f1323770479a8",
+      "source": {
+        "kind": "s3",
+        "bucket": "omni-reason-1",
+        "key": "releases/v1.0.0/models/omni-reason-1/transformer/diffusion_pytorch_model-00006-of-00006.safetensors",
+        "version_id": "5641knPeqDIglthJfHQrMvKUPKc67gyr"
+      },
+      "access": "direct"
+    },
+    {
+      "path": "transformer/diffusion_pytorch_model.safetensors.index.json",
+      "bytes": 129936,
+      "sha256": "99ecf305eed7f95e8bdaabbb939632fcd57227f2064796832fb66a8d7ab0b8cd",
+      "source": {
+        "kind": "s3",
+        "bucket": "omni-reason-1",
+        "key": "releases/v1.0.0/models/omni-reason-1/transformer/diffusion_pytorch_model.safetensors.index.json",
+        "version_id": "hprfh3UifIfxfVO7A_QGnsVjp5CifBpS"
+      },
+      "access": "direct"
+    },
+    {
+      "path": "vae/config.json",
+      "bytes": 2158,
+      "sha256": "eadc91a8665b2c1b1c8df7a8649fa17df9564b440203d9e901f076de77effa0f",
+      "source": {
+        "kind": "s3",
+        "bucket": "omni-reason-1",
+        "key": "releases/v1.0.0/models/omni-reason-1/vae/config.json",
+        "version_id": "_NJCJTqGKzEyNNVO2pShCnU3GuDSYDB7"
+      },
+      "access": "direct"
+    },
+    {
+      "path": "vae/diffusion_pytorch_model.safetensors",
+      "bytes": 1452234250,
+      "sha256": "8a294e12c904f46973f1051f2da433946fe12912ac1e965e58a623ad8d26fc8c",
+      "source": {
+        "kind": "s3",
+        "bucket": "omni-reason-1",
+        "key": "releases/v1.0.0/models/omni-reason-1/vae/diffusion_pytorch_model.safetensors",
+        "version_id": "7YICP499o_GsRKwZChjRzZYGBkdvpR.a"
+      },
+      "access": "direct"
+    },
+    {
+      "path": "licenses/GEMMA-PROHIBITED-USE.txt",
+      "bytes": 3734,
+      "sha256": "466eff6466de42669c2aed017b74ec0b39a8a3ca7542673d01eeb7cce85d9d06",
+      "access": "direct",
+      "role": "notice",
+      "source": {
+        "kind": "s3",
+        "bucket": "omni-reason-1",
+        "key": "releases/v1.0.0/models/omni-reason-1/licenses/GEMMA-PROHIBITED-USE.txt",
+        "version_id": "jKGxWHNxaBt3XgYHIIgqQeoryNn9.u6U"
+      }
+    },
+    {
+      "path": "licenses/LICENSE-APACHE-2.0.txt",
+      "bytes": 11358,
+      "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+      "access": "direct",
+      "role": "notice",
+      "source": {
+        "kind": "s3",
+        "bucket": "omni-reason-1",
+        "key": "releases/v1.0.0/models/omni-reason-1/licenses/LICENSE-APACHE-2.0.txt",
+        "version_id": ".3z7UfMw9ckRbySV_xyjRYT.W4UneGKJ"
+      }
+    },
+    {
+      "path": "licenses/LICENSE-GEMMA.txt",
+      "bytes": 10171,
+      "sha256": "3749ff895a011493a5b820d1fc196d7239d64ecea522225e8139ad1c10ad06cc",
+      "access": "direct",
+      "role": "notice",
+      "source": {
+        "kind": "s3",
+        "bucket": "omni-reason-1",
+        "key": "releases/v1.0.0/models/omni-reason-1/licenses/LICENSE-GEMMA.txt",
+        "version_id": "2zoH0uAvYdSIjuiM.kvHADcJ9iILqiVr"
+      }
+    },
+    {
+      "path": "licenses/LICENSE-LTX.txt",
+      "bytes": 21467,
+      "sha256": "7c8ef302fa1444a3a5650c2dfa09c6927a52b233202431023abb32519f354397",
+      "access": "direct",
+      "role": "notice",
+      "source": {
+        "kind": "s3",
+        "bucket": "omni-reason-1",
+        "key": "releases/v1.0.0/models/omni-reason-1/licenses/LICENSE-LTX.txt",
+        "version_id": "ToFOI6JYc3I5zRNQCE0cn4GgVM037NCR"
+      }
+    },
+    {
+      "path": "NOTICE",
+      "bytes": 1732,
+      "sha256": "09914e1e667e913ed9525374d9fa7d222fae2a52f2c149a4420756da903c137b",
+      "access": "direct",
+      "role": "notice",
+      "source": {
+        "kind": "s3",
+        "bucket": "omni-reason-1",
+        "key": "releases/v1.0.0/models/omni-reason-1/NOTICE",
+        "version_id": "_kTTdpkuM0ZziACXjvoK.Zpu_f7q1d0p"
+      }
+    }
+  ]
+}

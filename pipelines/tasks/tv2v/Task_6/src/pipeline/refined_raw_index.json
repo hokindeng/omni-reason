@@ -1,0 +1,4888 @@
+{
+  "clip_frames": 128,
+  "data_units": 11445,
+  "dataset_order": [
+    "synthia_seqs",
+    "kitti_step",
+    "viper",
+    "virtual_kitti_2",
+    "carla_lane",
+    "laia"
+  ],
+  "datasets": {
+    "carla_lane": {
+      "data_units": 372,
+      "frames": 46500,
+      "groups": 33
+    },
+    "kitti_step": {
+      "data_units": 74,
+      "frames": 8008,
+      "groups": 21
+    },
+    "laia": {
+      "data_units": 10431,
+      "frames": 1326336,
+      "groups": 131
+    },
+    "synthia_seqs": {
+      "data_units": 33,
+      "frames": 3983,
+      "groups": 4
+    },
+    "viper": {
+      "data_units": 155,
+      "frames": 13230,
+      "groups": 93
+    },
+    "virtual_kitti_2": {
+      "data_units": 380,
+      "frames": 42520,
+      "groups": 100
+    }
+  },
+  "group_count": 382,
+  "groups": [
+    {
+      "archive_keys": [
+        "synthia-seqs/archives/SYNTHIA-SEQS-01-DAWN.rar"
+      ],
+      "clip_frames": 128,
+      "data_units": 12,
+      "dataset": "synthia_seqs",
+      "first_global_index": 1,
+      "frame_count": 1451,
+      "last_global_index": 12,
+      "source_id": "SYNTHIA-SEQS-01-DAWN"
+    },
+    {
+      "archive_keys": [
+        "synthia-seqs/archives/SYNTHIA-SEQS-02-SUMMER.rar"
+      ],
+      "clip_frames": 128,
+      "data_units": 7,
+      "dataset": "synthia_seqs",
+      "first_global_index": 13,
+      "frame_count": 888,
+      "last_global_index": 19,
+      "source_id": "SYNTHIA-SEQS-02-SUMMER"
+    },
+    {
+      "archive_keys": [
+        "synthia-seqs/archives/SYNTHIA-SEQS-04-NIGHT.rar"
+      ],
+      "clip_frames": 128,
+      "data_units": 7,
+      "dataset": "synthia_seqs",
+      "first_global_index": 20,
+      "frame_count": 813,
+      "last_global_index": 26,
+      "source_id": "SYNTHIA-SEQS-04-NIGHT"
+    },
+    {
+      "archive_keys": [
+        "synthia-seqs/archives/SYNTHIA-SEQS-05-RAIN.rar"
+      ],
+      "clip_frames": 128,
+      "data_units": 7,
+      "dataset": "synthia_seqs",
+      "first_global_index": 27,
+      "frame_count": 831,
+      "last_global_index": 33,
+      "source_id": "SYNTHIA-SEQS-05-RAIN"
+    },
+    {
+      "archive_keys": [
+        "kitti-step/archives/data_tracking_image_2.zip",
+        "kitti-step/archives/kitti-step.tar.gz"
+      ],
+      "clip_frames": 128,
+      "data_units": 2,
+      "dataset": "kitti_step",
+      "first_global_index": 34,
+      "frame_count": 154,
+      "last_global_index": 35,
+      "source_id": "train/0000"
+    },
+    {
+      "archive_keys": [
+        "kitti-step/archives/data_tracking_image_2.zip",
+        "kitti-step/archives/kitti-step.tar.gz"
+      ],
+      "clip_frames": 128,
+      "data_units": 4,
+      "dataset": "kitti_step",
+      "first_global_index": 36,
+      "frame_count": 447,
+      "last_global_index": 39,
+      "source_id": "train/0001"
+    },
+    {
+      "archive_keys": [
+        "kitti-step/archives/data_tracking_image_2.zip",
+        "kitti-step/archives/kitti-step.tar.gz"
+      ],
+      "clip_frames": 128,
+      "data_units": 2,
+      "dataset": "kitti_step",
+      "first_global_index": 40,
+      "frame_count": 144,
+      "last_global_index": 41,
+      "source_id": "train/0003"
+    },
+    {
+      "archive_keys": [
+        "kitti-step/archives/data_tracking_image_2.zip",
+        "kitti-step/archives/kitti-step.tar.gz"
+      ],
+      "clip_frames": 128,
+      "data_units": 3,
+      "dataset": "kitti_step",
+      "first_global_index": 42,
+      "frame_count": 314,
+      "last_global_index": 44,
+      "source_id": "train/0004"
+    },
+    {
+      "archive_keys": [
+        "kitti-step/archives/data_tracking_image_2.zip",
+        "kitti-step/archives/kitti-step.tar.gz"
+      ],
+      "clip_frames": 128,
+      "data_units": 3,
+      "dataset": "kitti_step",
+      "first_global_index": 45,
+      "frame_count": 297,
+      "last_global_index": 47,
+      "source_id": "train/0005"
+    },
+    {
+      "archive_keys": [
+        "kitti-step/archives/data_tracking_image_2.zip",
+        "kitti-step/archives/kitti-step.tar.gz"
+      ],
+      "clip_frames": 128,
+      "data_units": 7,
+      "dataset": "kitti_step",
+      "first_global_index": 48,
+      "frame_count": 803,
+      "last_global_index": 54,
+      "source_id": "train/0009"
+    },
+    {
+      "archive_keys": [
+        "kitti-step/archives/data_tracking_image_2.zip",
+        "kitti-step/archives/kitti-step.tar.gz"
+      ],
+      "clip_frames": 128,
+      "data_units": 3,
+      "dataset": "kitti_step",
+      "first_global_index": 55,
+      "frame_count": 373,
+      "last_global_index": 57,
+      "source_id": "train/0011"
+    },
+    {
+      "archive_keys": [
+        "kitti-step/archives/data_tracking_image_2.zip",
+        "kitti-step/archives/kitti-step.tar.gz"
+      ],
+      "clip_frames": 128,
+      "data_units": 1,
+      "dataset": "kitti_step",
+      "first_global_index": 58,
+      "frame_count": 78,
+      "last_global_index": 58,
+      "source_id": "train/0012"
+    },
+    {
+      "archive_keys": [
+        "kitti-step/archives/data_tracking_image_2.zip",
+        "kitti-step/archives/kitti-step.tar.gz"
+      ],
+      "clip_frames": 128,
+      "data_units": 3,
+      "dataset": "kitti_step",
+      "first_global_index": 59,
+      "frame_count": 376,
+      "last_global_index": 61,
+      "source_id": "train/0015"
+    },
+    {
+      "archive_keys": [
+        "kitti-step/archives/data_tracking_image_2.zip",
+        "kitti-step/archives/kitti-step.tar.gz"
+      ],
+      "clip_frames": 128,
+      "data_units": 2,
+      "dataset": "kitti_step",
+      "first_global_index": 62,
+      "frame_count": 145,
+      "last_global_index": 63,
+      "source_id": "train/0017"
+    },
+    {
+      "archive_keys": [
+        "kitti-step/archives/data_tracking_image_2.zip",
+        "kitti-step/archives/kitti-step.tar.gz"
+      ],
+      "clip_frames": 128,
+      "data_units": 9,
+      "dataset": "kitti_step",
+      "first_global_index": 64,
+      "frame_count": 1059,
+      "last_global_index": 72,
+      "source_id": "train/0019"
+    },
+    {
+      "archive_keys": [
+        "kitti-step/archives/data_tracking_image_2.zip",
+        "kitti-step/archives/kitti-step.tar.gz"
+      ],
+      "clip_frames": 128,
+      "data_units": 7,
+      "dataset": "kitti_step",
+      "first_global_index": 73,
+      "frame_count": 837,
+      "last_global_index": 79,
+      "source_id": "train/0020"
+    },
+    {
+      "archive_keys": [
+        "kitti-step/archives/data_tracking_image_2.zip",
+        "kitti-step/archives/kitti-step.tar.gz"
+      ],
+      "clip_frames": 128,
+      "data_units": 2,
+      "dataset": "kitti_step",
+      "first_global_index": 80,
+      "frame_count": 233,
+      "last_global_index": 81,
+      "source_id": "val/0002"
+    },
+    {
+      "archive_keys": [
+        "kitti-step/archives/data_tracking_image_2.zip",
+        "kitti-step/archives/kitti-step.tar.gz"
+      ],
+      "clip_frames": 128,
+      "data_units": 3,
+      "dataset": "kitti_step",
+      "first_global_index": 82,
+      "frame_count": 270,
+      "last_global_index": 84,
+      "source_id": "val/0006"
+    },
+    {
+      "archive_keys": [
+        "kitti-step/archives/data_tracking_image_2.zip",
+        "kitti-step/archives/kitti-step.tar.gz"
+      ],
+      "clip_frames": 128,
+      "data_units": 7,
+      "dataset": "kitti_step",
+      "first_global_index": 85,
+      "frame_count": 800,
+      "last_global_index": 91,
+      "source_id": "val/0007"
+    },
+    {
+      "archive_keys": [
+        "kitti-step/archives/data_tracking_image_2.zip",
+        "kitti-step/archives/kitti-step.tar.gz"
+      ],
+      "clip_frames": 128,
+      "data_units": 4,
+      "dataset": "kitti_step",
+      "first_global_index": 92,
+      "frame_count": 390,
+      "last_global_index": 95,
+      "source_id": "val/0008"
+    },
+    {
+      "archive_keys": [
+        "kitti-step/archives/data_tracking_image_2.zip",
+        "kitti-step/archives/kitti-step.tar.gz"
+      ],
+      "clip_frames": 128,
+      "data_units": 3,
+      "dataset": "kitti_step",
+      "first_global_index": 96,
+      "frame_count": 294,
+      "last_global_index": 98,
+      "source_id": "val/0010"
+    },
+    {
+      "archive_keys": [
+        "kitti-step/archives/data_tracking_image_2.zip",
+        "kitti-step/archives/kitti-step.tar.gz"
+      ],
+      "clip_frames": 128,
+      "data_units": 3,
+      "dataset": "kitti_step",
+      "first_global_index": 99,
+      "frame_count": 340,
+      "last_global_index": 101,
+      "source_id": "val/0013"
+    },
+    {
+      "archive_keys": [
+        "kitti-step/archives/data_tracking_image_2.zip",
+        "kitti-step/archives/kitti-step.tar.gz"
+      ],
+      "clip_frames": 128,
+      "data_units": 1,
+      "dataset": "kitti_step",
+      "first_global_index": 102,
+      "frame_count": 106,
+      "last_global_index": 102,
+      "source_id": "val/0014"
+    },
+    {
+      "archive_keys": [
+        "kitti-step/archives/data_tracking_image_2.zip",
+        "kitti-step/archives/kitti-step.tar.gz"
+      ],
+      "clip_frames": 128,
+      "data_units": 2,
+      "dataset": "kitti_step",
+      "first_global_index": 103,
+      "frame_count": 209,
+      "last_global_index": 104,
+      "source_id": "val/0016"
+    },
+    {
+      "archive_keys": [
+        "kitti-step/archives/data_tracking_image_2.zip",
+        "kitti-step/archives/kitti-step.tar.gz"
+      ],
+      "clip_frames": 128,
+      "data_units": 3,
+      "dataset": "kitti_step",
+      "first_global_index": 105,
+      "frame_count": 339,
+      "last_global_index": 107,
+      "source_id": "val/0018"
+    },
+    {
+      "archive_keys": [
+        "viper/archives/Kimhi-viper-hf-snapshot.tar.zst"
+      ],
+      "clip_frames": 128,
+      "data_units": 1,
+      "dataset": "viper",
+      "first_global_index": 108,
+      "frame_count": 68,
+      "last_global_index": 108,
+      "source_id": "train/001"
+    },
+    {
+      "archive_keys": [
+        "viper/archives/Kimhi-viper-hf-snapshot.tar.zst"
+      ],
+      "clip_frames": 128,
+      "data_units": 1,
+      "dataset": "viper",
+      "first_global_index": 109,
+      "frame_count": 122,
+      "last_global_index": 109,
+      "source_id": "train/006"
+    },
+    {
+      "archive_keys": [
+        "viper/archives/Kimhi-viper-hf-snapshot.tar.zst"
+      ],
+      "clip_frames": 128,
+      "data_units": 3,
+      "dataset": "viper",
+      "first_global_index": 110,
+      "frame_count": 273,
+      "last_global_index": 112,
+      "source_id": "train/007"
+    },
+    {
+      "archive_keys": [
+        "viper/archives/Kimhi-viper-hf-snapshot.tar.zst"
+      ],
+      "clip_frames": 128,
+      "data_units": 3,
+      "dataset": "viper",
+      "first_global_index": 113,
+      "frame_count": 261,
+      "last_global_index": 115,
+      "source_id": "train/008"
+    },
+    {
+      "archive_keys": [
+        "viper/archives/Kimhi-viper-hf-snapshot.tar.zst"
+      ],
+      "clip_frames": 128,
+      "data_units": 4,
+      "dataset": "viper",
+      "first_global_index": 116,
+      "frame_count": 461,
+      "last_global_index": 119,
+      "source_id": "train/009"
+    },
+    {
+      "archive_keys": [
+        "viper/archives/Kimhi-viper-hf-snapshot.tar.zst"
+      ],
+      "clip_frames": 128,
+      "data_units": 1,
+      "dataset": "viper",
+      "first_global_index": 120,
+      "frame_count": 85,
+      "last_global_index": 120,
+      "source_id": "train/011"
+    },
+    {
+      "archive_keys": [
+        "viper/archives/Kimhi-viper-hf-snapshot.tar.zst"
+      ],
+      "clip_frames": 128,
+      "data_units": 1,
+      "dataset": "viper",
+      "first_global_index": 121,
+      "frame_count": 7,
+      "last_global_index": 121,
+      "source_id": "train/012"
+    },
+    {
+      "archive_keys": [
+        "viper/archives/Kimhi-viper-hf-snapshot.tar.zst"
+      ],
+      "clip_frames": 128,
+      "data_units": 1,
+      "dataset": "viper",
+      "first_global_index": 122,
+      "frame_count": 34,
+      "last_global_index": 122,
+      "source_id": "train/013"
+    },
+    {
+      "archive_keys": [
+        "viper/archives/Kimhi-viper-hf-snapshot.tar.zst"
+      ],
+      "clip_frames": 128,
+      "data_units": 5,
+      "dataset": "viper",
+      "first_global_index": 123,
+      "frame_count": 533,
+      "last_global_index": 127,
+      "source_id": "train/014"
+    },
+    {
+      "archive_keys": [
+        "viper/archives/Kimhi-viper-hf-snapshot.tar.zst"
+      ],
+      "clip_frames": 128,
+      "data_units": 1,
+      "dataset": "viper",
+      "first_global_index": 128,
+      "frame_count": 19,
+      "last_global_index": 128,
+      "source_id": "train/015"
+    },
+    {
+      "archive_keys": [
+        "viper/archives/Kimhi-viper-hf-snapshot.tar.zst"
+      ],
+      "clip_frames": 128,
+      "data_units": 1,
+      "dataset": "viper",
+      "first_global_index": 129,
+      "frame_count": 85,
+      "last_global_index": 129,
+      "source_id": "train/016"
+    },
+    {
+      "archive_keys": [
+        "viper/archives/Kimhi-viper-hf-snapshot.tar.zst"
+      ],
+      "clip_frames": 128,
+      "data_units": 3,
+      "dataset": "viper",
+      "first_global_index": 130,
+      "frame_count": 306,
+      "last_global_index": 132,
+      "source_id": "train/018"
+    },
+    {
+      "archive_keys": [
+        "viper/archives/Kimhi-viper-hf-snapshot.tar.zst"
+      ],
+      "clip_frames": 128,
+      "data_units": 1,
+      "dataset": "viper",
+      "first_global_index": 133,
+      "frame_count": 93,
+      "last_global_index": 133,
+      "source_id": "train/020"
+    },
+    {
+      "archive_keys": [
+        "viper/archives/Kimhi-viper-hf-snapshot.tar.zst"
+      ],
+      "clip_frames": 128,
+      "data_units": 1,
+      "dataset": "viper",
+      "first_global_index": 134,
+      "frame_count": 115,
+      "last_global_index": 134,
+      "source_id": "train/022"
+    },
+    {
+      "archive_keys": [
+        "viper/archives/Kimhi-viper-hf-snapshot.tar.zst"
+      ],
+      "clip_frames": 128,
+      "data_units": 1,
+      "dataset": "viper",
+      "first_global_index": 135,
+      "frame_count": 29,
+      "last_global_index": 135,
+      "source_id": "train/023"
+    },
+    {
+      "archive_keys": [
+        "viper/archives/Kimhi-viper-hf-snapshot.tar.zst"
+      ],
+      "clip_frames": 128,
+      "data_units": 1,
+      "dataset": "viper",
+      "first_global_index": 136,
+      "frame_count": 70,
+      "last_global_index": 136,
+      "source_id": "train/024"
+    },
+    {
+      "archive_keys": [
+        "viper/archives/Kimhi-viper-hf-snapshot.tar.zst"
+      ],
+      "clip_frames": 128,
+      "data_units": 2,
+      "dataset": "viper",
+      "first_global_index": 137,
+      "frame_count": 254,
+      "last_global_index": 138,
+      "source_id": "train/025"
+    },
+    {
+      "archive_keys": [
+        "viper/archives/Kimhi-viper-hf-snapshot.tar.zst"
+      ],
+      "clip_frames": 128,
+      "data_units": 1,
+      "dataset": "viper",
+      "first_global_index": 139,
+      "frame_count": 59,
+      "last_global_index": 139,
+      "source_id": "train/027"
+    },
+    {
+      "archive_keys": [
+        "viper/archives/Kimhi-viper-hf-snapshot.tar.zst"
+      ],
+      "clip_frames": 128,
+      "data_units": 1,
+      "dataset": "viper",
+      "first_global_index": 140,
+      "frame_count": 70,
+      "last_global_index": 140,
+      "source_id": "train/030"
+    },
+    {
+      "archive_keys": [
+        "viper/archives/Kimhi-viper-hf-snapshot.tar.zst"
+      ],
+      "clip_frames": 128,
+      "data_units": 1,
+      "dataset": "viper",
+      "first_global_index": 141,
+      "frame_count": 14,
+      "last_global_index": 141,
+      "source_id": "train/031"
+    },
+    {
+      "archive_keys": [
+        "viper/archives/Kimhi-viper-hf-snapshot.tar.zst"
+      ],
+      "clip_frames": 128,
+      "data_units": 1,
+      "dataset": "viper",
+      "first_global_index": 142,
+      "frame_count": 126,
+      "last_global_index": 142,
+      "source_id": "train/036"
+    },
+    {
+      "archive_keys": [
+        "viper/archives/Kimhi-viper-hf-snapshot.tar.zst"
+      ],
+      "clip_frames": 128,
+      "data_units": 1,
+      "dataset": "viper",
+      "first_global_index": 143,
+      "frame_count": 82,
+      "last_global_index": 143,
+      "source_id": "train/037"
+    },
+    {
+      "archive_keys": [
+        "viper/archives/Kimhi-viper-hf-snapshot.tar.zst"
+      ],
+      "clip_frames": 128,
+      "data_units": 1,
+      "dataset": "viper",
+      "first_global_index": 144,
+      "frame_count": 48,
+      "last_global_index": 144,
+      "source_id": "train/038"
+    },
+    {
+      "archive_keys": [
+        "viper/archives/Kimhi-viper-hf-snapshot.tar.zst"
+      ],
+      "clip_frames": 128,
+      "data_units": 2,
+      "dataset": "viper",
+      "first_global_index": 145,
+      "frame_count": 196,
+      "last_global_index": 146,
+      "source_id": "train/039"
+    },
+    {
+      "archive_keys": [
+        "viper/archives/Kimhi-viper-hf-snapshot.tar.zst"
+      ],
+      "clip_frames": 128,
+      "data_units": 3,
+      "dataset": "viper",
+      "first_global_index": 147,
+      "frame_count": 318,
+      "last_global_index": 149,
+      "source_id": "train/040"
+    },
+    {
+      "archive_keys": [
+        "viper/archives/Kimhi-viper-hf-snapshot.tar.zst"
+      ],
+      "clip_frames": 128,
+      "data_units": 4,
+      "dataset": "viper",
+      "first_global_index": 150,
+      "frame_count": 402,
+      "last_global_index": 153,
+      "source_id": "train/041"
+    },
+    {
+      "archive_keys": [
+        "viper/archives/Kimhi-viper-hf-snapshot.tar.zst"
+      ],
+      "clip_frames": 128,
+      "data_units": 1,
+      "dataset": "viper",
+      "first_global_index": 154,
+      "frame_count": 41,
+      "last_global_index": 154,
+      "source_id": "train/042"
+    },
+    {
+      "archive_keys": [
+        "viper/archives/Kimhi-viper-hf-snapshot.tar.zst"
+      ],
+      "clip_frames": 128,
+      "data_units": 2,
+      "dataset": "viper",
+      "first_global_index": 155,
+      "frame_count": 145,
+      "last_global_index": 156,
+      "source_id": "train/045"
+    },
+    {
+      "archive_keys": [
+        "viper/archives/Kimhi-viper-hf-snapshot.tar.zst"
+      ],
+      "clip_frames": 128,
+      "data_units": 4,
+      "dataset": "viper",
+      "first_global_index": 157,
+      "frame_count": 493,
+      "last_global_index": 160,
+      "source_id": "train/046"
+    },
+    {
+      "archive_keys": [
+        "viper/archives/Kimhi-viper-hf-snapshot.tar.zst"
+      ],
+      "clip_frames": 128,
+      "data_units": 3,
+      "dataset": "viper",
+      "first_global_index": 161,
+      "frame_count": 344,
+      "last_global_index": 163,
+      "source_id": "train/047"
+    },
+    {
+      "archive_keys": [
+        "viper/archives/Kimhi-viper-hf-snapshot.tar.zst"
+      ],
+      "clip_frames": 128,
+      "data_units": 4,
+      "dataset": "viper",
+      "first_global_index": 164,
+      "frame_count": 428,
+      "last_global_index": 167,
+      "source_id": "train/048"
+    },
+    {
+      "archive_keys": [
+        "viper/archives/Kimhi-viper-hf-snapshot.tar.zst"
+      ],
+      "clip_frames": 128,
+      "data_units": 5,
+      "dataset": "viper",
+      "first_global_index": 168,
+      "frame_count": 570,
+      "last_global_index": 172,
+      "source_id": "train/049"
+    },
+    {
+      "archive_keys": [
+        "viper/archives/Kimhi-viper-hf-snapshot.tar.zst"
+      ],
+      "clip_frames": 128,
+      "data_units": 1,
+      "dataset": "viper",
+      "first_global_index": 173,
+      "frame_count": 68,
+      "last_global_index": 173,
+      "source_id": "train/052"
+    },
+    {
+      "archive_keys": [
+        "viper/archives/Kimhi-viper-hf-snapshot.tar.zst"
+      ],
+      "clip_frames": 128,
+      "data_units": 1,
+      "dataset": "viper",
+      "first_global_index": 174,
+      "frame_count": 84,
+      "last_global_index": 174,
+      "source_id": "train/053"
+    },
+    {
+      "archive_keys": [
+        "viper/archives/Kimhi-viper-hf-snapshot.tar.zst"
+      ],
+      "clip_frames": 128,
+      "data_units": 2,
+      "dataset": "viper",
+      "first_global_index": 175,
+      "frame_count": 132,
+      "last_global_index": 176,
+      "source_id": "train/054"
+    },
+    {
+      "archive_keys": [
+        "viper/archives/Kimhi-viper-hf-snapshot.tar.zst"
+      ],
+      "clip_frames": 128,
+      "data_units": 1,
+      "dataset": "viper",
+      "first_global_index": 177,
+      "frame_count": 39,
+      "last_global_index": 177,
+      "source_id": "train/055"
+    },
+    {
+      "archive_keys": [
+        "viper/archives/Kimhi-viper-hf-snapshot.tar.zst"
+      ],
+      "clip_frames": 128,
+      "data_units": 3,
+      "dataset": "viper",
+      "first_global_index": 178,
+      "frame_count": 264,
+      "last_global_index": 180,
+      "source_id": "train/062"
+    },
+    {
+      "archive_keys": [
+        "viper/archives/Kimhi-viper-hf-snapshot.tar.zst"
+      ],
+      "clip_frames": 128,
+      "data_units": 3,
+      "dataset": "viper",
+      "first_global_index": 181,
+      "frame_count": 327,
+      "last_global_index": 183,
+      "source_id": "train/063"
+    },
+    {
+      "archive_keys": [
+        "viper/archives/Kimhi-viper-hf-snapshot.tar.zst"
+      ],
+      "clip_frames": 128,
+      "data_units": 2,
+      "dataset": "viper",
+      "first_global_index": 184,
+      "frame_count": 190,
+      "last_global_index": 185,
+      "source_id": "train/064"
+    },
+    {
+      "archive_keys": [
+        "viper/archives/Kimhi-viper-hf-snapshot.tar.zst"
+      ],
+      "clip_frames": 128,
+      "data_units": 1,
+      "dataset": "viper",
+      "first_global_index": 186,
+      "frame_count": 56,
+      "last_global_index": 186,
+      "source_id": "train/065"
+    },
+    {
+      "archive_keys": [
+        "viper/archives/Kimhi-viper-hf-snapshot.tar.zst"
+      ],
+      "clip_frames": 128,
+      "data_units": 2,
+      "dataset": "viper",
+      "first_global_index": 187,
+      "frame_count": 135,
+      "last_global_index": 188,
+      "source_id": "train/070"
+    },
+    {
+      "archive_keys": [
+        "viper/archives/Kimhi-viper-hf-snapshot.tar.zst"
+      ],
+      "clip_frames": 128,
+      "data_units": 3,
+      "dataset": "viper",
+      "first_global_index": 189,
+      "frame_count": 266,
+      "last_global_index": 191,
+      "source_id": "train/071"
+    },
+    {
+      "archive_keys": [
+        "viper/archives/Kimhi-viper-hf-snapshot.tar.zst"
+      ],
+      "clip_frames": 128,
+      "data_units": 2,
+      "dataset": "viper",
+      "first_global_index": 192,
+      "frame_count": 207,
+      "last_global_index": 193,
+      "source_id": "train/073"
+    },
+    {
+      "archive_keys": [
+        "viper/archives/Kimhi-viper-hf-snapshot.tar.zst"
+      ],
+      "clip_frames": 128,
+      "data_units": 1,
+      "dataset": "viper",
+      "first_global_index": 194,
+      "frame_count": 75,
+      "last_global_index": 194,
+      "source_id": "train/074"
+    },
+    {
+      "archive_keys": [
+        "viper/archives/Kimhi-viper-hf-snapshot.tar.zst"
+      ],
+      "clip_frames": 128,
+      "data_units": 1,
+      "dataset": "viper",
+      "first_global_index": 195,
+      "frame_count": 11,
+      "last_global_index": 195,
+      "source_id": "train/076"
+    },
+    {
+      "archive_keys": [
+        "viper/archives/Kimhi-viper-hf-snapshot.tar.zst"
+      ],
+      "clip_frames": 128,
+      "data_units": 3,
+      "dataset": "viper",
+      "first_global_index": 196,
+      "frame_count": 266,
+      "last_global_index": 198,
+      "source_id": "train/077"
+    },
+    {
+      "archive_keys": [
+        "viper/archives/Kimhi-viper-hf-snapshot.tar.zst"
+      ],
+      "clip_frames": 128,
+      "data_units": 1,
+      "dataset": "viper",
+      "first_global_index": 199,
+      "frame_count": 47,
+      "last_global_index": 199,
+      "source_id": "val/001"
+    },
+    {
+      "archive_keys": [
+        "viper/archives/Kimhi-viper-hf-snapshot.tar.zst"
+      ],
+      "clip_frames": 128,
+      "data_units": 1,
+      "dataset": "viper",
+      "first_global_index": 200,
+      "frame_count": 55,
+      "last_global_index": 200,
+      "source_id": "val/002"
+    },
+    {
+      "archive_keys": [
+        "viper/archives/Kimhi-viper-hf-snapshot.tar.zst"
+      ],
+      "clip_frames": 128,
+      "data_units": 1,
+      "dataset": "viper",
+      "first_global_index": 201,
+      "frame_count": 33,
+      "last_global_index": 201,
+      "source_id": "val/003"
+    },
+    {
+      "archive_keys": [
+        "viper/archives/Kimhi-viper-hf-snapshot.tar.zst"
+      ],
+      "clip_frames": 128,
+      "data_units": 1,
+      "dataset": "viper",
+      "first_global_index": 202,
+      "frame_count": 44,
+      "last_global_index": 202,
+      "source_id": "val/004"
+    },
+    {
+      "archive_keys": [
+        "viper/archives/Kimhi-viper-hf-snapshot.tar.zst"
+      ],
+      "clip_frames": 128,
+      "data_units": 2,
+      "dataset": "viper",
+      "first_global_index": 203,
+      "frame_count": 168,
+      "last_global_index": 204,
+      "source_id": "val/005"
+    },
+    {
+      "archive_keys": [
+        "viper/archives/Kimhi-viper-hf-snapshot.tar.zst"
+      ],
+      "clip_frames": 128,
+      "data_units": 1,
+      "dataset": "viper",
+      "first_global_index": 205,
+      "frame_count": 21,
+      "last_global_index": 205,
+      "source_id": "val/006"
+    },
+    {
+      "archive_keys": [
+        "viper/archives/Kimhi-viper-hf-snapshot.tar.zst"
+      ],
+      "clip_frames": 128,
+      "data_units": 1,
+      "dataset": "viper",
+      "first_global_index": 206,
+      "frame_count": 48,
+      "last_global_index": 206,
+      "source_id": "val/007"
+    },
+    {
+      "archive_keys": [
+        "viper/archives/Kimhi-viper-hf-snapshot.tar.zst"
+      ],
+      "clip_frames": 128,
+      "data_units": 3,
+      "dataset": "viper",
+      "first_global_index": 207,
+      "frame_count": 283,
+      "last_global_index": 209,
+      "source_id": "val/008"
+    },
+    {
+      "archive_keys": [
+        "viper/archives/Kimhi-viper-hf-snapshot.tar.zst"
+      ],
+      "clip_frames": 128,
+      "data_units": 1,
+      "dataset": "viper",
+      "first_global_index": 210,
+      "frame_count": 49,
+      "last_global_index": 210,
+      "source_id": "val/009"
+    },
+    {
+      "archive_keys": [
+        "viper/archives/Kimhi-viper-hf-snapshot.tar.zst"
+      ],
+      "clip_frames": 128,
+      "data_units": 2,
+      "dataset": "viper",
+      "first_global_index": 211,
+      "frame_count": 138,
+      "last_global_index": 212,
+      "source_id": "val/010"
+    },
+    {
+      "archive_keys": [
+        "viper/archives/Kimhi-viper-hf-snapshot.tar.zst"
+      ],
+      "clip_frames": 128,
+      "data_units": 2,
+      "dataset": "viper",
+      "first_global_index": 213,
+      "frame_count": 150,
+      "last_global_index": 214,
+      "source_id": "val/011"
+    },
+    {
+      "archive_keys": [
+        "viper/archives/Kimhi-viper-hf-snapshot.tar.zst"
+      ],
+      "clip_frames": 128,
+      "data_units": 2,
+      "dataset": "viper",
+      "first_global_index": 215,
+      "frame_count": 153,
+      "last_global_index": 216,
+      "source_id": "val/012"
+    },
+    {
+      "archive_keys": [
+        "viper/archives/Kimhi-viper-hf-snapshot.tar.zst"
+      ],
+      "clip_frames": 128,
+      "data_units": 1,
+      "dataset": "viper",
+      "first_global_index": 217,
+      "frame_count": 24,
+      "last_global_index": 217,
+      "source_id": "val/013"
+    },
+    {
+      "archive_keys": [
+        "viper/archives/Kimhi-viper-hf-snapshot.tar.zst"
+      ],
+      "clip_frames": 128,
+      "data_units": 1,
+      "dataset": "viper",
+      "first_global_index": 218,
+      "frame_count": 95,
+      "last_global_index": 218,
+      "source_id": "val/014"
+    },
+    {
+      "archive_keys": [
+        "viper/archives/Kimhi-viper-hf-snapshot.tar.zst"
+      ],
+      "clip_frames": 128,
+      "data_units": 1,
+      "dataset": "viper",
+      "first_global_index": 219,
+      "frame_count": 73,
+      "last_global_index": 219,
+      "source_id": "val/015"
+    },
+    {
+      "archive_keys": [
+        "viper/archives/Kimhi-viper-hf-snapshot.tar.zst"
+      ],
+      "clip_frames": 128,
+      "data_units": 1,
+      "dataset": "viper",
+      "first_global_index": 220,
+      "frame_count": 53,
+      "last_global_index": 220,
+      "source_id": "val/016"
+    },
+    {
+      "archive_keys": [
+        "viper/archives/Kimhi-viper-hf-snapshot.tar.zst"
+      ],
+      "clip_frames": 128,
+      "data_units": 1,
+      "dataset": "viper",
+      "first_global_index": 221,
+      "frame_count": 72,
+      "last_global_index": 221,
+      "source_id": "val/017"
+    },
+    {
+      "archive_keys": [
+        "viper/archives/Kimhi-viper-hf-snapshot.tar.zst"
+      ],
+      "clip_frames": 128,
+      "data_units": 1,
+      "dataset": "viper",
+      "first_global_index": 222,
+      "frame_count": 71,
+      "last_global_index": 222,
+      "source_id": "val/018"
+    },
+    {
+      "archive_keys": [
+        "viper/archives/Kimhi-viper-hf-snapshot.tar.zst"
+      ],
+      "clip_frames": 128,
+      "data_units": 1,
+      "dataset": "viper",
+      "first_global_index": 223,
+      "frame_count": 46,
+      "last_global_index": 223,
+      "source_id": "val/019"
+    },
+    {
+      "archive_keys": [
+        "viper/archives/Kimhi-viper-hf-snapshot.tar.zst"
+      ],
+      "clip_frames": 128,
+      "data_units": 1,
+      "dataset": "viper",
+      "first_global_index": 224,
+      "frame_count": 65,
+      "last_global_index": 224,
+      "source_id": "val/020"
+    },
+    {
+      "archive_keys": [
+        "viper/archives/Kimhi-viper-hf-snapshot.tar.zst"
+      ],
+      "clip_frames": 128,
+      "data_units": 2,
+      "dataset": "viper",
+      "first_global_index": 225,
+      "frame_count": 141,
+      "last_global_index": 226,
+      "source_id": "val/021"
+    },
+    {
+      "archive_keys": [
+        "viper/archives/Kimhi-viper-hf-snapshot.tar.zst"
+      ],
+      "clip_frames": 128,
+      "data_units": 1,
+      "dataset": "viper",
+      "first_global_index": 227,
+      "frame_count": 94,
+      "last_global_index": 227,
+      "source_id": "val/022"
+    },
+    {
+      "archive_keys": [
+        "viper/archives/Kimhi-viper-hf-snapshot.tar.zst"
+      ],
+      "clip_frames": 128,
+      "data_units": 1,
+      "dataset": "viper",
+      "first_global_index": 228,
+      "frame_count": 89,
+      "last_global_index": 228,
+      "source_id": "val/023"
+    },
+    {
+      "archive_keys": [
+        "viper/archives/Kimhi-viper-hf-snapshot.tar.zst"
+      ],
+      "clip_frames": 128,
+      "data_units": 1,
+      "dataset": "viper",
+      "first_global_index": 229,
+      "frame_count": 88,
+      "last_global_index": 229,
+      "source_id": "val/024"
+    },
+    {
+      "archive_keys": [
+        "viper/archives/Kimhi-viper-hf-snapshot.tar.zst"
+      ],
+      "clip_frames": 128,
+      "data_units": 1,
+      "dataset": "viper",
+      "first_global_index": 230,
+      "frame_count": 57,
+      "last_global_index": 230,
+      "source_id": "val/025"
+    },
+    {
+      "archive_keys": [
+        "viper/archives/Kimhi-viper-hf-snapshot.tar.zst"
+      ],
+      "clip_frames": 128,
+      "data_units": 1,
+      "dataset": "viper",
+      "first_global_index": 231,
+      "frame_count": 61,
+      "last_global_index": 231,
+      "source_id": "val/026"
+    },
+    {
+      "archive_keys": [
+        "viper/archives/Kimhi-viper-hf-snapshot.tar.zst"
+      ],
+      "clip_frames": 128,
+      "data_units": 1,
+      "dataset": "viper",
+      "first_global_index": 232,
+      "frame_count": 124,
+      "last_global_index": 232,
+      "source_id": "val/027"
+    },
+    {
+      "archive_keys": [
+        "viper/archives/Kimhi-viper-hf-snapshot.tar.zst"
+      ],
+      "clip_frames": 128,
+      "data_units": 1,
+      "dataset": "viper",
+      "first_global_index": 233,
+      "frame_count": 57,
+      "last_global_index": 233,
+      "source_id": "val/028"
+    },
+    {
+      "archive_keys": [
+        "viper/archives/Kimhi-viper-hf-snapshot.tar.zst"
+      ],
+      "clip_frames": 128,
+      "data_units": 2,
+      "dataset": "viper",
+      "first_global_index": 234,
+      "frame_count": 217,
+      "last_global_index": 235,
+      "source_id": "val/029"
+    },
+    {
+      "archive_keys": [
+        "viper/archives/Kimhi-viper-hf-snapshot.tar.zst"
+      ],
+      "clip_frames": 128,
+      "data_units": 1,
+      "dataset": "viper",
+      "first_global_index": 236,
+      "frame_count": 126,
+      "last_global_index": 236,
+      "source_id": "val/030"
+    },
+    {
+      "archive_keys": [
+        "viper/archives/Kimhi-viper-hf-snapshot.tar.zst"
+      ],
+      "clip_frames": 128,
+      "data_units": 1,
+      "dataset": "viper",
+      "first_global_index": 237,
+      "frame_count": 68,
+      "last_global_index": 237,
+      "source_id": "val/031"
+    },
+    {
+      "archive_keys": [
+        "viper/archives/Kimhi-viper-hf-snapshot.tar.zst"
+      ],
+      "clip_frames": 128,
+      "data_units": 1,
+      "dataset": "viper",
+      "first_global_index": 238,
+      "frame_count": 61,
+      "last_global_index": 238,
+      "source_id": "val/032"
+    },
+    {
+      "archive_keys": [
+        "viper/archives/Kimhi-viper-hf-snapshot.tar.zst"
+      ],
+      "clip_frames": 128,
+      "data_units": 1,
+      "dataset": "viper",
+      "first_global_index": 239,
+      "frame_count": 91,
+      "last_global_index": 239,
+      "source_id": "val/033"
+    },
+    {
+      "archive_keys": [
+        "viper/archives/Kimhi-viper-hf-snapshot.tar.zst"
+      ],
+      "clip_frames": 128,
+      "data_units": 1,
+      "dataset": "viper",
+      "first_global_index": 240,
+      "frame_count": 77,
+      "last_global_index": 240,
+      "source_id": "val/034"
+    },
+    {
+      "archive_keys": [
+        "viper/archives/Kimhi-viper-hf-snapshot.tar.zst"
+      ],
+      "clip_frames": 128,
+      "data_units": 1,
+      "dataset": "viper",
+      "first_global_index": 241,
+      "frame_count": 99,
+      "last_global_index": 241,
+      "source_id": "val/035"
+    },
+    {
+      "archive_keys": [
+        "viper/archives/Kimhi-viper-hf-snapshot.tar.zst"
+      ],
+      "clip_frames": 128,
+      "data_units": 2,
+      "dataset": "viper",
+      "first_global_index": 242,
+      "frame_count": 156,
+      "last_global_index": 243,
+      "source_id": "val/036"
+    },
+    {
+      "archive_keys": [
+        "viper/archives/Kimhi-viper-hf-snapshot.tar.zst"
+      ],
+      "clip_frames": 128,
+      "data_units": 1,
+      "dataset": "viper",
+      "first_global_index": 244,
+      "frame_count": 94,
+      "last_global_index": 244,
+      "source_id": "val/037"
+    },
+    {
+      "archive_keys": [
+        "viper/archives/Kimhi-viper-hf-snapshot.tar.zst"
+      ],
+      "clip_frames": 128,
+      "data_units": 1,
+      "dataset": "viper",
+      "first_global_index": 245,
+      "frame_count": 95,
+      "last_global_index": 245,
+      "source_id": "val/038"
+    },
+    {
+      "archive_keys": [
+        "viper/archives/Kimhi-viper-hf-snapshot.tar.zst"
+      ],
+      "clip_frames": 128,
+      "data_units": 1,
+      "dataset": "viper",
+      "first_global_index": 246,
+      "frame_count": 76,
+      "last_global_index": 246,
+      "source_id": "val/039"
+    },
+    {
+      "archive_keys": [
+        "viper/archives/Kimhi-viper-hf-snapshot.tar.zst"
+      ],
+      "clip_frames": 128,
+      "data_units": 2,
+      "dataset": "viper",
+      "first_global_index": 247,
+      "frame_count": 180,
+      "last_global_index": 248,
+      "source_id": "val/040"
+    },
+    {
+      "archive_keys": [
+        "viper/archives/Kimhi-viper-hf-snapshot.tar.zst"
+      ],
+      "clip_frames": 128,
+      "data_units": 1,
+      "dataset": "viper",
+      "first_global_index": 249,
+      "frame_count": 78,
+      "last_global_index": 249,
+      "source_id": "val/041"
+    },
+    {
+      "archive_keys": [
+        "viper/archives/Kimhi-viper-hf-snapshot.tar.zst"
+      ],
+      "clip_frames": 128,
+      "data_units": 2,
+      "dataset": "viper",
+      "first_global_index": 250,
+      "frame_count": 158,
+      "last_global_index": 251,
+      "source_id": "val/042"
+    },
+    {
+      "archive_keys": [
+        "viper/archives/Kimhi-viper-hf-snapshot.tar.zst"
+      ],
+      "clip_frames": 128,
+      "data_units": 4,
+      "dataset": "viper",
+      "first_global_index": 252,
+      "frame_count": 481,
+      "last_global_index": 255,
+      "source_id": "val/043"
+    },
+    {
+      "archive_keys": [
+        "viper/archives/Kimhi-viper-hf-snapshot.tar.zst"
+      ],
+      "clip_frames": 128,
+      "data_units": 2,
+      "dataset": "viper",
+      "first_global_index": 256,
+      "frame_count": 140,
+      "last_global_index": 257,
+      "source_id": "val/044"
+    },
+    {
+      "archive_keys": [
+        "viper/archives/Kimhi-viper-hf-snapshot.tar.zst"
+      ],
+      "clip_frames": 128,
+      "data_units": 2,
+      "dataset": "viper",
+      "first_global_index": 258,
+      "frame_count": 207,
+      "last_global_index": 259,
+      "source_id": "val/045"
+    },
+    {
+      "archive_keys": [
+        "viper/archives/Kimhi-viper-hf-snapshot.tar.zst"
+      ],
+      "clip_frames": 128,
+      "data_units": 1,
+      "dataset": "viper",
+      "first_global_index": 260,
+      "frame_count": 17,
+      "last_global_index": 260,
+      "source_id": "val/046"
+    },
+    {
+      "archive_keys": [
+        "viper/archives/Kimhi-viper-hf-snapshot.tar.zst"
+      ],
+      "clip_frames": 128,
+      "data_units": 2,
+      "dataset": "viper",
+      "first_global_index": 261,
+      "frame_count": 139,
+      "last_global_index": 262,
+      "source_id": "val/047"
+    },
+    {
+      "archive_keys": [
+        "virtual-kitti-2/archives/vkitti_2.0.3_rgb.tar",
+        "virtual-kitti-2/archives/vkitti_2.0.3_classSegmentation.tar"
+      ],
+      "clip_frames": 128,
+      "data_units": 4,
+      "dataset": "virtual_kitti_2",
+      "first_global_index": 263,
+      "frame_count": 447,
+      "last_global_index": 266,
+      "source_id": "Scene01/15-deg-left/Camera_0"
+    },
+    {
+      "archive_keys": [
+        "virtual-kitti-2/archives/vkitti_2.0.3_rgb.tar",
+        "virtual-kitti-2/archives/vkitti_2.0.3_classSegmentation.tar"
+      ],
+      "clip_frames": 128,
+      "data_units": 4,
+      "dataset": "virtual_kitti_2",
+      "first_global_index": 267,
+      "frame_count": 447,
+      "last_global_index": 270,
+      "source_id": "Scene01/15-deg-left/Camera_1"
+    },
+    {
+      "archive_keys": [
+        "virtual-kitti-2/archives/vkitti_2.0.3_rgb.tar",
+        "virtual-kitti-2/archives/vkitti_2.0.3_classSegmentation.tar"
+      ],
+      "clip_frames": 128,
+      "data_units": 4,
+      "dataset": "virtual_kitti_2",
+      "first_global_index": 271,
+      "frame_count": 447,
+      "last_global_index": 274,
+      "source_id": "Scene01/15-deg-right/Camera_0"
+    },
+    {
+      "archive_keys": [
+        "virtual-kitti-2/archives/vkitti_2.0.3_rgb.tar",
+        "virtual-kitti-2/archives/vkitti_2.0.3_classSegmentation.tar"
+      ],
+      "clip_frames": 128,
+      "data_units": 4,
+      "dataset": "virtual_kitti_2",
+      "first_global_index": 275,
+      "frame_count": 447,
+      "last_global_index": 278,
+      "source_id": "Scene01/15-deg-right/Camera_1"
+    },
+    {
+      "archive_keys": [
+        "virtual-kitti-2/archives/vkitti_2.0.3_rgb.tar",
+        "virtual-kitti-2/archives/vkitti_2.0.3_classSegmentation.tar"
+      ],
+      "clip_frames": 128,
+      "data_units": 4,
+      "dataset": "virtual_kitti_2",
+      "first_global_index": 279,
+      "frame_count": 447,
+      "last_global_index": 282,
+      "source_id": "Scene01/30-deg-left/Camera_0"
+    },
+    {
+      "archive_keys": [
+        "virtual-kitti-2/archives/vkitti_2.0.3_rgb.tar",
+        "virtual-kitti-2/archives/vkitti_2.0.3_classSegmentation.tar"
+      ],
+      "clip_frames": 128,
+      "data_units": 4,
+      "dataset": "virtual_kitti_2",
+      "first_global_index": 283,
+      "frame_count": 447,
+      "last_global_index": 286,
+      "source_id": "Scene01/30-deg-left/Camera_1"
+    },
+    {
+      "archive_keys": [
+        "virtual-kitti-2/archives/vkitti_2.0.3_rgb.tar",
+        "virtual-kitti-2/archives/vkitti_2.0.3_classSegmentation.tar"
+      ],
+      "clip_frames": 128,
+      "data_units": 4,
+      "dataset": "virtual_kitti_2",
+      "first_global_index": 287,
+      "frame_count": 447,
+      "last_global_index": 290,
+      "source_id": "Scene01/30-deg-right/Camera_0"
+    },
+    {
+      "archive_keys": [
+        "virtual-kitti-2/archives/vkitti_2.0.3_rgb.tar",
+        "virtual-kitti-2/archives/vkitti_2.0.3_classSegmentation.tar"
+      ],
+      "clip_frames": 128,
+      "data_units": 4,
+      "dataset": "virtual_kitti_2",
+      "first_global_index": 291,
+      "frame_count": 447,
+      "last_global_index": 294,
+      "source_id": "Scene01/30-deg-right/Camera_1"
+    },
+    {
+      "archive_keys": [
+        "virtual-kitti-2/archives/vkitti_2.0.3_rgb.tar",
+        "virtual-kitti-2/archives/vkitti_2.0.3_classSegmentation.tar"
+      ],
+      "clip_frames": 128,
+      "data_units": 4,
+      "dataset": "virtual_kitti_2",
+      "first_global_index": 295,
+      "frame_count": 447,
+      "last_global_index": 298,
+      "source_id": "Scene01/clone/Camera_0"
+    },
+    {
+      "archive_keys": [
+        "virtual-kitti-2/archives/vkitti_2.0.3_rgb.tar",
+        "virtual-kitti-2/archives/vkitti_2.0.3_classSegmentation.tar"
+      ],
+      "clip_frames": 128,
+      "data_units": 4,
+      "dataset": "virtual_kitti_2",
+      "first_global_index": 299,
+      "frame_count": 447,
+      "last_global_index": 302,
+      "source_id": "Scene01/clone/Camera_1"
+    },
+    {
+      "archive_keys": [
+        "virtual-kitti-2/archives/vkitti_2.0.3_rgb.tar",
+        "virtual-kitti-2/archives/vkitti_2.0.3_classSegmentation.tar"
+      ],
+      "clip_frames": 128,
+      "data_units": 4,
+      "dataset": "virtual_kitti_2",
+      "first_global_index": 303,
+      "frame_count": 447,
+      "last_global_index": 306,
+      "source_id": "Scene01/fog/Camera_0"
+    },
+    {
+      "archive_keys": [
+        "virtual-kitti-2/archives/vkitti_2.0.3_rgb.tar",
+        "virtual-kitti-2/archives/vkitti_2.0.3_classSegmentation.tar"
+      ],
+      "clip_frames": 128,
+      "data_units": 4,
+      "dataset": "virtual_kitti_2",
+      "first_global_index": 307,
+      "frame_count": 447,
+      "last_global_index": 310,
+      "source_id": "Scene01/fog/Camera_1"
+    },
+    {
+      "archive_keys": [
+        "virtual-kitti-2/archives/vkitti_2.0.3_rgb.tar",
+        "virtual-kitti-2/archives/vkitti_2.0.3_classSegmentation.tar"
+      ],
+      "clip_frames": 128,
+      "data_units": 4,
+      "dataset": "virtual_kitti_2",
+      "first_global_index": 311,
+      "frame_count": 447,
+      "last_global_index": 314,
+      "source_id": "Scene01/morning/Camera_0"
+    },
+    {
+      "archive_keys": [
+        "virtual-kitti-2/archives/vkitti_2.0.3_rgb.tar",
+        "virtual-kitti-2/archives/vkitti_2.0.3_classSegmentation.tar"
+      ],
+      "clip_frames": 128,
+      "data_units": 4,
+      "dataset": "virtual_kitti_2",
+      "first_global_index": 315,
+      "frame_count": 447,
+      "last_global_index": 318,
+      "source_id": "Scene01/morning/Camera_1"
+    },
+    {
+      "archive_keys": [
+        "virtual-kitti-2/archives/vkitti_2.0.3_rgb.tar",
+        "virtual-kitti-2/archives/vkitti_2.0.3_classSegmentation.tar"
+      ],
+      "clip_frames": 128,
+      "data_units": 4,
+      "dataset": "virtual_kitti_2",
+      "first_global_index": 319,
+      "frame_count": 447,
+      "last_global_index": 322,
+      "source_id": "Scene01/overcast/Camera_0"
+    },
+    {
+      "archive_keys": [
+        "virtual-kitti-2/archives/vkitti_2.0.3_rgb.tar",
+        "virtual-kitti-2/archives/vkitti_2.0.3_classSegmentation.tar"
+      ],
+      "clip_frames": 128,
+      "data_units": 4,
+      "dataset": "virtual_kitti_2",
+      "first_global_index": 323,
+      "frame_count": 447,
+      "last_global_index": 326,
+      "source_id": "Scene01/overcast/Camera_1"
+    },
+    {
+      "archive_keys": [
+        "virtual-kitti-2/archives/vkitti_2.0.3_rgb.tar",
+        "virtual-kitti-2/archives/vkitti_2.0.3_classSegmentation.tar"
+      ],
+      "clip_frames": 128,
+      "data_units": 4,
+      "dataset": "virtual_kitti_2",
+      "first_global_index": 327,
+      "frame_count": 447,
+      "last_global_index": 330,
+      "source_id": "Scene01/rain/Camera_0"
+    },
+    {
+      "archive_keys": [
+        "virtual-kitti-2/archives/vkitti_2.0.3_rgb.tar",
+        "virtual-kitti-2/archives/vkitti_2.0.3_classSegmentation.tar"
+      ],
+      "clip_frames": 128,
+      "data_units": 4,
+      "dataset": "virtual_kitti_2",
+      "first_global_index": 331,
+      "frame_count": 447,
+      "last_global_index": 334,
+      "source_id": "Scene01/rain/Camera_1"
+    },
+    {
+      "archive_keys": [
+        "virtual-kitti-2/archives/vkitti_2.0.3_rgb.tar",
+        "virtual-kitti-2/archives/vkitti_2.0.3_classSegmentation.tar"
+      ],
+      "clip_frames": 128,
+      "data_units": 4,
+      "dataset": "virtual_kitti_2",
+      "first_global_index": 335,
+      "frame_count": 447,
+      "last_global_index": 338,
+      "source_id": "Scene01/sunset/Camera_0"
+    },
+    {
+      "archive_keys": [
+        "virtual-kitti-2/archives/vkitti_2.0.3_rgb.tar",
+        "virtual-kitti-2/archives/vkitti_2.0.3_classSegmentation.tar"
+      ],
+      "clip_frames": 128,
+      "data_units": 4,
+      "dataset": "virtual_kitti_2",
+      "first_global_index": 339,
+      "frame_count": 447,
+      "last_global_index": 342,
+      "source_id": "Scene01/sunset/Camera_1"
+    },
+    {
+      "archive_keys": [
+        "virtual-kitti-2/archives/vkitti_2.0.3_rgb.tar",
+        "virtual-kitti-2/archives/vkitti_2.0.3_classSegmentation.tar"
+      ],
+      "clip_frames": 128,
+      "data_units": 2,
+      "dataset": "virtual_kitti_2",
+      "first_global_index": 343,
+      "frame_count": 233,
+      "last_global_index": 344,
+      "source_id": "Scene02/15-deg-left/Camera_0"
+    },
+    {
+      "archive_keys": [
+        "virtual-kitti-2/archives/vkitti_2.0.3_rgb.tar",
+        "virtual-kitti-2/archives/vkitti_2.0.3_classSegmentation.tar"
+      ],
+      "clip_frames": 128,
+      "data_units": 2,
+      "dataset": "virtual_kitti_2",
+      "first_global_index": 345,
+      "frame_count": 233,
+      "last_global_index": 346,
+      "source_id": "Scene02/15-deg-left/Camera_1"
+    },
+    {
+      "archive_keys": [
+        "virtual-kitti-2/archives/vkitti_2.0.3_rgb.tar",
+        "virtual-kitti-2/archives/vkitti_2.0.3_classSegmentation.tar"
+      ],
+      "clip_frames": 128,
+      "data_units": 2,
+      "dataset": "virtual_kitti_2",
+      "first_global_index": 347,
+      "frame_count": 233,
+      "last_global_index": 348,
+      "source_id": "Scene02/15-deg-right/Camera_0"
+    },
+    {
+      "archive_keys": [
+        "virtual-kitti-2/archives/vkitti_2.0.3_rgb.tar",
+        "virtual-kitti-2/archives/vkitti_2.0.3_classSegmentation.tar"
+      ],
+      "clip_frames": 128,
+      "data_units": 2,
+      "dataset": "virtual_kitti_2",
+      "first_global_index": 349,
+      "frame_count": 233,
+      "last_global_index": 350,
+      "source_id": "Scene02/15-deg-right/Camera_1"
+    },
+    {
+      "archive_keys": [
+        "virtual-kitti-2/archives/vkitti_2.0.3_rgb.tar",
+        "virtual-kitti-2/archives/vkitti_2.0.3_classSegmentation.tar"
+      ],
+      "clip_frames": 128,
+      "data_units": 2,
+      "dataset": "virtual_kitti_2",
+      "first_global_index": 351,
+      "frame_count": 233,
+      "last_global_index": 352,
+      "source_id": "Scene02/30-deg-left/Camera_0"
+    },
+    {
+      "archive_keys": [
+        "virtual-kitti-2/archives/vkitti_2.0.3_rgb.tar",
+        "virtual-kitti-2/archives/vkitti_2.0.3_classSegmentation.tar"
+      ],
+      "clip_frames": 128,
+      "data_units": 2,
+      "dataset": "virtual_kitti_2",
+      "first_global_index": 353,
+      "frame_count": 233,
+      "last_global_index": 354,
+      "source_id": "Scene02/30-deg-left/Camera_1"
+    },
+    {
+      "archive_keys": [
+        "virtual-kitti-2/archives/vkitti_2.0.3_rgb.tar",
+        "virtual-kitti-2/archives/vkitti_2.0.3_classSegmentation.tar"
+      ],
+      "clip_frames": 128,
+      "data_units": 2,
+      "dataset": "virtual_kitti_2",
+      "first_global_index": 355,
+      "frame_count": 233,
+      "last_global_index": 356,
+      "source_id": "Scene02/30-deg-right/Camera_0"
+    },
+    {
+      "archive_keys": [
+        "virtual-kitti-2/archives/vkitti_2.0.3_rgb.tar",
+        "virtual-kitti-2/archives/vkitti_2.0.3_classSegmentation.tar"
+      ],
+      "clip_frames": 128,
+      "data_units": 2,
+      "dataset": "virtual_kitti_2",
+      "first_global_index": 357,
+      "frame_count": 233,
+      "last_global_index": 358,
+      "source_id": "Scene02/30-deg-right/Camera_1"
+    },
+    {
+      "archive_keys": [
+        "virtual-kitti-2/archives/vkitti_2.0.3_rgb.tar",
+        "virtual-kitti-2/archives/vkitti_2.0.3_classSegmentation.tar"
+      ],
+      "clip_frames": 128,
+      "data_units": 2,
+      "dataset": "virtual_kitti_2",
+      "first_global_index": 359,
+      "frame_count": 233,
+      "last_global_index": 360,
+      "source_id": "Scene02/clone/Camera_0"
+    },
+    {
+      "archive_keys": [
+        "virtual-kitti-2/archives/vkitti_2.0.3_rgb.tar",
+        "virtual-kitti-2/archives/vkitti_2.0.3_classSegmentation.tar"
+      ],
+      "clip_frames": 128,
+      "data_units": 2,
+      "dataset": "virtual_kitti_2",
+      "first_global_index": 361,
+      "frame_count": 233,
+      "last_global_index": 362,
+      "source_id": "Scene02/clone/Camera_1"
+    },
+    {
+      "archive_keys": [
+        "virtual-kitti-2/archives/vkitti_2.0.3_rgb.tar",
+        "virtual-kitti-2/archives/vkitti_2.0.3_classSegmentation.tar"
+      ],
+      "clip_frames": 128,
+      "data_units": 2,
+      "dataset": "virtual_kitti_2",
+      "first_global_index": 363,
+      "frame_count": 233,
+      "last_global_index": 364,
+      "source_id": "Scene02/fog/Camera_0"
+    },
+    {
+      "archive_keys": [
+        "virtual-kitti-2/archives/vkitti_2.0.3_rgb.tar",
+        "virtual-kitti-2/archives/vkitti_2.0.3_classSegmentation.tar"
+      ],
+      "clip_frames": 128,
+      "data_units": 2,
+      "dataset": "virtual_kitti_2",
+      "first_global_index": 365,
+      "frame_count": 233,
+      "last_global_index": 366,
+      "source_id": "Scene02/fog/Camera_1"
+    },
+    {
+      "archive_keys": [
+        "virtual-kitti-2/archives/vkitti_2.0.3_rgb.tar",
+        "virtual-kitti-2/archives/vkitti_2.0.3_classSegmentation.tar"
+      ],
+      "clip_frames": 128,
+      "data_units": 2,
+      "dataset": "virtual_kitti_2",
+      "first_global_index": 367,
+      "frame_count": 233,
+      "last_global_index": 368,
+      "source_id": "Scene02/morning/Camera_0"
+    },
+    {
+      "archive_keys": [
+        "virtual-kitti-2/archives/vkitti_2.0.3_rgb.tar",
+        "virtual-kitti-2/archives/vkitti_2.0.3_classSegmentation.tar"
+      ],
+      "clip_frames": 128,
+      "data_units": 2,
+      "dataset": "virtual_kitti_2",
+      "first_global_index": 369,
+      "frame_count": 233,
+      "last_global_index": 370,
+      "source_id": "Scene02/morning/Camera_1"
+    },
+    {
+      "archive_keys": [
+        "virtual-kitti-2/archives/vkitti_2.0.3_rgb.tar",
+        "virtual-kitti-2/archives/vkitti_2.0.3_classSegmentation.tar"
+      ],
+      "clip_frames": 128,
+      "data_units": 2,
+      "dataset": "virtual_kitti_2",
+      "first_global_index": 371,
+      "frame_count": 233,
+      "last_global_index": 372,
+      "source_id": "Scene02/overcast/Camera_0"
+    },
+    {
+      "archive_keys": [
+        "virtual-kitti-2/archives/vkitti_2.0.3_rgb.tar",
+        "virtual-kitti-2/archives/vkitti_2.0.3_classSegmentation.tar"
+      ],
+      "clip_frames": 128,
+      "data_units": 2,
+      "dataset": "virtual_kitti_2",
+      "first_global_index": 373,
+      "frame_count": 233,
+      "last_global_index": 374,
+      "source_id": "Scene02/overcast/Camera_1"
+    },
+    {
+      "archive_keys": [
+        "virtual-kitti-2/archives/vkitti_2.0.3_rgb.tar",
+        "virtual-kitti-2/archives/vkitti_2.0.3_classSegmentation.tar"
+      ],
+      "clip_frames": 128,
+      "data_units": 2,
+      "dataset": "virtual_kitti_2",
+      "first_global_index": 375,
+      "frame_count": 233,
+      "last_global_index": 376,
+      "source_id": "Scene02/rain/Camera_0"
+    },
+    {
+      "archive_keys": [
+        "virtual-kitti-2/archives/vkitti_2.0.3_rgb.tar",
+        "virtual-kitti-2/archives/vkitti_2.0.3_classSegmentation.tar"
+      ],
+      "clip_frames": 128,
+      "data_units": 2,
+      "dataset": "virtual_kitti_2",
+      "first_global_index": 377,
+      "frame_count": 233,
+      "last_global_index": 378,
+      "source_id": "Scene02/rain/Camera_1"
+    },
+    {
+      "archive_keys": [
+        "virtual-kitti-2/archives/vkitti_2.0.3_rgb.tar",
+        "virtual-kitti-2/archives/vkitti_2.0.3_classSegmentation.tar"
+      ],
+      "clip_frames": 128,
+      "data_units": 2,
+      "dataset": "virtual_kitti_2",
+      "first_global_index": 379,
+      "frame_count": 233,
+      "last_global_index": 380,
+      "source_id": "Scene02/sunset/Camera_0"
+    },
+    {
+      "archive_keys": [
+        "virtual-kitti-2/archives/vkitti_2.0.3_rgb.tar",
+        "virtual-kitti-2/archives/vkitti_2.0.3_classSegmentation.tar"
+      ],
+      "clip_frames": 128,
+      "data_units": 2,
+      "dataset": "virtual_kitti_2",
+      "first_global_index": 381,
+      "frame_count": 233,
+      "last_global_index": 382,
+      "source_id": "Scene02/sunset/Camera_1"
+    },
+    {
+      "archive_keys": [
+        "virtual-kitti-2/archives/vkitti_2.0.3_rgb.tar",
+        "virtual-kitti-2/archives/vkitti_2.0.3_classSegmentation.tar"
+      ],
+      "clip_frames": 128,
+      "data_units": 3,
+      "dataset": "virtual_kitti_2",
+      "first_global_index": 383,
+      "frame_count": 270,
+      "last_global_index": 385,
+      "source_id": "Scene06/15-deg-left/Camera_0"
+    },
+    {
+      "archive_keys": [
+        "virtual-kitti-2/archives/vkitti_2.0.3_rgb.tar",
+        "virtual-kitti-2/archives/vkitti_2.0.3_classSegmentation.tar"
+      ],
+      "clip_frames": 128,
+      "data_units": 3,
+      "dataset": "virtual_kitti_2",
+      "first_global_index": 386,
+      "frame_count": 270,
+      "last_global_index": 388,
+      "source_id": "Scene06/15-deg-left/Camera_1"
+    },
+    {
+      "archive_keys": [
+        "virtual-kitti-2/archives/vkitti_2.0.3_rgb.tar",
+        "virtual-kitti-2/archives/vkitti_2.0.3_classSegmentation.tar"
+      ],
+      "clip_frames": 128,
+      "data_units": 3,
+      "dataset": "virtual_kitti_2",
+      "first_global_index": 389,
+      "frame_count": 270,
+      "last_global_index": 391,
+      "source_id": "Scene06/15-deg-right/Camera_0"
+    },
+    {
+      "archive_keys": [
+        "virtual-kitti-2/archives/vkitti_2.0.3_rgb.tar",
+        "virtual-kitti-2/archives/vkitti_2.0.3_classSegmentation.tar"
+      ],
+      "clip_frames": 128,
+      "data_units": 3,
+      "dataset": "virtual_kitti_2",
+      "first_global_index": 392,
+      "frame_count": 270,
+      "last_global_index": 394,
+      "source_id": "Scene06/15-deg-right/Camera_1"
+    },
+    {
+      "archive_keys": [
+        "virtual-kitti-2/archives/vkitti_2.0.3_rgb.tar",
+        "virtual-kitti-2/archives/vkitti_2.0.3_classSegmentation.tar"
+      ],
+      "clip_frames": 128,
+      "data_units": 3,
+      "dataset": "virtual_kitti_2",
+      "first_global_index": 395,
+      "frame_count": 270,
+      "last_global_index": 397,
+      "source_id": "Scene06/30-deg-left/Camera_0"
+    },
+    {
+      "archive_keys": [
+        "virtual-kitti-2/archives/vkitti_2.0.3_rgb.tar",
+        "virtual-kitti-2/archives/vkitti_2.0.3_classSegmentation.tar"
+      ],
+      "clip_frames": 128,
+      "data_units": 3,
+      "dataset": "virtual_kitti_2",
+      "first_global_index": 398,
+      "frame_count": 270,
+      "last_global_index": 400,
+      "source_id": "Scene06/30-deg-left/Camera_1"
+    },
+    {
+      "archive_keys": [
+        "virtual-kitti-2/archives/vkitti_2.0.3_rgb.tar",
+        "virtual-kitti-2/archives/vkitti_2.0.3_classSegmentation.tar"
+      ],
+      "clip_frames": 128,
+      "data_units": 3,
+      "dataset": "virtual_kitti_2",
+      "first_global_index": 401,
+      "frame_count": 270,
+      "last_global_index": 403,
+      "source_id": "Scene06/30-deg-right/Camera_0"
+    },
+    {
+      "archive_keys": [
+        "virtual-kitti-2/archives/vkitti_2.0.3_rgb.tar",
+        "virtual-kitti-2/archives/vkitti_2.0.3_classSegmentation.tar"
+      ],
+      "clip_frames": 128,
+      "data_units": 3,
+      "dataset": "virtual_kitti_2",
+      "first_global_index": 404,
+      "frame_count": 270,
+      "last_global_index": 406,
+      "source_id": "Scene06/30-deg-right/Camera_1"
+    },
+    {
+      "archive_keys": [
+        "virtual-kitti-2/archives/vkitti_2.0.3_rgb.tar",
+        "virtual-kitti-2/archives/vkitti_2.0.3_classSegmentation.tar"
+      ],
+      "clip_frames": 128,
+      "data_units": 3,
+      "dataset": "virtual_kitti_2",
+      "first_global_index": 407,
+      "frame_count": 270,
+      "last_global_index": 409,
+      "source_id": "Scene06/clone/Camera_0"
+    },
+    {
+      "archive_keys": [
+        "virtual-kitti-2/archives/vkitti_2.0.3_rgb.tar",
+        "virtual-kitti-2/archives/vkitti_2.0.3_classSegmentation.tar"
+      ],
+      "clip_frames": 128,
+      "data_units": 3,
+      "dataset": "virtual_kitti_2",
+      "first_global_index": 410,
+      "frame_count": 270,
+      "last_global_index": 412,
+      "source_id": "Scene06/clone/Camera_1"
+    },
+    {
+      "archive_keys": [
+        "virtual-kitti-2/archives/vkitti_2.0.3_rgb.tar",
+        "virtual-kitti-2/archives/vkitti_2.0.3_classSegmentation.tar"
+      ],
+      "clip_frames": 128,
+      "data_units": 3,
+      "dataset": "virtual_kitti_2",
+      "first_global_index": 413,
+      "frame_count": 270,
+      "last_global_index": 415,
+      "source_id": "Scene06/fog/Camera_0"
+    },
+    {
+      "archive_keys": [
+        "virtual-kitti-2/archives/vkitti_2.0.3_rgb.tar",
+        "virtual-kitti-2/archives/vkitti_2.0.3_classSegmentation.tar"
+      ],
+      "clip_frames": 128,
+      "data_units": 3,
+      "dataset": "virtual_kitti_2",
+      "first_global_index": 416,
+      "frame_count": 270,
+      "last_global_index": 418,
+      "source_id": "Scene06/fog/Camera_1"
+    },
+    {
+      "archive_keys": [
+        "virtual-kitti-2/archives/vkitti_2.0.3_rgb.tar",
+        "virtual-kitti-2/archives/vkitti_2.0.3_classSegmentation.tar"
+      ],
+      "clip_frames": 128,
+      "data_units": 3,
+      "dataset": "virtual_kitti_2",
+      "first_global_index": 419,
+      "frame_count": 270,
+      "last_global_index": 421,
+      "source_id": "Scene06/morning/Camera_0"
+    },
+    {
+      "archive_keys": [
+        "virtual-kitti-2/archives/vkitti_2.0.3_rgb.tar",
+        "virtual-kitti-2/archives/vkitti_2.0.3_classSegmentation.tar"
+      ],
+      "clip_frames": 128,
+      "data_units": 3,
+      "dataset": "virtual_kitti_2",
+      "first_global_index": 422,
+      "frame_count": 270,
+      "last_global_index": 424,
+      "source_id": "Scene06/morning/Camera_1"
+    },
+    {
+      "archive_keys": [
+        "virtual-kitti-2/archives/vkitti_2.0.3_rgb.tar",
+        "virtual-kitti-2/archives/vkitti_2.0.3_classSegmentation.tar"
+      ],
+      "clip_frames": 128,
+      "data_units": 3,
+      "dataset": "virtual_kitti_2",
+      "first_global_index": 425,
+      "frame_count": 270,
+      "last_global_index": 427,
+      "source_id": "Scene06/overcast/Camera_0"
+    },
+    {
+      "archive_keys": [
+        "virtual-kitti-2/archives/vkitti_2.0.3_rgb.tar",
+        "virtual-kitti-2/archives/vkitti_2.0.3_classSegmentation.tar"
+      ],
+      "clip_frames": 128,
+      "data_units": 3,
+      "dataset": "virtual_kitti_2",
+      "first_global_index": 428,
+      "frame_count": 270,
+      "last_global_index": 430,
+      "source_id": "Scene06/overcast/Camera_1"
+    },
+    {
+      "archive_keys": [
+        "virtual-kitti-2/archives/vkitti_2.0.3_rgb.tar",
+        "virtual-kitti-2/archives/vkitti_2.0.3_classSegmentation.tar"
+      ],
+      "clip_frames": 128,
+      "data_units": 3,
+      "dataset": "virtual_kitti_2",
+      "first_global_index": 431,
+      "frame_count": 270,
+      "last_global_index": 433,
+      "source_id": "Scene06/rain/Camera_0"
+    },
+    {
+      "archive_keys": [
+        "virtual-kitti-2/archives/vkitti_2.0.3_rgb.tar",
+        "virtual-kitti-2/archives/vkitti_2.0.3_classSegmentation.tar"
+      ],
+      "clip_frames": 128,
+      "data_units": 3,
+      "dataset": "virtual_kitti_2",
+      "first_global_index": 434,
+      "frame_count": 270,
+      "last_global_index": 436,
+      "source_id": "Scene06/rain/Camera_1"
+    },
+    {
+      "archive_keys": [
+        "virtual-kitti-2/archives/vkitti_2.0.3_rgb.tar",
+        "virtual-kitti-2/archives/vkitti_2.0.3_classSegmentation.tar"
+      ],
+      "clip_frames": 128,
+      "data_units": 3,
+      "dataset": "virtual_kitti_2",
+      "first_global_index": 437,
+      "frame_count": 270,
+      "last_global_index": 439,
+      "source_id": "Scene06/sunset/Camera_0"
+    },
+    {
+      "archive_keys": [
+        "virtual-kitti-2/archives/vkitti_2.0.3_rgb.tar",
+        "virtual-kitti-2/archives/vkitti_2.0.3_classSegmentation.tar"
+      ],
+      "clip_frames": 128,
+      "data_units": 3,
+      "dataset": "virtual_kitti_2",
+      "first_global_index": 440,
+      "frame_count": 270,
+      "last_global_index": 442,
+      "source_id": "Scene06/sunset/Camera_1"
+    },
+    {
+      "archive_keys": [
+        "virtual-kitti-2/archives/vkitti_2.0.3_rgb.tar",
+        "virtual-kitti-2/archives/vkitti_2.0.3_classSegmentation.tar"
+      ],
+      "clip_frames": 128,
+      "data_units": 3,
+      "dataset": "virtual_kitti_2",
+      "first_global_index": 443,
+      "frame_count": 339,
+      "last_global_index": 445,
+      "source_id": "Scene18/15-deg-left/Camera_0"
+    },
+    {
+      "archive_keys": [
+        "virtual-kitti-2/archives/vkitti_2.0.3_rgb.tar",
+        "virtual-kitti-2/archives/vkitti_2.0.3_classSegmentation.tar"
+      ],
+      "clip_frames": 128,
+      "data_units": 3,
+      "dataset": "virtual_kitti_2",
+      "first_global_index": 446,
+      "frame_count": 339,
+      "last_global_index": 448,
+      "source_id": "Scene18/15-deg-left/Camera_1"
+    },
+    {
+      "archive_keys": [
+        "virtual-kitti-2/archives/vkitti_2.0.3_rgb.tar",
+        "virtual-kitti-2/archives/vkitti_2.0.3_classSegmentation.tar"
+      ],
+      "clip_frames": 128,
+      "data_units": 3,
+      "dataset": "virtual_kitti_2",
+      "first_global_index": 449,
+      "frame_count": 339,
+      "last_global_index": 451,
+      "source_id": "Scene18/15-deg-right/Camera_0"
+    },
+    {
+      "archive_keys": [
+        "virtual-kitti-2/archives/vkitti_2.0.3_rgb.tar",
+        "virtual-kitti-2/archives/vkitti_2.0.3_classSegmentation.tar"
+      ],
+      "clip_frames": 128,
+      "data_units": 3,
+      "dataset": "virtual_kitti_2",
+      "first_global_index": 452,
+      "frame_count": 339,
+      "last_global_index": 454,
+      "source_id": "Scene18/15-deg-right/Camera_1"
+    },
+    {
+      "archive_keys": [
+        "virtual-kitti-2/archives/vkitti_2.0.3_rgb.tar",
+        "virtual-kitti-2/archives/vkitti_2.0.3_classSegmentation.tar"
+      ],
+      "clip_frames": 128,
+      "data_units": 3,
+      "dataset": "virtual_kitti_2",
+      "first_global_index": 455,
+      "frame_count": 339,
+      "last_global_index": 457,
+      "source_id": "Scene18/30-deg-left/Camera_0"
+    },
+    {
+      "archive_keys": [
+        "virtual-kitti-2/archives/vkitti_2.0.3_rgb.tar",
+        "virtual-kitti-2/archives/vkitti_2.0.3_classSegmentation.tar"
+      ],
+      "clip_frames": 128,
+      "data_units": 3,
+      "dataset": "virtual_kitti_2",
+      "first_global_index": 458,
+      "frame_count": 339,
+      "last_global_index": 460,
+      "source_id": "Scene18/30-deg-left/Camera_1"
+    },
+    {
+      "archive_keys": [
+        "virtual-kitti-2/archives/vkitti_2.0.3_rgb.tar",
+        "virtual-kitti-2/archives/vkitti_2.0.3_classSegmentation.tar"
+      ],
+      "clip_frames": 128,
+      "data_units": 3,
+      "dataset": "virtual_kitti_2",
+      "first_global_index": 461,
+      "frame_count": 339,
+      "last_global_index": 463,
+      "source_id": "Scene18/30-deg-right/Camera_0"
+    },
+    {
+      "archive_keys": [
+        "virtual-kitti-2/archives/vkitti_2.0.3_rgb.tar",
+        "virtual-kitti-2/archives/vkitti_2.0.3_classSegmentation.tar"
+      ],
+      "clip_frames": 128,
+      "data_units": 3,
+      "dataset": "virtual_kitti_2",
+      "first_global_index": 464,
+      "frame_count": 339,
+      "last_global_index": 466,
+      "source_id": "Scene18/30-deg-right/Camera_1"
+    },
+    {
+      "archive_keys": [
+        "virtual-kitti-2/archives/vkitti_2.0.3_rgb.tar",
+        "virtual-kitti-2/archives/vkitti_2.0.3_classSegmentation.tar"
+      ],
+      "clip_frames": 128,
+      "data_units": 3,
+      "dataset": "virtual_kitti_2",
+      "first_global_index": 467,
+      "frame_count": 339,
+      "last_global_index": 469,
+      "source_id": "Scene18/clone/Camera_0"
+    },
+    {
+      "archive_keys": [
+        "virtual-kitti-2/archives/vkitti_2.0.3_rgb.tar",
+        "virtual-kitti-2/archives/vkitti_2.0.3_classSegmentation.tar"
+      ],
+      "clip_frames": 128,
+      "data_units": 3,
+      "dataset": "virtual_kitti_2",
+      "first_global_index": 470,
+      "frame_count": 339,
+      "last_global_index": 472,
+      "source_id": "Scene18/clone/Camera_1"
+    },
+    {
+      "archive_keys": [
+        "virtual-kitti-2/archives/vkitti_2.0.3_rgb.tar",
+        "virtual-kitti-2/archives/vkitti_2.0.3_classSegmentation.tar"
+      ],
+      "clip_frames": 128,
+      "data_units": 3,
+      "dataset": "virtual_kitti_2",
+      "first_global_index": 473,
+      "frame_count": 339,
+      "last_global_index": 475,
+      "source_id": "Scene18/fog/Camera_0"
+    },
+    {
+      "archive_keys": [
+        "virtual-kitti-2/archives/vkitti_2.0.3_rgb.tar",
+        "virtual-kitti-2/archives/vkitti_2.0.3_classSegmentation.tar"
+      ],
+      "clip_frames": 128,
+      "data_units": 3,
+      "dataset": "virtual_kitti_2",
+      "first_global_index": 476,
+      "frame_count": 339,
+      "last_global_index": 478,
+      "source_id": "Scene18/fog/Camera_1"
+    },
+    {
+      "archive_keys": [
+        "virtual-kitti-2/archives/vkitti_2.0.3_rgb.tar",
+        "virtual-kitti-2/archives/vkitti_2.0.3_classSegmentation.tar"
+      ],
+      "clip_frames": 128,
+      "data_units": 3,
+      "dataset": "virtual_kitti_2",
+      "first_global_index": 479,
+      "frame_count": 339,
+      "last_global_index": 481,
+      "source_id": "Scene18/morning/Camera_0"
+    },
+    {
+      "archive_keys": [
+        "virtual-kitti-2/archives/vkitti_2.0.3_rgb.tar",
+        "virtual-kitti-2/archives/vkitti_2.0.3_classSegmentation.tar"
+      ],
+      "clip_frames": 128,
+      "data_units": 3,
+      "dataset": "virtual_kitti_2",
+      "first_global_index": 482,
+      "frame_count": 339,
+      "last_global_index": 484,
+      "source_id": "Scene18/morning/Camera_1"
+    },
+    {
+      "archive_keys": [
+        "virtual-kitti-2/archives/vkitti_2.0.3_rgb.tar",
+        "virtual-kitti-2/archives/vkitti_2.0.3_classSegmentation.tar"
+      ],
+      "clip_frames": 128,
+      "data_units": 3,
+      "dataset": "virtual_kitti_2",
+      "first_global_index": 485,
+      "frame_count": 339,
+      "last_global_index": 487,
+      "source_id": "Scene18/overcast/Camera_0"
+    },
+    {
+      "archive_keys": [
+        "virtual-kitti-2/archives/vkitti_2.0.3_rgb.tar",
+        "virtual-kitti-2/archives/vkitti_2.0.3_classSegmentation.tar"
+      ],
+      "clip_frames": 128,
+      "data_units": 3,
+      "dataset": "virtual_kitti_2",
+      "first_global_index": 488,
+      "frame_count": 339,
+      "last_global_index": 490,
+      "source_id": "Scene18/overcast/Camera_1"
+    },
+    {
+      "archive_keys": [
+        "virtual-kitti-2/archives/vkitti_2.0.3_rgb.tar",
+        "virtual-kitti-2/archives/vkitti_2.0.3_classSegmentation.tar"
+      ],
+      "clip_frames": 128,
+      "data_units": 3,
+      "dataset": "virtual_kitti_2",
+      "first_global_index": 491,
+      "frame_count": 339,
+      "last_global_index": 493,
+      "source_id": "Scene18/rain/Camera_0"
+    },
+    {
+      "archive_keys": [
+        "virtual-kitti-2/archives/vkitti_2.0.3_rgb.tar",
+        "virtual-kitti-2/archives/vkitti_2.0.3_classSegmentation.tar"
+      ],
+      "clip_frames": 128,
+      "data_units": 3,
+      "dataset": "virtual_kitti_2",
+      "first_global_index": 494,
+      "frame_count": 339,
+      "last_global_index": 496,
+      "source_id": "Scene18/rain/Camera_1"
+    },
+    {
+      "archive_keys": [
+        "virtual-kitti-2/archives/vkitti_2.0.3_rgb.tar",
+        "virtual-kitti-2/archives/vkitti_2.0.3_classSegmentation.tar"
+      ],
+      "clip_frames": 128,
+      "data_units": 3,
+      "dataset": "virtual_kitti_2",
+      "first_global_index": 497,
+      "frame_count": 339,
+      "last_global_index": 499,
+      "source_id": "Scene18/sunset/Camera_0"
+    },
+    {
+      "archive_keys": [
+        "virtual-kitti-2/archives/vkitti_2.0.3_rgb.tar",
+        "virtual-kitti-2/archives/vkitti_2.0.3_classSegmentation.tar"
+      ],
+      "clip_frames": 128,
+      "data_units": 3,
+      "dataset": "virtual_kitti_2",
+      "first_global_index": 500,
+      "frame_count": 339,
+      "last_global_index": 502,
+      "source_id": "Scene18/sunset/Camera_1"
+    },
+    {
+      "archive_keys": [
+        "virtual-kitti-2/archives/vkitti_2.0.3_rgb.tar",
+        "virtual-kitti-2/archives/vkitti_2.0.3_classSegmentation.tar"
+      ],
+      "clip_frames": 128,
+      "data_units": 7,
+      "dataset": "virtual_kitti_2",
+      "first_global_index": 503,
+      "frame_count": 837,
+      "last_global_index": 509,
+      "source_id": "Scene20/15-deg-left/Camera_0"
+    },
+    {
+      "archive_keys": [
+        "virtual-kitti-2/archives/vkitti_2.0.3_rgb.tar",
+        "virtual-kitti-2/archives/vkitti_2.0.3_classSegmentation.tar"
+      ],
+      "clip_frames": 128,
+      "data_units": 7,
+      "dataset": "virtual_kitti_2",
+      "first_global_index": 510,
+      "frame_count": 837,
+      "last_global_index": 516,
+      "source_id": "Scene20/15-deg-left/Camera_1"
+    },
+    {
+      "archive_keys": [
+        "virtual-kitti-2/archives/vkitti_2.0.3_rgb.tar",
+        "virtual-kitti-2/archives/vkitti_2.0.3_classSegmentation.tar"
+      ],
+      "clip_frames": 128,
+      "data_units": 7,
+      "dataset": "virtual_kitti_2",
+      "first_global_index": 517,
+      "frame_count": 837,
+      "last_global_index": 523,
+      "source_id": "Scene20/15-deg-right/Camera_0"
+    },
+    {
+      "archive_keys": [
+        "virtual-kitti-2/archives/vkitti_2.0.3_rgb.tar",
+        "virtual-kitti-2/archives/vkitti_2.0.3_classSegmentation.tar"
+      ],
+      "clip_frames": 128,
+      "data_units": 7,
+      "dataset": "virtual_kitti_2",
+      "first_global_index": 524,
+      "frame_count": 837,
+      "last_global_index": 530,
+      "source_id": "Scene20/15-deg-right/Camera_1"
+    },
+    {
+      "archive_keys": [
+        "virtual-kitti-2/archives/vkitti_2.0.3_rgb.tar",
+        "virtual-kitti-2/archives/vkitti_2.0.3_classSegmentation.tar"
+      ],
+      "clip_frames": 128,
+      "data_units": 7,
+      "dataset": "virtual_kitti_2",
+      "first_global_index": 531,
+      "frame_count": 837,
+      "last_global_index": 537,
+      "source_id": "Scene20/30-deg-left/Camera_0"
+    },
+    {
+      "archive_keys": [
+        "virtual-kitti-2/archives/vkitti_2.0.3_rgb.tar",
+        "virtual-kitti-2/archives/vkitti_2.0.3_classSegmentation.tar"
+      ],
+      "clip_frames": 128,
+      "data_units": 7,
+      "dataset": "virtual_kitti_2",
+      "first_global_index": 538,
+      "frame_count": 837,
+      "last_global_index": 544,
+      "source_id": "Scene20/30-deg-left/Camera_1"
+    },
+    {
+      "archive_keys": [
+        "virtual-kitti-2/archives/vkitti_2.0.3_rgb.tar",
+        "virtual-kitti-2/archives/vkitti_2.0.3_classSegmentation.tar"
+      ],
+      "clip_frames": 128,
+      "data_units": 7,
+      "dataset": "virtual_kitti_2",
+      "first_global_index": 545,
+      "frame_count": 837,
+      "last_global_index": 551,
+      "source_id": "Scene20/30-deg-right/Camera_0"
+    },
+    {
+      "archive_keys": [
+        "virtual-kitti-2/archives/vkitti_2.0.3_rgb.tar",
+        "virtual-kitti-2/archives/vkitti_2.0.3_classSegmentation.tar"
+      ],
+      "clip_frames": 128,
+      "data_units": 7,
+      "dataset": "virtual_kitti_2",
+      "first_global_index": 552,
+      "frame_count": 837,
+      "last_global_index": 558,
+      "source_id": "Scene20/30-deg-right/Camera_1"
+    },
+    {
+      "archive_keys": [
+        "virtual-kitti-2/archives/vkitti_2.0.3_rgb.tar",
+        "virtual-kitti-2/archives/vkitti_2.0.3_classSegmentation.tar"
+      ],
+      "clip_frames": 128,
+      "data_units": 7,
+      "dataset": "virtual_kitti_2",
+      "first_global_index": 559,
+      "frame_count": 837,
+      "last_global_index": 565,
+      "source_id": "Scene20/clone/Camera_0"
+    },
+    {
+      "archive_keys": [
+        "virtual-kitti-2/archives/vkitti_2.0.3_rgb.tar",
+        "virtual-kitti-2/archives/vkitti_2.0.3_classSegmentation.tar"
+      ],
+      "clip_frames": 128,
+      "data_units": 7,
+      "dataset": "virtual_kitti_2",
+      "first_global_index": 566,
+      "frame_count": 837,
+      "last_global_index": 572,
+      "source_id": "Scene20/clone/Camera_1"
+    },
+    {
+      "archive_keys": [
+        "virtual-kitti-2/archives/vkitti_2.0.3_rgb.tar",
+        "virtual-kitti-2/archives/vkitti_2.0.3_classSegmentation.tar"
+      ],
+      "clip_frames": 128,
+      "data_units": 7,
+      "dataset": "virtual_kitti_2",
+      "first_global_index": 573,
+      "frame_count": 837,
+      "last_global_index": 579,
+      "source_id": "Scene20/fog/Camera_0"
+    },
+    {
+      "archive_keys": [
+        "virtual-kitti-2/archives/vkitti_2.0.3_rgb.tar",
+        "virtual-kitti-2/archives/vkitti_2.0.3_classSegmentation.tar"
+      ],
+      "clip_frames": 128,
+      "data_units": 7,
+      "dataset": "virtual_kitti_2",
+      "first_global_index": 580,
+      "frame_count": 837,
+      "last_global_index": 586,
+      "source_id": "Scene20/fog/Camera_1"
+    },
+    {
+      "archive_keys": [
+        "virtual-kitti-2/archives/vkitti_2.0.3_rgb.tar",
+        "virtual-kitti-2/archives/vkitti_2.0.3_classSegmentation.tar"
+      ],
+      "clip_frames": 128,
+      "data_units": 7,
+      "dataset": "virtual_kitti_2",
+      "first_global_index": 587,
+      "frame_count": 837,
+      "last_global_index": 593,
+      "source_id": "Scene20/morning/Camera_0"
+    },
+    {
+      "archive_keys": [
+        "virtual-kitti-2/archives/vkitti_2.0.3_rgb.tar",
+        "virtual-kitti-2/archives/vkitti_2.0.3_classSegmentation.tar"
+      ],
+      "clip_frames": 128,
+      "data_units": 7,
+      "dataset": "virtual_kitti_2",
+      "first_global_index": 594,
+      "frame_count": 837,
+      "last_global_index": 600,
+      "source_id": "Scene20/morning/Camera_1"
+    },
+    {
+      "archive_keys": [
+        "virtual-kitti-2/archives/vkitti_2.0.3_rgb.tar",
+        "virtual-kitti-2/archives/vkitti_2.0.3_classSegmentation.tar"
+      ],
+      "clip_frames": 128,
+      "data_units": 7,
+      "dataset": "virtual_kitti_2",
+      "first_global_index": 601,
+      "frame_count": 837,
+      "last_global_index": 607,
+      "source_id": "Scene20/overcast/Camera_0"
+    },
+    {
+      "archive_keys": [
+        "virtual-kitti-2/archives/vkitti_2.0.3_rgb.tar",
+        "virtual-kitti-2/archives/vkitti_2.0.3_classSegmentation.tar"
+      ],
+      "clip_frames": 128,
+      "data_units": 7,
+      "dataset": "virtual_kitti_2",
+      "first_global_index": 608,
+      "frame_count": 837,
+      "last_global_index": 614,
+      "source_id": "Scene20/overcast/Camera_1"
+    },
+    {
+      "archive_keys": [
+        "virtual-kitti-2/archives/vkitti_2.0.3_rgb.tar",
+        "virtual-kitti-2/archives/vkitti_2.0.3_classSegmentation.tar"
+      ],
+      "clip_frames": 128,
+      "data_units": 7,
+      "dataset": "virtual_kitti_2",
+      "first_global_index": 615,
+      "frame_count": 837,
+      "last_global_index": 621,
+      "source_id": "Scene20/rain/Camera_0"
+    },
+    {
+      "archive_keys": [
+        "virtual-kitti-2/archives/vkitti_2.0.3_rgb.tar",
+        "virtual-kitti-2/archives/vkitti_2.0.3_classSegmentation.tar"
+      ],
+      "clip_frames": 128,
+      "data_units": 7,
+      "dataset": "virtual_kitti_2",
+      "first_global_index": 622,
+      "frame_count": 837,
+      "last_global_index": 628,
+      "source_id": "Scene20/rain/Camera_1"
+    },
+    {
+      "archive_keys": [
+        "virtual-kitti-2/archives/vkitti_2.0.3_rgb.tar",
+        "virtual-kitti-2/archives/vkitti_2.0.3_classSegmentation.tar"
+      ],
+      "clip_frames": 128,
+      "data_units": 7,
+      "dataset": "virtual_kitti_2",
+      "first_global_index": 629,
+      "frame_count": 837,
+      "last_global_index": 635,
+      "source_id": "Scene20/sunset/Camera_0"
+    },
+    {
+      "archive_keys": [
+        "virtual-kitti-2/archives/vkitti_2.0.3_rgb.tar",
+        "virtual-kitti-2/archives/vkitti_2.0.3_classSegmentation.tar"
+      ],
+      "clip_frames": 128,
+      "data_units": 7,
+      "dataset": "virtual_kitti_2",
+      "first_global_index": 636,
+      "frame_count": 837,
+      "last_global_index": 642,
+      "source_id": "Scene20/sunset/Camera_1"
+    },
+    {
+      "archive_keys": [
+        "carla-lane-segmentation/archives/train__town01.tar.gz"
+      ],
+      "clip_frames": 128,
+      "data_units": 12,
+      "dataset": "carla_lane",
+      "first_global_index": 643,
+      "frame_count": 1500,
+      "last_global_index": 654,
+      "source_id": "town01_clearnoon"
+    },
+    {
+      "archive_keys": [
+        "carla-lane-segmentation/archives/train__town01.tar.gz"
+      ],
+      "clip_frames": 128,
+      "data_units": 12,
+      "dataset": "carla_lane",
+      "first_global_index": 655,
+      "frame_count": 1500,
+      "last_global_index": 666,
+      "source_id": "town01_clearsunset"
+    },
+    {
+      "archive_keys": [
+        "carla-lane-segmentation/archives/train__town01.tar.gz"
+      ],
+      "clip_frames": 128,
+      "data_units": 12,
+      "dataset": "carla_lane",
+      "first_global_index": 667,
+      "frame_count": 1500,
+      "last_global_index": 678,
+      "source_id": "town01_cloudynoon"
+    },
+    {
+      "archive_keys": [
+        "carla-lane-segmentation/archives/train__town01.tar.gz"
+      ],
+      "clip_frames": 128,
+      "data_units": 12,
+      "dataset": "carla_lane",
+      "first_global_index": 679,
+      "frame_count": 1500,
+      "last_global_index": 690,
+      "source_id": "town01_midrainnoon"
+    },
+    {
+      "archive_keys": [
+        "carla-lane-segmentation/archives/train__town01.tar.gz"
+      ],
+      "clip_frames": 128,
+      "data_units": 12,
+      "dataset": "carla_lane",
+      "first_global_index": 691,
+      "frame_count": 1500,
+      "last_global_index": 702,
+      "source_id": "town01_wetnoon"
+    },
+    {
+      "archive_keys": [
+        "carla-lane-segmentation/archives/train__town02.tar.gz"
+      ],
+      "clip_frames": 128,
+      "data_units": 12,
+      "dataset": "carla_lane",
+      "first_global_index": 703,
+      "frame_count": 1500,
+      "last_global_index": 714,
+      "source_id": "town02_clearnoon"
+    },
+    {
+      "archive_keys": [
+        "carla-lane-segmentation/archives/train__town02.tar.gz"
+      ],
+      "clip_frames": 128,
+      "data_units": 12,
+      "dataset": "carla_lane",
+      "first_global_index": 715,
+      "frame_count": 1500,
+      "last_global_index": 726,
+      "source_id": "town02_cloudynoon"
+    },
+    {
+      "archive_keys": [
+        "carla-lane-segmentation/archives/train__town02.tar.gz"
+      ],
+      "clip_frames": 128,
+      "data_units": 12,
+      "dataset": "carla_lane",
+      "first_global_index": 727,
+      "frame_count": 1500,
+      "last_global_index": 738,
+      "source_id": "town02_cloudysunset"
+    },
+    {
+      "archive_keys": [
+        "carla-lane-segmentation/archives/train__town02.tar.gz"
+      ],
+      "clip_frames": 128,
+      "data_units": 12,
+      "dataset": "carla_lane",
+      "first_global_index": 739,
+      "frame_count": 1500,
+      "last_global_index": 750,
+      "source_id": "town02_softrainnoon"
+    },
+    {
+      "archive_keys": [
+        "carla-lane-segmentation/archives/train__town02.tar.gz"
+      ],
+      "clip_frames": 128,
+      "data_units": 12,
+      "dataset": "carla_lane",
+      "first_global_index": 751,
+      "frame_count": 1500,
+      "last_global_index": 762,
+      "source_id": "town02_wetcloudynoon"
+    },
+    {
+      "archive_keys": [
+        "carla-lane-segmentation/archives/train__town03.tar.gz"
+      ],
+      "clip_frames": 128,
+      "data_units": 12,
+      "dataset": "carla_lane",
+      "first_global_index": 763,
+      "frame_count": 1500,
+      "last_global_index": 774,
+      "source_id": "town03_clearnoon"
+    },
+    {
+      "archive_keys": [
+        "carla-lane-segmentation/archives/train__town03.tar.gz"
+      ],
+      "clip_frames": 128,
+      "data_units": 12,
+      "dataset": "carla_lane",
+      "first_global_index": 775,
+      "frame_count": 1500,
+      "last_global_index": 786,
+      "source_id": "town03_clearsunset"
+    },
+    {
+      "archive_keys": [
+        "carla-lane-segmentation/archives/train__town03.tar.gz"
+      ],
+      "clip_frames": 128,
+      "data_units": 12,
+      "dataset": "carla_lane",
+      "first_global_index": 787,
+      "frame_count": 1500,
+      "last_global_index": 798,
+      "source_id": "town03_cloudynoon"
+    },
+    {
+      "archive_keys": [
+        "carla-lane-segmentation/archives/train__town03.tar.gz"
+      ],
+      "clip_frames": 128,
+      "data_units": 12,
+      "dataset": "carla_lane",
+      "first_global_index": 799,
+      "frame_count": 1500,
+      "last_global_index": 810,
+      "source_id": "town03_hardrainnoon"
+    },
+    {
+      "archive_keys": [
+        "carla-lane-segmentation/archives/train__town03.tar.gz"
+      ],
+      "clip_frames": 128,
+      "data_units": 12,
+      "dataset": "carla_lane",
+      "first_global_index": 811,
+      "frame_count": 1500,
+      "last_global_index": 822,
+      "source_id": "town03_wetnoon"
+    },
+    {
+      "archive_keys": [
+        "carla-lane-segmentation/archives/train__town04.tar.gz"
+      ],
+      "clip_frames": 128,
+      "data_units": 12,
+      "dataset": "carla_lane",
+      "first_global_index": 823,
+      "frame_count": 1500,
+      "last_global_index": 834,
+      "source_id": "town04_clearnoon"
+    },
+    {
+      "archive_keys": [
+        "carla-lane-segmentation/archives/train__town04.tar.gz"
+      ],
+      "clip_frames": 128,
+      "data_units": 12,
+      "dataset": "carla_lane",
+      "first_global_index": 835,
+      "frame_count": 1500,
+      "last_global_index": 846,
+      "source_id": "town04_midrainnoon"
+    },
+    {
+      "archive_keys": [
+        "carla-lane-segmentation/archives/train__town04.tar.gz"
+      ],
+      "clip_frames": 128,
+      "data_units": 12,
+      "dataset": "carla_lane",
+      "first_global_index": 847,
+      "frame_count": 1500,
+      "last_global_index": 858,
+      "source_id": "town04_wetcloudynoon"
+    },
+    {
+      "archive_keys": [
+        "carla-lane-segmentation/archives/train__town04.tar.gz"
+      ],
+      "clip_frames": 128,
+      "data_units": 12,
+      "dataset": "carla_lane",
+      "first_global_index": 859,
+      "frame_count": 1500,
+      "last_global_index": 870,
+      "source_id": "town04_wetnoon"
+    },
+    {
+      "archive_keys": [
+        "carla-lane-segmentation/archives/train__town04.tar.gz"
+      ],
+      "clip_frames": 128,
+      "data_units": 12,
+      "dataset": "carla_lane",
+      "first_global_index": 871,
+      "frame_count": 1500,
+      "last_global_index": 882,
+      "source_id": "town04_wetsunset"
+    },
+    {
+      "archive_keys": [
+        "carla-lane-segmentation/archives/eval__town05_eval.tar.gz"
+      ],
+      "clip_frames": 128,
+      "data_units": 4,
+      "dataset": "carla_lane",
+      "first_global_index": 883,
+      "frame_count": 500,
+      "last_global_index": 886,
+      "source_id": "town05_clearnoon"
+    },
+    {
+      "archive_keys": [
+        "carla-lane-segmentation/archives/eval__town05_eval.tar.gz"
+      ],
+      "clip_frames": 128,
+      "data_units": 4,
+      "dataset": "carla_lane",
+      "first_global_index": 887,
+      "frame_count": 500,
+      "last_global_index": 890,
+      "source_id": "town05_clearsunset"
+    },
+    {
+      "archive_keys": [
+        "carla-lane-segmentation/archives/eval__town05_eval.tar.gz"
+      ],
+      "clip_frames": 128,
+      "data_units": 4,
+      "dataset": "carla_lane",
+      "first_global_index": 891,
+      "frame_count": 500,
+      "last_global_index": 894,
+      "source_id": "town05_hardrainnoon"
+    },
+    {
+      "archive_keys": [
+        "carla-lane-segmentation/archives/train__town06.tar.gz"
+      ],
+      "clip_frames": 128,
+      "data_units": 12,
+      "dataset": "carla_lane",
+      "first_global_index": 895,
+      "frame_count": 1500,
+      "last_global_index": 906,
+      "source_id": "town06_clearnoon"
+    },
+    {
+      "archive_keys": [
+        "carla-lane-segmentation/archives/train__town06.tar.gz"
+      ],
+      "clip_frames": 128,
+      "data_units": 12,
+      "dataset": "carla_lane",
+      "first_global_index": 907,
+      "frame_count": 1500,
+      "last_global_index": 918,
+      "source_id": "town06_clearsunset"
+    },
+    {
+      "archive_keys": [
+        "carla-lane-segmentation/archives/train__town06.tar.gz"
+      ],
+      "clip_frames": 128,
+      "data_units": 12,
+      "dataset": "carla_lane",
+      "first_global_index": 919,
+      "frame_count": 1500,
+      "last_global_index": 930,
+      "source_id": "town06_cloudynoon"
+    },
+    {
+      "archive_keys": [
+        "carla-lane-segmentation/archives/train__town06.tar.gz"
+      ],
+      "clip_frames": 128,
+      "data_units": 12,
+      "dataset": "carla_lane",
+      "first_global_index": 931,
+      "frame_count": 1500,
+      "last_global_index": 942,
+      "source_id": "town06_hardrainnoon"
+    },
+    {
+      "archive_keys": [
+        "carla-lane-segmentation/archives/train__town06.tar.gz"
+      ],
+      "clip_frames": 128,
+      "data_units": 12,
+      "dataset": "carla_lane",
+      "first_global_index": 943,
+      "frame_count": 1500,
+      "last_global_index": 954,
+      "source_id": "town06_wetnoon"
+    },
+    {
+      "archive_keys": [
+        "carla-lane-segmentation/archives/train__town07.tar.gz"
+      ],
+      "clip_frames": 128,
+      "data_units": 12,
+      "dataset": "carla_lane",
+      "first_global_index": 955,
+      "frame_count": 1500,
+      "last_global_index": 966,
+      "source_id": "town07_clearnoon"
+    },
+    {
+      "archive_keys": [
+        "carla-lane-segmentation/archives/train__town07.tar.gz"
+      ],
+      "clip_frames": 128,
+      "data_units": 12,
+      "dataset": "carla_lane",
+      "first_global_index": 967,
+      "frame_count": 1500,
+      "last_global_index": 978,
+      "source_id": "town07_cloudynoon"
+    },
+    {
+      "archive_keys": [
+        "carla-lane-segmentation/archives/train__town07.tar.gz"
+      ],
+      "clip_frames": 128,
+      "data_units": 12,
+      "dataset": "carla_lane",
+      "first_global_index": 979,
+      "frame_count": 1500,
+      "last_global_index": 990,
+      "source_id": "town07_softrainnoon"
+    },
+    {
+      "archive_keys": [
+        "carla-lane-segmentation/archives/train__town07.tar.gz"
+      ],
+      "clip_frames": 128,
+      "data_units": 12,
+      "dataset": "carla_lane",
+      "first_global_index": 991,
+      "frame_count": 1500,
+      "last_global_index": 1002,
+      "source_id": "town07_wetcloudynoon"
+    },
+    {
+      "archive_keys": [
+        "carla-lane-segmentation/archives/train__town07.tar.gz"
+      ],
+      "clip_frames": 128,
+      "data_units": 12,
+      "dataset": "carla_lane",
+      "first_global_index": 1003,
+      "frame_count": 1500,
+      "last_global_index": 1014,
+      "source_id": "town07_wetnoon"
+    },
+    {
+      "archive_keys": [
+        "laia/archives/D001_Town04_R03_RGB_Central_ClearNoon.tar.gz",
+        "laia/archives/D001_Town04_R03_SS_Central.tar.gz"
+      ],
+      "clip_frames": 128,
+      "data_units": 35,
+      "dataset": "laia",
+      "first_global_index": 1015,
+      "frame_count": 4385,
+      "last_global_index": 1049,
+      "source_id": "D001_Town04_R03"
+    },
+    {
+      "archive_keys": [
+        "laia/archives/D001_Town10_R01_RGB_Central_ClearNoon.tar.gz",
+        "laia/archives/D001_Town10_R01_SS_Central.tar.gz"
+      ],
+      "clip_frames": 128,
+      "data_units": 52,
+      "dataset": "laia",
+      "first_global_index": 1050,
+      "frame_count": 6595,
+      "last_global_index": 1101,
+      "source_id": "D001_Town10_R01"
+    },
+    {
+      "archive_keys": [
+        "laia/archives/D002_Town04_R03_RGB_Central_ClearNoon.tar.gz",
+        "laia/archives/D002_Town04_R03_SS_Central.tar.gz"
+      ],
+      "clip_frames": 128,
+      "data_units": 79,
+      "dataset": "laia",
+      "first_global_index": 1102,
+      "frame_count": 10098,
+      "last_global_index": 1180,
+      "source_id": "D002_Town04_R03"
+    },
+    {
+      "archive_keys": [
+        "laia/archives/D003_Town01_R01_RGB_Central_ClearNoon.tar.gz",
+        "laia/archives/D003_Town01_R01_SS_Central.tar.gz"
+      ],
+      "clip_frames": 128,
+      "data_units": 136,
+      "dataset": "laia",
+      "first_global_index": 1181,
+      "frame_count": 17346,
+      "last_global_index": 1316,
+      "source_id": "D003_Town01_R01"
+    },
+    {
+      "archive_keys": [
+        "laia/archives/D003_Town04_R01_RGB_Central_ClearNoon.tar.gz",
+        "laia/archives/D003_Town04_R01_SS_Central.tar.gz"
+      ],
+      "clip_frames": 128,
+      "data_units": 63,
+      "dataset": "laia",
+      "first_global_index": 1317,
+      "frame_count": 8010,
+      "last_global_index": 1379,
+      "source_id": "D003_Town04_R01"
+    },
+    {
+      "archive_keys": [
+        "laia/archives/D003_Town06_R03_RGB_Central_ClearNoon.tar.gz",
+        "laia/archives/D003_Town06_R03_SS_Central.tar.gz"
+      ],
+      "clip_frames": 128,
+      "data_units": 64,
+      "dataset": "laia",
+      "first_global_index": 1380,
+      "frame_count": 8080,
+      "last_global_index": 1443,
+      "source_id": "D003_Town06_R03"
+    },
+    {
+      "archive_keys": [
+        "laia/archives/D003_Town10_R01_RGB_Central_ClearNoon.tar.gz",
+        "laia/archives/D003_Town10_R01_SS_Central.tar.gz"
+      ],
+      "clip_frames": 128,
+      "data_units": 70,
+      "dataset": "laia",
+      "first_global_index": 1444,
+      "frame_count": 8960,
+      "last_global_index": 1513,
+      "source_id": "D003_Town10_R01"
+    },
+    {
+      "archive_keys": [
+        "laia/archives/D004_Town01_R01_RGB_Central_ClearNoon.tar.gz",
+        "laia/archives/D004_Town01_R01_SS_Central.tar.gz"
+      ],
+      "clip_frames": 128,
+      "data_units": 150,
+      "dataset": "laia",
+      "first_global_index": 1514,
+      "frame_count": 19153,
+      "last_global_index": 1663,
+      "source_id": "D004_Town01_R01"
+    },
+    {
+      "archive_keys": [
+        "laia/archives/D004_Town04_R02_RGB_Central_ClearNoon.tar.gz",
+        "laia/archives/D004_Town04_R02_SS_Central.tar.gz"
+      ],
+      "clip_frames": 128,
+      "data_units": 68,
+      "dataset": "laia",
+      "first_global_index": 1664,
+      "frame_count": 8630,
+      "last_global_index": 1731,
+      "source_id": "D004_Town04_R02"
+    },
+    {
+      "archive_keys": [
+        "laia/archives/D004_Town10_R01_RGB_Central_ClearNoon.tar.gz",
+        "laia/archives/D004_Town10_R01_SS_Central.tar.gz"
+      ],
+      "clip_frames": 128,
+      "data_units": 49,
+      "dataset": "laia",
+      "first_global_index": 1732,
+      "frame_count": 6161,
+      "last_global_index": 1780,
+      "source_id": "D004_Town10_R01"
+    },
+    {
+      "archive_keys": [
+        "laia/archives/D005_Town01_R01_RGB_Central_ClearNoon.tar.gz",
+        "laia/archives/D005_Town01_R01_SS_Central.tar.gz"
+      ],
+      "clip_frames": 128,
+      "data_units": 116,
+      "dataset": "laia",
+      "first_global_index": 1781,
+      "frame_count": 14848,
+      "last_global_index": 1896,
+      "source_id": "D005_Town01_R01"
+    },
+    {
+      "archive_keys": [
+        "laia/archives/D005_Town04_R03_RGB_Central_ClearNoon.tar.gz",
+        "laia/archives/D005_Town04_R03_SS_Central.tar.gz"
+      ],
+      "clip_frames": 128,
+      "data_units": 56,
+      "dataset": "laia",
+      "first_global_index": 1897,
+      "frame_count": 7048,
+      "last_global_index": 1952,
+      "source_id": "D005_Town04_R03"
+    },
+    {
+      "archive_keys": [
+        "laia/archives/D005_Town06_R02_RGB_Central_ClearNoon.tar.gz",
+        "laia/archives/D005_Town06_R02_SS_Central.tar.gz"
+      ],
+      "clip_frames": 128,
+      "data_units": 63,
+      "dataset": "laia",
+      "first_global_index": 1953,
+      "frame_count": 7977,
+      "last_global_index": 2015,
+      "source_id": "D005_Town06_R02"
+    },
+    {
+      "archive_keys": [
+        "laia/archives/D006_Town01_R01_RGB_Central_ClearNoon.tar.gz",
+        "laia/archives/D006_Town01_R01_SS_Central.tar.gz"
+      ],
+      "clip_frames": 128,
+      "data_units": 123,
+      "dataset": "laia",
+      "first_global_index": 2016,
+      "frame_count": 15650,
+      "last_global_index": 2138,
+      "source_id": "D006_Town01_R01"
+    },
+    {
+      "archive_keys": [
+        "laia/archives/D006_Town04_R03_RGB_Central_ClearNoon.tar.gz",
+        "laia/archives/D006_Town04_R03_SS_Central.tar.gz"
+      ],
+      "clip_frames": 128,
+      "data_units": 28,
+      "dataset": "laia",
+      "first_global_index": 2139,
+      "frame_count": 3460,
+      "last_global_index": 2166,
+      "source_id": "D006_Town04_R03"
+    },
+    {
+      "archive_keys": [
+        "laia/archives/D006_Town06_R02_RGB_Central_ClearNoon.tar.gz",
+        "laia/archives/D006_Town06_R02_SS_Central.tar.gz"
+      ],
+      "clip_frames": 128,
+      "data_units": 39,
+      "dataset": "laia",
+      "first_global_index": 2167,
+      "frame_count": 4905,
+      "last_global_index": 2205,
+      "source_id": "D006_Town06_R02"
+    },
+    {
+      "archive_keys": [
+        "laia/archives/D007_Town01_R01_RGB_Central_ClearNoon.tar.gz",
+        "laia/archives/D007_Town01_R01_SS_Central.tar.gz"
+      ],
+      "clip_frames": 128,
+      "data_units": 144,
+      "dataset": "laia",
+      "first_global_index": 2206,
+      "frame_count": 18421,
+      "last_global_index": 2349,
+      "source_id": "D007_Town01_R01"
+    },
+    {
+      "archive_keys": [
+        "laia/archives/D007_Town04_R01_RGB_Central_ClearNoon.tar.gz",
+        "laia/archives/D007_Town04_R01_SS_Central.tar.gz"
+      ],
+      "clip_frames": 128,
+      "data_units": 63,
+      "dataset": "laia",
+      "first_global_index": 2350,
+      "frame_count": 7980,
+      "last_global_index": 2412,
+      "source_id": "D007_Town04_R01"
+    },
+    {
+      "archive_keys": [
+        "laia/archives/D007_Town06_R02_RGB_Central_ClearNoon.tar.gz",
+        "laia/archives/D007_Town06_R02_SS_Central.tar.gz"
+      ],
+      "clip_frames": 128,
+      "data_units": 62,
+      "dataset": "laia",
+      "first_global_index": 2413,
+      "frame_count": 7840,
+      "last_global_index": 2474,
+      "source_id": "D007_Town06_R02"
+    },
+    {
+      "archive_keys": [
+        "laia/archives/D008_Town01_R01_RGB_Central_ClearNoon.tar.gz",
+        "laia/archives/D008_Town01_R01_SS_Central.tar.gz"
+      ],
+      "clip_frames": 128,
+      "data_units": 145,
+      "dataset": "laia",
+      "first_global_index": 2475,
+      "frame_count": 18494,
+      "last_global_index": 2619,
+      "source_id": "D008_Town01_R01"
+    },
+    {
+      "archive_keys": [
+        "laia/archives/D008_Town04_R03_RGB_Central_ClearNoon.tar.gz",
+        "laia/archives/D008_Town04_R03_SS_Central.tar.gz"
+      ],
+      "clip_frames": 128,
+      "data_units": 41,
+      "dataset": "laia",
+      "first_global_index": 2620,
+      "frame_count": 5176,
+      "last_global_index": 2660,
+      "source_id": "D008_Town04_R03"
+    },
+    {
+      "archive_keys": [
+        "laia/archives/D008_Town06_R03_RGB_Central_ClearNoon.tar.gz",
+        "laia/archives/D008_Town06_R03_SS_Central.tar.gz"
+      ],
+      "clip_frames": 128,
+      "data_units": 68,
+      "dataset": "laia",
+      "first_global_index": 2661,
+      "frame_count": 8595,
+      "last_global_index": 2728,
+      "source_id": "D008_Town06_R03"
+    },
+    {
+      "archive_keys": [
+        "laia/archives/D008_Town10_R01_RGB_Central_ClearNoon.tar.gz",
+        "laia/archives/D008_Town10_R01_SS_Central.tar.gz"
+      ],
+      "clip_frames": 128,
+      "data_units": 53,
+      "dataset": "laia",
+      "first_global_index": 2729,
+      "frame_count": 6750,
+      "last_global_index": 2781,
+      "source_id": "D008_Town10_R01"
+    },
+    {
+      "archive_keys": [
+        "laia/archives/D009_Town01_R01_RGB_Central_ClearNoon.tar.gz",
+        "laia/archives/D009_Town01_R01_SS_Central.tar.gz"
+      ],
+      "clip_frames": 128,
+      "data_units": 132,
+      "dataset": "laia",
+      "first_global_index": 2782,
+      "frame_count": 16867,
+      "last_global_index": 2913,
+      "source_id": "D009_Town01_R01"
+    },
+    {
+      "archive_keys": [
+        "laia/archives/D009_Town04_R01_RGB_Central_ClearNoon.tar.gz",
+        "laia/archives/D009_Town04_R01_SS_Central.tar.gz"
+      ],
+      "clip_frames": 128,
+      "data_units": 25,
+      "dataset": "laia",
+      "first_global_index": 2914,
+      "frame_count": 3116,
+      "last_global_index": 2938,
+      "source_id": "D009_Town04_R01"
+    },
+    {
+      "archive_keys": [
+        "laia/archives/D009_Town10_R01_RGB_Central_ClearNoon.tar.gz",
+        "laia/archives/D009_Town10_R01_SS_Central.tar.gz"
+      ],
+      "clip_frames": 128,
+      "data_units": 69,
+      "dataset": "laia",
+      "first_global_index": 2939,
+      "frame_count": 8819,
+      "last_global_index": 3007,
+      "source_id": "D009_Town10_R01"
+    },
+    {
+      "archive_keys": [
+        "laia/archives/D010_Town01_R01_RGB_Central_ClearNoon.tar.gz",
+        "laia/archives/D010_Town01_R01_SS_Central.tar.gz"
+      ],
+      "clip_frames": 128,
+      "data_units": 144,
+      "dataset": "laia",
+      "first_global_index": 3008,
+      "frame_count": 18307,
+      "last_global_index": 3151,
+      "source_id": "D010_Town01_R01"
+    },
+    {
+      "archive_keys": [
+        "laia/archives/D010_Town04_R02_RGB_Central_ClearNoon.tar.gz",
+        "laia/archives/D010_Town04_R02_SS_Central.tar.gz"
+      ],
+      "clip_frames": 128,
+      "data_units": 52,
+      "dataset": "laia",
+      "first_global_index": 3152,
+      "frame_count": 6549,
+      "last_global_index": 3203,
+      "source_id": "D010_Town04_R02"
+    },
+    {
+      "archive_keys": [
+        "laia/archives/D010_Town10_R01_RGB_Central_ClearNoon.tar.gz",
+        "laia/archives/D010_Town10_R01_SS_Central.tar.gz"
+      ],
+      "clip_frames": 128,
+      "data_units": 63,
+      "dataset": "laia",
+      "first_global_index": 3204,
+      "frame_count": 8022,
+      "last_global_index": 3266,
+      "source_id": "D010_Town10_R01"
+    },
+    {
+      "archive_keys": [
+        "laia/archives/D011_Town01_R01_RGB_Central_ClearNoon.tar.gz",
+        "laia/archives/D011_Town01_R01_SS_Central.tar.gz"
+      ],
+      "clip_frames": 128,
+      "data_units": 126,
+      "dataset": "laia",
+      "first_global_index": 3267,
+      "frame_count": 16033,
+      "last_global_index": 3392,
+      "source_id": "D011_Town01_R01"
+    },
+    {
+      "archive_keys": [
+        "laia/archives/D011_Town04_R01_RGB_Central_ClearNoon.tar.gz",
+        "laia/archives/D011_Town04_R01_SS_Central.tar.gz"
+      ],
+      "clip_frames": 128,
+      "data_units": 38,
+      "dataset": "laia",
+      "first_global_index": 3393,
+      "frame_count": 4843,
+      "last_global_index": 3430,
+      "source_id": "D011_Town04_R01"
+    },
+    {
+      "archive_keys": [
+        "laia/archives/D011_Town06_R01_RGB_Central_ClearNoon.tar.gz",
+        "laia/archives/D011_Town06_R01_SS_Central.tar.gz"
+      ],
+      "clip_frames": 128,
+      "data_units": 20,
+      "dataset": "laia",
+      "first_global_index": 3431,
+      "frame_count": 2522,
+      "last_global_index": 3450,
+      "source_id": "D011_Town06_R01"
+    },
+    {
+      "archive_keys": [
+        "laia/archives/D011_Town10_R01_RGB_Central_ClearNoon.tar.gz",
+        "laia/archives/D011_Town10_R01_SS_Central.tar.gz"
+      ],
+      "clip_frames": 128,
+      "data_units": 45,
+      "dataset": "laia",
+      "first_global_index": 3451,
+      "frame_count": 5663,
+      "last_global_index": 3495,
+      "source_id": "D011_Town10_R01"
+    },
+    {
+      "archive_keys": [
+        "laia/archives/D012_Town01_R01_RGB_Central_ClearNoon.tar.gz",
+        "laia/archives/D012_Town01_R01_SS_Central.tar.gz"
+      ],
+      "clip_frames": 128,
+      "data_units": 172,
+      "dataset": "laia",
+      "first_global_index": 3496,
+      "frame_count": 21939,
+      "last_global_index": 3667,
+      "source_id": "D012_Town01_R01"
+    },
+    {
+      "archive_keys": [
+        "laia/archives/D012_Town04_R02_RGB_Central_ClearNoon.tar.gz",
+        "laia/archives/D012_Town04_R02_SS_Central.tar.gz"
+      ],
+      "clip_frames": 128,
+      "data_units": 85,
+      "dataset": "laia",
+      "first_global_index": 3668,
+      "frame_count": 10872,
+      "last_global_index": 3752,
+      "source_id": "D012_Town04_R02"
+    },
+    {
+      "archive_keys": [
+        "laia/archives/D012_Town06_R02_RGB_Central_ClearNoon.tar.gz",
+        "laia/archives/D012_Town06_R02_SS_Central.tar.gz"
+      ],
+      "clip_frames": 128,
+      "data_units": 80,
+      "dataset": "laia",
+      "first_global_index": 3753,
+      "frame_count": 10236,
+      "last_global_index": 3832,
+      "source_id": "D012_Town06_R02"
+    },
+    {
+      "archive_keys": [
+        "laia/archives/D013_Town01_R01_RGB_Central_ClearNoon.tar.gz",
+        "laia/archives/D013_Town01_R01_SS_Central.tar.gz"
+      ],
+      "clip_frames": 128,
+      "data_units": 125,
+      "dataset": "laia",
+      "first_global_index": 3833,
+      "frame_count": 15930,
+      "last_global_index": 3957,
+      "source_id": "D013_Town01_R01"
+    },
+    {
+      "archive_keys": [
+        "laia/archives/D013_Town06_R01_RGB_Central_ClearNoon.tar.gz",
+        "laia/archives/D013_Town06_R01_SS_Central.tar.gz"
+      ],
+      "clip_frames": 128,
+      "data_units": 30,
+      "dataset": "laia",
+      "first_global_index": 3958,
+      "frame_count": 3723,
+      "last_global_index": 3987,
+      "source_id": "D013_Town06_R01"
+    },
+    {
+      "archive_keys": [
+        "laia/archives/D013_Town10_R01_RGB_Central_ClearNoon.tar.gz",
+        "laia/archives/D013_Town10_R01_SS_Central.tar.gz"
+      ],
+      "clip_frames": 128,
+      "data_units": 52,
+      "dataset": "laia",
+      "first_global_index": 3988,
+      "frame_count": 6592,
+      "last_global_index": 4039,
+      "source_id": "D013_Town10_R01"
+    },
+    {
+      "archive_keys": [
+        "laia/archives/D014_Town01_R01_RGB_Central_ClearNoon.tar.gz",
+        "laia/archives/D014_Town01_R01_SS_Central.tar.gz"
+      ],
+      "clip_frames": 128,
+      "data_units": 152,
+      "dataset": "laia",
+      "first_global_index": 4040,
+      "frame_count": 19444,
+      "last_global_index": 4191,
+      "source_id": "D014_Town01_R01"
+    },
+    {
+      "archive_keys": [
+        "laia/archives/D014_Town04_R03_RGB_Central_ClearNoon.tar.gz",
+        "laia/archives/D014_Town04_R03_SS_Central.tar.gz"
+      ],
+      "clip_frames": 128,
+      "data_units": 54,
+      "dataset": "laia",
+      "first_global_index": 4192,
+      "frame_count": 6786,
+      "last_global_index": 4245,
+      "source_id": "D014_Town04_R03"
+    },
+    {
+      "archive_keys": [
+        "laia/archives/D014_Town06_R03_RGB_Central_ClearNoon.tar.gz",
+        "laia/archives/D014_Town06_R03_SS_Central.tar.gz"
+      ],
+      "clip_frames": 128,
+      "data_units": 65,
+      "dataset": "laia",
+      "first_global_index": 4246,
+      "frame_count": 8241,
+      "last_global_index": 4310,
+      "source_id": "D014_Town06_R03"
+    },
+    {
+      "archive_keys": [
+        "laia/archives/D014_Town10_R01_RGB_Central_ClearNoon.tar.gz",
+        "laia/archives/D014_Town10_R01_SS_Central.tar.gz"
+      ],
+      "clip_frames": 128,
+      "data_units": 88,
+      "dataset": "laia",
+      "first_global_index": 4311,
+      "frame_count": 11245,
+      "last_global_index": 4398,
+      "source_id": "D014_Town10_R01"
+    },
+    {
+      "archive_keys": [
+        "laia/archives/D015_Town04_R03_RGB_Central_ClearNoon.tar.gz",
+        "laia/archives/D015_Town04_R03_SS_Central.tar.gz"
+      ],
+      "clip_frames": 128,
+      "data_units": 45,
+      "dataset": "laia",
+      "first_global_index": 4399,
+      "frame_count": 5639,
+      "last_global_index": 4443,
+      "source_id": "D015_Town04_R03"
+    },
+    {
+      "archive_keys": [
+        "laia/archives/D015_Town06_R01_RGB_Central_ClearNoon.tar.gz",
+        "laia/archives/D015_Town06_R01_SS_Central.tar.gz"
+      ],
+      "clip_frames": 128,
+      "data_units": 21,
+      "dataset": "laia",
+      "first_global_index": 4444,
+      "frame_count": 2575,
+      "last_global_index": 4464,
+      "source_id": "D015_Town06_R01"
+    },
+    {
+      "archive_keys": [
+        "laia/archives/D015_Town10_R01_RGB_Central_ClearNoon.tar.gz",
+        "laia/archives/D015_Town10_R01_SS_Central.tar.gz"
+      ],
+      "clip_frames": 128,
+      "data_units": 61,
+      "dataset": "laia",
+      "first_global_index": 4465,
+      "frame_count": 7776,
+      "last_global_index": 4525,
+      "source_id": "D015_Town10_R01"
+    },
+    {
+      "archive_keys": [
+        "laia/archives/D016_Town01_R01_RGB_Central_ClearNoon.tar.gz",
+        "laia/archives/D016_Town01_R01_SS_Central.tar.gz"
+      ],
+      "clip_frames": 128,
+      "data_units": 101,
+      "dataset": "laia",
+      "first_global_index": 4526,
+      "frame_count": 12910,
+      "last_global_index": 4626,
+      "source_id": "D016_Town01_R01"
+    },
+    {
+      "archive_keys": [
+        "laia/archives/D017_Town01_R01_RGB_Central_ClearNoon.tar.gz",
+        "laia/archives/D017_Town01_R01_SS_Central.tar.gz"
+      ],
+      "clip_frames": 128,
+      "data_units": 160,
+      "dataset": "laia",
+      "first_global_index": 4627,
+      "frame_count": 20455,
+      "last_global_index": 4786,
+      "source_id": "D017_Town01_R01"
+    },
+    {
+      "archive_keys": [
+        "laia/archives/D017_Town04_R03_RGB_Central_ClearNoon.tar.gz",
+        "laia/archives/D017_Town04_R03_SS_Central.tar.gz"
+      ],
+      "clip_frames": 128,
+      "data_units": 53,
+      "dataset": "laia",
+      "first_global_index": 4787,
+      "frame_count": 6736,
+      "last_global_index": 4839,
+      "source_id": "D017_Town04_R03"
+    },
+    {
+      "archive_keys": [
+        "laia/archives/D017_Town06_R03_RGB_Central_ClearNoon.tar.gz",
+        "laia/archives/D017_Town06_R03_SS_Central.tar.gz"
+      ],
+      "clip_frames": 128,
+      "data_units": 53,
+      "dataset": "laia",
+      "first_global_index": 4840,
+      "frame_count": 6675,
+      "last_global_index": 4892,
+      "source_id": "D017_Town06_R03"
+    },
+    {
+      "archive_keys": [
+        "laia/archives/D017_Town10_R01_RGB_Central_ClearNoon.tar.gz",
+        "laia/archives/D017_Town10_R01_SS_Central.tar.gz"
+      ],
+      "clip_frames": 128,
+      "data_units": 61,
+      "dataset": "laia",
+      "first_global_index": 4893,
+      "frame_count": 7685,
+      "last_global_index": 4953,
+      "source_id": "D017_Town10_R01"
+    },
+    {
+      "archive_keys": [
+        "laia/archives/D018_Town04_R03_RGB_Central_ClearNoon.tar.gz",
+        "laia/archives/D018_Town04_R03_SS_Central.tar.gz"
+      ],
+      "clip_frames": 128,
+      "data_units": 52,
+      "dataset": "laia",
+      "first_global_index": 4954,
+      "frame_count": 6541,
+      "last_global_index": 5005,
+      "source_id": "D018_Town04_R03"
+    },
+    {
+      "archive_keys": [
+        "laia/archives/D018_Town10_R01_RGB_Central_ClearNoon.tar.gz",
+        "laia/archives/D018_Town10_R01_SS_Central.tar.gz"
+      ],
+      "clip_frames": 128,
+      "data_units": 62,
+      "dataset": "laia",
+      "first_global_index": 5006,
+      "frame_count": 7867,
+      "last_global_index": 5067,
+      "source_id": "D018_Town10_R01"
+    },
+    {
+      "archive_keys": [
+        "laia/archives/D019_Town01_R01_RGB_Central_ClearNoon.tar.gz",
+        "laia/archives/D019_Town01_R01_SS_Central.tar.gz"
+      ],
+      "clip_frames": 128,
+      "data_units": 144,
+      "dataset": "laia",
+      "first_global_index": 5068,
+      "frame_count": 18428,
+      "last_global_index": 5211,
+      "source_id": "D019_Town01_R01"
+    },
+    {
+      "archive_keys": [
+        "laia/archives/D019_Town04_R03_RGB_Central_ClearNoon.tar.gz",
+        "laia/archives/D019_Town04_R03_SS_Central.tar.gz"
+      ],
+      "clip_frames": 128,
+      "data_units": 42,
+      "dataset": "laia",
+      "first_global_index": 5212,
+      "frame_count": 5374,
+      "last_global_index": 5253,
+      "source_id": "D019_Town04_R03"
+    },
+    {
+      "archive_keys": [
+        "laia/archives/D019_Town06_R02_RGB_Central_ClearNoon.tar.gz",
+        "laia/archives/D019_Town06_R02_SS_Central.tar.gz"
+      ],
+      "clip_frames": 128,
+      "data_units": 53,
+      "dataset": "laia",
+      "first_global_index": 5254,
+      "frame_count": 6661,
+      "last_global_index": 5306,
+      "source_id": "D019_Town06_R02"
+    },
+    {
+      "archive_keys": [
+        "laia/archives/D020_Town01_R01_RGB_Central_ClearNoon.tar.gz",
+        "laia/archives/D020_Town01_R01_SS_Central.tar.gz"
+      ],
+      "clip_frames": 128,
+      "data_units": 188,
+      "dataset": "laia",
+      "first_global_index": 5307,
+      "frame_count": 24025,
+      "last_global_index": 5494,
+      "source_id": "D020_Town01_R01"
+    },
+    {
+      "archive_keys": [
+        "laia/archives/D020_Town06_R02_RGB_Central_ClearNoon.tar.gz",
+        "laia/archives/D020_Town06_R02_SS_Central.tar.gz"
+      ],
+      "clip_frames": 128,
+      "data_units": 82,
+      "dataset": "laia",
+      "first_global_index": 5495,
+      "frame_count": 10491,
+      "last_global_index": 5576,
+      "source_id": "D020_Town06_R02"
+    },
+    {
+      "archive_keys": [
+        "laia/archives/D020_Town10_R01_RGB_Central_ClearNoon.tar.gz",
+        "laia/archives/D020_Town10_R01_SS_Central.tar.gz"
+      ],
+      "clip_frames": 128,
+      "data_units": 63,
+      "dataset": "laia",
+      "first_global_index": 5577,
+      "frame_count": 7973,
+      "last_global_index": 5639,
+      "source_id": "D020_Town10_R01"
+    },
+    {
+      "archive_keys": [
+        "laia/archives/D021_Town01_R01_RGB_Central_ClearNoon.tar.gz",
+        "laia/archives/D021_Town01_R01_SS_Central.tar.gz"
+      ],
+      "clip_frames": 128,
+      "data_units": 161,
+      "dataset": "laia",
+      "first_global_index": 5640,
+      "frame_count": 20482,
+      "last_global_index": 5800,
+      "source_id": "D021_Town01_R01"
+    },
+    {
+      "archive_keys": [
+        "laia/archives/D021_Town04_R02_RGB_Central_ClearNoon.tar.gz",
+        "laia/archives/D021_Town04_R02_SS_Central.tar.gz"
+      ],
+      "clip_frames": 128,
+      "data_units": 77,
+      "dataset": "laia",
+      "first_global_index": 5801,
+      "frame_count": 9740,
+      "last_global_index": 5877,
+      "source_id": "D021_Town04_R02"
+    },
+    {
+      "archive_keys": [
+        "laia/archives/D021_Town06_R01_RGB_Central_ClearNoon.tar.gz",
+        "laia/archives/D021_Town06_R01_SS_Central.tar.gz"
+      ],
+      "clip_frames": 128,
+      "data_units": 23,
+      "dataset": "laia",
+      "first_global_index": 5878,
+      "frame_count": 2885,
+      "last_global_index": 5900,
+      "source_id": "D021_Town06_R01"
+    },
+    {
+      "archive_keys": [
+        "laia/archives/D022_Town01_R01_RGB_Central_ClearNoon.tar.gz",
+        "laia/archives/D022_Town01_R01_SS_Central.tar.gz"
+      ],
+      "clip_frames": 128,
+      "data_units": 133,
+      "dataset": "laia",
+      "first_global_index": 5901,
+      "frame_count": 17015,
+      "last_global_index": 6033,
+      "source_id": "D022_Town01_R01"
+    },
+    {
+      "archive_keys": [
+        "laia/archives/D022_Town04_R03_RGB_Central_ClearNoon.tar.gz",
+        "laia/archives/D022_Town04_R03_SS_Central.tar.gz"
+      ],
+      "clip_frames": 128,
+      "data_units": 64,
+      "dataset": "laia",
+      "first_global_index": 6034,
+      "frame_count": 8065,
+      "last_global_index": 6097,
+      "source_id": "D022_Town04_R03"
+    },
+    {
+      "archive_keys": [
+        "laia/archives/D022_Town06_R02_RGB_Central_ClearNoon.tar.gz",
+        "laia/archives/D022_Town06_R02_SS_Central.tar.gz"
+      ],
+      "clip_frames": 128,
+      "data_units": 43,
+      "dataset": "laia",
+      "first_global_index": 6098,
+      "frame_count": 5439,
+      "last_global_index": 6140,
+      "source_id": "D022_Town06_R02"
+    },
+    {
+      "archive_keys": [
+        "laia/archives/D023_Town01_R01_RGB_Central_ClearNoon.tar.gz",
+        "laia/archives/D023_Town01_R01_SS_Central.tar.gz"
+      ],
+      "clip_frames": 128,
+      "data_units": 140,
+      "dataset": "laia",
+      "first_global_index": 6141,
+      "frame_count": 17821,
+      "last_global_index": 6280,
+      "source_id": "D023_Town01_R01"
+    },
+    {
+      "archive_keys": [
+        "laia/archives/D023_Town10_R01_RGB_Central_ClearNoon.tar.gz",
+        "laia/archives/D023_Town10_R01_SS_Central.tar.gz"
+      ],
+      "clip_frames": 128,
+      "data_units": 69,
+      "dataset": "laia",
+      "first_global_index": 6281,
+      "frame_count": 8756,
+      "last_global_index": 6349,
+      "source_id": "D023_Town10_R01"
+    },
+    {
+      "archive_keys": [
+        "laia/archives/D024_Town01_R01_RGB_Central_ClearNoon.tar.gz",
+        "laia/archives/D024_Town01_R01_SS_Central.tar.gz"
+      ],
+      "clip_frames": 128,
+      "data_units": 142,
+      "dataset": "laia",
+      "first_global_index": 6350,
+      "frame_count": 18104,
+      "last_global_index": 6491,
+      "source_id": "D024_Town01_R01"
+    },
+    {
+      "archive_keys": [
+        "laia/archives/D024_Town04_R01_RGB_Central_ClearNoon.tar.gz",
+        "laia/archives/D024_Town04_R01_SS_Central.tar.gz"
+      ],
+      "clip_frames": 128,
+      "data_units": 39,
+      "dataset": "laia",
+      "first_global_index": 6492,
+      "frame_count": 4968,
+      "last_global_index": 6530,
+      "source_id": "D024_Town04_R01"
+    },
+    {
+      "archive_keys": [
+        "laia/archives/D024_Town06_R01_RGB_Central_ClearNoon.tar.gz",
+        "laia/archives/D024_Town06_R01_SS_Central.tar.gz"
+      ],
+      "clip_frames": 128,
+      "data_units": 24,
+      "dataset": "laia",
+      "first_global_index": 6531,
+      "frame_count": 2968,
+      "last_global_index": 6554,
+      "source_id": "D024_Town06_R01"
+    },
+    {
+      "archive_keys": [
+        "laia/archives/D024_Town10_R01_RGB_Central_ClearNoon.tar.gz",
+        "laia/archives/D024_Town10_R01_SS_Central.tar.gz"
+      ],
+      "clip_frames": 128,
+      "data_units": 62,
+      "dataset": "laia",
+      "first_global_index": 6555,
+      "frame_count": 7819,
+      "last_global_index": 6616,
+      "source_id": "D024_Town10_R01"
+    },
+    {
+      "archive_keys": [
+        "laia/archives/D025_Town01_R01_RGB_Central_ClearNoon.tar.gz",
+        "laia/archives/D025_Town01_R01_SS_Central.tar.gz"
+      ],
+      "clip_frames": 128,
+      "data_units": 134,
+      "dataset": "laia",
+      "first_global_index": 6617,
+      "frame_count": 17026,
+      "last_global_index": 6750,
+      "source_id": "D025_Town01_R01"
+    },
+    {
+      "archive_keys": [
+        "laia/archives/D025_Town04_R02_RGB_Central_ClearNoon.tar.gz",
+        "laia/archives/D025_Town04_R02_SS_Central.tar.gz"
+      ],
+      "clip_frames": 128,
+      "data_units": 87,
+      "dataset": "laia",
+      "first_global_index": 6751,
+      "frame_count": 11056,
+      "last_global_index": 6837,
+      "source_id": "D025_Town04_R02"
+    },
+    {
+      "archive_keys": [
+        "laia/archives/D025_Town06_R01_RGB_Central_ClearNoon.tar.gz",
+        "laia/archives/D025_Town06_R01_SS_Central.tar.gz"
+      ],
+      "clip_frames": 128,
+      "data_units": 22,
+      "dataset": "laia",
+      "first_global_index": 6838,
+      "frame_count": 2742,
+      "last_global_index": 6859,
+      "source_id": "D025_Town06_R01"
+    },
+    {
+      "archive_keys": [
+        "laia/archives/D025_Town10_R01_RGB_Central_ClearNoon.tar.gz",
+        "laia/archives/D025_Town10_R01_SS_Central.tar.gz"
+      ],
+      "clip_frames": 128,
+      "data_units": 62,
+      "dataset": "laia",
+      "first_global_index": 6860,
+      "frame_count": 7817,
+      "last_global_index": 6921,
+      "source_id": "D025_Town10_R01"
+    },
+    {
+      "archive_keys": [
+        "laia/archives/D026_Town01_R01_RGB_Central_ClearNoon.tar.gz",
+        "laia/archives/D026_Town01_R01_SS_Central.tar.gz"
+      ],
+      "clip_frames": 128,
+      "data_units": 161,
+      "dataset": "laia",
+      "first_global_index": 6922,
+      "frame_count": 20558,
+      "last_global_index": 7082,
+      "source_id": "D026_Town01_R01"
+    },
+    {
+      "archive_keys": [
+        "laia/archives/D026_Town04_R02_RGB_Central_ClearNoon.tar.gz",
+        "laia/archives/D026_Town04_R02_SS_Central.tar.gz"
+      ],
+      "clip_frames": 128,
+      "data_units": 79,
+      "dataset": "laia",
+      "first_global_index": 7083,
+      "frame_count": 9994,
+      "last_global_index": 7161,
+      "source_id": "D026_Town04_R02"
+    },
+    {
+      "archive_keys": [
+        "laia/archives/D026_Town10_R01_RGB_Central_ClearNoon.tar.gz",
+        "laia/archives/D026_Town10_R01_SS_Central.tar.gz"
+      ],
+      "clip_frames": 128,
+      "data_units": 61,
+      "dataset": "laia",
+      "first_global_index": 7162,
+      "frame_count": 7764,
+      "last_global_index": 7222,
+      "source_id": "D026_Town10_R01"
+    },
+    {
+      "archive_keys": [
+        "laia/archives/D027_Town01_R01_RGB_Central_ClearNoon.tar.gz",
+        "laia/archives/D027_Town01_R01_SS_Central.tar.gz"
+      ],
+      "clip_frames": 128,
+      "data_units": 90,
+      "dataset": "laia",
+      "first_global_index": 7223,
+      "frame_count": 11476,
+      "last_global_index": 7312,
+      "source_id": "D027_Town01_R01"
+    },
+    {
+      "archive_keys": [
+        "laia/archives/D028_Town04_R01_RGB_Central_ClearNoon.tar.gz",
+        "laia/archives/D028_Town04_R01_SS_Central.tar.gz"
+      ],
+      "clip_frames": 128,
+      "data_units": 36,
+      "dataset": "laia",
+      "first_global_index": 7313,
+      "frame_count": 4492,
+      "last_global_index": 7348,
+      "source_id": "D028_Town04_R01"
+    },
+    {
+      "archive_keys": [
+        "laia/archives/D028_Town06_R01_RGB_Central_ClearNoon.tar.gz",
+        "laia/archives/D028_Town06_R01_SS_Central.tar.gz"
+      ],
+      "clip_frames": 128,
+      "data_units": 21,
+      "dataset": "laia",
+      "first_global_index": 7349,
+      "frame_count": 2626,
+      "last_global_index": 7369,
+      "source_id": "D028_Town06_R01"
+    },
+    {
+      "archive_keys": [
+        "laia/archives/D028_Town10_R01_RGB_Central_ClearNoon.tar.gz",
+        "laia/archives/D028_Town10_R01_SS_Central.tar.gz"
+      ],
+      "clip_frames": 128,
+      "data_units": 52,
+      "dataset": "laia",
+      "first_global_index": 7370,
+      "frame_count": 6541,
+      "last_global_index": 7421,
+      "source_id": "D028_Town10_R01"
+    },
+    {
+      "archive_keys": [
+        "laia/archives/D029_Town01_R01_RGB_Central_ClearNoon.tar.gz",
+        "laia/archives/D029_Town01_R01_SS_Central.tar.gz"
+      ],
+      "clip_frames": 128,
+      "data_units": 126,
+      "dataset": "laia",
+      "first_global_index": 7422,
+      "frame_count": 16082,
+      "last_global_index": 7547,
+      "source_id": "D029_Town01_R01"
+    },
+    {
+      "archive_keys": [
+        "laia/archives/D029_Town04_R01_RGB_Central_ClearNoon.tar.gz",
+        "laia/archives/D029_Town04_R01_SS_Central.tar.gz"
+      ],
+      "clip_frames": 128,
+      "data_units": 41,
+      "dataset": "laia",
+      "first_global_index": 7548,
+      "frame_count": 5127,
+      "last_global_index": 7588,
+      "source_id": "D029_Town04_R01"
+    },
+    {
+      "archive_keys": [
+        "laia/archives/D029_Town06_R02_RGB_Central_ClearNoon.tar.gz",
+        "laia/archives/D029_Town06_R02_SS_Central.tar.gz"
+      ],
+      "clip_frames": 128,
+      "data_units": 80,
+      "dataset": "laia",
+      "first_global_index": 7589,
+      "frame_count": 10226,
+      "last_global_index": 7668,
+      "source_id": "D029_Town06_R02"
+    },
+    {
+      "archive_keys": [
+        "laia/archives/D030_Town01_R01_RGB_Central_ClearNoon.tar.gz",
+        "laia/archives/D030_Town01_R01_SS_Central.tar.gz"
+      ],
+      "clip_frames": 128,
+      "data_units": 135,
+      "dataset": "laia",
+      "first_global_index": 7669,
+      "frame_count": 17162,
+      "last_global_index": 7803,
+      "source_id": "D030_Town01_R01"
+    },
+    {
+      "archive_keys": [
+        "laia/archives/D030_Town04_R02_RGB_Central_ClearNoon.tar.gz",
+        "laia/archives/D030_Town04_R02_SS_Central.tar.gz"
+      ],
+      "clip_frames": 128,
+      "data_units": 67,
+      "dataset": "laia",
+      "first_global_index": 7804,
+      "frame_count": 8522,
+      "last_global_index": 7870,
+      "source_id": "D030_Town04_R02"
+    },
+    {
+      "archive_keys": [
+        "laia/archives/D030_Town06_R03_RGB_Central_ClearNoon.tar.gz",
+        "laia/archives/D030_Town06_R03_SS_Central.tar.gz"
+      ],
+      "clip_frames": 128,
+      "data_units": 61,
+      "dataset": "laia",
+      "first_global_index": 7871,
+      "frame_count": 7807,
+      "last_global_index": 7931,
+      "source_id": "D030_Town06_R03"
+    },
+    {
+      "archive_keys": [
+        "laia/archives/D030_Town10_R01_RGB_Central_ClearNoon.tar.gz",
+        "laia/archives/D030_Town10_R01_SS_Central.tar.gz"
+      ],
+      "clip_frames": 128,
+      "data_units": 62,
+      "dataset": "laia",
+      "first_global_index": 7932,
+      "frame_count": 7828,
+      "last_global_index": 7993,
+      "source_id": "D030_Town10_R01"
+    },
+    {
+      "archive_keys": [
+        "laia/archives/D031_Town01_R01_RGB_Central_ClearNoon.tar.gz",
+        "laia/archives/D031_Town01_R01_SS_Central.tar.gz"
+      ],
+      "clip_frames": 128,
+      "data_units": 144,
+      "dataset": "laia",
+      "first_global_index": 7994,
+      "frame_count": 18342,
+      "last_global_index": 8137,
+      "source_id": "D031_Town01_R01"
+    },
+    {
+      "archive_keys": [
+        "laia/archives/D031_Town04_R02_RGB_Central_ClearNoon.tar.gz",
+        "laia/archives/D031_Town04_R02_SS_Central.tar.gz"
+      ],
+      "clip_frames": 128,
+      "data_units": 70,
+      "dataset": "laia",
+      "first_global_index": 8138,
+      "frame_count": 8909,
+      "last_global_index": 8207,
+      "source_id": "D031_Town04_R02"
+    },
+    {
+      "archive_keys": [
+        "laia/archives/D031_Town06_R01_RGB_Central_ClearNoon.tar.gz",
+        "laia/archives/D031_Town06_R01_SS_Central.tar.gz"
+      ],
+      "clip_frames": 128,
+      "data_units": 19,
+      "dataset": "laia",
+      "first_global_index": 8208,
+      "frame_count": 2358,
+      "last_global_index": 8226,
+      "source_id": "D031_Town06_R01"
+    },
+    {
+      "archive_keys": [
+        "laia/archives/D031_Town10_R01_RGB_Central_ClearNoon.tar.gz",
+        "laia/archives/D031_Town10_R01_SS_Central.tar.gz"
+      ],
+      "clip_frames": 128,
+      "data_units": 62,
+      "dataset": "laia",
+      "first_global_index": 8227,
+      "frame_count": 7858,
+      "last_global_index": 8288,
+      "source_id": "D031_Town10_R01"
+    },
+    {
+      "archive_keys": [
+        "laia/archives/D032_Town01_R01_RGB_Central_ClearNoon.tar.gz",
+        "laia/archives/D032_Town01_R01_SS_Central.tar.gz"
+      ],
+      "clip_frames": 128,
+      "data_units": 152,
+      "dataset": "laia",
+      "first_global_index": 8289,
+      "frame_count": 19423,
+      "last_global_index": 8440,
+      "source_id": "D032_Town01_R01"
+    },
+    {
+      "archive_keys": [
+        "laia/archives/D032_Town04_R02_RGB_Central_ClearNoon.tar.gz",
+        "laia/archives/D032_Town04_R02_SS_Central.tar.gz"
+      ],
+      "clip_frames": 128,
+      "data_units": 81,
+      "dataset": "laia",
+      "first_global_index": 8441,
+      "frame_count": 10292,
+      "last_global_index": 8521,
+      "source_id": "D032_Town04_R02"
+    },
+    {
+      "archive_keys": [
+        "laia/archives/D032_Town06_R01_RGB_Central_ClearNoon.tar.gz",
+        "laia/archives/D032_Town06_R01_SS_Central.tar.gz"
+      ],
+      "clip_frames": 128,
+      "data_units": 33,
+      "dataset": "laia",
+      "first_global_index": 8522,
+      "frame_count": 4114,
+      "last_global_index": 8554,
+      "source_id": "D032_Town06_R01"
+    },
+    {
+      "archive_keys": [
+        "laia/archives/D032_Town10_R01_RGB_Central_ClearNoon.tar.gz",
+        "laia/archives/D032_Town10_R01_SS_Central.tar.gz"
+      ],
+      "clip_frames": 128,
+      "data_units": 70,
+      "dataset": "laia",
+      "first_global_index": 8555,
+      "frame_count": 8912,
+      "last_global_index": 8624,
+      "source_id": "D032_Town10_R01"
+    },
+    {
+      "archive_keys": [
+        "laia/archives/D033_Town01_R01_RGB_Central_ClearNoon.tar.gz",
+        "laia/archives/D033_Town01_R01_SS_Central.tar.gz"
+      ],
+      "clip_frames": 128,
+      "data_units": 143,
+      "dataset": "laia",
+      "first_global_index": 8625,
+      "frame_count": 18197,
+      "last_global_index": 8767,
+      "source_id": "D033_Town01_R01"
+    },
+    {
+      "archive_keys": [
+        "laia/archives/D033_Town04_R03_RGB_Central_ClearNoon.tar.gz",
+        "laia/archives/D033_Town04_R03_SS_Central.tar.gz"
+      ],
+      "clip_frames": 128,
+      "data_units": 52,
+      "dataset": "laia",
+      "first_global_index": 8768,
+      "frame_count": 6541,
+      "last_global_index": 8819,
+      "source_id": "D033_Town04_R03"
+    },
+    {
+      "archive_keys": [
+        "laia/archives/D033_Town10_R01_RGB_Central_ClearNoon.tar.gz",
+        "laia/archives/D033_Town10_R01_SS_Central.tar.gz"
+      ],
+      "clip_frames": 128,
+      "data_units": 61,
+      "dataset": "laia",
+      "first_global_index": 8820,
+      "frame_count": 7705,
+      "last_global_index": 8880,
+      "source_id": "D033_Town10_R01"
+    },
+    {
+      "archive_keys": [
+        "laia/archives/D034_Town01_R01_RGB_Central_ClearNoon.tar.gz",
+        "laia/archives/D034_Town01_R01_SS_Central.tar.gz"
+      ],
+      "clip_frames": 128,
+      "data_units": 154,
+      "dataset": "laia",
+      "first_global_index": 8881,
+      "frame_count": 19599,
+      "last_global_index": 9034,
+      "source_id": "D034_Town01_R01"
+    },
+    {
+      "archive_keys": [
+        "laia/archives/D034_Town04_R03_RGB_Central_ClearNoon.tar.gz",
+        "laia/archives/D034_Town04_R03_SS_Central.tar.gz"
+      ],
+      "clip_frames": 128,
+      "data_units": 99,
+      "dataset": "laia",
+      "first_global_index": 9035,
+      "frame_count": 12649,
+      "last_global_index": 9133,
+      "source_id": "D034_Town04_R03"
+    },
+    {
+      "archive_keys": [
+        "laia/archives/D034_Town10_R01_RGB_Central_ClearNoon.tar.gz",
+        "laia/archives/D034_Town10_R01_SS_Central.tar.gz"
+      ],
+      "clip_frames": 128,
+      "data_units": 65,
+      "dataset": "laia",
+      "first_global_index": 9134,
+      "frame_count": 8273,
+      "last_global_index": 9198,
+      "source_id": "D034_Town10_R01"
+    },
+    {
+      "archive_keys": [
+        "laia/archives/D035_Town06_R03_RGB_Central_ClearNoon.tar.gz",
+        "laia/archives/D035_Town06_R03_SS_Central.tar.gz"
+      ],
+      "clip_frames": 128,
+      "data_units": 44,
+      "dataset": "laia",
+      "first_global_index": 9199,
+      "frame_count": 5569,
+      "last_global_index": 9242,
+      "source_id": "D035_Town06_R03"
+    },
+    {
+      "archive_keys": [
+        "laia/archives/D036_Town01_R01_RGB_Central_ClearNoon.tar.gz",
+        "laia/archives/D036_Town01_R01_SS_Central.tar.gz"
+      ],
+      "clip_frames": 128,
+      "data_units": 198,
+      "dataset": "laia",
+      "first_global_index": 9243,
+      "frame_count": 25342,
+      "last_global_index": 9440,
+      "source_id": "D036_Town01_R01"
+    },
+    {
+      "archive_keys": [
+        "laia/archives/D036_Town04_R02_RGB_Central_ClearNoon.tar.gz",
+        "laia/archives/D036_Town04_R02_SS_Central.tar.gz"
+      ],
+      "clip_frames": 128,
+      "data_units": 85,
+      "dataset": "laia",
+      "first_global_index": 9441,
+      "frame_count": 10806,
+      "last_global_index": 9525,
+      "source_id": "D036_Town04_R02"
+    },
+    {
+      "archive_keys": [
+        "laia/archives/D036_Town06_R02_RGB_Central_ClearNoon.tar.gz",
+        "laia/archives/D036_Town06_R02_SS_Central.tar.gz"
+      ],
+      "clip_frames": 128,
+      "data_units": 85,
+      "dataset": "laia",
+      "first_global_index": 9526,
+      "frame_count": 10817,
+      "last_global_index": 9610,
+      "source_id": "D036_Town06_R02"
+    },
+    {
+      "archive_keys": [
+        "laia/archives/D037_Town01_R01_RGB_Central_ClearNoon.tar.gz",
+        "laia/archives/D037_Town01_R01_SS_Central.tar.gz"
+      ],
+      "clip_frames": 128,
+      "data_units": 134,
+      "dataset": "laia",
+      "first_global_index": 9611,
+      "frame_count": 17111,
+      "last_global_index": 9744,
+      "source_id": "D037_Town01_R01"
+    },
+    {
+      "archive_keys": [
+        "laia/archives/D037_Town04_R01_RGB_Central_ClearNoon.tar.gz",
+        "laia/archives/D037_Town04_R01_SS_Central.tar.gz"
+      ],
+      "clip_frames": 128,
+      "data_units": 52,
+      "dataset": "laia",
+      "first_global_index": 9745,
+      "frame_count": 6554,
+      "last_global_index": 9796,
+      "source_id": "D037_Town04_R01"
+    },
+    {
+      "archive_keys": [
+        "laia/archives/D037_Town06_R01_RGB_Central_ClearNoon.tar.gz",
+        "laia/archives/D037_Town06_R01_SS_Central.tar.gz"
+      ],
+      "clip_frames": 128,
+      "data_units": 33,
+      "dataset": "laia",
+      "first_global_index": 9797,
+      "frame_count": 4143,
+      "last_global_index": 9829,
+      "source_id": "D037_Town06_R01"
+    },
+    {
+      "archive_keys": [
+        "laia/archives/D037_Town10_R01_RGB_Central_ClearNoon.tar.gz",
+        "laia/archives/D037_Town10_R01_SS_Central.tar.gz"
+      ],
+      "clip_frames": 128,
+      "data_units": 71,
+      "dataset": "laia",
+      "first_global_index": 9830,
+      "frame_count": 8995,
+      "last_global_index": 9900,
+      "source_id": "D037_Town10_R01"
+    },
+    {
+      "archive_keys": [
+        "laia/archives/D038_Town01_R01_RGB_Central_ClearNoon.tar.gz",
+        "laia/archives/D038_Town01_R01_SS_Central.tar.gz"
+      ],
+      "clip_frames": 128,
+      "data_units": 133,
+      "dataset": "laia",
+      "first_global_index": 9901,
+      "frame_count": 16982,
+      "last_global_index": 10033,
+      "source_id": "D038_Town01_R01"
+    },
+    {
+      "archive_keys": [
+        "laia/archives/D038_Town06_R03_RGB_Central_ClearNoon.tar.gz",
+        "laia/archives/D038_Town06_R03_SS_Central.tar.gz"
+      ],
+      "clip_frames": 128,
+      "data_units": 63,
+      "dataset": "laia",
+      "first_global_index": 10034,
+      "frame_count": 7991,
+      "last_global_index": 10096,
+      "source_id": "D038_Town06_R03"
+    },
+    {
+      "archive_keys": [
+        "laia/archives/D038_Town10_R01_RGB_Central_ClearNoon.tar.gz",
+        "laia/archives/D038_Town10_R01_SS_Central.tar.gz"
+      ],
+      "clip_frames": 128,
+      "data_units": 70,
+      "dataset": "laia",
+      "first_global_index": 10097,
+      "frame_count": 8959,
+      "last_global_index": 10166,
+      "source_id": "D038_Town10_R01"
+    },
+    {
+      "archive_keys": [
+        "laia/archives/D039_Town01_R01_RGB_Central_ClearNoon.tar.gz",
+        "laia/archives/D039_Town01_R01_SS_Central.tar.gz"
+      ],
+      "clip_frames": 128,
+      "data_units": 134,
+      "dataset": "laia",
+      "first_global_index": 10167,
+      "frame_count": 17031,
+      "last_global_index": 10300,
+      "source_id": "D039_Town01_R01"
+    },
+    {
+      "archive_keys": [
+        "laia/archives/D039_Town04_R02_RGB_Central_ClearNoon.tar.gz",
+        "laia/archives/D039_Town04_R02_SS_Central.tar.gz"
+      ],
+      "clip_frames": 128,
+      "data_units": 76,
+      "dataset": "laia",
+      "first_global_index": 10301,
+      "frame_count": 9706,
+      "last_global_index": 10376,
+      "source_id": "D039_Town04_R02"
+    },
+    {
+      "archive_keys": [
+        "laia/archives/D039_Town06_R03_RGB_Central_ClearNoon.tar.gz",
+        "laia/archives/D039_Town06_R03_SS_Central.tar.gz"
+      ],
+      "clip_frames": 128,
+      "data_units": 62,
+      "dataset": "laia",
+      "first_global_index": 10377,
+      "frame_count": 7889,
+      "last_global_index": 10438,
+      "source_id": "D039_Town06_R03"
+    },
+    {
+      "archive_keys": [
+        "laia/archives/D039_Town10_R01_RGB_Central_ClearNoon.tar.gz",
+        "laia/archives/D039_Town10_R01_SS_Central.tar.gz"
+      ],
+      "clip_frames": 128,
+      "data_units": 43,
+      "dataset": "laia",
+      "first_global_index": 10439,
+      "frame_count": 5486,
+      "last_global_index": 10481,
+      "source_id": "D039_Town10_R01"
+    },
+    {
+      "archive_keys": [
+        "laia/archives/D040_Town01_R01_RGB_Central_ClearNoon.tar.gz",
+        "laia/archives/D040_Town01_R01_SS_Central.tar.gz"
+      ],
+      "clip_frames": 128,
+      "data_units": 142,
+      "dataset": "laia",
+      "first_global_index": 10482,
+      "frame_count": 18056,
+      "last_global_index": 10623,
+      "source_id": "D040_Town01_R01"
+    },
+    {
+      "archive_keys": [
+        "laia/archives/D040_Town04_R02_RGB_Central_ClearNoon.tar.gz",
+        "laia/archives/D040_Town04_R02_SS_Central.tar.gz"
+      ],
+      "clip_frames": 128,
+      "data_units": 68,
+      "dataset": "laia",
+      "first_global_index": 10624,
+      "frame_count": 8604,
+      "last_global_index": 10691,
+      "source_id": "D040_Town04_R02"
+    },
+    {
+      "archive_keys": [
+        "laia/archives/D040_Town06_R01_RGB_Central_ClearNoon.tar.gz",
+        "laia/archives/D040_Town06_R01_SS_Central.tar.gz"
+      ],
+      "clip_frames": 128,
+      "data_units": 22,
+      "dataset": "laia",
+      "first_global_index": 10692,
+      "frame_count": 2796,
+      "last_global_index": 10713,
+      "source_id": "D040_Town06_R01"
+    },
+    {
+      "archive_keys": [
+        "laia/archives/D041_Town01_R01_RGB_Central_ClearNoon.tar.gz",
+        "laia/archives/D041_Town01_R01_SS_Central.tar.gz"
+      ],
+      "clip_frames": 128,
+      "data_units": 9,
+      "dataset": "laia",
+      "first_global_index": 10714,
+      "frame_count": 1078,
+      "last_global_index": 10722,
+      "source_id": "D041_Town01_R01"
+    },
+    {
+      "archive_keys": [
+        "laia/archives/D042_Town01_R01_RGB_Central_ClearNoon.tar.gz",
+        "laia/archives/D042_Town01_R01_SS_Central.tar.gz"
+      ],
+      "clip_frames": 128,
+      "data_units": 142,
+      "dataset": "laia",
+      "first_global_index": 10723,
+      "frame_count": 18165,
+      "last_global_index": 10864,
+      "source_id": "D042_Town01_R01"
+    },
+    {
+      "archive_keys": [
+        "laia/archives/D042_Town04_R01_RGB_Central_ClearNoon.tar.gz",
+        "laia/archives/D042_Town04_R01_SS_Central.tar.gz"
+      ],
+      "clip_frames": 128,
+      "data_units": 62,
+      "dataset": "laia",
+      "first_global_index": 10865,
+      "frame_count": 7908,
+      "last_global_index": 10926,
+      "source_id": "D042_Town04_R01"
+    },
+    {
+      "archive_keys": [
+        "laia/archives/D043_Town01_R01_RGB_Central_ClearNoon.tar.gz",
+        "laia/archives/D043_Town01_R01_SS_Central.tar.gz"
+      ],
+      "clip_frames": 128,
+      "data_units": 134,
+      "dataset": "laia",
+      "first_global_index": 10927,
+      "frame_count": 17118,
+      "last_global_index": 11060,
+      "source_id": "D043_Town01_R01"
+    },
+    {
+      "archive_keys": [
+        "laia/archives/D043_Town04_R02_RGB_Central_ClearNoon.tar.gz",
+        "laia/archives/D043_Town04_R02_SS_Central.tar.gz"
+      ],
+      "clip_frames": 128,
+      "data_units": 76,
+      "dataset": "laia",
+      "first_global_index": 11061,
+      "frame_count": 9719,
+      "last_global_index": 11136,
+      "source_id": "D043_Town04_R02"
+    },
+    {
+      "archive_keys": [
+        "laia/archives/D043_Town06_R02_RGB_Central_ClearNoon.tar.gz",
+        "laia/archives/D043_Town06_R02_SS_Central.tar.gz"
+      ],
+      "clip_frames": 128,
+      "data_units": 54,
+      "dataset": "laia",
+      "first_global_index": 11137,
+      "frame_count": 6898,
+      "last_global_index": 11190,
+      "source_id": "D043_Town06_R02"
+    },
+    {
+      "archive_keys": [
+        "laia/archives/D044_Town01_R01_RGB_Central_ClearNoon.tar.gz",
+        "laia/archives/D044_Town01_R01_SS_Central.tar.gz"
+      ],
+      "clip_frames": 128,
+      "data_units": 134,
+      "dataset": "laia",
+      "first_global_index": 11191,
+      "frame_count": 17120,
+      "last_global_index": 11324,
+      "source_id": "D044_Town01_R01"
+    },
+    {
+      "archive_keys": [
+        "laia/archives/D044_Town04_R01_RGB_Central_ClearNoon.tar.gz",
+        "laia/archives/D044_Town04_R01_SS_Central.tar.gz"
+      ],
+      "clip_frames": 128,
+      "data_units": 39,
+      "dataset": "laia",
+      "first_global_index": 11325,
+      "frame_count": 4955,
+      "last_global_index": 11363,
+      "source_id": "D044_Town04_R01"
+    },
+    {
+      "archive_keys": [
+        "laia/archives/D044_Town06_R01_RGB_Central_ClearNoon.tar.gz",
+        "laia/archives/D044_Town06_R01_SS_Central.tar.gz"
+      ],
+      "clip_frames": 128,
+      "data_units": 29,
+      "dataset": "laia",
+      "first_global_index": 11364,
+      "frame_count": 3646,
+      "last_global_index": 11392,
+      "source_id": "D044_Town06_R01"
+    },
+    {
+      "archive_keys": [
+        "laia/archives/D044_Town10_R01_RGB_Central_ClearNoon.tar.gz",
+        "laia/archives/D044_Town10_R01_SS_Central.tar.gz"
+      ],
+      "clip_frames": 128,
+      "data_units": 53,
+      "dataset": "laia",
+      "first_global_index": 11393,
+      "frame_count": 6690,
+      "last_global_index": 11445,
+      "source_id": "D044_Town10_R01"
+    }
+  ],
+  "raw_bytes": 361967303354,
+  "raw_inventory_sha256": "a116abc97db437b364bb0e9d7b46fb049995b30203bc9ed9df840b71fcf0bb4a",
+  "raw_object_count": 278,
+  "raw_prefix": "s3://__OMNI_TV2V_BUCKET__/raw/taxonomy/Task_6_autonomous_driving_object_recognition_data-pipeline/datasets",
+  "schema": "task6-refined-raw-index/1"
+}

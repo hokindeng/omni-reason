@@ -1,0 +1,138 @@
+{
+  "schema_version": "task396-formal-selection/1",
+  "dataset_revision": "388faf9c800568cfc6828fa47e063f8369397eb3",
+  "selection_frozen_before_target_generation": true,
+  "selection_uses_target_qc": false,
+  "count": 8,
+  "split_counts": {
+    "train": 3,
+    "val": 3,
+    "test": 2
+  },
+  "policy": "Select eight fresh primary-census windows, distinct from the Gate A demo identities: three train, three val, and two test; eight environment-exclusive trajectories; both frozen robot families (omni and diff); and deterministic first, middle, or last source-window positions. Selection uses only frozen census identity, split, robot family, and source-window ordinal. Target rendering and target QC cannot alter or replace this order.",
+  "selection_digest_policy": "sha256 of the eight sample_key values in listed order, each followed by LF",
+  "selection_digest": "503b7ff09df60aa60bff0d2712aa511314d156915a1d5ca646dd33bfa487c240",
+  "reserve_policy": "If and only if a selected source fails a predeclared source/contract Hard QC check, take the first unused reserve with the same split when available; otherwise stop. Target appearance, density, range distribution, or visual preference can never trigger replacement.",
+  "reserve_digest_policy": "sha256 of the four reserve sample_key values in listed order, each followed by LF",
+  "reserve_digest": "6374a580d73d8ef3dbd9a563b3d5b15ef4530d55ee8db6baf05b5213950a377b",
+  "samples": [
+    {
+      "sample_id": "Task_396_multiview_rgb_to_lidar_range_video_000000003",
+      "global_ordinal": 3,
+      "identity": "AmusementPark/Data_omni/P0001",
+      "split": "train",
+      "position": "first",
+      "start_frame": 0,
+      "end_frame": 39,
+      "sample_key": "468dbd53d6049b6d28aa91ba806a9fb7744ad768f21be4b6df21967ccb0269ea"
+    },
+    {
+      "sample_id": "Task_396_multiview_rgb_to_lidar_range_video_000002319",
+      "global_ordinal": 2319,
+      "identity": "AbandonedFactory2/Data_diff/P1002",
+      "split": "train",
+      "position": "middle",
+      "start_frame": 760,
+      "end_frame": 799,
+      "sample_key": "3a4f3fe48639a5dcd14ee0046a3ca3c6e010d96bd29e26977e02971648ec3504"
+    },
+    {
+      "sample_id": "Task_396_multiview_rgb_to_lidar_range_video_000003898",
+      "global_ordinal": 3898,
+      "identity": "AncientTowns/Data_omni/P0003",
+      "split": "train",
+      "position": "last",
+      "start_frame": 1300,
+      "end_frame": 1339,
+      "sample_key": "8a0c7ceb983c0a72338d337b24a37c6c497216f8d92712e9f07c49f82349b7c2"
+    },
+    {
+      "sample_id": "Task_396_multiview_rgb_to_lidar_range_video_000008005",
+      "global_ordinal": 8005,
+      "identity": "ForestEnv/Data_omni/P0010",
+      "split": "val",
+      "position": "first",
+      "start_frame": 0,
+      "end_frame": 39,
+      "sample_key": "d7dcd12edbd4877e6232626cf8973be067ba03174a5f0a91f83098fac150570e"
+    },
+    {
+      "sample_id": "Task_396_multiview_rgb_to_lidar_range_video_000008262",
+      "global_ordinal": 8262,
+      "identity": "MiddleEast/Data_diff/P1000",
+      "split": "val",
+      "position": "middle",
+      "start_frame": 640,
+      "end_frame": 679,
+      "sample_key": "bad39423b65c4708121f3ef823c08be4a43123b54893af9bfb25c1194c8832cb"
+    },
+    {
+      "sample_id": "Task_396_multiview_rgb_to_lidar_range_video_000008779",
+      "global_ordinal": 8779,
+      "identity": "ModUrbanCity/Data_omni/P0004",
+      "split": "val",
+      "position": "last",
+      "start_frame": 2020,
+      "end_frame": 2059,
+      "sample_key": "96ac7ae3b5486e01887bd085b32532c5f39db5201667ee94471696621ca7ca43"
+    },
+    {
+      "sample_id": "Task_396_multiview_rgb_to_lidar_range_video_000009000",
+      "global_ordinal": 9000,
+      "identity": "GreatMarsh/Data_diff/P1001",
+      "split": "test",
+      "position": "first",
+      "start_frame": 0,
+      "end_frame": 39,
+      "sample_key": "0d98f4d90473dc8f2f92449a0506f24d4ed524f5c34545c47570c9f664a1df0e"
+    },
+    {
+      "sample_id": "Task_396_multiview_rgb_to_lidar_range_video_000009344",
+      "global_ordinal": 9344,
+      "identity": "HQWesternSaloon/Data_omni/P0002",
+      "split": "test",
+      "position": "last",
+      "start_frame": 760,
+      "end_frame": 799,
+      "sample_key": "6bcb67ea70d7ddc1bd238a279497e74685aa89ff20a4d5d346de8b9754275796"
+    }
+  ],
+  "ordered_reserve": [
+    {
+      "sample_id": "Task_396_multiview_rgb_to_lidar_range_video_000000002",
+      "global_ordinal": 2,
+      "identity": "AbandonedSchool/Data_diff/P1002",
+      "split": "train",
+      "start_frame": 0,
+      "end_frame": 39,
+      "sample_key": "3f1dd048cfe921aee21cf41fb05a68a748e3396b1c9e222297e8edd31155ccb3"
+    },
+    {
+      "sample_id": "Task_396_multiview_rgb_to_lidar_range_video_000000006",
+      "global_ordinal": 6,
+      "identity": "BrushifyMoon/Data_omni/P0006",
+      "split": "train",
+      "start_frame": 0,
+      "end_frame": 39,
+      "sample_key": "22138069d5ecc6478a912cd185dcd2dd27dc5809adda06f1a993447889ca0710"
+    },
+    {
+      "sample_id": "Task_396_multiview_rgb_to_lidar_range_video_000008000",
+      "global_ordinal": 8000,
+      "identity": "AbandonedCable/Data_diff/P1004",
+      "split": "val",
+      "start_frame": 0,
+      "end_frame": 39,
+      "sample_key": "4f97478bdb09e2bd4fe9976c2efd1a0bbeac6a07a7ee63cc377a7290a0304925"
+    },
+    {
+      "sample_id": "Task_396_multiview_rgb_to_lidar_range_video_000009003",
+      "global_ordinal": 9003,
+      "identity": "ModernCityDowntown/Data_diff/P1003",
+      "split": "test",
+      "start_frame": 0,
+      "end_frame": 39,
+      "sample_key": "0dd860bffc0776705ac9577ae44839d4665e8c509662afd1a725aa011688f5e5"
+    }
+  ]
+}

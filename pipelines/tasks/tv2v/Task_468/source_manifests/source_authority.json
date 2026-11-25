@@ -1,0 +1,7 @@
+{
+  "schema": "task468-source-authority/1",
+  "status": "SEALED",
+  "raw_readback_receipt_sha256": "07d780a07f4158c5c9021c8278d4e821718ad33b1de35f9afc965a9b2728b350",
+  "local_member_inventory_sha256": "87b1f0a8e409f9d273d45bd7603ebb722e6aedfc43b7ae2db534614108de0540",
+  "review_distribution_confirmed": false
+}

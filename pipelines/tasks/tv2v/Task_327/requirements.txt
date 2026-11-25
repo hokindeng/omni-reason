@@ -1,0 +1,6 @@
+boto3==1.42.97
+h5py==3.14.0
+imageio-ffmpeg==0.6.0
+numpy==2.0.2
+pillow==11.3.0
+requests==2.32.5

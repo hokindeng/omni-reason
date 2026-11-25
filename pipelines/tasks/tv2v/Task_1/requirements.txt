@@ -1,0 +1,5 @@
+boto3>=1.34
+nibabel>=5.2
+numpy>=1.26
+opencv-python-headless>=4.9
+pydicom>=2.4,<4

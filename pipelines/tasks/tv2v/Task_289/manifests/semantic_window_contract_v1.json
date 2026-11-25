@@ -1,0 +1,43 @@
+{
+  "schema": "task289-semantic-window-contract/1",
+  "source_manifest": "manifests/selected_manifest_v3.json",
+  "source_manifest_sha256": "34bcca57b7c8d6ae1111e88fc0d17b7b4c48b0e1b4ea88bc66f2549fcc6491fa",
+  "sampling": {
+    "source_fps": 60,
+    "output_fps": 10,
+    "source_frame_step": 6,
+    "source_window_frames": 486,
+    "output_frames": 81,
+    "duration_seconds": 8.1,
+    "policy": "contiguous-486-source-frames-every-sixth-frame-v1"
+  },
+  "semantic_core": {
+    "target_frames": 360,
+    "minimum_frames": 180,
+    "maximum_frames": 426,
+    "neutral_minimum_frames": 30,
+    "boundary_context_frames_per_side": 30,
+    "preferred_cut": "stable-neutral-midpoint",
+    "fallback_cut": "exact-visible-state-boundary-then-forced-length"
+  },
+  "candidate_order": "source sequence lexical, semantic window index, static v3, selected minimum-index ego",
+  "sequence_split_group": "sequence_id",
+  "expected_process_count": 315,
+  "expected_parent_view_count": 630,
+  "expected_process_window_count": 14567,
+  "expected_candidate_count": 29134,
+  "semantic_candidate_inventory_sha256": "9eec9e80e1b39ee0f7695ae3194265bb1898ac6b3509d0d9bc1672d68b441156",
+  "coverage": {
+    "mistake_interval_count": 666,
+    "mistake_intervals_never_sampled": 0,
+    "fine_interval_count": 45690,
+    "fine_intervals_never_sampled": 12,
+    "minimum_internal_left_context_frames": 30,
+    "minimum_internal_right_context_frames": 30
+  },
+  "decision": {
+    "owner_instruction_date": "2026-08-27",
+    "status": "frozen-for-fresh-gate-b",
+    "reason": "Use exact 81-frame aligned editing samples without waiting for consumer confirmation; retain real-time playback, an integer source/annotation decimation, complete mistake-interval coverage, and all boundary context inside the fixed frame budget."
+  }
+}

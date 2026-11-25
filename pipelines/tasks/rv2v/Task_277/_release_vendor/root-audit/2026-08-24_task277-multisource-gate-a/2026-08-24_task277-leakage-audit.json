@@ -1,0 +1,19 @@
+{
+  "artifact": "multi-source-leakage-audit",
+  "workflow": "engineering-workflow/3.5.1",
+  "task": {
+    "id": "Task_277",
+    "name": "event_guided_rgb_video_continuation",
+    "modality": "rv2v"
+  },
+  "source_family_cross_split": 0,
+  "sequence_cross_split": 0,
+  "canonical_sample_id_collisions": 0,
+  "source_sample_id_collisions_within_namespace": 0,
+  "cross_source_identity_reuse": 0,
+  "target_overlap_within_sequence": 0,
+  "reference_target_overlap_within_sample": 0,
+  "intra_sequence_reference_reuse": "allowed only within one split: a later Reference may reuse the previous Target tail",
+  "audit_method": "complete 1673-unit identity/range/family enumeration",
+  "status": "PASS"
+}

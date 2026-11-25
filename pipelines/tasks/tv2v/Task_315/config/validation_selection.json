@@ -1,0 +1,204 @@
+{
+  "schema_version": "task315-validation-selection/2",
+  "task": "Task_315_egocentric_amodal_object_pose_continuity_visualization",
+  "source_inventory_digest": "bf1b460def6faa952e02366d0d455c44e0421a12f3e525d49d37cfc489c88940",
+  "source_clip_count": 8,
+  "sample_count": 16,
+  "participant_count": 8,
+  "sequence_count": 8,
+  "entries": [
+    {
+      "selection_order": 0,
+      "reason": "low_occlusion",
+      "clip_id": 3176,
+      "eligible_ordinal": 231,
+      "sample_ids": [
+        "Task_315_egocentric_amodal_object_pose_continuity_visualization_000000462",
+        "Task_315_egocentric_amodal_object_pose_continuity_visualization_000000463"
+      ],
+      "participant_id": "P0014",
+      "sequence_id": "P0014_9a25ec6a",
+      "selection_metrics": {
+        "boundary_observation_count": 0,
+        "max_internal_modal_gap_frames": 0,
+        "max_object_rotation_degrees": 2.566804970778,
+        "max_object_translation_m": 0.002183087452,
+        "max_occlusion_fraction": 0.092986290483,
+        "mean_modal_to_amodal_ratio": 0.974665858499,
+        "min_modal_area_pixels": 3239,
+        "min_modal_to_amodal_ratio": 0.907013709517,
+        "object_instance_count": 6,
+        "reappearing_identity_count": 0
+      }
+    },
+    {
+      "selection_order": 1,
+      "reason": "heavy_partial_occlusion",
+      "clip_id": 2051,
+      "eligible_ordinal": 35,
+      "sample_ids": [
+        "Task_315_egocentric_amodal_object_pose_continuity_visualization_000000070",
+        "Task_315_egocentric_amodal_object_pose_continuity_visualization_000000071"
+      ],
+      "participant_id": "P0002",
+      "sequence_id": "P0002_c68438ce",
+      "selection_metrics": {
+        "boundary_observation_count": 31,
+        "max_internal_modal_gap_frames": 0,
+        "max_object_rotation_degrees": 179.237294587392,
+        "max_object_translation_m": 0.409624237215,
+        "max_occlusion_fraction": 1.0,
+        "mean_modal_to_amodal_ratio": 0.55419472824,
+        "min_modal_area_pixels": 0,
+        "min_modal_to_amodal_ratio": 0.0,
+        "object_instance_count": 6,
+        "reappearing_identity_count": 0
+      }
+    },
+    {
+      "selection_order": 2,
+      "reason": "disappearance_reappearance",
+      "clip_id": 2247,
+      "eligible_ordinal": 64,
+      "sample_ids": [
+        "Task_315_egocentric_amodal_object_pose_continuity_visualization_000000128",
+        "Task_315_egocentric_amodal_object_pose_continuity_visualization_000000129"
+      ],
+      "participant_id": "P0009",
+      "sequence_id": "P0009_247b5403",
+      "selection_metrics": {
+        "boundary_observation_count": 0,
+        "max_internal_modal_gap_frames": 119,
+        "max_object_rotation_degrees": 178.919438132225,
+        "max_object_translation_m": 0.386527733502,
+        "max_occlusion_fraction": 1.0,
+        "mean_modal_to_amodal_ratio": 0.683382672824,
+        "min_modal_area_pixels": 0,
+        "min_modal_to_amodal_ratio": 0.0,
+        "object_instance_count": 6,
+        "reappearing_identity_count": 3
+      }
+    },
+    {
+      "selection_order": 3,
+      "reason": "large_object_pose_change",
+      "clip_id": 2516,
+      "eligible_ordinal": 104,
+      "sample_ids": [
+        "Task_315_egocentric_amodal_object_pose_continuity_visualization_000000208",
+        "Task_315_egocentric_amodal_object_pose_continuity_visualization_000000209"
+      ],
+      "participant_id": "P0010",
+      "sequence_id": "P0010_924e574e",
+      "selection_metrics": {
+        "boundary_observation_count": 0,
+        "max_internal_modal_gap_frames": 0,
+        "max_object_rotation_degrees": 168.729083668535,
+        "max_object_translation_m": 1.125754839955,
+        "max_occlusion_fraction": 1.0,
+        "mean_modal_to_amodal_ratio": 0.869404373354,
+        "min_modal_area_pixels": 0,
+        "min_modal_to_amodal_ratio": 0.0,
+        "object_instance_count": 3,
+        "reappearing_identity_count": 0
+      }
+    },
+    {
+      "selection_order": 4,
+      "reason": "multiple_modeled_objects",
+      "clip_id": 1851,
+      "eligible_ordinal": 0,
+      "sample_ids": [
+        "Task_315_egocentric_amodal_object_pose_continuity_visualization_000000000",
+        "Task_315_egocentric_amodal_object_pose_continuity_visualization_000000001"
+      ],
+      "participant_id": "P0001",
+      "sequence_id": "P0001_23fa0ee8",
+      "selection_metrics": {
+        "boundary_observation_count": 0,
+        "max_internal_modal_gap_frames": 0,
+        "max_object_rotation_degrees": 30.061496406795,
+        "max_object_translation_m": 0.226259500935,
+        "max_occlusion_fraction": 0.90860712633,
+        "mean_modal_to_amodal_ratio": 0.937528064991,
+        "min_modal_area_pixels": 395,
+        "min_modal_to_amodal_ratio": 0.09139287367,
+        "object_instance_count": 6,
+        "reappearing_identity_count": 0
+      }
+    },
+    {
+      "selection_order": 5,
+      "reason": "fisheye_frame_boundary",
+      "clip_id": 3010,
+      "eligible_ordinal": 183,
+      "sample_ids": [
+        "Task_315_egocentric_amodal_object_pose_continuity_visualization_000000366",
+        "Task_315_egocentric_amodal_object_pose_continuity_visualization_000000367"
+      ],
+      "participant_id": "P0012",
+      "sequence_id": "P0012_e97d31b6",
+      "selection_metrics": {
+        "boundary_observation_count": 182,
+        "max_internal_modal_gap_frames": 2,
+        "max_object_rotation_degrees": 179.881986453535,
+        "max_object_translation_m": 0.348575363933,
+        "max_occlusion_fraction": 1.0,
+        "mean_modal_to_amodal_ratio": 0.851447960134,
+        "min_modal_area_pixels": 0,
+        "min_modal_to_amodal_ratio": 0.0,
+        "object_instance_count": 6,
+        "reappearing_identity_count": 1
+      }
+    },
+    {
+      "selection_order": 6,
+      "reason": "lowest_accepted_modal_visibility",
+      "clip_id": 2059,
+      "eligible_ordinal": 38,
+      "sample_ids": [
+        "Task_315_egocentric_amodal_object_pose_continuity_visualization_000000076",
+        "Task_315_egocentric_amodal_object_pose_continuity_visualization_000000077"
+      ],
+      "participant_id": "P0003",
+      "sequence_id": "P0003_1fa0bb65",
+      "selection_metrics": {
+        "boundary_observation_count": 0,
+        "max_internal_modal_gap_frames": 0,
+        "max_object_rotation_degrees": 64.628838394285,
+        "max_object_translation_m": 0.130434519997,
+        "max_occlusion_fraction": 1.0,
+        "mean_modal_to_amodal_ratio": 0.757335635152,
+        "min_modal_area_pixels": 0,
+        "min_modal_to_amodal_ratio": 0.0,
+        "object_instance_count": 6,
+        "reappearing_identity_count": 0
+      }
+    },
+    {
+      "selection_order": 7,
+      "reason": "participant_sequence_diversity",
+      "clip_id": 2587,
+      "eligible_ordinal": 107,
+      "sample_ids": [
+        "Task_315_egocentric_amodal_object_pose_continuity_visualization_000000214",
+        "Task_315_egocentric_amodal_object_pose_continuity_visualization_000000215"
+      ],
+      "participant_id": "P0011",
+      "sequence_id": "P0011_0c2d00ed",
+      "selection_metrics": {
+        "boundary_observation_count": 0,
+        "max_internal_modal_gap_frames": 0,
+        "max_object_rotation_degrees": 159.147111979978,
+        "max_object_translation_m": 0.055275447798,
+        "max_occlusion_fraction": 0.159382430758,
+        "mean_modal_to_amodal_ratio": 0.962791172998,
+        "min_modal_area_pixels": 2338,
+        "min_modal_to_amodal_ratio": 0.840617569242,
+        "object_instance_count": 6,
+        "reappearing_identity_count": 0
+      }
+    }
+  ],
+  "selection_digest": "76da88b59bcd50d3c7cd53d63b52989b9c49532b058af3c232751c0542cc384c"
+}

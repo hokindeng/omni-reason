@@ -1,0 +1,1391 @@
+{
+  "schema": "task530-local-source-ledger/1",
+  "cloud_writes": 0,
+  "logical_source_bytes": 98038363,
+  "transfer_budget_bytes": 268435456,
+  "source_pointer": {
+    "backup_pointer_uri": "s3://__OMNI_LEGACY_DATA_BUCKET__/task-1-medical-segmentation/raw/sources/ctc_fluo_n2dl_hela/SOURCE_POINTER.json",
+    "canonical_pointer_uri": "s3://__OMNI_TV2V_BUCKET__/raw/taxonomy/Task_1_medical_segmentation_data-pipeline/sources/ctc_fluo_n2dl_hela/SOURCE_POINTER.json",
+    "copy_policy": "reference_only",
+    "copy_policy_reason": "Cell Tracking Challenge conditions prohibit cloning datasets or their parts",
+    "dataset_name": "Cell Tracking Challenge Fluo-N2DL-HeLa",
+    "medical_objects_duplicated": false,
+    "raw_manifest_uncompressed_sha256": "d2fc87714c292849ab592bdf2a3b7eb0a3aa5d72f50f8bfc8e4b1445a6491027",
+    "schema_version": "tv2v-raw-source-pointer/0.1",
+    "selected_bytes": 222075823,
+    "selected_objects": 774,
+    "selected_source_uri": "s3://__OMNI_TV2V_BUCKET__/raw/M-78_ctc_2d/Fluo-N2DL-HeLa/train/",
+    "source_id": "ctc_fluo_n2dl_hela",
+    "source_inventory_sha256": "2116bcafa2c6971d82ebdca03f69072bc58e29ec9e27229132365263598ee371",
+    "task_id": "Task_1_medical_segmentation",
+    "terms_record": "2026-07-26_source-terms-audit.md",
+    "traceability_rule": "Task_1 sample metadata records this pointer URI plus the exact upstream source object URI and relative key."
+  },
+  "sources": [
+    {
+      "uri": "s3://__OMNI_TV2V_BUCKET__/raw/taxonomy/Task_1_medical_segmentation_data-pipeline/sources/ctc_fluo_n2dl_hela/SOURCE_POINTER.json",
+      "version_id": "W72EJRlcVkNYGBxL4XIAdKgkDdGVBWab",
+      "etag": "\"ebca22dc984763aebd77b8b8bb1f9278\"",
+      "bytes": 1118,
+      "sha256": "d2cf5dc81387a6d3d28ba6aba144b25d58f2415f1f8595e8a922b142349d8436"
+    },
+    {
+      "uri": "s3://__OMNI_TV2V_BUCKET__/raw/M-78_ctc_2d/Fluo-N2DL-HeLa/train/Fluo-N2DL-HeLa/01_GT/TRA/man_track.txt",
+      "version_id": "afXYD5KPI1qZy9hk4NMvGwRZIdOsHEiS",
+      "etag": "\"229938e421f91f36037cf34483bf87d7\"",
+      "bytes": 3620,
+      "sha256": "69555a1471cef43ad20dbd7b21800ff7db01e02c53dc2b0318ef483a12107963"
+    },
+    {
+      "uri": "s3://__OMNI_TV2V_BUCKET__/raw/M-78_ctc_2d/Fluo-N2DL-HeLa/train/Fluo-N2DL-HeLa/02_GT/TRA/man_track.txt",
+      "version_id": "h3ehJZVns0u4B.5suswaVLs24kn.W9x2",
+      "etag": "\"0147a82b9b57181b52fe1411e0691d19\"",
+      "bytes": 9225,
+      "sha256": "22d14bcb26be55155e4c9392198896930fdab26231dfc26c84269867c83ee22b"
+    },
+    {
+      "uri": "s3://__OMNI_TV2V_BUCKET__/raw/M-78_ctc_2d/Fluo-N2DL-HeLa/train/Fluo-N2DL-HeLa/01/t000.tif",
+      "version_id": "y1TC2NdefMyRHEuEVvb00CNGLRBTyoZJ",
+      "etag": "\"82e98ecd9dc0dfc4b1a3e2b9b46c1087\"",
+      "bytes": 815372,
+      "sha256": "07261a753924a5e2e8759ea5073f88759e600569415eaf153e19838253dd083c"
+    },
+    {
+      "uri": "s3://__OMNI_TV2V_BUCKET__/raw/M-78_ctc_2d/Fluo-N2DL-HeLa/train/Fluo-N2DL-HeLa/01_GT/TRA/man_track000.tif",
+      "version_id": "zvmI5mwFLGd1DIiYuYpQsePLT7EgRxra",
+      "etag": "\"9e74c2bd0a15f3d130a23637471a489c\"",
+      "bytes": 38152,
+      "sha256": "0a63e2e7f47d92861277a05d906a544a257c489d82212e65c7773f36e586cb14"
+    },
+    {
+      "uri": "s3://__OMNI_TV2V_BUCKET__/raw/M-78_ctc_2d/Fluo-N2DL-HeLa/train/Fluo-N2DL-HeLa/01/t001.tif",
+      "version_id": "VqQPDbwGfA1fUqri64T0i1fFDoEA_MSl",
+      "etag": "\"6ca1889e3750dfff825153f662906c30\"",
+      "bytes": 851074,
+      "sha256": "4d8cd5a4551f49900a9f4beabc30640fc391a2aa40316652774b06991e1553a9"
+    },
+    {
+      "uri": "s3://__OMNI_TV2V_BUCKET__/raw/M-78_ctc_2d/Fluo-N2DL-HeLa/train/Fluo-N2DL-HeLa/01_GT/TRA/man_track001.tif",
+      "version_id": "CF2dUcfnEFjRdlyfnLzumYVgN4BlF9Rn",
+      "etag": "\"e3af530234e33bf2181cc5a742fbff82\"",
+      "bytes": 38264,
+      "sha256": "cc166008967ef3893edd8e9736783a9a4b79dd4aacbe28789c51506daad052ac"
+    },
+    {
+      "uri": "s3://__OMNI_TV2V_BUCKET__/raw/M-78_ctc_2d/Fluo-N2DL-HeLa/train/Fluo-N2DL-HeLa/01/t002.tif",
+      "version_id": "YprNZdNJ4hUYCKLNSihFrDSyYIAaEkHp",
+      "etag": "\"1b0de7bff86f49eca0269e088cc33ab3\"",
+      "bytes": 853236,
+      "sha256": "70ea023047626ca91fbda9323d69cd38ae4302dc218d9321a81d9be1ef0a2184"
+    },
+    {
+      "uri": "s3://__OMNI_TV2V_BUCKET__/raw/M-78_ctc_2d/Fluo-N2DL-HeLa/train/Fluo-N2DL-HeLa/01_GT/TRA/man_track002.tif",
+      "version_id": "4Qfvld9Oupd8D812qjqaXijcv2nzVJZ0",
+      "etag": "\"f31d5450d4068c04e2ec75759b7ea596\"",
+      "bytes": 38242,
+      "sha256": "208926e099c631c0a9bca1bd051a07daf31842bdddffbb1213b2021850c5f3c1"
+    },
+    {
+      "uri": "s3://__OMNI_TV2V_BUCKET__/raw/M-78_ctc_2d/Fluo-N2DL-HeLa/train/Fluo-N2DL-HeLa/01/t003.tif",
+      "version_id": "MJlcUzlQxPogYNFU_nFKev9SDCxpdykK",
+      "etag": "\"1a02138fca1a1511bddae7c2a48d0b18\"",
+      "bytes": 855112,
+      "sha256": "24944a798eeafc4befdcbc80e58515ace55b084d8a6fbbd6e1875cf1f3edf9a4"
+    },
+    {
+      "uri": "s3://__OMNI_TV2V_BUCKET__/raw/M-78_ctc_2d/Fluo-N2DL-HeLa/train/Fluo-N2DL-HeLa/01_GT/TRA/man_track003.tif",
+      "version_id": "RvuRbv6t_4baFS9HRbzpRI7P0TGq5pm4",
+      "etag": "\"268ce5421b9d17bd4cbbfd7e2b914646\"",
+      "bytes": 38514,
+      "sha256": "6cd1bee64d0c4bcf469b3e6603c205bef1dc3ecc97cfdbd32872d71ca789ebb6"
+    },
+    {
+      "uri": "s3://__OMNI_TV2V_BUCKET__/raw/M-78_ctc_2d/Fluo-N2DL-HeLa/train/Fluo-N2DL-HeLa/01/t004.tif",
+      "version_id": "d4.115t66lPXsvGbS1untVxkN9e2JTYM",
+      "etag": "\"791a070c2595e7e43fa828f37c8cdf14\"",
+      "bytes": 855644,
+      "sha256": "1c571dbc16ef7bde04512b821f8734b152a5710d96b6f1d8690c84a0f506efc7"
+    },
+    {
+      "uri": "s3://__OMNI_TV2V_BUCKET__/raw/M-78_ctc_2d/Fluo-N2DL-HeLa/train/Fluo-N2DL-HeLa/01_GT/TRA/man_track004.tif",
+      "version_id": "Z4zM4kcHbEzFTfq9eiuXZyDl_8ctWOb6",
+      "etag": "\"195ecd97b943551858f4184e31f25d76\"",
+      "bytes": 38100,
+      "sha256": "e48c19bcde4ebef6824d815518cdf6a63b72f228d841a2d553f33b0e21710687"
+    },
+    {
+      "uri": "s3://__OMNI_TV2V_BUCKET__/raw/M-78_ctc_2d/Fluo-N2DL-HeLa/train/Fluo-N2DL-HeLa/01/t005.tif",
+      "version_id": "J3wTB59l0nm7.9jIMybc3pJ7ndNu_WKy",
+      "etag": "\"e8040fb0036f45bd2a0b4db6c3357d22\"",
+      "bytes": 856718,
+      "sha256": "8a686a8804088ade318ee65301ee6831a92a02af92ec44593a2ecd922da49ef4"
+    },
+    {
+      "uri": "s3://__OMNI_TV2V_BUCKET__/raw/M-78_ctc_2d/Fluo-N2DL-HeLa/train/Fluo-N2DL-HeLa/01_GT/TRA/man_track005.tif",
+      "version_id": "N_SPpv6NdKcPBl_mfVuEUdHfL3CC2Irj",
+      "etag": "\"c14808de917b272c8b649993f5ca5b89\"",
+      "bytes": 38238,
+      "sha256": "5a7e8a6a5ab008c44a9c80113aa92074d92fd0a401eccd98de3346e839fe92c6"
+    },
+    {
+      "uri": "s3://__OMNI_TV2V_BUCKET__/raw/M-78_ctc_2d/Fluo-N2DL-HeLa/train/Fluo-N2DL-HeLa/01/t006.tif",
+      "version_id": "FJniHdEvGXvArUw7FC9rlXQ1KFmNFSr_",
+      "etag": "\"7f877522bdc8f1f2e47423f3385a08d0\"",
+      "bytes": 858814,
+      "sha256": "c465db8253a12ab29c10cd117f922b65294d954c59e65c1eec127deef550fb6a"
+    },
+    {
+      "uri": "s3://__OMNI_TV2V_BUCKET__/raw/M-78_ctc_2d/Fluo-N2DL-HeLa/train/Fluo-N2DL-HeLa/01_GT/TRA/man_track006.tif",
+      "version_id": "UsvQlZJuFbd3bphDkqtoHDTCK6gVGLg5",
+      "etag": "\"7090ad5ddf5b42c9fccc4c41d0c1c5a2\"",
+      "bytes": 38298,
+      "sha256": "cf25fca05ca68f184ffa22e7e245d0287d5e38194f71bca13e97b407c0ec1e9b"
+    },
+    {
+      "uri": "s3://__OMNI_TV2V_BUCKET__/raw/M-78_ctc_2d/Fluo-N2DL-HeLa/train/Fluo-N2DL-HeLa/01/t007.tif",
+      "version_id": "LiRt9Saj6ZSBgttVE.ooH0QDGqus43aR",
+      "etag": "\"4eb56714607b183804354c2d5e98d451\"",
+      "bytes": 859240,
+      "sha256": "3364b7858e9e7bd67b68f4e11cf2b79018c561aa4256e3a9ab6cb9ffcba88027"
+    },
+    {
+      "uri": "s3://__OMNI_TV2V_BUCKET__/raw/M-78_ctc_2d/Fluo-N2DL-HeLa/train/Fluo-N2DL-HeLa/01_GT/TRA/man_track007.tif",
+      "version_id": "vQm5Qm0Gf_HhfKmNn8Ks4URKjG5BsBi4",
+      "etag": "\"ecaffe72a2026f949d1591167fca6816\"",
+      "bytes": 38362,
+      "sha256": "19a45a11dde7d3b620de19b1586747d38b954951e149d0f31c1c396a6e0c94c7"
+    },
+    {
+      "uri": "s3://__OMNI_TV2V_BUCKET__/raw/M-78_ctc_2d/Fluo-N2DL-HeLa/train/Fluo-N2DL-HeLa/01/t008.tif",
+      "version_id": "FA76W0OPQvb5.7XaCTNAVlm6UPCR.Kkk",
+      "etag": "\"6b3752e3d183614e671d1657535d3110\"",
+      "bytes": 861328,
+      "sha256": "27b0df8e6bed67066874e02b2776747d2e3326704a65eafefe4d5436018d995a"
+    },
+    {
+      "uri": "s3://__OMNI_TV2V_BUCKET__/raw/M-78_ctc_2d/Fluo-N2DL-HeLa/train/Fluo-N2DL-HeLa/01_GT/TRA/man_track008.tif",
+      "version_id": "QcRnUhXTkGbWVZeDLwf5zyWXAxi2XKJu",
+      "etag": "\"ccfd75dfeac58b505c35e24f65741520\"",
+      "bytes": 38622,
+      "sha256": "708a8a2d047b992c641547fef7bc05e69dd43a0963e2679f050e82577bc48ca6"
+    },
+    {
+      "uri": "s3://__OMNI_TV2V_BUCKET__/raw/M-78_ctc_2d/Fluo-N2DL-HeLa/train/Fluo-N2DL-HeLa/01/t009.tif",
+      "version_id": "w_CqE.cR9RuKgebCMX6kRr.Ge8wh2VYG",
+      "etag": "\"d912aeac0b2f404aa10a83fd73cf4c10\"",
+      "bytes": 863476,
+      "sha256": "100340332c11c9a3e5f0004ba8c9eb7262a59ee0ac9c323f630a488b853cbe4d"
+    },
+    {
+      "uri": "s3://__OMNI_TV2V_BUCKET__/raw/M-78_ctc_2d/Fluo-N2DL-HeLa/train/Fluo-N2DL-HeLa/01_GT/TRA/man_track009.tif",
+      "version_id": "IOZevVCAoY6kYbgW64B3yDdGJVtnQ5R1",
+      "etag": "\"17fd51270ef9766d2ba032b552afab7b\"",
+      "bytes": 38904,
+      "sha256": "b1efd4357655c60e88b0e79bab4f5a1246b2e72ce97d7b8206d0f91ca1b86c73"
+    },
+    {
+      "uri": "s3://__OMNI_TV2V_BUCKET__/raw/M-78_ctc_2d/Fluo-N2DL-HeLa/train/Fluo-N2DL-HeLa/01/t010.tif",
+      "version_id": "85SxvT9t3D9JQxtzWgQlqnXGnJ5ZKEpX",
+      "etag": "\"c8789fafff3522449676c5f25cd90b8d\"",
+      "bytes": 864898,
+      "sha256": "58aa5a4a94ac42cf3c01a8a524bc24d2fb8995a97024b1f863ff7b16ad05447c"
+    },
+    {
+      "uri": "s3://__OMNI_TV2V_BUCKET__/raw/M-78_ctc_2d/Fluo-N2DL-HeLa/train/Fluo-N2DL-HeLa/01_GT/TRA/man_track010.tif",
+      "version_id": "LDgZY78rPMkQU4EgxYVO4OanFP90BOGr",
+      "etag": "\"3ef22f0ad68387da313e7e13da862518\"",
+      "bytes": 38846,
+      "sha256": "659ae96598938b458e4cf38ff701ee95fa34995491a71ab92aed8014c2c9bd62"
+    },
+    {
+      "uri": "s3://__OMNI_TV2V_BUCKET__/raw/M-78_ctc_2d/Fluo-N2DL-HeLa/train/Fluo-N2DL-HeLa/01/t011.tif",
+      "version_id": "Usduiv_CzM5m3H5.k8O61kYNwMRMbxxG",
+      "etag": "\"2a5b47dc5d6354bdae6bdbb3403416a0\"",
+      "bytes": 865352,
+      "sha256": "4da01a555d9ce5a74ce7e6960b4b05b2fbadc13041da1f6b4def343f877471bf"
+    },
+    {
+      "uri": "s3://__OMNI_TV2V_BUCKET__/raw/M-78_ctc_2d/Fluo-N2DL-HeLa/train/Fluo-N2DL-HeLa/01_GT/TRA/man_track011.tif",
+      "version_id": "fmzzcQaCYSPJso.JHuowIqXPl1tqVTDK",
+      "etag": "\"39ef7ca048d9a0db2c6282e4cbd4ac32\"",
+      "bytes": 39146,
+      "sha256": "9325f6d851d4c7acc532034719ba4fe7893af35712a593ea95ff60739b58ba22"
+    },
+    {
+      "uri": "s3://__OMNI_TV2V_BUCKET__/raw/M-78_ctc_2d/Fluo-N2DL-HeLa/train/Fluo-N2DL-HeLa/01/t012.tif",
+      "version_id": "Jxy7n6PkzvgfQ5zmOUq9p3xZFCd4ZuHk",
+      "etag": "\"1e14e2c9db54be05334db65095332300\"",
+      "bytes": 867522,
+      "sha256": "c0daafaf0bc2edfc4e28ccf111519d3eaffa5145b7e0ccc4f5c5a2dce7f6eeb9"
+    },
+    {
+      "uri": "s3://__OMNI_TV2V_BUCKET__/raw/M-78_ctc_2d/Fluo-N2DL-HeLa/train/Fluo-N2DL-HeLa/01_GT/TRA/man_track012.tif",
+      "version_id": "r0PoonshAf_bWoZgtRw.vt2_sykdcWF0",
+      "etag": "\"7368178bc92aa486c54328a84e044690\"",
+      "bytes": 39076,
+      "sha256": "a1006d3c9f91bbe4c443900b1a17ba6f1a5caf3226ea659994f5929070ac3892"
+    },
+    {
+      "uri": "s3://__OMNI_TV2V_BUCKET__/raw/M-78_ctc_2d/Fluo-N2DL-HeLa/train/Fluo-N2DL-HeLa/01/t013.tif",
+      "version_id": "tF346IhVU8xxamEZa.GKZ_BY2ECbFVIC",
+      "etag": "\"3aeed90a0df2d889e5a62934282f67c7\"",
+      "bytes": 867446,
+      "sha256": "17aa5c138ae2784e3387e5dcffe4ddc141cf9bd588ba288d5b59754370a54046"
+    },
+    {
+      "uri": "s3://__OMNI_TV2V_BUCKET__/raw/M-78_ctc_2d/Fluo-N2DL-HeLa/train/Fluo-N2DL-HeLa/01_GT/TRA/man_track013.tif",
+      "version_id": "eDHwnWeDQrV5eBHxqIhK._RWZMMQGMaM",
+      "etag": "\"e71eb8b70bd3d423a5fedc242a53af2d\"",
+      "bytes": 38942,
+      "sha256": "fd9444ac79c91c30a87dc8d967d0579c03e11bdae90bafbd32b95fd6ae45b88f"
+    },
+    {
+      "uri": "s3://__OMNI_TV2V_BUCKET__/raw/M-78_ctc_2d/Fluo-N2DL-HeLa/train/Fluo-N2DL-HeLa/01/t014.tif",
+      "version_id": "B7SjqLDusKUQBN2Cy86Qpp4IcFW2jiVm",
+      "etag": "\"4d6934668cebf11256cf1467b9711eb2\"",
+      "bytes": 869068,
+      "sha256": "412147d620f4c182514969dc0162cae76c9ee5de394462ae5d572964f87c58d2"
+    },
+    {
+      "uri": "s3://__OMNI_TV2V_BUCKET__/raw/M-78_ctc_2d/Fluo-N2DL-HeLa/train/Fluo-N2DL-HeLa/01_GT/TRA/man_track014.tif",
+      "version_id": "ZF8jkifOKo4Lr5NQNtqEIzfqhXrOF.Mc",
+      "etag": "\"2a29ba5e927920fa2205cfcad3c008ac\"",
+      "bytes": 39054,
+      "sha256": "eee3c940e75a3ff62c0b4f3229905a43d629d5ef8299e5235f19edbf3b161918"
+    },
+    {
+      "uri": "s3://__OMNI_TV2V_BUCKET__/raw/M-78_ctc_2d/Fluo-N2DL-HeLa/train/Fluo-N2DL-HeLa/01/t015.tif",
+      "version_id": "UjxdaEpS0Ut8MU2KEsBcIMarb9tOmLAg",
+      "etag": "\"c6de456c40b1c31c3570e373bd53da15\"",
+      "bytes": 871084,
+      "sha256": "16d0ab975ca51f9e594c8b09020de4b1b34b706043f8c9b77861b6f50636a4c1"
+    },
+    {
+      "uri": "s3://__OMNI_TV2V_BUCKET__/raw/M-78_ctc_2d/Fluo-N2DL-HeLa/train/Fluo-N2DL-HeLa/01_GT/TRA/man_track015.tif",
+      "version_id": "zMsRsPSBWeBgmBa4tCSIPYekNXKxaBs9",
+      "etag": "\"ff2b171200352992d59e2947d36ff95f\"",
+      "bytes": 39254,
+      "sha256": "c3a185188b8c07d6f850e00ecab1b89f8a27ba647201661ddb2e9d8fb4f5e9a8"
+    },
+    {
+      "uri": "s3://__OMNI_TV2V_BUCKET__/raw/M-78_ctc_2d/Fluo-N2DL-HeLa/train/Fluo-N2DL-HeLa/01/t016.tif",
+      "version_id": "Gpw_TPhIjKfYIKLEY4Em2RmlaGDFu5IO",
+      "etag": "\"fb52a929c41f266a1cc2e4de043a9f5b\"",
+      "bytes": 872850,
+      "sha256": "7b498ee0188f8a19aa65b29a694f4dd505f7b415601d53dc5ceb16618250f6ed"
+    },
+    {
+      "uri": "s3://__OMNI_TV2V_BUCKET__/raw/M-78_ctc_2d/Fluo-N2DL-HeLa/train/Fluo-N2DL-HeLa/01_GT/TRA/man_track016.tif",
+      "version_id": "Vu2JnaihmGKbr3gbQMwhS9nb6paodfqG",
+      "etag": "\"f962d55bda8f4763403ae5c795f5e947\"",
+      "bytes": 39616,
+      "sha256": "846cb1e5157ea1ab25e1fa8327dfcea0c46cdb71c3668fc3e7867126141da3e0"
+    },
+    {
+      "uri": "s3://__OMNI_TV2V_BUCKET__/raw/M-78_ctc_2d/Fluo-N2DL-HeLa/train/Fluo-N2DL-HeLa/01/t017.tif",
+      "version_id": "V0CjEOyxabPPWRnVxo6HFuZtOHonlYBV",
+      "etag": "\"f1b1afe9447d76b0ab96323e8056456c\"",
+      "bytes": 874928,
+      "sha256": "79a9427a3d1b3e06e8518c9543de5bebe533c4d7837aa1fd1000bef8cfb14b5b"
+    },
+    {
+      "uri": "s3://__OMNI_TV2V_BUCKET__/raw/M-78_ctc_2d/Fluo-N2DL-HeLa/train/Fluo-N2DL-HeLa/01_GT/TRA/man_track017.tif",
+      "version_id": "IpW88JMVA0mwuVEyJCymT1SDXERrvvU.",
+      "etag": "\"cc16e8dfbffc77abd6d2d4dfc2c78b8b\"",
+      "bytes": 39720,
+      "sha256": "af282d93ea1112247edfc48e9c48a94ff1fbfed06f569bd7019584398fc546c4"
+    },
+    {
+      "uri": "s3://__OMNI_TV2V_BUCKET__/raw/M-78_ctc_2d/Fluo-N2DL-HeLa/train/Fluo-N2DL-HeLa/01/t018.tif",
+      "version_id": "fZzJQqGk31cVuKA3liIux3Wa2RF77J6h",
+      "etag": "\"c8a2d377c9c332e620547ea7ee221a93\"",
+      "bytes": 874856,
+      "sha256": "893df20ad649e05728509347a2d9c1f42b5c9ef766d81385b61f51cd69f1c8a4"
+    },
+    {
+      "uri": "s3://__OMNI_TV2V_BUCKET__/raw/M-78_ctc_2d/Fluo-N2DL-HeLa/train/Fluo-N2DL-HeLa/01_GT/TRA/man_track018.tif",
+      "version_id": "MxYu_do1T1wUip7LyvesVE5qF6IV5HHi",
+      "etag": "\"44ddbff3bd09183c01534530aa12fc6d\"",
+      "bytes": 39864,
+      "sha256": "3de39313f87c2ac2b611bc6bedbd7682857c6e3f8983a9d493c4d03f566ea546"
+    },
+    {
+      "uri": "s3://__OMNI_TV2V_BUCKET__/raw/M-78_ctc_2d/Fluo-N2DL-HeLa/train/Fluo-N2DL-HeLa/01/t019.tif",
+      "version_id": "ihwmK2JU09kQec44GTqUOR2OT2s8mqea",
+      "etag": "\"2e13b312806c66beb0e86a76198bcd75\"",
+      "bytes": 876712,
+      "sha256": "a4e544145a6116b49e4bc59618571a309200e594913f9836d667de61443f4128"
+    },
+    {
+      "uri": "s3://__OMNI_TV2V_BUCKET__/raw/M-78_ctc_2d/Fluo-N2DL-HeLa/train/Fluo-N2DL-HeLa/01_GT/TRA/man_track019.tif",
+      "version_id": "bKfq.Qp.HahvUYErpMzfQtXKSFd5qqzM",
+      "etag": "\"91f30d58fa5fe5f36b5ca1869386bc8c\"",
+      "bytes": 40002,
+      "sha256": "584ac2efee8efa2e14fa136227c0a370836aa8bf1a900c2dc3ce2ed1a83c413d"
+    },
+    {
+      "uri": "s3://__OMNI_TV2V_BUCKET__/raw/M-78_ctc_2d/Fluo-N2DL-HeLa/train/Fluo-N2DL-HeLa/01/t020.tif",
+      "version_id": "DsSyz5vGV3QxD1vZF.BxY.6.OWNYCPYO",
+      "etag": "\"a377adf5d809d9baf619f5943d3d9bf5\"",
+      "bytes": 879236,
+      "sha256": "d77d7fc8865e48bf01761ca52a54923ba4d1e179015d78ff4d6a09da8cb53340"
+    },
+    {
+      "uri": "s3://__OMNI_TV2V_BUCKET__/raw/M-78_ctc_2d/Fluo-N2DL-HeLa/train/Fluo-N2DL-HeLa/01_GT/TRA/man_track020.tif",
+      "version_id": "fZur1cYFPptuUfoMM5CcjNlpQop3Th7d",
+      "etag": "\"6b4de01517686bfb82397ce4f174f6d1\"",
+      "bytes": 40194,
+      "sha256": "3c9e2723a3eff84482e3c7a8a94cf31a7809895b18a4b6b4814f9cfe8d6e73bd"
+    },
+    {
+      "uri": "s3://__OMNI_TV2V_BUCKET__/raw/M-78_ctc_2d/Fluo-N2DL-HeLa/train/Fluo-N2DL-HeLa/01/t021.tif",
+      "version_id": "JMdi8zrWf1N2MzQFB6tY1RzO3flKGzDj",
+      "etag": "\"7e856b1e7e4d406def67dbb68400b158\"",
+      "bytes": 880020,
+      "sha256": "0f3a50babadd5b03e3d225964ed7982c54b51cffb24c5bfedd4789a8521f23c3"
+    },
+    {
+      "uri": "s3://__OMNI_TV2V_BUCKET__/raw/M-78_ctc_2d/Fluo-N2DL-HeLa/train/Fluo-N2DL-HeLa/01_GT/TRA/man_track021.tif",
+      "version_id": "vOFgVKn76D6I9585foucYNS.omCeyVCp",
+      "etag": "\"854ff80ce80be4dfa342e52d6ca8e794\"",
+      "bytes": 40296,
+      "sha256": "31a37b293af71690ecbf2f5196e5e54013641a50db4ab7d642b50401b6b9a3e0"
+    },
+    {
+      "uri": "s3://__OMNI_TV2V_BUCKET__/raw/M-78_ctc_2d/Fluo-N2DL-HeLa/train/Fluo-N2DL-HeLa/01/t022.tif",
+      "version_id": "XXh1bCo2XnzfzxAdsd5vn9v4WiBxQuBq",
+      "etag": "\"c309de78615e18df99c3d64e963065fd\"",
+      "bytes": 881362,
+      "sha256": "77de8e1b71b73b05180423c60318e67cb89ac81d8db81c1c0fa5912ef80a3d90"
+    },
+    {
+      "uri": "s3://__OMNI_TV2V_BUCKET__/raw/M-78_ctc_2d/Fluo-N2DL-HeLa/train/Fluo-N2DL-HeLa/01_GT/TRA/man_track022.tif",
+      "version_id": "0TRN32u_c9qZgtlFsSY3YQrx58gK2V9I",
+      "etag": "\"7a9706b6a81f7f6bb61409e663c8433b\"",
+      "bytes": 40464,
+      "sha256": "2774954c480a8f034a2e416fe9a242e24396b27c80757d3b2a4fdad084de05c5"
+    },
+    {
+      "uri": "s3://__OMNI_TV2V_BUCKET__/raw/M-78_ctc_2d/Fluo-N2DL-HeLa/train/Fluo-N2DL-HeLa/01/t023.tif",
+      "version_id": "IvLPaY6oOfiHqXAx2PbwU5nHijERatt3",
+      "etag": "\"303147d0122449192a24721c17de9635\"",
+      "bytes": 882000,
+      "sha256": "e1ee6135aba2f40421bfd84c577641e0a0a5070e0915810530c29225c231c2bb"
+    },
+    {
+      "uri": "s3://__OMNI_TV2V_BUCKET__/raw/M-78_ctc_2d/Fluo-N2DL-HeLa/train/Fluo-N2DL-HeLa/01_GT/TRA/man_track023.tif",
+      "version_id": "4ephDb5FpNHxqCI6EIUFU_JUAvwIxtgm",
+      "etag": "\"99e13bdcaadfa3ec250b2d9679016ac4\"",
+      "bytes": 40566,
+      "sha256": "915fd73d1857d4d9c3e511f685f13a77dde6a4f31498910610663e7fdf085ad3"
+    },
+    {
+      "uri": "s3://__OMNI_TV2V_BUCKET__/raw/M-78_ctc_2d/Fluo-N2DL-HeLa/train/Fluo-N2DL-HeLa/01/t024.tif",
+      "version_id": "SZLtPs3iuqYkaxD9YTjTe5AS4ibrKaMk",
+      "etag": "\"3205d8e010a24fdfae58bce8dce86487\"",
+      "bytes": 883460,
+      "sha256": "1a4f3744bd2fe575040a002e083224bea8a96769904345b5e65a31ea3efc1ef7"
+    },
+    {
+      "uri": "s3://__OMNI_TV2V_BUCKET__/raw/M-78_ctc_2d/Fluo-N2DL-HeLa/train/Fluo-N2DL-HeLa/01_GT/TRA/man_track024.tif",
+      "version_id": "nO.ZC4fX9UMhnVM6FUNYzPkWkpz2eH05",
+      "etag": "\"ae808ccbf22e7bd9140d41b6cee6b79a\"",
+      "bytes": 40722,
+      "sha256": "e29f082afc9aea04d19c0c1362a33b1ce5eba6aa2fbd592912b1d390c5bc5a95"
+    },
+    {
+      "uri": "s3://__OMNI_TV2V_BUCKET__/raw/M-78_ctc_2d/Fluo-N2DL-HeLa/train/Fluo-N2DL-HeLa/01/t025.tif",
+      "version_id": "GVH8m63pUzCa4rX_bXif1G25n72_72Sn",
+      "etag": "\"ac8a6f4744b8c30874e90bb85c28d4ca\"",
+      "bytes": 883282,
+      "sha256": "f0b97e2397b6e8834d99bbc0274807c212f898cca53357bec8060dbcaf689000"
+    },
+    {
+      "uri": "s3://__OMNI_TV2V_BUCKET__/raw/M-78_ctc_2d/Fluo-N2DL-HeLa/train/Fluo-N2DL-HeLa/01_GT/TRA/man_track025.tif",
+      "version_id": "H_Un2D8cYdAwaaZQnPD8Dw6AVRdc8IBh",
+      "etag": "\"e69abaceb3560e611005f3ad98df9416\"",
+      "bytes": 40726,
+      "sha256": "97f8da9e63ee462511c331d5b0745f48dc823bf3bb31f1d6764fe4a5c0956850"
+    },
+    {
+      "uri": "s3://__OMNI_TV2V_BUCKET__/raw/M-78_ctc_2d/Fluo-N2DL-HeLa/train/Fluo-N2DL-HeLa/01/t026.tif",
+      "version_id": "cby7i5bxa4Im5wgeOnVEQZ9RH58ccUF8",
+      "etag": "\"d74a32032f38933a11a0afaedef2b92f\"",
+      "bytes": 884130,
+      "sha256": "539ac7765a60b6c9ca84905fae48e4e54970966c2f5e03056c4ce5e1d8cbe365"
+    },
+    {
+      "uri": "s3://__OMNI_TV2V_BUCKET__/raw/M-78_ctc_2d/Fluo-N2DL-HeLa/train/Fluo-N2DL-HeLa/01_GT/TRA/man_track026.tif",
+      "version_id": "_RaBTUEwHtMpUa8eSQnof1B3Rko7vPYe",
+      "etag": "\"df5d48ab706cc4c8fa6ca2886a5811e2\"",
+      "bytes": 40596,
+      "sha256": "905b5c7e2cf4f05005dedddbfc72a5c8af09cb523429cc16a5f1780bf7e8936f"
+    },
+    {
+      "uri": "s3://__OMNI_TV2V_BUCKET__/raw/M-78_ctc_2d/Fluo-N2DL-HeLa/train/Fluo-N2DL-HeLa/01/t027.tif",
+      "version_id": "0OoYUfyNzonF9TCqEDQdvzhU_InRBV23",
+      "etag": "\"75437a7463f287195426a09fa0069002\"",
+      "bytes": 885836,
+      "sha256": "1844667fa775196753cf27593294d2925d461db707d59960b9c60e90b96d2a49"
+    },
+    {
+      "uri": "s3://__OMNI_TV2V_BUCKET__/raw/M-78_ctc_2d/Fluo-N2DL-HeLa/train/Fluo-N2DL-HeLa/01_GT/TRA/man_track027.tif",
+      "version_id": "M32UiH9T9TglyOyp4PDA5XW0jKI_0j6V",
+      "etag": "\"d33047a31627cb294a933249fbf5d587\"",
+      "bytes": 40718,
+      "sha256": "c46e380615ac0c689df4b1cb5dde09c5bbf188226d803e00eeff95c3dcb89b29"
+    },
+    {
+      "uri": "s3://__OMNI_TV2V_BUCKET__/raw/M-78_ctc_2d/Fluo-N2DL-HeLa/train/Fluo-N2DL-HeLa/01/t028.tif",
+      "version_id": "OhpoktjHATmhM98o8WxeUDja_BNxspkO",
+      "etag": "\"afd23e32ed130bc3ebba79073f1c0d39\"",
+      "bytes": 885320,
+      "sha256": "336c4c7b66645f39dc35b805326c620b3173fdfaeaa6553f6b692e38fe0fb7e0"
+    },
+    {
+      "uri": "s3://__OMNI_TV2V_BUCKET__/raw/M-78_ctc_2d/Fluo-N2DL-HeLa/train/Fluo-N2DL-HeLa/01_GT/TRA/man_track028.tif",
+      "version_id": "nYVgCWawVVzw8zwdtUcIGbtsMfnjj5lF",
+      "etag": "\"cd5eed3288142ce036d26d87237de094\"",
+      "bytes": 40984,
+      "sha256": "0c210d560038774763babdc0f4cb38611d7659f154e483873a8cf25208afe392"
+    },
+    {
+      "uri": "s3://__OMNI_TV2V_BUCKET__/raw/M-78_ctc_2d/Fluo-N2DL-HeLa/train/Fluo-N2DL-HeLa/01/t029.tif",
+      "version_id": "17DFk4KoLljxsDcdtCtxOjmrw6qSg9tc",
+      "etag": "\"fabfb5790d958fb895cd41ae9dbe0697\"",
+      "bytes": 886214,
+      "sha256": "a8c760ae047bbaa7bce8954c2cfec4b7cc28c553e401d494e5259eaf859fbb90"
+    },
+    {
+      "uri": "s3://__OMNI_TV2V_BUCKET__/raw/M-78_ctc_2d/Fluo-N2DL-HeLa/train/Fluo-N2DL-HeLa/01_GT/TRA/man_track029.tif",
+      "version_id": "CpYCYzFeMNv0UnJk1mvEahAwccarnr6m",
+      "etag": "\"6edfebd6efd100e9cce9678e23d0fdc6\"",
+      "bytes": 41000,
+      "sha256": "e0809f0a7339e85aa5a0217a17462aa5ead4b78e62f39f5a0847e0d8eaf3f8a7"
+    },
+    {
+      "uri": "s3://__OMNI_TV2V_BUCKET__/raw/M-78_ctc_2d/Fluo-N2DL-HeLa/train/Fluo-N2DL-HeLa/01/t030.tif",
+      "version_id": "Knwy9kANLHyevokIlognSS_OYCEdVB3A",
+      "etag": "\"75c46811fc05db974e3b928c1cdc6f8a\"",
+      "bytes": 886394,
+      "sha256": "e442f357355bc76ce44c3a0a38bb1133c8a793716686f668b4d77084c58954ac"
+    },
+    {
+      "uri": "s3://__OMNI_TV2V_BUCKET__/raw/M-78_ctc_2d/Fluo-N2DL-HeLa/train/Fluo-N2DL-HeLa/01_GT/TRA/man_track030.tif",
+      "version_id": "CSOJxSzo0o3sJZgkyWRehKojoWNuEexm",
+      "etag": "\"d9ce6cf5eba3c44e1083d59fcb80867d\"",
+      "bytes": 40812,
+      "sha256": "1f1aeef5bf4db727098310a7d11a6024bd2584cdb97cefc04afa6a5a040de84c"
+    },
+    {
+      "uri": "s3://__OMNI_TV2V_BUCKET__/raw/M-78_ctc_2d/Fluo-N2DL-HeLa/train/Fluo-N2DL-HeLa/01/t031.tif",
+      "version_id": "mKd7bKUNFfQjS5URPzW4.Or1sBsAK9pF",
+      "etag": "\"b0d2e873ca26bbeba07e9cd73f8e812f\"",
+      "bytes": 887986,
+      "sha256": "0ba41f05d45d4ac1705797ae0fd55ef6d05ed9e3c6fd2f7f481a234c78539063"
+    },
+    {
+      "uri": "s3://__OMNI_TV2V_BUCKET__/raw/M-78_ctc_2d/Fluo-N2DL-HeLa/train/Fluo-N2DL-HeLa/01_GT/TRA/man_track031.tif",
+      "version_id": "tqx1Jfy0AfCAgTf_K6AzvwO1YMQetdht",
+      "etag": "\"21d0f541ec429d00ec66ac55d375c6d4\"",
+      "bytes": 40846,
+      "sha256": "6e583058166934fc9915136b6ed6a77a951119c03dcb5274fc2c493ea11dbd1b"
+    },
+    {
+      "uri": "s3://__OMNI_TV2V_BUCKET__/raw/M-78_ctc_2d/Fluo-N2DL-HeLa/train/Fluo-N2DL-HeLa/01/t032.tif",
+      "version_id": "0uuTh0NPhb0qaBBiM.2BGqIIxX.1Lhu5",
+      "etag": "\"cc9c27fc86232a92f41f02fe5fec1ff4\"",
+      "bytes": 887794,
+      "sha256": "7e22151b6d14edf221db51c8b9a0bb5d8b70f66e2259ebd3182a641c3e0811b4"
+    },
+    {
+      "uri": "s3://__OMNI_TV2V_BUCKET__/raw/M-78_ctc_2d/Fluo-N2DL-HeLa/train/Fluo-N2DL-HeLa/01_GT/TRA/man_track032.tif",
+      "version_id": "vqt5XSZVAsNxwmLdDAWySXQMPneLJbw5",
+      "etag": "\"25b2538379aa0541af7155f45c504450\"",
+      "bytes": 40860,
+      "sha256": "3d1fd64a0768570cac5c389c5fa56d52ace7aaa050b13009c331ec43e45840e6"
+    },
+    {
+      "uri": "s3://__OMNI_TV2V_BUCKET__/raw/M-78_ctc_2d/Fluo-N2DL-HeLa/train/Fluo-N2DL-HeLa/01/t033.tif",
+      "version_id": "BGTGchAQTDo5vuftvNZ.M9X.1fQd6srW",
+      "etag": "\"48e24c5bbf9a0dabee150535c1a60781\"",
+      "bytes": 887822,
+      "sha256": "dce19c906bf098c1a8404c631efa6f4166521f0aa717969a1d08b80c07a25044"
+    },
+    {
+      "uri": "s3://__OMNI_TV2V_BUCKET__/raw/M-78_ctc_2d/Fluo-N2DL-HeLa/train/Fluo-N2DL-HeLa/01_GT/TRA/man_track033.tif",
+      "version_id": "NykQ4b0kPZmo.uuPkTR32yhk0Mn7GwJb",
+      "etag": "\"a0ed709415999c8ba8f6f89cfc01e46b\"",
+      "bytes": 41002,
+      "sha256": "c87b30b53e0dd9f88e7dfa75742548ffbfe70e2332be7c3c6b1b484c4f5d988d"
+    },
+    {
+      "uri": "s3://__OMNI_TV2V_BUCKET__/raw/M-78_ctc_2d/Fluo-N2DL-HeLa/train/Fluo-N2DL-HeLa/01/t034.tif",
+      "version_id": "Odcc6AnNj515YiyQdcXob5AJuZgOby3W",
+      "etag": "\"ba744ded02f22ae7269d73aef5bbf3e6\"",
+      "bytes": 889802,
+      "sha256": "94cef4f5f6df3355b91519521e14ecfef451d71d0829053ab4535585b5851305"
+    },
+    {
+      "uri": "s3://__OMNI_TV2V_BUCKET__/raw/M-78_ctc_2d/Fluo-N2DL-HeLa/train/Fluo-N2DL-HeLa/01_GT/TRA/man_track034.tif",
+      "version_id": "La1OyB7yDduCSCcFAK53pYTNtvc6PfG6",
+      "etag": "\"4203bfea37942039b31caa30a18987f5\"",
+      "bytes": 41234,
+      "sha256": "8b466035ce57330ae2887ccc87b97c7eb48077882057a9a7bc2084676f2cf9d5"
+    },
+    {
+      "uri": "s3://__OMNI_TV2V_BUCKET__/raw/M-78_ctc_2d/Fluo-N2DL-HeLa/train/Fluo-N2DL-HeLa/01/t035.tif",
+      "version_id": "9J.TmiNXaPdw6n5inG_DPOVcCc50G.gi",
+      "etag": "\"46d910c82c85e94fdb0939a73ed5632c\"",
+      "bytes": 889676,
+      "sha256": "61e13bab2f18350b3945641064acfbbf2ec674fc1f1d7ba5d1b5d906f4c7f7cc"
+    },
+    {
+      "uri": "s3://__OMNI_TV2V_BUCKET__/raw/M-78_ctc_2d/Fluo-N2DL-HeLa/train/Fluo-N2DL-HeLa/01_GT/TRA/man_track035.tif",
+      "version_id": "9_jo_Ax3z_9A47HPzGyK6_vZ4aLELCVp",
+      "etag": "\"e62251b2a4be8b84f7078f19c3e8af72\"",
+      "bytes": 41238,
+      "sha256": "6ae0068bb386be935f5c9628bc15ecd2a421aebab40002245d5abec9451147dd"
+    },
+    {
+      "uri": "s3://__OMNI_TV2V_BUCKET__/raw/M-78_ctc_2d/Fluo-N2DL-HeLa/train/Fluo-N2DL-HeLa/01/t036.tif",
+      "version_id": "sitkTvIogxZoGmfaJVn.pBzc38cMffal",
+      "etag": "\"d81a25531beadd2e93e5e70ee1c3611d\"",
+      "bytes": 891094,
+      "sha256": "94ddc779d6dc550915498d7e66dc055c28af8ef9e80ac1f6e44109a71394733d"
+    },
+    {
+      "uri": "s3://__OMNI_TV2V_BUCKET__/raw/M-78_ctc_2d/Fluo-N2DL-HeLa/train/Fluo-N2DL-HeLa/01_GT/TRA/man_track036.tif",
+      "version_id": "8pFt9DKj1xC7QmFgzx5BcSJEySX53yp0",
+      "etag": "\"a76ed4fe8c02d7379e95405ac5d51e1a\"",
+      "bytes": 41444,
+      "sha256": "d190458d5b094f357bf4e9c673a0485960e852c86ab97f65fb8c901f587e612d"
+    },
+    {
+      "uri": "s3://__OMNI_TV2V_BUCKET__/raw/M-78_ctc_2d/Fluo-N2DL-HeLa/train/Fluo-N2DL-HeLa/01/t037.tif",
+      "version_id": "wrwIrTKmp4pRJeOpm8dS_K0PcpQhurWf",
+      "etag": "\"9a34bc8f1dbb59d23a673b0c92e0772b\"",
+      "bytes": 889826,
+      "sha256": "baa44672f847c84eecc2aef6c827457c37ef69b46dee3e107c1e54c644115bae"
+    },
+    {
+      "uri": "s3://__OMNI_TV2V_BUCKET__/raw/M-78_ctc_2d/Fluo-N2DL-HeLa/train/Fluo-N2DL-HeLa/01_GT/TRA/man_track037.tif",
+      "version_id": "kVt782usjVnLG8Kmbf.zHyntDZCTFgWF",
+      "etag": "\"b67b367e73b350183a6364cbf75ff1ba\"",
+      "bytes": 41292,
+      "sha256": "02ea5a67daa41be25a70900f4d82ef1d089651a62f65179bbb53da2186670688"
+    },
+    {
+      "uri": "s3://__OMNI_TV2V_BUCKET__/raw/M-78_ctc_2d/Fluo-N2DL-HeLa/train/Fluo-N2DL-HeLa/01/t038.tif",
+      "version_id": "fY8OgKbSddUklGBr4aCLfKN5v727Br8B",
+      "etag": "\"4ca79136ceaab7dd82a2d5fab1211010\"",
+      "bytes": 891390,
+      "sha256": "75bb067dc4727dc9c9ddeabc2f0b50fbb3afe0c810f192d35bdcdd26130d58b4"
+    },
+    {
+      "uri": "s3://__OMNI_TV2V_BUCKET__/raw/M-78_ctc_2d/Fluo-N2DL-HeLa/train/Fluo-N2DL-HeLa/01_GT/TRA/man_track038.tif",
+      "version_id": "rp5ocGgC090kDYcSk45DGdSimloLZ1rm",
+      "etag": "\"377b04d95709cc498e807aaa28279100\"",
+      "bytes": 41426,
+      "sha256": "20b9d9ab6f2e71940e2b7374b4369f14278380e28b3d73ffaf755b173034cd80"
+    },
+    {
+      "uri": "s3://__OMNI_TV2V_BUCKET__/raw/M-78_ctc_2d/Fluo-N2DL-HeLa/train/Fluo-N2DL-HeLa/01/t039.tif",
+      "version_id": "Rr4MFuXuIoS_YW3jNJy4NFTfDQKibilw",
+      "etag": "\"6b4bdb51544f072ac5d6e10e5180130e\"",
+      "bytes": 891642,
+      "sha256": "a6f857cf74ca6fad0a50b24bc786ee9af3ae8c88162ee8620b076822bbde01c6"
+    },
+    {
+      "uri": "s3://__OMNI_TV2V_BUCKET__/raw/M-78_ctc_2d/Fluo-N2DL-HeLa/train/Fluo-N2DL-HeLa/01_GT/TRA/man_track039.tif",
+      "version_id": "AJpVqaaJ4knD54yz1USkcIoZbkeFR6_P",
+      "etag": "\"69284ec18731998c03955ad1e10016f7\"",
+      "bytes": 41582,
+      "sha256": "ba9ccfb78706e925ae1398ba3c77db14efb9f17662fcdd7b65b6b56666d37d9d"
+    },
+    {
+      "uri": "s3://__OMNI_TV2V_BUCKET__/raw/M-78_ctc_2d/Fluo-N2DL-HeLa/train/Fluo-N2DL-HeLa/01/t040.tif",
+      "version_id": "teaLGpiJPKBue.DQaOzjpSNzbbTLPk4P",
+      "etag": "\"1a9828b1a2836382cad975eb881c6ea9\"",
+      "bytes": 893766,
+      "sha256": "71a3f1ed472019d745a1c0eb7c135f30f986493c5cbdd256da2a03ea0209f353"
+    },
+    {
+      "uri": "s3://__OMNI_TV2V_BUCKET__/raw/M-78_ctc_2d/Fluo-N2DL-HeLa/train/Fluo-N2DL-HeLa/01_GT/TRA/man_track040.tif",
+      "version_id": "okPH1TWSlFt9ZbnBzJki8wEj4q6jN3pb",
+      "etag": "\"74bd814987083b360f431b3ea2b01b51\"",
+      "bytes": 41682,
+      "sha256": "f3d6949434afc8b8e4334b68d5fdcc0b0b66f7a1587b4de58bd01cc7b9dbcd2a"
+    },
+    {
+      "uri": "s3://__OMNI_TV2V_BUCKET__/raw/M-78_ctc_2d/Fluo-N2DL-HeLa/train/Fluo-N2DL-HeLa/01/t041.tif",
+      "version_id": "QT2wbVnce5uPZFjfBt67QPBjJjKq0wp4",
+      "etag": "\"897edc0af28e131d5af894bf5dc1cd75\"",
+      "bytes": 895856,
+      "sha256": "ed32a0515e98defa809f4bbad0abe4de1fcb4ea68a630f02a224b29b493248a9"
+    },
+    {
+      "uri": "s3://__OMNI_TV2V_BUCKET__/raw/M-78_ctc_2d/Fluo-N2DL-HeLa/train/Fluo-N2DL-HeLa/01_GT/TRA/man_track041.tif",
+      "version_id": "IqEfLRvUJcriY7_Be9oECkQNGWBGXu.b",
+      "etag": "\"9ee9d360ce5cddd282748e3e5b53208f\"",
+      "bytes": 41906,
+      "sha256": "f7c76034537fddad06b9948356c9abfd5642d23b9788980687b5d29a4a21a44d"
+    },
+    {
+      "uri": "s3://__OMNI_TV2V_BUCKET__/raw/M-78_ctc_2d/Fluo-N2DL-HeLa/train/Fluo-N2DL-HeLa/01/t042.tif",
+      "version_id": "sqHAlD19aKn7LI.X3EFxFP9Tp02oWJTr",
+      "etag": "\"1f9ec44b2e128c8d52fba544b2fbf37b\"",
+      "bytes": 896058,
+      "sha256": "d26e3df19145648d4d8e0a1d4fd8a8abdda1a3bdb82ab132ad05f11cca702fc7"
+    },
+    {
+      "uri": "s3://__OMNI_TV2V_BUCKET__/raw/M-78_ctc_2d/Fluo-N2DL-HeLa/train/Fluo-N2DL-HeLa/01_GT/TRA/man_track042.tif",
+      "version_id": "4LzrPPhNsPlPFS7brT2bFZgyIMNDoL43",
+      "etag": "\"ff0472490925ee0b272ec2269d6ab207\"",
+      "bytes": 42176,
+      "sha256": "2aa6c81e121b3db2f5f2e443e9592aa9c8285b8bbb15bc4ed655fc9eddcd9a6f"
+    },
+    {
+      "uri": "s3://__OMNI_TV2V_BUCKET__/raw/M-78_ctc_2d/Fluo-N2DL-HeLa/train/Fluo-N2DL-HeLa/01/t043.tif",
+      "version_id": "V2aKB1CzE86LDFeAIqZrmqGyMJCH3lxM",
+      "etag": "\"7f2d45860821ebf72c883a38b6d26c68\"",
+      "bytes": 899692,
+      "sha256": "9b33043e606f61e09d90a8a295590391d7fdd8bfde338c4e2c635cf0c6b6137d"
+    },
+    {
+      "uri": "s3://__OMNI_TV2V_BUCKET__/raw/M-78_ctc_2d/Fluo-N2DL-HeLa/train/Fluo-N2DL-HeLa/01_GT/TRA/man_track043.tif",
+      "version_id": "zVCXDA050lPwmsJxRwwI2tHhfTxmuFvd",
+      "etag": "\"a7dc83624e5c7f5565c969992d58bf8c\"",
+      "bytes": 42398,
+      "sha256": "4842ee2e604ae5c2612d48c37a14b764b69a2bd1619d2fd4ad40863009746ea7"
+    },
+    {
+      "uri": "s3://__OMNI_TV2V_BUCKET__/raw/M-78_ctc_2d/Fluo-N2DL-HeLa/train/Fluo-N2DL-HeLa/01/t044.tif",
+      "version_id": "rCqODMVwoQbjdOg2yiqunrCcNBjJ4oB7",
+      "etag": "\"4cf4c6f1cf22c36c56ef78a4f1d67cdc\"",
+      "bytes": 901530,
+      "sha256": "161515e113472f5b52b672563c1e808fbd9c95f34594c013fff7c58944f690b0"
+    },
+    {
+      "uri": "s3://__OMNI_TV2V_BUCKET__/raw/M-78_ctc_2d/Fluo-N2DL-HeLa/train/Fluo-N2DL-HeLa/01_GT/TRA/man_track044.tif",
+      "version_id": "CZd.isuzcg1SGlBU_C1RbbG.jvSQe9mJ",
+      "etag": "\"baff7ac7682f888dfbc1ac31f88333e0\"",
+      "bytes": 42490,
+      "sha256": "008e8ec358bcbc8bd111669c5d69fa4de491cf570f3f1667b436eea22194e5c3"
+    },
+    {
+      "uri": "s3://__OMNI_TV2V_BUCKET__/raw/M-78_ctc_2d/Fluo-N2DL-HeLa/train/Fluo-N2DL-HeLa/01/t045.tif",
+      "version_id": "YvNs0xUvjDWSWseZB6DSfy13uSqo877U",
+      "etag": "\"ba7b11381cbfe1126aa271e75f0b9dc4\"",
+      "bytes": 903830,
+      "sha256": "19f3d8594dd0d1eeb3261889e95030637e5614e2255d63ef60803eeb56e364e3"
+    },
+    {
+      "uri": "s3://__OMNI_TV2V_BUCKET__/raw/M-78_ctc_2d/Fluo-N2DL-HeLa/train/Fluo-N2DL-HeLa/01_GT/TRA/man_track045.tif",
+      "version_id": ".uM3TyrarWltpf7ih6OOpzyVRUiF3C2d",
+      "etag": "\"e737ffaf5c825d4fd0f80315667ca104\"",
+      "bytes": 42784,
+      "sha256": "9e43264e0d6b32006f1237deda82dd00f3832f330df8bfd4694ad895bbdf1d5c"
+    },
+    {
+      "uri": "s3://__OMNI_TV2V_BUCKET__/raw/M-78_ctc_2d/Fluo-N2DL-HeLa/train/Fluo-N2DL-HeLa/01/t046.tif",
+      "version_id": "BK0yNwwMpX446bY9J3m5sce.q5qampvq",
+      "etag": "\"b8906aeaf27c920b7138db1c416c157a\"",
+      "bytes": 905472,
+      "sha256": "f32ca43501e6514f471762ffde54e834e8dc2f99fb3691eaa5f8cc8eaedb0cd3"
+    },
+    {
+      "uri": "s3://__OMNI_TV2V_BUCKET__/raw/M-78_ctc_2d/Fluo-N2DL-HeLa/train/Fluo-N2DL-HeLa/01_GT/TRA/man_track046.tif",
+      "version_id": "go7NVu8xavn6LfCzeaGgTnKzXBSDEBq8",
+      "etag": "\"c0661219eb86624557c878ba70104386\"",
+      "bytes": 43028,
+      "sha256": "bd374308efe96935e6e34ec5ff82852d0d5540032c5133caf116ccef43157b86"
+    },
+    {
+      "uri": "s3://__OMNI_TV2V_BUCKET__/raw/M-78_ctc_2d/Fluo-N2DL-HeLa/train/Fluo-N2DL-HeLa/01/t047.tif",
+      "version_id": "swZzeEZFPveoY5LCP8MOG.SG2cWJqJsS",
+      "etag": "\"acd12d6bc2308ed93ba2b1fed62c4424\"",
+      "bytes": 907300,
+      "sha256": "e10edd6fd2f0d25a09e692e5628733997ccced60bbfb674bda9612c88ef8f2bf"
+    },
+    {
+      "uri": "s3://__OMNI_TV2V_BUCKET__/raw/M-78_ctc_2d/Fluo-N2DL-HeLa/train/Fluo-N2DL-HeLa/01_GT/TRA/man_track047.tif",
+      "version_id": "VCA3S7nksX1TgtdkpzjIKj6MpiQbvBuU",
+      "etag": "\"a875b34f666bf9a5123c95c66db2a589\"",
+      "bytes": 43298,
+      "sha256": "6fdc8e75a42aea9b8f7d03f29b54b1170a495482c99beee61cef5282dd9e2595"
+    },
+    {
+      "uri": "s3://__OMNI_TV2V_BUCKET__/raw/M-78_ctc_2d/Fluo-N2DL-HeLa/train/Fluo-N2DL-HeLa/02/t000.tif",
+      "version_id": "939i7s1eDfjdYskRcos77KBF9EvgJS.P",
+      "etag": "\"33ba3958493af6a14c9413c83ce8954c\"",
+      "bytes": 946780,
+      "sha256": "770eb8ff906c261f06bb16efc01c3cb4fda7216bc4340ee370db186c3405cdef"
+    },
+    {
+      "uri": "s3://__OMNI_TV2V_BUCKET__/raw/M-78_ctc_2d/Fluo-N2DL-HeLa/train/Fluo-N2DL-HeLa/02_GT/TRA/man_track000.tif",
+      "version_id": "N4SmdU096_Tmi_NfHyHOPDZWuI5gEwFf",
+      "etag": "\"4e4b35d702b99505dde88db725806958\"",
+      "bytes": 38836,
+      "sha256": "1c2428e7928199f71e89661c382c978ee9c61c559276816cd113466f3dd5e6bf"
+    },
+    {
+      "uri": "s3://__OMNI_TV2V_BUCKET__/raw/M-78_ctc_2d/Fluo-N2DL-HeLa/train/Fluo-N2DL-HeLa/02/t001.tif",
+      "version_id": "X2_jGmOTHRflw_ijscYpVcrd.2zSBgbS",
+      "etag": "\"aeaa0a3faa8ab791be45544bd6576a15\"",
+      "bytes": 959030,
+      "sha256": "94567b970172824ca607b8b68648dfef15b2c26a9fe21e535eb9665b50dda75a"
+    },
+    {
+      "uri": "s3://__OMNI_TV2V_BUCKET__/raw/M-78_ctc_2d/Fluo-N2DL-HeLa/train/Fluo-N2DL-HeLa/02_GT/TRA/man_track001.tif",
+      "version_id": "FPkrx._huHB69yvqZh8cajWfL.BILlXS",
+      "etag": "\"172988e4bf8ba127dc6707558129004a\"",
+      "bytes": 39154,
+      "sha256": "c986177175b9335774ae553a8b66615d5fff00af3be0b999f3abdfb9df300ce8"
+    },
+    {
+      "uri": "s3://__OMNI_TV2V_BUCKET__/raw/M-78_ctc_2d/Fluo-N2DL-HeLa/train/Fluo-N2DL-HeLa/02/t002.tif",
+      "version_id": "qtZ19FWjNDcE1h9JFGL4AD80to5H3qP3",
+      "etag": "\"7db80d4169812bc46f2041349b40a777\"",
+      "bytes": 962594,
+      "sha256": "5795d96537c7647efc8a8924027ee866a43267e1d017ed4320492c52aadd70f2"
+    },
+    {
+      "uri": "s3://__OMNI_TV2V_BUCKET__/raw/M-78_ctc_2d/Fluo-N2DL-HeLa/train/Fluo-N2DL-HeLa/02_GT/TRA/man_track002.tif",
+      "version_id": "wD5SHzfS0utF_4bz7G0Uzyt3VAXOMDnx",
+      "etag": "\"0fbfee445e810a1209a40af47bebbcea\"",
+      "bytes": 39246,
+      "sha256": "f262289bcaac3f097ed1d76e12c592743f1a7180da299a748441dedbe9c0c270"
+    },
+    {
+      "uri": "s3://__OMNI_TV2V_BUCKET__/raw/M-78_ctc_2d/Fluo-N2DL-HeLa/train/Fluo-N2DL-HeLa/02/t003.tif",
+      "version_id": "hT0tb270ubvgNUMlW4XFtujsojygCpRs",
+      "etag": "\"f0a578585f67c1d5f6d93fc225af574f\"",
+      "bytes": 963508,
+      "sha256": "1e194987ba21ed38c2af0e623c9533758b71e63573ba99ce26d196ac28cb9f36"
+    },
+    {
+      "uri": "s3://__OMNI_TV2V_BUCKET__/raw/M-78_ctc_2d/Fluo-N2DL-HeLa/train/Fluo-N2DL-HeLa/02_GT/TRA/man_track003.tif",
+      "version_id": "ntYD505eV.REAdc0p3JdbVVp048vR888",
+      "etag": "\"62396623b961fb84b2ec3b16abb46e08\"",
+      "bytes": 39214,
+      "sha256": "d19e3f0cb13ed2dede37fe02a908fd5dea570d3ac31897f1d040477873ca0f94"
+    },
+    {
+      "uri": "s3://__OMNI_TV2V_BUCKET__/raw/M-78_ctc_2d/Fluo-N2DL-HeLa/train/Fluo-N2DL-HeLa/02/t004.tif",
+      "version_id": "aEgNzwShLUY_WbZHiMY.ydfZEkNbgULc",
+      "etag": "\"bad6099eadf1c61565cd77931eb6b286\"",
+      "bytes": 966890,
+      "sha256": "ce7caf4f17c8e3e86947ca087c8b2091fafc9cd315ae9c09f7346fc30f54ad17"
+    },
+    {
+      "uri": "s3://__OMNI_TV2V_BUCKET__/raw/M-78_ctc_2d/Fluo-N2DL-HeLa/train/Fluo-N2DL-HeLa/02_GT/TRA/man_track004.tif",
+      "version_id": "soalT.Kq28SjynvpavgvWb5HLKrRZz8K",
+      "etag": "\"c11d4c02f39044011cfc4bdb42d1ffc6\"",
+      "bytes": 39396,
+      "sha256": "342c3df4c61eb9b1e9c429172b1cbd5a47f3e13653edc5b7ad404b35ce3a1687"
+    },
+    {
+      "uri": "s3://__OMNI_TV2V_BUCKET__/raw/M-78_ctc_2d/Fluo-N2DL-HeLa/train/Fluo-N2DL-HeLa/02/t005.tif",
+      "version_id": "YC0cWmuDZafNzysK3wyMQOAuAr1vX8fi",
+      "etag": "\"6091073c3b8a24c87fdef37d16865fdc\"",
+      "bytes": 970612,
+      "sha256": "e6b65e03c58be786e4fb26cf2dcb8dd490e4d22111495f22b00d09015a450164"
+    },
+    {
+      "uri": "s3://__OMNI_TV2V_BUCKET__/raw/M-78_ctc_2d/Fluo-N2DL-HeLa/train/Fluo-N2DL-HeLa/02_GT/TRA/man_track005.tif",
+      "version_id": "oZaKz5fr94WK8rPBWXYDS23FZ6gJ5ky8",
+      "etag": "\"8bd94fee5eee73d74e982f69936ffd05\"",
+      "bytes": 39624,
+      "sha256": "5a66cd1263259e3432557158b9744effc0b89873e8c9d8c482c1dcb29d4ba9f1"
+    },
+    {
+      "uri": "s3://__OMNI_TV2V_BUCKET__/raw/M-78_ctc_2d/Fluo-N2DL-HeLa/train/Fluo-N2DL-HeLa/02/t006.tif",
+      "version_id": "p7ezQVYScbDE5oPyFWn.ySe7B4eMfznR",
+      "etag": "\"ccb3a1f3dd5ae50827573b31b09a9241\"",
+      "bytes": 975552,
+      "sha256": "11d5a826235403339db5957c6bb914548bd42e2bd67235444dc8657d5a08671f"
+    },
+    {
+      "uri": "s3://__OMNI_TV2V_BUCKET__/raw/M-78_ctc_2d/Fluo-N2DL-HeLa/train/Fluo-N2DL-HeLa/02_GT/TRA/man_track006.tif",
+      "version_id": "8hQnnVhDiLD5sB2NfsKCAoxXNxvF_Www",
+      "etag": "\"aa878242ed8ee990111a95afbae9ee42\"",
+      "bytes": 39904,
+      "sha256": "c32c1c819dea73085e3eefdfc327cf6de6901e892e61b41de35cbd4c67038999"
+    },
+    {
+      "uri": "s3://__OMNI_TV2V_BUCKET__/raw/M-78_ctc_2d/Fluo-N2DL-HeLa/train/Fluo-N2DL-HeLa/02/t007.tif",
+      "version_id": "VWivtmIiyTUIGgacjTexybmIhDk34uPW",
+      "etag": "\"eb34e943e95b1c8b400859068cbb5e7d\"",
+      "bytes": 978940,
+      "sha256": "33ed4b99babc3f303e711cd08f9dfef06b7664f3dcf38254dc386fbab8a0d236"
+    },
+    {
+      "uri": "s3://__OMNI_TV2V_BUCKET__/raw/M-78_ctc_2d/Fluo-N2DL-HeLa/train/Fluo-N2DL-HeLa/02_GT/TRA/man_track007.tif",
+      "version_id": "QxQkyIdsSZl_CsIPzDjWT39K..XHb05s",
+      "etag": "\"49765963f3c3c3f1a9a0df17062298cd\"",
+      "bytes": 40166,
+      "sha256": "fead4c249df1c30be3643797afb78efcbdbb14ef3dbc238f5b0bbd647d4c3dbe"
+    },
+    {
+      "uri": "s3://__OMNI_TV2V_BUCKET__/raw/M-78_ctc_2d/Fluo-N2DL-HeLa/train/Fluo-N2DL-HeLa/02/t008.tif",
+      "version_id": "umotrAs4uJqpJq3pYjz2UmQE9kcLxetH",
+      "etag": "\"bab149848e6209429f236c358e3705c0\"",
+      "bytes": 984144,
+      "sha256": "74e8e0ad0d55b0f09ec1b3587c7890aaaa6d14163c808719741ccee9d3dc0b5d"
+    },
+    {
+      "uri": "s3://__OMNI_TV2V_BUCKET__/raw/M-78_ctc_2d/Fluo-N2DL-HeLa/train/Fluo-N2DL-HeLa/02_GT/TRA/man_track008.tif",
+      "version_id": "dALJ3PQYajvqSULhYGal5JSi3AznGbrj",
+      "etag": "\"ee7e3aa8be26920fd350dfd4a5fa72dd\"",
+      "bytes": 40400,
+      "sha256": "9373ceab8c52f43c9922bb5cef13acf59067fb872fc88b090c3aa8062e175e89"
+    },
+    {
+      "uri": "s3://__OMNI_TV2V_BUCKET__/raw/M-78_ctc_2d/Fluo-N2DL-HeLa/train/Fluo-N2DL-HeLa/02/t009.tif",
+      "version_id": "dkdAZgFMxp9PVofsttD0jepKYM7Q7.pK",
+      "etag": "\"727e59e2b0b2bd722c42b63dbef2b6c8\"",
+      "bytes": 988548,
+      "sha256": "d5c985241d82384eb05a516f897358aced9ef31de2574cc1230fd5a68035a4fd"
+    },
+    {
+      "uri": "s3://__OMNI_TV2V_BUCKET__/raw/M-78_ctc_2d/Fluo-N2DL-HeLa/train/Fluo-N2DL-HeLa/02_GT/TRA/man_track009.tif",
+      "version_id": "80jOsYJ6fjy7j6Bqu.wCLYiIsJqscjPs",
+      "etag": "\"b11c2f0593ba07a52bf8010eb5235176\"",
+      "bytes": 40380,
+      "sha256": "d23e6f8616ca959f46e21d162959e02224096a60d1f81f66b9bdeb25ef76fb44"
+    },
+    {
+      "uri": "s3://__OMNI_TV2V_BUCKET__/raw/M-78_ctc_2d/Fluo-N2DL-HeLa/train/Fluo-N2DL-HeLa/02/t010.tif",
+      "version_id": "h9.uWhMI9MuJ7xk.Doi169sAHIA4a9ES",
+      "etag": "\"183244d9db94d6a47bc9e3344882c826\"",
+      "bytes": 991146,
+      "sha256": "eb66d421c7a60a7dbd70b2c609bc6f1a1846f7d0911e46de2cc701331798db5a"
+    },
+    {
+      "uri": "s3://__OMNI_TV2V_BUCKET__/raw/M-78_ctc_2d/Fluo-N2DL-HeLa/train/Fluo-N2DL-HeLa/02_GT/TRA/man_track010.tif",
+      "version_id": "qiP9cs95GG_dkef.6QhjxrkTD8pzmB3v",
+      "etag": "\"8d65af47f1265d920cae70031859ecb1\"",
+      "bytes": 40538,
+      "sha256": "1abda4636b0ff502a72da80c5cda6cf557c70fa1b6a991f459420dd6b58de815"
+    },
+    {
+      "uri": "s3://__OMNI_TV2V_BUCKET__/raw/M-78_ctc_2d/Fluo-N2DL-HeLa/train/Fluo-N2DL-HeLa/02/t011.tif",
+      "version_id": "vF2u3XyAWBNbEY7Y.BlpjqXvIBEBCBvO",
+      "etag": "\"a858ce7688e0c0e1ba8f6ed315a0bfad\"",
+      "bytes": 993890,
+      "sha256": "4b23be14f754c6fe5ac5d200c1b86a538a07a985eceac4172982c8b7f37aee3f"
+    },
+    {
+      "uri": "s3://__OMNI_TV2V_BUCKET__/raw/M-78_ctc_2d/Fluo-N2DL-HeLa/train/Fluo-N2DL-HeLa/02_GT/TRA/man_track011.tif",
+      "version_id": "FEnBWEE_GPIBdNG139G9J4AwJdZl4J2V",
+      "etag": "\"edaaabcd5ad5546d8c8ffaf5dd70acc7\"",
+      "bytes": 40460,
+      "sha256": "67aba12e7d6847972c83bb899d0418875d840934d48516835b65706538ee2cce"
+    },
+    {
+      "uri": "s3://__OMNI_TV2V_BUCKET__/raw/M-78_ctc_2d/Fluo-N2DL-HeLa/train/Fluo-N2DL-HeLa/02/t012.tif",
+      "version_id": "4tRr9aZ_YnModY4LDtjuiiTSN66fsQWv",
+      "etag": "\"80e84a8c8eab0a29af3e5919be52ce06\"",
+      "bytes": 998394,
+      "sha256": "32f7789e7c1f110c395e341a2443f94b2152cdef138bcce163f52fd1929116a8"
+    },
+    {
+      "uri": "s3://__OMNI_TV2V_BUCKET__/raw/M-78_ctc_2d/Fluo-N2DL-HeLa/train/Fluo-N2DL-HeLa/02_GT/TRA/man_track012.tif",
+      "version_id": ".Gsd_8J462gpxnuUuz9JOYmH.PQlFFim",
+      "etag": "\"2f93e33f639f67d73bea0a2b8c3a88d9\"",
+      "bytes": 40924,
+      "sha256": "04b93025d4febba4bfe6217eecfb8f1c12a9c3b733944e5787336c7004fde09f"
+    },
+    {
+      "uri": "s3://__OMNI_TV2V_BUCKET__/raw/M-78_ctc_2d/Fluo-N2DL-HeLa/train/Fluo-N2DL-HeLa/02/t013.tif",
+      "version_id": "DzG1877iOsnpSqD._ptEZYnoD1LmE8Lw",
+      "etag": "\"b5bf3c30c08a7b13b542ab3a4f6b4a92\"",
+      "bytes": 1001958,
+      "sha256": "359ff968fe67597980720e7414e5dffc0742c93d600a874f75cc671b252b894f"
+    },
+    {
+      "uri": "s3://__OMNI_TV2V_BUCKET__/raw/M-78_ctc_2d/Fluo-N2DL-HeLa/train/Fluo-N2DL-HeLa/02_GT/TRA/man_track013.tif",
+      "version_id": "24u6ya05zMi8ThmqIehLkpplt0gdpwax",
+      "etag": "\"173950cb8ddb65ad84a597b90399b0b6\"",
+      "bytes": 40950,
+      "sha256": "f3adec97807d39a7439f25c66fce043c47eb6776dc330b673ab73a5e277f60ea"
+    },
+    {
+      "uri": "s3://__OMNI_TV2V_BUCKET__/raw/M-78_ctc_2d/Fluo-N2DL-HeLa/train/Fluo-N2DL-HeLa/02/t014.tif",
+      "version_id": "DQ8W_sMziqX1LSO88ZXX9rEUfimNaiLi",
+      "etag": "\"750955045bbd48e0305019d83a89ae37\"",
+      "bytes": 1004814,
+      "sha256": "bd03a31901b44f0b45b293eb66531faa8f3ed219b519c19ec8a8c6fd743b68ad"
+    },
+    {
+      "uri": "s3://__OMNI_TV2V_BUCKET__/raw/M-78_ctc_2d/Fluo-N2DL-HeLa/train/Fluo-N2DL-HeLa/02_GT/TRA/man_track014.tif",
+      "version_id": "9dVElDZ78E7EpWa3QU545yJtEYHwYgY.",
+      "etag": "\"32f279a54a398760691e4d0496c24ca5\"",
+      "bytes": 41002,
+      "sha256": "e5c6037ed02ec97787ad78e8b5bc343ceb546354367942d494da1f43e3506b8e"
+    },
+    {
+      "uri": "s3://__OMNI_TV2V_BUCKET__/raw/M-78_ctc_2d/Fluo-N2DL-HeLa/train/Fluo-N2DL-HeLa/02/t015.tif",
+      "version_id": "7hYnBOdOTSV3KAhj7HC27pAZwsbXsqwv",
+      "etag": "\"d91e7fd4b0bd9d7bf2e5a2d1b8a5acc3\"",
+      "bytes": 1007482,
+      "sha256": "5a725791d5475194e2f32b96cc748bef69803d01e01e7212452db9cff283664f"
+    },
+    {
+      "uri": "s3://__OMNI_TV2V_BUCKET__/raw/M-78_ctc_2d/Fluo-N2DL-HeLa/train/Fluo-N2DL-HeLa/02_GT/TRA/man_track015.tif",
+      "version_id": "lR2vWHsRth2.CRq5jr4h4XGEmtvPuY3.",
+      "etag": "\"0022c190dd10ea41061b6c42c311be14\"",
+      "bytes": 41080,
+      "sha256": "c64a222ee13fa9637631a17e10ead7be0fe1ed881a3ba8d06d53474e9f21380e"
+    },
+    {
+      "uri": "s3://__OMNI_TV2V_BUCKET__/raw/M-78_ctc_2d/Fluo-N2DL-HeLa/train/Fluo-N2DL-HeLa/02/t016.tif",
+      "version_id": "F2S56Y_lcXt_KWYq_aNBYXXMR5BjGonn",
+      "etag": "\"9ea04accf304498f51dd53b8435ed4c9\"",
+      "bytes": 1011758,
+      "sha256": "72018e135877cf852939447d1bc9c4ed85e8b2e48996727057405b8f882b3b6c"
+    },
+    {
+      "uri": "s3://__OMNI_TV2V_BUCKET__/raw/M-78_ctc_2d/Fluo-N2DL-HeLa/train/Fluo-N2DL-HeLa/02_GT/TRA/man_track016.tif",
+      "version_id": "e1NfBgu4KwLVWTFYXVQbQTLmcGqWinI_",
+      "etag": "\"3a664f7ff04deef6198998fed823aab6\"",
+      "bytes": 41278,
+      "sha256": "f5cdd3dd5d180e086043f27c10a05ab108c2c60b1dc6afbdf3c6a3ca2df930f6"
+    },
+    {
+      "uri": "s3://__OMNI_TV2V_BUCKET__/raw/M-78_ctc_2d/Fluo-N2DL-HeLa/train/Fluo-N2DL-HeLa/02/t017.tif",
+      "version_id": "U2xa.S8rrTvM_gSvL9zCjcSdncjJOH5h",
+      "etag": "\"163b05048bb248679fd5e89206302f73\"",
+      "bytes": 1012798,
+      "sha256": "716a62f0f1254035accd16faace5b01050e91311ed62815a7150e12d4aaf8772"
+    },
+    {
+      "uri": "s3://__OMNI_TV2V_BUCKET__/raw/M-78_ctc_2d/Fluo-N2DL-HeLa/train/Fluo-N2DL-HeLa/02_GT/TRA/man_track017.tif",
+      "version_id": ".woDJNqaW3JhyICmFBBiMZrVLOcRfpUi",
+      "etag": "\"6494d9181a901ca1d5ce5c3476bf6958\"",
+      "bytes": 41186,
+      "sha256": "81625697c97bbcbb2b60519734e662d23633ced0513299ff31314d61d06fae3d"
+    },
+    {
+      "uri": "s3://__OMNI_TV2V_BUCKET__/raw/M-78_ctc_2d/Fluo-N2DL-HeLa/train/Fluo-N2DL-HeLa/02/t018.tif",
+      "version_id": "ghkRapVOWReCgAuzNmPnOfFe4NEYreaW",
+      "etag": "\"4500ed8481981d07e1585d273934802f\"",
+      "bytes": 1015140,
+      "sha256": "dedfda20aafe1fd2bf6601bf701678e1d27046b1728a2a4f317af3b952a43266"
+    },
+    {
+      "uri": "s3://__OMNI_TV2V_BUCKET__/raw/M-78_ctc_2d/Fluo-N2DL-HeLa/train/Fluo-N2DL-HeLa/02_GT/TRA/man_track018.tif",
+      "version_id": "S4K4HviRWSqERXEXIesrRiWQVV5xXBpN",
+      "etag": "\"1d6e82d93bb164289ade553cf1d77f4a\"",
+      "bytes": 41634,
+      "sha256": "4b692a5d4011aaa9b9bbd184417e3f4912a3fa6e51879a48c8a30dc7d47f03b8"
+    },
+    {
+      "uri": "s3://__OMNI_TV2V_BUCKET__/raw/M-78_ctc_2d/Fluo-N2DL-HeLa/train/Fluo-N2DL-HeLa/02/t019.tif",
+      "version_id": "Bkam.RNXZgSvFKyVvOVKG4HBM.rzBnn.",
+      "etag": "\"500ddb96477a8289a58561efa2dcaf0c\"",
+      "bytes": 1017824,
+      "sha256": "8c76865afe89f06eecee046d6e1f251426f578bd2b5e74107cd168c18f8bf607"
+    },
+    {
+      "uri": "s3://__OMNI_TV2V_BUCKET__/raw/M-78_ctc_2d/Fluo-N2DL-HeLa/train/Fluo-N2DL-HeLa/02_GT/TRA/man_track019.tif",
+      "version_id": "gYCFA38hABRqN2HAar3OcvVE2Fnmc_yu",
+      "etag": "\"93310f606de6079cde17ac577210d594\"",
+      "bytes": 41676,
+      "sha256": "fd513d5b3f6160e0dacf212e1b41d335563c93c62780930fc3528a7caf1c1546"
+    },
+    {
+      "uri": "s3://__OMNI_TV2V_BUCKET__/raw/M-78_ctc_2d/Fluo-N2DL-HeLa/train/Fluo-N2DL-HeLa/02/t020.tif",
+      "version_id": "QofWdN1auf4_1h6L.EWYR3WNm2gDXOFB",
+      "etag": "\"79c73c814f242d7c9d0d405e0f070444\"",
+      "bytes": 1020868,
+      "sha256": "e1f5ff25ccb736b98c224fa1febe1eda0889737d58fc20c9ca886193a5429d05"
+    },
+    {
+      "uri": "s3://__OMNI_TV2V_BUCKET__/raw/M-78_ctc_2d/Fluo-N2DL-HeLa/train/Fluo-N2DL-HeLa/02_GT/TRA/man_track020.tif",
+      "version_id": "rubp3YYoV.x0WEIr6786V8UBrdod.O0g",
+      "etag": "\"556c3e725fc48cf0d593095c014fd5ab\"",
+      "bytes": 41708,
+      "sha256": "9b36304dc3adb90672d242e0c2ed09d0e2ea71edd534d80db4b72297f9526bd1"
+    },
+    {
+      "uri": "s3://__OMNI_TV2V_BUCKET__/raw/M-78_ctc_2d/Fluo-N2DL-HeLa/train/Fluo-N2DL-HeLa/02/t021.tif",
+      "version_id": "eIu1d0TMUw1BaXE.KIShUo2C73fHhXI6",
+      "etag": "\"0dc2f7d5901f3053076d95287064054e\"",
+      "bytes": 1024596,
+      "sha256": "69bd5588d7ecadf35b1655ac80b746dbd77b225bca97cbbd45799d55ae8996cd"
+    },
+    {
+      "uri": "s3://__OMNI_TV2V_BUCKET__/raw/M-78_ctc_2d/Fluo-N2DL-HeLa/train/Fluo-N2DL-HeLa/02_GT/TRA/man_track021.tif",
+      "version_id": "Qpu4vwKYiOPh16DY56REFLobWxnJvVND",
+      "etag": "\"69a64f29f78f52808457b0cd67e11766\"",
+      "bytes": 41540,
+      "sha256": "cc17499587ebe58129ee8e0627cfac12828e62834bfe8ca3f1e239865b51af18"
+    },
+    {
+      "uri": "s3://__OMNI_TV2V_BUCKET__/raw/M-78_ctc_2d/Fluo-N2DL-HeLa/train/Fluo-N2DL-HeLa/02/t022.tif",
+      "version_id": "Gxcxob74SknEUP1J9nA6W8e8rtrtZ0DO",
+      "etag": "\"36843ee48f1b3306aa6361442abd86f8\"",
+      "bytes": 1029308,
+      "sha256": "d52987f17bd35e9df84f4857da9f20d586995a4d43b217a4b88e406d60034542"
+    },
+    {
+      "uri": "s3://__OMNI_TV2V_BUCKET__/raw/M-78_ctc_2d/Fluo-N2DL-HeLa/train/Fluo-N2DL-HeLa/02_GT/TRA/man_track022.tif",
+      "version_id": "A.R173TAedJit7Q7uTAHGEO_5_yxBg9f",
+      "etag": "\"0b310071f0a7b7e54f4c380a9ae0c3f8\"",
+      "bytes": 41598,
+      "sha256": "f569dc670222e79ab9cb3a11efaf80fc6d917d9fe3264dca0927846f242fb1eb"
+    },
+    {
+      "uri": "s3://__OMNI_TV2V_BUCKET__/raw/M-78_ctc_2d/Fluo-N2DL-HeLa/train/Fluo-N2DL-HeLa/02/t023.tif",
+      "version_id": "0DZhYIhDoLtq7stp4Nu4MR8pbfeg_Q1s",
+      "etag": "\"b41e526fe1179b51339e461c0bce4e8d\"",
+      "bytes": 1032114,
+      "sha256": "903f9e10c0f62a14609d4f30b39e4915fc3e1e758d33cd333109bbaba1bde1da"
+    },
+    {
+      "uri": "s3://__OMNI_TV2V_BUCKET__/raw/M-78_ctc_2d/Fluo-N2DL-HeLa/train/Fluo-N2DL-HeLa/02_GT/TRA/man_track023.tif",
+      "version_id": "TcYY2FSsuBPp8.DodvT9K8k6jiH3SZn5",
+      "etag": "\"66bc6838fa98e7c57313418732d8e55f\"",
+      "bytes": 41962,
+      "sha256": "48f260040b7844acb13ef097fff699d860e8b0af2c6456833928d5539fd115d2"
+    },
+    {
+      "uri": "s3://__OMNI_TV2V_BUCKET__/raw/M-78_ctc_2d/Fluo-N2DL-HeLa/train/Fluo-N2DL-HeLa/02/t068.tif",
+      "version_id": "UMuc6oYKkD4OImMJlbz8yJJjqSMh6aWS",
+      "etag": "\"05495a394fd6d7893c40fec7f2dd40c3\"",
+      "bytes": 1150016,
+      "sha256": "0bf9db390717ab1951c4f88ed6fb48350a615a7838d10b9dcc1ddffb183123d4"
+    },
+    {
+      "uri": "s3://__OMNI_TV2V_BUCKET__/raw/M-78_ctc_2d/Fluo-N2DL-HeLa/train/Fluo-N2DL-HeLa/02_GT/TRA/man_track068.tif",
+      "version_id": "rg38CKXaXkzCAQg0yjAWtlEy54_ivvVn",
+      "etag": "\"1c1b7a3a24dd84948c1325255b3d04b6\"",
+      "bytes": 47564,
+      "sha256": "6c080f69c8a9975484436c4171d307279024078da4af168c5d22750e4413e413"
+    },
+    {
+      "uri": "s3://__OMNI_TV2V_BUCKET__/raw/M-78_ctc_2d/Fluo-N2DL-HeLa/train/Fluo-N2DL-HeLa/02/t069.tif",
+      "version_id": "tYejHKp38_lKC92Pdykq8HkCfDkLehjz",
+      "etag": "\"6ce9a4449412ca711ffd57278762058b\"",
+      "bytes": 1152050,
+      "sha256": "e9053ecb205e4d0250b117cb3c537764d5bea14bce574cc71640f64f9cc95b59"
+    },
+    {
+      "uri": "s3://__OMNI_TV2V_BUCKET__/raw/M-78_ctc_2d/Fluo-N2DL-HeLa/train/Fluo-N2DL-HeLa/02_GT/TRA/man_track069.tif",
+      "version_id": "5Hi.Svd9KDDBVQTgA7e2lGqunZFEQohb",
+      "etag": "\"06573a16f3aae7ae1c5ae6e927f18cfa\"",
+      "bytes": 47852,
+      "sha256": "a320d1a5947bf3e5f5c3ea3111517e2aa1c67fdbb243266850259c923f8053f5"
+    },
+    {
+      "uri": "s3://__OMNI_TV2V_BUCKET__/raw/M-78_ctc_2d/Fluo-N2DL-HeLa/train/Fluo-N2DL-HeLa/02/t070.tif",
+      "version_id": "y5IqTyqQnK87d_YcaQYjDRSXrab.H8ph",
+      "etag": "\"f3965a19d9425f92f9b2190928a4f927\"",
+      "bytes": 1155016,
+      "sha256": "c44e90dde87b173914b66b56b75c52d0072429247d229b55ec435fbb898daaca"
+    },
+    {
+      "uri": "s3://__OMNI_TV2V_BUCKET__/raw/M-78_ctc_2d/Fluo-N2DL-HeLa/train/Fluo-N2DL-HeLa/02_GT/TRA/man_track070.tif",
+      "version_id": "VYyTCQm4YNk1pru.BjMCPi3jx0YDEmy7",
+      "etag": "\"44e4fe7a88192a607803003b90d8d31f\"",
+      "bytes": 47830,
+      "sha256": "7b96ab331a5b9de46180574ff28cc4dd3aea22e6a368aadd6a34bd4b0410964b"
+    },
+    {
+      "uri": "s3://__OMNI_TV2V_BUCKET__/raw/M-78_ctc_2d/Fluo-N2DL-HeLa/train/Fluo-N2DL-HeLa/02/t071.tif",
+      "version_id": "_nUSQwGEoXIwvs51brbeAV7fTj0ROae4",
+      "etag": "\"041143a3c024cc71a95da18016a427c9\"",
+      "bytes": 1156694,
+      "sha256": "707d443fd7573ee6f400189b92af0704af3b2dbb0f851449241cfe0f3dc73920"
+    },
+    {
+      "uri": "s3://__OMNI_TV2V_BUCKET__/raw/M-78_ctc_2d/Fluo-N2DL-HeLa/train/Fluo-N2DL-HeLa/02_GT/TRA/man_track071.tif",
+      "version_id": "GPMgputjZAA32cBuuEkuhhQjz_6MoZWr",
+      "etag": "\"b51afcabd3f3806802f95de99f34a09e\"",
+      "bytes": 47910,
+      "sha256": "a53d2a7182d905ea6199cda140f719e92dc573873719c7987ef0a913b6fa6d2a"
+    },
+    {
+      "uri": "s3://__OMNI_TV2V_BUCKET__/raw/M-78_ctc_2d/Fluo-N2DL-HeLa/train/Fluo-N2DL-HeLa/02/t072.tif",
+      "version_id": "BQaqcPnMM2jJbzpRTTH8Vemml.aUIIDK",
+      "etag": "\"3fc74cd177c3a1349a9683bb8ea3f2ac\"",
+      "bytes": 1157808,
+      "sha256": "377ae8ba23ffe6e5ba9af8124f89ade81e3ef84620e98c3c4319f72a8f563221"
+    },
+    {
+      "uri": "s3://__OMNI_TV2V_BUCKET__/raw/M-78_ctc_2d/Fluo-N2DL-HeLa/train/Fluo-N2DL-HeLa/02_GT/TRA/man_track072.tif",
+      "version_id": "9B2.iuRMa7HVhI89R..GuWfRmzPpe9sY",
+      "etag": "\"5c700fbee322f89073f990d2e61fe904\"",
+      "bytes": 47876,
+      "sha256": "275998847afd463351b692bba85edfd9c8d2f89ad1ea8dcaf17d127b763bf147"
+    },
+    {
+      "uri": "s3://__OMNI_TV2V_BUCKET__/raw/M-78_ctc_2d/Fluo-N2DL-HeLa/train/Fluo-N2DL-HeLa/02/t073.tif",
+      "version_id": "zYNQjs6Dp0phm3D6oVoi1qmJ41gmDpHk",
+      "etag": "\"32748937bc410e665837f9422e7762c1\"",
+      "bytes": 1160574,
+      "sha256": "7d22993802612a9a3cba2dc5bb7f89b8441c7dfd1fdd0087cb860d784294f9ae"
+    },
+    {
+      "uri": "s3://__OMNI_TV2V_BUCKET__/raw/M-78_ctc_2d/Fluo-N2DL-HeLa/train/Fluo-N2DL-HeLa/02_GT/TRA/man_track073.tif",
+      "version_id": "tJJvXwEm.JsKlSxA0EbSY3CMkxiYaj4B",
+      "etag": "\"c3b4324e420755f20515df8b8699dc06\"",
+      "bytes": 47908,
+      "sha256": "a506109b8484e73fdada1c8ccab7bb5707509a41d1458486709cbda381fbcb71"
+    },
+    {
+      "uri": "s3://__OMNI_TV2V_BUCKET__/raw/M-78_ctc_2d/Fluo-N2DL-HeLa/train/Fluo-N2DL-HeLa/02/t074.tif",
+      "version_id": "x.4hT1H_nVZ6dLKraAM40_OQuqdc0dVg",
+      "etag": "\"dc9af7e5f7d2ef09b44df550483ba98c\"",
+      "bytes": 1159402,
+      "sha256": "077f8583c3d65be1e97913f90e6e58655b639b5a0bfc24b6b094f286096157ce"
+    },
+    {
+      "uri": "s3://__OMNI_TV2V_BUCKET__/raw/M-78_ctc_2d/Fluo-N2DL-HeLa/train/Fluo-N2DL-HeLa/02_GT/TRA/man_track074.tif",
+      "version_id": "uWs._ZgEgWqOOKShs1FcI7BNTEf25FHw",
+      "etag": "\"4d3302285e59fda317a1e6818de42c9b\"",
+      "bytes": 47814,
+      "sha256": "e97338b3634233754a872082f306401440bcd47f25757569b5ef221effd1968b"
+    },
+    {
+      "uri": "s3://__OMNI_TV2V_BUCKET__/raw/M-78_ctc_2d/Fluo-N2DL-HeLa/train/Fluo-N2DL-HeLa/02/t075.tif",
+      "version_id": "hoPnoyxrzgA19C5yUQbh0Bhx5L7T_Z7j",
+      "etag": "\"adcf82ed37382c99e6330fb1edeaec96\"",
+      "bytes": 1160298,
+      "sha256": "89cd300f1b9396b1aeb5f56868b903d7d9c05b4ae2981cd437c4fc3f7d93a9a2"
+    },
+    {
+      "uri": "s3://__OMNI_TV2V_BUCKET__/raw/M-78_ctc_2d/Fluo-N2DL-HeLa/train/Fluo-N2DL-HeLa/02_GT/TRA/man_track075.tif",
+      "version_id": "vPdV2Iqd.AOSF38zZzZ2VQMxKCLVbBGy",
+      "etag": "\"181d7e0794a106c067e5e6597dbb6b84\"",
+      "bytes": 47882,
+      "sha256": "9ea475c9560015dcbcfc609a8fbe26b06bf1fe3dde51792093d6feac8201b7c0"
+    },
+    {
+      "uri": "s3://__OMNI_TV2V_BUCKET__/raw/M-78_ctc_2d/Fluo-N2DL-HeLa/train/Fluo-N2DL-HeLa/02/t076.tif",
+      "version_id": "R0ABwbn9qQLC9NgvykyTEA4VE0l1lzxT",
+      "etag": "\"651dc736160439e649db0f65ea07aa96\"",
+      "bytes": 1159372,
+      "sha256": "20b238c32292aa5be16b5038d38d03b58b57d2e473bff005474af00ee9b01a6e"
+    },
+    {
+      "uri": "s3://__OMNI_TV2V_BUCKET__/raw/M-78_ctc_2d/Fluo-N2DL-HeLa/train/Fluo-N2DL-HeLa/02_GT/TRA/man_track076.tif",
+      "version_id": "nY3.5xyG3kUvUT5LCDwRWG.FRWQf1w1j",
+      "etag": "\"2999a43ac9ba839f0ff98d2291d4b428\"",
+      "bytes": 47798,
+      "sha256": "7c7097f6876e8d78cc057f6a500a7b25e3324b52f4a9a58a42698267c0d07916"
+    },
+    {
+      "uri": "s3://__OMNI_TV2V_BUCKET__/raw/M-78_ctc_2d/Fluo-N2DL-HeLa/train/Fluo-N2DL-HeLa/02/t077.tif",
+      "version_id": "oQfT_YK5LvgDJPvLL2vkT0xqYqEnz.bW",
+      "etag": "\"9bded8813c3d3cef1c219aa8880f91fe\"",
+      "bytes": 1160588,
+      "sha256": "1fbb2d4bd758ddf84ed7cb2b218a4627bcfebccd0f16dc31ccaf2a45c9264694"
+    },
+    {
+      "uri": "s3://__OMNI_TV2V_BUCKET__/raw/M-78_ctc_2d/Fluo-N2DL-HeLa/train/Fluo-N2DL-HeLa/02_GT/TRA/man_track077.tif",
+      "version_id": "IezwURU26wQA0LHsCz3_NUN66kbEAEww",
+      "etag": "\"6f248d7451f03ff70bbb42083f7da9bd\"",
+      "bytes": 48136,
+      "sha256": "76326896ee00782b6879d269e2b54d0adee90820e63a3577c8e080a243d8288f"
+    },
+    {
+      "uri": "s3://__OMNI_TV2V_BUCKET__/raw/M-78_ctc_2d/Fluo-N2DL-HeLa/train/Fluo-N2DL-HeLa/02/t078.tif",
+      "version_id": "P1vaxqQvtbhvfPNDf0sjbK_4HIfdDeXl",
+      "etag": "\"faf3c3e2fa70db7604c80b39682dc50d\"",
+      "bytes": 1161748,
+      "sha256": "13a477514efa80f26c83be7065fa10b6530be577ba1867239daf45c349b17232"
+    },
+    {
+      "uri": "s3://__OMNI_TV2V_BUCKET__/raw/M-78_ctc_2d/Fluo-N2DL-HeLa/train/Fluo-N2DL-HeLa/02_GT/TRA/man_track078.tif",
+      "version_id": "j5u9Uw18h.ksLYj9.wiN3ubjLyZsuYnb",
+      "etag": "\"585944bb6d5a6ddc13519f1fa742a4a9\"",
+      "bytes": 48274,
+      "sha256": "e00f49ef5c3a783df262a31cd7bfba1d76dc0518df6967ca36f452969450962e"
+    },
+    {
+      "uri": "s3://__OMNI_TV2V_BUCKET__/raw/M-78_ctc_2d/Fluo-N2DL-HeLa/train/Fluo-N2DL-HeLa/02/t079.tif",
+      "version_id": "kcn9.JH4zsKrJpPrAyJYKmdtgCLmIG26",
+      "etag": "\"da5fa7fa2e6407675b80b156e92e82db\"",
+      "bytes": 1161568,
+      "sha256": "e70f162e9b65414fc8ed71dcdbdba4e4759764ce047026a35e1e03b4adfad818"
+    },
+    {
+      "uri": "s3://__OMNI_TV2V_BUCKET__/raw/M-78_ctc_2d/Fluo-N2DL-HeLa/train/Fluo-N2DL-HeLa/02_GT/TRA/man_track079.tif",
+      "version_id": "MQG8YfuUAlyWCG7opfryRFLxwWzyPMBm",
+      "etag": "\"12b77f7aba41fcf811d2051bc9571413\"",
+      "bytes": 48472,
+      "sha256": "6b7bd647dac2ebaf000020e6c991f46a2a11ea6f43ac06479aac0fc80916e6c0"
+    },
+    {
+      "uri": "s3://__OMNI_TV2V_BUCKET__/raw/M-78_ctc_2d/Fluo-N2DL-HeLa/train/Fluo-N2DL-HeLa/02/t080.tif",
+      "version_id": "zpOXVAcd.l.7WzGt4Z7VBw3eJ6PWqH5H",
+      "etag": "\"ab94a2f0f40755fbfa4ef4c93ae94a16\"",
+      "bytes": 1164576,
+      "sha256": "501f6ceb92f3d8e90b0b8a01bcd6e614298ca2327f931c490b778c28ccc46942"
+    },
+    {
+      "uri": "s3://__OMNI_TV2V_BUCKET__/raw/M-78_ctc_2d/Fluo-N2DL-HeLa/train/Fluo-N2DL-HeLa/02_GT/TRA/man_track080.tif",
+      "version_id": "BehJo2sjxJ4gdvtT..4gilPyDukaW4cS",
+      "etag": "\"f0666f9a2c68f4b64b47f4e33f6bcc46\"",
+      "bytes": 48464,
+      "sha256": "0b64762e7686c35c2e931cf970d809685002cb608a01e868b79e6455e49b5377"
+    },
+    {
+      "uri": "s3://__OMNI_TV2V_BUCKET__/raw/M-78_ctc_2d/Fluo-N2DL-HeLa/train/Fluo-N2DL-HeLa/02/t081.tif",
+      "version_id": "wBdCeFfd0yLkn.cUh_AZY.IUJencD8Jl",
+      "etag": "\"88cbe8b84d7e582c96917b003fb71104\"",
+      "bytes": 1164386,
+      "sha256": "e0632df0bc2842a4a4a1186bc89b03e1b2130d7de533cb8d58277d8d93dd789b"
+    },
+    {
+      "uri": "s3://__OMNI_TV2V_BUCKET__/raw/M-78_ctc_2d/Fluo-N2DL-HeLa/train/Fluo-N2DL-HeLa/02_GT/TRA/man_track081.tif",
+      "version_id": "53nNYCtFxpJKQaRtsO1gwUX_GjNbkA2j",
+      "etag": "\"3a440dbe0b0f1680de01d830cae939a7\"",
+      "bytes": 48364,
+      "sha256": "2f2b4f3953555f44ce42d138672a077405fa993621e7357f0703a7c48de5a2e4"
+    },
+    {
+      "uri": "s3://__OMNI_TV2V_BUCKET__/raw/M-78_ctc_2d/Fluo-N2DL-HeLa/train/Fluo-N2DL-HeLa/02/t082.tif",
+      "version_id": "5tYOPPMC7shhfEvPrqa52aRnUJ9Uq7C1",
+      "etag": "\"16e3725fed318be454523bfe71fafdae\"",
+      "bytes": 1165158,
+      "sha256": "faa82dd5562a7e808f3915003f89bd7d2019884c854d2d9e0974d2b478da4c94"
+    },
+    {
+      "uri": "s3://__OMNI_TV2V_BUCKET__/raw/M-78_ctc_2d/Fluo-N2DL-HeLa/train/Fluo-N2DL-HeLa/02_GT/TRA/man_track082.tif",
+      "version_id": "hHTlsp72uUsLmmXsQlXtO7ZOQ9kI65Ep",
+      "etag": "\"9c28885bdec669e8ec01ccb9680649ba\"",
+      "bytes": 48470,
+      "sha256": "00d8a965b445494717fac061aa85d3946a84621c84c44bccd617c236a94b8b0e"
+    },
+    {
+      "uri": "s3://__OMNI_TV2V_BUCKET__/raw/M-78_ctc_2d/Fluo-N2DL-HeLa/train/Fluo-N2DL-HeLa/02/t083.tif",
+      "version_id": "Z6_02635qCwBPPM.GS1EYZfsnN1i68Wi",
+      "etag": "\"925a972e398a299c23a2c84de785bf93\"",
+      "bytes": 1167250,
+      "sha256": "09908fb7164c4fd1fae2e0eb58324b67804529d176a617779078b1637303c094"
+    },
+    {
+      "uri": "s3://__OMNI_TV2V_BUCKET__/raw/M-78_ctc_2d/Fluo-N2DL-HeLa/train/Fluo-N2DL-HeLa/02_GT/TRA/man_track083.tif",
+      "version_id": "XIJ0bO6M6T3DH6z2xMcsWDuOf0wbbANs",
+      "etag": "\"7ef63a27259cce2cbeaff1d0c10fa3a2\"",
+      "bytes": 48764,
+      "sha256": "f3638cd42a3b89d8683b2dbc13451c05b3bc999165e674d2a86acfd7c8cac8bc"
+    },
+    {
+      "uri": "s3://__OMNI_TV2V_BUCKET__/raw/M-78_ctc_2d/Fluo-N2DL-HeLa/train/Fluo-N2DL-HeLa/02/t084.tif",
+      "version_id": "2fryaNN3facAjTgGs8jWpyEqH417xyDS",
+      "etag": "\"c62c4925b21369630b7b067430b1fae7\"",
+      "bytes": 1167884,
+      "sha256": "0af3e128de26c63d38995f498e1636fc1259037f70eafdc915d8aa2967ab17dd"
+    },
+    {
+      "uri": "s3://__OMNI_TV2V_BUCKET__/raw/M-78_ctc_2d/Fluo-N2DL-HeLa/train/Fluo-N2DL-HeLa/02_GT/TRA/man_track084.tif",
+      "version_id": "YrAFQm1GLzbTD106tJoOslgxxDR6y.qQ",
+      "etag": "\"5446d63dd5510ab77a3e8c5c54c0a113\"",
+      "bytes": 48674,
+      "sha256": "25b24d532ea246513540ce11ea6a785a1aa33dd4a9364fd0cafc5a7518ecd9e8"
+    },
+    {
+      "uri": "s3://__OMNI_TV2V_BUCKET__/raw/M-78_ctc_2d/Fluo-N2DL-HeLa/train/Fluo-N2DL-HeLa/02/t085.tif",
+      "version_id": "GYns6zzDLLTgnI9Xd.a7uLb.0dy3kfwq",
+      "etag": "\"78506dc9d58830e66647086ec4771139\"",
+      "bytes": 1169326,
+      "sha256": "f5e93a4084e2d0af9c7e3f1e3b123b01217b1654f25039c1a72f53dc1db3f000"
+    },
+    {
+      "uri": "s3://__OMNI_TV2V_BUCKET__/raw/M-78_ctc_2d/Fluo-N2DL-HeLa/train/Fluo-N2DL-HeLa/02_GT/TRA/man_track085.tif",
+      "version_id": "fVfVNDhNvUMPyOWX5OiSrgYkxsnJdXrF",
+      "etag": "\"96848b09144783ad118644951eaeda6f\"",
+      "bytes": 48664,
+      "sha256": "8e52d98ec1d18066deb7b9ea1d337071be1cf54b15dc542a3c6dcc6042af2e9c"
+    },
+    {
+      "uri": "s3://__OMNI_TV2V_BUCKET__/raw/M-78_ctc_2d/Fluo-N2DL-HeLa/train/Fluo-N2DL-HeLa/02/t086.tif",
+      "version_id": "YuIf0UkjYSXY3Pc9v6aiBg8d9WS9E4tM",
+      "etag": "\"eab683496db15d0968abe83e2cdfc2f1\"",
+      "bytes": 1172522,
+      "sha256": "c1b638280dc0e898b9991c3b6168d055731af7bf6a6ce3d0fd8d1f30c5e75174"
+    },
+    {
+      "uri": "s3://__OMNI_TV2V_BUCKET__/raw/M-78_ctc_2d/Fluo-N2DL-HeLa/train/Fluo-N2DL-HeLa/02_GT/TRA/man_track086.tif",
+      "version_id": "2LmB2Bv2Lb.GxNykrs1FkYa.vZa0eu9e",
+      "etag": "\"d2e235ee56b01fcc7232effccbfbb7cb\"",
+      "bytes": 48750,
+      "sha256": "1191168bb41310d09c3dbb827541a4d3bf29e368f479a35f65ea9490178088a0"
+    },
+    {
+      "uri": "s3://__OMNI_TV2V_BUCKET__/raw/M-78_ctc_2d/Fluo-N2DL-HeLa/train/Fluo-N2DL-HeLa/02/t087.tif",
+      "version_id": "B._Cx6KGBHiRp.T3AJyCS2gOySeFPgAc",
+      "etag": "\"a985ec8e956a6c95f5fd7ed6bd26c246\"",
+      "bytes": 1170754,
+      "sha256": "e48dc069124605cb9a22b27f8a48ac2b42fc66131159e89bac1054f216666bfd"
+    },
+    {
+      "uri": "s3://__OMNI_TV2V_BUCKET__/raw/M-78_ctc_2d/Fluo-N2DL-HeLa/train/Fluo-N2DL-HeLa/02_GT/TRA/man_track087.tif",
+      "version_id": "nWgo6VCdZTdCK9yGwu1X8__BpgWhl6S.",
+      "etag": "\"7cf2f9f8d6184be66551405f0547e793\"",
+      "bytes": 48776,
+      "sha256": "1eb5f12610beef4c643589a97aea587a6d09b36988d655bdf57829b866864ab7"
+    },
+    {
+      "uri": "s3://__OMNI_TV2V_BUCKET__/raw/M-78_ctc_2d/Fluo-N2DL-HeLa/train/Fluo-N2DL-HeLa/02/t088.tif",
+      "version_id": "ws_74c1bu_6H_JZEzBGkAycoSvW1X6_c",
+      "etag": "\"77e060c747f30daa9da175cda269719b\"",
+      "bytes": 1172716,
+      "sha256": "d577103f957156d52d997bba5c7b518bae9317b562e1a7c0297e5f7eaabcdcef"
+    },
+    {
+      "uri": "s3://__OMNI_TV2V_BUCKET__/raw/M-78_ctc_2d/Fluo-N2DL-HeLa/train/Fluo-N2DL-HeLa/02_GT/TRA/man_track088.tif",
+      "version_id": "IpPjOEUSM8ydPjCy8IZr2EtprG4WAj.o",
+      "etag": "\"3446e84d16cdd1c8ba1d9270a96bed71\"",
+      "bytes": 48830,
+      "sha256": "a33f255c2ebc214114c3a891604c10cf4fb5be7d403179ce09df9cca70fbeebe"
+    },
+    {
+      "uri": "s3://__OMNI_TV2V_BUCKET__/raw/M-78_ctc_2d/Fluo-N2DL-HeLa/train/Fluo-N2DL-HeLa/02/t089.tif",
+      "version_id": "T8TqpfwyUbYeAebFeCfBF7ErYG0PrpIA",
+      "etag": "\"26dff511cd35cbf9f1d2c7ebfff9ca1e\"",
+      "bytes": 1173636,
+      "sha256": "f183b8dc0a2029180846bf26a910a7816429ffa610f0b5159fbecda7c73493c7"
+    },
+    {
+      "uri": "s3://__OMNI_TV2V_BUCKET__/raw/M-78_ctc_2d/Fluo-N2DL-HeLa/train/Fluo-N2DL-HeLa/02_GT/TRA/man_track089.tif",
+      "version_id": "aoKUGIzAmymmQMa1ZjMJ2vkCXiytin.2",
+      "etag": "\"ce5f2f709826b9cf63968e6424c77f4f\"",
+      "bytes": 48782,
+      "sha256": "27673622c47e2525214b729a29ce3174dee3b3d6f2f3c3bf5525b9a88add7ed6"
+    },
+    {
+      "uri": "s3://__OMNI_TV2V_BUCKET__/raw/M-78_ctc_2d/Fluo-N2DL-HeLa/train/Fluo-N2DL-HeLa/02/t090.tif",
+      "version_id": "wylVh2n8tGhOExfRMGuvUN0RpthhAQH5",
+      "etag": "\"2137c5e18444f5daf89a123e72a891c4\"",
+      "bytes": 1175750,
+      "sha256": "ec977a92bd11e8a50baa64b761e19da063edb33e8e5589b7d56a391335938c63"
+    },
+    {
+      "uri": "s3://__OMNI_TV2V_BUCKET__/raw/M-78_ctc_2d/Fluo-N2DL-HeLa/train/Fluo-N2DL-HeLa/02_GT/TRA/man_track090.tif",
+      "version_id": "ULRCOk0n4hcoVhJ7qMDRdt6weBJPNu5O",
+      "etag": "\"9daede738aa52e443f6d5e09e76898bf\"",
+      "bytes": 48730,
+      "sha256": "b9e03384f959f1fd416f5b7aaa8a978cea2d72093c92758637b12ce03fbee019"
+    },
+    {
+      "uri": "s3://__OMNI_TV2V_BUCKET__/raw/M-78_ctc_2d/Fluo-N2DL-HeLa/train/Fluo-N2DL-HeLa/02/t091.tif",
+      "version_id": "X7ZLQBywcZDo995SjTfyx8MLIqpBp7Ws",
+      "etag": "\"9f90b6214876b587d6bc0f130cb66861\"",
+      "bytes": 1175884,
+      "sha256": "c935ffde916fe2585242eeebfa6cfc48bcf3e52024174e799b66fa39003e848a"
+    },
+    {
+      "uri": "s3://__OMNI_TV2V_BUCKET__/raw/M-78_ctc_2d/Fluo-N2DL-HeLa/train/Fluo-N2DL-HeLa/02_GT/TRA/man_track091.tif",
+      "version_id": "ezC8kdrgWmH2a6ZndVlscWR3RqMuLGCX",
+      "etag": "\"15c86a6b52311fca6fcf94b94025fd65\"",
+      "bytes": 48796,
+      "sha256": "22844dd4066a27926d931e3290495debfa1337219c40f766a7e19d7a46a6fdf0"
+    }
+  ]
+}

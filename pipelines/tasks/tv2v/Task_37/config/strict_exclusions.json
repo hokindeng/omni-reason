@@ -1,0 +1,21 @@
+{
+  "schema": "task37-strict-source-exclusions/1",
+  "status": "FROZEN",
+  "reason": "Exact endpoint audit rejected these candidates because a 24-frame side failed the frozen non-static floor, the full pair failed the frozen visible-growth floor, or a prior Owner review found plant-identity discontinuity.",
+  "source_ids": [
+    "inrae-id-03-doi-amfjtk-v1:ID-03:2022-03-29:INTEL6:visible-tray-0003-0008-0-162-42-264",
+    "inrae-id-08-doi-amfjtk-v1:ID-08:2022-10-20:INTEL5:visible-tray-0005-0024-0-140-48-231",
+    "inrae-id-08-doi-amfjtk-v1:ID-08:2022-10-20:INTEL5:visible-tray-0009-0023-0-141-48-231",
+    "inrae-id-09-doi-amfjtk-v1:ID-09:2022-11-08:INTEL6:visible-tray-0004-0020-0-150-54-242",
+    "inrae-id-01-doi-amfjtk-v1:ID-01:2022-01-14:INTEL4:visible-tray-0019-0023-175-140-222-217",
+    "inrae-id-02-doi-amfjtk-v1:ID-02:2022-03-15:INTEL7:visible-tray-0024-0028-147-129-401-192",
+    "inrae-id-08-doi-amfjtk-v1:ID-08:2022-10-26:INTEL7:visible-tray-0016-0027-347-108-422-197",
+    "inrae-id-09-doi-amfjtk-v1:ID-09:2022-11-08:INTEL6:visible-tray-0004-0025-0-150-54-242",
+    "hoyer-ago7-complementation-zenodo-1322154-v1:fov-01:global-repair-block-0001-half-1-block-0003-half-1",
+    "hoyer-ago7-complementation-zenodo-1322154-v1:fov-04:global-repair-block-0000-half-0-block-0003-half-1",
+    "hoyer-ago7-complementation-zenodo-1322154-v1:fov-08:global-repair-block-0003-half-1-block-0007-half-1",
+    "hoyer-ago7-complementation-zenodo-1322154-v1:fov-04:global-repair-block-0000-half-1-block-0003-half-1",
+    "inrae-id-09-doi-amfjtk-v1:ID-09:2022-11-08:INTEL6:visible-tray-0004-0023-0-150-54-242",
+    "aberystwyth-leaf-evaluation-zenodo-168158-v1:PSI_Tray034:global-repair-block-0002-half-1-block-0033-half-1"
+  ]
+}
