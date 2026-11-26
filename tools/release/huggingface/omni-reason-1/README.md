@@ -7,7 +7,7 @@ pipeline_tag: video-to-video
 <div class="dark:hidden"><p align="center"><a href="https://omni-reason.com/" aria-label="Omni-Reason website"><img src="https://huggingface.co/Omni-Reason/Omni-Reason-1/resolve/main/media/logo-black.svg" alt="Omni-Reason" width="420"></a></p></div>
 <div class="hidden dark:block"><p align="center"><a href="https://omni-reason.com/" aria-label="Omni-Reason website"><img src="https://huggingface.co/Omni-Reason/Omni-Reason-1/resolve/main/media/logo-white.svg" alt="Omni-Reason" width="420"></a></p></div>
 
-<div style="display: grid; grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr); align-items: center; gap: 12px; margin: 24px 0 16px;"><span aria-hidden="true"></span><h1 id="omni-reason-1" style="margin: 0; text-align: center;">Omni-Reason-1</h1><a href="https://platform.omni-reason.com/" style="display: inline-flex; justify-self: end; max-width: 100%;"><img src="https://huggingface.co/Omni-Reason/Omni-Reason-1/resolve/main/media/navigation/studio.svg" alt="Platform" height="32" style="display: inline-block; margin: 0; height: auto; max-width: 100%;"></a></div>
+<div style="display: grid; grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr); align-items: center; gap: 12px; margin: 24px 0 16px;"><span aria-hidden="true"></span><h1 id="omni-reason-1" style="margin: 0; text-align: center;">Omni-Reason-1</h1><a href="https://platform.omni-reason.com/" style="display: inline-flex; justify-self: end; max-width: 100%;"><img src="https://huggingface.co/Omni-Reason/Omni-Reason-1/resolve/main/media/navigation/platform.svg" alt="Platform" height="32" style="display: inline-block; margin: 0; height: auto; max-width: 100%;"></a></div>
 
 **“One video model. 300+ computer vision tasks.”**
 
