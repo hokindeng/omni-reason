@@ -135,7 +135,7 @@ def build_clip(clip_txt, clip_id, youtube_url, n_views, out_dir):
                                   "youtube_id": youtube_url.split("=")[-1]},
                    "source": {"dataset": "RealEstate10K", "clip": f"train/{clip_id}"}},
         "source_dataset": {"dataset": "RealEstate10K",
-            "license": "research use; YouTube-sourced frames (uploader copyright) -> internal only, requires review before external release",
+            "license": "See data/sources.md (RealEstate10K); YouTube-sourced frames keep uploader copyright",
             "origin": "Zhou et al., Google, 2018",
             "paper": "Zhou et al., 'Stereo Magnification', SIGGRAPH 2018 (arXiv:1805.09817)",
             "raw_uri": "s3://__OMNI_TV2V_BUCKET__/raw/taxonomy/Task_13_novel_view_generation/RealEstate10K/RealEstate10K.tar.gz",

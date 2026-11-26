@@ -18,7 +18,7 @@ pipelines/
 │   ├── export.py               Create an independent task checkout
 │   ├── configuration/          Explicit task location settings
 │   ├── tests/                  Export regression tests
-│   ├── tv2v/Task_*/             282 video + instruction tasks
+│   ├── tv2v/Task_*/             282 video + instruction tasks (281 Task_* plus S-269)
 │   └── rv2v/Task_*/             58 tasks with reference media
 └── templates/
     ├── README.md               First runnable task

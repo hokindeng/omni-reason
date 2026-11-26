@@ -1,4 +1,4 @@
-# Darkact thermal action label panel
+# DarkAct thermal action label panel
 
 **“Identify the action in a thermal clip and show it in a separate right-side panel.”**
 

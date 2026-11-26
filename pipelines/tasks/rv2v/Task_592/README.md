@@ -1,4 +1,4 @@
-# Reference guided ucf101 video colorization
+# Reference guided UCF101 video colorization
 
 **“Colorize grayscale video using its color reference image.”**
 

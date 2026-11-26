@@ -1,4 +1,4 @@
-# Communicating vessels water level data-generator (tv2v:Task_409)
+# Communicating vessels water level
 
 **“Continue water injection and settling in communicating vessels until connected branches share a level.”**
 
@@ -56,7 +56,7 @@ python3 toolkit/run.py read-sample work/benchmark-mini --task tv2v:Task_409
 
 The reader returns the resolved sample directory, instruction, metadata and file identities. It does not run this production pipeline.
 
-**Study or run the original implementation.** Use [the task-workspace exporter](../../configuration/README.md) to render source-location settings and make an independent checkout. This source version is `e7cb5a3199728ae2fc7a8f60c047cfe0a7a6ff0c`. Supply your local source data, annotations and identities described above before attempting generation.
+**Study or run the original implementation.** Use [the task-workspace exporter](../../configuration/README.md) to render source-location settings and make an independent checkout. Upstream revision (internal record): `e7cb5a3199728ae2fc7a8f60c047cfe0a7a6ff0c`. Supply your local source data, annotations and identities described above before attempting generation.
 
 Install the task's declared dependencies in a separate environment: [requirements.lock.txt](requirements.lock.txt), [requirements.txt](requirements.txt). Inspect the entry and renderer for external tools or teacher/simulator assets; Python packages alone do not provide those inputs.
 

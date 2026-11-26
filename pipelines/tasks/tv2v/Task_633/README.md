@@ -1,4 +1,4 @@
-# Desktop gui action event visualization
+# Desktop GUI action event visualization
 
 **“Overlay mouse-click and drag-destination markers at the recorded time and screen position.”**
 

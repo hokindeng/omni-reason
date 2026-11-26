@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Decode and classify every BS-RSC input frame for restricted internal use."""
+"""Decode and classify every BS-RSC input frame for privacy screening."""
 from __future__ import annotations
 
 import argparse

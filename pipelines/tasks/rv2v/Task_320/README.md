@@ -1,4 +1,4 @@
-# Urdf conditioned egocentric human to robot video editing
+# URDF conditioned egocentric human to robot video editing
 
 **“Replace a person's manipulating hands with the specified robot embodiment while preserving the interaction.”**
 

@@ -1,4 +1,4 @@
-# Tartanground front rgb to fixed scale depth colormap (tv2v:Task_372)
+# TartanGround front RGB to fixed scale depth colormap
 
 **“Convert front-facing RGB video into an aligned depth visualization with a stable color scale.”**
 
@@ -56,7 +56,7 @@ python3 toolkit/run.py read-sample work/benchmark-mini --task tv2v:Task_372
 
 The reader returns the resolved sample directory, instruction, metadata and file identities. It does not run this production pipeline.
 
-**Study or run the original implementation.** Use [the task-workspace exporter](../../configuration/README.md) to render source-location settings and make an independent checkout. This source version is `2c2fa2cfa562c1e4fdc43226d76b478e82b36e56`. Supply your local source data, annotations and identities described above before attempting generation.
+**Study or run the original implementation.** Use [the task-workspace exporter](../../configuration/README.md) to render source-location settings and make an independent checkout. Upstream revision (internal record): `2c2fa2cfa562c1e4fdc43226d76b478e82b36e56`. Supply your local source data, annotations and identities described above before attempting generation.
 
 Install the task's declared dependencies in a separate environment: [requirements-lock.txt](requirements-lock.txt), [requirements.txt](requirements.txt). Inspect the entry and renderer for external tools or teacher/simulator assets; Python packages alone do not provide those inputs.
 

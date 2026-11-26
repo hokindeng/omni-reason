@@ -1,4 +1,4 @@
-# Synthetic human rgb to publisher 2d pose projection overlay
+# Synthetic human RGB to publisher 2D pose projection overlay
 
 **“Overlay the person's projected whole-body pose, including occluded joints, on the original video.”**
 

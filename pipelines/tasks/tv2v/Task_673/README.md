@@ -1,4 +1,4 @@
-# Droid local temporal corruption restoration
+# DROID local temporal corruption restoration
 
 **“Restore the chronological order of a locally corrupted robot manipulation video.”**
 

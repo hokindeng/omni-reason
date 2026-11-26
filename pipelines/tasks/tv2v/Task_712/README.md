@@ -1,4 +1,4 @@
-# Pvdd dynamic scene video denoising
+# PVDD dynamic scene video denoising
 
 **“Remove sensor noise from a dynamic scene without changing fine detail, geometry or motion.”**
 

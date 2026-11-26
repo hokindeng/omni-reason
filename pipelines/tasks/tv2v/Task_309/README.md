@@ -1,4 +1,4 @@
-# Video object relation annotation (tv2v:Task_309)
+# Video object relation annotation
 
 **“Track people and display their time-varying relationships over the original video.”**
 
@@ -56,7 +56,7 @@ python3 toolkit/run.py read-sample work/benchmark-mini --task tv2v:Task_309
 
 The reader returns the resolved sample directory, instruction, metadata and file identities. It does not run this production pipeline.
 
-**Study or run the original implementation.** Use [the task-workspace exporter](../../configuration/README.md) to render source-location settings and make an independent checkout. This source version is `1fbad2601dd4982278b679e2de4e279b4685d959`. Supply your local source data, annotations and identities described above before attempting generation.
+**Study or run the original implementation.** Use [the task-workspace exporter](../../configuration/README.md) to render source-location settings and make an independent checkout. Upstream revision (internal record): `1fbad2601dd4982278b679e2de4e279b4685d959`. Supply your local source data, annotations and identities described above before attempting generation.
 
 Install the task's declared dependencies in a separate environment: [requirements.txt](requirements.txt). Inspect the entry and renderer for external tools or teacher/simulator assets; Python packages alone do not provide those inputs.
 

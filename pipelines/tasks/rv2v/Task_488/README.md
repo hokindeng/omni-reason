@@ -62,7 +62,7 @@ A compact daily census expands into stable windows that do not cross midnight. T
 Use an isolated environment with [requirements.txt](requirements.txt) and the media tools required by the source. Original raw data, source/selection manifests and any task-specific model assets remain separate prerequisites. The entry is [src/pipeline/pipeline.py](src/pipeline/pipeline.py); from the exported task directory, inspect its options with:
 
 ```bash
-python src/pipeline/pipeline.py --help
+python -m src.pipeline.pipeline --help
 ```
 
 | Entry option | Role |

@@ -1,4 +1,4 @@
-# Hyperkvasir endoscopy finding timeline editing
+# HyperKvasir endoscopy finding timeline editing
 
 **“Add the requested information panel to an endoscopy video while preserving its image sequence and timing.”**
 

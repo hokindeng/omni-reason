@@ -1,4 +1,4 @@
-# Av2 actor motion state visualization
+# AV2 actor motion state visualization
 
 **“Visualize stable actor identities and camera-compensated ground-relative motion in driving video.”**
 

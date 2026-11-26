@@ -1,4 +1,4 @@
-# Laia trajectory preserving clear to hard rain driving translation
+# LAIA trajectory preserving clear to hard rain driving translation
 
 **“Change a clear-weather driving video into the corresponding heavy-rain scene.”**
 

@@ -61,7 +61,7 @@ The SoccerNet adapter reads source labels and candidate windows. Rendering conve
 Use an isolated environment with [requirements.txt](requirements.txt) and the media tools required by the source. Original raw data, source/selection manifests and any task-specific model assets remain separate prerequisites. The entry is [scripts/generate.py](scripts/generate.py); from the exported task directory, inspect its options with:
 
 ```bash
-python scripts/generate.py --help
+PYTHONPATH=. python scripts/generate.py --help
 ```
 
 | Entry option | Role |

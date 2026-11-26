@@ -1,4 +1,4 @@
-# Front rgb to automotive radar return power
+# Front RGB to automotive radar return power
 
 **“Recover the synchronized forward-view automotive radar return-power video from nine RGB driving frames.”**
 

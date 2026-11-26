@@ -1,4 +1,4 @@
-# Bimanual object mesh contact state visualization (tv2v:Task_316)
+# Bimanual object mesh contact state visualization
 
 **“Visualize hand/object pose and their local separation or contact in the same view.”**
 
@@ -54,7 +54,7 @@ python3 toolkit/run.py read-sample work/benchmark-mini --task tv2v:Task_316
 
 The reader returns the resolved sample directory, instruction, metadata and file identities. It does not run this production pipeline.
 
-**Study or run the original implementation.** Use [the task-workspace exporter](../../configuration/README.md) to render source-location settings and make an independent checkout. This source version is `29431f611c0f69e5de1704ac444974e122c5e576`. Supply your local source data, annotations and identities described above before attempting generation.
+**Study or run the original implementation.** Use [the task-workspace exporter](../../configuration/README.md) to render source-location settings and make an independent checkout. Upstream revision (internal record): `29431f611c0f69e5de1704ac444974e122c5e576`. Supply your local source data, annotations and identities described above before attempting generation.
 
 Install the task's declared dependencies in a separate environment: [requirements-builder.txt](requirements-builder.txt), [requirements-visual-gate.txt](requirements-visual-gate.txt), [requirements.txt](requirements.txt). Inspect the entry and renderer for external tools or teacher/simulator assets; Python packages alone do not provide those inputs.
 

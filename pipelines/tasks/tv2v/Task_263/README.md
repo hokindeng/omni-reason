@@ -1,4 +1,4 @@
-# Prompt guided single object 3d grounding (tv2v:Task_263)
+# Prompt guided single object 3D grounding
 
 **“Ground one instruction-selected object with a visibility-clipped oriented 3D box across video frames.”**
 
@@ -54,7 +54,7 @@ python3 toolkit/run.py read-sample work/benchmark-mini --task tv2v:Task_263
 
 The reader returns the resolved sample directory, instruction, metadata and file identities. It does not run this production pipeline.
 
-**Study or run the original implementation.** Use [the task-workspace exporter](../../configuration/README.md) to render source-location settings and make an independent checkout. This source version is `a58f87171f107c7695b529b7dfefbd5aaa9456b2`. Supply your local source data, annotations and identities described above before attempting generation.
+**Study or run the original implementation.** Use [the task-workspace exporter](../../configuration/README.md) to render source-location settings and make an independent checkout. Upstream revision (internal record): `a58f87171f107c7695b529b7dfefbd5aaa9456b2`. Supply your local source data, annotations and identities described above before attempting generation.
 
 Install the task's declared dependencies in a separate environment: [requirements.txt](requirements.txt). Inspect the entry and renderer for external tools or teacher/simulator assets; Python packages alone do not provide those inputs.
 

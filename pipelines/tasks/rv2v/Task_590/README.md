@@ -1,4 +1,4 @@
-# Reference guided dexycb grasp cross view translation
+# Reference guided DexYCB grasp cross view translation
 
 **“Reproduce a hand-object grasp from the camera viewpoint shown in the reference.”**
 

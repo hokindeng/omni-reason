@@ -1,4 +1,4 @@
-# Hmi vector magnetic field to aia 171 euv translation
+# HMI vector magnetic field to AIA 171 EUV translation
 
 **“Translate a solar vector-magnetic-field sequence into its time-paired 171 Å extreme-ultraviolet sequence.”**
 

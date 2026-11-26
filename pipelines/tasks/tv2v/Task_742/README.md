@@ -1,4 +1,4 @@
-# Synthetic rgb to metric depth video
+# Synthetic RGB to metric depth video
 
 **“Convert RGB video to a stable near-dark/far-bright metric optical-axis depth representation.”**
 

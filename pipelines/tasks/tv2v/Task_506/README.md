@@ -1,4 +1,4 @@
-# Traffic event causal qa visualization
+# Traffic event causal QA visualization
 
 **“Answer an accident-analysis question and place the answer in a fixed bottom banner.”**
 

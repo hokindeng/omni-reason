@@ -1,4 +1,4 @@
-# Gps coordinate conditioned rotating globe marking
+# GPS coordinate conditioned rotating globe marking
 
 **“Mark the displayed latitude/longitude on a rotating globe with an occlusion-aware red ring.”**
 

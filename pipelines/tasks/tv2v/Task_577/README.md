@@ -1,4 +1,4 @@
-# Wild sdg synthetic rgb to publisher depth pseudolabel video
+# Wild-SDG synthetic RGB to publisher depth pseudolabel video
 
 **“Convert video to the publisher's temporally aligned relative-depth pseudolabel visualization.”**
 

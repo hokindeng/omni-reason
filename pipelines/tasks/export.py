@@ -155,6 +155,8 @@ def prepare(package,task,settings,output):
     schema=json.loads((package/'pipelines/tasks/configuration/schema.json').read_text())['settings']
     rows=[json.loads(line) for line in (package/'tools/release/metadata/delivery-files.jsonl').read_text().splitlines()]
     prefix=c['directory']+'/'
+    # Task code finds the checkout root two folders above the task (TASK_ROOT.parents[2]).
+    nest=f"pipelines/{task.split(':')[0]}/{c['directory'].rsplit('/',1)[1]}/"
     selected=[r for r in rows if r['path'].startswith(prefix)]
     if not selected:raise ValueError('Missing task files')
     prepared={};source_records=[];needed=set()
@@ -174,14 +176,16 @@ def prepare(package,task,settings,output):
         links_rebased=0
         if source.suffix.lower() in {'.md','.markdown'}:body,links_rebased=rebase_markdown_links(body,package,source,task_directory)
         suffix=r['path'][len(prefix):];target=PurePosixPath(suffix)
-        prepared[target.as_posix()]=(body,source.stat().st_mode&0o111)
-        source_records.append({'package_path':r['path'],'workspace_path':target.as_posix(),'template_sha256':r['sha256'],'configured_sha256':sha(body),'documentation_links_rebased':links_rebased})
+        prepared[nest+target.as_posix()]=(body,source.stat().st_mode&0o111)
+        source_records.append({'package_path':r['path'],'workspace_path':nest+target.as_posix(),'template_sha256':r['sha256'],'configured_sha256':sha(body),'documentation_links_rebased':links_rebased})
         # Selected, verified shared contracts remain independently addressable.
         for marker,dest in [('_release_vendor/canonical-reference/','reference/'),('_release_vendor/root-audit/','audit/')]:
             if suffix.startswith(marker):prepared[dest+suffix[len(marker):]]=(body,source.stat().st_mode&0o111)
     provenance={'schema_version':1,'task_key':task,'upstream_commit':c['commit'],'upstream_source_root':c['source_root'],'source_package_directory':c['directory'],'identity_policy':'This checkout is a new release export. Its Git HEAD identifies the delivered and configured files, not the historical producing commit.','historical_reproduction':False,'source_files':source_records,'setting_names':sorted(needed),'settings_sha256':sha(json.dumps({k:settings[k] for k in sorted(needed)},sort_keys=True).encode())}
     prepared['SOURCE.json']=((json.dumps(provenance,indent=2,sort_keys=True)+'\n').encode(),0)
-    if 'README.md' not in prepared:raise ValueError('Selected task is missing its README.md')
+    # Running task code writes bytecode; clean-worktree checks must not count it.
+    prepared['.gitignore']=(b'__pycache__/\n*.py[cod]\n',0)
+    if nest+'README.md' not in prepared:raise ValueError('Selected task is missing its README.md')
     output.mkdir(parents=True)
     for rel,(body,executable) in prepared.items():
         target=output/rel;target.parent.mkdir(parents=True,exist_ok=True);target.write_bytes(body)
@@ -196,7 +200,7 @@ def prepare(package,task,settings,output):
     git('update-ref','HEAD',commit)
     if git('status','--porcelain=v1','--untracked-files=all').strip():raise ValueError('Created checkout is not clean')
     if git('rev-list','--count','HEAD').strip()!=b'1':raise ValueError('Unexpected inherited history')
-    return {'task':task,'directory':c['directory'],'workspace':str(output),'task_root':str(output),'source_root':c['source_root'],'upstream_commit':c['commit'],'release_commit':commit,'release_tree':tree,'files':len(prepared),'source_records':len(source_records),'clean':True,'inherited_git_history':False}
+    return {'task':task,'directory':c['directory'],'workspace':str(output),'task_root':str(output/nest),'source_root':c['source_root'],'upstream_commit':c['commit'],'release_commit':commit,'release_tree':tree,'files':len(prepared),'source_records':len(source_records),'clean':True,'inherited_git_history':False}
 
 def main():
     parser=argparse.ArgumentParser(description=__doc__)

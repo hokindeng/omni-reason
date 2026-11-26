@@ -1,4 +1,4 @@
-# Ava kinetics action continuation
+# AVA-Kinetics action continuation
 
 **“Continue a named human action for three seconds while retaining the person and scene.”**
 

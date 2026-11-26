@@ -1,4 +1,4 @@
-# Av2 3d cuboid annotation
+# AV2 3D cuboid annotation
 
 **“Overlay class-colored 3D cuboids on visible traffic actors throughout a driving video.”**
 

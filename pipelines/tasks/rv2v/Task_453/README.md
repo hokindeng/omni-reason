@@ -1,4 +1,4 @@
-# Lewm pusht goal conditioned video rollout
+# LeWM PushT goal conditioned video rollout
 
 **“Continue a PushT scene toward the goal shown in a reference image.”**
 

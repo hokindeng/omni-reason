@@ -59,7 +59,7 @@ The Full materializer retains 2,500 frozen sample IDs and copies input/target by
 Use an isolated environment with the dependency files included with this task and the media tools required by the source. Original raw data, source/selection manifests and any task-specific model assets remain separate prerequisites. The entry is [scripts/generate_full.py](scripts/generate_full.py); from the exported task directory, inspect its options with:
 
 ```bash
-python scripts/generate_full.py --help
+PYTHONPATH=. python scripts/generate_full.py --help
 ```
 
 | Entry option | Role |

@@ -61,7 +61,7 @@ The TUM RGB-D adapter synchronizes RGB, depth and camera poses. It projects futu
 Use an isolated environment with [requirements.txt](requirements.txt) and the media tools required by the source. Original raw data, source/selection manifests and any task-specific model assets remain separate prerequisites. The entry is [src/pipeline/generate.py](src/pipeline/generate.py); from the exported task directory, inspect its options with:
 
 ```bash
-python src/pipeline/generate.py --help
+PYTHONPATH=. python src/pipeline/generate.py --help
 ```
 
 | Entry option | Role |

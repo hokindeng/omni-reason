@@ -1,4 +1,4 @@
-# Libero language conditioned video continuation
+# LIBERO language conditioned video continuation
 
 **“Continue a robot scene so that the arm carries out the named tabletop operation.”**
 

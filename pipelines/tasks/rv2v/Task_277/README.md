@@ -1,4 +1,4 @@
-# Event guided rgb video continuation
+# Event guided RGB video continuation
 
 **“Continue an RGB camera sequence using synchronized event observations and a preceding RGB reference clip.”**
 

@@ -1,4 +1,4 @@
-# Finegym subaction phase continuation
+# FineGym subaction phase continuation
 
 **“Continue an unfinished vault through the remaining phases of the specified fine-grained action.”**
 

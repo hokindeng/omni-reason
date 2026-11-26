@@ -1,4 +1,4 @@
-# Chip power map to ir drop visualization (tv2v:Task_247)
+# Chip power map to IR drop visualization
 
 **“Translate a chip current-distribution map into its aligned power-network voltage-drop visualization.”**
 
@@ -56,7 +56,7 @@ python3 toolkit/run.py read-sample work/benchmark-transfer --task tv2v:Task_247
 
 The reader returns the resolved sample directory, instruction, metadata and file identities. It does not run this production pipeline.
 
-**Study or run the original implementation.** Use [the task-workspace exporter](../../configuration/README.md) to render source-location settings and make an independent checkout. This source version is `ab6bed6e7b78e20c3eab2f618cbc4e2559d663b1`. Supply your local source data, annotations and identities described above before attempting generation.
+**Study or run the original implementation.** Use [the task-workspace exporter](../../configuration/README.md) to render source-location settings and make an independent checkout. Upstream revision (internal record): `ab6bed6e7b78e20c3eab2f618cbc4e2559d663b1`. Supply your local source data, annotations and identities described above before attempting generation.
 
 Install the task's declared dependencies in a separate environment: [requirements.txt](requirements.txt). Inspect the entry and renderer for external tools or teacher/simulator assets; Python packages alone do not provide those inputs.
 

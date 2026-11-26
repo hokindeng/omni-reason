@@ -1,4 +1,4 @@
-# Tcow occlusion state completion
+# TCOW occlusion state completion
 
 **“Continue a moving or lifting cup sequence while preserving the known small object's state.”**
 

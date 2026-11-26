@@ -1,4 +1,4 @@
-# Camouflaged animal bbox motion state visualization
+# Camouflaged animal bounding-box motion state visualization
 
 **“Locate a camouflaged animal in every frame and encode its movement state in the bounding-box color.”**
 

@@ -1,4 +1,4 @@
-# Event camera object 6d pose mask overlay visualization (tv2v:Task_414)
+# Event camera object 6D pose mask overlay visualization
 
 **“Overlay object masks, 3D boxes and 6D pose axes on event-camera frames.”**
 
@@ -56,7 +56,7 @@ python3 toolkit/run.py read-sample work/benchmark-mini --task tv2v:Task_414
 
 The reader returns the resolved sample directory, instruction, metadata and file identities. It does not run this production pipeline.
 
-**Study or run the original implementation.** Use [the task-workspace exporter](../../configuration/README.md) to render source-location settings and make an independent checkout. This source version is `e00f7b834e9ede4c982aaf56a0e3ba3cfc092995`. Supply your local source data, annotations and identities described above before attempting generation.
+**Study or run the original implementation.** Use [the task-workspace exporter](../../configuration/README.md) to render source-location settings and make an independent checkout. Upstream revision (internal record): `e00f7b834e9ede4c982aaf56a0e3ba3cfc092995`. Supply your local source data, annotations and identities described above before attempting generation.
 
 Install the task's declared dependencies in a separate environment: [requirements.lock.txt](requirements.lock.txt), [requirements.txt](requirements.txt). Inspect the entry and renderer for external tools or teacher/simulator assets; Python packages alone do not provide those inputs.
 

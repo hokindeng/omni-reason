@@ -1,4 +1,4 @@
-# Mobile ui next action prediction
+# Mobile UI next action prediction
 
 **“Predict the next phone tap from the screen history and user goal, then mark it with an expanding ring.”**
 

@@ -1,4 +1,4 @@
-# Frontal asl to temporally aligned side view
+# Frontal ASL to temporally aligned side view
 
 **“Translate a frontal American Sign Language video to the signer's right-side camera view.”**
 

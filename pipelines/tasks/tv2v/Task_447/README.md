@@ -1,4 +1,4 @@
-# Instruction guided vfx editing
+# Instruction guided VFX editing
 
 **“Add the instructed moving visual effect to the specified subject or location in a video.”**
 
