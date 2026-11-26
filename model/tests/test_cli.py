@@ -170,13 +170,23 @@ class ModelCLITests(unittest.TestCase):
         with tempfile.TemporaryDirectory() as directory:
             root=Path(directory)
             args=['--assets',str(root/'assets'),'--output',str(root/'answer'),'--dry-run']
-            with contextlib.redirect_stdout(io.StringIO()),contextlib.redirect_stderr(io.StringIO()):
+            with contextlib.redirect_stdout(io.StringIO()),contextlib.redirect_stderr(io.StringIO()) as error, \
+                    patch.object(assets,'prepare_assets') as fetch:
                 self.assertEqual(cli.main(args),0)
                 self.assertEqual(list(root.iterdir()),[])
                 (root/'answer').mkdir()
                 sentinel=root/'answer/keep.txt';sentinel.write_text('keep')
-                self.assertEqual(cli.main(args),2)
+                self.assertEqual(cli.main(args),0)
+                self.assertEqual(cli.main(args[:-1]),2)
+                self.assertIn('Output already exists',error.getvalue())
                 self.assertEqual(sentinel.read_text(),'keep')
+                fetch.assert_not_called()
+
+    def test_checkpoint_dry_run_reports_example_size_in_megabytes(self):
+        with tempfile.TemporaryDirectory() as directory, contextlib.redirect_stdout(io.StringIO()) as output:
+            root=Path(directory)
+            self.assertEqual(cli.main(['--checkpoint',str(root/'trained'),'--output',str(root/'answer'),'--dry-run']),0)
+        self.assertIn('Required assets: 1.6 MB',output.getvalue())
 
     def test_invalid_generation_settings_fail_before_downloading(self):
         for extra in [['--frames','24'],['--bucket','33','448'],['--steps','1'],['--cfg-scale','-1']]:

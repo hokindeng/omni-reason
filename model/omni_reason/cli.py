@@ -122,8 +122,6 @@ def main(argv=None, prog=None):
         settings.validate(args.frames, *args.bucket, args.steps, args.cfg_scale)
         from .media_plan import check_capacity
         check_capacity(args.frames, *args.bucket, sources, references, **window_options(args))
-        if not args.download_only and args.output.exists():
-            raise ValueError('Output already exists; choose a new --output directory.')
         rows = [] if args.checkpoint else assets.model_files()
         release = assets.resource('weights.json')
         if args.checkpoint:
@@ -132,7 +130,9 @@ def main(argv=None, prog=None):
         else:
             print(f'Model: {release["hf_repository"]}; pinned revision: {release["hf_runtime_commit"]}', flush=True)
         if rows or examples:
-            print(f'Required assets: {sum(x["bytes"] for x in rows + examples) / 1e9:.2f} GB; verified files are reused.', flush=True)
+            size = sum(x['bytes'] for x in rows + examples)
+            size = f'{size / 1e9:.2f} GB' if size >= 1e9 else f'{size / 1e6:.1f} MB'
+            print(f'Required assets: {size}; verified files are reused.', flush=True)
         if args.dry_run:
             print(json.dumps({'backend':args.backend,'chip_ids':args.chip_ids if args.backend=='trainium' else None,
                               'input': sources, 'reference': references, 'prompt': prompt,
@@ -141,6 +141,8 @@ def main(argv=None, prog=None):
                               'assets': str(args.assets), 'checkpoint': str(args.checkpoint) if args.checkpoint else None,
                               'output': str(args.output), **window_options(args)}, indent=2))
             return 0
+        if not args.download_only and args.output.exists():
+            raise ValueError('Output already exists; choose a new --output directory.')
         if not args.download_only and args.backend == 'cuda':
             import torch
             if not torch.cuda.is_available():
