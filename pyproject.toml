@@ -39,7 +39,8 @@ license-files = [
 
 [tool.setuptools.package-data]
 omni_benchmark = [
-  "task-splits.json", "indexes/*.json", "judge/instructions.txt",
+  "task-splits.json", "indexes/*.json", "indexes/*/*.json", "indexes/*/*.jsonl",
+  "judge/instructions.txt",
   "judge/plugins/core/src/videoeval_core/packs/task-cores.json"
 ]
 omni_reason = ["resources/*.json", "resources/licenses/*.txt", "_vendor/LICENSE-LTX", "_vendor/NOTICE.md"]

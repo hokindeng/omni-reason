@@ -85,6 +85,9 @@ def prepare(view, output, samples=None, release_manifest=None, common_mini=False
         items = metadata.load(index)['items']
         provenance = {'index_sha256': metadata.sha_file(index)}
     else:
+        shipped = MODULE / 'indexes' / view.replace('/', '-')
+        if samples is None and release_manifest is None and (shipped / 'samples.jsonl').is_file():
+            samples, release_manifest = shipped / 'samples.jsonl', shipped / 'manifest.json'
         if samples is None and release_manifest is None:
             from omni_data import remote, selection
             s3 = remote.client(profile)

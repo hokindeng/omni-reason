@@ -141,7 +141,7 @@ benchmark/
 ├── evaluate.py         Prepare mappings, Judge inputs and result conversion
 ├── judge-input.md      Judge input format
 ├── task-splits.json    Fixed Main/Transfer task membership
-├── indexes/            View definitions and Mini sample mapping
+├── indexes/            View definitions and Mini, Main and Transfer sample indexes
 ├── judge/              GPT-as-Judge runtime and task Core definitions
 └── tests/              Adapter, identity and coverage checks
 ```

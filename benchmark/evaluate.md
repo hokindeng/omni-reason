@@ -30,15 +30,16 @@ shipped with this repository; it does not choose samples based on model outputs.
 | --- | --- | --- |
 | Mini (complete set) | Command above | 170 fixed samples, one per task |
 | Paper common Mini | Add `--common-mini`, use a separate output file | 141 fixed common samples |
-| Full / Main | `--view full/main --profile omni-release` | 170 tasks, 850 samples |
-| Full / Transfer | `--view full/transfer --profile omni-release` | 170 tasks, 849 samples |
+| Full / Main | `--view full/main` | 170 tasks, 850 samples |
+| Full / Transfer | `--view full/transfer` | 170 tasks, 849 samples |
 
-For Full, the preparation command obtains the small matching index automatically:
+The Full sample indexes ship with this repository in `benchmark/indexes/`, so
+preparation needs no AWS account:
 
 ```bash
-python benchmark/evaluate.py prepare --view full/main --profile omni-release \
+python benchmark/evaluate.py prepare --view full/main \
   --output work/benchmark-main.json
-python benchmark/evaluate.py prepare --view full/transfer --profile omni-release \
+python benchmark/evaluate.py prepare --view full/transfer \
   --output work/benchmark-transfer.json
 ```
 

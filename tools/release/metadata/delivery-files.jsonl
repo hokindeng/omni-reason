@@ -151,10 +151,14 @@
 {"bytes": 127220, "path": "assets/showcase/runtime-robot-light.webm", "sha256": "a1ef0db11d883591b40ed77a7133414fa727f3edc7c0e33e0b1d033e3b7f4883"}
 {"bytes": 285030, "path": "assets/showcase/runtime-robot-light.webp", "sha256": "fa904c340c09047f51e7bc9b6c01e7d688c7cbe8536c144356228f188603b605"}
 {"bytes": 207891, "path": "assets/showcase/runtime-robot.mp4", "sha256": "53d5a200fd7d255bb24f9c608b9769c19cd7f34b0fbe5ad60b1211c22217e6bf"}
-{"bytes": 6882, "path": "benchmark/README.md", "sha256": "c32bf547bcf12a24cff82d6db64116417f08900892ce5eb2e99d1d634c5fe0dd"}
+{"bytes": 6901, "path": "benchmark/README.md", "sha256": "3575f027a8235817b6b71af225fa9c03c550fd6a033ef3d6e0dc2204e0cc65fa"}
 {"bytes": 78, "path": "benchmark/__init__.py", "sha256": "f59a7b137d2a27bdf250748ab76aaf95a7bf1488bf83ab7f1be48f46d99c7b1f"}
-{"bytes": 10341, "path": "benchmark/evaluate.md", "sha256": "da397736305f1fcb5692da141390116ed553b54107577612adc5e03b1144105b"}
-{"bytes": 23294, "path": "benchmark/evaluate.py", "sha256": "ebe174178cb6140bb7d8bbd5f0e7282d84f9695ff01e7c24afc6a52cf351e6c4"}
+{"bytes": 10279, "path": "benchmark/evaluate.md", "sha256": "5c3e9a70a2834bc313c038695e2a8e31536ba11cb9445476d1066390f28fa10e"}
+{"bytes": 23548, "path": "benchmark/evaluate.py", "sha256": "cc4641f0e03c775cbbc4c575d39818f269461ff3bc9de8b62ba812606bf82e5f"}
+{"bytes": 5068, "path": "benchmark/indexes/full-main/manifest.json", "sha256": "cf8896ad6320f132d7112ae8b6fce0251113b5d037c347f943fadf1322f63268"}
+{"bytes": 212384, "path": "benchmark/indexes/full-main/samples.jsonl", "sha256": "f6cb4798118c1a52daf817c71bde23010f253a2a518771c80164ff3944f6ed6e"}
+{"bytes": 3729, "path": "benchmark/indexes/full-transfer/manifest.json", "sha256": "446caa03e1c20f32018d20585131aef09051917d2e02d6a56d6e24452000a63e"}
+{"bytes": 224745, "path": "benchmark/indexes/full-transfer/samples.jsonl", "sha256": "a62f3830dc06c753da2415781b19e8b622cc05e6f4cdeada86cac26768d95ec5"}
 {"bytes": 47911, "path": "benchmark/indexes/mini.json", "sha256": "5fcba4b08757dec9979c70209715c22adaa50351e32bc8de45441a9599b88cb4"}
 {"bytes": 325, "path": "benchmark/indexes/views.json", "sha256": "06de1128b7627146460113b108cecc9cf6596e9b5d2783779994274428511bda"}
 {"bytes": 3181, "path": "benchmark/judge-input.md", "sha256": "8cc75e8be58ca967bcaa6d5a5bdef06bb8c1222df75f595aa2d07361406616e0"}
@@ -200,7 +204,7 @@
 {"bytes": 288608, "path": "benchmark/judge/uv.lock", "sha256": "c149f91253a6e92e03a772b60f7969b0dadb2ba9c84f418fd413d4dd05cae1e3"}
 {"bytes": 7226, "path": "benchmark/task-splits.json", "sha256": "70f9f0ac1e42f8c29abb588704b34a069353318dd08774dcca8440dd1a11179f"}
 {"bytes": 11183, "path": "benchmark/tests/test_evaluate.py", "sha256": "8b2665cedc43e5d4e8e2318e396d99b98e8eb35861b2ad46233a54bed93343b5"}
-{"bytes": 3813, "path": "benchmark/tests/test_prepare.py", "sha256": "a3cef7370c05eec6186ce14d0685aabbf90f19d341705ec464e56666bda35e3f"}
+{"bytes": 4354, "path": "benchmark/tests/test_prepare.py", "sha256": "cc273136e1c95038a96f0b1260830d57ef83ae677f0e380d20a468f90bde2579"}
 {"bytes": 8473, "path": "data/README.md", "sha256": "4a2800ab01ae0e51e65202ac4a5911fa3782cfb7952bc4562be1074cb1cafe13"}
 {"bytes": 4485, "path": "data/catalog.py", "sha256": "3199b5aa4d2be616f7783bfbd787d971a26da6a83f0697d2fe3c8fde84bfaaad"}
 {"bytes": 2086, "path": "data/format.md", "sha256": "b43ec287479cbda985a49ca0d727bb4eabab70f31d29312ab088c6a23ef4a495"}
@@ -6177,7 +6181,7 @@
 {"bytes": 249, "path": "pipelines/templates/skills/build-omni-reason-task/agents/openai.yaml", "sha256": "46c56fd69e823423aec4aee8e35289ac61ffb6a69cbdce2a9c76913d74afa519"}
 {"bytes": 9919, "path": "pipelines/templates/tests/test_own_videos.py", "sha256": "84786ca116e9f90bae349edfc3a8c4ec29bff44adb64c9e6e25e4ced78250ecb"}
 {"bytes": 729, "path": "pipelines/templates/tv2v/task.py", "sha256": "da46af1eca340eedd5fc27b98dfa8b5f6b8bbfa3128d9ed0c119cd1c7d499dbe"}
-{"bytes": 1713, "path": "pyproject.toml", "sha256": "8f426cea3ecf78a2e52f79b04e7ebd8bb41fe3c41d49c4c208f9136a9aa28852"}
+{"bytes": 1756, "path": "pyproject.toml", "sha256": "51b304e4370367e86a3c4c55fa2e2788ae8e42c0126ba3f8eb738d5439f53e03"}
 {"bytes": 1128, "path": "setup.py", "sha256": "c66b922823d655e2bac5ff6de252f0b14ae1eb0e9a27989e8aaac4410d96ec3a"}
 {"bytes": 16314, "path": "source-resources.json", "sha256": "c77ccbf54b1337fc2e1df6683530d68e2ef2753a3bcdf9e7c2f758d906697f3a"}
 {"bytes": 11358, "path": "toolkit/LICENSE", "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"}

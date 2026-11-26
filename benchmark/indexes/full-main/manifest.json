@@ -1,0 +1,107 @@
+{
+  "asset_bytes": 12436980734,
+  "assets": 3703,
+  "assets_sha256": "5581df0961faafd7ac7eb0ab779ff63fd176ab643a94921588bb81d76c42cf47",
+  "media_encoding": "source bytes preserved",
+  "metadata_corrections": 0,
+  "release": "v1.0.0",
+  "samples": 850,
+  "samples_sha256": "f6cb4798118c1a52daf817c71bde23010f253a2a518771c80164ff3944f6ed6e",
+  "schema": "omni-benchmark-release/1",
+  "shards": [
+    {
+      "bytes": 1045678080,
+      "key": "releases/v1.0.0/benchmark/full/main/shards/44d4f3ebf5e3-shard-000000.tar",
+      "path": "shard-000000.tar",
+      "sha256": "44d4f3ebf5e3adaf1a4cacb616a88ec820fbbd0024d0050904697e33af1cf62f",
+      "uri": "s3://omni-reason-1/releases/v1.0.0/benchmark/full/main/shards/44d4f3ebf5e3-shard-000000.tar"
+    },
+    {
+      "bytes": 1027727360,
+      "key": "releases/v1.0.0/benchmark/full/main/shards/d9db666d07ea-shard-000001.tar",
+      "path": "shard-000001.tar",
+      "sha256": "d9db666d07eafbfc450043bddf17c340ba36d8db091492d386cbb2b5564aa5ed",
+      "uri": "s3://omni-reason-1/releases/v1.0.0/benchmark/full/main/shards/d9db666d07ea-shard-000001.tar"
+    },
+    {
+      "bytes": 1069271040,
+      "key": "releases/v1.0.0/benchmark/full/main/shards/0cfeacfe8423-shard-000002.tar",
+      "path": "shard-000002.tar",
+      "sha256": "0cfeacfe8423d2e92b657b0e0ff2dd8306819d81ae3e2b4189561b898cd4fa5c",
+      "uri": "s3://omni-reason-1/releases/v1.0.0/benchmark/full/main/shards/0cfeacfe8423-shard-000002.tar"
+    },
+    {
+      "bytes": 895703040,
+      "key": "releases/v1.0.0/benchmark/full/main/shards/e4336b12162f-shard-000003.tar",
+      "path": "shard-000003.tar",
+      "sha256": "e4336b12162f99cc919c9eac5585561e11ebf6a32448027311748303dc1ee8f2",
+      "uri": "s3://omni-reason-1/releases/v1.0.0/benchmark/full/main/shards/e4336b12162f-shard-000003.tar"
+    },
+    {
+      "bytes": 995973120,
+      "key": "releases/v1.0.0/benchmark/full/main/shards/4586d4c6fe19-shard-000004.tar",
+      "path": "shard-000004.tar",
+      "sha256": "4586d4c6fe19ff1c5ecb208daf0653211319f65703191319875089c02a4ccc24",
+      "uri": "s3://omni-reason-1/releases/v1.0.0/benchmark/full/main/shards/4586d4c6fe19-shard-000004.tar"
+    },
+    {
+      "bytes": 881817600,
+      "key": "releases/v1.0.0/benchmark/full/main/shards/2d320862bdca-shard-000005.tar",
+      "path": "shard-000005.tar",
+      "sha256": "2d320862bdca837c95e020714a66b03a177b3e4af57306e1def1895c01d09616",
+      "uri": "s3://omni-reason-1/releases/v1.0.0/benchmark/full/main/shards/2d320862bdca-shard-000005.tar"
+    },
+    {
+      "bytes": 1030717440,
+      "key": "releases/v1.0.0/benchmark/full/main/shards/4ac4b7810859-shard-000006.tar",
+      "path": "shard-000006.tar",
+      "sha256": "4ac4b781085971cc2b57fc98cc4450d6d9229117e581c571c8fe3a626be073aa",
+      "uri": "s3://omni-reason-1/releases/v1.0.0/benchmark/full/main/shards/4ac4b7810859-shard-000006.tar"
+    },
+    {
+      "bytes": 971878400,
+      "key": "releases/v1.0.0/benchmark/full/main/shards/70bcd2b3beac-shard-000007.tar",
+      "path": "shard-000007.tar",
+      "sha256": "70bcd2b3beac942c99f939d425bd337e81a193b386b9c306452aa04e0e7c212f",
+      "uri": "s3://omni-reason-1/releases/v1.0.0/benchmark/full/main/shards/70bcd2b3beac-shard-000007.tar"
+    },
+    {
+      "bytes": 1118208000,
+      "key": "releases/v1.0.0/benchmark/full/main/shards/d2c7793867f7-shard-000008.tar",
+      "path": "shard-000008.tar",
+      "sha256": "d2c7793867f7add68120a590c1bcffe498cc6846fafb2cb50d784d75b02ee7b9",
+      "uri": "s3://omni-reason-1/releases/v1.0.0/benchmark/full/main/shards/d2c7793867f7-shard-000008.tar"
+    },
+    {
+      "bytes": 1070479360,
+      "key": "releases/v1.0.0/benchmark/full/main/shards/ca12cf3e3c2d-shard-000009.tar",
+      "path": "shard-000009.tar",
+      "sha256": "ca12cf3e3c2db06a32760350a8eb6a17d244b0609004217312900a57cc515f13",
+      "uri": "s3://omni-reason-1/releases/v1.0.0/benchmark/full/main/shards/ca12cf3e3c2d-shard-000009.tar"
+    },
+    {
+      "bytes": 1068810240,
+      "key": "releases/v1.0.0/benchmark/full/main/shards/439b4cfa9c91-shard-000010.tar",
+      "path": "shard-000010.tar",
+      "sha256": "439b4cfa9c913d71a23a734f024c984ad2a69db6bae44660dc44276c8ea1440d",
+      "uri": "s3://omni-reason-1/releases/v1.0.0/benchmark/full/main/shards/439b4cfa9c91-shard-000010.tar"
+    },
+    {
+      "bytes": 1067315200,
+      "key": "releases/v1.0.0/benchmark/full/main/shards/2fb86fffb620-shard-000011.tar",
+      "path": "shard-000011.tar",
+      "sha256": "2fb86fffb62061ad3b96ec1b0477246f49d6863b817b8483ad51b0c28348cd8f",
+      "uri": "s3://omni-reason-1/releases/v1.0.0/benchmark/full/main/shards/2fb86fffb620-shard-000011.tar"
+    },
+    {
+      "bytes": 197724160,
+      "key": "releases/v1.0.0/benchmark/full/main/shards/bb3512d0c7ed-shard-000012.tar",
+      "path": "shard-000012.tar",
+      "sha256": "bb3512d0c7ed064b47712ee1ed8c9e3d2084131d4541029d3c8392ebfe3f1266",
+      "uri": "s3://omni-reason-1/releases/v1.0.0/benchmark/full/main/shards/bb3512d0c7ed-shard-000012.tar"
+    }
+  ],
+  "source_benchmark": "v1.4.0",
+  "tasks": 170,
+  "view": "full/main"
+}
