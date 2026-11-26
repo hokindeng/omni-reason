@@ -3,7 +3,7 @@
 **“Create, read, validate, inspect and export video-to-video task data on CPU.”**
 
 The toolkit
-runs on a CPU with Python 3.10+ and FFmpeg/ffprobe (`libx264`); its core uses the
+runs on a CPU with Python 3.11+ and FFmpeg/ffprobe (`libx264`); its core uses the
 Python standard library.
 
 Data and Benchmark samples are downloaded with the separate

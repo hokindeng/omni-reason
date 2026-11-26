@@ -24,7 +24,7 @@ These recordings need AWS permission from us: Platform accounts and Data or Benc
 approvals do not open them, and the `omni-reason` command does not provide them.
 Ask at hokind@andrew.cmu.edu with the models and tasks you need.
 
-Use Python 3.10+, boto3 and your granted [S3 access](../../docs/access.md).
+Use Python 3.11+, boto3 and your granted [S3 access](../../docs/access.md).
 Run from the repository root. Replace `omni-release` with your profile;
 omit `--profile` on an authorized EC2 role.
 

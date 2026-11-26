@@ -16,7 +16,7 @@ Dependencies are installed by the user and are not part of this source package:
 
 | Component | Use | Terms/reference |
 |---|---|---|
-| Python3.10+ / standard library | Runtime and local tools | https://docs.python.org/3/license.html |
+| Python 3.11+ / standard library | Runtime and local tools | https://docs.python.org/3/license.html |
 | FFmpeg/ffprobe | Media encoding, decoding and inspection | https://ffmpeg.org/legal.html |
 | libx264 in the user's FFmpeg | Procedural example encoding | https://www.videolan.org/developers/x264.html |
 | AWS CLI, optional | Explicit S3 transfers | https://github.com/aws/aws-cli/blob/develop/LICENSE.txt |

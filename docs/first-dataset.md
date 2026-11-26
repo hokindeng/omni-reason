@@ -7,7 +7,7 @@ cloud account.
 
 ## Prerequisites
 
-Use Python 3.10+ and FFmpeg/ffprobe. On Ubuntu/Debian:
+Use Python 3.11+ and FFmpeg/ffprobe. On Ubuntu/Debian:
 
 ```bash
 sudo apt-get update
