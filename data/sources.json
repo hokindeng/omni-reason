@@ -1629,7 +1629,7 @@
     },
     "S097": {
       "name": "Georgia Tech PopSign ASL",
-      "source_url": "http://signdata.cc.gatech.edu/view/datasets/popsign_v1_0/index.html",
+      "source_url": "https://signdata.cc.gatech.edu/view/datasets/popsign_v1_0/index.html",
       "roles": [
         "D"
       ],
@@ -1638,7 +1638,6 @@
       ],
       "scope_limited_or_mixed": false,
       "terms_urls": [
-        "http://signdata.cc.gatech.edu/view/datasets/popsign_v1_0/index.html",
         "https://signdata.cc.gatech.edu/view/datasets/popsign_v1_0/index.html",
         "https://signdata.cc.gatech.edu/view/datasets/popsign_v1_0/index.html#license"
       ]
@@ -2458,8 +2457,7 @@
         "https://huggingface.co/datasets/lerobot/robotwin_unified/raw/1287871839fae2296bc27b88a5457c3e1eba8e1f/meta/info.json",
         "https://huggingface.co/api/datasets/lerobot/robotwin_unified/tree/main?recursive=false",
         "https://arxiv.org/pdf/2506.18088",
-        "https://api.github.com/repos/huggingface/lerobot/commits?path=docs/source/robotwin.mdx&per_page=1",
-        "https://huggingface.co/datasets/lerobot/robotwin_unified/raw/1287871839fae2296bc27b88a5457c3e1eba8e1f/README.md"
+        "https://api.github.com/repos/huggingface/lerobot/commits?path=docs/source/robotwin.mdx&per_page=1"
       ]
     },
     "S147": {
@@ -4036,7 +4034,7 @@
     },
     "S240": {
       "name": "RoadText-1K",
-      "source_url": "https://cvit.iiit.ac.in/research/projects/cvit-projects/roadtext-1k",
+      "source_url": "https://web.archive.org/web/20260721131828/https://cvit.iiit.ac.in/research/projects/cvit-projects/roadtext-1k",
       "roles": [
         "D"
       ],
@@ -4045,7 +4043,7 @@
       ],
       "scope_limited_or_mixed": false,
       "terms_urls": [
-        "https://cvit.iiit.ac.in/research/projects/cvit-projects/roadtext-1k",
+        "https://web.archive.org/web/20260721131828/https://cvit.iiit.ac.in/research/projects/cvit-projects/roadtext-1k",
         "https://fmi-data-index.github.io/roadtext_1k.html"
       ]
     },
