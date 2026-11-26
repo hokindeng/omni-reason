@@ -18,7 +18,7 @@
   <a href="https://huggingface.co/Omni-Reason/Omni-Reason-1"><img src="assets/navigation/model.svg" alt="Model" height="32"></a>
   <a href="https://platform.omni-reason.com/data"><img src="assets/navigation/data.svg" alt="Data" height="32"></a>
   <a href="https://platform.omni-reason.com/bench"><img src="assets/navigation/benchmark.svg" alt="Benchmark" height="32"></a>
-  <a href="docs/paper.md"><img src="assets/navigation/paper.svg" alt="Paper" height="32"></a>
+  <a href="https://omni-reason.com/paper"><img src="assets/navigation/paper.svg" alt="Paper" height="32"></a>
 </p>
 
 **“Omni-Reason: A General Video Model That Solves More Than 100 Computer Vision Tasks.”**
