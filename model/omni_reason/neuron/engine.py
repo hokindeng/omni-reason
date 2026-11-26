@@ -87,12 +87,13 @@ class Engine:
 
     def _run(self,case,on_progress=None):
         self.check_health()
-        case=dict(case,id='task');validate_case(case)
+        case=dict(case,id='task');validate_case(case,json.loads((self.assets/'model_index.json').read_text()))
         self.number+=1;work=self.home/'jobs'/f'{self.number:08d}';work.mkdir(mode=0o700)
         write_json(work/'cases.json',[case]);started=time.monotonic()
         if on_progress:on_progress({'phase':'preparing'})
         write_json(self.condition_control/'commands'/f'{self.number:08d}.json',{'work':str(work)})
-        self.wait(self.condition_control/'results'/f'{self.number:08d}.json',900,check_conditioner=True)
+        prepared=self.wait(self.condition_control/'results'/f'{self.number:08d}.json',900,check_conditioner=True)
+        if not prepared.get('ok'):raise ValueError('Request rejected during conditioning: '+prepared.get('error','unknown error'))
         prepare_seconds=time.monotonic()-started
         if on_progress:on_progress({'phase':'generating','step':0,'total':case['steps']})
         write_json(self.control/'commands'/f'{self.number:08d}.json',{'work':str(work)})

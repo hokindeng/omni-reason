@@ -120,8 +120,8 @@ def main(argv=None, prog=None):
             validate(args)
         prompt, examples, sources, references = inputs(args)
         settings.validate(args.frames, *args.bucket, args.steps, args.cfg_scale)
-        from .media_plan import media_plan
-        media_plan(args.frames, **window_options(args))
+        from .media_plan import check_capacity
+        check_capacity(args.frames, *args.bucket, sources, references, **window_options(args))
         if not args.download_only and args.output.exists():
             raise ValueError('Output already exists; choose a new --output directory.')
         rows = [] if args.checkpoint else assets.model_files()

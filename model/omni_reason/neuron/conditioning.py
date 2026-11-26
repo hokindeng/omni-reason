@@ -42,7 +42,7 @@ class Conditioner:
         work=Path(work)
         cases=json.loads((work/'cases.json').read_text())
         if len(cases)!=1:raise ValueError('One isolated request per conditioning command')
-        case=cases[0];validate_case(case)
+        case=cases[0];validate_case(case,self.config)
         if case['id']!='task':raise ValueError('Unexpected task identity')
         out=work/'prepared'/'task';out.mkdir(parents=True,exist_ok=False)
         started=time.monotonic();hit=case['prompt'] in self.cache
@@ -104,8 +104,13 @@ def main():
         work=Path(message['work'])
         if work.is_symlink() or not work.resolve().is_relative_to(root/'jobs'):
             raise ValueError('Conditioning request outside worker jobs')
-        model.prepare(work.resolve())
-        write_json(args.control/'results'/f'{number:08d}.json',{'ok':True,'work':str(work),'pid':os.getpid()})
+        # A rejected request is reported to the Engine; the resident encoders stay up.
+        try:
+            model.prepare(work.resolve())
+            result={'ok':True}
+        except Exception as exc:
+            result={'ok':False,'error':f'{type(exc).__name__}: {exc}'}
+        write_json(args.control/'results'/f'{number:08d}.json',{**result,'work':str(work),'pid':os.getpid()})
         number+=1
 
 
