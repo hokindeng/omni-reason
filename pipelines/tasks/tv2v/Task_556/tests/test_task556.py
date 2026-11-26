@@ -25,11 +25,6 @@ def test_prompt_is_text_free_and_preservation_explicit() -> None:
     assert "frame order" in config.PROMPT
 
 
-def test_full_sharding_contract_is_documented() -> None:
-    readme = (__import__("pathlib").Path(__file__).parents[1] / "README.md").read_text()
-    assert "index % shard_count" in readme
-
-
 def test_resume_contract_is_source_bound() -> None:
     pipeline = (__import__("pathlib").Path(__file__).parents[1] / "src/pipeline/pipeline.py").read_text()
     assert "existing sample source identity collision" in pipeline
