@@ -132,19 +132,22 @@ class TaskWorkspaceTests(unittest.TestCase):
         self.assertEqual(results[0]['release_commit'], results[1]['release_commit'])
         for result in results:
             output = Path(result['workspace'])
-            task_readme = output / 'README.md'
+            task_root = output / 'pipelines/tv2v/Task_1'
+            self.assertEqual(Path(result['task_root']), task_root)
+            # Task code locates the checkout root at TASK_ROOT.parents[2].
+            self.assertEqual(task_root.parents[2], output)
+            task_readme = task_root / 'README.md'
             text = task_readme.read_text()
             self.assertIn('[Run](src/main.py#L1)', text)
             self.assertIn(GITHUB_BLOB + 'docs/first-dataset.md#inputs', text)
             self.assertIn(GITHUB_RAW + 'assets/task.png', text)
-            self.assertEqual((output / 'src/main.py').read_bytes(),
+            self.assertEqual((task_root / 'src/main.py').read_bytes(),
                              (self.task / 'src/main.py').read_bytes())
-            root_readme = (output / 'README.md').read_text()
-            self.assertIn('# Fixture task', root_readme)
-            self.assertNotRegex(root_readme, r'20\d\d-\d\d-\d\d')
+            self.assertIn('# Fixture task', text)
+            self.assertNotRegex(text, r'20\d\d-\d\d-\d\d')
             provenance = json.loads((output / 'SOURCE.json').read_text())
             row = next(r for r in provenance['source_files']
-                       if r['workspace_path']=='README.md')
+                       if r['workspace_path']=='pipelines/tv2v/Task_1/README.md')
             self.assertEqual(row['documentation_links_rebased'], 2)
             self.assertEqual(row['template_sha256'], hashlib.sha256(source_before).hexdigest())
             self.assertEqual(row['configured_sha256'], hashlib.sha256(task_readme.read_bytes()).hexdigest())
