@@ -74,7 +74,7 @@ Omni-Reason-1 **16/170 (9.4%)**; LTX-2.3 Base without fine-tuning, 2/170 (1.2%).
 Mini uses the paper’s 141 fixed common samples; downloadable Benchmark Mini contains 170 samples.
 <!-- paper-highlights:end -->
 
-[Complete model and capability tables](experiments/results/tables.md) · [Reproduce the numbers on CPU](experiments/results/README.md)
+[Complete model and capability tables](experiments/results/tables.md) · [Reproduce the numbers on your own](experiments/results/README.md)
 
 ## Quick start
 
