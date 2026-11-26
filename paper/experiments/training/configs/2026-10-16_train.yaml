@@ -1,4 +1,4 @@
-experiment_name: train-20261016-evan-k60-b32-full170-selected-original-to10k-r1
+experiment_name: train-20261016-k60-b32-full170-selected-original-to10k-r1
 device: neuron
 model:
   dim: 4096

@@ -385,7 +385,7 @@
 {"bytes": 328, "path": "paper/experiments/training/configs/2026-10-16_cosine-policy.json", "sha256": "58e24b09a4a903535be994f13a87ab07df7287318f5e4ae851f19c133a33e54a"}
 {"bytes": 1120, "path": "paper/experiments/training/configs/2026-10-16_parent-lineage.json", "sha256": "c139154fe7fc53c5dfdf45e07e990058ea9c2522609acf53e521ab6c1edad232"}
 {"bytes": 1632, "path": "paper/experiments/training/configs/2026-10-16_runtime.json", "sha256": "167901a5411d6cb393d5f8c4dca1ac1bc3dbf3cadb17a26b92f74779ecddc3f9"}
-{"bytes": 8237, "path": "paper/experiments/training/configs/2026-10-16_train.yaml", "sha256": "fc7f3cded6ef3ae47498f44848219aea551364fd7bf2b30b99878a8801bff62f"}
+{"bytes": 8232, "path": "paper/experiments/training/configs/2026-10-16_train.yaml", "sha256": "fb5a6cbe1b2ab5969e8fd7210fb61292dc1130e3e6a608e992e97e1f383241f2"}
 {"bytes": 102, "path": "paper/experiments/training/trainbase/__init__.py", "sha256": "8fc7abfdd881081d47c773c7a83127079e663b7644e0e38aa7482fa65bd8ea55"}
 {"bytes": 1737, "path": "paper/experiments/training/trainbase/__main__.py", "sha256": "48c3815954ba63cc594e5be87f1108c3a9f3edc3c2efbfa15a0e5402efab66a8"}
 {"bytes": 7265, "path": "paper/experiments/training/trainbase/allocation.py", "sha256": "806c6cea115f67cd90746084750fad8edc447f48520a2348e9a782fb65694861"}
@@ -1725,7 +1725,7 @@
 {"bytes": 5833, "path": "pipelines/tasks/tv2v/Task_117/README.md", "sha256": "f42d7e67a1720a31f1f0620f36ee847758c53d2310bdd0e7a67eda4b9831623e"}
 {"bytes": 293, "path": "pipelines/tasks/tv2v/Task_117/core/__init__.py", "sha256": "0382e5c725fbcf65164ef4f3add481dcfca5a2819d9d58c3ee5c85afc69ade49"}
 {"bytes": 5640, "path": "pipelines/tasks/tv2v/Task_117/core/base.py", "sha256": "3026cb2704d56019ab77ab38096260029b7641d353624d476cea534f438d430d"}
-{"bytes": 11662, "path": "pipelines/tasks/tv2v/Task_117/eval/2026-07-22_privacy_reconciliation.csv", "sha256": "6a270a90bd93d6131891174af2e8dfbc5fd49698aae8546bd4ff5f76ea48ca53"}
+{"bytes": 12382, "path": "pipelines/tasks/tv2v/Task_117/eval/2026-07-22_privacy_reconciliation.csv", "sha256": "6da356d60858f0846ee9be8a535bd8535b9107d960e7788674974a9c6bc092a9"}
 {"bytes": 86, "path": "pipelines/tasks/tv2v/Task_117/requirements.txt", "sha256": "34d93bb7e9e5d237aca6d9eeb9d831ac64560f35af65f1fa42a7b7fae77ca916"}
 {"bytes": 3540, "path": "pipelines/tasks/tv2v/Task_117/scripts/build_privacy_review.py", "sha256": "ad3aed2fd535b736881d428b3d05696e9d74e22d69bf3ecd9484abb30a8c743c"}
 {"bytes": 1807, "path": "pipelines/tasks/tv2v/Task_117/scripts/generate.py", "sha256": "f30f5dba1ab901c2decf30d22c378f06decf3f38ec73ae89a699188e16b7a1a6"}
@@ -6210,7 +6210,7 @@
 {"bytes": 33142, "path": "tools/release/metadata/2026-11-17-model-backends.json", "sha256": "df3565e73bb76d0e57f300c79f42072f109bc2dacc312bf3a5f3cd010d9da923"}
 {"bytes": 2413, "path": "tools/release/metadata/README.md", "sha256": "3424945d72a5f7a486e0c744713a1244a61b2e950274d2e247e3fd5300794cf9"}
 {"bytes": 245410, "path": "tools/release/metadata/dependency-review.json", "sha256": "1044ab6e0f3a0e4bcff20c085d0adc31b0a161b38fa2e50552a27969aa155cdd"}
-{"bytes": 2513749, "path": "tools/release/metadata/source-files.jsonl", "sha256": "6793799843e5f0457647159587aa347d090777d66bcce4a3068d820dc2f37e98"}
+{"bytes": 2513749, "path": "tools/release/metadata/source-files.jsonl", "sha256": "2d7cefda197a4be7715a2069b9cfe68a4dfb4e11617378929171ed29fadf2118"}
 {"bytes": 10580, "path": "tools/release/render_docs.py", "sha256": "93e890da3d513b4eb03bf6c24b2da8e9e7cee89d1cb7db046a41019b80ef90a9"}
 {"bytes": 23776, "path": "tools/release/render_media.py", "sha256": "2874fd5c401f98c92a59b9809ec64245c4133f269b52a992f05b037f868b3264"}
 {"bytes": 16314, "path": "tools/release/source-resources.json", "sha256": "c77ccbf54b1337fc2e1df6683530d68e2ef2753a3bcdf9e7c2f758d906697f3a"}
