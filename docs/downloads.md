@@ -24,9 +24,9 @@ table are relative to the S3 root.
 | Source archives | `release.json` → `code_archives` | Exact source revisions and complete-resource archives |
 | Python package | `code/python/manifest.json` | The `omni-reason` wheel and source distribution with checksums; [installation guide](cli.md) |
 
-The source media behind Final data totals about 81.11 TB and remains in its
-`tv2v-data` and `rv2v-data` buckets. The release stores version-bound indexes; start with a
-few selected samples instead of requesting the entire corpus.
+The source media behind Final data totals about 81.11 TB. Platform delivers the
+selected sample versions through the `omni-reason` command; start with a few
+selected samples instead of requesting the entire corpus.
 
 ## Hugging Face
 
