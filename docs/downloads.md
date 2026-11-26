@@ -22,7 +22,7 @@ table are relative to the S3 root.
 | Paper scalar results | `results/download.json` | About 8 MB; [one-command reproduction](../experiments/results/README.md) |
 | Hardware-scaling evidence | `results/hardware-scaling/download.json` | Timing, throughput and fidelity; [experiment guide](../experiments/setup/hardware-scaling/README.md) |
 | Source archives | `release.json` → `code_archives` | Exact source revisions and complete-resource archives |
-| Python package | `code/python/manifest.json` | The `omni-reason` wheel and source distribution with checksums; [installation guide](cli.md) |
+| Python package | [PyPI `omni-reason` 1.1.0](https://pypi.org/project/omni-reason/1.1.0/) | The hosted client; [installation guide](cli.md) |
 
 The source media behind Final data totals about 81.11 TB. Platform delivers the
 selected sample versions through the `omni-reason` command; start with a few
