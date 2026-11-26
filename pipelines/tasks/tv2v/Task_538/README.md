@@ -106,4 +106,4 @@ Task checks are available in [eval/test_contract.py](eval/test_contract.py), [ev
 
 Upstream code identity is recorded in the [task registry](../../registry.json). The standalone export records its own file hashes and Git identity.
 
-Retain [design/2026-09-16_gate-a-census/license-resolution.json](design/2026-09-16_gate-a-census/license-resolution.json). Existing source and component terms remain applicable; see [component licenses](../../../../LICENSES.md).
+Retain [design/2026-09-16_gate-a-census/license-resolution.json](design/2026-09-16_gate-a-census/license-resolution.json). Existing source and component terms remain applicable; see [component licenses](../../../../docs/licenses.md).

@@ -101,4 +101,4 @@ Task checks are available in [tests/test_task556.py](tests/test_task556.py).
 
 Upstream code identity is recorded in the [task registry](../../registry.json). The standalone export records its own file hashes and Git identity.
 
-The SA-FARI source is described as CC BY-NC 4.0 in the retained task documentation. Existing source and component terms remain applicable; see [component licenses](../../../../LICENSES.md).
+The SA-FARI source is described as CC BY-NC 4.0 in the retained task documentation. Existing source and component terms remain applicable; see [component licenses](../../../../docs/licenses.md).

@@ -64,4 +64,4 @@ modes. Task 119 exposes whole-scene and Carla-window generation in one implement
 
 For new tasks without the original input requirements, use the
 [templates](../templates/README.md). Source and component terms remain in
-[LICENSES.md](../../LICENSES.md).
+[component licenses](../../docs/licenses.md).

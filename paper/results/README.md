@@ -61,7 +61,7 @@ python3 paper/results/reproduce.py --archive work/paper-results/downloads/paper-
 ```
 
 The accepted archive identity is maintained in
-[`source-resources.json`](../../source-resources.json). Its matching S3 entry is
+[`source-resources.json`](../../tools/release/source-resources.json). Its matching S3 entry is
 `s3://omni-reason-1/releases/v1.0.0/results/download.json`.
 
 For analysis of an already prepared input tree, use the aggregation code directly:

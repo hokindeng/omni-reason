@@ -165,7 +165,7 @@ files. Component notices and example inputs are supplied separately.
 
 HF is the recommended model source. Its S3 mirror has identical component paths,
 sizes and SHA-256; choose either source. Keep the model's `NOTICE` and `licenses/`
-files with it; see [component terms](../LICENSES.md).
+files with it; see [component terms](../docs/licenses.md).
 
 After obtaining [S3 access](../docs/access.md), install AWS CLI on the host and
 prepare a small CPU download environment from the repository root:

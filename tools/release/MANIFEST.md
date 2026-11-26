@@ -1,6 +1,6 @@
 # Release indexes
 
-Start with the [download directory](docs/downloads.md) for human-readable locations.
+Start with the [download directory](../../docs/downloads.md) for human-readable locations.
 The version catalog is `s3://omni-reason-1/releases/v1.0.0/release.json`; it selects
 payloads, exact source archives and checksums. Older objects retained in S3 are
 not automatically part of that selected release.
@@ -10,7 +10,7 @@ not automatically part of that selected release.
 | `tools/release/versions/v1.0.0/release.json` | Release scope and references to maintained inputs; no duplicate payload snapshot |
 | `paper/experiments/index.json` | Models, benchmark views and experiment bindings |
 | `pipelines/tasks/registry.json` | 340 final task implementations and their upstream identities |
-| `source-resources.json` | Optional large source/scalar resources and accepted archives |
+| `tools/release/source-resources.json` | Optional large source/scalar resources and accepted archives |
 
 `tools/release/metadata/delivery-files.jsonl` verifies complete delivered files, including the
 optional source resources used by standalone task exports. It excludes itself
@@ -20,11 +20,6 @@ the S3 version catalog pins published archives by checksum.
 Benchmark Mini has 170 samples; 141 is the paper's common-model comparison.
 Current task/source identities are preserved independently of the presentation
 and navigation of this repository.
-
-The skill discovery entry is a relative symbolic link to its maintained source
-under `pipelines/templates/skills/`. Its manifest record hashes the link target text and
-declares its type; regular-file records hash file bytes. Complete source archives
-preserve that internal link and are verified by reading every archive member.
 
 ## One maintained source per fact
 
@@ -42,8 +37,8 @@ preserve that internal link and are verified by reading every archive member.
 | Hardware scaling measurements | `paper/experiments/hardware-scaling/config.json`, `measurements.csv`, `quality.csv` | E.2 scaling, throughput and fidelity; E.3 whole-host versus GPU comparison; separate from task-success measurements |
 | Model/run names and identities | `paper/experiments/index.json` | Result labels and joins to inference groups |
 | Runnable training implementation and starter recipe | `training/omni_reason_training/` and `training/configs/trainium.yaml` | Training guide and model export interface; original paper records stay frozen |
-| Citation | `CITATION.cff` | Citation page and BibTeX |
-| Python dependencies of the source checkout | Root `pyproject.toml` and `setup.py` | Editable source install; the published `omni-reason` package is built in the separate `omni-reason-cli` repository |
+| Citation | `tools/release/citation.cff` | Citation page and BibTeX |
+| Python dependencies of the source checkout | Root `pyproject.toml` | Editable source install; the published `omni-reason` package is built in the separate `omni-reason-cli` repository |
 | Published package and hosted client | `omni-reason-cli` repository | `omni-reason` on PyPI; pins a commit of this repository |
 | Shared inference/training helpers | `model/omni_reason/parallel/` and `model/omni_reason/weights.py` | CUDA/Neuron inference and source-based training |
 | Video presentation, instructions and selected upstream sample identities | `assets/showcase/manifest.json` | Homepage/module video entries, HF video block, Chinese playback page and media credits joined with the source catalog |

@@ -56,7 +56,7 @@ by the team. Do not embed credentials in code.
 Data access must cover the release indexes **and the corresponding original
 sample versions** in `tv2v-data` or `rv2v-data`.
 Grants are read-only and limited to the approved resources. Resource availability
-and applicable component terms are described in [terms](../LICENSES.md).
+and applicable component terms are described in [terms](licenses.md).
 
 ## Access other resources
 

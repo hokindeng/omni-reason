@@ -19,5 +19,5 @@ This index is for details you need while using or extending a workflow.
 | [Optional source resources](source-resources.md) | Restore large inventories or numerical evidence when needed |
 | [Platform layout](release-layout.md) | How GitHub, HF and S3 fit together |
 
-[Paper and citation](paper.md) · [Component terms](../LICENSES.md) ·
-[Maintained indexes](../MANIFEST.md)
+[Paper and citation](paper.md) · [Component terms](licenses.md) ·
+[Maintained indexes](../tools/release/MANIFEST.md)

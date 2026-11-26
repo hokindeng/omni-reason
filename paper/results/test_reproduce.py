@@ -12,7 +12,7 @@ class Reproduction(unittest.TestCase):
         root = Path(__file__).resolve().parent
         manifest = json.loads((root / 'manifest.json').read_text())
         optional = {row['path'] for row in json.loads(
-            (reproduce.ROOT / 'source-resources.json').read_text())['files']}
+            (reproduce.ROOT / 'tools/release/source-resources.json').read_text())['files']}
         for name, expected in manifest['files'].items():
             with self.subTest(input=name):
                 path = root / name

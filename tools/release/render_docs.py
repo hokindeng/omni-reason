@@ -17,11 +17,11 @@ def module(name, path):
 
 
 def citation_fields():
-    text = (ROOT / 'CITATION.cff').read_text()
+    text = (ROOT / 'tools/release/citation.cff').read_text()
     title = json.loads(re.search(r'^title: (.+)$', text, re.M)[1])
     authors = re.findall(r'^  - name: "([^"]+)"$', text, re.M)
     if not authors or len(authors) != text.count('  - '):
-        raise ValueError('Unsupported author layout in CITATION.cff')
+        raise ValueError('Unsupported author layout in tools/release/citation.cff')
     return title, authors
 
 

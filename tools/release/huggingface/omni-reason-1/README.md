@@ -244,4 +244,4 @@ See [paper and citation](https://github.com/hokindeng/omni-reason/blob/main/docs
 Our original contributions use Apache-2.0. The complete model includes LTX-derived
 components and a Gemma encoder, each subject to its own agreement. Keep the
 `NOTICE` and `licenses/` files with the model; see
-[component terms](https://github.com/hokindeng/omni-reason/blob/main/LICENSES.md).
+[component terms](https://github.com/hokindeng/omni-reason/blob/main/docs/licenses.md).

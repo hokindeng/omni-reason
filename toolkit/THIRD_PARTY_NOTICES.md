@@ -27,5 +27,5 @@ redistributed here.
 
 Apache-2.0 covers the project's original contributions. It does not replace
 third-party code, data, model-weight or API-output conditions. See the repository
-[component license guide](../LICENSES.md) for the boundary between project
+[component license guide](../docs/licenses.md) for the boundary between project
 contributions and externally sourced material.

@@ -100,4 +100,4 @@ Upstream code identity is recorded in the [task registry](../../registry.json). 
 
 The pinned source carries the custom Nexar Open Data License. Its retained source notice requires attribution, prohibits resale and includes restrictions on re-identification, deepfakes and malicious uses. The footage is forward-facing public-road video and may include visible faces or license plates; the pipeline adds no identity annotations. The recorded future is one observed continuation, and source event timestamps and capture defects are inherited from the source.
 
-Existing source and component terms remain applicable; see [component licenses](../../../../LICENSES.md).
+Existing source and component terms remain applicable; see [component licenses](../../../../docs/licenses.md).

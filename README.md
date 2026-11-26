@@ -183,9 +183,9 @@ Use the [paper citation](docs/paper.md) when building on this work.
 ```
 <!-- citation:end -->
 
-[Contributions](CONTRIBUTING.md), [new tasks](pipelines/templates/README.md) and
+Contributions, [new tasks](pipelines/templates/README.md) and
 usage reports (hokind@andrew.cmu.edu) are welcome.
 
 Our original contributions use Apache-2.0. Third-party code, data and model
 components retain their applicable conditions;
-see [component licenses](LICENSES.md).
+see [component licenses](docs/licenses.md).

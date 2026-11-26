@@ -5,8 +5,7 @@
 For a first run, start with the repository's [workflow guides](../../docs/getting-started.md).
 
 Run `python -m pip install -e .` to import the model, data and benchmark modules
-from a checkout. It installs `omni-reason-source` and adds no command. The root
-`setup.py` copies the paper's canonical common-Mini index only into the build output.
+from a checkout. It installs `omni-reason-source` and adds no command.
 Training remains a source/container workflow and shares the model's parallel
 and weight-loading helpers. Do not include media, checkpoints or test evidence
 in a Python wheel.
@@ -36,14 +35,14 @@ the full result page. Complete comparison tables live only on that page, with
 every capability in one table per evaluation setting. Both views use the same
 numerical aggregates.
 Run with `--check` to detect drift. Fact ownership is defined once in
-[MANIFEST.md](../../MANIFEST.md).
+[MANIFEST.md](MANIFEST.md).
 
 `render_docs.py` also generates the Main ranking from
 `paper/results/recomputed.json`: native page text for model names and counts,
 with one small decorative bar per row on a common 0–170 scale.
 GitHub, HF and Chinese review use these same aggregates. Mini and Transfer
 appear as short summaries; the full tables retain all settings and capabilities.
-`CITATION.cff` supplies the visible BibTeX blocks, including all authors.
+`citation.cff` supplies the visible BibTeX blocks, including all authors.
 
 `render_media.py` builds video entries and the optional local Chinese playback
 page from `assets/showcase/manifest.json`. Run it after changing media selection

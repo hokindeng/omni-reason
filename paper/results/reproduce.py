@@ -21,7 +21,7 @@ def run(output, profile=None, archive=None):
     # Refuse symlink destinations before touching the output tree.
     for parent in (output, *output.parents):
         core.require(not parent.is_symlink(), 'Output must not contain symlinks')
-    index = json.loads((ROOT / 'source-resources.json').read_text())
+    index = json.loads((ROOT / 'tools/release/source-resources.json').read_text())
     selected = next(a for a in index['archives'] if a['id'] == 'results')
     if archive is None:
         bucket, key = selected['uri'][5:].split('/', 1)

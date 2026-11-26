@@ -141,8 +141,7 @@ def prepare(view, output, samples=None, release_manifest=None, common_mini=False
     if common_mini:
         core.require(not selected_tasks, 'Choose the paper common subset or explicit tasks, not both')
         core.require(view == 'mini', '--common-mini is only valid for Mini')
-        common_path = (ROOT / 'paper/inference/indexes/mini-common.json'
-                       if MODULE.name == 'benchmark' else MODULE / 'indexes/mini-common.json')
+        common_path = MODULE / 'indexes/mini-common.json'
         common = unique(metadata.load(common_path)['items'])
         core.require(len(common) == 141 and set(common) < set(indexed), 'invalid fixed common Mini subset')
         items = [row for row in items if identity(row) in common]

@@ -23,7 +23,7 @@ S3 provides the same version through the [shared mirror instructions](README.md#
 
 The model includes a `NOTICE` and `licenses/` directory. LTX-derived components
 and the Gemma text encoder keep their respective agreements; see
-[component licenses](../LICENSES.md). Keep these files when sharing a model.
+[component licenses](../docs/licenses.md). Keep these files when sharing a model.
 
 Use a dedicated model environment. Downloading Data on CPU and training on
 Trainium have their own dependencies; neither is required for this first run.

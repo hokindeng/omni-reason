@@ -98,4 +98,4 @@ Task checks are available in [tests/test_task668.py](tests/test_task668.py).
 
 Upstream code identity is recorded in the [task registry](../../registry.json). The standalone export records its own file hashes and Git identity.
 
-The retained PhysInOne source declaration is CC-BY-NC-4.0. Existing source and component terms remain applicable; see [component licenses](../../../../LICENSES.md).
+The retained PhysInOne source declaration is CC-BY-NC-4.0. Existing source and component terms remain applicable; see [component licenses](../../../../docs/licenses.md).

@@ -197,7 +197,7 @@ For shared local storage only, `export --link-frozen` saves space by linking
 frozen components; such an export is not a self-contained transferable directory.
 Exports include `NOTICE`, component agreements in `licenses/`, and the training
 modification record in `export.json`. Keep them with the model. Fine-tuning does
-not remove the upstream [component conditions](../LICENSES.md).
+not remove the upstream [component conditions](../docs/licenses.md).
 
 ## Extend the run
 

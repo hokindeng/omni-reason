@@ -2,7 +2,7 @@
 
 GitHub contains the task algorithms, templates, toolkit, model/Judge source and
 small indexes. Some large input inventories and numerical observations are kept
-in checksum-bound S3 archives. The [resource index](../source-resources.json)
+in checksum-bound S3 archives. The [resource index](../tools/release/source-resources.json)
 records each file, archive member and expected hash.
 
 The quickstart and new-task templates need none of these extra files. Paper-result
