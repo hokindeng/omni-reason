@@ -28,7 +28,7 @@ class TaskWorkspaceTests(unittest.TestCase):
         self.task = self.package / self.directory
         self.task.mkdir(parents=True)
         self.readme = self.task / 'README.md'
-        self.source_root = 'pipelines/not_ready/Task_1_fixture'
+        self.source_root = 'pipelines/Task_1_fixture'
         self.up = '../../../../'
 
     def rebase(self, text, source=None):
