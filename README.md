@@ -86,7 +86,7 @@ This submits a short clip shipped in `assets/examples/` to Platform, waits and s
 
 ### Run the model fast on Amazon Trainium
 
-Follow the [Trainium tutorial](model/trainium.md) to prepare Neuron, assign chips and run the robot example. For repeated requests, the Trainium Engine keeps the model loaded; the [hardware study](experiments/setup/hardware-scaling/README.md) explains measured performance and output fidelity. We also provide a [NVIDIA GPU tutorial](model/cuda.md). Both routes include verified example inputs and produce `sample_000.mp4` plus the inference settings, without a Data or Benchmark download. The [model guide](model/README.md) covers hardware requirements, the Python API and offline use.
+Follow the [Trainium NEURON tutorial](model/trainium.md) to prepare your Neuron environment, assign chips and run the robot example. For repeated requests, the Trainium Engine keeps the model loaded; the [hardware study](experiments/setup/hardware-scaling/README.md) explains measured performance and output fidelity. We also provide a [NVIDIA GPU tutorial](model/cuda.md). Both routes include verified example inputs and produce `sample_000.mp4` plus the inference settings, without a Data or Benchmark download. The [model guide](model/README.md) covers hardware requirements, the Python API and offline use.
 
 ## Explore more: training, data, benchmarks and data creation
 
