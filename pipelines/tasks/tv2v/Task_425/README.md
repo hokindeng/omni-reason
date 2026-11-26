@@ -65,7 +65,7 @@ Install the task's declared dependencies in a separate environment: [requirement
 From the exported task directory, inspect the actual command interface:
 
 ```bash
-python3 scripts/materialize_from_task36.py --help
+PYTHONPATH=. python3 scripts/materialize_from_task36.py --help
 ```
 
 Selected options from [the argument declarations](scripts/materialize_from_task36.py):
