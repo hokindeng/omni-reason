@@ -23,10 +23,7 @@
 
 **“Omni-Reason: A General Video Model That Solves More Than 100 Computer Vision Tasks.”**
 
-Omni-Reason pairs a general video model with unified data and a benchmark
-spanning **340 visual task types**.
-
-Give it a video and an instruction to track objects, restore or edit footage,
+Omni-Reason pairs a general video model with unified data and a benchmark spanning **340 visual task types**. Give it a video and an instruction to track objects, restore or edit footage,
 reason about visual constraints, or predict goal-directed actions.
 Add a separate reference when the task needs appearance, identity or other context.
 The model returns a video answer: tracked objects, restored or edited footage,
