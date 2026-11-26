@@ -46,8 +46,6 @@ class Cache:
     max_bytes: int = 192*2**30
     min_free_bytes: int = 220*2**30
     connector_metadata: str | None = None
-    bucket: str | None = None
-    region: str | None = None
     connector_entries: int = 32
     context_tokens: int = 1024
     context_width: int = 4096
@@ -133,8 +131,6 @@ class RuntimeConfig:
         if min(self.cache.max_bytes,self.cache.min_free_bytes,self.checkpoint.min_free_bytes,
                self.safety.disk_stop_bytes,self.safety.max_wall_seconds)<0 or self.safety.heartbeat_timeout<=0:
             raise ValueError('Invalid disk reserve or safety timeout')
-        if self.cache.connector_metadata and not (self.cache.enabled and self.cache.bucket and self.cache.region):
-            raise ValueError('Connector cache needs enabled cache, bucket and region')
         if self.safety.disk_stop_bytes and self.safety.disk_stop_bytes<=self.checkpoint.min_free_bytes:
             raise ValueError('disk_stop_bytes must exceed checkpoint.min_free_bytes to leave room for saving')
         if self.safety.rolling_spike_window<1 or any(v is not None and v<1 for v in

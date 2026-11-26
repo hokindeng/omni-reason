@@ -97,7 +97,9 @@ Omitting source/reference lengths preserves the original `--frames` behavior.
 
 At 256 × 448, input, reference and output share a 3,696-token budget: 97 input
 frames, 97 output frames and 49 video-reference frames fill it. Reduce one window
-if the combination is too large. The Python Engine accepts the same four window
+if the combination is too large. `--dry-run` and `Engine.run` reject an
+over-budget request before any model loads, and a rejected request leaves a
+running engine available for the next one. The Python Engine accepts the same four window
 fields with underscores. Eight single-chip full-model tests cover distinct
 lengths and offsets, image/video references, the full budget and repeat requests;
 default latent values and decoded pixels match the legacy request exactly.
@@ -161,6 +163,10 @@ Create separate engines on disjoint chips for parallel requests. CPU encoding,
 decoding, loading and queue wait are separate from the accelerator sampling
 seconds in the receipt. `--decode-threads` defaults to six. Full processing time
 is recorded in the engine receipt. Close the engine when the worker stops.
+Waits are bounded in seconds by `OMNI_NEURON_START_TIMEOUT` (sampler startup,
+default 3600), `OMNI_NEURON_CONDITION_TIMEOUT` (CPU encoder startup and each
+request's conditioning, default 900) and `OMNI_NEURON_REQUEST_TIMEOUT` (each
+request's sampling and decoding, default 3600).
 
 The sampler exchanges lightweight heartbeats while idle; these do not generate
 video or change request numbers. A queue worker should call `engine.check_health()`

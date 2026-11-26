@@ -22,8 +22,6 @@ The Trainium wrapper selects `--backend trainium` explicitly;
 the local `python model/run.py` command defaults to CUDA.
 Trainium names the hardware; Neuron is its runtime, not a separate model.
 
-<a id="studio-preview"></a>
-
 ## Platform preview
 
 **[Omni-Reason Platform](https://platform.omni-reason.com/).**
