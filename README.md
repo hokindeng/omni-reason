@@ -63,15 +63,8 @@ Omni-Reason-1 passes **101 of 170 task types** in the Main evaluation. A task pa
 | LTX-2.3 Extend | <img src="assets/results-main-ltx-2.3-extend-local.svg" width="240" height="12" alt=""> | 3 |
 | LTX-2.3 Base | <img src="assets/results-main-ltx-native-v2v-base.svg" width="240" height="12" alt=""> | 1 |
 
-**Mini · sample passes:**
+**In addition, Omni-Reason-1 is able to solve 16 tasks that outside of its training distribution.**
 
-Omni-Reason-1 **84/141 (59.6%)**; Kling O3 Standard, the strongest evaluated baseline in this setting, 34/141 (24.1%).
-
-**Transfer · task passes:**
-
-Omni-Reason-1 **16/170 (9.4%)**; LTX-2.3 Base without fine-tuning, 2/170 (1.2%).
-
-Mini uses the paper’s 141 fixed common samples; downloadable Benchmark Mini contains 170 samples.
 <!-- paper-highlights:end -->
 
 [Complete model and capability tables](experiments/results/tables.md) · [Reproduce the numbers on your own](experiments/results/README.md)
