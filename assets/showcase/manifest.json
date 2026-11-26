@@ -1420,8 +1420,8 @@
       "instruction": "Using reference_image1 as the initial wrist-camera view, translate the synchronized external-camera video into the wrist-camera view of the same robot episode. Preserve the robot action, scene geometry, and frame-level timing.",
       "output": {
         "file": "data-cross-view.mp4",
-        "sha256": "89ca706added5ae311393b011534916141715136bec2858290e2f0b3dd36b805",
-        "bytes": 950943,
+        "sha256": "1708baff4e2f3fbc3896261205eac6fcac830f32e690e155cfd0ef6ed20ac731",
+        "bytes": 717310,
         "width": 1440,
         "height": 640,
         "fps": "30/1",
@@ -1470,8 +1470,8 @@
         "light": {
           "video": {
             "file": "data-cross-view.mp4",
-            "sha256": "89ca706added5ae311393b011534916141715136bec2858290e2f0b3dd36b805",
-            "bytes": 950943,
+            "sha256": "1708baff4e2f3fbc3896261205eac6fcac830f32e690e155cfd0ef6ed20ac731",
+            "bytes": 717310,
             "width": 1440,
             "height": 640,
             "fps": "30/1",
@@ -1480,8 +1480,8 @@
           },
           "alpha": {
             "file": "data-cross-view-light.webm",
-            "sha256": "b2451cc349d8f912de0a956b6b151e554cf4c55d6f06fbcb651c17fd79c7031e",
-            "bytes": 557142,
+            "sha256": "1bdbf90c63a0c3588f226acf0f9aa88978da12cb1341401540ad633266294ee6",
+            "bytes": 467329,
             "width": 1440,
             "height": 640,
             "fps": "30/1",
@@ -1491,23 +1491,23 @@
           },
           "animation": {
             "file": "data-cross-view-light.webp",
-            "sha256": "55492e0f3ad078bec557c20cf05021d605f1a5606a5680aa4846b8f9c48e6b83",
-            "bytes": 855940,
+            "sha256": "66040af15e478e724f39df2c9755d085fcc35a5a69080719c9cd0db39cc394b4",
+            "bytes": 780016,
             "frames": 60,
             "transparent_background": true,
             "loop": 0
           },
           "poster": {
             "file": "data-cross-view-light-poster.png",
-            "sha256": "00c85b537aa3cdbabefa6080c2f3ea4e9350abcc9fadf59b13bc1d10e465555d",
-            "bytes": 484555
+            "sha256": "732ac7ad7bc06d9335ec1f5bb84f8660dfa509ac30ca95cc445aef56f1282460",
+            "bytes": 301052
           }
         },
         "dark": {
           "video": {
             "file": "data-cross-view-dark.mp4",
-            "sha256": "96060ac7a2bf26fca5e7ba2106362f02920feb0683c35375efe0e5daf88dfb64",
-            "bytes": 957141,
+            "sha256": "88730333c07f4c23d920c9b40fe0247c34086f3d6b467edbf3395c8df8b0326f",
+            "bytes": 715107,
             "width": 1440,
             "height": 640,
             "fps": "30/1",
@@ -1516,8 +1516,8 @@
           },
           "alpha": {
             "file": "data-cross-view-dark.webm",
-            "sha256": "cd202a9be4c9794dda29ea58745b65266a503f33ed75ed4d85443feec840975b",
-            "bytes": 569460,
+            "sha256": "f3bff5e0760660eef2b637294d4324b4e81769235c2cc835478f84e4f9d9b2fc",
+            "bytes": 476339,
             "width": 1440,
             "height": 640,
             "fps": "30/1",
@@ -1527,16 +1527,16 @@
           },
           "animation": {
             "file": "data-cross-view-dark.webp",
-            "sha256": "529e5220b33b4b287e3b25c8e04b42e0b0ad6b816ebe756a21219bb01ee84ddd",
-            "bytes": 863250,
+            "sha256": "0d59156a7d3fd8c76e402297efd11d7cba66da828dd93e3f19fd3ca05ce0034a",
+            "bytes": 851698,
             "frames": 60,
             "transparent_background": true,
             "loop": 0
           },
           "poster": {
             "file": "data-cross-view-dark-poster.png",
-            "sha256": "2f7ebd15abe90e96da871dc5424c7a5dd8bcb04eec5a3aef4a9c92b3017a4ce2",
-            "bytes": 486055
+            "sha256": "411a4e8274713698fb3116cdc0eebbe16e7fca1a52db753a244f64e0db06591f",
+            "bytes": 306901
           }
         }
       }
