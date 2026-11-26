@@ -40,7 +40,7 @@ Use `python3 toolkit/run.py --help` for the complete toolkit command list and
 `python3 toolkit/run.py COMMAND --help` for options.
 
 Recorded outputs and release files on S3 need boto3 and the `omni-reason` package
-(`python -m pip install boto3 "omni-reason>=1.1.0"`) and AWS permission; see the
+(`python -m pip install boto3 "omni-reason~=1.1.0"`) and AWS permission; see the
 [access guide](../docs/access.md). `download-outputs` previews by default and requires
 `--execute`. `fetch` and `download-outputs` share version-bound, resumable S3 transfers;
 neither overwrites conflicting user files.
