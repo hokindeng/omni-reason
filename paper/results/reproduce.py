@@ -11,6 +11,7 @@ from omni_data import core, delivery
 from recompute import recompute
 from report import render
 
+SHIPPED = ROOT / 'paper/results/paper-results.tar.gz'
 spec = importlib.util.spec_from_file_location('restore_resources', ROOT / 'tools/restore_source_resources.py')
 resources = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(resources)
@@ -23,9 +24,8 @@ def run(output, profile=None, archive=None):
         core.require(not parent.is_symlink(), 'Output must not contain symlinks')
     index = json.loads((ROOT / 'tools/release/source-resources.json').read_text())
     selected = next(a for a in index['archives'] if a['id'] == 'results')
-    shipped = ROOT / 'paper/results/paper-results.tar.gz'
-    if archive is None and shipped.is_file():
-        archive = shipped
+    if archive is None and SHIPPED.is_file():
+        archive = SHIPPED
         print('1/3 Using the results archive shipped with this repository.', flush=True)
     elif archive is None:
         bucket, key = selected['uri'][5:].split('/', 1)
