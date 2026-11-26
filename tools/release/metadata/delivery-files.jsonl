@@ -1,8 +1,5 @@
 {"bytes": 107, "path": ".gitignore", "sha256": "8fbf83171ce6b2df47e086b12c212ab3fd824ae942bf70fc97e5679c5f9322dc"}
-{"bytes": 307, "path": "CITATION.cff", "sha256": "5b7341b356b4050237f4ade848a87f33f378beeb2c6a96c6aaa86425e854898b"}
 {"bytes": 305, "path": "LICENSE", "sha256": "c8d7138f26b94f37a6c40772c9538abce7a5176f510024fd233cc02a561cb5da"}
-{"bytes": 3667, "path": "LICENSES.md", "sha256": "26b211ec3437381c86d6c8394c789cef02fd22dcf48342abfb78247631cc6fc3"}
-{"bytes": 5402, "path": "MANIFEST.md", "sha256": "4cdf40be5439ea0a57b67b939463b9b8d1689b4f1a23b3e9d136f963bd6a9a6c"}
 {"bytes": 9749, "path": "README.md", "sha256": "43b099ac59c96fc2e9187115d9abfe89b3bba0f28f107c6666ee4c3e2b889a97"}
 {"bytes": 7758, "path": "assets/CREDITS.md", "sha256": "0cc2fe01d072aaaebe911b42ee2cc49a5dd61e92a72408736137e3a8662a289d"}
 {"bytes": 2886, "path": "assets/README.md", "sha256": "545be302857d832c3506122746ef47ae40eec9ff6e8665d9392ede24de1a1192"}
@@ -420,7 +417,6 @@
 {"bytes": 3154, "path": "paper/inference/external/vbench/ltx-2.3-base/config.json", "sha256": "843b85e72127fadee1b6468f28b45f05bbdf25d54fd2a8cb21e28ff9773db671"}
 {"bytes": 3155, "path": "paper/inference/external/vbench/omni-reason-1/config.json", "sha256": "676d0ce4ad4028916da541f617126f494a173644664142590266e6202ba6b121"}
 {"bytes": 59285, "path": "paper/inference/indexes/catalog.json", "sha256": "635a00206457aae27f9212f96a2c4b819cc68994b9391ec31a7411170132cc79"}
-{"bytes": 10822, "path": "paper/inference/indexes/mini-common.json", "sha256": "09f7b7d8b4318db826b0775db6af9ae0f3b8f69055901434a9d10b52a56b74b8"}
 {"bytes": 4176, "path": "paper/results/README.md", "sha256": "a446a85a771debd79627d3a75ec811c5bf27752adfa72f03e2fb10db2be4c38b"}
 {"bytes": 151722, "path": "paper/results/data/closed-mini-judgments.csv", "sha256": "3b4f089c7489f9c5d4adb504bf09b31fe5dc22fc5fd7e588d12c3325410090ee"}
 {"bytes": 2731407, "path": "paper/results/data/closed-mini-source-bindings.json", "sha256": "507bca3c3380eadc4bb783b9c99556023592e984be04cbfd130cef3f021d7605"}
@@ -6177,7 +6173,6 @@
 {"bytes": 9919, "path": "pipelines/templates/tests/test_own_videos.py", "sha256": "84786ca116e9f90bae349edfc3a8c4ec29bff44adb64c9e6e25e4ced78250ecb"}
 {"bytes": 729, "path": "pipelines/templates/tv2v/task.py", "sha256": "da46af1eca340eedd5fc27b98dfa8b5f6b8bbfa3128d9ed0c119cd1c7d499dbe"}
 {"bytes": 2674, "path": "pyproject.toml", "sha256": "88963c85447b18eaadec38429a050d68e8b651cb4ef6c8c87eceb104953f980c"}
-{"bytes": 16314, "path": "source-resources.json", "sha256": "c77ccbf54b1337fc2e1df6683530d68e2ef2753a3bcdf9e7c2f758d906697f3a"}
 {"bytes": 11358, "path": "toolkit/LICENSE", "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"}
 {"bytes": 321, "path": "toolkit/NOTICE", "sha256": "098c1c64bc072984445c8fa2b1fb55eb4667663e02d0fac0a4dbb79f96bb0a0c"}
 {"bytes": 4019, "path": "toolkit/README.md", "sha256": "cc012dc3d5962c6bf8069a661017b2606796b59b54ab3107401bc92488b6589c"}
