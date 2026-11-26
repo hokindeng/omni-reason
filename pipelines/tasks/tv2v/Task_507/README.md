@@ -1,4 +1,4 @@
-# Monocular video to 3d human mesh recovery
+# Monocular video to 3D human mesh recovery
 
 **“Recover the main person's temporally coherent 3D body mesh and render it from the original camera viewpoint.”**
 
@@ -108,4 +108,4 @@ Task checks are available in [tests/test_config.py](tests/test_config.py).
 
 Upstream code identity is recorded in the [task registry](../../registry.json). The standalone export records its own file hashes and Git identity.
 
-Existing source and component terms remain applicable; see [component licenses](../../../../LICENSES.md).
+Existing source and component terms remain applicable; see [component licenses](../../../../docs/licenses.md).

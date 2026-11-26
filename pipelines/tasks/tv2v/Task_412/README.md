@@ -1,4 +1,4 @@
-# Grid visual lipreading to word timed subtitle video (tv2v:Task_412)
+# Grid visual lipreading to word timed subtitle video
 
 **“Read a silent speaking clip and add cumulative word-timed subtitles.”**
 
@@ -56,7 +56,7 @@ python3 toolkit/run.py read-sample work/benchmark-transfer --task tv2v:Task_412
 
 The reader returns the resolved sample directory, instruction, metadata and file identities. It does not run this production pipeline.
 
-**Study or run the original implementation.** Use [the task-workspace exporter](../../configuration/README.md) to render source-location settings and make an independent checkout. This source version is `8795bc87b75d09494ec1a798528a6b00523619eb`. Supply your local source data, annotations and identities described above before attempting generation.
+**Study or run the original implementation.** Use [the task-workspace exporter](../../configuration/README.md) to render source-location settings and make an independent checkout. Upstream revision (internal record): `8795bc87b75d09494ec1a798528a6b00523619eb`. Supply your local source data, annotations and identities described above before attempting generation.
 
 This selected source has no bundled dependency manifest. Inspect [the entry imports](scripts/generate.py) and construction modules, and provide the referenced runtime tools before execution.
 

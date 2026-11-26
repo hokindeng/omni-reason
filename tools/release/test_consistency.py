@@ -33,8 +33,8 @@ class Consistency(unittest.TestCase):
         self.assertEqual(sum(r['final_samples'] for r in catalog),30_655_520)
 
     def test_every_experiment_resolves_to_a_published_group(self):
-        groups={r['group']:r for r in read('paper/inference/indexes/catalog.json')['groups']}
-        index=read('paper/experiments/index.json')
+        groups={r['group']:r for r in read('experiments/inference/indexes/catalog.json')['groups']}
+        index=read('experiments/setup/index.json')
         self.assertEqual(len(index['runs']),54)
         for run in index['runs']:
             self.assertIn(run['inference_group'],groups)

@@ -1,4 +1,4 @@
-# Frontal asl to temporally aligned side view
+# Frontal ASL to temporally aligned side view
 
 **“Translate a frontal American Sign Language video to the signer's right-side camera view.”**
 
@@ -102,4 +102,4 @@ collection. See [validation scope](../../../../docs/acceptance.md).
 
 Upstream code identity is recorded in the [task registry](../../registry.json). The standalone export records its own file hashes and Git identity.
 
-Existing source and component terms remain applicable; see [component licenses](../../../../LICENSES.md).
+Existing source and component terms remain applicable; see [component licenses](../../../../docs/licenses.md).

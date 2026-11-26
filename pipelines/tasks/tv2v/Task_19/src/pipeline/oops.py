@@ -623,7 +623,7 @@ def _load_person_content_reviews(
 
     This is intentionally a separate input from the continuous-shot exception
     queue. A person-content decision answers whether a source may be retained
-    in restricted internal evidence; it does not resolve event-boundary risk.
+    in the review evidence; it does not resolve event-boundary risk.
     """
     reviews: dict[str, PersonContentReview] = {}
     for review_list in review_lists:

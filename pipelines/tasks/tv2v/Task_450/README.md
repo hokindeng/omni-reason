@@ -62,7 +62,7 @@ the [configuration guide](../../configuration/README.md). Prepare the original s
 
 Consult the [source-resource guide](../../../../docs/source-resources.md) for the distinction between code, input inventories and source media.
 
-Install the dependencies declared in [requirements.txt](requirements.txt). From the exported task directory, inspect the actual command interface:
+Install the dependencies with [scripts/install_runtime.py](scripts/install_runtime.py): it installs [requirements.txt](requirements.txt), adds the pinned `pyrender==0.1.45` renderer (installed without its outdated PyOpenGL pin) and runs a textured smoke test. From the exported task directory, inspect the actual command interface:
 
 ```bash
 python scripts/generate.py --help
@@ -111,4 +111,4 @@ Task checks are available in [tests/test_generator.py](tests/test_generator.py).
 
 Upstream code identity is recorded in the [task registry](../../registry.json). The standalone export records its own file hashes and Git identity.
 
-Existing source and component terms remain applicable; see [component licenses](../../../../LICENSES.md).
+Existing source and component terms remain applicable; see [component licenses](../../../../docs/licenses.md).

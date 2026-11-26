@@ -7,14 +7,14 @@ pipeline_tag: video-to-video
 <div class="dark:hidden"><p align="center"><a href="https://omni-reason.com/" aria-label="Omni-Reason website"><img src="https://huggingface.co/Omni-Reason/Omni-Reason-1/resolve/main/media/logo-black.svg" alt="Omni-Reason" width="420"></a></p></div>
 <div class="hidden dark:block"><p align="center"><a href="https://omni-reason.com/" aria-label="Omni-Reason website"><img src="https://huggingface.co/Omni-Reason/Omni-Reason-1/resolve/main/media/logo-white.svg" alt="Omni-Reason" width="420"></a></p></div>
 
-<div style="display: grid; grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr); align-items: center; gap: 12px; margin: 24px 0 16px;"><span aria-hidden="true"></span><h1 id="omni-reason-1" style="margin: 0; text-align: center;">Omni-Reason-1</h1><a href="https://platform.omni-reason.com/" style="display: inline-flex; justify-self: end; max-width: 100%;"><img src="https://huggingface.co/Omni-Reason/Omni-Reason-1/resolve/main/media/navigation/studio.svg" alt="Platform" height="32" style="display: inline-block; margin: 0; height: auto; max-width: 100%;"></a></div>
+<div style="display: grid; grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr); align-items: center; gap: 12px; margin: 24px 0 16px;"><span aria-hidden="true"></span><h1 id="omni-reason-1" style="margin: 0; text-align: center;">Omni-Reason-1</h1><a href="https://platform.omni-reason.com/" style="display: inline-flex; justify-self: end; max-width: 100%;"><img src="https://huggingface.co/Omni-Reason/Omni-Reason-1/resolve/main/media/navigation/platform.svg" alt="Platform" height="32" style="display: inline-block; margin: 0; height: auto; max-width: 100%;"></a></div>
 
 **“One video model. 300+ computer vision tasks.”**
 
 Omni-Reason pairs a general video model with unified data and a benchmark
 spanning **340 visual task types**.
 
-<div style="display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 6px;"><a href="https://github.com/hokindeng/omni-reason" style="display: inline-flex;"><img src="https://huggingface.co/Omni-Reason/Omni-Reason-1/resolve/main/media/navigation/code.svg" alt="Code" height="32" style="display: inline-block; margin: 0; height: 32px; width: auto;"></a><a href="https://github.com/hokindeng/omni-reason/tree/main/model" style="display: inline-flex;"><img src="https://huggingface.co/Omni-Reason/Omni-Reason-1/resolve/main/media/navigation/model.svg" alt="Model" height="32" style="display: inline-block; margin: 0; height: 32px; width: auto;"></a><a href="https://platform.omni-reason.com/data" style="display: inline-flex;"><img src="https://huggingface.co/Omni-Reason/Omni-Reason-1/resolve/main/media/navigation/data.svg" alt="Data" height="32" style="display: inline-block; margin: 0; height: 32px; width: auto;"></a><a href="https://platform.omni-reason.com/bench" style="display: inline-flex;"><img src="https://huggingface.co/Omni-Reason/Omni-Reason-1/resolve/main/media/navigation/benchmark.svg" alt="Benchmark" height="32" style="display: inline-block; margin: 0; height: 32px; width: auto;"></a><a href="https://github.com/hokindeng/omni-reason/blob/main/docs/paper.md" style="display: inline-flex;"><img src="https://huggingface.co/Omni-Reason/Omni-Reason-1/resolve/main/media/navigation/paper.svg" alt="Paper" height="32" style="display: inline-block; margin: 0; height: 32px; width: auto;"></a></div>
+<div style="display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 6px;"><a href="https://github.com/hokindeng/omni-reason" style="display: inline-flex;"><img src="https://huggingface.co/Omni-Reason/Omni-Reason-1/resolve/main/media/navigation/code.svg" alt="Code" height="32" style="display: inline-block; margin: 0; height: 32px; width: auto;"></a><a href="https://github.com/hokindeng/omni-reason/tree/main/model" style="display: inline-flex;"><img src="https://huggingface.co/Omni-Reason/Omni-Reason-1/resolve/main/media/navigation/model.svg" alt="Model" height="32" style="display: inline-block; margin: 0; height: 32px; width: auto;"></a><a href="https://platform.omni-reason.com/data" style="display: inline-flex;"><img src="https://huggingface.co/Omni-Reason/Omni-Reason-1/resolve/main/media/navigation/data.svg" alt="Data" height="32" style="display: inline-block; margin: 0; height: 32px; width: auto;"></a><a href="https://platform.omni-reason.com/bench" style="display: inline-flex;"><img src="https://huggingface.co/Omni-Reason/Omni-Reason-1/resolve/main/media/navigation/benchmark.svg" alt="Benchmark" height="32" style="display: inline-block; margin: 0; height: 32px; width: auto;"></a><a href="https://omni-reason.com/paper" style="display: inline-flex;"><img src="https://huggingface.co/Omni-Reason/Omni-Reason-1/resolve/main/media/navigation/paper.svg" alt="Paper" height="32" style="display: inline-block; margin: 0; height: 32px; width: auto;"></a></div>
 
 [Run on Trainium](https://github.com/hokindeng/omni-reason/blob/main/model/trainium.md) ·
 [Run on GPU](https://github.com/hokindeng/omni-reason/blob/main/model/cuda.md) ·
@@ -89,7 +89,7 @@ Omni-Reason-1 **16/170 (9.4%)**; LTX-2.3 Base without fine-tuning, 2/170 (1.2%).
 Mini uses the paper’s 141 fixed common samples; downloadable Benchmark Mini contains 170 samples.
 <!-- paper-highlights:end -->
 
-[Full tables and definitions](https://github.com/hokindeng/omni-reason/blob/main/paper/results/tables.md).
+[Full tables and definitions](https://github.com/hokindeng/omni-reason/blob/main/experiments/results/tables.md).
 
 ## Included resources
 
@@ -197,7 +197,7 @@ each request still encodes its own media. Follow your hardware guide's Python ex
 explain Trainium layouts and optional CUDA acceleration. Default CUDA reuse was
 exact in the paired checks; optional fast/compiled and advanced Trainium CP
 layouts can change pixels and task behavior. The
-[hardware study](https://github.com/hokindeng/omni-reason/tree/main/paper/experiments/hardware-scaling)
+[hardware study](https://github.com/hokindeng/omni-reason/tree/main/experiments/setup/hardware-scaling)
 reports sampling latency, throughput and fidelity separately from task-success scores.
 
 ## Fine-tune on your own video tasks
@@ -219,8 +219,8 @@ The included examples generate 25-frame videos. Inspect the actual answers:
 successful execution does not guarantee task completion. The guide includes an
 object-removal failure as well as robot and Reference examples.
 These examples are not a reproduction of the paper's full evaluation. See
-[recorded inference](https://github.com/hokindeng/omni-reason/blob/main/paper/inference/README.md)
-and [offline results](https://github.com/hokindeng/omni-reason/blob/main/paper/results/README.md)
+[recorded inference](https://github.com/hokindeng/omni-reason/blob/main/experiments/inference/README.md)
+and [offline results](https://github.com/hokindeng/omni-reason/blob/main/experiments/results/README.md)
 for the paper experiments. Longer videos, other resolutions and other devices
 may require more resources.
 
@@ -244,4 +244,4 @@ See [paper and citation](https://github.com/hokindeng/omni-reason/blob/main/docs
 Our original contributions use Apache-2.0. The complete model includes LTX-derived
 components and a Gemma encoder, each subject to its own agreement. Keep the
 `NOTICE` and `licenses/` files with the model; see
-[component terms](https://github.com/hokindeng/omni-reason/blob/main/LICENSES.md).
+[component terms](https://github.com/hokindeng/omni-reason/blob/main/docs/licenses.md).

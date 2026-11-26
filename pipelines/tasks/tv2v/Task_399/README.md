@@ -1,4 +1,4 @@
-# Shot transition boundary annotation video generation data-generator (tv2v:Task_399)
+# Shot transition boundary annotation video generation
 
 **“Detect and annotate all shot transitions with readable temporal labels.”**
 
@@ -54,7 +54,7 @@ python3 toolkit/run.py read-sample work/benchmark-transfer --task tv2v:Task_399
 
 The reader returns the resolved sample directory, instruction, metadata and file identities. It does not run this production pipeline.
 
-**Study or run the original implementation.** Use [the task-workspace exporter](../../configuration/README.md) to render source-location settings and make an independent checkout. This source version is `9087db9006ff26cf47a39370912357e80bcf9bb0`. Supply your local source data, annotations and identities described above before attempting generation.
+**Study or run the original implementation.** Use [the task-workspace exporter](../../configuration/README.md) to render source-location settings and make an independent checkout. Upstream revision (internal record): `9087db9006ff26cf47a39370912357e80bcf9bb0`. Supply your local source data, annotations and identities described above before attempting generation.
 
 Install the task's declared dependencies in a separate environment: [pyproject.toml](pyproject.toml), [requirements.txt](requirements.txt). Inspect the entry and renderer for external tools or teacher/simulator assets; Python packages alone do not provide those inputs.
 

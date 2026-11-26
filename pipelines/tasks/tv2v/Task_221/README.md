@@ -1,4 +1,4 @@
-# Rigid body 3d velocity visualization
+# Rigid body 3D velocity visualization
 
 **“Visualize rigid objects' translational and rotational motion with stable identities.”**
 
@@ -98,4 +98,4 @@ Included checks: [tests/test_pipeline.py](tests/test_pipeline.py). Their scope i
 
 Upstream code identity is recorded in the [task registry](../../registry.json). The standalone export records its own file hashes and Git identity.
 
-Existing source and component terms remain applicable; see [component licenses](../../../../LICENSES.md).
+Existing source and component terms remain applicable; see [component licenses](../../../../docs/licenses.md).

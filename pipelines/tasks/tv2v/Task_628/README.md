@@ -1,4 +1,4 @@
-# Av2 3d cuboid annotation
+# AV2 3D cuboid annotation
 
 **“Overlay class-colored 3D cuboids on visible traffic actors throughout a driving video.”**
 
@@ -97,4 +97,4 @@ collection. See [validation scope](../../../../docs/acceptance.md).
 
 Upstream code identity is recorded in the [task registry](../../registry.json). The standalone export records its own file hashes and Git identity.
 
-Existing source and component terms remain applicable; see [component licenses](../../../../LICENSES.md).
+Existing source and component terms remain applicable; see [component licenses](../../../../docs/licenses.md).

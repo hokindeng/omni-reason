@@ -1,4 +1,4 @@
-# Dyadic mouse social behavior role visualization (tv2v:Task_380)
+# Dyadic mouse social behavior role visualization
 
 **“Annotate the pose, direction and interaction behavior of two mice with stable identities.”**
 
@@ -56,7 +56,7 @@ python3 toolkit/run.py read-sample work/benchmark-mini --task tv2v:Task_380
 
 The reader returns the resolved sample directory, instruction, metadata and file identities. It does not run this production pipeline.
 
-**Study or run the original implementation.** Use [the task-workspace exporter](../../configuration/README.md) to render source-location settings and make an independent checkout. This source version is `719bee8aa9f66e95921ddebd2e394d2764f40b2d`. Supply your local source data, annotations and identities described above before attempting generation.
+**Study or run the original implementation.** Use [the task-workspace exporter](../../configuration/README.md) to render source-location settings and make an independent checkout. Upstream revision (internal record): `719bee8aa9f66e95921ddebd2e394d2764f40b2d`. Supply your local source data, annotations and identities described above before attempting generation.
 
 Install the task's declared dependencies in a separate environment: [requirements.lock.txt](requirements.lock.txt), [requirements.txt](requirements.txt). Inspect the entry and renderer for external tools or teacher/simulator assets; Python packages alone do not provide those inputs.
 

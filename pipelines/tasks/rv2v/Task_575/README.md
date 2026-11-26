@@ -1,4 +1,4 @@
-# Vipseg temporally consistent video panoptic segmentation
+# VIPSeg temporally consistent video panoptic segmentation
 
 **“Produce temporally consistent panoptic segmentation using the supplied object and background references.”**
 
@@ -100,4 +100,4 @@ Included checks: [tests/test_color_reference.py](tests/test_color_reference.py),
 
 Upstream code identity is recorded in the [task registry](../../registry.json). The standalone export records its own file hashes and Git identity.
 
-Existing source and component terms remain applicable; see [component licenses](../../../../LICENSES.md).
+Existing source and component terms remain applicable; see [component licenses](../../../../docs/licenses.md).

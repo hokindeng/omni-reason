@@ -39,8 +39,7 @@ with your authorized inputs.
 The review returns approval, a request for additional information or a decision
 explaining why access cannot be granted. Partial approval lists the approved
 tasks and sample scope separately from anything still pending. The approval
-page shows the exact scope, download-access expiry, the credential claim
-button and the download guide. Approval is personal; it does not grant an
+page shows the exact scope, download-access expiry and the download guide. Approval is personal; it does not grant an
 entire institution access. Download-access expiry is separate from the source's
 terms governing use of data already obtained.
 
@@ -48,15 +47,11 @@ Some tasks combine several sources. Approval covers only the permitted sources,
 versions and samples; it does not automatically cover the entire task. A package
 containing unapproved material is not granted as a whole.
 
-Share account/principal details privately when the team requests them. Never
-post passwords, access keys, session tokens or signed download URLs in an issue.
-Use your organization's AWS login/role, or the temporary access method provided
-by the team. Do not embed credentials in code.
-
-Data access must cover the release indexes **and the corresponding original
-sample versions** in `tv2v-data` or `rv2v-data`.
-Grants are read-only and limited to the approved resources. Resource availability
-and applicable component terms are described in [terms](../LICENSES.md).
+Data and Benchmark downloads need only your Platform account; no AWS account or
+credentials are needed. Access is read-only and limited to the approved tasks
+and samples. Never post passwords, session tokens or signed download URLs in an
+issue. Resource availability and applicable component terms are described in
+[terms](licenses.md).
 
 ## Access other resources
 
@@ -64,13 +59,12 @@ Recorded model outputs need AWS permission from us: write to hokind@andrew.cmu.e
 with the models and tasks you need, then use the AWS identity we supply. They are not
 on Platform, and a Data or Benchmark approval does not open them. Applicable source
 conditions still apply.
-Paper numerical reproduction needs the selected archive under `releases/v1.0.0/results/`;
-it does not require access to the source dataset buckets or model weights.
+Paper numerical reproduction needs no access: its inputs ship with this repository.
 
 ## Prepare the environment
 
-For numerical reproduction only, use the [CPU result guide](../paper/results/README.md);
-it needs Python and boto3, without FFmpeg or Judge installation.
+For numerical reproduction only, use the [CPU result guide](../experiments/results/README.md);
+it needs only Python, without FFmpeg or Judge installation.
 
 Data and Benchmark retrieval need Python 3.11+ and, for reading the samples, FFmpeg/ffprobe.
 Keep this environment separate from model inference and Trainium training.
@@ -115,17 +109,17 @@ An EC2 instance with an authorized role uses the default credential chain:
 omit `--profile omni-release`. The release bucket is in `us-east-2`.
 
 Continue to [Data](../data/README.md), [Benchmark](../benchmark/README.md), or
-[recorded outputs](../paper/inference/README.md).
+[recorded outputs](../experiments/inference/README.md).
 
 ## Troubleshooting
 
 | Diagnostic | Next step |
 | --- | --- |
-| Missing boto3 | Install it in the same environment used to run `omni` |
-| Missing profile/credentials | Configure the granted identity or use the EC2 role |
-| Expired login/token | Refresh access, then repeat the same command |
-| Access denied | Ask the team to check the approved scope and exact object/version; Data needs source-bucket access too |
-| Personal Data credential expired or withdrawn | Sign in to your application and request a new review; do not substitute a Platform password |
+| Missing boto3 (recorded outputs only) | Install it in the same environment used to run `python toolkit/run.py` |
+| Missing AWS profile/credentials (recorded outputs only) | Configure the identity we supplied or use the EC2 role |
+| Not signed in or login expired | Run `omni-reason login`, then repeat the same command |
+| Access denied | Check the approved tasks on Platform; for recorded outputs, ask us to check the exact object/version |
+| Download access expired or withdrawn | Sign in to Platform and request a new review |
 | Resource/version unavailable | Report the URI and error code; do not substitute another sample |
 | Interrupted transfer | Repeat the same command to continue |
 | Hash or existing-file conflict | Preserve the file and report the conflict |

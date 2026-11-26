@@ -1,4 +1,4 @@
-# Analog head switching noise correction (tv2v:Task_266)
+# Analog head switching noise correction
 
 **“Remove analog head-switching noise and bottom-edge tearing while preserving the underlying video.”**
 
@@ -56,7 +56,7 @@ python3 toolkit/run.py read-sample work/benchmark-mini --task tv2v:Task_266
 
 The reader returns the resolved sample directory, instruction, metadata and file identities. It does not run this production pipeline.
 
-**Study or run the original implementation.** Use [the task-workspace exporter](../../configuration/README.md) to render source-location settings and make an independent checkout. This source version is `67787a70e3c079f5dc696d003fbdbb825b07f289`. Supply your local source data, annotations and identities described above before attempting generation.
+**Study or run the original implementation.** Use [the task-workspace exporter](../../configuration/README.md) to render source-location settings and make an independent checkout. Upstream revision (internal record): `67787a70e3c079f5dc696d003fbdbb825b07f289`. Supply your local source data, annotations and identities described above before attempting generation.
 
 Install the task's declared dependencies in a separate environment: [requirements.lock.txt](requirements.lock.txt), [requirements.txt](requirements.txt). Inspect the entry and renderer for external tools or teacher/simulator assets; Python packages alone do not provide those inputs.
 

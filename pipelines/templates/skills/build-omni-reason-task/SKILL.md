@@ -5,7 +5,7 @@ description: Build or adapt a TV2V or RV2V dataset in the Omni-Reason format fro
 
 # Build an Omni-Reason task
 
-Find the checkout containing `omni`, `pipelines/templates/` and `toolkit/`.
+Find the checkout containing `pipelines/templates/` and `toolkit/run.py`.
 Read the [template guide](../../README.md) and [interface](../../format.md).
 Use the user's workspace and authorized inputs. CLI and agent workflows share
 the same implementation.

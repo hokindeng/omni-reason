@@ -1133,7 +1133,7 @@ Recorded terms: CC-BY-4.0.
 
 Recorded terms: CC-BY-4.0.
 
-[Source](http://signdata.cc.gatech.edu/view/datasets/popsign_v1_0/index.html) · [Terms reference 1](https://signdata.cc.gatech.edu/view/datasets/popsign_v1_0/index.html) · [Terms reference 2](https://signdata.cc.gatech.edu/view/datasets/popsign_v1_0/index.html#license)
+[Source](https://signdata.cc.gatech.edu/view/datasets/popsign_v1_0/index.html) · [Terms reference 1](https://signdata.cc.gatech.edu/view/datasets/popsign_v1_0/index.html#license)
 
 ### S098
 
@@ -1525,7 +1525,7 @@ Recorded terms: Apache-2.0.
 
 Recorded terms: Apache-2.0. **Scoped/mixed; check the specific material.**
 
-[Source](https://huggingface.co/docs/lerobot/en/robotwin) · [Terms reference 1](https://huggingface.co/api/datasets/lerobot/robotwin_unified) · [Terms reference 2](https://huggingface.co/datasets/lerobot/robotwin_unified) · [Terms reference 3](https://raw.githubusercontent.com/huggingface/lerobot/main/docs/source/robotwin.mdx) · [Terms reference 4](https://raw.githubusercontent.com/huggingface/lerobot/5831498454e93c71d209ff2e5e823e434f1efd15/docs/source/robotwin.mdx) · [Terms reference 5](https://huggingface.co/api/datasets/lerobot/robotwin_unified/revision/1287871839fae2296bc27b88a5457c3e1eba8e1f) · [Terms reference 6](https://huggingface.co/datasets/lerobot/robotwin_unified/raw/1287871839fae2296bc27b88a5457c3e1eba8e1f/meta/info.json) · [Terms reference 7](https://huggingface.co/api/datasets/lerobot/robotwin_unified/tree/main?recursive=false) · [Terms reference 8](https://arxiv.org/pdf/2506.18088) · [Terms reference 9](https://api.github.com/repos/huggingface/lerobot/commits?path=docs/source/robotwin.mdx&per_page=1) · [Terms reference 10](https://huggingface.co/datasets/lerobot/robotwin_unified/raw/1287871839fae2296bc27b88a5457c3e1eba8e1f/README.md)
+[Source](https://huggingface.co/docs/lerobot/en/robotwin) · [Terms reference 1](https://huggingface.co/api/datasets/lerobot/robotwin_unified) · [Terms reference 2](https://huggingface.co/datasets/lerobot/robotwin_unified) · [Terms reference 3](https://raw.githubusercontent.com/huggingface/lerobot/main/docs/source/robotwin.mdx) · [Terms reference 4](https://raw.githubusercontent.com/huggingface/lerobot/5831498454e93c71d209ff2e5e823e434f1efd15/docs/source/robotwin.mdx) · [Terms reference 5](https://huggingface.co/api/datasets/lerobot/robotwin_unified/revision/1287871839fae2296bc27b88a5457c3e1eba8e1f) · [Terms reference 6](https://huggingface.co/datasets/lerobot/robotwin_unified/raw/1287871839fae2296bc27b88a5457c3e1eba8e1f/meta/info.json) · [Terms reference 7](https://huggingface.co/api/datasets/lerobot/robotwin_unified/tree/main?recursive=false) · [Terms reference 8](https://arxiv.org/pdf/2506.18088) · [Terms reference 9](https://api.github.com/repos/huggingface/lerobot/commits?path=docs/source/robotwin.mdx&per_page=1)
 
 ### S147
 
@@ -2277,7 +2277,7 @@ Recorded terms: CC-BY-SA-4.0. **Scoped/mixed; check the specific material.**
 
 Recorded terms: License not established.
 
-[Source](https://cvit.iiit.ac.in/research/projects/cvit-projects/roadtext-1k) · [Terms reference 1](https://fmi-data-index.github.io/roadtext_1k.html)
+[Source](https://web.archive.org/web/20260721131828/https://cvit.iiit.ac.in/research/projects/cvit-projects/roadtext-1k) · [Terms reference 1](https://fmi-data-index.github.io/roadtext_1k.html)
 
 ### S241
 

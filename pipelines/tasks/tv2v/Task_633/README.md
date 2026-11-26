@@ -1,4 +1,4 @@
-# Desktop gui action event visualization
+# Desktop GUI action event visualization
 
 **“Overlay mouse-click and drag-destination markers at the recorded time and screen position.”**
 
@@ -102,4 +102,4 @@ Task checks are available in [tests/test_task633.py](tests/test_task633.py).
 
 Upstream code identity is recorded in the [task registry](../../registry.json). The standalone export records its own file hashes and Git identity.
 
-Existing source and component terms remain applicable; see [component licenses](../../../../LICENSES.md).
+Existing source and component terms remain applicable; see [component licenses](../../../../docs/licenses.md).

@@ -1,4 +1,4 @@
-# Gps coordinate conditioned rotating globe marking
+# GPS coordinate conditioned rotating globe marking
 
 **“Mark the displayed latitude/longitude on a rotating globe with an occlusion-aware red ring.”**
 
@@ -113,4 +113,4 @@ Task checks are available in [tests/test_pipeline.py](tests/test_pipeline.py).
 
 Upstream code identity is recorded in the [task registry](../../registry.json). The standalone export records its own file hashes and Git identity.
 
-Existing source and component terms remain applicable; see [component licenses](../../../../LICENSES.md).
+Existing source and component terms remain applicable; see [component licenses](../../../../docs/licenses.md).

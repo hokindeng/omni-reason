@@ -1,4 +1,4 @@
-# Av2 multiview rgb and map to future 3d scene evolution
+# AV2 multiview RGB and map to future 3D scene evolution
 
 **“Predict short-horizon bird's-eye-view scene evolution from multiview driving history and a static map.”**
 
@@ -96,4 +96,4 @@ Included checks: [tests/test_pipeline.py](tests/test_pipeline.py). Their scope i
 
 Upstream code identity is recorded in the [task registry](../../registry.json). The standalone export records its own file hashes and Git identity.
 
-Existing source and component terms remain applicable; see [component licenses](../../../../LICENSES.md).
+Existing source and component terms remain applicable; see [component licenses](../../../../docs/licenses.md).

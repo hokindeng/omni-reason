@@ -9,7 +9,6 @@
     "calibration_status": "not_run",
     "formal_eval_sample_binding": "not_performed",
     "human_feedback_tasks": 35,
-    "note_zh": "这是任务信息发布，不是逐题人工批准的评分卡：35题有人工作答、305题由助手整理，不得声称340题逐题人工审核；正式评测样例尚未绑定，也没有实际打分。",
     "state": "released_task_information",
     "task_release_blockers": 0
   },

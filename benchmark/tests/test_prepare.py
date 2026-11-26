@@ -34,6 +34,16 @@ class PrepareTests(unittest.TestCase):
         self.assertEqual(len(self.prepare(common_mini=True)['tasks']), 141)
         with self.assertRaises(ValueError): self.prepare(common_mini=True, task=['tv2v:Task_264'])
 
+    def test_full_views_use_shipped_indexes_without_aws(self):
+        for view, samples in (('full/main', 850), ('full/transfer', 849)):
+            with tempfile.TemporaryDirectory() as tmp:
+                output = Path(tmp) / 'benchmark.json'
+                with patch.dict('sys.modules', {'boto3': None}):
+                    evaluate.prepare(view, output)
+                result = json.loads(output.read_text())
+            self.assertEqual(len(result['tasks']), 170)
+            self.assertEqual(len(result['sample_map']), samples)
+
     def test_unknown_task_is_not_silently_skipped(self):
         with self.assertRaises(ValueError): self.prepare(task=['tv2v:Task_999999'])
 

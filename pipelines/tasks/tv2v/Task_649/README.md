@@ -1,4 +1,4 @@
-# Ava kinetics action continuation
+# AVA-Kinetics action continuation
 
 **“Continue a named human action for three seconds while retaining the person and scene.”**
 
@@ -106,4 +106,4 @@ Task checks are available in [tests/test_renderer.py](tests/test_renderer.py).
 
 Upstream code identity is recorded in the [task registry](../../registry.json). The standalone export records its own file hashes and Git identity.
 
-Existing source and component terms remain applicable; see [component licenses](../../../../LICENSES.md).
+Existing source and component terms remain applicable; see [component licenses](../../../../docs/licenses.md).

@@ -107,4 +107,4 @@ Upstream code identity is recorded in the [task registry](../../registry.json). 
 
 The original task documentation identifies VIMA-Data as CC BY 4.0 and VimaBench code as MIT; those original conditions are retained. Dataset revision: f35cee89382278b8d63d6d6f9c27cfeda3deb3f5.
 
-Existing source and component terms remain applicable; see [component licenses](../../../../LICENSES.md).
+Existing source and component terms remain applicable; see [component licenses](../../../../docs/licenses.md).

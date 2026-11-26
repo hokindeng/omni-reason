@@ -1,4 +1,4 @@
-# Av2 actor motion state visualization
+# AV2 actor motion state visualization
 
 **“Visualize stable actor identities and camera-compensated ground-relative motion in driving video.”**
 
@@ -107,4 +107,4 @@ collection. See [validation scope](../../../../docs/acceptance.md).
 
 Upstream code identity is recorded in the [task registry](../../registry.json). The standalone export records its own file hashes and Git identity.
 
-Existing source and component terms remain applicable; see [component licenses](../../../../LICENSES.md).
+Existing source and component terms remain applicable; see [component licenses](../../../../docs/licenses.md).

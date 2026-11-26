@@ -144,8 +144,7 @@ meta = {
     },
     "source_dataset": {
         "dataset": "RealEstate10K",
-        "license": ("research use; frames sourced from YouTube (uploader copyright) — internal use OK, "
-                    "requires review before any external release"),
+        "license": "See data/sources.md (RealEstate10K); YouTube-sourced frames keep uploader copyright",
         "origin": "Zhou et al., Google, 2018",
         "paper": ("Zhou et al., 'Stereo Magnification: Learning View Synthesis using Multiplane "
                   "Images', SIGGRAPH 2018 (arXiv:1805.09817)"),

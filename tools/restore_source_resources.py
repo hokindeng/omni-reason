@@ -10,7 +10,7 @@ def digest(path):
 
 def restore(archive=None,group='all',output_root=None):
     repo=Path(__file__).resolve().parents[1]
-    index=json.loads((repo/'source-resources.json').read_text())
+    index=json.loads((repo/'tools/release/source-resources.json').read_text())
     root=Path(output_root).absolute() if output_root else repo
     rows=[r for r in index['files'] if group=='all' or r['group']==group]
     if not rows:raise ValueError('No resources in this group')

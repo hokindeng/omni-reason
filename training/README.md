@@ -197,7 +197,7 @@ For shared local storage only, `export --link-frozen` saves space by linking
 frozen components; such an export is not a self-contained transferable directory.
 Exports include `NOTICE`, component agreements in `licenses/`, and the training
 modification record in `export.json`. Keep them with the model. Fine-tuning does
-not remove the upstream [component conditions](../LICENSES.md).
+not remove the upstream [component conditions](../docs/licenses.md).
 
 ## Extend the run
 
@@ -211,7 +211,7 @@ space falls below 300 GB. Adjust `runtime.safety` for your run and storage budge
 
 Six updates test the mechanism, not convergence. Inspect held-out video answers
 and use the [Benchmark workflow](../benchmark/README.md) to evaluate your own
-model. The [paper training records](../paper/experiments/training/README.md)
+model. The [paper training records](../experiments/setup/training/README.md)
 describe the original experiment rather than a promise of exact reproduction.
 
 ## Layout

@@ -1,4 +1,4 @@
-# Darkact thermal action label panel
+# DarkAct thermal action label panel
 
 **“Identify the action in a thermal clip and show it in a separate right-side panel.”**
 
@@ -101,4 +101,4 @@ Task checks are available in [eval/test_pipeline.py](eval/test_pipeline.py).
 
 Upstream code identity is recorded in the [task registry](../../registry.json). The standalone export records its own file hashes and Git identity.
 
-Existing source and component terms remain applicable; see [component licenses](../../../../LICENSES.md).
+Existing source and component terms remain applicable; see [component licenses](../../../../docs/licenses.md).

@@ -22,8 +22,6 @@ The Trainium wrapper selects `--backend trainium` explicitly;
 the local `python model/run.py` command defaults to CUDA.
 Trainium names the hardware; Neuron is its runtime, not a separate model.
 
-<a id="studio-preview"></a>
-
 ## Platform preview
 
 **[Omni-Reason Platform](https://platform.omni-reason.com/).**
@@ -99,7 +97,7 @@ This licensed-film demonstration is separate from the Benchmark.
 <!-- media:runtime-colorization:end -->
 
 A completed command confirms that the model runs. Inspect the answer for task
-correctness, scene detail and motion. [Paper results](../paper/README.md) describe
+correctness, scene detail and motion. [Paper results](../experiments/README.md) describe
 the fixed evaluation; [Benchmark](../benchmark/README.md) evaluates your own outputs.
 
 ## Continue with your own work
@@ -165,7 +163,7 @@ files. Component notices and example inputs are supplied separately.
 
 HF is the recommended model source. Its S3 mirror has identical component paths,
 sizes and SHA-256; choose either source. Keep the model's `NOTICE` and `licenses/`
-files with it; see [component terms](../LICENSES.md).
+files with it; see [component terms](../docs/licenses.md).
 
 After obtaining [S3 access](../docs/access.md), install AWS CLI on the host and
 prepare a small CPU download environment from the repository root:

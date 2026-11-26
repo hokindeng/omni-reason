@@ -7,7 +7,7 @@
   </a>
 </h1>
 
-<h2 align="center"><img src="assets/navigation/title-spacer.svg" alt="" width="130" height="32" align="left"><a href="https://platform.omni-reason.com/"><img src="assets/navigation/studio.svg" alt="Platform" width="130" height="32" align="right"></a>Omni-Reason-1</h2>
+<h2 align="center"><picture><img src="assets/navigation/title-spacer.svg" alt="" width="130" height="32" align="left"></picture><a href="https://platform.omni-reason.com/"><img src="assets/navigation/platform.svg" alt="Platform" width="130" height="32" align="right"></a>Omni-Reason-1</h2>
 
 <p align="center">
   <strong>One video model. 300+ computer vision tasks.</strong><br>
@@ -18,7 +18,7 @@
   <a href="https://huggingface.co/Omni-Reason/Omni-Reason-1"><img src="assets/navigation/model.svg" alt="Model" height="32"></a>
   <a href="https://platform.omni-reason.com/data"><img src="assets/navigation/data.svg" alt="Data" height="32"></a>
   <a href="https://platform.omni-reason.com/bench"><img src="assets/navigation/benchmark.svg" alt="Benchmark" height="32"></a>
-  <a href="docs/paper.md"><img src="assets/navigation/paper.svg" alt="Paper" height="32"></a>
+  <a href="https://omni-reason.com/paper"><img src="assets/navigation/paper.svg" alt="Paper" height="32"></a>
 </p>
 
 **“Omni-Reason: A General Video Model That Solves More Than 100 Computer Vision Tasks.”**
@@ -56,10 +56,11 @@ answers using either of the two input types below.
 
 <!-- media:homepage:end -->
 
-TV2V uses a video and an instruction; RV2V adds independent references.
+TV2V (text + video → video) uses a video and an instruction; RV2V
+(reference + video → video) adds independent references.
 Training pairs these inputs with target videos; inference produces new video
 answers. [Explore the data](data/README.md) or
-[inspect recorded model outputs](paper/inference/README.md).
+[inspect recorded model outputs](experiments/inference/README.md).
 
 ## Omni-Reason-1 leads on Omni-Reason-Bench
 
@@ -93,31 +94,34 @@ Omni-Reason-1 **16/170 (9.4%)**; LTX-2.3 Base without fine-tuning, 2/170 (1.2%).
 Mini uses the paper’s 141 fixed common samples; downloadable Benchmark Mini contains 170 samples.
 <!-- paper-highlights:end -->
 
-[Complete model and capability tables](paper/results/tables.md) ·
-[Reproduce the numbers on CPU](paper/results/README.md)
+[Complete model and capability tables](experiments/results/tables.md) ·
+[Reproduce the numbers on CPU](experiments/results/README.md)
 
 ## Quick start
 
 ### Use Platform
 
 Open [Platform](https://platform.omni-reason.com/) in your browser, or use your
-account from the terminal. In an activated Python 3.11+ environment:
+account from the terminal. In an activated Python 3.11+ environment, from the
+repository root:
 
 ```bash
 python -m pip install omni-reason
 omni-reason login
-omni-reason tv2v "Highlight the visible robot in green." --input input.mp4 --output answer.mp4
+omni-reason tv2v "Create a frame-aligned depth visualization. Show the nearest surfaces in dark purple or blue and the farthest in dark red." \
+  --input assets/examples/custom-colorization-cuda.mp4 --output answer.mp4
 ```
 
-This submits your video to Platform, waits and saves the answer as `answer.mp4`.
-No local model or GPU is needed.
+This submits a short clip shipped in `assets/examples/` to Platform, waits and
+saves the answer as `answer.mp4`. Add `--dry-run` to check the input first,
+without signing in. No local model or GPU is needed.
 See the [CLI guide](docs/cli.md) for environment setup and your own inputs.
 
 ### Run the model fast on Amazon Trainium
 
 Follow the [Trainium tutorial](model/trainium.md) to prepare Neuron, assign chips
 and run the robot example. For repeated requests, the Trainium Engine keeps the
-model loaded; the [hardware study](paper/experiments/hardware-scaling/README.md)
+model loaded; the [hardware study](experiments/setup/hardware-scaling/README.md)
 explains measured performance and output fidelity.
 
 We also provide a [NVIDIA GPU / CUDA tutorial](model/cuda.md). Both routes include
@@ -154,10 +158,10 @@ omni-reason/
 ├── pipelines/
 │   ├── tasks/      The 340 production implementations
 │   └── templates/  Create new tasks; includes the agent skill
-├── paper/
-│   ├── inference/  Recorded model outputs
+├── experiments/
 │   ├── results/    Result tables and numerical reproduction
-│   └── experiments/ Settings and original training records
+│   ├── setup/      Settings, training records and hardware study
+│   └── inference/  Recorded model outputs
 ├── toolkit/        Shared data and transfer implementation
 ├── docs/           Setup, access and technical references
 ├── assets/         Project illustrations and their sources
@@ -183,9 +187,9 @@ Use the [paper citation](docs/paper.md) when building on this work.
 ```
 <!-- citation:end -->
 
-[Contributions](CONTRIBUTING.md), [new tasks](pipelines/templates/README.md) and
+Contributions, [new tasks](pipelines/templates/README.md) and
 usage reports (hokind@andrew.cmu.edu) are welcome.
 
 Our original contributions use Apache-2.0. Third-party code, data and model
 components retain their applicable conditions;
-see [component licenses](LICENSES.md).
+see [component licenses](docs/licenses.md).

@@ -4,7 +4,7 @@
 
 Omni-Reason Team.
 
-The paper studies a shared video interface, dataset, benchmark and model. Explore the [paper results](../paper/README.md) for comparisons, videos and numerical reproduction.
+The paper studies a shared video interface, dataset, benchmark and model. Explore the [paper results](../experiments/README.md) for comparisons, videos and numerical reproduction.
 
 ## Citation
 

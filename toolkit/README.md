@@ -3,7 +3,7 @@
 **“Create, read, validate, inspect and export video-to-video task data on CPU.”**
 
 The toolkit
-runs on a CPU with Python 3.10+ and FFmpeg/ffprobe (`libx264`); its core uses the
+runs on a CPU with Python 3.11+ and FFmpeg/ffprobe (`libx264`); its core uses the
 Python standard library.
 
 Data and Benchmark samples are downloaded with the separate
@@ -40,7 +40,7 @@ Use `python3 toolkit/run.py --help` for the complete toolkit command list and
 `python3 toolkit/run.py COMMAND --help` for options.
 
 Recorded outputs and release files on S3 need boto3 and the `omni-reason` package
-(`python -m pip install boto3 "omni-reason>=1.1.0"`) and AWS permission; see the
+(`python -m pip install boto3 "omni-reason~=1.1.0"`) and AWS permission; see the
 [access guide](../docs/access.md). `download-outputs` previews by default and requires
 `--execute`. `fetch` and `download-outputs` share version-bound, resumable S3 transfers;
 neither overwrites conflicting user files.
@@ -49,7 +49,7 @@ For recorded outputs use `download-outputs --model MODEL --task tv2v:Task_264`
 and `--split mini`, `full/main` or `full/transfer`. Model and task flags are
 repeatable. Listing (`outputs`) without a model lists the available models.
 Each selected package contains only one model/task pair; coverage reports retain
-missing outputs. See the [recorded-output guide](../paper/inference/README.md).
+missing outputs. See the [recorded-output guide](../experiments/inference/README.md).
 
 ## Formats and guarantees
 

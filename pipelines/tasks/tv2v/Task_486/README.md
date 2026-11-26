@@ -1,4 +1,4 @@
-# Mobile ui next action prediction
+# Mobile UI next action prediction
 
 **“Predict the next phone tap from the screen history and user goal, then mark it with an expanding ring.”**
 
@@ -104,4 +104,4 @@ Task checks are available in [eval/test_expanded_intake.py](eval/test_expanded_i
 
 Upstream code identity is recorded in the [task registry](../../registry.json). The standalone export records its own file hashes and Git identity.
 
-Existing source and component terms remain applicable; see [component licenses](../../../../LICENSES.md).
+Existing source and component terms remain applicable; see [component licenses](../../../../docs/licenses.md).

@@ -117,4 +117,4 @@ windows, 1,500 unique identities, index bases and metadata.
 The [registry](../../registry.json) records upstream method sources used in this
 consolidated implementation. New exports record their own hashes and Git
 identity. Complete production regeneration requires the original inputs.
-Source/component terms remain in [LICENSES.md](../../../../LICENSES.md).
+Source/component terms remain in [component licenses](../../../../docs/licenses.md).

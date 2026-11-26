@@ -1,4 +1,4 @@
-# Anakin local appearance swap
+# ANAKIN local appearance swap
 
 **“Replace the specified local surface color or text in a video.”**
 
@@ -55,7 +55,7 @@ python3 toolkit/run.py read-sample work/benchmark-transfer --task tv2v:Task_641
 ```
 
 **Study or run the original pipeline.** Export a separate task workspace using
-the [configuration guide](../../configuration/README.md). Provide the required location settings `__OMNI_TV2V_BUCKET__`. Prepare the original source media, annotations and inventories expected by the entry before generation. A sample-count limit does not replace these source prerequisites.
+the [configuration guide](../../configuration/README.md). Provide the required location settings `__OMNI_TV2V_BUCKET__`. To reproduce the frozen source plan, set it to `tv2v-data`: the plan hash in [src/pipeline/config.py](src/pipeline/config.py) covers the plan with that bucket name filled in, so any other value stops generation with "source plan hash does not match". Prepare the original source media, annotations and inventories expected by the entry before generation. A sample-count limit does not replace these source prerequisites.
 
 Consult the [source-resource guide](../../../../docs/source-resources.md) for the distinction between code, input inventories and source media.
 
@@ -98,4 +98,4 @@ Task checks are available in [tests/test_task641_pipeline.py](tests/test_task641
 
 Upstream code identity is recorded in the [task registry](../../registry.json). The standalone export records its own file hashes and Git identity.
 
-Existing source and component terms remain applicable; see [component licenses](../../../../LICENSES.md).
+Existing source and component terms remain applicable; see [component licenses](../../../../docs/licenses.md).

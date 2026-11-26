@@ -358,8 +358,8 @@
         },
         "animation": {
           "file": "model-tour-light.webp",
-          "sha256": "db1b7ef4747a2f86932e249eb0253af63b35f08dce99db93b8d95e5ac039f14d",
-          "bytes": 8761576,
+          "sha256": "850ce540bfbbb4d0a85a155a7015b2cf91d19e0ea6a9093d4c8bf3f5d57081ba",
+          "bytes": 2613282,
           "transparent_background": true,
           "loop": 0
         },
@@ -388,8 +388,8 @@
         },
         "animation": {
           "file": "model-tour-dark.webp",
-          "sha256": "feb74794ca375847d6b14706e85e45a7368e3b77938baf9c7a5ea592f9fa074f",
-          "bytes": 9630510,
+          "sha256": "143eef5a912b1701225bd12f4f893ba8e35fdd838c60b368488840ef0562ad99",
+          "bytes": 2976878,
           "transparent_background": true,
           "loop": 0
         },

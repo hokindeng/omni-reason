@@ -119,7 +119,7 @@ videos, construct Judge inputs and produce a score with coverage information.
 Full task success requires at least three sample passes; Mini uses one sample
 per task. Missing, unsupported and unjudged outputs remain visible.
 
-For existing paper videos and scores, use [paper resources](../paper/README.md).
+For existing paper videos and scores, use [paper resources](../experiments/README.md).
 
 ## Continue or troubleshoot a download
 
@@ -141,10 +141,11 @@ benchmark/
 ├── evaluate.py         Prepare mappings, Judge inputs and result conversion
 ├── judge-input.md      Judge input format
 ├── task-splits.json    Fixed Main/Transfer task membership
-├── indexes/            View definitions and Mini sample mapping
+├── indexes/            View definitions and Mini, Main and Transfer sample indexes
 ├── judge/              GPT-as-Judge runtime and task Core definitions
 └── tests/              Adapter, identity and coverage checks
 ```
 
-Downloading and reading reuse the root `omni` CLI. `judge/` owns the scoring
-runtime; `evaluate.py` connects fixed samples and user outputs to that runtime.
+Downloads use the `omni-reason` command from PyPI; `python toolkit/run.py
+read-sample` reads a downloaded sample. `judge/` owns the scoring runtime;
+`evaluate.py` connects fixed samples and user outputs to that runtime.

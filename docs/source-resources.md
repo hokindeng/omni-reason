@@ -2,7 +2,7 @@
 
 GitHub contains the task algorithms, templates, toolkit, model/Judge source and
 small indexes. Some large input inventories and numerical observations are kept
-in checksum-bound S3 archives. The [resource index](../source-resources.json)
+in checksum-bound S3 archives. The [resource index](../tools/release/source-resources.json)
 records each file, archive member and expected hash.
 
 The quickstart and new-task templates need none of these extra files. Paper-result
@@ -30,7 +30,7 @@ python3 tools/restore_source_resources.py \
   --archive work/downloads/omni-reason-source.tar.gz --group tasks
 ```
 
-For numerical inputs, use the exact command in [paper reproduction](../paper/results/README.md).
+For numerical inputs, use the exact command in [paper reproduction](../experiments/results/README.md).
 Restoration validates the whole archive and each selected member, and refuses
 conflicting files. These resource archives may retain an earlier source revision:
 only the listed resource files are restored, never the old README or runtime.

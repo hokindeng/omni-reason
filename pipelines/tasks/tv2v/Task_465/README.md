@@ -1,4 +1,4 @@
-# Jump-cell-painting-organelle-channel-completion
+# JUMP Cell Painting organelle channel completion
 
 **“Continue a cell-microscopy field with the missing channels in the specified order and pseudocolors.”**
 
@@ -105,4 +105,4 @@ Task checks are available in [tests/test_inventory.py](tests/test_inventory.py),
 
 Upstream code identity is recorded in the [task registry](../../registry.json). The standalone export records its own file hashes and Git identity.
 
-Existing source and component terms remain applicable; see [component licenses](../../../../LICENSES.md).
+Existing source and component terms remain applicable; see [component licenses](../../../../docs/licenses.md).

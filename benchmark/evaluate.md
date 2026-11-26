@@ -6,7 +6,7 @@ Evaluate the videos produced by your model against the fixed task instructions.
 The workflow below gives you three inspectable artifacts: a sample-to-output
 record, the Judge's per-sample evidence, and an HTML report with scores **and
 coverage**. To reproduce the paper's existing numbers without generating or
-judging new videos, use [saved-result reproduction](../paper/results/README.md).
+judging new videos, use [saved-result reproduction](../experiments/results/README.md).
 
 Run GPT-as-Judge with your own GPT API access. Each task’s **Core** defines the
 operation being assessed; [read the judging standard](judge/README.md#judging-standard).
@@ -30,15 +30,16 @@ shipped with this repository; it does not choose samples based on model outputs.
 | --- | --- | --- |
 | Mini (complete set) | Command above | 170 fixed samples, one per task |
 | Paper common Mini | Add `--common-mini`, use a separate output file | 141 fixed common samples |
-| Full / Main | `--view full/main --profile omni-release` | 170 tasks, 850 samples |
-| Full / Transfer | `--view full/transfer --profile omni-release` | 170 tasks, 849 samples |
+| Full / Main | `--view full/main` | 170 tasks, 850 samples |
+| Full / Transfer | `--view full/transfer` | 170 tasks, 849 samples |
 
-For Full, the preparation command obtains the small matching index automatically:
+The Full sample indexes ship with this repository in `benchmark/indexes/`, so
+preparation needs no AWS account:
 
 ```bash
-python benchmark/evaluate.py prepare --view full/main --profile omni-release \
+python benchmark/evaluate.py prepare --view full/main \
   --output work/benchmark-main.json
-python benchmark/evaluate.py prepare --view full/transfer --profile omni-release \
+python benchmark/evaluate.py prepare --view full/transfer \
   --output work/benchmark-transfer.json
 ```
 
@@ -135,25 +136,24 @@ input evidence, task definitions and generated-video hashes.
 
 ## 4. Run GPT-as-Judge
 
-Use Python 3.11+ for the Judge's separate environment, Docker, and your own
-configured API provider. Follow [Judge installation](judge/README.md),
-including the scheduler host's `OPENAI_API_KEY` and, for a custom provider,
-`OPENAI_BASE_URL`. Keep credentials outside the Docker runtime and data files.
+Use Python 3.11+ for the Judge's separate environment, Docker, and an OpenAI
+API key. Follow [Judge installation](judge/README.md), including the scheduler
+host's `OPENAI_API_KEY`. Keep credentials outside the Docker runtime and data files.
 Then validate and run:
 
 ```bash
 work/judge-env/bin/videoeval validate work/judge-input.jsonl
 work/judge-env/bin/videoeval run work/judge-input.jsonl \
-  --model YOUR_JUDGE_MODEL --reasoning-effort high \
+  --model gpt-6-astra --reasoning-effort high \
   --output work/judge-run
 work/judge-env/bin/videoeval status work/judge-run
 work/judge-env/bin/videoeval export work/judge-run
 ```
 
-Replace `YOUR_JUDGE_MODEL` with your provider's identifier. The recorded paper
-Judge model is `global.openai.gpt-6-astra`; a different model is a new evaluation
-configuration. Keep credentials in your provider's normal configuration, never
-in datasets or repository files.
+The paper's Judge is OpenAI GPT-6 Astra (`gpt-6-astra`) with reasoning effort
+`high`, as in the command above. A different model is a new evaluation
+configuration. Keep credentials in your environment, never in datasets or
+repository files.
 
 The run folder retains configuration, task/instruction snapshots, per-sample
 media hashes, evidence traces and `results.jsonl`. Schema validation alone does

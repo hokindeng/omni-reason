@@ -13,7 +13,7 @@ well as speed.
 | Reuse a loaded CUDA model and recent instructions | [CUDA Python API](cuda.md#run-multiple-videos) |
 | Try optional CUDA acceleration | [Computation modes](#optional-cuda-computation-modes) |
 | Keep a Trainium worker loaded or assign more chips | [Trainium layouts and Engine](trainium.md#assign-chips-explicitly) |
-| Recompute hardware latency, throughput and fidelity | [Paper experiment](../paper/experiments/hardware-scaling/README.md) |
+| Recompute hardware latency, throughput and fidelity | [Paper experiment](../experiments/setup/hardware-scaling/README.md) |
 
 ## CUDA instruction reuse
 

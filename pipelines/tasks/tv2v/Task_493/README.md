@@ -1,4 +1,4 @@
-# Hmi vector magnetic field to aia 171 euv translation
+# HMI vector magnetic field to AIA 171 EUV translation
 
 **“Translate a solar vector-magnetic-field sequence into its time-paired 171 Å extreme-ultraviolet sequence.”**
 
@@ -108,4 +108,4 @@ collection. See [validation scope](../../../../docs/acceptance.md).
 
 Upstream code identity is recorded in the [task registry](../../registry.json). The standalone export records its own file hashes and Git identity.
 
-Existing source and component terms remain applicable; see [component licenses](../../../../LICENSES.md).
+Existing source and component terms remain applicable; see [component licenses](../../../../docs/licenses.md).

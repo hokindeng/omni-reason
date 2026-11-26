@@ -55,10 +55,9 @@ the evidence is sufficient or that the output passes the task.
 
 ## Run fresh judgments
 
-Fresh scoring uses your configured API provider and Docker/runtime. Set
+Fresh scoring calls the OpenAI API and uses Docker for the runtime. Set
 `OPENAI_API_KEY` on the host that schedules the run. Keep it out of the Docker
-runtime, dataset and run files. When using an OpenAI-compatible provider with
-its own endpoint, configure `OPENAI_BASE_URL` on that host as well. Inspect
+runtime, dataset and run files. Inspect
 `videoeval run --help` for provider/runtime options. Build the supplied runtime
 image in an environment with Docker:
 
@@ -72,15 +71,13 @@ identities and hashes. Then run:
 
 ```bash
 work/judge-env/bin/videoeval run work/judge-input.jsonl \
-  --model YOUR_JUDGE_MODEL --reasoning-effort high \
+  --model gpt-6-astra --reasoning-effort high \
   --output work/judge-run
 ```
 
-`YOUR_JUDGE_MODEL` is your provider's model identifier. Comparing with paper
-scores requires matching the recorded model/protocol/configuration, not merely
-selecting another model with the same reasoning-effort label. The paper used
-`global.openai.gpt-6-astra`; provider availability and account setup are external
-requirements. Keep credentials in your provider's normal environment/configuration.
+This is the paper's Judge: OpenAI GPT-6 Astra with reasoning effort `high`.
+Comparing with paper scores requires this model and protocol; another model,
+even with the same reasoning-effort label, is a new evaluation configuration.
 
 Use `videoeval status`, `report` and `export` with their `--help` instructions
 to inspect the run:
@@ -103,4 +100,4 @@ Failed jobs are execution errors; Pending/Running jobs remain unjudged. Use
 `videoeval resume work/judge-run --retry-failed` after fixing an eligible runtime
 error. Completed jobs are retained; human-review blocks are not automatically
 retried. Export again after completion and use new conversion filenames.
-For offline paper-number reproduction, use [saved results](../../paper/results/README.md).
+For offline paper-number reproduction, use [saved results](../../experiments/results/README.md).

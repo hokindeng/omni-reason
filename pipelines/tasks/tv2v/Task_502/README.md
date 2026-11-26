@@ -1,4 +1,4 @@
-# Tartanair depth heatmap overlay editing
+# TartanAir depth heatmap overlay editing
 
 **“Overlay a near-red/far-blue depth heatmap on RGB video with matching scene geometry and timing.”**
 
@@ -99,4 +99,4 @@ collection. See [validation scope](../../../../docs/acceptance.md).
 
 Upstream code identity is recorded in the [task registry](../../registry.json). The standalone export records its own file hashes and Git identity.
 
-Existing source and component terms remain applicable; see [component licenses](../../../../LICENSES.md).
+Existing source and component terms remain applicable; see [component licenses](../../../../docs/licenses.md).

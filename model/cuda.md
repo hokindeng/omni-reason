@@ -23,7 +23,7 @@ S3 provides the same version through the [shared mirror instructions](README.md#
 
 The model includes a `NOTICE` and `licenses/` directory. LTX-derived components
 and the Gemma text encoder keep their respective agreements; see
-[component licenses](../LICENSES.md). Keep these files when sharing a model.
+[component licenses](../docs/licenses.md). Keep these files when sharing a model.
 
 Use a dedicated model environment. Downloading Data on CPU and training on
 Trainium have their own dependencies; neither is required for this first run.
@@ -122,7 +122,7 @@ work/model-env/bin/python model/run.py --example colorization --output work/colo
 
 Inspect color consistency, detail changes and motion; a successful run is not
 a guarantee of task correctness. These examples help inspect inputs and behavior. For the paper's full generation
-settings and judgments, see [paper experiments](../paper/README.md).
+settings and judgments, see [paper experiments](../experiments/README.md).
 To evaluate your own outputs, see the [evaluation guide](../benchmark/README.md).
 
 ## Select input and reference windows

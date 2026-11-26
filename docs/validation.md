@@ -6,7 +6,7 @@ task's checks against decoded media. Inspect the actual clips as well: a valid
 file structure does not establish that the requested task was solved.
 
 First create a small task using the [template tutorial](../pipelines/templates/README.md).
-Use Python 3.10+ and FFmpeg/ffprobe. From the repository root:
+Use Python 3.11+ and FFmpeg/ffprobe. From the repository root:
 
 ```bash
 python3 toolkit/run.py init-task --modality tv2v --output work/my-task
@@ -48,9 +48,8 @@ These CPU tests compare complete states across a process restart and verify
 sharded initialization. Device execution and full-size export/inference use the
 [Trainium walkthrough](../training/README.md); CPU checks do not replace that run.
 
-CI also runs these component and training tests on CPU, using Python 3.12 and
-the installed source package and training source. This needs no weights, cloud
-credentials or Judge API. The separate toolkit jobs cover Python 3.11 and 3.12.
+These component and training tests run on CPU and need no weights, cloud
+credentials or Judge API.
 
 For data and toolkit workflows:
 
@@ -58,7 +57,7 @@ For data and toolkit workflows:
 PYTHONPATH=toolkit python3 -B -m unittest discover -s toolkit/tests -v
 python3 -B -m unittest discover -s data/tests -v
 python3 -B -m unittest discover -s benchmark/tests -v
-python3 tools/test_selective_download.py -v
+python3 tools/test_inference_download.py -v
 python3 tools/test_fetch_final.py -v
 python3 data/catalog.py --output data/tasks.md --check
 ```

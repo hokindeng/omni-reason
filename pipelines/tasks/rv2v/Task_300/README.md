@@ -1,4 +1,4 @@
-# Visor egocentric entity mask and label overlay
+# VISOR egocentric entity mask and label overlay
 
 **“Overlay tracked entity masks and names on egocentric video.”**
 
@@ -101,4 +101,4 @@ This snapshot contains no standalone test module in the task's tests directory; 
 
 Upstream code identity is recorded in the [task registry](../../registry.json). The standalone export records its own file hashes and Git identity.
 
-Existing source and component terms remain applicable; see [component licenses](../../../../LICENSES.md).
+Existing source and component terms remain applicable; see [component licenses](../../../../docs/licenses.md).

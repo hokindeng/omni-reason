@@ -33,8 +33,9 @@ def sha256(path):
     return digest.hexdigest()
 
 
-def validate_case(case):
-    from omni_reason.media_plan import case_plan
+def validate_case(case, config=None):
+    """Reject a request before any model loads; config is model_index.json."""
+    from omni_reason.media_plan import WINDOW_KEYS, case_plan, check_capacity
     case_plan(case)
     if not isinstance(case.get('prompt'), str) or not case['prompt'].strip():
         raise ValueError('A nonempty instruction is required')
@@ -51,6 +52,8 @@ def validate_case(case):
     for filename in case['sources']+case.get('references', []):
         if not Path(filename).is_file():
             raise FileNotFoundError(filename)
+    check_capacity(frames, case['height'], case['width'], case['sources'], case.get('references', []),
+                   config, **{name: case[name] for name in WINDOW_KEYS if name in case})
 
 
 def make_cases(assets, work):
@@ -109,7 +112,7 @@ def prepare(assets, work, ids):
     vae = OmniReasonVAE.from_pretrained(str(assets/'vae'), torch_dtype=torch.bfloat16, local_files_only=True).eval().requires_grad_(False)
     config = json.loads((assets/'model_index.json').read_text())
     for case in cases:
-        validate_case(case)
+        validate_case(case, config)
         out = work/'prepared'/case['id']
         if out.exists():
             raise FileExistsError(out)

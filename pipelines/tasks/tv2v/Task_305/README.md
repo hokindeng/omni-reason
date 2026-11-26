@@ -1,4 +1,4 @@
-# Camera egomotion trajectory visualization (tv2v:Task_305)
+# Camera egomotion trajectory visualization
 
 **“Show camera egomotion as an accumulating top-down map with current position and heading.”**
 
@@ -56,7 +56,7 @@ python3 toolkit/run.py read-sample work/benchmark-transfer --task tv2v:Task_305
 
 The reader returns the resolved sample directory, instruction, metadata and file identities. It does not run this production pipeline.
 
-**Study or run the original implementation.** Use [the task-workspace exporter](../../configuration/README.md) to render source-location settings and make an independent checkout. This source version is `a4d881c06f59a86df9c18e8b02bafa6bcb00cd10`. Supply your local source data, annotations and identities described above before attempting generation.
+**Study or run the original implementation.** Use [the task-workspace exporter](../../configuration/README.md) to render source-location settings and make an independent checkout. Upstream revision (internal record): `a4d881c06f59a86df9c18e8b02bafa6bcb00cd10`. Supply your local source data, annotations and identities described above before attempting generation.
 
 Install the task's declared dependencies in a separate environment: [requirements-2026-09-14.lock.txt](requirements-2026-09-14.lock.txt), [requirements.txt](requirements.txt). Inspect the entry and renderer for external tools or teacher/simulator assets; Python packages alone do not provide those inputs.
 

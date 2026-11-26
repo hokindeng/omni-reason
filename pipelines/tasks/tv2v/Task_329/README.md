@@ -1,4 +1,4 @@
-# Sliding friction coefficient visualization (tv2v:Task_329)
+# Sliding friction coefficient visualization
 
 **“Visualize an object's speed, acceleration and friction level over its motion.”**
 
@@ -56,7 +56,7 @@ python3 toolkit/run.py read-sample work/benchmark-transfer --task tv2v:Task_329
 
 The reader returns the resolved sample directory, instruction, metadata and file identities. It does not run this production pipeline.
 
-**Study or run the original implementation.** Use [the task-workspace exporter](../../configuration/README.md) to render source-location settings and make an independent checkout. This source version is `46803bcd339c98166c225f2e8208fdb924d78087`. Supply your local source data, annotations and identities described above before attempting generation.
+**Study or run the original implementation.** Use [the task-workspace exporter](../../configuration/README.md) to render source-location settings and make an independent checkout. Upstream revision (internal record): `46803bcd339c98166c225f2e8208fdb924d78087`. Supply your local source data, annotations and identities described above before attempting generation.
 
 Install the task's declared dependencies in a separate environment: [requirements.lock.txt](requirements.lock.txt), [requirements.txt](requirements.txt). Inspect the entry and renderer for external tools or teacher/simulator assets; Python packages alone do not provide those inputs.
 

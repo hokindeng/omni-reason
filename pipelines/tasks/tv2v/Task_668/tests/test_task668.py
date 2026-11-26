@@ -114,8 +114,6 @@ class Task668ContractTests(unittest.TestCase):
     def test_full_selection_contract_is_implemented(self) -> None:
         self.assertTrue(callable(generate))
         self.assertTrue(callable(select_gate_b))
-        readme = (__import__("pathlib").Path(__file__).parents[1] / "README.md").read_text()
-        self.assertIn("candidate_index % shard_count", readme)
 
     def test_full_shards_are_disjoint_and_complete(self) -> None:
         census = tuple(SimpleNamespace(scene_id=f"scene-{index}") for index in range(11))

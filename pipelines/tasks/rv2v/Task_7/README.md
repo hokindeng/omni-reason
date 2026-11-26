@@ -59,7 +59,7 @@ The RefVideo-6M pipeline indexes style archive members, defines leakage-aware sp
 
 **Use existing data.** Follow the [Data guide](../../../../data/README.md) for selective Final samples or the [Benchmark guide](../../../../benchmark/README.md) for the fixed evaluation set.
 
-**Run or adapt the implementation.** Export a separate task workspace using the [configuration guide](../../configuration/README.md) with `--task rv2v:Task_7`. Its original location settings are `__OMNI_RV2V_BUCKET__`, `__OMNI_TV2V_BUCKET__`; provide them through the configuration file, without editing task logic. Check [optional source resources](../../../../docs/source-resources.md) for input inventories stored outside Git.
+**Run or adapt the implementation.** Export a separate task workspace using the [configuration guide](../../configuration/README.md) with `--task rv2v:Task_7`. Its original location settings are `__OMNI_RV2V_BUCKET__`, `__OMNI_TV2V_BUCKET__`; provide them through the configuration file, without editing task logic. To reproduce the frozen selection, set the TV2V bucket setting to `tv2v-data`: [eval/2026-09-03_gate-b-selection.json](eval/2026-09-03_gate-b-selection.json) records that bucket name, and the manifest check rejects any other value. Check [optional source resources](../../../../docs/source-resources.md) for input inventories stored outside Git.
 
 Use an isolated environment with [requirements.txt](requirements.txt) and the media tools required by the source. Original raw data, source/selection manifests and any task-specific model assets remain separate prerequisites. The entry is [scripts/generate.py](scripts/generate.py); from the exported task directory, inspect its options with:
 
@@ -102,4 +102,4 @@ Included checks: [tests/test_census.py](tests/test_census.py), [tests/test_media
 
 Upstream code identity is recorded in the [task registry](../../registry.json). The standalone export records its own file hashes and Git identity.
 
-Existing source and component terms remain applicable; see [component licenses](../../../../LICENSES.md).
+Existing source and component terms remain applicable; see [component licenses](../../../../docs/licenses.md).

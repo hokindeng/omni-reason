@@ -59,7 +59,7 @@ The Full materializer retains 2,500 frozen sample IDs and copies input/target by
 Use an isolated environment with the dependency files included with this task and the media tools required by the source. Original raw data, source/selection manifests and any task-specific model assets remain separate prerequisites. The entry is [scripts/generate_full.py](scripts/generate_full.py); from the exported task directory, inspect its options with:
 
 ```bash
-python scripts/generate_full.py --help
+PYTHONPATH=. python scripts/generate_full.py --help
 ```
 
 | Entry option | Role |
@@ -93,4 +93,4 @@ Included checks: [tests/test_full_producer.py](tests/test_full_producer.py), [te
 
 Upstream code identity is recorded in the [task registry](../../registry.json). The standalone export records its own file hashes and Git identity.
 
-Existing source and component terms remain applicable; see [component licenses](../../../../LICENSES.md).
+Existing source and component terms remain applicable; see [component licenses](../../../../docs/licenses.md).

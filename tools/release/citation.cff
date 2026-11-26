@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "If you use Omni-Reason, please cite the associated work."
+type: software
+title: "Omni-Reason: A General Video Model That Solves More Than 100 Computer Vision Tasks"
+version: 1.1.0
+repository-code: "https://github.com/hokindeng/omni-reason"
+authors:
+  - name: "Omni-Reason Team"

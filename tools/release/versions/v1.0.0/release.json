@@ -11,7 +11,7 @@
     "data": "data/README.md",
     "benchmark": "benchmark/README.md",
     "pipelines": "pipelines/README.md",
-    "paper": "paper/README.md"
+    "paper": "experiments/README.md"
   },
   "maintained_inputs": {
     "model_identity": "model/omni_reason/resources/weights.json",
@@ -21,8 +21,8 @@
     "source_terms": "data/sources.json",
     "task_implementations": "pipelines/tasks/registry.json",
     "benchmark_views": "benchmark/task-splits.json",
-    "paper_results": "paper/results/manifest.json",
-    "hardware_scaling": "paper/experiments/hardware-scaling/config.json"
+    "paper_results": "experiments/results/manifest.json",
+    "hardware_scaling": "experiments/setup/hardware-scaling/config.json"
   },
   "entry_points": {
     "data": "data/manifest.json",

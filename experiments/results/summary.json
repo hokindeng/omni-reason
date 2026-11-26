@@ -1,0 +1,30 @@
+{
+  "status": "PASS_OFFLINE_NUMERIC_AGGREGATION",
+  "full_models": 9,
+  "mini_models": 13,
+  "transfer_models": 2,
+  "omni_reason_1": {
+    "full": {
+      "tasks": 170,
+      "passed": 101
+    },
+    "mini": {
+      "samples": 141,
+      "passed": 84
+    },
+    "transfer": {
+      "tasks": 170,
+      "passed": 16
+    }
+  },
+  "raw_judgments": 38709,
+  "closed_mini_raw_judgments": 647,
+  "training_psnr_rows": 24374,
+  "external_scored_rows": 19480,
+  "limits": [
+    "Aggregation only; no inference/Judge/metric rerun",
+    "Source CIs retained, not bootstrap-recomputed",
+    "This command verifies numerical inputs, not media access or pixel-level scoring",
+    "Provider-transmitted bytes not proven by recorded source mappings"
+  ]
+}

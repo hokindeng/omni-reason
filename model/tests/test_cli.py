@@ -9,7 +9,7 @@ import subprocess
 import tempfile
 from types import SimpleNamespace
 import unittest
-from unittest.mock import patch
+from unittest.mock import Mock, patch
 
 from omni_reason import assets, cli
 
@@ -94,7 +94,7 @@ class ModelCLITests(unittest.TestCase):
                 assets.prepare_assets(root,[row],'a'*40)
                 fetch.assert_called_once()
                 (root/row['path']).write_bytes(b'corrupt!')
-                with self.assertRaisesRegex(ValueError,'SHA-256 mismatch'):
+                with self.assertRaisesRegex(ValueError,'SHA-256 mismatch: .*Delete .*shard.safetensors and rerun'):
                     assets.prepare_assets(root,[row],'a'*40)
                 fetch.assert_called_once()
 
@@ -147,7 +147,7 @@ class ModelCLITests(unittest.TestCase):
             with patch.object(assets, 'model_files', return_value=frozen):
                 self.assertEqual(set(assets.trained_model_files(root)), set(names))
                 (root/names[-1]).write_bytes(b'x'*files[names[-1]]['bytes'])
-                with self.assertRaisesRegex(ValueError, 'SHA-256 mismatch'):
+                with self.assertRaisesRegex(ValueError, 'SHA-256 mismatch: .*Export the checkpoint again'):
                     assets.trained_model_files(root)
                 receipt['files'][names[0]]['sha256'] = '0'*64
                 (root/'export.json').write_text(json.dumps(receipt))
@@ -170,13 +170,30 @@ class ModelCLITests(unittest.TestCase):
         with tempfile.TemporaryDirectory() as directory:
             root=Path(directory)
             args=['--assets',str(root/'assets'),'--output',str(root/'answer'),'--dry-run']
-            with contextlib.redirect_stdout(io.StringIO()),contextlib.redirect_stderr(io.StringIO()):
+            with contextlib.redirect_stdout(io.StringIO()),contextlib.redirect_stderr(io.StringIO()) as error, \
+                    patch.object(assets,'prepare_assets') as fetch:
                 self.assertEqual(cli.main(args),0)
                 self.assertEqual(list(root.iterdir()),[])
                 (root/'answer').mkdir()
                 sentinel=root/'answer/keep.txt';sentinel.write_text('keep')
-                self.assertEqual(cli.main(args),2)
+                self.assertEqual(cli.main(args),0)
+                self.assertEqual(cli.main(args[:-1]),2)
+                self.assertIn('Output already exists',error.getvalue())
                 self.assertEqual(sentinel.read_text(),'keep')
+                fetch.assert_not_called()
+
+    def test_download_failure_keeps_the_hub_error_text(self):
+        hub = SimpleNamespace(hf_hub_download=Mock(side_effect=OSError('401 Client Error: gated repository')))
+        with patch.dict(sys.modules, {'huggingface_hub': hub}):
+            with self.assertRaisesRegex(ValueError, 'HF download failed .*401 Client Error: gated repository') as caught:
+                assets.download_file('model_index.json', Path('/nonexistent'), 'a'*40)
+        self.assertIsInstance(caught.exception.__cause__, OSError)
+
+    def test_checkpoint_dry_run_reports_example_size_in_megabytes(self):
+        with tempfile.TemporaryDirectory() as directory, contextlib.redirect_stdout(io.StringIO()) as output:
+            root=Path(directory)
+            self.assertEqual(cli.main(['--checkpoint',str(root/'trained'),'--output',str(root/'answer'),'--dry-run']),0)
+        self.assertIn('Required assets: 1.6 MB',output.getvalue())
 
     def test_invalid_generation_settings_fail_before_downloading(self):
         for extra in [['--frames','24'],['--bucket','33','448'],['--steps','1'],['--cfg-scale','-1']]:

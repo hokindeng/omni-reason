@@ -41,10 +41,10 @@ def signature(path):
     return [s.st_dev, s.st_ino, s.st_size, s.st_mtime_ns, s.st_ctime_ns]
 
 
-def verify(path, item, cache):
+def verify(path, item, cache, remedy='Delete {path} and rerun to download the pinned file.'):
     before = signature(path)
     if before[2] != item['bytes']:
-        raise ValueError(f'Size mismatch: {path}. Restore the pinned asset before retrying.')
+        raise ValueError(f'Size mismatch: {path}. ' + remedy.format(path=path))
     entry = {'signature': before, 'sha256': item['sha256']}
     if cache.get(str(path)) == entry:
         return
@@ -53,7 +53,7 @@ def verify(path, item, cache):
         for block in iter(lambda: stream.read(8 << 20), b''):
             digest.update(block)
     if signature(path) != before or digest.hexdigest() != item['sha256']:
-        raise ValueError(f'SHA-256 mismatch: {path}. Restore the pinned asset before retrying.')
+        raise ValueError(f'SHA-256 mismatch: {path}. ' + remedy.format(path=path))
     cache[str(path)] = entry
 
 
@@ -70,10 +70,16 @@ def download_file(name, root, revision):
     except Exception as exc:
         raise ValueError('HF download failed (' + type(exc).__name__ + '). Check network, '
                          'disk space and access to ' + repository + '; retry the command. '
-                         'For restricted access, sign in with `hf auth login` first.') from None
+                         'For restricted access, sign in with `hf auth login` first. '
+                         'Details: ' + str(exc)) from exc
 
 
-def prepare_assets(root, rows, revision, offline=False, *, verification_cache=None):
+MISSING_HINT = ('Prepare the model with `python model/run.py --download-only --assets DIR` '
+                'or copy it from the S3 mirror described in model/README.md.')
+
+
+def prepare_assets(root, rows, revision, offline=False, *, verification_cache=None,
+                   missing_hint=MISSING_HINT):
     from .notices import install
     root = root.resolve()
     root.mkdir(parents=True, exist_ok=True)
@@ -92,7 +98,7 @@ def prepare_assets(root, rows, revision, offline=False, *, verification_cache=No
         path = within(root, item['path'])
         if not path.exists():
             if offline:
-                raise ValueError(f'Missing local asset: {item["path"]}. Run without --offline to download.')
+                raise ValueError(f'Missing local asset: {item["path"]}. {missing_hint}')
             print(f'[{i}/{len(rows)}] Download {item["path"]}', flush=True)
             download_file(item['path'], root, revision)
         print(f'[{i}/{len(rows)}] Verify {item["path"]}', flush=True)
@@ -136,6 +142,6 @@ def trained_model_files(root):
         path = root / name
         if name == weight or receipt.get('portable', True):
             path = within(root, name)
-        verify(path, item, cache)
+        verify(path, item, cache, 'Export the checkpoint again with training/run.py export.')
         resolved[name] = path
     return resolved

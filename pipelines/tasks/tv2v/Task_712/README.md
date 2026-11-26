@@ -1,4 +1,4 @@
-# Pvdd dynamic scene video denoising
+# PVDD dynamic scene video denoising
 
 **“Remove sensor noise from a dynamic scene without changing fine detail, geometry or motion.”**
 
@@ -101,4 +101,4 @@ collection. See [validation scope](../../../../docs/acceptance.md).
 
 Upstream code identity is recorded in the [task registry](../../registry.json). The standalone export records its own file hashes and Git identity.
 
-Existing source and component terms remain applicable; see [component licenses](../../../../LICENSES.md).
+Existing source and component terms remain applicable; see [component licenses](../../../../docs/licenses.md).

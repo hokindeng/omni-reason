@@ -7,11 +7,19 @@ name = "omni-reason-source"
 version = "1.1.0"
 description = "Model, data and benchmark source of Omni-Reason"
 readme = "README.md"
-license = {text = "Original contributions: Apache-2.0; inherited LTX components retain the LTX-2 Community License"}
+# Original contributions: Apache-2.0. Inherited LTX components keep the LTX-2
+# Community License; the Gemma text encoder keeps the Gemma Terms of Use.
+# See docs/licenses.md.
+license = "Apache-2.0 AND LicenseRef-LTX-2-Community AND LicenseRef-Gemma"
+license-files = [
+  "LICENSE", "docs/licenses.md", "toolkit/LICENSE", "toolkit/NOTICE",
+  "toolkit/THIRD_PARTY_NOTICES.md", "model/omni_reason/resources/licenses/*.txt",
+  "model/omni_reason/_vendor/NOTICE.md"
+]
 authors = [{name = "Omni-Reason Team"}]
 requires-python = ">=3.11"
-# Verified downloads come from the published client.
-dependencies = ["omni-reason>=1.1.0"]
+# The toolkit imports internals of the published client, so pin its minor version.
+dependencies = ["omni-reason~=1.1.0"]
 
 [project.optional-dependencies]
 tools = ["boto3>=1.34,<2"]
@@ -28,18 +36,40 @@ Documentation = "https://platform.omni-reason.com/docs"
 Model = "https://huggingface.co/Omni-Reason/Omni-Reason-1"
 Data = "https://platform.omni-reason.com/data"
 Benchmark = "https://platform.omni-reason.com/bench"
-Platform = "https://platform.omni-reason.com/docs"
+Platform = "https://platform.omni-reason.com/"
 
 [tool.setuptools]
 include-package-data = false
-license-files = [
-  "LICENSE", "toolkit/LICENSE", "toolkit/NOTICE", "toolkit/THIRD_PARTY_NOTICES.md",
-  "model/omni_reason/resources/licenses/*.txt", "model/omni_reason/_vendor/NOTICE.md"
+packages = [
+  "omni_data",
+  "omni_benchmark",
+  "omni_reason",
+  "omni_reason._vendor",
+  "omni_reason._vendor.ltx",
+  "omni_reason._vendor.ltx.guidance",
+  "omni_reason._vendor.ltx.loader",
+  "omni_reason._vendor.ltx.model",
+  "omni_reason._vendor.ltx.model.common",
+  "omni_reason._vendor.ltx.model.transformer",
+  "omni_reason._vendor.ltx.model.video_vae",
+  "omni_reason._vendor.ltx.text_encoders",
+  "omni_reason._vendor.ltx.text_encoders.gemma",
+  "omni_reason._vendor.ltx.text_encoders.gemma.encoders",
+  "omni_reason._vendor.reason",
+  "omni_reason._vendor.reason.data",
+  "omni_reason._vendor.reason.inference",
+  "omni_reason._vendor.reason.model",
+  "omni_reason._vendor.reason.model.transformer",
+  "omni_reason._vendor.reason.model.vae",
+  "omni_reason.neuron",
+  "omni_reason.parallel",
 ]
+package-dir = {omni_data = "toolkit/omni_data", omni_benchmark = "benchmark", omni_reason = "model/omni_reason"}
 
 [tool.setuptools.package-data]
 omni_benchmark = [
-  "task-splits.json", "indexes/*.json", "judge/instructions.txt",
+  "task-splits.json", "indexes/*.json", "indexes/*/*.json", "indexes/*/*.jsonl",
+  "judge/instructions.txt",
   "judge/plugins/core/src/videoeval_core/packs/task-cores.json"
 ]
 omni_reason = ["resources/*.json", "resources/licenses/*.txt", "_vendor/LICENSE-LTX", "_vendor/NOTICE.md"]

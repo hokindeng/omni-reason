@@ -1,4 +1,4 @@
-# Laia trajectory preserving clear to hard rain driving translation
+# LAIA trajectory preserving clear to hard rain driving translation
 
 **“Change a clear-weather driving video into the corresponding heavy-rain scene.”**
 
@@ -109,4 +109,4 @@ Task checks are available in [tests/test_contract.py](tests/test_contract.py).
 
 Upstream code identity is recorded in the [task registry](../../registry.json). The standalone export records its own file hashes and Git identity.
 
-Existing source and component terms remain applicable; see [component licenses](../../../../LICENSES.md).
+Existing source and component terms remain applicable; see [component licenses](../../../../docs/licenses.md).

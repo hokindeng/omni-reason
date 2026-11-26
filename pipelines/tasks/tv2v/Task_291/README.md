@@ -1,4 +1,4 @@
-# Face tracking overlay (tv2v:Task_291)
+# Face tracking overlay
 
 **“Follow a person's face with a green tracking rectangle while preserving identity, speech motion and background.”**
 
@@ -58,7 +58,7 @@ python3 toolkit/run.py read-sample work/benchmark-mini --task tv2v:Task_291
 
 The reader returns the resolved sample directory, instruction, metadata and file identities. It does not run this production pipeline.
 
-**Study or run the original implementation.** Use [the task-workspace exporter](../../configuration/README.md) to render source-location settings and make an independent checkout. This source version is `f655029c80264f01504e054d966ade0bec229de9`. Supply your local source data, annotations and identities described above before attempting generation.
+**Study or run the original implementation.** Use [the task-workspace exporter](../../configuration/README.md) to render source-location settings and make an independent checkout. Upstream revision (internal record): `f655029c80264f01504e054d966ade0bec229de9`. Supply your local source data, annotations and identities described above before attempting generation.
 
 Install the task's declared dependencies in a separate environment: [requirements.txt](requirements.txt). Inspect the entry and renderer for external tools or teacher/simulator assets; Python packages alone do not provide those inputs.
 

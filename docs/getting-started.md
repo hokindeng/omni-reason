@@ -4,9 +4,9 @@ Choose your workflow on the [project homepage](../README.md), then prepare the
 checkout once. Each module guide supplies its own complete usage sequence.
 
 For installed commands that work outside a checkout, use the
-[terminal installation guide](cli.md). The `omni-reason` package includes the
-hosted client and Model, Data and Benchmark commands. Prepare accelerator
-environments separately.
+[terminal installation guide](cli.md). The `omni-reason` package is the hosted
+client only: Platform generation and Data and Benchmark downloads. It contains
+no model code. Prepare accelerator environments separately.
 The source workflow below remains useful for modifying methods and running
 training, data construction or paper experiments.
 
@@ -40,12 +40,13 @@ code or guides. Use the instructions included with the selected source revision.
   inference environment, fixed HF assets and a first answer.
 - **Training:** follow [training setup](../training/README.md) for GPU data
   encoding, the Trainium container and a complete fine-tuning run.
-- **Data and Benchmark:** follow [access setup](access.md) for the granted S3
-  profile, Python and media tools.
+- **Data and Benchmark:** request access on Platform, then follow
+  [access setup](access.md) to sign in with `omni-reason login` and install
+  Python and media tools. No AWS account is needed.
 - **New task data:** follow [templates](../pipelines/templates/README.md).
   The CPU teaching example generates its own inputs and needs no hosted data.
-- **Paper numbers:** follow [reproduction](../paper/results/README.md).
-  CPU Python and boto3 are enough; an existing numerical archive also works offline.
+- **Paper numbers:** follow [reproduction](../experiments/results/README.md).
+  CPU Python is enough; the numerical inputs ship with this repository.
 
 From here, stay in the selected guide through its expected output and checks.
 Install the Judge environment only when you intend to run new evaluations.

@@ -1,4 +1,4 @@
-# Tcow occlusion state completion
+# TCOW occlusion state completion
 
 **“Continue a moving or lifting cup sequence while preserving the known small object's state.”**
 
@@ -98,4 +98,4 @@ Task checks are available in [eval/test_semantics.py](eval/test_semantics.py).
 
 Upstream code identity is recorded in the [task registry](../../registry.json). The standalone export records its own file hashes and Git identity.
 
-Existing source and component terms remain applicable; see [component licenses](../../../../LICENSES.md).
+Existing source and component terms remain applicable; see [component licenses](../../../../docs/licenses.md).

@@ -1,4 +1,4 @@
-# Reference guided dexycb grasp cross view translation
+# Reference guided DexYCB grasp cross view translation
 
 **“Reproduce a hand-object grasp from the camera viewpoint shown in the reference.”**
 
@@ -89,4 +89,4 @@ Included checks: [tests/test_frozen_contract.py](tests/test_frozen_contract.py).
 
 Upstream code identity is recorded in the [task registry](../../registry.json). The standalone export records its own file hashes and Git identity.
 
-Existing source and component terms remain applicable; see [component licenses](../../../../LICENSES.md).
+Existing source and component terms remain applicable; see [component licenses](../../../../docs/licenses.md).

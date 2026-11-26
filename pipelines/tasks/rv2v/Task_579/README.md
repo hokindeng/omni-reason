@@ -1,4 +1,4 @@
-# Rgb with first frame object reference to publisher mask overlay
+# RGB with first frame object reference to publisher mask overlay
 
 **“Propagate the region highlighted in the first-frame reference through the video.”**
 
@@ -95,4 +95,4 @@ Included checks: [tests/test_census.py](tests/test_census.py), [tests/test_inges
 
 Upstream code identity is recorded in the [task registry](../../registry.json). The standalone export records its own file hashes and Git identity.
 
-Existing source and component terms remain applicable; see [component licenses](../../../../LICENSES.md).
+Existing source and component terms remain applicable; see [component licenses](../../../../docs/licenses.md).

@@ -16,7 +16,7 @@ Input datasets, annotations and model assets are separate from the code.
 
 ## Export a task
 
-Run from the repository root with Python 3.10+ and Git.
+Run from the repository root with Python 3.11+ and Git.
 First inspect only the settings required by your selected task:
 
 ```bash
@@ -37,16 +37,17 @@ python3 pipelines/tasks/export.py --task tv2v:Task_119 \
   --settings work/task-settings.json --output work/task-119
 ```
 
-`work/task-119/` contains the task's **README, source, dependencies and checks
-directly at its root**. Follow that README to install dependencies and provide
-inputs. Export verifies hashes and applies explicit settings; it does not
-acquire data, install dependencies or execute generation. For tasks reporting
-no settings, omit `--settings`.
+The task's **README, source, dependencies and checks** are in
+`work/task-119/pipelines/tv2v/Task_119/`; run its commands from that folder.
+The checkout root `work/task-119/` holds `SOURCE.json` and, where task code
+expects them, shared `reference/` or `audit/` contracts. Follow the task README
+to install dependencies and provide inputs. Export verifies hashes and applies
+explicit settings; it does not acquire data, install dependencies or execute
+generation. For tasks reporting no settings, omit `--settings`.
 
 The exported `SOURCE.json` records upstream identity and delivered/configured
-file hashes. Its new Git commit identifies the exported code. Some original
-checks need the included `reference/` or `audit/` contracts, which the exporter
-makes available without the original monorepo.
+file hashes. Its new Git commit identifies the exported code. The shared
+contracts let original checks run without the original monorepo.
 
 ## Inputs and environments
 
@@ -64,4 +65,4 @@ modes. Task 119 exposes whole-scene and Carla-window generation in one implement
 
 For new tasks without the original input requirements, use the
 [templates](../templates/README.md). Source and component terms remain in
-[LICENSES.md](../../LICENSES.md).
+[component licenses](../../docs/licenses.md).

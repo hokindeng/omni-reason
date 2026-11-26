@@ -62,7 +62,7 @@ A compact daily census expands into stable windows that do not cross midnight. T
 Use an isolated environment with [requirements.txt](requirements.txt) and the media tools required by the source. Original raw data, source/selection manifests and any task-specific model assets remain separate prerequisites. The entry is [src/pipeline/pipeline.py](src/pipeline/pipeline.py); from the exported task directory, inspect its options with:
 
 ```bash
-python src/pipeline/pipeline.py --help
+python -m src.pipeline.pipeline --help
 ```
 
 | Entry option | Role |
@@ -95,4 +95,4 @@ Included checks: [tests/test_population.py](tests/test_population.py), [tests/te
 
 Upstream code identity is recorded in the [task registry](../../registry.json). The standalone export records its own file hashes and Git identity.
 
-Existing source and component terms remain applicable; see [component licenses](../../../../LICENSES.md).
+Existing source and component terms remain applicable; see [component licenses](../../../../docs/licenses.md).

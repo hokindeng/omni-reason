@@ -28,6 +28,8 @@ def credits(manifest, zh=False):
          choose('## Selected examples','## 逐项视频来源'), '',
          choose('| Example | Source credit | Recorded source terms |','| 展示案例 | 原始来源署名 | 记录的来源条款 |'),
          '| --- | --- | --- |']
+    note=choose('Rows name each clip by its MP4 file in [`showcase/`](showcase/). Pages show the same clip as `-light`/`-dark` WebP or WebM animations, with `-poster.png` stills.',
+                '表中以 [`showcase/`](showcase/) 中的 MP4 文件命名各片段；页面以 `-light`/`-dark` 的 WebP 或 WebM 动画及 `-poster.png` 静帧呈现同一片段。')
     examples=manifest['examples']+manifest['reel'].get('selections',[])
     for row in examples:
         sid=row['source_id'];src=catalog[sid]
@@ -39,7 +41,7 @@ def credits(manifest, zh=False):
         elif src['scope_limited_or_mixed']:
             terms+=choose('; additional source-specific conditions','；另有来源范围条件')
         out.append(f"| {row['title'][lang]} (`{row['output']['file']}`) | {source} | [{terms}]({source_page}#{sid.lower()}) |")
-    out+=['',choose('## Conditions that travel with the media','## 使用这些素材时保留的条件'), '',
+    out+=['',note,'',choose('## Conditions that travel with the media','## 使用这些素材时保留的条件'), '',
         choose('- DROID: credit Alexander Khazatsky et al. and the DROID contributors. SANPO-Synthetic: credit the SANPO contributors, Google Research and Parallel Domain. Their selected dataset media use [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/): keep attribution, a license link and a description of changes.',
                '- DROID：署名 Alexander Khazatsky 等作者与 DROID 贡献者。SANPO-Synthetic：署名 SANPO 贡献者、Google Research 和 Parallel Domain。所选数据媒体采用 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)；保留署名、许可链接并说明改动。'),
         choose('- Big Buck Bunny: (c) copyright 2008, Blender Foundation / www.bigbuckbunny.org. The selected film excerpt uses [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/); see the [film source](https://peach.blender.org/about/). Changes include simulated rain, grayscale conversion, first-frame reference extraction and model processing. This film-specific license does not cover every source in the broader Blender collection.',
@@ -47,8 +49,8 @@ def credits(manifest, zh=False):
         choose('- Circuit, laser and paper-folding scenes are procedurally generated project material. Their sample identities are recorded below.',
                '- 电路、激光与折纸场景为项目程序生成的原创素材；下方记录具体样本身份。'), '',
         choose('## Derived images, inputs and composites','## 派生图片、运行输入与合成展示'), '',
-        choose('- The dataset frame strips use DROID Task 264 and RV Task 251. Their targets are supervision, not generated model answers. The cross-view reference is the task-declared first frame from the target camera.',
-               '- 数据帧条使用 DROID Task 264 和 RV Task 251。目标是监督数据，不是模型输出；跨视角任务的参考是任务声明的目标相机首帧。'),
+        choose('- The dataset frame strips use `tv2v:Task_264` (DROID) and `rv2v:Task_251`. Their targets are supervision, not generated model answers. The cross-view reference is the task-declared first frame from the target camera.',
+               '- 数据帧条使用 `tv2v:Task_264`（DROID）和 `rv2v:Task_251`。目标是监督数据，不是模型输出；跨视角任务的参考是任务声明的目标相机首帧。'),
         choose('- The robot tutorial input is `examples/robot/input.mp4`. The custom film tutorial uses `examples/colorization-bbb/input.mp4` and `reference.png`: grayscale footage and its RGB first frame. It is a separate demonstration, not an official Benchmark sample or score.',
                '- 机器人入门输入为 `examples/robot/input.mp4`。自定义影片示例使用 `examples/colorization-bbb/input.mp4` 和 `reference.png`，分别为灰度视频和彩色首帧。这是独立演示，不是正式 Benchmark 样本或分数。'),
         choose('- The overview combines DROID and Big Buck Bunny frames with project-authored layout. The tour has its own selected cases in the shared manifest; tutorial inputs remain unchanged. All constituent source conditions remain.',
@@ -58,11 +60,13 @@ def credits(manifest, zh=False):
         choose('Presentation changes include frame extraction, resizing, padding, labels and comparison layouts. Runtime examples use the documented temporal resampling and center crop; generated answers are labeled separately from dataset targets. The tour emphasizes the recorded answer while keeping its input visible. These edits do not imply source-author endorsement.',
                '展示加工包含抽帧、缩放、留边、标签与对比排版。运行示例使用文档说明的时间重采样与居中裁剪；模型输出与数据目标分开标注。导览放大已有答案，同时保留对应输入。这些处理不代表原作者背书。'), '',
         choose('## Exact selected inputs','## 具体原片与样本'), '']
-    seen=set()
+    by_task={}
     for row in examples:
-        if row['source_sample_id'] in seen:continue
-        seen.add(row['source_sample_id'])
-        out += [f"### {row['task_key']}",'',f"`{row['source_sample_id']}`", '',row['upstream_sample'],'']
+        samples=by_task.setdefault(row['task_key'],{})
+        samples.setdefault(row['source_sample_id'],row['upstream_sample'])
+    for task,samples in by_task.items():
+        out += [f"### {task}",'']
+        for sample,upstream in samples.items():out += [f"`{sample}`", '',upstream,'']
     out += [choose('File hashes and transformations are recorded in the [showcase manifest](showcase/manifest.json), [frame-strip provenance](examples/sources.json) and [CUDA example provenance](examples/cuda-sources.json).',
                    '视频、源文件校验值与展示变换维护在唯一素材清单中。本页与英文署名页由同一组样本身份和来源目录生成。'), '']
     return '\n'.join(out)
@@ -156,7 +160,7 @@ button span{display:block;color:var(--muted);font-size:12px}button:hover{border-
 @media(max-width:720px){main{padding:24px 16px 50px}.choices{grid-template-columns:repeat(2,1fr)}.caption{padding:16px}nav{gap:15px;margin-bottom:28px}}
 </style>
 <main>
-<nav><a href="README.md">中文首页</a><a href="model/README.md">运行模型</a><a href="data/README.md">数据说明</a><a href="paper/README.md">论文成果</a></nav>
+<nav><a href="README.md">中文首页</a><a href="model/README.md">运行模型</a><a href="data/README.md">数据说明</a><a href="experiments/README.md">论文成果</a></nav>
 <div class="eyebrow">OMNI-REASON / VIDEO EXAMPLES</div>
 <h1>看视频，理解模型做了什么。</h1>
 <p class="intro">同一个模型，跟随不同指令处理视觉任务。先看 __TOUR_COUNT__ 个任务的短导览，再选择单项案例；输入和答案直接对比，不需要先读论文。</p>
@@ -166,7 +170,7 @@ button span{display:block;color:var(--muted);font-size:12px}button:hover{border-
 <p class="fine" id="identity"></p>
 <details><summary>查看完整原始指令</summary><pre id="instruction"></pre></details>
 <p class="fine">数据目标、论文已有输出和当前 CUDA 运行示例分别标明。动作预测与折纸续写先完整播放观察片段，再展示模型延续；此时小窗保留输入末帧。二者不是同一时刻。视频仅添加标签、等比例缩放与留边，未修补模型内容。</p>
-<p class="fine">这是由唯一素材清单生成的中文审阅页。正文反馈仍写回<a href="README.md">中文首页</a>或相应模块；完整能力评测见<a href="paper/results/tables.md">结果表</a>。</p>
+<p class="fine">这是由唯一素材清单生成的中文审阅页。正文反馈仍写回<a href="README.md">中文首页</a>或相应模块；完整能力评测见<a href="experiments/results/tables.md">结果表</a>。</p>
 </main>
 <script>
 const items='''+data+''';
@@ -185,7 +189,7 @@ window.addEventListener('hashchange',()=>select(location.hash.slice(1)));matchMe
 def generated(review_root=None):
     manifest=load();rows={r['id']:r for r in manifest['examples']};outputs={}
     review=Path(review_root) if review_root else None
-    names=['README.md','model/README.md','data/README.md','benchmark/README.md','paper/README.md']
+    names=['README.md','model/README.md','data/README.md','benchmark/README.md','experiments/README.md']
     pages=[ROOT/name for name in names]
     if review:pages += [review/name for name in names]
     for page in pages:
@@ -227,7 +231,7 @@ def generated(review_root=None):
             'Input appears first, the instruction types quickly, then the complete recorded answer plays at its original speed. The homepage tour gives the answer more space. These short editorial introductions do not represent inference latency. Full instructions and technical settings remain in the manifest; reference images stay static.\n',
             'Transparent images and animations follow the page theme. The homepage tour and module examples loop. GitHub reduced-motion preferences receive a still image; select an animation to open its video. HF embeds muted looping videos with playback controls and an MP4 source fallback. MP4 downloads have a fixed canvas.\n',
             'Paper and data comparisons preserve aspect ratio. The short runtime examples match the documented first-window resampling and crop. Action prediction and paper unfolding play the complete observed input first, then reveal the continuation while holding the input end frame. No model content is repaired.\n',
-            'See the [complete results](../../paper/results/tables.md) and [recorded-output guide](../../paper/inference/README.md) for coverage and original downloads.\n']
+            'See the [complete results](../../experiments/results/tables.md) and [recorded-output guide](../../experiments/inference/README.md) for coverage and original downloads.\n']
     outputs[MEDIA/'README.md']='\n'.join(guide)
     return outputs
 

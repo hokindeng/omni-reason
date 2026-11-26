@@ -1,4 +1,4 @@
-# Synthetic human rgb to publisher 2d pose projection overlay
+# Synthetic human RGB to publisher 2D pose projection overlay
 
 **“Overlay the person's projected whole-body pose, including occluded joints, on the original video.”**
 
@@ -99,4 +99,4 @@ collection. See [validation scope](../../../../docs/acceptance.md).
 
 Upstream code identity is recorded in the [task registry](../../registry.json). The standalone export records its own file hashes and Git identity.
 
-Existing source and component terms remain applicable; see [component licenses](../../../../LICENSES.md).
+Existing source and component terms remain applicable; see [component licenses](../../../../docs/licenses.md).

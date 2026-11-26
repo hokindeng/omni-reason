@@ -1,4 +1,4 @@
-# Buoyancy float sink prediction data-generator (tv2v:Task_408)
+# Buoyancy float sink prediction
 
 **“Predict an object's buoyancy, displaced liquid rise and settling ripples from the density legend.”**
 
@@ -56,7 +56,7 @@ python3 toolkit/run.py read-sample work/benchmark-mini --task tv2v:Task_408
 
 The reader returns the resolved sample directory, instruction, metadata and file identities. It does not run this production pipeline.
 
-**Study or run the original implementation.** Use [the task-workspace exporter](../../configuration/README.md) to render source-location settings and make an independent checkout. This source version is `a719ced6c3e7f1eb3ebcdd663bb8653d5ea98e03`. Supply your local source data, annotations and identities described above before attempting generation.
+**Study or run the original implementation.** Use [the task-workspace exporter](../../configuration/README.md) to render source-location settings and make an independent checkout. Upstream revision (internal record): `a719ced6c3e7f1eb3ebcdd663bb8653d5ea98e03`. Supply your local source data, annotations and identities described above before attempting generation.
 
 Install the task's declared dependencies in a separate environment: [requirements.lock.txt](requirements.lock.txt), [requirements.txt](requirements.txt). Inspect the entry and renderer for external tools or teacher/simulator assets; Python packages alone do not provide those inputs.
 

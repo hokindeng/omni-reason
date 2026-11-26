@@ -1,4 +1,4 @@
-# Av2 multiview rgb and map to synchronized 3d scene bev
+# AV2 multiview RGB and map to synchronized 3D scene BEV
 
 **“Convert synchronized seven-camera driving video into a semantic bird's-eye-view trajectory video.”**
 
@@ -96,4 +96,4 @@ Included checks: [tests/test_pipeline.py](tests/test_pipeline.py). Their scope i
 
 Upstream code identity is recorded in the [task registry](../../registry.json). The standalone export records its own file hashes and Git identity.
 
-Existing source and component terms remain applicable; see [component licenses](../../../../LICENSES.md).
+Existing source and component terms remain applicable; see [component licenses](../../../../docs/licenses.md).

@@ -1,4 +1,4 @@
-# Synthetic rgb to metric depth video
+# Synthetic RGB to metric depth video
 
 **“Convert RGB video to a stable near-dark/far-bright metric optical-axis depth representation.”**
 
@@ -109,4 +109,4 @@ Task checks are available in [tests/test_contract.py](tests/test_contract.py).
 
 Upstream code identity is recorded in the [task registry](../../registry.json). The standalone export records its own file hashes and Git identity.
 
-Existing source and component terms remain applicable; see [component licenses](../../../../LICENSES.md).
+Existing source and component terms remain applicable; see [component licenses](../../../../docs/licenses.md).

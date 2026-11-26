@@ -2,7 +2,9 @@
 import copy
 import hashlib
 import io
+import json
 from pathlib import Path
+import subprocess
 import tempfile
 import unittest
 
@@ -70,5 +72,29 @@ class ReleaseTests(unittest.TestCase):
             with self.assertRaises(ValueError):download(folder,[row],Opener(b'bad'))
             self.assertFalse((Path(folder)/'payload').exists())
             self.assertTrue((Path(folder)/'payload.partial').exists())
+
+ROOT=Path(__file__).resolve().parents[1]
+MANIFEST='tools/release/metadata/delivery-files.jsonl'
+
+class DeliveryManifestTests(unittest.TestCase):
+    """The delivery manifest lists exactly the tracked files plus optional source resources."""
+    def test_rows_match_tracked_and_optional_files(self):
+        try:tracked=subprocess.run(['git','-C',str(ROOT),'ls-files','-z'],capture_output=True,check=True).stdout.decode().split('\0')
+        except (OSError,subprocess.CalledProcessError):self.skipTest('not a Git checkout')
+        tracked={p for p in tracked if p}
+        optional={r['path']:r for r in json.loads((ROOT/'tools/release/source-resources.json').read_text())['files']}
+        rows=[json.loads(line) for line in (ROOT/MANIFEST).read_text().splitlines() if line.strip()]
+        listed=[r['path'] for r in rows]
+        self.assertEqual(len(listed),len(set(listed)),'duplicate manifest paths')
+        expected=(tracked|set(optional))-{MANIFEST}
+        self.assertEqual(sorted(set(listed)-expected),[],'manifest rows without a tracked or optional file')
+        self.assertEqual(sorted(expected-set(listed)),[],'tracked or optional files missing from the manifest')
+        for row in rows:
+            path=ROOT/row['path']
+            if row['path'] in optional and row['path'] not in tracked:
+                self.assertEqual((row['bytes'],row['sha256']),(optional[row['path']]['bytes'],optional[row['path']]['sha256']),row['path'])
+            elif not path.is_symlink():
+                data=path.read_bytes()
+                self.assertEqual((row['bytes'],row['sha256']),(len(data),hashlib.sha256(data).hexdigest()),row['path'])
 
 if __name__=='__main__':unittest.main()

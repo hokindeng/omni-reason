@@ -4,7 +4,7 @@
 
 User-facing indexes live with their modules: [data](../../../data/README.md),
 [benchmark](../../../benchmark/README.md), [pipelines](../../../pipelines/README.md)
-and [paper experiments](../../../paper/README.md).
+and [experiments](../../../experiments/README.md).
 
 | Index | Contents |
 | --- | --- |

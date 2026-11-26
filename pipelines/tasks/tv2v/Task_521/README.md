@@ -1,4 +1,4 @@
-# Synthetic physics rgb to metric depth video
+# Synthetic physics RGB to metric depth video
 
 **“Convert RGB video to an aligned depth visualization with a fixed metric scale and color mapping.”**
 
@@ -108,4 +108,4 @@ collection. See [validation scope](../../../../docs/acceptance.md).
 
 Upstream code identity is recorded in the [task registry](../../registry.json). The standalone export records its own file hashes and Git identity.
 
-Existing source and component terms remain applicable; see [component licenses](../../../../LICENSES.md).
+Existing source and component terms remain applicable; see [component licenses](../../../../docs/licenses.md).

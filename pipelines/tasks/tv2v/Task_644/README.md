@@ -1,4 +1,4 @@
-# Rgb to diffuse albedo video
+# RGB to diffuse albedo video
 
 **“Separate surface reflectance from lighting to recover temporally consistent diffuse albedo.”**
 
@@ -107,4 +107,4 @@ collection. See [validation scope](../../../../docs/acceptance.md).
 
 Upstream code identity is recorded in the [task registry](../../registry.json). The standalone export records its own file hashes and Git identity.
 
-Existing source and component terms remain applicable; see [component licenses](../../../../LICENSES.md).
+Existing source and component terms remain applicable; see [component licenses](../../../../docs/licenses.md).
