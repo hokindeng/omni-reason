@@ -57,7 +57,7 @@ For data and toolkit workflows:
 PYTHONPATH=toolkit python3 -B -m unittest discover -s toolkit/tests -v
 python3 -B -m unittest discover -s data/tests -v
 python3 -B -m unittest discover -s benchmark/tests -v
-python3 tools/test_selective_download.py -v
+python3 tools/test_inference_download.py -v
 python3 tools/test_fetch_final.py -v
 python3 data/catalog.py --output data/tasks.md --check
 ```
