@@ -1,4 +1,3 @@
-{"bytes": 55, "path": ".agents/skills/build-omni-reason-task", "sha256": "9a9591269ef58926d469d1330d0569e8567871cc53831245257afb5077535b2a", "target": "../../pipelines/templates/skills/build-omni-reason-task", "type": "symlink"}
 {"bytes": 565, "path": ".github/ISSUE_TEMPLATE/bug-report.yml", "sha256": "ac114c4a6d0e964d0800793b64ebf8c84aa7468114dcd40f1d38144b2c4f7d3e"}
 {"bytes": 1122, "path": ".github/ISSUE_TEMPLATE/data-access.yml", "sha256": "e07b155eb12b7f28d381944b1106f55befbd0cb752b60ca07a669ce53d186179"}
 {"bytes": 3354, "path": ".github/workflows/toolkit.yml", "sha256": "d01694a21e464c0a8e98ac40ea3e5a4c4f4adc41e30f53bf19277e9f5ff7b272"}
