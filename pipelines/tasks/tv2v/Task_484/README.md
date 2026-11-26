@@ -1,4 +1,4 @@
-# Accelerated cardiac cine mri reconstruction
+# Accelerated cardiac cine MRI reconstruction
 
 **“Reconstruct cardiac cine MRI from an undersampled acquisition while preserving anatomy and dynamics.”**
 

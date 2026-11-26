@@ -1,4 +1,4 @@
-# Reassemble cross view translation (tv2v:Task_250)
+# Reassemble cross view translation
 
 **“Translate an external robot-assembly view into the synchronized hand-camera view of the same interval.”**
 

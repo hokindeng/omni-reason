@@ -1,4 +1,4 @@
-# Agibot goal image conditioned short horizon rollout
+# AgiBot goal image conditioned short horizon rollout
 
 **“Continue a robot's grasping or transport action toward the referenced goal state.”**
 

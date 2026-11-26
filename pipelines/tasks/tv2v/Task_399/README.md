@@ -1,4 +1,4 @@
-# Shot transition boundary annotation video generation data-generator (tv2v:Task_399)
+# Shot transition boundary annotation video generation
 
 **“Detect and annotate all shot transitions with readable temporal labels.”**
 

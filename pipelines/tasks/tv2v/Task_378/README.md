@@ -1,4 +1,4 @@
-# Bounded compression degradation video restoration (tv2v:Task_378)
+# Bounded compression degradation video restoration
 
 **“Restore a clean clip from bounded H.264 compression degradation.”**
 

@@ -1,4 +1,4 @@
-# Fluid vorticity field visualization (tv2v:Task_245)
+# Fluid vorticity field visualization
 
 **“Convert velocity-field slices into aligned vorticity magnitude and direction visualizations.”**
 

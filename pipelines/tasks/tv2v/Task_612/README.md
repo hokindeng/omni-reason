@@ -1,4 +1,4 @@
-# Mri to radiotherapy ct synthesis
+# MRI to radiotherapy CT synthesis
 
 **“Translate aligned axial MR slices into the corresponding radiotherapy CT appearance sequence.”**
 

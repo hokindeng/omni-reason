@@ -1,4 +1,4 @@
-# Perceptual video quality score visualization (tv2v:Task_398)
+# Perceptual video quality score visualization
 
 **“Estimate perceptual video quality and display a 0–100 score and matching gauge.”**
 

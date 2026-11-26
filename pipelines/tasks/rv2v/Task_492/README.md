@@ -1,4 +1,4 @@
-# Synthetic rgb to long term point track visualization
+# Synthetic RGB to long term point track visualization
 
 **“Track sixteen referenced points across multiple subjects and draw short, visibility-aware colored trails.”**
 

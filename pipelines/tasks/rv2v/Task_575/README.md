@@ -1,4 +1,4 @@
-# Vipseg temporally consistent video panoptic segmentation
+# VIPSeg temporally consistent video panoptic segmentation
 
 **“Produce temporally consistent panoptic segmentation using the supplied object and background references.”**
 

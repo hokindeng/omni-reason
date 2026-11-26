@@ -1,4 +1,4 @@
-# Time to collision risk visualization (tv2v:Task_438)
+# Time to collision risk visualization
 
 **“Visualize collision risk for vehicles and pedestrians with synchronized 3D annotations.”**
 

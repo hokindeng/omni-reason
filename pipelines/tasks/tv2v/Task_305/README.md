@@ -1,4 +1,4 @@
-# Camera egomotion trajectory visualization (tv2v:Task_305)
+# Camera egomotion trajectory visualization
 
 **“Show camera egomotion as an accumulating top-down map with current position and heading.”**
 

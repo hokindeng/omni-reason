@@ -1,4 +1,4 @@
-# Causal video question answer visualization (tv2v:Task_311)
+# Causal video question answer visualization
 
 **“Answer a question about video actions, reactions or intentions in a readable bottom banner.”**
 

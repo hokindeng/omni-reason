@@ -1,4 +1,4 @@
-# Locomotion rgb history to immediate future video
+# Locomotion RGB history to immediate future video
 
 **“Continue the same locomotion episode with the immediately following motion segment.”**
 

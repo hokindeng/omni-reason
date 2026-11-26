@@ -1,4 +1,4 @@
-# Robot rgb to publisher depth video
+# Robot RGB to publisher depth video
 
 **“Convert robot RGB video to a synchronized grayscale relative-depth appearance video.”**
 

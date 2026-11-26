@@ -1,4 +1,4 @@
-# Finevideo rgb to grayscale video conversion
+# FineVideo RGB to grayscale video conversion
 
 **“Convert an entire RGB video to grayscale while preserving its scene, motion and temporal structure.”**
 

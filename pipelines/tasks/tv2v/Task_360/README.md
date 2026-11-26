@@ -1,4 +1,4 @@
-# Satellite building lifecycle tracking (tv2v:Task_360)
+# Satellite building lifecycle tracking
 
 **“Track building construction and demolition over monthly satellite observations.”**
 

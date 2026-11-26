@@ -1,4 +1,4 @@
-# Robust moving foreground segmentation (tv2v:Task_395)
+# Robust moving foreground segmentation
 
 **“Segment persistent moving foreground objects with a green overlay.”**
 

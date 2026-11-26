@@ -1,4 +1,4 @@
-# Video-delighting-material-recovery (tv2v:Task_327)
+# Video delighting and material recovery
 
 **“Recover diffuse surface reflectance from a lit scene while retaining its material colors.”**
 

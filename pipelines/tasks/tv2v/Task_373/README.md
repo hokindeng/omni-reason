@@ -1,4 +1,4 @@
-# Synchronized multiview pinhole to robot fisheye video synthesis (tv2v:Task_373)
+# Synchronized multiview pinhole to robot fisheye video synthesis
 
 **“Translate a front pinhole-camera video into the synchronized fisheye view.”**
 

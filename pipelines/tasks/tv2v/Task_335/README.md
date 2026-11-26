@@ -1,4 +1,4 @@
-# Tone mapped hdr to rich color short exposure rendering (tv2v:Task_335)
+# Tone mapped HDR to rich color short exposure rendering
 
 **“Render an HDR scene with richer color, stronger contrast and controlled highlights.”**
 

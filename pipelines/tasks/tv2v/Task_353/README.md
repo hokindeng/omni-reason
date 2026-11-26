@@ -1,4 +1,4 @@
-# Domino chain trigger order reconstruction (tv2v:Task_353)
+# Domino chain trigger order reconstruction
 
 **“Number the first-trigger order of objects in a chain reaction.”**
 

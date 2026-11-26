@@ -1,4 +1,4 @@
-# Vehicle motion state annotation (tv2v:Task_252)
+# Vehicle motion state annotation
 
 **“Annotate nearby vehicles with tracking boxes, moving/stationary states and speed labels.”**
 

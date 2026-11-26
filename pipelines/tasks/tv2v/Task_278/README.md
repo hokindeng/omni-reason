@@ -1,4 +1,4 @@
-# Action-conditioned gameplay stutter repair (tv2v:Task_278)
+# Action-conditioned gameplay stutter repair
 
 **“Repair a gameplay freeze using the held controls and surrounding video context.”**
 

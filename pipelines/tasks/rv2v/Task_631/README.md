@@ -1,4 +1,4 @@
-# Av2 multiview rgb and map to future 3d scene evolution
+# AV2 multiview RGB and map to future 3D scene evolution
 
 **“Predict short-horizon bird's-eye-view scene evolution from multiview driving history and a static map.”**
 

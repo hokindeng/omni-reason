@@ -1,4 +1,4 @@
-# Tartanair depth heatmap overlay editing
+# TartanAir depth heatmap overlay editing
 
 **“Overlay a near-red/far-blue depth heatmap on RGB video with matching scene geometry and timing.”**
 

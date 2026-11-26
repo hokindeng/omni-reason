@@ -1,4 +1,4 @@
-# Slam loop closure detection
+# SLAM loop closure detection
 
 **“Detect whether the end of a continuous video revisits an earlier place and show matching evidence.”**
 

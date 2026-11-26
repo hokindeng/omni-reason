@@ -1,4 +1,4 @@
-# Jump-cell-painting-organelle-channel-completion
+# JUMP Cell Painting organelle channel completion
 
 **“Continue a cell-microscopy field with the missing channels in the specified order and pseudocolors.”**
 

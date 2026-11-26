@@ -1,4 +1,4 @@
-# Visible wrist gripper opening state overlay (tv2v:Task_417)
+# Visible wrist gripper opening state overlay
 
 **“Append synchronized gripper-opening values and progress bars below robot video.”**
 

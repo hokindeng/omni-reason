@@ -1,4 +1,4 @@
-# Rgb with first frame object reference to publisher mask overlay
+# RGB with first frame object reference to publisher mask overlay
 
 **“Propagate the region highlighted in the first-frame reference through the video.”**
 

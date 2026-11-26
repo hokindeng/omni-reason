@@ -1,4 +1,4 @@
-# Compositional multi instruction video editing (tv2v:Task_402)
+# Compositional multi instruction video editing
 
 **“Combine multiple instructions to edit appearance, added objects and background consistently.”**
 

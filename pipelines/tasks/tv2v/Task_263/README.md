@@ -1,4 +1,4 @@
-# Prompt guided single object 3d grounding (tv2v:Task_263)
+# Prompt guided single object 3D grounding
 
 **“Ground one instruction-selected object with a visibility-clipped oriented 3D box across video frames.”**
 

@@ -1,4 +1,4 @@
-# Rgb to event camera motion translation (tv2v:Task_420)
+# RGB to event camera motion translation
 
 **“Translate RGB brightness changes into positive and negative event-camera pulses.”**
 

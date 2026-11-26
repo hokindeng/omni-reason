@@ -1,4 +1,4 @@
-# Dynamic snow video removal (tv2v:Task_424)
+# Dynamic snow video removal
 
 **“Remove synthetic snow and haze from a video while preserving the clean scene.”**
 

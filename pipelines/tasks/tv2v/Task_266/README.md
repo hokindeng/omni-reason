@@ -1,4 +1,4 @@
-# Analog head switching noise correction (tv2v:Task_266)
+# Analog head switching noise correction
 
 **“Remove analog head-switching noise and bottom-edge tearing while preserving the underlying video.”**
 

@@ -1,4 +1,4 @@
-# Temporal road structure bev reconstruction (tv2v:Task_347)
+# Temporal road structure BEV reconstruction
 
 **“Accumulate observed road structure into an ego-centered bird's-eye semantic map.”**
 

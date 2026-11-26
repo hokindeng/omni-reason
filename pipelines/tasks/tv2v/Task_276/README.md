@@ -1,4 +1,4 @@
-# Video scene text replacement (tv2v:Task_276)
+# Video scene text replacement
 
 **“Replace the specified visible text locally while preserving the rest of a video.”**
 

@@ -1,4 +1,4 @@
-# Point trajectory tracking visualization data-generator (tv2v:Task_307)
+# Point trajectory tracking visualization
 
 **“Track query points with stable identities, motion trails and occlusion indicators.”**
 

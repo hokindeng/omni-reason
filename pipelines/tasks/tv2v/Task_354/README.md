@@ -1,4 +1,4 @@
-# Instruction guided video editing (tv2v:Task_354)
+# Instruction guided video editing
 
 **“Apply instructed style, lighting or environmental changes while retaining the video's main content.”**
 

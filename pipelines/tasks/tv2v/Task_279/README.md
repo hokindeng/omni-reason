@@ -1,4 +1,4 @@
-# Multiview state conditioned robot operation continuation (tv2v:Task_279)
+# Multiview state conditioned robot operation continuation
 
 **“Continue a synchronized three-view robot video toward a stated operation while preserving the view layout.”**
 

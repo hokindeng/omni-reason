@@ -1,4 +1,4 @@
-# Laser reflection path prediction data-generator (tv2v:Task_306)
+# Laser reflection path prediction
 
 **“Predict a laser's propagation, reflections and target hit from the emitter and mirror layout.”**
 

@@ -1,4 +1,4 @@
-# Frame aligned bimanual hand skeleton overlay (tv2v:Task_366)
+# Frame aligned bimanual hand skeleton overlay
 
 **“Overlay tracked left/right hand joints and skeleton connections in the original video.”**
 

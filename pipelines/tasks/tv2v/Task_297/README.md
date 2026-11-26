@@ -1,4 +1,4 @@
-# Gaze primed hand object interaction phase visualization (tv2v:Task_297)
+# Gaze primed hand object interaction phase visualization
 
 **“Visualize the phases and transitions of a specified hand-object interaction.”**
 

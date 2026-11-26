@@ -1,4 +1,4 @@
-# Dual ir satellite to radar video translation (tv2v:Task_434)
+# Dual IR satellite to radar video translation
 
 **“Translate two-channel infrared satellite sequences into matched radar VIL estimates.”**
 

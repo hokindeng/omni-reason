@@ -1,4 +1,4 @@
-# Video object relation annotation (tv2v:Task_309)
+# Video object relation annotation
 
 **“Track people and display their time-varying relationships over the original video.”**
 

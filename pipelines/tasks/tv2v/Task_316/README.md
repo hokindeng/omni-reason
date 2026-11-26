@@ -1,4 +1,4 @@
-# Bimanual object mesh contact state visualization (tv2v:Task_316)
+# Bimanual object mesh contact state visualization
 
 **“Visualize hand/object pose and their local separation or contact in the same view.”**
 

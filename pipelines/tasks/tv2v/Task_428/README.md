@@ -1,4 +1,4 @@
-# Same time background and scenery replacement data-generator (tv2v:Task_428)
+# Same time background and scenery replacement
 
 **“Replace gameplay background and static scenery from a theme instruction while preserving actors and timing.”**
 

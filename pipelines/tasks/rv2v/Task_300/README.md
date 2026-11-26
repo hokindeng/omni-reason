@@ -1,4 +1,4 @@
-# Visor egocentric entity mask and label overlay
+# VISOR egocentric entity mask and label overlay
 
 **“Overlay tracked entity masks and names on egocentric video.”**
 

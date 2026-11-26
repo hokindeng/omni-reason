@@ -1,4 +1,4 @@
-# Clevrer counterfactual event visualization
+# CLEVRER counterfactual event visualization
 
 **“Answer a counterfactual collision question by adding numbered red/green outcome panels to the original physics video.”**
 

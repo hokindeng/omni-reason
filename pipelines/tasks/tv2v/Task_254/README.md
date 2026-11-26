@@ -1,4 +1,4 @@
-# Depth map video rendering (tv2v:Task_254)
+# Depth map video rendering
 
 **“Convert each RGB frame into a spatially aligned dense pseudocolor depth map.”**
 

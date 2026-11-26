@@ -1,4 +1,4 @@
-# Subject aware background bokeh editing (tv2v:Task_381)
+# Subject aware background bokeh editing
 
 **“Keep the described person sharp and apply temporally aligned background bokeh.”**
 

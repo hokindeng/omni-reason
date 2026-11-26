@@ -1,4 +1,4 @@
-# Rgb to diffuse albedo video
+# RGB to diffuse albedo video
 
 **“Separate surface reflectance from lighting to recover temporally consistent diffuse albedo.”**
 

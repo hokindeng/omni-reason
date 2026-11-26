@@ -1,4 +1,4 @@
-# Era5 500hpa geopotential to 2m temperature translation (tv2v:Task_376)
+# ERA5 500 hPa geopotential to 2 m temperature translation
 
 **“Translate geopotential-height evolution into aligned near-surface temperature fields.”**
 

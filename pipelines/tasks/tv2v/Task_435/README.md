@@ -1,4 +1,4 @@
-# Partial multiview to hidden camera reconstruction (tv2v:Task_435)
+# Partial multiview to hidden camera reconstruction
 
 **“Reconstruct the missing camera direction from three synchronized surrounding views.”**
 

@@ -1,4 +1,4 @@
-# Stereo rgb to metric depth video
+# Stereo RGB to metric depth video
 
 **“Recover left-view metric depth from synchronized stereo RGB video.”**
 

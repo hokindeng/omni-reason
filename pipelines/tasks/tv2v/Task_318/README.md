@@ -1,4 +1,4 @@
-# Clean reference guided video lens flare removal (tv2v:Task_318)
+# Clean reference guided video lens flare removal
 
 **“Remove temporally varying lens flare while preserving the underlying scene and motion.”**
 

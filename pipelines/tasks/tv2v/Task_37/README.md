@@ -1,4 +1,4 @@
-# Crop growth intervention (tv2v:Task_37)
+# Crop growth intervention
 
 **“Predict the future growth of the same plants from early observations and a time condition.”**
 

@@ -1,4 +1,4 @@
-# Tool mediated contact topology state visualization (tv2v:Task_313)
+# Tool mediated contact topology state visualization
 
 **“Visualize instantaneous contacts and sustained manipulation states over robot video.”**
 

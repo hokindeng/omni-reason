@@ -1,4 +1,4 @@
-# Cad primitive type visualization
+# CAD primitive type visualization
 
 **“Recolor the CAD primitives in a construction animation according to their geometric type.”**
 

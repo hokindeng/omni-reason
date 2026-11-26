@@ -1,4 +1,4 @@
-# Egocentric amodal object pose continuity visualization (tv2v:Task_315)
+# Egocentric amodal object pose continuity visualization
 
 **“Overlay the pose of interaction objects using aligned 3D meshes and stable identities.”**
 

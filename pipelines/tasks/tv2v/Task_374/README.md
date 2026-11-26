@@ -1,4 +1,4 @@
-# Temporal disocclusion region visualization (tv2v:Task_374)
+# Temporal disocclusion region visualization
 
 **“Visualize visibility changes between adjacent frames as paired categorical color maps.”**
 

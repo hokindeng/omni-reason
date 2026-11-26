@@ -1,4 +1,4 @@
-# Grid visual lipreading to word timed subtitle video (tv2v:Task_412)
+# Grid visual lipreading to word timed subtitle video
 
 **“Read a silent speaking clip and add cumulative word-timed subtitles.”**
 

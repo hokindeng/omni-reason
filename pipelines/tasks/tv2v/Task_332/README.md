@@ -1,4 +1,4 @@
-# Raw physics video to goal force causal overlay visualization (tv2v:Task_332)
+# Raw physics video to goal force causal overlay visualization
 
 **“Predict the future motion of a scene from its observed prefix.”**
 

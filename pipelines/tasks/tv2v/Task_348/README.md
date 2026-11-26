@@ -1,4 +1,4 @@
-# Driving actor motion state trajectory annotation (tv2v:Task_348)
+# Driving actor motion state trajectory annotation
 
 **“Track pedestrians and visualize their 3D motion states and recent paths.”**
 

@@ -1,4 +1,4 @@
-# Assembly mistake detection annotation (tv2v:Task_289)
+# Assembly mistake detection annotation
 
 **“Identify assembly actions and mistakes using their preceding context and display a synchronized status bar.”**
 

@@ -1,4 +1,4 @@
-# Causal completion (tv2v:Task_31)
+# Causal completion
 
 **“Reconstruct the continuous interval immediately preceding a traffic collision.”**
 

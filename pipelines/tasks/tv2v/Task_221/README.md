@@ -1,4 +1,4 @@
-# Rigid body 3d velocity visualization
+# Rigid body 3D velocity visualization
 
 **“Visualize rigid objects' translational and rotational motion with stable identities.”**
 

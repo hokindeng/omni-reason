@@ -1,4 +1,4 @@
-# Prompt guided single view multishot recinematography (tv2v:Task_334)
+# Prompt guided single view multishot recinematography
 
 **“Change the camera and shot plan while preserving the same performance and timeline.”**
 

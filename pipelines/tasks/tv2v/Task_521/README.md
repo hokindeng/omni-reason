@@ -1,4 +1,4 @@
-# Synthetic physics rgb to metric depth video
+# Synthetic physics RGB to metric depth video
 
 **“Convert RGB video to an aligned depth visualization with a fixed metric scale and color mapping.”**
 

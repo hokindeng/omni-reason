@@ -1,4 +1,4 @@
-# Support relation loss falling onset annotation (tv2v:Task_352)
+# Support relation loss falling onset annotation
 
 **“Track a selected object and identify support state and sustained falling onset.”**
 

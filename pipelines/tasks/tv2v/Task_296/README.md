@@ -1,4 +1,4 @@
-# Sparse frame dance motion restoration (tv2v:Task_296)
+# Sparse frame dance motion restoration
 
 **“Restore continuous dance motion between sparse visible anchor frames.”**
 

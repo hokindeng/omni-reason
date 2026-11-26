@@ -1,4 +1,4 @@
-# Instruction guided region preserving video editing (tv2v:Task_349)
+# Instruction guided region preserving video editing
 
 **“Replace subjects, remove objects or change style according to a video instruction.”**
 

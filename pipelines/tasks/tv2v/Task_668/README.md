@@ -1,4 +1,4 @@
-# Physinone rgb instance mask overlay
+# PhysInOne RGB instance mask overlay
 
 **“Overlay moving foreground instances with contour-aligned masks whose colors remain stable over time.”**
 

@@ -1,4 +1,4 @@
-# How2sign asl sentence prefix reconstruction
+# How2Sign ASL sentence prefix reconstruction
 
 **“Prepend the missing beginning of a signing video according to the complete English sentence.”**
 

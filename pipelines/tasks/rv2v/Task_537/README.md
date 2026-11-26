@@ -1,4 +1,4 @@
-# Semantic depth to rgb video synthesis
+# Semantic depth to RGB video synthesis
 
 **“Reconstruct RGB video from semantic and depth constraints.”**
 

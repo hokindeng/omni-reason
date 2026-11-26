@@ -1,4 +1,4 @@
-# Paper folding punch unfolding data-generator (tv2v:Task_406)
+# Paper folding punch unfolding
 
 **“Unfold punched paper in reverse fold order and reveal the resulting hole pattern.”**
 

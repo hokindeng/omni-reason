@@ -1,4 +1,4 @@
-# Multiview rgb to lidar range video (tv2v:Task_396)
+# Multiview RGB to LiDAR range video
 
 **“Translate synchronized four-view RGB video into a complete LiDAR range raster.”**
 

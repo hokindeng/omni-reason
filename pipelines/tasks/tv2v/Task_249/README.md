@@ -1,4 +1,4 @@
-# Next active object anticipation (tv2v:Task_249)
+# Next active object anticipation
 
 **“Anticipate the next object interaction in egocentric video and display its object, action and contact timing.”**
 

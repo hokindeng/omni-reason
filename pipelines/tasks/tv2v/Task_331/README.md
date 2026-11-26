@@ -1,4 +1,4 @@
-# Robot tool target semantic role highlighting (tv2v:Task_331)
+# Robot tool target semantic role highlighting
 
 **“Highlight a tool and its interaction target using consistent semantic roles.”**
 

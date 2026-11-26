@@ -1,4 +1,4 @@
-# Dynamic camera intrinsics depth video visualization (tv2v:Task_403)
+# Dynamic camera intrinsics depth video visualization
 
 **“Convert RGB video into aligned depth with a fixed, stable distance scale.”**
 

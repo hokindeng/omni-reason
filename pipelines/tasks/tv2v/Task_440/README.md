@@ -1,4 +1,4 @@
-# Deformable object strain visualization data-generator (tv2v:Task_440)
+# Deformable object strain visualization
 
 **“Visualize deformable-object strain magnitude, boundary changes and force direction.”**
 

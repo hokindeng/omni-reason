@@ -1,4 +1,4 @@
-# Action prediction overlay (tv2v:Task_282)
+# Action prediction overlay
 
 **“Pause at the labeled action onset, show its name, then resume the video.”**
 

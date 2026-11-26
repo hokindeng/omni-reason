@@ -1,4 +1,4 @@
-# Real robot cross view translation (tv2v:Task_251)
+# Real robot cross view translation
 
 **“Translate an external robot-operation video into its synchronized wrist-camera view.”**
 

@@ -1,4 +1,4 @@
-# Temporally consistent rain restoration (tv2v:Task_405)
+# Temporally consistent rain restoration
 
 **“Remove temporally consistent rain streaks and recover the clean video.”**
 

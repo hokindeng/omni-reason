@@ -1,4 +1,4 @@
-# Face manipulation region localization (tv2v:Task_244)
+# Face manipulation region localization
 
 **“Localize manipulated facial regions and annotate the manipulation method without changing the rest of the video.”**
 

@@ -1,4 +1,4 @@
-# Periodic flicker banding removal (tv2v:Task_441)
+# Periodic flicker banding removal
 
 **“Remove periodic brightness flicker and horizontal or vertical bands while retaining scene motion.”**
 

@@ -1,4 +1,4 @@
-# Repetitive action counting annotation (tv2v:Task_308)
+# Repetitive action counting annotation
 
 **“Count repeated actions and show cycle progress in time with the video.”**
 

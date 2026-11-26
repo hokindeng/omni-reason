@@ -1,4 +1,4 @@
-# Circuit connectivity reasoning data-generator (tv2v:Task_407)
+# Circuit connectivity reasoning
 
 **“Light the bulbs that become connected after a switch closes, in battery-distance order.”**
 

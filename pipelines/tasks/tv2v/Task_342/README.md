@@ -1,4 +1,4 @@
-# Atmospheric turbulence restoration (tv2v:Task_342)
+# Atmospheric turbulence restoration
 
 **“Restore videos affected by atmospheric turbulence blur and non-rigid distortion.”**
 

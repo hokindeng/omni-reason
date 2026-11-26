@@ -1,4 +1,4 @@
-# Synchronized stereo rgb to disparity visualization
+# Synchronized stereo RGB to disparity visualization
 
 **“Generate a left-view-aligned disparity visualization from synchronized rectified stereo videos.”**
 

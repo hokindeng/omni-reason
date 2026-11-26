@@ -1,4 +1,4 @@
-# Category conditioned multi object tracking (tv2v:Task_248)
+# Category conditioned multi object tracking
 
 **“Track every instance of a requested category with stable colored boxes and instance numbers.”**
 

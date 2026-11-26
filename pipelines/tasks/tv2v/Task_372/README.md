@@ -1,4 +1,4 @@
-# Tartanground front rgb to fixed scale depth colormap (tv2v:Task_372)
+# TartanGround front RGB to fixed scale depth colormap
 
 **“Convert front-facing RGB video into an aligned depth visualization with a stable color scale.”**
 

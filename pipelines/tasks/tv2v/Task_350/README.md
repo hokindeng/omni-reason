@@ -1,4 +1,4 @@
-# Road traffic control facility mask and label overlay (tv2v:Task_350)
+# Road traffic control facility mask and label overlay
 
 **“Highlight requested road-control facilities with category-colored masks and readable labels.”**
 

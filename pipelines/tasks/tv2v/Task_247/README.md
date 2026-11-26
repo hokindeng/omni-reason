@@ -1,4 +1,4 @@
-# Chip power map to ir drop visualization (tv2v:Task_247)
+# Chip power map to IR drop visualization
 
 **“Translate a chip current-distribution map into its aligned power-network voltage-drop visualization.”**
 

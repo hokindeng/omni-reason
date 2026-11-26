@@ -1,4 +1,4 @@
-# Humanoid foot contact slip visualization (tv2v:Task_423)
+# Humanoid foot contact slip visualization
 
 **“Visualize foot contact, support, body-center projection and conditional slip over human motion.”**
 

@@ -1,4 +1,4 @@
-# Metamorphic timelapse prediction (tv2v:Task_40)
+# Metamorphic timelapse prediction
 
 **“Continue the subsequent changes of the same time-lapse scene from its observed state.”**
 

@@ -1,4 +1,4 @@
-# Mask-guided video object segmentation (tv2v:Task_336)
+# Mask-guided video object segmentation
 
 **“Propagate a first-frame red object mask into a binary segmentation video.”**
 

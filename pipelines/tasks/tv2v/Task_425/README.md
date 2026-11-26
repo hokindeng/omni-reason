@@ -1,4 +1,4 @@
-# Thermal to visible rgb video translation (tv2v:Task_425)
+# Thermal to visible RGB video translation
 
 **“Translate thermal video into its synchronized visible-light RGB counterpart.”**
 

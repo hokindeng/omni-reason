@@ -1,4 +1,4 @@
-# Sar guided multitemporal satellite cloud removal (tv2v:Task_379)
+# SAR guided multitemporal satellite cloud removal
 
 **“Remove synthetic clouds from optical observations using co-temporal SAR guidance.”**
 

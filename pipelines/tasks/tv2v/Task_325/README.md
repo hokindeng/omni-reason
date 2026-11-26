@@ -1,4 +1,4 @@
-# Ditto local video editing (tv2v:Task_325)
+# Ditto local video editing
 
 **“Apply a local clothing or object replacement, addition or removal from a text instruction.”**
 

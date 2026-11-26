@@ -1,4 +1,4 @@
-# Joint audio visual video editing (tv2v:Task_359)
+# Joint audio visual video editing
 
 **“Edit the requested clothing, person or background while retaining unaffected content and timing.”**
 

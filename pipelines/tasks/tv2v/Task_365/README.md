@@ -1,4 +1,4 @@
-# Clip action recognition overlay (tv2v:Task_365)
+# Clip action recognition overlay
 
 **“Recognize the fine-grained human-object action and label the clip.”**
 

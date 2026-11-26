@@ -1,4 +1,4 @@
-# Reference guided isolated sign word caption overlay (tv2v:Task_355)
+# Reference guided isolated sign word caption overlay
 
 **“Keep the original video and display its supplied English subtitle throughout the clip.”**
 

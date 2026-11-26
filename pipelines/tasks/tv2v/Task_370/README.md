@@ -1,4 +1,4 @@
-# Pedestrian scale transition timeline (tv2v:Task_370)
+# Pedestrian scale transition timeline
 
 **“Track a pedestrian's apparent scale and display a synchronized scale-band timeline.”**
 

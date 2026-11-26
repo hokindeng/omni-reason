@@ -1,4 +1,4 @@
-# Av2 rgb to dynamic lidar geometry
+# AV2 RGB to dynamic LiDAR geometry
 
 **“Convert driving RGB video to synchronized sparse LiDAR geometry and actor-motion visualization.”**
 

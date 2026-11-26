@@ -1,4 +1,4 @@
-# Temporal road text spotting tracking and transcription visualization (tv2v:Task_411)
+# Temporal road text spotting tracking and transcription visualization
 
 **“Track visible road text with stable IDs and transcribe only legible instances.”**
 

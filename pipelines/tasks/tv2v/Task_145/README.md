@@ -1,4 +1,4 @@
-# Indoor 3d object box visualization
+# Indoor 3D object box visualization
 
 **“Project oriented 3D boxes for indoor object instances onto each video frame.”**
 

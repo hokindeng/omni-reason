@@ -1,4 +1,4 @@
-# Segmentation mask correction (tv2v:Task_285)
+# Segmentation mask correction
 
 **“Correct inaccurate red segmentation masks while keeping the original video content unchanged.”**
 

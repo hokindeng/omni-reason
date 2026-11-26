@@ -1,4 +1,4 @@
-# Multi person identity and trajectory visualization (tv2v:Task_367)
+# Multi person identity and trajectory visualization
 
 **“Track people with stable boxes and their recent motion trails.”**
 

@@ -1,4 +1,4 @@
-# Droid language conditioned robot task completion (tv2v:Task_298)
+# DROID language conditioned robot task completion
 
 **“Continue a robot's object pickup and placement according to its language instruction.”**
 

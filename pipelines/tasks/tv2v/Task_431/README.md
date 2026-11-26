@@ -1,4 +1,4 @@
-# Egocentric gaze scanpath state reconstruction (tv2v:Task_431)
+# Egocentric gaze scanpath state reconstruction
 
 **“Predict the wearer's gaze location and scan path as a current point with fading history.”**
 

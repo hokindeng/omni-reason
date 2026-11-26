@@ -1,4 +1,4 @@
-# Vkitti2 monocular world motion magnitude heatmap
+# Virtual KITTI 2 monocular world motion magnitude heatmap
 
 **“Compensate camera motion and visualize visible-surface ground-relative speed as a heatmap.”**
 

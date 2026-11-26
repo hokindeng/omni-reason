@@ -1,4 +1,4 @@
-# Goes ir to lightning flash extent density
+# GOES IR to lightning flash extent density
 
 **“Reconstruct concurrent lightning flash-extent density on the same grid and timeline as an infrared cloud video.”**
 

@@ -1,4 +1,4 @@
-# Action conditioned bimanual manipulation video continuation (tv2v:Task_275)
+# Action conditioned bimanual manipulation video continuation
 
 **“Continue a person's bimanual manipulation according to the stated hand and object constraints.”**
 

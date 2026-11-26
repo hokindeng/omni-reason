@@ -1,4 +1,4 @@
-# Thermal video (tv2v:Task_36)
+# Thermal video
 
 **“Translate visible-light video into the synchronized thermal view of the same scene.”**
 

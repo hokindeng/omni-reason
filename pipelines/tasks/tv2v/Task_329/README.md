@@ -1,4 +1,4 @@
-# Sliding friction coefficient visualization (tv2v:Task_329)
+# Sliding friction coefficient visualization
 
 **“Visualize an object's speed, acceleration and friction level over its motion.”**
 

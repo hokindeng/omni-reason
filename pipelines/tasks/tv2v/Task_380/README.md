@@ -1,4 +1,4 @@
-# Dyadic mouse social behavior role visualization (tv2v:Task_380)
+# Dyadic mouse social behavior role visualization
 
 **“Annotate the pose, direction and interaction behavior of two mice with stable identities.”**
 

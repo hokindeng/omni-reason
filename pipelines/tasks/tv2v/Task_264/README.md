@@ -1,4 +1,4 @@
-# Robot masked action visualization (tv2v:Task_264)
+# Robot masked action visualization
 
 **“Highlight visible physical robot parts with a frame-aligned green segmentation overlay.”**
 

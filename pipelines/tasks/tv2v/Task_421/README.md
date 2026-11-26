@@ -1,4 +1,4 @@
-# Synchronized top to wrist garment manipulation view translation (tv2v:Task_421)
+# Synchronized top to wrist garment manipulation view translation
 
 **“Translate a top-view garment-manipulation clip into the specified synchronized wrist view.”**
 

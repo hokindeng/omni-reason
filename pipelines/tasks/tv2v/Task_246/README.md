@@ -1,4 +1,4 @@
-# Surface material property visualization (tv2v:Task_246)
+# Surface material property visualization
 
 **“Reveal a selected surface's material and available reflectance properties through a progressive overlay.”**
 

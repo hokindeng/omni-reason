@@ -1,4 +1,4 @@
-# Pldm tworooms goal conditioned rollout
+# PLDM TwoRooms goal conditioned rollout
 
 **“Continue two-room navigation toward a referenced goal through the doorway center.”**
 

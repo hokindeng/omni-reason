@@ -1,4 +1,4 @@
-# Motion transfer (tv2v:Task_34)
+# Motion transfer
 
 **“Convert the main person's motion into a synchronized single-person skeleton animation.”**
 

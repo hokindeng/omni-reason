@@ -1,4 +1,4 @@
-# Visual prompt mask propagation (tv2v:Task_271)
+# Visual prompt mask propagation
 
 **“Propagate the object selected by a first-frame yellow point as a red mask throughout the clip.”**
 

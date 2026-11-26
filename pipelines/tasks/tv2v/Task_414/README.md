@@ -1,4 +1,4 @@
-# Event camera object 6d pose mask overlay visualization (tv2v:Task_414)
+# Event camera object 6D pose mask overlay visualization
 
 **“Overlay object masks, 3D boxes and 6D pose axes on event-camera frames.”**
 

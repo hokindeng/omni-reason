@@ -1,4 +1,4 @@
-# Av2 multiview rgb and map to synchronized 3d scene bev
+# AV2 multiview RGB and map to synchronized 3D scene BEV
 
 **“Convert synchronized seven-camera driving video into a semantic bird's-eye-view trajectory video.”**
 

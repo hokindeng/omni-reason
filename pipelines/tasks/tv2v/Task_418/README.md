@@ -1,4 +1,4 @@
-# Daytime visible to clean longwave infrared translation (tv2v:Task_418)
+# Daytime visible to clean longwave infrared translation
 
 **“Translate daytime visible cloud imagery into aligned longwave infrared brightness temperature.”**
 

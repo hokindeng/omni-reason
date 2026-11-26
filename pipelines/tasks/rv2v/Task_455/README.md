@@ -1,4 +1,4 @@
-# Ogbench cube goal conditioned manipulation rollout
+# OGBench cube goal conditioned manipulation rollout
 
 **“Continue robot manipulation until cubes reach the configuration shown in the goal reference.”**
 

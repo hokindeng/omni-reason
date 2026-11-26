@@ -1,4 +1,4 @@
-# Monocular video to 3d human mesh recovery
+# Monocular video to 3D human mesh recovery
 
 **“Recover the main person's temporally coherent 3D body mesh and render it from the original camera viewpoint.”**
 

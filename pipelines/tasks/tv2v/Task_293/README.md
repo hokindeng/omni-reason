@@ -1,4 +1,4 @@
-# Action conditioned multiview robot world rollout (tv2v:Task_293)
+# Action conditioned multiview robot world rollout
 
 **“Predict the immediate future of a robot operation from synchronized history and planned actions.”**
 

@@ -1,4 +1,4 @@
-# Vector narrative reordering (tv2v:Task_33)
+# Vector narrative reordering
 
 **“Reorder complete action clips into a requested sequence, keeping repeated actions stable.”**
 

@@ -1,4 +1,4 @@
-# Activitynet caption guided event clip extraction (tv2v:Task_345)
+# ActivityNet caption guided event clip extraction
 
 **“Extract the continuous interval matching a natural-language event description.”**
 

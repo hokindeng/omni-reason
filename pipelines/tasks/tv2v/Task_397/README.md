@@ -1,4 +1,4 @@
-# Facepulse trace (tv2v:Task_397)
+# FacePulse trace
 
 **“Add the clip-aligned PPG-style waveform and playback cursor below a face video.”**
 

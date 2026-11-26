@@ -1,4 +1,4 @@
-# Vehicle motion state annotation (tv2v:Task_255)
+# Vehicle motion state annotation
 
 **“Show nearby vehicles' projected 3D boxes, motion states and speed information in driving video.”**
 

@@ -1,4 +1,4 @@
-# Industrial smoke emission status visualization (tv2v:Task_338)
+# Industrial smoke emission status visualization
 
 **“Distinguish industrial smoke from other phenomena and show a constant clip-level status panel.”**
 

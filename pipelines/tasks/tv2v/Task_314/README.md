@@ -1,4 +1,4 @@
-# Multi object bin custody and occupancy visualization (tv2v:Task_314)
+# Multi object bin custody and occupancy visualization
 
 **“Track object identity, custody and correct-bin occupancy during manipulation.”**
 

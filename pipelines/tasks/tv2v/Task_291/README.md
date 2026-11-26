@@ -1,4 +1,4 @@
-# Face tracking overlay (tv2v:Task_291)
+# Face tracking overlay
 
 **“Follow a person's face with a green tracking rectangle while preserving identity, speech motion and background.”**
 

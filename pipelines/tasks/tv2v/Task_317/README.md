@@ -1,4 +1,4 @@
-# Rgb video to publisher relative depth (tv2v:Task_317)
+# RGB video to publisher relative depth
 
 **“Translate RGB video into aligned continuous relative-depth appearance.”**
 

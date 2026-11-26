@@ -1,4 +1,4 @@
-# Code-v2 (tv2v:Task_377)
+# Dual-gripper opening trace visualization
 
 **“Display synchronized opening amplitudes and change traces for two robot grippers.”**
 

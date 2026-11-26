@@ -1,4 +1,4 @@
-# Blind bitstream corrupted video recovery (tv2v:Task_357)
+# Blind bitstream corrupted video recovery
 
 **“Restore clean video from bitstream-corruption artifacts.”**
 

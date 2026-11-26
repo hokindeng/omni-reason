@@ -1,4 +1,4 @@
-# Identity aware soccer game state minimap reconstruction (tv2v:Task_433)
+# Identity aware soccer game state minimap reconstruction
 
 **“Convert football broadcast motion into synchronized team-colored dots on a fixed overhead pitch.”**
 

@@ -1,4 +1,4 @@
-# Physion object relative velocity visualization (tv2v:Task_351)
+# Physion object relative velocity visualization
 
 **“Show object B's current motion relative to object A.”**
 
