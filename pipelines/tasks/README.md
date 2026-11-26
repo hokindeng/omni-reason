@@ -16,7 +16,7 @@ Input datasets, annotations and model assets are separate from the code.
 
 ## Export a task
 
-Run from the repository root with Python 3.10+ and Git.
+Run from the repository root with Python 3.11+ and Git.
 First inspect only the settings required by your selected task:
 
 ```bash

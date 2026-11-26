@@ -9,7 +9,7 @@ your task supplies the transformation and semantic checks.
 
 ## Run your first task
 
-From the repository root, use Python 3.10+ and install FFmpeg/ffprobe.
+From the repository root, use Python 3.11+ and install FFmpeg/ffprobe.
 This CPU example needs no dataset, model or cloud account:
 
 ```bash
