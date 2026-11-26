@@ -97,7 +97,9 @@ Omitting source/reference lengths preserves the original `--frames` behavior.
 
 At 256 × 448, input, reference and output share a 3,696-token budget: 97 input
 frames, 97 output frames and 49 video-reference frames fill it. Reduce one window
-if the combination is too large. The Python Engine accepts the same four window
+if the combination is too large. `--dry-run` and `Engine.run` reject an
+over-budget request before any model loads, and a rejected request leaves a
+running engine available for the next one. The Python Engine accepts the same four window
 fields with underscores. Eight single-chip full-model tests cover distinct
 lengths and offsets, image/video references, the full budget and repeat requests;
 default latent values and decoded pixels match the legacy request exactly.
