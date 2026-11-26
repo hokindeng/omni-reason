@@ -9,7 +9,7 @@ import subprocess
 import tempfile
 from types import SimpleNamespace
 import unittest
-from unittest.mock import patch
+from unittest.mock import Mock, patch
 
 from omni_reason import assets, cli
 
@@ -94,7 +94,7 @@ class ModelCLITests(unittest.TestCase):
                 assets.prepare_assets(root,[row],'a'*40)
                 fetch.assert_called_once()
                 (root/row['path']).write_bytes(b'corrupt!')
-                with self.assertRaisesRegex(ValueError,'SHA-256 mismatch'):
+                with self.assertRaisesRegex(ValueError,'SHA-256 mismatch: .*Delete .*shard.safetensors and rerun'):
                     assets.prepare_assets(root,[row],'a'*40)
                 fetch.assert_called_once()
 
@@ -147,7 +147,7 @@ class ModelCLITests(unittest.TestCase):
             with patch.object(assets, 'model_files', return_value=frozen):
                 self.assertEqual(set(assets.trained_model_files(root)), set(names))
                 (root/names[-1]).write_bytes(b'x'*files[names[-1]]['bytes'])
-                with self.assertRaisesRegex(ValueError, 'SHA-256 mismatch'):
+                with self.assertRaisesRegex(ValueError, 'SHA-256 mismatch: .*Export the checkpoint again'):
                     assets.trained_model_files(root)
                 receipt['files'][names[0]]['sha256'] = '0'*64
                 (root/'export.json').write_text(json.dumps(receipt))
@@ -181,6 +181,13 @@ class ModelCLITests(unittest.TestCase):
                 self.assertIn('Output already exists',error.getvalue())
                 self.assertEqual(sentinel.read_text(),'keep')
                 fetch.assert_not_called()
+
+    def test_download_failure_keeps_the_hub_error_text(self):
+        hub = SimpleNamespace(hf_hub_download=Mock(side_effect=OSError('401 Client Error: gated repository')))
+        with patch.dict(sys.modules, {'huggingface_hub': hub}):
+            with self.assertRaisesRegex(ValueError, 'HF download failed .*401 Client Error: gated repository') as caught:
+                assets.download_file('model_index.json', Path('/nonexistent'), 'a'*40)
+        self.assertIsInstance(caught.exception.__cause__, OSError)
 
     def test_checkpoint_dry_run_reports_example_size_in_megabytes(self):
         with tempfile.TemporaryDirectory() as directory, contextlib.redirect_stdout(io.StringIO()) as output:
