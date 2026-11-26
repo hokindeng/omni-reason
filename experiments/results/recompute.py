@@ -410,8 +410,8 @@ if __name__ == '__main__':
     missing = [rel for rel in bound if not (args.data_root / rel).is_file()]
     if missing:
         parser.exit(1, f'{len(missing)} numerical inputs are not in {args.data_root}, e.g. {missing[0]}.\n'
-                    'Run python3 paper/results/reproduce.py first, then pass\n'
-                    '--data-root work/paper-results/inputs/paper/results.\n')
+                    'Run python3 experiments/results/reproduce.py first, then pass\n'
+                    '--data-root work/paper-results/inputs/experiments/results.\n')
     result = recompute(args.data_root)
     if args.output:
         args.output.parent.mkdir(parents=True, exist_ok=True)

@@ -122,7 +122,7 @@ work/model-env/bin/python model/run.py --example colorization --output work/colo
 
 Inspect color consistency, detail changes and motion; a successful run is not
 a guarantee of task correctness. These examples help inspect inputs and behavior. For the paper's full generation
-settings and judgments, see [paper experiments](../paper/README.md).
+settings and judgments, see [paper experiments](../experiments/README.md).
 To evaluate your own outputs, see the [evaluation guide](../benchmark/README.md).
 
 ## Select input and reference windows

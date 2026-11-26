@@ -45,7 +45,7 @@ code or guides. Use the instructions included with the selected source revision.
   Python and media tools. No AWS account is needed.
 - **New task data:** follow [templates](../pipelines/templates/README.md).
   The CPU teaching example generates its own inputs and needs no hosted data.
-- **Paper numbers:** follow [reproduction](../paper/results/README.md).
+- **Paper numbers:** follow [reproduction](../experiments/results/README.md).
   CPU Python is enough; the numerical inputs ship with this repository.
 
 From here, stay in the selected guide through its expected output and checks.

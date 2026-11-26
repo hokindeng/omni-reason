@@ -63,7 +63,7 @@ Paper numerical reproduction needs no access: its inputs ship with this reposito
 
 ## Prepare the environment
 
-For numerical reproduction only, use the [CPU result guide](../paper/results/README.md);
+For numerical reproduction only, use the [CPU result guide](../experiments/results/README.md);
 it needs only Python, without FFmpeg or Judge installation.
 
 Data and Benchmark retrieval need Python 3.11+ and, for reading the samples, FFmpeg/ffprobe.
@@ -109,7 +109,7 @@ An EC2 instance with an authorized role uses the default credential chain:
 omit `--profile omni-release`. The release bucket is in `us-east-2`.
 
 Continue to [Data](../data/README.md), [Benchmark](../benchmark/README.md), or
-[recorded outputs](../paper/inference/README.md).
+[recorded outputs](../experiments/inference/README.md).
 
 ## Troubleshooting
 

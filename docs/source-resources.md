@@ -30,7 +30,7 @@ python3 tools/restore_source_resources.py \
   --archive work/downloads/omni-reason-source.tar.gz --group tasks
 ```
 
-For numerical inputs, use the exact command in [paper reproduction](../paper/results/README.md).
+For numerical inputs, use the exact command in [paper reproduction](../experiments/results/README.md).
 Restoration validates the whole archive and each selected member, and refuses
 conflicting files. These resource archives may retain an earlier source revision:
 only the listed resource files are restored, never the old README or runtime.

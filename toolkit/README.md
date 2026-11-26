@@ -49,7 +49,7 @@ For recorded outputs use `download-outputs --model MODEL --task tv2v:Task_264`
 and `--split mini`, `full/main` or `full/transfer`. Model and task flags are
 repeatable. Listing (`outputs`) without a model lists the available models.
 Each selected package contains only one model/task pair; coverage reports retain
-missing outputs. See the [recorded-output guide](../paper/inference/README.md).
+missing outputs. See the [recorded-output guide](../experiments/inference/README.md).
 
 ## Formats and guarantees
 

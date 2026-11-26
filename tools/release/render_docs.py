@@ -37,9 +37,9 @@ def citation(language='en'):
     zh = language == 'zh'
     heading = '# ' + ('论文与引用' if zh else 'Paper and citation')
     intro = ('论文汇集统一视频接口、数据、Benchmark 和模型的研究。'
-             '查看[实验成果](../paper/README.md)，获取结果、视频和复算入口。'
+             '查看[实验成果](../experiments/README.md)，获取结果、视频和复算入口。'
              if zh else 'The paper studies a shared video interface, dataset, benchmark and model. '
-             'Explore the [paper results](../paper/README.md) for comparisons, videos and numerical reproduction.')
+             'Explore the [paper results](../experiments/README.md) for comparisons, videos and numerical reproduction.')
     bib = bibtex()
     return heading + '\n\n**' + title + '**\n\n' + ', '.join(authors) + '.\n\n' + intro + '\n\n## Citation\n\n```bibtex\n' + bib + '\n```\n'
 
@@ -108,15 +108,15 @@ def task_guides(tasks, review_root=None):
 def generated(review_root=None):
     tasks = module('task_catalog', 'data/catalog.py')
     sources = module('source_catalog', 'data/sources.py')
-    inference = module('inference_catalog', 'paper/inference/catalog.py')
-    report = module('paper_report', 'paper/results/report.py')
-    numbers = json.loads((ROOT / 'paper/results/recomputed.json').read_text())
+    inference = module('inference_catalog', 'experiments/inference/catalog.py')
+    report = module('paper_report', 'experiments/results/report.py')
+    numbers = json.loads((ROOT / 'experiments/results/recomputed.json').read_text())
     outputs = {
         ROOT / 'data/tasks.md': tasks.render(),
         ROOT / 'data/sources.md': sources.render(),
-        ROOT / 'paper/inference/catalog.md': inference.render(),
-        ROOT / 'paper/results/tables.md': report.render(numbers),
-        ROOT / 'paper/results/summary.json': json.dumps(report.summary(numbers), indent=2, ensure_ascii=False) + '\n',
+        ROOT / 'experiments/inference/catalog.md': inference.render(),
+        ROOT / 'experiments/results/tables.md': report.render(numbers),
+        ROOT / 'experiments/results/summary.json': json.dumps(report.summary(numbers), indent=2, ensure_ascii=False) + '\n',
         ROOT / 'docs/paper.md': citation(),
     }
     outputs.update(task_guides(tasks, review_root))
@@ -127,8 +127,8 @@ def generated(review_root=None):
         outputs.update({
             review / 'data/tasks.md': tasks.render('zh'),
             review / 'resources/sources.md': sources.render('zh').replace('(README.md)', '(../data/README.md)').replace('(../resources/access.md)', '(access.md)'),
-            review / 'paper/inference/catalog.md': inference.render('zh'),
-            review / 'paper/results/tables.md': report.render(numbers, 'zh'),
+            review / 'experiments/inference/catalog.md': inference.render('zh'),
+            review / 'experiments/results/tables.md': report.render(numbers, 'zh'),
             review / 'resources/citation.md': citation('zh'),
         })
         views += [(review / 'README.md', 'zh'), (review / 'model/README.md', 'zh'),

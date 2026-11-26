@@ -37,7 +37,7 @@ def summary(result):
 
 def render(result, language='en', *, compact=False):
     zh = language == 'zh'
-    roster = json.loads((ROOT.parent / 'experiments/index.json').read_text())['model_ids']
+    roster = json.loads((ROOT.parent / 'setup/index.json').read_text())['model_ids']
     lines = ['# ' + ('论文结果' if zh else 'Paper results'), '',
              ('由保存的判定与测量复算生成。Full 衡量任务通过率；Mini 衡量样本通过率。'
               if zh else 'Generated from saved judgments and measurements. Full measures task pass rate; Mini measures sample pass rate.'), '']
@@ -103,7 +103,7 @@ def highlights(result, language='en'):
 
 def main_ranking(result):
     """Comparable Main entries, sorted by passes; retain source order for ties."""
-    roster = json.loads((ROOT.parent / 'experiments/index.json').read_text())['model_ids']
+    roster = json.loads((ROOT.parent / 'setup/index.json').read_text())['model_ids']
     rows = [(model, result['full'][model['id']]) for model in roster
             if model['id'] in result['full']]
     if {row['tasks'] for _, row in rows} != {170}:

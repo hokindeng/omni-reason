@@ -11,7 +11,7 @@ from omni_data import core, delivery
 from recompute import recompute
 from report import render
 
-SHIPPED = ROOT / 'paper/results/paper-results.tar.gz'
+SHIPPED = ROOT / 'experiments/results/paper-results.tar.gz'
 spec = importlib.util.spec_from_file_location('restore_resources', ROOT / 'tools/restore_source_resources.py')
 resources = importlib.util.module_from_spec(spec)
 spec.loader.exec_module(resources)
@@ -46,8 +46,8 @@ def run(output, profile=None, archive=None):
                  'Expected the paper-results archive declared in source-resources.json')
     print('2/3 Preparing checksum-bound inputs in the output directory.', flush=True)
     input_root = core.safe(output, 'inputs')
-    data_root = core.safe(input_root, 'paper/results')
-    source = ROOT / 'paper/results'
+    data_root = core.safe(input_root, 'experiments/results')
+    source = ROOT / 'experiments/results'
     manifest_raw = (source / 'manifest.json').read_bytes()
     manifest = json.loads(manifest_raw)
     core.put(core.safe(data_root, 'manifest.json'), manifest_raw)
@@ -68,7 +68,7 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--output', type=Path, default=Path('work/paper-results'))
     parser.add_argument('--profile', help='Granted AWS profile; omit on an authorized EC2 role')
-    parser.add_argument('--archive', type=Path, help='Use another copy of the results archive (default: the one shipped in paper/results/)')
+    parser.add_argument('--archive', type=Path, help='Use another copy of the results archive (default: the one shipped in experiments/results/)')
     args = parser.parse_args()
     try:
         result = run(**vars(args))

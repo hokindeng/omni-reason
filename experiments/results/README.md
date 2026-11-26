@@ -16,11 +16,11 @@ LTX-2.3 Base without fine-tuning.
 Use Python 3.11+ on a CPU. From the repository root:
 
 ```bash
-python3 paper/results/reproduce.py --output work/paper-results
+python3 experiments/results/reproduce.py --output work/paper-results
 ```
 
 The numerical inputs ship with this repository as an 8 MB archive,
-`paper/results/paper-results.tar.gz`. The command needs no account or download:
+`experiments/results/paper-results.tar.gz`. The command needs no account or download:
 it verifies the archive and every numerical input, and recomputes the results. It uses no GPU, model weights or online Judge.
 Inputs and outputs stay under the chosen directory; the checkout is unchanged.
 
@@ -54,8 +54,8 @@ The accepted archive identity is maintained in
 For analysis of an already prepared input tree, use the aggregation code directly:
 
 ```bash
-python3 paper/results/recompute.py \
-  --data-root work/paper-results/inputs/paper/results --output work/recomputed.json
+python3 experiments/results/recompute.py \
+  --data-root work/paper-results/inputs/experiments/results --output work/recomputed.json
 ```
 
 ## What this verifies
@@ -70,7 +70,7 @@ generated views of the same verified inputs. They are not separate measurements.
 The homepage highlights **101 passed Main tasks** in the complete Main ranking.
 Mini identifies its strongest evaluated baseline; Transfer compares with the base model.
 The [recorded-output guide](../inference/README.md) connects videos to sample
-identities; [experiment settings](../experiments/README.md) explain the comparison.
+identities; [experiment settings](../setup/README.md) explain the comparison.
 
 For code changes, `test_reproduce.py` checks archive and output protection.
 It also checks that the included inputs and their explanatory README match

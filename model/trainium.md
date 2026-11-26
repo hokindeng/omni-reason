@@ -131,7 +131,7 @@ Four or more chips require `--advanced-cp`. In the paired E.2 study, two chips
 preserved all sixteen tested baseline outputs exactly. CP layouts reduced
 single-request latency further and introduced output differences, including
 visible geometry changes in a view-translation example. Inspect the
-[paired fidelity results](../paper/experiments/hardware-scaling/README.md) when
+[paired fidelity results](../experiments/setup/hardware-scaling/README.md) when
 choosing a configuration. GPU `--optimization` modes are independent options and
 do not select Trainium layouts.
 

@@ -97,7 +97,7 @@ This licensed-film demonstration is separate from the Benchmark.
 <!-- media:runtime-colorization:end -->
 
 A completed command confirms that the model runs. Inspect the answer for task
-correctness, scene detail and motion. [Paper results](../paper/README.md) describe
+correctness, scene detail and motion. [Paper results](../experiments/README.md) describe
 the fixed evaluation; [Benchmark](../benchmark/README.md) evaluates your own outputs.
 
 ## Continue with your own work

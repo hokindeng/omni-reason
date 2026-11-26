@@ -31,7 +31,7 @@ HF embeds muted looping players with controls and an MP4 source fallback.
   model names and counts are native page text; `results-main-*.svg` files
   supply only the individual bars. All nine models share a 0–170 task scale,
   with **101** highlighted. The same verified aggregates supply Mini/Transfer
-  summaries and the complete [result tables](../paper/results/tables.md).
+  summaries and the complete [result tables](../experiments/results/tables.md).
 - [Overview](overview.svg): the shared model interface and TV2V/RV2V data formats;
   [Chinese version](overview-zh.svg), with matching dark variants. A compact shared
   model node connects the two paths. Original input frames, a separate reference
@@ -43,4 +43,4 @@ HF embeds muted looping players with controls and an MP4 source fallback.
 
 Sample images illustrate data formats; recorded and current-runtime videos
 show model answers. These selected examples do not replace the full numerical
-model comparison in the [paper resources](../paper/README.md).
+model comparison in the [paper resources](../experiments/README.md).

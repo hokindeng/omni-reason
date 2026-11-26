@@ -8,7 +8,7 @@ not automatically part of that selected release.
 | File | Meaning |
 | --- | --- |
 | `tools/release/versions/v1.0.0/release.json` | Release scope and references to maintained inputs; no duplicate payload snapshot |
-| `paper/experiments/index.json` | Models, benchmark views and experiment bindings |
+| `experiments/setup/index.json` | Models, benchmark views and experiment bindings |
 | `pipelines/tasks/registry.json` | 340 final task implementations and their upstream identities |
 | `tools/release/source-resources.json` | Optional large source/scalar resources and accepted archives |
 
@@ -32,10 +32,10 @@ and navigation of this repository.
 | English presentation of Task Core | `benchmark/judge/task-cores.en.json`, bound to the Core snapshot hash | Generated Task Core sections in task READMEs; the judging input remains unchanged |
 | Production implementation identity | `pipelines/tasks/registry.json` | Task export; joined by `task_key` |
 | Fixed benchmark membership | `benchmark/task-splits.json` and view indexes | Data catalog checks, evaluation preparation |
-| Recorded output groups | `paper/inference/indexes/catalog.json`, a frozen S3 catalog copy | Group directories |
-| Paper measurements | `paper/results/manifest.json` and its bound inputs | Recomputed aggregates, summary, tables and homepage/HF result blocks |
-| Hardware scaling measurements | `paper/experiments/hardware-scaling/config.json`, `measurements.csv`, `quality.csv` | E.2 scaling, throughput and fidelity; E.3 whole-host versus GPU comparison; separate from task-success measurements |
-| Model/run names and identities | `paper/experiments/index.json` | Result labels and joins to inference groups |
+| Recorded output groups | `experiments/inference/indexes/catalog.json`, a frozen S3 catalog copy | Group directories |
+| Paper measurements | `experiments/results/manifest.json` and its bound inputs | Recomputed aggregates, summary, tables and homepage/HF result blocks |
+| Hardware scaling measurements | `experiments/setup/hardware-scaling/config.json`, `measurements.csv`, `quality.csv` | E.2 scaling, throughput and fidelity; E.3 whole-host versus GPU comparison; separate from task-success measurements |
+| Model/run names and identities | `experiments/setup/index.json` | Result labels and joins to inference groups |
 | Runnable training implementation and starter recipe | `training/omni_reason_training/` and `training/configs/trainium.yaml` | Training guide and model export interface; original paper records stay frozen |
 | Citation | `tools/release/citation.cff` | Citation page and BibTeX |
 | Python dependencies of the source checkout | Root `pyproject.toml` | Editable source install; it pulls the published `omni-reason` client as a dependency |
@@ -48,7 +48,7 @@ Shared task keys, splits and implementation paths must agree. A paper input
 snapshot retains its original bytes even when a live download index evolves.
 
 Run `python3 tools/release/render_docs.py --check` to check generated views.
-After verified numerical changes, update `paper/results/recomputed.json` from
+After verified numerical changes, update `experiments/results/recomputed.json` from
 the reproduction output, then run the renderer.
 
 Each module README owns its entry and links complete workflow tutorials. Model

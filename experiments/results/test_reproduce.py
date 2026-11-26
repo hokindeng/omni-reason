@@ -21,7 +21,7 @@ class Reproduction(unittest.TestCase):
                     self.assertEqual(len(raw), expected['bytes'])
                     self.assertEqual(hashlib.sha256(raw).hexdigest(), expected['sha256'])
                 else:
-                    self.assertIn('paper/results/' + name, optional)
+                    self.assertIn('experiments/results/' + name, optional)
 
     def test_wrong_archive_is_rejected_before_extracting(self):
         with tempfile.TemporaryDirectory() as temp:

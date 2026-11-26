@@ -38,7 +38,7 @@ Run with `--check` to detect drift. Fact ownership is defined once in
 [MANIFEST.md](MANIFEST.md).
 
 `render_docs.py` also generates the Main ranking from
-`paper/results/recomputed.json`: native page text for model names and counts,
+`experiments/results/recomputed.json`: native page text for model names and counts,
 with one small decorative bar per row on a common 0–170 scale.
 GitHub and HF use these same aggregates. Mini and Transfer
 appear as short summaries; the full tables retain all settings and capabilities.

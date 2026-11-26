@@ -60,7 +60,7 @@ TV2V (text + video → video) uses a video and an instruction; RV2V
 (reference + video → video) adds independent references.
 Training pairs these inputs with target videos; inference produces new video
 answers. [Explore the data](data/README.md) or
-[inspect recorded model outputs](paper/inference/README.md).
+[inspect recorded model outputs](experiments/inference/README.md).
 
 ## Omni-Reason-1 leads on Omni-Reason-Bench
 
@@ -94,8 +94,8 @@ Omni-Reason-1 **16/170 (9.4%)**; LTX-2.3 Base without fine-tuning, 2/170 (1.2%).
 Mini uses the paper’s 141 fixed common samples; downloadable Benchmark Mini contains 170 samples.
 <!-- paper-highlights:end -->
 
-[Complete model and capability tables](paper/results/tables.md) ·
-[Reproduce the numbers on CPU](paper/results/README.md)
+[Complete model and capability tables](experiments/results/tables.md) ·
+[Reproduce the numbers on CPU](experiments/results/README.md)
 
 ## Quick start
 
@@ -121,7 +121,7 @@ See the [CLI guide](docs/cli.md) for environment setup and your own inputs.
 
 Follow the [Trainium tutorial](model/trainium.md) to prepare Neuron, assign chips
 and run the robot example. For repeated requests, the Trainium Engine keeps the
-model loaded; the [hardware study](paper/experiments/hardware-scaling/README.md)
+model loaded; the [hardware study](experiments/setup/hardware-scaling/README.md)
 explains measured performance and output fidelity.
 
 We also provide a [NVIDIA GPU / CUDA tutorial](model/cuda.md). Both routes include
@@ -158,10 +158,10 @@ omni-reason/
 ├── pipelines/
 │   ├── tasks/      The 340 production implementations
 │   └── templates/  Create new tasks; includes the agent skill
-├── paper/
-│   ├── inference/  Recorded model outputs
+├── experiments/
 │   ├── results/    Result tables and numerical reproduction
-│   └── experiments/ Settings and original training records
+│   ├── setup/      Settings, training records and hardware study
+│   └── inference/  Recorded model outputs
 ├── toolkit/        Shared data and transfer implementation
 ├── docs/           Setup, access and technical references
 ├── assets/         Project illustrations and their sources

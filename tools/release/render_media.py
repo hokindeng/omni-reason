@@ -160,7 +160,7 @@ button span{display:block;color:var(--muted);font-size:12px}button:hover{border-
 @media(max-width:720px){main{padding:24px 16px 50px}.choices{grid-template-columns:repeat(2,1fr)}.caption{padding:16px}nav{gap:15px;margin-bottom:28px}}
 </style>
 <main>
-<nav><a href="README.md">中文首页</a><a href="model/README.md">运行模型</a><a href="data/README.md">数据说明</a><a href="paper/README.md">论文成果</a></nav>
+<nav><a href="README.md">中文首页</a><a href="model/README.md">运行模型</a><a href="data/README.md">数据说明</a><a href="experiments/README.md">论文成果</a></nav>
 <div class="eyebrow">OMNI-REASON / VIDEO EXAMPLES</div>
 <h1>看视频，理解模型做了什么。</h1>
 <p class="intro">同一个模型，跟随不同指令处理视觉任务。先看 __TOUR_COUNT__ 个任务的短导览，再选择单项案例；输入和答案直接对比，不需要先读论文。</p>
@@ -170,7 +170,7 @@ button span{display:block;color:var(--muted);font-size:12px}button:hover{border-
 <p class="fine" id="identity"></p>
 <details><summary>查看完整原始指令</summary><pre id="instruction"></pre></details>
 <p class="fine">数据目标、论文已有输出和当前 CUDA 运行示例分别标明。动作预测与折纸续写先完整播放观察片段，再展示模型延续；此时小窗保留输入末帧。二者不是同一时刻。视频仅添加标签、等比例缩放与留边，未修补模型内容。</p>
-<p class="fine">这是由唯一素材清单生成的中文审阅页。正文反馈仍写回<a href="README.md">中文首页</a>或相应模块；完整能力评测见<a href="paper/results/tables.md">结果表</a>。</p>
+<p class="fine">这是由唯一素材清单生成的中文审阅页。正文反馈仍写回<a href="README.md">中文首页</a>或相应模块；完整能力评测见<a href="experiments/results/tables.md">结果表</a>。</p>
 </main>
 <script>
 const items='''+data+''';
@@ -189,7 +189,7 @@ window.addEventListener('hashchange',()=>select(location.hash.slice(1)));matchMe
 def generated(review_root=None):
     manifest=load();rows={r['id']:r for r in manifest['examples']};outputs={}
     review=Path(review_root) if review_root else None
-    names=['README.md','model/README.md','data/README.md','benchmark/README.md','paper/README.md']
+    names=['README.md','model/README.md','data/README.md','benchmark/README.md','experiments/README.md']
     pages=[ROOT/name for name in names]
     if review:pages += [review/name for name in names]
     for page in pages:
@@ -231,7 +231,7 @@ def generated(review_root=None):
             'Input appears first, the instruction types quickly, then the complete recorded answer plays at its original speed. The homepage tour gives the answer more space. These short editorial introductions do not represent inference latency. Full instructions and technical settings remain in the manifest; reference images stay static.\n',
             'Transparent images and animations follow the page theme. The homepage tour and module examples loop. GitHub reduced-motion preferences receive a still image; select an animation to open its video. HF embeds muted looping videos with playback controls and an MP4 source fallback. MP4 downloads have a fixed canvas.\n',
             'Paper and data comparisons preserve aspect ratio. The short runtime examples match the documented first-window resampling and crop. Action prediction and paper unfolding play the complete observed input first, then reveal the continuation while holding the input end frame. No model content is repaired.\n',
-            'See the [complete results](../../paper/results/tables.md) and [recorded-output guide](../../paper/inference/README.md) for coverage and original downloads.\n']
+            'See the [complete results](../../experiments/results/tables.md) and [recorded-output guide](../../experiments/inference/README.md) for coverage and original downloads.\n']
     outputs[MEDIA/'README.md']='\n'.join(guide)
     return outputs
 

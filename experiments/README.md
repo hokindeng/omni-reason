@@ -35,18 +35,18 @@ three of its five examples explicitly pass. The paper's Mini comparison uses
 | --- | --- | --- |
 | Inspect a model's answers | [Recorded outputs](inference/README.md) | Selected videos and their sample identities |
 | Check the reported numbers | [Reproduce results](results/README.md) | A readable report and machine-readable aggregates |
-| Understand the experiment | [Experiment settings](experiments/README.md) | Model identities, protocols and original training records |
-| Choose a Trainium layout | [Hardware scaling](experiments/hardware-scaling/README.md) | Measured latency, throughput and output fidelity, with CUDA reference |
+| Understand the experiment | [Experiment settings](setup/README.md) | Model identities, protocols and original training records |
+| Choose a Trainium layout | [Hardware scaling](setup/hardware-scaling/README.md) | Measured latency, throughput and output fidelity, with CUDA reference |
 
 ```text
-paper/
-├── inference/    Recorded-output guide and experiment-group catalog
+experiments/
 ├── results/      Result tables, numerical inputs and CPU reproduction
-└── experiments/  Model/run bindings, protocols, training records and hardware study
+├── setup/        Model/run bindings, protocols, training records and hardware study
+└── inference/    Recorded-output guide and experiment-group catalog
 ```
 
-Videos and the numerical archive live in S3 under
-`releases/v1.0.0/inference/` and `releases/v1.0.0/results/`.
-This directory contains their guides, indexes and reproduction code.
+Recorded videos live in S3 under `releases/v1.0.0/inference/`. The numerical
+archive ships in `results/`. This directory contains their guides, indexes and
+reproduction code.
 To generate a new answer, follow the [model tutorial](../model/README.md);
 to score your own outputs, follow [evaluation](../benchmark/evaluate.md).

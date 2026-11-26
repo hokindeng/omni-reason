@@ -117,4 +117,4 @@ by task and evaluation ID, not fresh proof of the bytes sent to the provider.
 
 Use each experiment's own configuration. Main used 50 steps and CFG 1.5;
 external benchmarks used paired 30-step, CFG 3 generation. See
-[experiment settings](../experiments/README.md) and [numerical results](../results/README.md).
+[experiment settings](../setup/README.md) and [numerical results](../results/README.md).

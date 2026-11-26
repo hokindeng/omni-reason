@@ -89,7 +89,7 @@ Omni-Reason-1 **16/170 (9.4%)**; LTX-2.3 Base without fine-tuning, 2/170 (1.2%).
 Mini uses the paper’s 141 fixed common samples; downloadable Benchmark Mini contains 170 samples.
 <!-- paper-highlights:end -->
 
-[Full tables and definitions](https://github.com/hokindeng/omni-reason/blob/main/paper/results/tables.md).
+[Full tables and definitions](https://github.com/hokindeng/omni-reason/blob/main/experiments/results/tables.md).
 
 ## Included resources
 
@@ -197,7 +197,7 @@ each request still encodes its own media. Follow your hardware guide's Python ex
 explain Trainium layouts and optional CUDA acceleration. Default CUDA reuse was
 exact in the paired checks; optional fast/compiled and advanced Trainium CP
 layouts can change pixels and task behavior. The
-[hardware study](https://github.com/hokindeng/omni-reason/tree/main/paper/experiments/hardware-scaling)
+[hardware study](https://github.com/hokindeng/omni-reason/tree/main/experiments/setup/hardware-scaling)
 reports sampling latency, throughput and fidelity separately from task-success scores.
 
 ## Fine-tune on your own video tasks
@@ -219,8 +219,8 @@ The included examples generate 25-frame videos. Inspect the actual answers:
 successful execution does not guarantee task completion. The guide includes an
 object-removal failure as well as robot and Reference examples.
 These examples are not a reproduction of the paper's full evaluation. See
-[recorded inference](https://github.com/hokindeng/omni-reason/blob/main/paper/inference/README.md)
-and [offline results](https://github.com/hokindeng/omni-reason/blob/main/paper/results/README.md)
+[recorded inference](https://github.com/hokindeng/omni-reason/blob/main/experiments/inference/README.md)
+and [offline results](https://github.com/hokindeng/omni-reason/blob/main/experiments/results/README.md)
 for the paper experiments. Longer videos, other resolutions and other devices
 may require more resources.
 

@@ -119,7 +119,7 @@ videos, construct Judge inputs and produce a score with coverage information.
 Full task success requires at least three sample passes; Mini uses one sample
 per task. Missing, unsupported and unjudged outputs remain visible.
 
-For existing paper videos and scores, use [paper resources](../paper/README.md).
+For existing paper videos and scores, use [paper resources](../experiments/README.md).
 
 ## Continue or troubleshoot a download
 

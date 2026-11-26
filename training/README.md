@@ -211,7 +211,7 @@ space falls below 300 GB. Adjust `runtime.safety` for your run and storage budge
 
 Six updates test the mechanism, not convergence. Inspect held-out video answers
 and use the [Benchmark workflow](../benchmark/README.md) to evaluate your own
-model. The [paper training records](../paper/experiments/training/README.md)
+model. The [paper training records](../experiments/setup/training/README.md)
 describe the original experiment rather than a promise of exact reproduction.
 
 ## Layout

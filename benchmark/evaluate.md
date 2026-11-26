@@ -6,7 +6,7 @@ Evaluate the videos produced by your model against the fixed task instructions.
 The workflow below gives you three inspectable artifacts: a sample-to-output
 record, the Judge's per-sample evidence, and an HTML report with scores **and
 coverage**. To reproduce the paper's existing numbers without generating or
-judging new videos, use [saved-result reproduction](../paper/results/README.md).
+judging new videos, use [saved-result reproduction](../experiments/results/README.md).
 
 Run GPT-as-Judge with your own GPT API access. Each task’s **Core** defines the
 operation being assessed; [read the judging standard](judge/README.md#judging-standard).

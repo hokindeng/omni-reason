@@ -44,7 +44,7 @@ Trainium mean is 6.623 s here; the separate 20-run mean is 6.397 s.
 From the repository root, with ordinary CPU Python:
 
 ```bash
-python paper/experiments/hardware-scaling/reproduce.py --output work/hardware-scaling
+python experiments/setup/hardware-scaling/reproduce.py --output work/hardware-scaling
 ```
 
 The command verifies the checked-in input identities and writes `summary.json`
@@ -112,7 +112,7 @@ measure() {
     -v "/tmp/omni-neuron-$(id -u):/locks" \
     -v "$PWD:/source:ro" -v "$PWD/work/trainium:/work" \
     --entrypoint python omni-reason-neuron:1.0.0 \
-    /source/paper/experiments/hardware-scaling/run.py "$@" \
+    /source/experiments/setup/hardware-scaling/run.py "$@" \
     --assets /work/model-assets
 }
 measure prepare --work /work/scaling-inputs
@@ -143,7 +143,7 @@ For standard CUDA, install the CUDA environment, transfer the same CPU-prepared
 directory by its recorded hashes to the GPU host, and run:
 
 ```bash
-python paper/experiments/hardware-scaling/run.py cuda \
+python experiments/setup/hardware-scaling/run.py cuda \
   --assets work/model-assets --work work/scaling-inputs \
   --output work/scaling-cuda --warm 5
 ```
@@ -154,7 +154,7 @@ Large generated-media evidence is referenced by the versioned `download.json`.
 After following the [S3 access guide](../../../docs/access.md), run:
 
 ```bash
-python toolkit/run.py fetch paper/experiments/hardware-scaling/download.json --output work/hardware-evidence
+python toolkit/run.py fetch experiments/setup/hardware-scaling/download.json --output work/hardware-evidence
 ```
 
 Task inputs follow the original Benchmark/Model licenses and access conditions.

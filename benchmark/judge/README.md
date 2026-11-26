@@ -100,4 +100,4 @@ Failed jobs are execution errors; Pending/Running jobs remain unjudged. Use
 `videoeval resume work/judge-run --retry-failed` after fixing an eligible runtime
 error. Completed jobs are retained; human-review blocks are not automatically
 retried. Export again after completion and use new conversion filenames.
-For offline paper-number reproduction, use [saved results](../../paper/results/README.md).
+For offline paper-number reproduction, use [saved results](../../experiments/results/README.md).

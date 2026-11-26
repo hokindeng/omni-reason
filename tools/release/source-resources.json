@@ -332,7 +332,7 @@
       }
     },
     {
-      "path": "paper/results/data/closed-mini-source-bindings.json",
+      "path": "experiments/results/data/closed-mini-source-bindings.json",
       "bytes": 2731407,
       "sha256": "507bca3c3380eadc4bb783b9c99556023592e984be04cbfd130cef3f021d7605",
       "group": "results",
@@ -342,7 +342,7 @@
       }
     },
     {
-      "path": "paper/results/data/external-per-video.json",
+      "path": "experiments/results/data/external-per-video.json",
       "bytes": 5298248,
       "sha256": "38051cdc2250417cefa484b97789afdc32bb4d9665d76964f987741f5f632f38",
       "group": "results",
@@ -352,7 +352,7 @@
       }
     },
     {
-      "path": "paper/results/data/raw-judgments.csv",
+      "path": "experiments/results/data/raw-judgments.csv",
       "bytes": 2142953,
       "sha256": "93a7a883c4fcb1854854698402bff95441840e1ca49ddf505f5b4a23b4045361",
       "group": "results",
@@ -362,7 +362,7 @@
       }
     },
     {
-      "path": "paper/results/data/training-psnr-per-sample.csv",
+      "path": "experiments/results/data/training-psnr-per-sample.csv",
       "bytes": 7692680,
       "sha256": "3b7511a128b64ed8734bcdbb614ca8f3a630774aa5affbbb3d84c898753416bb",
       "group": "results",
@@ -372,7 +372,7 @@
       }
     },
     {
-      "path": "paper/results/data/training-samples.csv",
+      "path": "experiments/results/data/training-samples.csv",
       "bytes": 5173009,
       "sha256": "5eb28720efaddb16b95d0ba23e8fb37f03896a463ee2f8cfec1c2690bcbbb577",
       "group": "results",
@@ -382,7 +382,7 @@
       }
     },
     {
-      "path": "paper/results/data/validation-per-draw.csv",
+      "path": "experiments/results/data/validation-per-draw.csv",
       "bytes": 8610041,
       "sha256": "17174670fef804bf48b59ef87fd3d336b264606d8b44f9334b6a7095e193e356",
       "group": "results",

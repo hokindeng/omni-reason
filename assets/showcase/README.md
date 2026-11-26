@@ -41,4 +41,4 @@ Transparent images and animations follow the page theme. The homepage tour and m
 
 Paper and data comparisons preserve aspect ratio. The short runtime examples match the documented first-window resampling and crop. Action prediction and paper unfolding play the complete observed input first, then reveal the continuation while holding the input end frame. No model content is repaired.
 
-See the [complete results](../../paper/results/tables.md) and [recorded-output guide](../../paper/inference/README.md) for coverage and original downloads.
+See the [complete results](../../experiments/results/tables.md) and [recorded-output guide](../../experiments/inference/README.md) for coverage and original downloads.

@@ -14,13 +14,13 @@ table are relative to the S3 root.
 | Main benchmark | `benchmark/full/main/task-downloads.json` | 850 samples across 170 tasks |
 | Transfer benchmark | `benchmark/full/transfer/task-downloads.json` | 849 samples across 170 tasks |
 | Mini benchmark | `benchmark/mini/task-downloads.json` | 170 first samples; [benchmark guide](../benchmark/README.md) |
-| Model outputs | `inference/manifest.json` | [Model and experiment directory](../paper/inference/README.md) |
+| Model outputs | `inference/manifest.json` | [Model and experiment directory](../experiments/inference/README.md) |
 | Selected model/task outputs | `inference/task-downloads.json` | Main, Transfer and Mini; repeat `--model` and `--task` with `python toolkit/run.py download-outputs` |
 | Omni-Reason-1 components | `models/omni-reason-1/model_index.json` | Transformer, VAE, text conditioning and sampling; [setup and inference](../model/README.md) |
 | Complete model runtime | `models/omni-reason-1/assets.json` | 27 files / 56.04 GB; example inputs are listed separately |
 | Benchmark task downloads | `benchmark/<view>/task-downloads.json` | Select mini, full/main or full/transfer, then task keys |
-| Paper scalar results | `results/download.json` | About 8 MB; [one-command reproduction](../paper/results/README.md) |
-| Hardware-scaling evidence | `results/hardware-scaling/download.json` | Timing, throughput and fidelity; [experiment guide](../paper/experiments/hardware-scaling/README.md) |
+| Paper scalar results | `results/download.json` | About 8 MB; [one-command reproduction](../experiments/results/README.md) |
+| Hardware-scaling evidence | `results/hardware-scaling/download.json` | Timing, throughput and fidelity; [experiment guide](../experiments/setup/hardware-scaling/README.md) |
 | Source archives | `release.json` → `code_archives` | Exact source revisions and complete-resource archives |
 | Python package | `code/python/manifest.json` | The `omni-reason` wheel and source distribution with checksums; [installation guide](cli.md) |
 
