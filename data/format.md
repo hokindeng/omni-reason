@@ -2,8 +2,10 @@
 
 Data and Benchmark use the same basic sample interface:
 
-- **TV2V:** Input + Prompt → Target.
-- **RV2V:** Input + Prompt + Reference → Target.
+- **TV2V** (text + video → video): Input + instruction → Target.
+- **RV2V** (reference + video → video): Input + instruction + Reference → Target.
+
+The instruction is the sample's text, stored in `prompt.txt`.
 
 The task determines what the answer video represents: an edited scene, a mask,
 a trajectory, a future sequence or another visual result.
@@ -13,7 +15,7 @@ a trajectory, a future sequence or another visual result.
 | File | Meaning | Use during generation |
 | --- | --- | --- |
 | `input_video.mp4` | Observed video | Model input |
-| `prompt.txt` | Original sample instruction | Model input |
+| `prompt.txt` | Instruction: the original sample text | Model input |
 | `reference/` | Separate conditioning assets, when declared | All required assets |
 | `target_video.mp4` | Expected answer | Supervision or evaluation only |
 | `metadata.json` | Task, source, references and media properties | Read to interpret the sample |
@@ -29,7 +31,7 @@ After the [Data download tutorial](README.md):
 python toolkit/run.py read-sample work/selected-data --task rv2v:Task_251
 ```
 
-The report supplies the actual sample directory, prompt, normalized metadata,
+The report supplies the actual sample directory, instruction (`prompt`), normalized metadata,
 validation and file identities. `metadata.reference.assets` lists references;
 resolve their paths against `sample_directory`. Use `--first` to inspect the
 first sample in a directory, or pass an actual sample path directly.

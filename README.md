@@ -56,7 +56,8 @@ answers using either of the two input types below.
 
 <!-- media:homepage:end -->
 
-TV2V uses a video and an instruction; RV2V adds independent references.
+TV2V (text + video → video) uses a video and an instruction; RV2V
+(reference + video → video) adds independent references.
 Training pairs these inputs with target videos; inference produces new video
 answers. [Explore the data](data/README.md) or
 [inspect recorded model outputs](paper/inference/README.md).
