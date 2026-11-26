@@ -136,25 +136,24 @@ input evidence, task definitions and generated-video hashes.
 
 ## 4. Run GPT-as-Judge
 
-Use Python 3.11+ for the Judge's separate environment, Docker, and your own
-configured API provider. Follow [Judge installation](judge/README.md),
-including the scheduler host's `OPENAI_API_KEY` and, for a custom provider,
-`OPENAI_BASE_URL`. Keep credentials outside the Docker runtime and data files.
+Use Python 3.11+ for the Judge's separate environment, Docker, and an OpenAI
+API key. Follow [Judge installation](judge/README.md), including the scheduler
+host's `OPENAI_API_KEY`. Keep credentials outside the Docker runtime and data files.
 Then validate and run:
 
 ```bash
 work/judge-env/bin/videoeval validate work/judge-input.jsonl
 work/judge-env/bin/videoeval run work/judge-input.jsonl \
-  --model YOUR_JUDGE_MODEL --reasoning-effort high \
+  --model gpt-6-astra --reasoning-effort high \
   --output work/judge-run
 work/judge-env/bin/videoeval status work/judge-run
 work/judge-env/bin/videoeval export work/judge-run
 ```
 
-Replace `YOUR_JUDGE_MODEL` with your provider's identifier. The recorded paper
-Judge model is `global.openai.gpt-6-astra`; a different model is a new evaluation
-configuration. Keep credentials in your provider's normal configuration, never
-in datasets or repository files.
+The paper's Judge is OpenAI GPT-6 Astra (`gpt-6-astra`) with reasoning effort
+`high`, as in the command above. A different model is a new evaluation
+configuration. Keep credentials in your environment, never in datasets or
+repository files.
 
 The run folder retains configuration, task/instruction snapshots, per-sample
 media hashes, evidence traces and `results.jsonl`. Schema validation alone does

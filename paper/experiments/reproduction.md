@@ -27,8 +27,8 @@ independently of these historical files.
 
 The frozen task definitions are Task-SOT v2.1.0; the underlying sample records
 use bench v1.4.0 / bench-v0005. The released view manifests resolve these records
-to accessible packages. The recorded Judge API alias was
-`global.openai.gpt-6-astra`; a finer provider model revision was not recovered.
+to accessible packages. The Judge model was
+OpenAI GPT-6 Astra (`gpt-6-astra`); a finer model snapshot was not recovered.
 The Judge implementation revision is recorded per run in the experiment index.
 
 Main model outputs, saved judgments and sample identities are linked by

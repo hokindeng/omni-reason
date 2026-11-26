@@ -143,7 +143,7 @@
 {"bytes": 207891, "path": "assets/showcase/runtime-robot.mp4", "sha256": "53d5a200fd7d255bb24f9c608b9769c19cd7f34b0fbe5ad60b1211c22217e6bf"}
 {"bytes": 6901, "path": "benchmark/README.md", "sha256": "3575f027a8235817b6b71af225fa9c03c550fd6a033ef3d6e0dc2204e0cc65fa"}
 {"bytes": 78, "path": "benchmark/__init__.py", "sha256": "f59a7b137d2a27bdf250748ab76aaf95a7bf1488bf83ab7f1be48f46d99c7b1f"}
-{"bytes": 10279, "path": "benchmark/evaluate.md", "sha256": "5c3e9a70a2834bc313c038695e2a8e31536ba11cb9445476d1066390f28fa10e"}
+{"bytes": 10181, "path": "benchmark/evaluate.md", "sha256": "fb1ffb87cef7fa00c7fc2fe34f222fa926b1609258594e503d669304b44155ed"}
 {"bytes": 23438, "path": "benchmark/evaluate.py", "sha256": "a6b90564c0229023810145b79243decaa367dd24cb311a4a598b577e703be2f8"}
 {"bytes": 5068, "path": "benchmark/indexes/full-main/manifest.json", "sha256": "cf8896ad6320f132d7112ae8b6fce0251113b5d037c347f943fadf1322f63268"}
 {"bytes": 212384, "path": "benchmark/indexes/full-main/samples.jsonl", "sha256": "f6cb4798118c1a52daf817c71bde23010f253a2a518771c80164ff3944f6ed6e"}
@@ -153,7 +153,7 @@
 {"bytes": 47911, "path": "benchmark/indexes/mini.json", "sha256": "5fcba4b08757dec9979c70209715c22adaa50351e32bc8de45441a9599b88cb4"}
 {"bytes": 325, "path": "benchmark/indexes/views.json", "sha256": "06de1128b7627146460113b108cecc9cf6596e9b5d2783779994274428511bda"}
 {"bytes": 3181, "path": "benchmark/judge-input.md", "sha256": "8cc75e8be58ca967bcaa6d5a5bdef06bb8c1222df75f595aa2d07361406616e0"}
-{"bytes": 4896, "path": "benchmark/judge/README.md", "sha256": "4bbe4eac2e2a62bb1bfa9b4e096e2a2d830169390433c3f86dbb365a8fc7cb44"}
+{"bytes": 4609, "path": "benchmark/judge/README.md", "sha256": "d89b59af804995f0c27df10a4d9158e09267b7db551ee312135db78277483c56"}
 {"bytes": 7663, "path": "benchmark/judge/instructions.txt", "sha256": "3a8a10aba9f7d14bef9401952c4c5d84cc35ca347f854862c28b7010bf41faa3"}
 {"bytes": 502, "path": "benchmark/judge/plugins/core/pyproject.toml", "sha256": "9bbaa2c3c92b35f47ebbe05f04aa096da210050e7f18de87516154a78b2abdbc"}
 {"bytes": 73, "path": "benchmark/judge/plugins/core/src/videoeval_core/__init__.py", "sha256": "ade8af58e8da29c827d2ea223f0dfac2e718c8a1ebe95fedda34fa26a3e83c45"}
@@ -379,7 +379,7 @@
 {"bytes": 10083, "path": "paper/experiments/hardware-scaling/trainium-vs-gpu.svg", "sha256": "0a2e110c4bf11c81885eaa049a632f9c9b293572f597fb59b858cac3ee45c55f"}
 {"bytes": 11507, "path": "paper/experiments/hardware-scaling/trainium_benchmark.py", "sha256": "95333f17fc8a848f5fd3016222efbbaa0319affc0d2d6ab26829bcf5c4b0054d"}
 {"bytes": 32865, "path": "paper/experiments/index.json", "sha256": "e8ee697489ab516b0a47b4366206994a4d3a7bfb23c0c41d540f82ee597ed074"}
-{"bytes": 3347, "path": "paper/experiments/reproduction.md", "sha256": "4310083dda05583e6920bbd50c89e1f54fbcc7995635280269f6a640c0778357"}
+{"bytes": 3332, "path": "paper/experiments/reproduction.md", "sha256": "8c4f9d818e4dec04761f36bb6d76f3096daae05eb9787ecffac807a3f63de4c5"}
 {"bytes": 1350, "path": "paper/experiments/training/README.md", "sha256": "7a04c586990bac6842e3565eaec765c29c371d92308507a197261f601cbfa2d7"}
 {"bytes": 1842, "path": "paper/experiments/training/configs/2026-10-16_continue-transform.py", "sha256": "70e3910f11223dc0620436b405bccfaed8af93a7341ffd29bbeaf1d516d384d1"}
 {"bytes": 328, "path": "paper/experiments/training/configs/2026-10-16_cosine-policy.json", "sha256": "58e24b09a4a903535be994f13a87ab07df7287318f5e4ae851f19c133a33e54a"}
