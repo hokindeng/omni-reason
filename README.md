@@ -96,12 +96,12 @@ We also provide a [NVIDIA GPU / CUDA tutorial](model/cuda.md). Both routes inclu
 
 | Resource | What you can build on |
 | --- | --- |
-| **[Train your model](training/README.md)** | The actual Trainium training code: fine-tune on your tasks, save and resume, then export for GPU inference. |
+| **[Train your model](training/README.md)** | The actual Trainium training code: fine-tune on your tasks, save and resume. |
 | **[Use Omni-Reason-Data](data/README.md)** | **340 tasks and 30.66 million sample pairs** in a shared video format, for training, analysis and method development. Download only the tasks you need. |
 | **[Evaluate with Omni-Reason-Bench](benchmark/README.md)** | Fixed Main, Transfer and Mini samples, task-level success and coverage reporting. Connect your model and your own Judge API. |
 | **[Create your own data](pipelines/README.md)** | **340 original task pipelines**, reusable templates and an agent skill: understand the construction methods, then build, check and export new tasks from your own material. |
 
-Model weights are on **Hugging Face**, with a matching versioned **S3 mirror**. [Data](https://platform.omni-reason.com/data) and [Benchmark](https://platform.omni-reason.com/bench) are requested and downloaded through **Platform**; recorded outputs use the S3 [access process](docs/access.md). GitHub holds the implementation, guides, indexes and lightweight illustrations.
+Model weights are on **Hugging Face**. [Data](https://platform.omni-reason.com/data) and [Benchmark](https://platform.omni-reason.com/bench) are requested and downloaded through **Platform**; recorded outputs use the S3 [access process](docs/access.md). GitHub holds the implementation, guides, indexes and lightweight illustrations.
 
 <details>
 <summary>Repository map and technical references</summary>
