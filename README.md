@@ -102,16 +102,19 @@ Mini uses the paper’s 141 fixed common samples; downloadable Benchmark Mini co
 ### Use Platform
 
 Open [Platform](https://platform.omni-reason.com/) in your browser, or use your
-account from the terminal. In an activated Python 3.11+ environment:
+account from the terminal. In an activated Python 3.11+ environment, from the
+repository root:
 
 ```bash
 python -m pip install omni-reason
 omni-reason login
-omni-reason tv2v "Highlight the visible robot in green." --input input.mp4 --output answer.mp4
+omni-reason tv2v "Create a frame-aligned depth visualization. Show the nearest surfaces in dark purple or blue and the farthest in dark red." \
+  --input assets/examples/custom-colorization-cuda.mp4 --output answer.mp4
 ```
 
-This submits your video to Platform, waits and saves the answer as `answer.mp4`.
-No local model or GPU is needed.
+This submits a short clip shipped in `assets/examples/` to Platform, waits and
+saves the answer as `answer.mp4`. Add `--dry-run` to check the input first,
+without signing in. No local model or GPU is needed.
 See the [CLI guide](docs/cli.md) for environment setup and your own inputs.
 
 ### Run the model fast on Amazon Trainium
