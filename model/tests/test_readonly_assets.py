@@ -19,4 +19,12 @@ class ReadOnlyAssets(unittest.TestCase):
                 with self.assertRaisesRegex(ValueError,'SHA-256 mismatch'):
                     prepare_assets(root,[row],'0'*40,offline=True)
 
+    def test_missing_asset_names_how_to_prepare_it(self):
+        with tempfile.TemporaryDirectory() as folder, patch('omni_reason.notices.install'):
+            row={'path':'data.bin','bytes':1,'sha256':'0'*64}
+            with self.assertRaisesRegex(ValueError,'--download-only --assets'):
+                prepare_assets(Path(folder),[row],'0'*40,offline=True)
+            with self.assertRaisesRegex(ValueError,'Run without --offline'):
+                prepare_assets(Path(folder),[row],'0'*40,offline=True,missing_hint='Run without --offline to download.')
+
 if __name__=='__main__':unittest.main()

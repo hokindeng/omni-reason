@@ -73,7 +73,12 @@ def download_file(name, root, revision):
                          'For restricted access, sign in with `hf auth login` first.') from None
 
 
-def prepare_assets(root, rows, revision, offline=False, *, verification_cache=None):
+MISSING_HINT = ('Prepare the model with `python model/run.py --download-only --assets DIR` '
+                'or copy it from the S3 mirror described in model/README.md.')
+
+
+def prepare_assets(root, rows, revision, offline=False, *, verification_cache=None,
+                   missing_hint=MISSING_HINT):
     from .notices import install
     root = root.resolve()
     root.mkdir(parents=True, exist_ok=True)
@@ -92,7 +97,7 @@ def prepare_assets(root, rows, revision, offline=False, *, verification_cache=No
         path = within(root, item['path'])
         if not path.exists():
             if offline:
-                raise ValueError(f'Missing local asset: {item["path"]}. Run without --offline to download.')
+                raise ValueError(f'Missing local asset: {item["path"]}. {missing_hint}')
             print(f'[{i}/{len(rows)}] Download {item["path"]}', flush=True)
             download_file(item['path'], root, revision)
         print(f'[{i}/{len(rows)}] Verify {item["path"]}', flush=True)

@@ -150,7 +150,9 @@ def main(argv=None, prog=None):
             if doctor(args)['status'] != 'PASS':
                 raise ValueError('Trainium runtime is unavailable; run --backend trainium --doctor before downloading.')
         paths = assets.trained_model_files(args.checkpoint) if args.checkpoint else {}
-        cache_options = {'verification_cache':args.cache_dir/'assets.json'} if args.backend=='trainium' else {}
+        cache_options = {'missing_hint':'Run without --offline to download.'}
+        if args.backend == 'trainium':
+            cache_options['verification_cache'] = args.cache_dir/'assets.json'
         if rows:
             paths.update(assets.prepare_assets(args.assets, rows, release['hf_runtime_commit'], args.offline, **cache_options))
         if examples:
