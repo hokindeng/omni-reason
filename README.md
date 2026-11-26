@@ -23,26 +23,15 @@
 
 **“Omni-Reason: A General Video Model That Solves More Than 100 Computer Vision Tasks.”**
 
-Omni-Reason pairs a general video model with unified data and a benchmark spanning **340 visual task types**. Give it a video and an instruction to track objects, restore or edit footage,
-reason about visual constraints, or predict goal-directed actions.
-Add a separate reference when the task needs appearance, identity or other context.
-The model returns a video answer: tracked objects, restored or edited footage,
-or a predicted continuation that you can preview, download and evaluate.
+Omni-Reason pairs a general video model with unified data and a benchmark spanning **340 visual task types**. Give it a video and an instruction to track objects, restore or edit footage, reason about visual constraints, or predict goal-directed actions. Add a separate reference when the task needs appearance, identity or other context. The model returns a video answer: tracked objects, restored or edited footage, or a predicted continuation that you can preview, download and evaluate.
 
-[Try Platform](https://platform.omni-reason.com/) in your browser. This free,
-non-commercial research service provides video generation and a private Gallery.
-[Create an account ↗](https://platform.omni-reason.com/register).
-You can also run the model on your own hardware with
-the guides below, under its component licenses.
+[Try Platform](https://platform.omni-reason.com/) in your browser. This free, non-commercial research service provides video generation and a private Gallery. [Create an account ↗](https://platform.omni-reason.com/register). You can also run the model on your own hardware with the guides below, under its component licenses.
 
-Prefer a terminal? [Install the CLI](docs/cli.md) for hosted generation and for
-Data and Benchmark downloads.
+Prefer a terminal? [Install the CLI](docs/cli.md) for hosted generation and for Data and Benchmark downloads.
 
 ## One shared interface for hundreds of visual tasks
 
-Omni-Reason-Data and Omni-Reason-Bench express **340 task types** through the
-same video interface. Omni-Reason-1 learns from 170 of them and generates video
-answers using either of the two input types below.
+Omni-Reason-Data and Omni-Reason-Bench express **340 task types** through the same video interface. Omni-Reason-1 learns from 170 of them and generates video answers using either of the two input types below.
 
 <!-- media:homepage:start -->
 <p align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/overview-dark.svg"><img src="assets/overview.svg" alt="Model interface and the two data paradigms" width="760"></picture></p>
@@ -53,17 +42,11 @@ answers using either of the two input types below.
 
 <!-- media:homepage:end -->
 
-TV2V (text + video → video) uses a video and an instruction; RV2V
-(reference + video → video) adds independent references.
-Training pairs these inputs with target videos; inference produces new video
-answers. [Explore the data](data/README.md) or
-[inspect recorded model outputs](experiments/inference/README.md).
+TV2V (text + video → video) uses a video and an instruction; RV2V (reference + video → video) adds independent references. Training pairs these inputs with target videos; inference produces new video answers. [Explore the data](data/README.md) or [inspect recorded model outputs](experiments/inference/README.md).
 
 ## Omni-Reason-1 leads on Omni-Reason-Bench
 
-Omni-Reason-1 passes **101 of 170 task types** in the Main evaluation.
-A task passes when at least three of its five evaluation samples explicitly pass.
-Transfer tests a separate set of task types outside fine-tuning.
+Omni-Reason-1 passes **101 of 170 task types** in the Main evaluation. A task passes when at least three of its five evaluation samples explicitly pass. Transfer tests a separate set of task types outside fine-tuning.
 
 <!-- paper-highlights:start -->
 **Main · 170 task types**
@@ -91,16 +74,13 @@ Omni-Reason-1 **16/170 (9.4%)**; LTX-2.3 Base without fine-tuning, 2/170 (1.2%).
 Mini uses the paper’s 141 fixed common samples; downloadable Benchmark Mini contains 170 samples.
 <!-- paper-highlights:end -->
 
-[Complete model and capability tables](experiments/results/tables.md) ·
-[Reproduce the numbers on CPU](experiments/results/README.md)
+[Complete model and capability tables](experiments/results/tables.md) · [Reproduce the numbers on CPU](experiments/results/README.md)
 
 ## Quick start
 
 ### Use Platform
 
-Open [Platform](https://platform.omni-reason.com/) in your browser, or use your
-account from the terminal. In an activated Python 3.11+ environment, from the
-repository root:
+Open [Platform](https://platform.omni-reason.com/) in your browser, or use your account from the terminal. In an activated Python 3.11+ environment, from the repository root:
 
 ```bash
 python -m pip install omni-reason
@@ -109,27 +89,17 @@ omni-reason tv2v "Create a frame-aligned depth visualization. Show the nearest s
   --input assets/examples/custom-colorization-cuda.mp4 --output answer.mp4
 ```
 
-This submits a short clip shipped in `assets/examples/` to Platform, waits and
-saves the answer as `answer.mp4`. Add `--dry-run` to check the input first,
-without signing in. No local model or GPU is needed.
-See the [CLI guide](docs/cli.md) for environment setup and your own inputs.
+This submits a short clip shipped in `assets/examples/` to Platform, waits and saves the answer as `answer.mp4`. Add `--dry-run` to check the input first, without signing in. No local model or GPU is needed. See the [CLI guide](docs/cli.md) for environment setup and your own inputs.
 
 ### Run the model fast on Amazon Trainium
 
-Follow the [Trainium tutorial](model/trainium.md) to prepare Neuron, assign chips
-and run the robot example. For repeated requests, the Trainium Engine keeps the
-model loaded; the [hardware study](experiments/setup/hardware-scaling/README.md)
-explains measured performance and output fidelity.
+Follow the [Trainium tutorial](model/trainium.md) to prepare Neuron, assign chips and run the robot example. For repeated requests, the Trainium Engine keeps the model loaded; the [hardware study](experiments/setup/hardware-scaling/README.md) explains measured performance and output fidelity.
 
-We also provide a [NVIDIA GPU / CUDA tutorial](model/cuda.md). Both routes include
-verified example inputs and produce `sample_000.mp4` plus the inference settings,
-without a Data or Benchmark download. The [model guide](model/README.md) covers
-hardware requirements, the Python API and offline use.
+We also provide a [NVIDIA GPU / CUDA tutorial](model/cuda.md). Both routes include verified example inputs and produce `sample_000.mp4` plus the inference settings, without a Data or Benchmark download. The [model guide](model/README.md) covers hardware requirements, the Python API and offline use.
 
 ## Explore more: training, data, benchmarks and data creation
 
-**Train models, use visual-task data, compare systems, or build your own dataset.**
-Each resource has its own guide and can be used independently.
+**Train models, use visual-task data, compare systems, or build your own dataset.** Each resource has its own guide and can be used independently.
 
 | Resource | What you can build on |
 | --- | --- |
@@ -138,10 +108,7 @@ Each resource has its own guide and can be used independently.
 | **[Evaluate with Omni-Reason-Bench](benchmark/README.md)** | Fixed Main, Transfer and Mini samples, task-level success and coverage reporting. Connect your model and your own Judge API. |
 | **[Create your own data](pipelines/README.md)** | **340 original task pipelines**, reusable templates and an agent skill: understand the construction methods, then build, check and export new tasks from your own material. |
 
-Model weights are on **Hugging Face**, with a matching versioned **S3 mirror**.
-[Data](https://platform.omni-reason.com/data) and [Benchmark](https://platform.omni-reason.com/bench) are requested and downloaded through
-**Platform**; recorded outputs use the S3 [access process](docs/access.md).
-GitHub holds the implementation, guides, indexes and lightweight illustrations.
+Model weights are on **Hugging Face**, with a matching versioned **S3 mirror**. [Data](https://platform.omni-reason.com/data) and [Benchmark](https://platform.omni-reason.com/bench) are requested and downloaded through **Platform**; recorded outputs use the S3 [access process](docs/access.md). GitHub holds the implementation, guides, indexes and lightweight illustrations.
 
 <details>
 <summary>Repository map and technical references</summary>
@@ -184,9 +151,6 @@ Use the [paper citation](docs/paper.md) when building on this work.
 ```
 <!-- citation:end -->
 
-Contributions, [new tasks](pipelines/templates/README.md) and
-usage reports (hokind@andrew.cmu.edu) are welcome.
+Contributions, [new tasks](pipelines/templates/README.md) and usage reports (hokind@andrew.cmu.edu) are welcome.
 
-Our original contributions use Apache-2.0. Third-party code, data and model
-components retain their applicable conditions;
-see [component licenses](docs/licenses.md).
+Our original contributions use Apache-2.0. Third-party code, data and model components retain their applicable conditions; see [component licenses](docs/licenses.md).
