@@ -80,7 +80,7 @@ measurements against the one-chip output, separate from the paper's task-success
 evaluation. Runtime hashes also verify repeatability within each tested layout.
 
 The cost calculation uses the historical Ohio Capacity Block rate of
-USD35.7608 per whole-instance hour, checked on 16 November2026, divided by
+USD 35.7608 per whole-instance hour, checked on 16 November 2026, divided by
 measured saturated throughput. It is a compute-use comparison for that rented
 16-chip instance; provisioned idle time, CPU serving, storage and network have
 separate costs. Obtain a current quote when making a deployment decision.

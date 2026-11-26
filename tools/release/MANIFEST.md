@@ -25,23 +25,23 @@ and navigation of this repository.
 
 | Fact | Maintained source | Derived or referring views |
 | --- | --- | --- |
-| Task names, counts and code locations | `data/task-catalog.json` | English/Chinese task directories |
-| Task meaning, capability/sub-capability, observed domains and input conditions | `data/tasks.jsonl` | Task-guide classifications, Chinese task directory and format readers |
-| Source identities, recorded terms and task attribution | `data/sources.json` | English/Chinese source directory and task-guide source links; does not grant S3 permission |
+| Task names, counts and code locations | `data/task-catalog.json` | Task directory |
+| Task meaning, capability/sub-capability, observed domains and input conditions | `data/tasks.jsonl` | Task-guide classifications, task directory and format readers |
+| Source identities, recorded terms and task attribution | `data/sources.json` | Source directory and task-guide source links; does not grant S3 permission |
 | Task Core used for judging | `benchmark/judge/plugins/core/src/videoeval_core/packs/task-cores.json` | Fixed `benchmark/judge/task-cores.json` snapshot; checked against task semantics |
 | English presentation of Task Core | `benchmark/judge/task-cores.en.json`, bound to the Core snapshot hash | Generated Task Core sections in task READMEs; the judging input remains unchanged |
 | Production implementation identity | `pipelines/tasks/registry.json` | Task export; joined by `task_key` |
 | Fixed benchmark membership | `benchmark/task-splits.json` and view indexes | Data catalog checks, evaluation preparation |
-| Recorded output groups | `paper/inference/indexes/catalog.json`, a frozen S3 catalog copy | English/Chinese group directories |
+| Recorded output groups | `paper/inference/indexes/catalog.json`, a frozen S3 catalog copy | Group directories |
 | Paper measurements | `paper/results/manifest.json` and its bound inputs | Recomputed aggregates, summary, tables and homepage/HF result blocks |
 | Hardware scaling measurements | `paper/experiments/hardware-scaling/config.json`, `measurements.csv`, `quality.csv` | E.2 scaling, throughput and fidelity; E.3 whole-host versus GPU comparison; separate from task-success measurements |
 | Model/run names and identities | `paper/experiments/index.json` | Result labels and joins to inference groups |
 | Runnable training implementation and starter recipe | `training/omni_reason_training/` and `training/configs/trainium.yaml` | Training guide and model export interface; original paper records stay frozen |
 | Citation | `tools/release/citation.cff` | Citation page and BibTeX |
-| Python dependencies of the source checkout | Root `pyproject.toml` | Editable source install; the published `omni-reason` package is built in the separate `omni-reason-cli` repository |
-| Published package and hosted client | `omni-reason-cli` repository | `omni-reason` on PyPI; pins a commit of this repository |
+| Python dependencies of the source checkout | Root `pyproject.toml` | Editable source install; it pulls the published `omni-reason` client as a dependency |
+| Published package and hosted client | Built from a separate repository | `omni-reason` on PyPI |
 | Shared inference/training helpers | `model/omni_reason/parallel/` and `model/omni_reason/weights.py` | CUDA/Neuron inference and source-based training |
-| Video presentation, instructions and selected upstream sample identities | `assets/showcase/manifest.json` | Homepage/module video entries, HF video block, Chinese playback page and media credits joined with the source catalog |
+| Video presentation, instructions and selected upstream sample identities | `assets/showcase/manifest.json` | Homepage/module video entries, HF video block and media credits joined with the source catalog |
 
 The task catalogs describe complementary fields, not independent task rosters.
 Shared task keys, splits and implementation paths must agree. A paper input
@@ -49,12 +49,10 @@ snapshot retains its original bytes even when a live download index evolves.
 
 Run `python3 tools/release/render_docs.py --check` to check generated views.
 After verified numerical changes, update `paper/results/recomputed.json` from
-the reproduction output, then run the renderer. For the local Chinese authoring
-tree, add `--review-root ../review-zh`; it is not another code checkout.
+the reproduction output, then run the renderer.
 
 Each module README owns its entry and links complete workflow tutorials. Model
 keeps separate CUDA and Trainium tutorials, with shared assets and defaults. The homepage introduces value
 and directs readers to it; HF cards keep a brief resource-specific entry.
-Chinese prose is the author-review source, with matching English publication
-text. Code, scientific inputs and hosted payload manifests determine factual
-behavior; neither language independently redefines them.
+Code, scientific inputs and hosted payload manifests determine factual
+behavior; prose does not redefine them.

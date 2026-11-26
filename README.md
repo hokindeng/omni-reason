@@ -7,7 +7,7 @@
   </a>
 </h1>
 
-<h2 align="center"><img src="assets/navigation/title-spacer.svg" alt="" width="130" height="32" align="left"><a href="https://platform.omni-reason.com/"><img src="assets/navigation/studio.svg" alt="Platform" width="130" height="32" align="right"></a>Omni-Reason-1</h2>
+<h2 align="center"><picture><img src="assets/navigation/title-spacer.svg" alt="" width="130" height="32" align="left"></picture><a href="https://platform.omni-reason.com/"><img src="assets/navigation/platform.svg" alt="Platform" width="130" height="32" align="right"></a>Omni-Reason-1</h2>
 
 <p align="center">
   <strong>One video model. 300+ computer vision tasks.</strong><br>
@@ -56,7 +56,8 @@ answers using either of the two input types below.
 
 <!-- media:homepage:end -->
 
-TV2V uses a video and an instruction; RV2V adds independent references.
+TV2V (text + video → video) uses a video and an instruction; RV2V
+(reference + video → video) adds independent references.
 Training pairs these inputs with target videos; inference produces new video
 answers. [Explore the data](data/README.md) or
 [inspect recorded model outputs](paper/inference/README.md).
@@ -101,16 +102,19 @@ Mini uses the paper’s 141 fixed common samples; downloadable Benchmark Mini co
 ### Use Platform
 
 Open [Platform](https://platform.omni-reason.com/) in your browser, or use your
-account from the terminal. In an activated Python 3.11+ environment:
+account from the terminal. In an activated Python 3.11+ environment, from the
+repository root:
 
 ```bash
 python -m pip install omni-reason
 omni-reason login
-omni-reason tv2v "Highlight the visible robot in green." --input input.mp4 --output answer.mp4
+omni-reason tv2v "Create a frame-aligned depth visualization. Show the nearest surfaces in dark purple or blue and the farthest in dark red." \
+  --input assets/examples/custom-colorization-cuda.mp4 --output answer.mp4
 ```
 
-This submits your video to Platform, waits and saves the answer as `answer.mp4`.
-No local model or GPU is needed.
+This submits a short clip shipped in `assets/examples/` to Platform, waits and
+saves the answer as `answer.mp4`. Add `--dry-run` to check the input first,
+without signing in. No local model or GPU is needed.
 See the [CLI guide](docs/cli.md) for environment setup and your own inputs.
 
 ### Run the model fast on Amazon Trainium

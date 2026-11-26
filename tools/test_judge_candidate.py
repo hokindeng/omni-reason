@@ -25,7 +25,7 @@ class JudgeChecks(unittest.TestCase):
         self.assertEqual(mode.name,'core-only')
         self.assertEqual(Config(model='offline-fixture',protocol='core-only').protocol,'core-only')
         instruction=mode.default_instruction().encode()
-        self.assertEqual(instruction,(ROOT/'benchmark/judge/CORE_ONLY.md').read_bytes())
+        self.assertEqual(instruction,(ROOT/'benchmark/judge/instructions.txt').read_bytes())
         self.assertEqual(hashlib.sha256(instruction).hexdigest(),'3a8a10aba9f7d14bef9401952c4c5d84cc35ca347f854862c28b7010bf41faa3')
         snapshot=mode.snapshots(Config(model='offline-fixture',protocol='core-only'))['task-cores.json'].encode()
         self.assertEqual(snapshot,(ROOT/'benchmark/judge/task-cores.json').read_bytes())

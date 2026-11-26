@@ -5,7 +5,7 @@ Verified, resumable transfers come from the omni-reason package (pip install omn
 try:
     from omni_reason_downloads import StorageError, atomic_json, download, sha  # noqa: F401
 except ImportError:
-    raise ImportError('Install the download client in this environment: python -m pip install "omni-reason>=1.1.0"') from None
+    raise ImportError('Install the download client in this environment: python -m pip install "omni-reason~=1.1.0"') from None
 
 
 def storage_error(exc, resource=None):

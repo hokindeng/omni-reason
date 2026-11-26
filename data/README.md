@@ -134,9 +134,9 @@ successful download. See [access troubleshooting](../docs/access.md#troubleshoot
 
 ## Resource organization and next steps
 
-S3 `releases/v1.0.0/data/` supplies task catalogs and version-bound indexes.
-Actual sample bytes remain in `tv2v-data` and `rv2v-data`. The downloader
-resolves these locations and retrieves the selected versions.
+Platform supplies the task catalogs, version-bound indexes and short-lived
+download links. The `omni-reason` command resolves the selected sample versions
+and retrieves them; no AWS account is needed.
 [Platform](https://platform.omni-reason.com/data) provides the Data description and access entry.
 
 The collection does not include historical LTX-preencoded training artifacts

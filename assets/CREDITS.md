@@ -24,6 +24,8 @@ Credit belongs to the authors and contributors of the linked source projects. Ou
 | Unfold the paper. Reveal the holes. (`model-tour.mp4`) | Omni-Reason contributors | [Apache-2.0 for project-owned contributions; incorporated third-party material retains its own terms](../data/sources.md#s095) |
 | Move the green packet into the sink. (`model-tour.mp4`) | [DROID](https://droid-dataset.github.io/) | [CC-BY-4.0](../data/sources.md#s069) |
 
+Rows name each clip by its MP4 file in [`showcase/`](showcase/). Pages show the same clip as `-light`/`-dark` WebP or WebM animations, with `-poster.png` stills.
+
 ## Conditions that travel with the media
 
 - DROID: credit Alexander Khazatsky et al. and the DROID contributors. SANPO-Synthetic: credit the SANPO contributors, Google Research and Parallel Domain. Their selected dataset media use [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/): keep attribution, a license link and a description of changes.
@@ -32,7 +34,7 @@ Credit belongs to the authors and contributors of the linked source projects. Ou
 
 ## Derived images, inputs and composites
 
-- The dataset frame strips use DROID Task 264 and RV Task 251. Their targets are supervision, not generated model answers. The cross-view reference is the task-declared first frame from the target camera.
+- The dataset frame strips use `tv2v:Task_264` (DROID) and `rv2v:Task_251`. Their targets are supervision, not generated model answers. The cross-view reference is the task-declared first frame from the target camera.
 - The robot tutorial input is `examples/robot/input.mp4`. The custom film tutorial uses `examples/colorization-bbb/input.mp4` and `reference.png`: grayscale footage and its RGB first frame. It is a separate demonstration, not an official Benchmark sample or score.
 - The overview combines DROID and Big Buck Bunny frames with project-authored layout. The tour has its own selected cases in the shared manifest; tutorial inputs remain unchanged. All constituent source conditions remain.
 - Logos, navigation graphics and numerical result charts are project-authored. Task 654 bundles unmodified Roboto Mono, copyright 2015 The Roboto Mono Project Authors, under its [SIL OFL 1.1](https://github.com/hokindeng/omni-reason/blob/main/pipelines/tasks/tv2v/Task_654/assets/OFL.txt).
@@ -47,11 +49,19 @@ Presentation changes include frame extraction, resizing, padding, labels and com
 
 DROID 1.0.1; TRI+938130c4+2023-08-09-11h-12m-43s; 23404442.mp4
 
+`Task_264_robot_masked_action_visualization_000003059`
+
+DROID 1.0.1; RPL+cb4f6842+2023-05-29-18h-03m-51s
+
 ### tv2v:Task_47
 
 `Task_47_depth_estimation_000003923`
 
 SANPO_Synthetic; session 1f4ebaa8a3fbb660cd2d7457b80d5022ad7d3d80c424316b17f763068d0a7a4c; camera_head/left; frames 0–49
+
+`Task_47_depth_estimation_000004677`
+
+SANPO_Synthetic; SANPO_Synthetic:82249a829972256c41cc3489a4a4b7e13bd6e13d9a65044f7d0bc59ccc20b535:segment=0000-of-0001
 
 ### tv2v:Task_405
 
@@ -77,6 +87,10 @@ Procedural scene; seed 306001033
 
 DROID 1.0.1; RPL+cb4f6842+2023-05-23-14h-47m-12s:ext1; 24013089.mp4
 
+`Task_298_droid_language_conditioned_robot_task_completion_000014324`
+
+DROID 1.0.1 720p subset; RPL+cb4f6842+2023-06-05-16h-05m-19s:ext1
+
 ### rv2v:Task_251
 
 `Task_251_real_robot_cross_view_translation_000073986`
@@ -89,28 +103,10 @@ cadene/droid@c8fbc029c9786fd4377ea20d9535e86d88199c0f; episode_073986. Exterior 
 
 (c) copyright 2008, Blender Foundation / www.bigbuckbunny.org. Big Buck Bunny film excerpt, CC BY 3.0; frames 3498–3578 at 24 fps. Derived from Task 405 clean footage: grayscale input and RGB first-frame reference. This custom demonstration is not a Benchmark member.
 
-### tv2v:Task_264
-
-`Task_264_robot_masked_action_visualization_000003059`
-
-DROID 1.0.1; RPL+cb4f6842+2023-05-29-18h-03m-51s
-
-### tv2v:Task_47
-
-`Task_47_depth_estimation_000004677`
-
-SANPO_Synthetic; SANPO_Synthetic:82249a829972256c41cc3489a4a4b7e13bd6e13d9a65044f7d0bc59ccc20b535:segment=0000-of-0001
-
 ### tv2v:Task_406
 
 `Task_406_paper_folding_punch_unfolding_000008068`
 
 paper_folding_punch_unfolding_procedural; candidate-000008068
-
-### tv2v:Task_298
-
-`Task_298_droid_language_conditioned_robot_task_completion_000014324`
-
-DROID 1.0.1 720p subset; RPL+cb4f6842+2023-06-05-16h-05m-19s:ext1
 
 File hashes and transformations are recorded in the [showcase manifest](showcase/manifest.json), [frame-strip provenance](examples/sources.json) and [CUDA example provenance](examples/cuda-sources.json).
