@@ -8,3 +8,6 @@ toolkit/acceptance/
 /build/
 /dist/
 /acceptance/
+.omni-transfer/
+.pytest_cache/
+.env
