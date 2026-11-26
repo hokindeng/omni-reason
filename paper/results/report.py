@@ -1,5 +1,6 @@
 """Render reader-facing result tables from verified numerical aggregates."""
 import argparse
+from decimal import Decimal, ROUND_HALF_UP
 from html import escape
 import json
 from pathlib import Path
@@ -15,12 +16,18 @@ COMPARISONS = [('Main', 'full', 'task_pass', 'minimax-h3-local', 'MiniMax H3'),
                ('Transfer', 'transfer', 'task_pass', 'base', 'LTX-2.3 Base')]
 
 
+def percent(count, total):
+    """Percentage with one decimal, rounding halves up (5/16 -> 31.3)."""
+    return str((Decimal(100 * count) / Decimal(total)).quantize(Decimal('0.1'), rounding=ROUND_HALF_UP))
+
+
 def summary(result):
     return {
         'status': result['status'],
         **{name + '_models': len(result[name]) for name in ['full', 'mini', 'transfer']},
         'omni_reason_1': {
-            name: {'tasks': result[name]['ours']['tasks'],
+            # Mini counts samples; Full and Transfer count tasks.
+            name: {('samples' if name == 'mini' else 'tasks'): result[name]['ours']['tasks'],
                    'passed': result[name]['ours']['sample_pass' if name == 'mini' else 'task_pass']}
             for name in ['full', 'mini', 'transfer']},
         **{k: result[k] for k in ['raw_judgments', 'closed_mini_raw_judgments',
@@ -58,12 +65,12 @@ def render(result, language='en', *, compact=False):
                 continue
             row = result[scope][mid]
             passed = row[metric]
-            cells = [model['label'], f"{passed}/{row['tasks']}", f"{100*passed/row['tasks']:.1f}"]
+            cells = [model['label'], f"{passed}/{row['tasks']}", percent(passed, row['tasks'])]
             if scope == 'transfer':
                 cells += [f"{row['generated']}/{row['actual_source_samples']}"]
             for family in families:
                 v = row['families'][family[0]]
-                cells += [f"{100*v[metric]/v['tasks']:.1f}" if v['tasks'] else '—']
+                cells += [percent(v[metric], v['tasks']) if v['tasks'] else '—']
             lines.append('| ' + ' | '.join(cells) + ' |')
         lines += ['']
         if families:
@@ -87,7 +94,7 @@ def highlights(result, language='en'):
     for label, scope, field, baseline, name in comparisons:
         ours, other = result[scope]['ours'], result[scope][baseline]
         def value(row):
-            return f"{row[field]}/{row['tasks']} ({100*row[field]/row['tasks']:.1f}%)"
+            return f"{row[field]}/{row['tasks']} ({percent(row[field], row['tasks'])}%)"
         lines.append(f"| {label} | **{value(ours)}** | {name}: {value(other)} |")
     lines += ['', ('Main／Transfer 按任务计分；Mini 按样本计分。Main 与 Mini 分别展示该设置中表现最好的已评比较模型，Transfer 对比零更新 Base。'
                    if zh else 'Main/Transfer score tasks; Mini scores samples. Main and Mini show the strongest evaluated comparison model in each setting; Transfer compares with the zero-update Base.')]
@@ -136,7 +143,7 @@ def ranking(result, bar_prefix, language='en'):
         lines.append(f'| {name} | <img src="{src}" width="240" height="12" alt=""> | {count} |')
     for title, scope, field, baseline, name in COMPARISONS[1:]:
         def value(row):
-            return f"{row[field]}/{row['tasks']} ({100 * row[field] / row['tasks']:.1f}%)"
+            return f"{row[field]}/{row['tasks']} ({percent(row[field], row['tasks'])}%)"
         ours, other = value(result[scope]['ours']), value(result[scope][baseline])
         if scope == 'mini':
             line = (f'**Mini · 样本通过率：**\n\nOmni-Reason-1 **{ours}**；该设置下最强已评测基线 {name} 为 {other}。' if zh else
