@@ -25,12 +25,11 @@ new model benchmark result.
 | Recorded-output task selection | Main, Mini and Transfer selections across Omni-Reason-1, Base and a closed model; 17 output videos fully decoded, with matching Benchmark input read and verified reuse | Selected task packages, not regeneration or new scoring |
 | Maintained facts and generated views | 340 task identities/splits/implementation paths agree; 54 experiment bindings resolve to S3 groups; task classification/Core sections, catalogs, results and citation views are generated consistently | Links and consistency checks supplement, rather than replace, reading and use |
 
-The CI workflow runs toolkit, download, evaluation-adapter, task-export,
-model-example and own-video checks on Python 3.11 and 3.12 with FFmpeg. Use the
-[validation guide](validation.md) for the local commands.
-It also checks source/view consistency and paper reproduction's archive/output
-protection. Full numerical reproduction additionally needs the authorized
-results archive; it does not run a scoring API.
+The [validation guide](validation.md) lists the local commands for the toolkit,
+download, evaluation-adapter, task-export, model-example and own-video checks,
+source/view consistency and paper reproduction's archive/output protection.
+Full numerical reproduction additionally needs the authorized results archive;
+it does not run a scoring API.
 
 A separate Python 3.12 CPU job installs the source package and uses the training source,
 then checks component serialization, complete cold recovery, sharded initialization

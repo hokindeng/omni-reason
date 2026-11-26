@@ -4,7 +4,7 @@ We welcome clearer documentation, toolkit fixes, reproducible bug reports and
 new tasks built using the [templates](pipelines/templates/README.md).
 
 For a bug, include the command, expected/actual behavior, Python/FFmpeg versions
-and a minimal example. Open an [issue](https://github.com/hokindeng/omni-reason/issues/new/choose)
+and a minimal example. Open an [issue](https://github.com/hokindeng/omni-reason/issues/new)
 before a large change. Keep credentials and access-controlled media out of reports.
 
 For code changes, run the relevant [validation checks](docs/validation.md) and

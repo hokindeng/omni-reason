@@ -48,9 +48,8 @@ These CPU tests compare complete states across a process restart and verify
 sharded initialization. Device execution and full-size export/inference use the
 [Trainium walkthrough](../training/README.md); CPU checks do not replace that run.
 
-CI also runs these component and training tests on CPU, using Python 3.12 and
-the installed source package and training source. This needs no weights, cloud
-credentials or Judge API. The separate toolkit jobs cover Python 3.11 and 3.12.
+These component and training tests run on CPU and need no weights, cloud
+credentials or Judge API.
 
 For data and toolkit workflows:
 
