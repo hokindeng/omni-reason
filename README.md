@@ -144,5 +144,4 @@ Use the [paper citation](docs/paper.md) when building on this work.
 
 Contributions, [new tasks](pipelines/templates/README.md) and usage reports (hokind@andrew.cmu.edu) are welcome.
 
-
 Our original contributions use Apache-2.0. Third-party code, data and model components retain their applicable conditions; see [component licenses](docs/licenses.md).
