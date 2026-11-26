@@ -45,7 +45,7 @@ code or guides. Use the instructions included with the selected source revision.
 - **New task data:** follow [templates](../pipelines/templates/README.md).
   The CPU teaching example generates its own inputs and needs no hosted data.
 - **Paper numbers:** follow [reproduction](../paper/results/README.md).
-  CPU Python and boto3 are enough; an existing numerical archive also works offline.
+  CPU Python is enough; the numerical inputs ship with this repository.
 
 From here, stay in the selected guide through its expected output and checks.
 Install the Judge environment only when you intend to run new evaluations.

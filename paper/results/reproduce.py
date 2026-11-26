@@ -23,7 +23,11 @@ def run(output, profile=None, archive=None):
         core.require(not parent.is_symlink(), 'Output must not contain symlinks')
     index = json.loads((ROOT / 'tools/release/source-resources.json').read_text())
     selected = next(a for a in index['archives'] if a['id'] == 'results')
-    if archive is None:
+    shipped = ROOT / 'paper/results/paper-results.tar.gz'
+    if archive is None and shipped.is_file():
+        archive = shipped
+        print('1/3 Using the results archive shipped with this repository.', flush=True)
+    elif archive is None:
         bucket, key = selected['uri'][5:].split('/', 1)
         manifest = {'schema': 'omni-download/1', 'files': [{
             'path': 'paper-results.tar.gz', 'bytes': selected['bytes'],
@@ -64,7 +68,7 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('--output', type=Path, default=Path('work/paper-results'))
     parser.add_argument('--profile', help='Granted AWS profile; omit on an authorized EC2 role')
-    parser.add_argument('--archive', type=Path, help='Use an already downloaded results archive without S3')
+    parser.add_argument('--archive', type=Path, help='Use another copy of the results archive (default: the one shipped in paper/results/)')
     args = parser.parse_args()
     try:
         result = run(**vars(args))

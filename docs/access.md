@@ -64,13 +64,12 @@ Recorded model outputs need AWS permission from us: write to hokind@andrew.cmu.e
 with the models and tasks you need, then use the AWS identity we supply. They are not
 on Platform, and a Data or Benchmark approval does not open them. Applicable source
 conditions still apply.
-Paper numerical reproduction needs the selected archive under `releases/v1.0.0/results/`;
-it does not require access to the source dataset buckets or model weights.
+Paper numerical reproduction needs no access: its inputs ship with this repository.
 
 ## Prepare the environment
 
 For numerical reproduction only, use the [CPU result guide](../paper/results/README.md);
-it needs Python and boto3, without FFmpeg or Judge installation.
+it needs only Python, without FFmpeg or Judge installation.
 
 Data and Benchmark retrieval need Python 3.11+ and, for reading the samples, FFmpeg/ffprobe.
 Keep this environment separate from model inference and Trainium training.

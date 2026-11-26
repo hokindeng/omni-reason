@@ -406,6 +406,12 @@ if __name__ == '__main__':
     parser.add_argument('--data-root', type=Path, default=Path(__file__).resolve().parent)
     parser.add_argument('--output', type=Path)
     args = parser.parse_args()
+    bound = json.loads((args.data_root / 'manifest.json').read_text())['files']
+    missing = [rel for rel in bound if not (args.data_root / rel).is_file()]
+    if missing:
+        parser.exit(1, f'{len(missing)} numerical inputs are not in {args.data_root}, e.g. {missing[0]}.\n'
+                    'Run python3 paper/results/reproduce.py first, then pass\n'
+                    '--data-root work/paper-results/inputs/paper/results.\n')
     result = recompute(args.data_root)
     if args.output:
         args.output.parent.mkdir(parents=True, exist_ok=True)

@@ -21,6 +21,12 @@ def csv_change(raw, change):
     return out.getvalue().encode()
 
 
+def missing_inputs():
+    files = json.loads((ROOT / 'manifest.json').read_text())['files']
+    return [rel for rel in files if not (ROOT / rel).is_file()]
+
+
+@unittest.skipIf(missing_inputs(), 'numerical inputs are not restored here; run reproduce.py')
 class Checks(unittest.TestCase):
     def altered(self, rel, transform, expected_error, update_manifest=True):
         path = ROOT / rel

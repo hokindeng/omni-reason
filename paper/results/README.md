@@ -13,19 +13,15 @@ LTX-2.3 Base without fine-tuning.
 
 ## Run the reproduction
 
-Use Python 3.10+ on a CPU. From the repository root, install the S3 download
-dependency in your active environment:
+Use Python 3.11+ on a CPU. From the repository root:
 
 ```bash
-python3 -m pip install boto3
-python3 paper/results/reproduce.py --output work/paper-results --profile omni-release
+python3 paper/results/reproduce.py --output work/paper-results
 ```
 
-Obtain [S3 access](../../docs/access.md) first. Replace `omni-release` with your
-granted profile, or omit `--profile` on an authorized EC2 role.
-
-The command downloads about **8 MB**, verifies the archive and every numerical
-input, and recomputes the results. It uses no GPU, model weights or online Judge.
+The numerical inputs ship with this repository as an 8 MB archive,
+`paper/results/paper-results.tar.gz`. The command needs no account or download:
+it verifies the archive and every numerical input, and recomputes the results. It uses no GPU, model weights or online Judge.
 Inputs and outputs stay under the chosen directory; the checkout is unchanged.
 
 ## Read the output
@@ -34,9 +30,7 @@ Inputs and outputs stay under the chosen directory; the checkout is unchanged.
 work/paper-results/
 ├── results.md       Readable Main, Mini and Transfer tables
 ├── results.json     Full aggregates, including the additional experiments
-├── inputs/          Verified numerical inputs
-├── downloads/       Reusable results archive
-└── download.json    Exact archive identity
+└── inputs/          Verified numerical inputs
 ```
 
 Success reports `PASS_OFFLINE_NUMERIC_AGGREGATION` and the paths to both reports.
@@ -47,18 +41,11 @@ The 25 bound inputs also cover 29 training runs, five data-scale points,
 validation loss, target consistency and external-benchmark measurements.
 `results.json` retains these aggregates and their coverage.
 
-## Repeat or work offline
+## Repeat
 
-Repeat the same command to reuse verified files. Interrupted S3 downloads can
-continue; conflicting existing files are preserved. Choose a new output
-directory if you change inputs or the reproduction code.
-
-To use an archive you already downloaded:
-
-```bash
-python3 paper/results/reproduce.py --archive work/paper-results/downloads/paper-results.tar.gz \
-  --output work/paper-results-offline
-```
+Repeat the same command to reuse verified files; conflicting existing files are
+preserved. Choose a new output directory if you change inputs or the
+reproduction code.
 
 The accepted archive identity is maintained in
 [`source-resources.json`](../../tools/release/source-resources.json). Its matching S3 entry is
