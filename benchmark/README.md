@@ -146,5 +146,6 @@ benchmark/
 └── tests/              Adapter, identity and coverage checks
 ```
 
-Downloading and reading reuse the root `omni` CLI. `judge/` owns the scoring
-runtime; `evaluate.py` connects fixed samples and user outputs to that runtime.
+Downloads use the `omni-reason` command from PyPI; `python toolkit/run.py
+read-sample` reads a downloaded sample. `judge/` owns the scoring runtime;
+`evaluate.py` connects fixed samples and user outputs to that runtime.

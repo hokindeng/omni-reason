@@ -15,8 +15,9 @@ shared transfer, archive restoration and packaging operations.
 
 For the supported user workflows, start with [data](../data/README.md),
 [benchmark](../benchmark/README.md), [source resources](../docs/source-resources.md)
-or [task export](../pipelines/tasks/configuration/README.md). The root `omni` launcher provides
-the general toolkit commands and archive downloads. Validation/build helpers
+or [task export](../pipelines/tasks/configuration/README.md). `python toolkit/run.py` provides
+the general toolkit commands; the PyPI `omni-reason` command downloads Data and
+Benchmark samples. Validation/build helpers
 preserve their source contracts; they are not required to browse the release.
 
 Task exports preserve links within the selected task. Markdown links to other

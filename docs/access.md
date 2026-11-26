@@ -120,7 +120,7 @@ Continue to [Data](../data/README.md), [Benchmark](../benchmark/README.md), or
 
 | Diagnostic | Next step |
 | --- | --- |
-| Missing boto3 | Install it in the same environment used to run `omni` |
+| Missing boto3 (recorded outputs only) | Install it in the same environment used to run `python toolkit/run.py` |
 | Missing profile/credentials | Configure the granted identity or use the EC2 role |
 | Expired login/token | Refresh access, then repeat the same command |
 | Access denied | Ask the team to check the approved scope and exact object/version; Data needs source-bucket access too |

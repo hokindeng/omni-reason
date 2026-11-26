@@ -25,7 +25,7 @@ For existing released samples, use [Data](../data/README.md) or
 
 ## Troubleshooting
 
-- If `omni` is not found, run from the checkout root.
+- If `python3 toolkit/run.py` cannot find its modules, run it from the checkout root.
 - If FFmpeg/libx264 is missing, install the system package and run `python3 toolkit/run.py doctor`.
 - If configuration or existing-file identity conflicts, use a new output directory.
   The template guide explains recovery for missing files in an unchanged dataset.
