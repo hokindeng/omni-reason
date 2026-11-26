@@ -61,7 +61,7 @@ python3 toolkit/run.py read-sample work/benchmark-transfer --task tv2v:Task_279
 
 The reader returns the resolved sample directory, instruction, metadata and file identities. It does not run this production pipeline.
 
-**Study or run the original implementation.** Use [the task-workspace exporter](../../configuration/README.md) to render source-location settings and make an independent checkout. This source version is `4febc70c1c0bd6d3d12f470647d310268af5a6ec`. Supply your local source data, annotations and identities described above before attempting generation.
+**Study or run the original implementation.** Use [the task-workspace exporter](../../configuration/README.md) to render source-location settings and make an independent checkout. Upstream revision (internal record): `4febc70c1c0bd6d3d12f470647d310268af5a6ec`. Supply your local source data, annotations and identities described above before attempting generation.
 
 Use Python 3.11 for the pinned [requirements.txt](requirements.txt); its HDF5 dependency predates Python 3.12 wheels. Inside the exported task directory:
 
