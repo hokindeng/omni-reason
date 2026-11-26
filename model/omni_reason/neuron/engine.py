@@ -15,6 +15,13 @@ from .runner import validate_case, write_json
 from .topology import ChipLease, chip_ids, environment, topology
 
 
+def timeout(name, default):
+    """Seconds from an OMNI_NEURON_*_TIMEOUT override, read when each wait starts."""
+    value=float(os.environ.get(name,default))
+    if not value>0:raise ValueError(f'{name} must be a positive number of seconds')
+    return value
+
+
 class Engine:
     def __init__(self, assets, root, *, chips='0', decode_threads=6, cache=None):
         self.assets=Path(assets).resolve();self.root=Path(root).resolve()
@@ -50,13 +57,14 @@ class Engine:
                 f'--nproc_per_node={count}','--module','omni_reason.neuron.resident',
                 '--assets',str(self.assets),'--control',str(self.control)],
                 env=self.env,stdout=self.log,stderr=subprocess.STDOUT,start_new_session=True)
-            self.wait(self.control/'ready.json',float(os.environ.get('OMNI_NEURON_START_TIMEOUT','3600')))
+            self.wait(self.control/'ready.json',timeout('OMNI_NEURON_START_TIMEOUT',3600))
             self.condition_log=(self.home/'conditioning.log').open('x')
             env=dict(self.env,TORCH_DEVICE_BACKEND_AUTOLOAD='0')
             self.prepare_process=subprocess.Popen([sys.executable,'-m','omni_reason.neuron.conditioning',
                 '--assets',str(self.assets),'--control',str(self.condition_control)],env=env,
                 stdout=self.condition_log,stderr=subprocess.STDOUT,start_new_session=True)
-            self.wait(self.condition_control/'ready.json',900,check_conditioner=True)
+            self.wait(self.condition_control/'ready.json',timeout('OMNI_NEURON_CONDITION_TIMEOUT',900),
+                      check_conditioner=True)
         except BaseException:
             self.close();raise
         return self
@@ -87,17 +95,21 @@ class Engine:
 
     def _run(self,case,on_progress=None):
         self.check_health()
+        condition_limit=timeout('OMNI_NEURON_CONDITION_TIMEOUT',900)
+        request_limit=timeout('OMNI_NEURON_REQUEST_TIMEOUT',3600)
         case=dict(case,id='task');validate_case(case,json.loads((self.assets/'model_index.json').read_text()))
         self.number+=1;work=self.home/'jobs'/f'{self.number:08d}';work.mkdir(mode=0o700)
         write_json(work/'cases.json',[case]);started=time.monotonic()
         if on_progress:on_progress({'phase':'preparing'})
         write_json(self.condition_control/'commands'/f'{self.number:08d}.json',{'work':str(work)})
-        prepared=self.wait(self.condition_control/'results'/f'{self.number:08d}.json',900,check_conditioner=True)
+        prepared=self.wait(self.condition_control/'results'/f'{self.number:08d}.json',condition_limit,
+                           check_conditioner=True)
         if not prepared.get('ok'):raise ValueError('Request rejected during conditioning: '+prepared.get('error','unknown error'))
         prepare_seconds=time.monotonic()-started
         if on_progress:on_progress({'phase':'generating','step':0,'total':case['steps']})
         write_json(self.control/'commands'/f'{self.number:08d}.json',{'work':str(work)})
-        self.wait(self.control/'results'/f'{self.number:08d}.json',3600,check_conditioner=True,on_progress=on_progress,
+        self.wait(self.control/'results'/f'{self.number:08d}.json',request_limit,
+                  check_conditioner=True,on_progress=on_progress,
                   progress_file=work/'progress.json')
         output=work/'outputs/task/sample.mp4';receipt=work/'outputs/task/receipt.json'
         result=json.loads(receipt.read_text())

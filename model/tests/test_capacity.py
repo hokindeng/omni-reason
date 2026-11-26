@@ -127,6 +127,15 @@ class CapacityTests(unittest.TestCase):
         with self.assertRaisesRegex(ValueError, '4368 tokens'):
             engine._run(self.case(frames=97, references=[str(self.root / 'y.mp4')]))
 
+    def test_engine_timeouts_come_from_the_environment(self):
+        from omni_reason.neuron.engine import timeout
+        with patch.dict('os.environ', {'OMNI_NEURON_REQUEST_TIMEOUT': '7200'}):
+            self.assertEqual(timeout('OMNI_NEURON_REQUEST_TIMEOUT', 3600), 7200)
+        with patch.dict('os.environ', {}, clear=True):
+            self.assertEqual(timeout('OMNI_NEURON_CONDITION_TIMEOUT', 900), 900)
+        with patch.dict('os.environ', {'OMNI_NEURON_CONDITION_TIMEOUT': '0'}), self.assertRaises(ValueError):
+            timeout('OMNI_NEURON_CONDITION_TIMEOUT', 900)
+
 
 if __name__ == '__main__':
     unittest.main()
