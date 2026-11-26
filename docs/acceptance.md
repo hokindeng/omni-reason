@@ -85,7 +85,7 @@ Archive extraction rejects traversal, absolute paths, symlinks and existing
 output directories. Sample search rejects broken links as well as directory
 links and does not hide an invalid selected sample.
 
-The Data guide's Task 264 and RV Task 251 illustrations use real benchmark inputs
+The Data guide's `tv2v:Task_264` and `rv2v:Task_251` illustrations use real benchmark inputs
 and data targets. The homepage overview explains the model interface and data
 formats; its linked videos show recorded model outputs.
 Template/skill previews show development fixtures. Each is labeled with its

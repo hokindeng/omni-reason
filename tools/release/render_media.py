@@ -28,6 +28,8 @@ def credits(manifest, zh=False):
          choose('## Selected examples','## 逐项视频来源'), '',
          choose('| Example | Source credit | Recorded source terms |','| 展示案例 | 原始来源署名 | 记录的来源条款 |'),
          '| --- | --- | --- |']
+    note=choose('Rows name each clip by its MP4 file in [`showcase/`](showcase/). Pages show the same clip as `-light`/`-dark` WebP or WebM animations, with `-poster.png` stills.',
+                '表中以 [`showcase/`](showcase/) 中的 MP4 文件命名各片段；页面以 `-light`/`-dark` 的 WebP 或 WebM 动画及 `-poster.png` 静帧呈现同一片段。')
     examples=manifest['examples']+manifest['reel'].get('selections',[])
     for row in examples:
         sid=row['source_id'];src=catalog[sid]
@@ -39,7 +41,7 @@ def credits(manifest, zh=False):
         elif src['scope_limited_or_mixed']:
             terms+=choose('; additional source-specific conditions','；另有来源范围条件')
         out.append(f"| {row['title'][lang]} (`{row['output']['file']}`) | {source} | [{terms}]({source_page}#{sid.lower()}) |")
-    out+=['',choose('## Conditions that travel with the media','## 使用这些素材时保留的条件'), '',
+    out+=['',note,'',choose('## Conditions that travel with the media','## 使用这些素材时保留的条件'), '',
         choose('- DROID: credit Alexander Khazatsky et al. and the DROID contributors. SANPO-Synthetic: credit the SANPO contributors, Google Research and Parallel Domain. Their selected dataset media use [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/): keep attribution, a license link and a description of changes.',
                '- DROID：署名 Alexander Khazatsky 等作者与 DROID 贡献者。SANPO-Synthetic：署名 SANPO 贡献者、Google Research 和 Parallel Domain。所选数据媒体采用 [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)；保留署名、许可链接并说明改动。'),
         choose('- Big Buck Bunny: (c) copyright 2008, Blender Foundation / www.bigbuckbunny.org. The selected film excerpt uses [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/); see the [film source](https://peach.blender.org/about/). Changes include simulated rain, grayscale conversion, first-frame reference extraction and model processing. This film-specific license does not cover every source in the broader Blender collection.',
@@ -47,8 +49,8 @@ def credits(manifest, zh=False):
         choose('- Circuit, laser and paper-folding scenes are procedurally generated project material. Their sample identities are recorded below.',
                '- 电路、激光与折纸场景为项目程序生成的原创素材；下方记录具体样本身份。'), '',
         choose('## Derived images, inputs and composites','## 派生图片、运行输入与合成展示'), '',
-        choose('- The dataset frame strips use DROID Task 264 and RV Task 251. Their targets are supervision, not generated model answers. The cross-view reference is the task-declared first frame from the target camera.',
-               '- 数据帧条使用 DROID Task 264 和 RV Task 251。目标是监督数据，不是模型输出；跨视角任务的参考是任务声明的目标相机首帧。'),
+        choose('- The dataset frame strips use `tv2v:Task_264` (DROID) and `rv2v:Task_251`. Their targets are supervision, not generated model answers. The cross-view reference is the task-declared first frame from the target camera.',
+               '- 数据帧条使用 `tv2v:Task_264`（DROID）和 `rv2v:Task_251`。目标是监督数据，不是模型输出；跨视角任务的参考是任务声明的目标相机首帧。'),
         choose('- The robot tutorial input is `examples/robot/input.mp4`. The custom film tutorial uses `examples/colorization-bbb/input.mp4` and `reference.png`: grayscale footage and its RGB first frame. It is a separate demonstration, not an official Benchmark sample or score.',
                '- 机器人入门输入为 `examples/robot/input.mp4`。自定义影片示例使用 `examples/colorization-bbb/input.mp4` 和 `reference.png`，分别为灰度视频和彩色首帧。这是独立演示，不是正式 Benchmark 样本或分数。'),
         choose('- The overview combines DROID and Big Buck Bunny frames with project-authored layout. The tour has its own selected cases in the shared manifest; tutorial inputs remain unchanged. All constituent source conditions remain.',
@@ -58,11 +60,13 @@ def credits(manifest, zh=False):
         choose('Presentation changes include frame extraction, resizing, padding, labels and comparison layouts. Runtime examples use the documented temporal resampling and center crop; generated answers are labeled separately from dataset targets. The tour emphasizes the recorded answer while keeping its input visible. These edits do not imply source-author endorsement.',
                '展示加工包含抽帧、缩放、留边、标签与对比排版。运行示例使用文档说明的时间重采样与居中裁剪；模型输出与数据目标分开标注。导览放大已有答案，同时保留对应输入。这些处理不代表原作者背书。'), '',
         choose('## Exact selected inputs','## 具体原片与样本'), '']
-    seen=set()
+    by_task={}
     for row in examples:
-        if row['source_sample_id'] in seen:continue
-        seen.add(row['source_sample_id'])
-        out += [f"### {row['task_key']}",'',f"`{row['source_sample_id']}`", '',row['upstream_sample'],'']
+        samples=by_task.setdefault(row['task_key'],{})
+        samples.setdefault(row['source_sample_id'],row['upstream_sample'])
+    for task,samples in by_task.items():
+        out += [f"### {task}",'']
+        for sample,upstream in samples.items():out += [f"`{sample}`", '',upstream,'']
     out += [choose('File hashes and transformations are recorded in the [showcase manifest](showcase/manifest.json), [frame-strip provenance](examples/sources.json) and [CUDA example provenance](examples/cuda-sources.json).',
                    '视频、源文件校验值与展示变换维护在唯一素材清单中。本页与英文署名页由同一组样本身份和来源目录生成。'), '']
     return '\n'.join(out)
