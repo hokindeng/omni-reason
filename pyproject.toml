@@ -7,7 +7,15 @@ name = "omni-reason-source"
 version = "1.1.0"
 description = "Model, data and benchmark source of Omni-Reason"
 readme = "README.md"
-license = {text = "Original contributions: Apache-2.0; inherited LTX components retain the LTX-2 Community License"}
+# Original contributions: Apache-2.0. Inherited LTX components keep the LTX-2
+# Community License; the Gemma text encoder keeps the Gemma Terms of Use.
+# See docs/licenses.md.
+license = "Apache-2.0 AND LicenseRef-LTX-2-Community AND LicenseRef-Gemma"
+license-files = [
+  "LICENSE", "docs/licenses.md", "toolkit/LICENSE", "toolkit/NOTICE",
+  "toolkit/THIRD_PARTY_NOTICES.md", "model/omni_reason/resources/licenses/*.txt",
+  "model/omni_reason/_vendor/NOTICE.md"
+]
 authors = [{name = "Omni-Reason Team"}]
 requires-python = ">=3.11"
 # The toolkit imports internals of the published client, so pin its minor version.
@@ -28,7 +36,7 @@ Documentation = "https://platform.omni-reason.com/docs"
 Model = "https://huggingface.co/Omni-Reason/Omni-Reason-1"
 Data = "https://platform.omni-reason.com/data"
 Benchmark = "https://platform.omni-reason.com/bench"
-Platform = "https://platform.omni-reason.com/docs"
+Platform = "https://platform.omni-reason.com/"
 
 [tool.setuptools]
 include-package-data = false
@@ -57,10 +65,6 @@ packages = [
   "omni_reason.parallel",
 ]
 package-dir = {omni_data = "toolkit/omni_data", omni_benchmark = "benchmark", omni_reason = "model/omni_reason"}
-license-files = [
-  "LICENSE", "toolkit/LICENSE", "toolkit/NOTICE", "toolkit/THIRD_PARTY_NOTICES.md",
-  "model/omni_reason/resources/licenses/*.txt", "model/omni_reason/_vendor/NOTICE.md"
-]
 
 [tool.setuptools.package-data]
 omni_benchmark = [
