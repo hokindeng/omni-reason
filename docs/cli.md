@@ -35,7 +35,7 @@ omni-reason tv2v "Create a frame-aligned depth visualization. Show the nearest s
 
 Use `omni-reason tv2v` for your own video and instruction, and `omni-reason rv2v`
 when you also supply a reference with `--reference`. See the
-[API and CLI guide](https://platform.omni-reason.com/docs).
+[API and CLI guide](https://platform.omni-reason.com/api).
 
 ### Resume a request
 

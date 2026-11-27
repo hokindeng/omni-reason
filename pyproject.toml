@@ -32,7 +32,7 @@ model = [
 
 [project.urls]
 Homepage = "https://omni-reason.com/"
-Documentation = "https://platform.omni-reason.com/docs"
+Documentation = "https://platform.omni-reason.com/api"
 Model = "https://huggingface.co/Omni-Reason/Omni-Reason-1"
 Data = "https://platform.omni-reason.com/data"
 Benchmark = "https://platform.omni-reason.com/bench"

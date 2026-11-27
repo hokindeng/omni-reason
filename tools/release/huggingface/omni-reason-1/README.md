@@ -19,7 +19,7 @@ spanning **340 visual task types**.
 [Run on Trainium](https://github.com/hokindeng/omni-reason/blob/main/model/trainium.md) ·
 [Run on GPU](https://github.com/hokindeng/omni-reason/blob/main/model/cuda.md) ·
 [Training](https://github.com/hokindeng/omni-reason/tree/main/training) ·
-[API and CLI guide](https://platform.omni-reason.com/docs)
+[API and CLI guide](https://platform.omni-reason.com/api)
 
 **“Omni-Reason: A General Video Model That Solves More Than 100 Computer Vision Tasks.”**
 
@@ -139,7 +139,7 @@ omni-reason tv2v "Highlight the visible robot in green." --input input.mp4 --out
 The command submits your video, waits and downloads the answer;
 no local model weights or accelerator are needed. The
 [terminal guide](https://github.com/hokindeng/omni-reason/blob/main/docs/cli.md#generate-a-video-on-platform)
-has the full command list; add a separate reference with `rv2v --reference`. The [API guide](https://platform.omni-reason.com/docs)
+has the full command list; add a separate reference with `rv2v --reference`. The [API guide](https://platform.omni-reason.com/api)
 covers direct integration.
 
 To run the model on your own hardware, use the guides below; the `omni-reason`

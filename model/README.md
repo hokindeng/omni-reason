@@ -31,7 +31,7 @@ Upload a video, enter an instruction and optionally add a reference; submit,
 follow the queue, then preview and download the generated video.
 
 Web, API and CLI share your account and private Gallery. The public
-[API and CLI guide](https://platform.omni-reason.com/docs) covers authentication,
+[API and CLI guide](https://platform.omni-reason.com/api) covers authentication,
 submission and download commands. Access and usage are subject to available
 research capacity. For self-hosting, use the independent Trainium or CUDA
 workflow under the model's component licenses.
