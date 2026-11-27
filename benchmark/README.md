@@ -46,7 +46,7 @@ Apply for the views and tasks you need on [Platform](https://platform.omni-reaso
 Install the command and sign in with the approved account:
 
 ```bash
-python -m pip install "omni-reason>=1.1.0"
+python -m pip install omni-reason
 omni-reason login
 ```
 

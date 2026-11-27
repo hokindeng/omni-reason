@@ -81,7 +81,7 @@ Run these commands from the repository root, with that environment activated.
 Install the command and sign in with the account that was approved:
 
 ```bash
-python -m pip install "omni-reason>=1.1.0"
+python -m pip install omni-reason
 omni-reason login
 ```
 
