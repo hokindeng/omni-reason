@@ -13,8 +13,6 @@ def validate(args):
         raise ValueError('4/8/16 chips use CP; explicitly choose --advanced-cp after reading its output-fidelity results')
     if args.optimization!='reuse' or args.resident:
         raise ValueError('--optimization and --resident select CUDA modes; Trainium uses its fixed TP/CFG/CP path')
-    if args.checkpoint:
-        raise ValueError('Trainium currently accepts the verified released component model; use CUDA for custom training exports')
     if not 1<=args.decode_threads<=12:raise ValueError('--decode-threads must be between 1 and 12')
     return ids
 
@@ -41,7 +39,8 @@ def generate(args,paths,prompt,sources,references):
     case.update(window_options(args))
     args.output.mkdir(parents=True,exist_ok=False)
     with Engine(location,args.output/'runtime',chips=args.chip_ids,
-                decode_threads=args.decode_threads,cache=args.cache_dir) as engine:
+                decode_threads=args.decode_threads,cache=args.cache_dir,
+                export=bool(args.checkpoint)) as engine:
         result=engine.run(case,on_progress=lambda v:print(json.dumps(v),flush=True))
     video=args.output/'sample_000.mp4';shutil.copy2(result['result'],video)
     receipt=args.output/'inference-receipt.json';shutil.copy2(result['receipt'],receipt)
@@ -49,6 +48,7 @@ def generate(args,paths,prompt,sources,references):
     config.write_text(json.dumps(dict(case,backend='trainium',chip_ids=ids,
         topology=topology({'OMNI_NEURON_CHIPS':str(len(ids))}),assets=str(location),
         dtype='bfloat16',sampling_state_dtype='float32',decode_threads=args.decode_threads,
+        checkpoint=str(args.checkpoint) if args.checkpoint else None,
         compute_setup_and_sampling=True),indent=2)+'\n')
     return [str(video)],config
 

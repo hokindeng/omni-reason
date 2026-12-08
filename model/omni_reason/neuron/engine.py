@@ -23,7 +23,7 @@ def timeout(name, default):
 
 
 class Engine:
-    def __init__(self, assets, root, *, chips='0', decode_threads=6, cache=None):
+    def __init__(self, assets, root, *, chips='0', decode_threads=6, cache=None, export=False):
         self.assets=Path(assets).resolve();self.root=Path(root).resolve()
         self.ids=chip_ids(chips);self.decode_threads=decode_threads
         self.root.mkdir(parents=True,exist_ok=True)
@@ -34,6 +34,9 @@ class Engine:
         (self.home/'jobs').mkdir()
         self.cache=Path(cache or self.root/'neuron-cache').resolve()
         self.env=environment(self.ids,decode_threads,self.cache)
+        # A training export (export.json) is verified against its own receipt; its
+        # frozen components must still match the release pins (trained_model_files).
+        self.export=bool(export) or (self.assets/'export.json').is_file()
         self.lease=ChipLease(self.ids)
         self.process=self.prepare_process=None
         self.log=self.condition_log=None;self.number=0
@@ -47,10 +50,13 @@ class Engine:
             raise RuntimeError('Install the complete omni-reason package for shared parallel helpers')
         self.lease.acquire()
         try:
-            from omni_reason.assets import model_files,prepare_assets,resource
-            # Verify the public assets before any device process loads them.
-            prepare_assets(self.assets,model_files(),resource('weights.json')['hf_runtime_commit'],
-                           offline=True,verification_cache=self.cache/'assets.json')
+            from omni_reason.assets import model_files,prepare_assets,resource,trained_model_files
+            # Verify the assets before any device process loads them.
+            if self.export:
+                trained_model_files(self.assets)
+            else:
+                prepare_assets(self.assets,model_files(),resource('weights.json')['hf_runtime_commit'],
+                               offline=True,verification_cache=self.cache/'assets.json')
             self.log=(self.home/'sampler.log').open('x')
             count=topology(self.env)['ranks']
             self.process=subprocess.Popen([sys.executable,'-m','torch.distributed.run','--standalone',

@@ -107,13 +107,14 @@ the fixed evaluation; [Benchmark](../benchmark/README.md) evaluates your own out
   or the [CUDA Python pipeline](cuda.md#run-multiple-videos).
 - **Faster execution:** consult [performance choices](performance.md) after the first run.
 - **Your trained model:** [train and export](../training/README.md), then
-  [run the export on CUDA](cuda.md#use-a-model-you-trained).
+  run the export on [CUDA](cuda.md#use-a-model-you-trained) or
+  [Trainium](trainium.md#use-a-model-you-trained).
 
 Training and inference do not need to use the same hardware. The supported
-fine-tuning workflow trains on Trainium and exports model components for CUDA
-inference. This release does not supply GPU training. The Trainium inference
-loader currently validates the published model's fixed component hashes;
-custom training exports are supported by the CUDA loader only.
+fine-tuning workflow trains on Trainium and exports model components that both
+inference backends load. This release does not supply GPU training. Both loaders
+verify a training export against its `export.json` receipt and require its
+frozen components to match the published model.
 
 ## Select independent media windows
 
