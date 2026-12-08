@@ -1,23 +1,23 @@
-"""Neuron static-prefix reuse for the unconditioned CFG pass (opt-in experiment).
+"""Static-prefix reuse for the unconditioned CFG pass on Trainium (``--optimization fast``).
 
-Port of omni_reason.optimization.StaticPrefixRequest onto the Neuron TP RequestCompute
+Port of ``omni_reason.optimization.StaticPrefixRequest`` onto the Neuron TP ``RequestCompute``
 (compact timesteps, per-rank RoPE head slice). Condition rows never attend target keys and
-have timestep 0, so with the text channel closed (context=None) their per-layer K/V do
-not change across denoising steps. Step 0 runs the uncond pass at full length and records
-each block's prefix K/V; later uncond passes run only the target rows against
-cat(cached prefix K/V, target K/V). The conditioned pass is unchanged.
+have timestep 0, so with the text channel closed (context=None) their per-layer K/V do not
+change across denoising steps. Step 0 runs the unconditioned pass at full length and records
+each block's prefix K/V; later unconditioned passes run only the target rows against the cached
+prefix K/V and their own K/V. The conditioned pass is unchanged.
 
-Under TP every module the block calls is already TP-local (Colwise q/k/v/gate, Rowwise
-to_out/ff.2 all-reduce, TPRMSNorm all-reduce), so the cached K/V are this rank's head
+Under TP every module the block calls is already TP-local (column-parallel q/k/v/gate,
+row-parallel to_out/ff.2 with all-reduce, TPRMSNorm), so the cached K/V are this rank's head
 shard and no extra collective is needed.
 
-Cached pass attention: target queries attend every key (the packer's target rows are all
-True; checked), so attention is computed as two unmasked parts -- against the cached prefix
-K/V and against the fresh target K/V -- merged with a log-sum-exp (softmax statistics in
-fp32). This avoids a per-block torch.cat of K/V, which on trn2 cost more than the work it
-saved (measured: block 0 x48 at T=1008 -> 178.6 ms with cat vs 56.1 ms two-part vs 95.9 ms
-full). It also keeps the cached pass off SDPA entirely, so no NKI attention substitution
-can occur on NeuronCore-v2. Different GEMM shapes change rounding: not bit-identical.
+Cached-pass attention: when every target row attends every key (true for the packer's masks;
+checked), attention is computed as two unmasked parts -- against the cached prefix K/V and
+against the target K/V -- merged with a log-sum-exp (softmax statistics in fp32). On trn2 this
+was faster than concatenating K/V per block (one block x48 at 1,008 tokens: 56.1 ms two-part,
+178.6 ms with the concatenation, 95.9 ms for the full pass). Otherwise it falls back to the
+sliced mask and a K/V concatenation. Different matrix shapes change rounding, so the output is
+not bit-identical to ``reuse``.
 """
 import torch
 import torch.nn.functional as F
