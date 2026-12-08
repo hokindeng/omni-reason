@@ -12,6 +12,7 @@ well as speed.
 | --- | --- |
 | Reuse a loaded CUDA model and recent instructions | [CUDA Python API](cuda.md#run-multiple-videos) |
 | Try optional CUDA acceleration | [Computation modes](#optional-cuda-computation-modes) |
+| Try optional Trainium acceleration | [Trainium prefix reuse](#optional-trainium-prefix-reuse) |
 | Keep a Trainium worker loaded or assign more chips | [Trainium layouts and Engine](trainium.md#assign-chips-explicitly) |
 | Recompute hardware latency, throughput and fidelity | [Paper experiment](../experiments/setup/hardware-scaling/README.md) |
 
@@ -124,6 +125,29 @@ experimental options, not a claim of unchanged task accuracy. See the
 [compute acceptance record](../tools/release/metadata/2026-11-16-model-compute.json)
 for raw timings, installed-package checks and numerical differences.
 
+
+## Optional Trainium prefix reuse
+
+On one Trainium2 chip, `--optimization fast` applies the same idea as the CUDA `fast` mode: the
+unconditioned CFG pass computes the clean conditioning prefix once, keeps each block's prefix keys and
+values, and afterwards runs only the target rows against them. It is opt-in and single-chip only
+(with two or more chips CFG already runs on separate chips); `reuse` stays the default.
+
+```bash
+bash model/neuron.sh "$PWD/work/trainium" 0 --example colorization --optimization fast \
+  --output /work/colorization-fast
+```
+
+Measured on one trn2 chip (TP4, LNC2, 50 steps, CFG 1.5, warm), sampling time per request:
+
+| Request | Tokens | `reuse` | `fast` |
+| --- | ---: | ---: | ---: |
+| 25 frames | 1,008 | 12.05 s | 10.21 s |
+| 49 frames + video reference | 2,704 | 32.63 s | 24.52 s |
+| 97 frames | 3,696 | 47.87 s | 38.52 s |
+
+As with the CUDA modes, the different matrix shapes change floating-point rounding, so pixels need not
+match `reuse`; inspect task correctness.
 
 ## Read timing in context
 

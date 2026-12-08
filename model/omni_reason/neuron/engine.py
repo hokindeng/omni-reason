@@ -23,7 +23,7 @@ def timeout(name, default):
 
 
 class Engine:
-    def __init__(self, assets, root, *, chips='0', decode_threads=6, cache=None):
+    def __init__(self, assets, root, *, chips='0', decode_threads=6, cache=None, optimization='reuse'):
         self.assets=Path(assets).resolve();self.root=Path(root).resolve()
         self.ids=chip_ids(chips);self.decode_threads=decode_threads
         self.root.mkdir(parents=True,exist_ok=True)
@@ -34,6 +34,8 @@ class Engine:
         (self.home/'jobs').mkdir()
         self.cache=Path(cache or self.root/'neuron-cache').resolve()
         self.env=environment(self.ids,decode_threads,self.cache)
+        if optimization not in ('reuse','fast'):raise ValueError('optimization must be reuse or fast')
+        self.env['OMNI_NEURON_OPTIMIZATION']=optimization
         self.lease=ChipLease(self.ids)
         self.process=self.prepare_process=None
         self.log=self.condition_log=None;self.number=0
