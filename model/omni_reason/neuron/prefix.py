@@ -122,15 +122,22 @@ class PrefixRequestCompute(RequestCompute):
         # Target rows attending every key -> mask-free two-part attention; else sliced mask + cat.
         self.target_rows_mask = None if bool(rows.all().item()) else rows.contiguous()
         self.pe_target = tuple(p[:, :, self.prefix:].contiguous() for p in self.pe)
-        self.blocks = [PrefixBlock(b, self.prefix).eval() for b in model.blocks]
-        self.cap, self.hit = [], []
-        for pb in self.blocks:
-            c, h = _Compiled(pb, 'capture'), _Compiled(pb, 'cached')
-            if compile_backend:
-                c.compile(backend=compile_backend, dynamic=False)
-                h.compile(backend=compile_backend, dynamic=False)
-            self.cap.append(c)
-            self.hit.append(h)
+        # The compiled wrappers are kept on the model per prefix length, so a resident Engine
+        # traces them once rather than on every request (dynamo guards on the module object).
+        cache = model.__dict__.setdefault('_omni_prefix_blocks', {})
+        key = (self.prefix, compile_backend)
+        if key not in cache:
+            blocks = [PrefixBlock(b, self.prefix).eval() for b in model.blocks]
+            cap, hit = [], []
+            for pb in blocks:
+                c, h = _Compiled(pb, 'capture'), _Compiled(pb, 'cached')
+                if compile_backend:
+                    c.compile(backend=compile_backend, dynamic=False)
+                    h.compile(backend=compile_backend, dynamic=False)
+                cap.append(c)
+                hit.append(h)
+            cache[key] = (blocks, cap, hit)
+        self.blocks, self.cap, self.hit = cache[key]
         self.prefix_kv = None
         self.uncond_full = self.uncond_cached = 0
 
