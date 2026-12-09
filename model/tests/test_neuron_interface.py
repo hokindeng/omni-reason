@@ -56,5 +56,27 @@ class NeuronContractTests(unittest.TestCase):
         from omni_reason.neuron.interface import validate
         with self.assertRaises(ValueError):validate(args)
 
+    def test_training_export_is_accepted_and_verified_as_an_export(self):
+        from omni_reason.neuron.interface import validate
+        args=cli.parser().parse_args(['--backend','trainium','--checkpoint','exports/first'])
+        self.assertEqual(validate(args),[0])
+        from omni_reason.neuron import engine as engine_module
+        with tempfile.TemporaryDirectory() as root:
+            export=Path(root)/'export';export.mkdir();(export/'export.json').write_text('{}')
+            release=Path(root)/'release';release.mkdir()
+            self.assertTrue(engine_module.Engine(export,Path(root)/'rt1').export)
+            self.assertFalse(engine_module.Engine(release,Path(root)/'rt2').export)
+            self.assertTrue(engine_module.Engine(release,Path(root)/'rt3',export=True).export)
+            stop=RuntimeError('stop after asset verification')
+            with patch.object(engine_module.sys,'platform','linux'), \
+                    patch.object(engine_module.Path,'is_char_device',return_value=True), \
+                    patch('importlib.util.find_spec',return_value=object()), \
+                    patch('omni_reason.assets.trained_model_files',side_effect=stop) as verify, \
+                    patch('omni_reason.assets.prepare_assets',side_effect=AssertionError('release check')), \
+                    patch.object(engine_module.ChipLease,'acquire'),patch.object(engine_module.ChipLease,'close'):
+                with self.assertRaises(RuntimeError):
+                    engine_module.Engine(export,Path(root)/'rt4').start()
+                verify.assert_called_once_with(export.resolve())
+
 
 if __name__=='__main__':unittest.main()

@@ -17,8 +17,6 @@ def validate(args):
         raise ValueError('Trainium supports --optimization reuse (default) or fast')
     if args.optimization=='fast' and len(ids)>1:
         raise ValueError('--optimization fast is single-chip only (CFG runs sequentially there)')
-    if args.checkpoint:
-        raise ValueError('Trainium currently accepts the verified released component model; use CUDA for custom training exports')
     if not 1<=args.decode_threads<=12:raise ValueError('--decode-threads must be between 1 and 12')
     return ids
 
@@ -46,6 +44,7 @@ def generate(args,paths,prompt,sources,references):
     args.output.mkdir(parents=True,exist_ok=False)
     with Engine(location,args.output/'runtime',chips=args.chip_ids,
                 decode_threads=args.decode_threads,cache=args.cache_dir,
+                export=bool(args.checkpoint),
                 optimization=args.optimization) as engine:
         result=engine.run(case,on_progress=lambda v:print(json.dumps(v),flush=True))
     video=args.output/'sample_000.mp4';shutil.copy2(result['result'],video)
@@ -55,6 +54,7 @@ def generate(args,paths,prompt,sources,references):
         topology=topology({'OMNI_NEURON_CHIPS':str(len(ids))}),assets=str(location),
         dtype='bfloat16',sampling_state_dtype='float32',decode_threads=args.decode_threads,
         optimization=args.optimization,
+        checkpoint=str(args.checkpoint) if args.checkpoint else None,
         compute_setup_and_sampling=True),indent=2)+'\n')
     return [str(video)],config
 

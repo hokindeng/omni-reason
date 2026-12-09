@@ -3,7 +3,8 @@
 **“Run the released model on Trainium2 with your video, instruction and optional references.”**
 This guide uses the released component model and the same input options as the
 [CUDA runner](cuda.md). Trainium and CUDA have
-separate environments. Training exports currently use the CUDA runner.
+separate environments. Training exports run on both; see
+[Use a model you trained](#use-a-model-you-trained).
 
 [Model overview and example](README.md) · [Performance choices](performance.md)
 
@@ -75,6 +76,21 @@ Use `--prompt-file /work/instruction.txt` for a long instruction. Repeat `--sour
 or `--ref` for multiple conditions. Supported frame counts are 8n+1. The public
 release weights and sampling settings are shared with CUDA; numerical backend
 differences can produce different pixels.
+
+## Use a model you trained
+
+The [Trainium training workflow](../training/README.md) exports a component model. Copy the
+complete export directory into the work directory and select it with `--checkpoint`, keeping the
+same input and generation options:
+
+```bash
+bash model/neuron.sh "$PWD/work/trainium" 0 --checkpoint /work/exports/my-model \
+  --source /work/input.mp4 --prompt "Your task instruction" --output /work/my-trained-answer
+```
+
+The engine verifies the export against its `export.json` receipt and requires its frozen
+components (VAE, text encoder, connectors, scheduler) to match the published model. It does
+not replace your trained transformer with the published weights.
 
 ## Select input and reference windows
 
