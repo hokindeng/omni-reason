@@ -268,10 +268,12 @@ def install_sp_self_attention(model, mesh) -> int:
     ``sp * T_local`` rows — a guaranteed reshape crash (and, even if reshaped,
     the fabricated ``[0, T_local)`` bounds would hide the gathered keys). This
     is the one place the SP mesh and the attention backend meet, so the check
-    lives here rather than in a config validator that can be bypassed."""
+    lives here rather than in a config validator that can be bypassed. The
+    check applies only when the attention module still defines that backend."""
     import types  # noqa: PLC0415
 
-    from omni_reason._vendor.reason.model.transformer.attention import nki_flash_attention  # noqa: PLC0415
+    from omni_reason._vendor.reason.model.transformer import attention as _attention  # noqa: PLC0415
+    nki_flash_attention = getattr(_attention, "nki_flash_attention", None)
     grp, sz = sp_group(mesh), sp_world_size(mesh)
     n = 0
     for name, block in model.named_modules():
@@ -279,7 +281,7 @@ def install_sp_self_attention(model, mesh) -> int:
             attn = getattr(block, "attn", None)
             if attn is None:
                 continue
-            if sz > 1 and getattr(attn, "attend", None) is nki_flash_attention:
+            if sz > 1 and nki_flash_attention is not None and getattr(attn, "attend", None) is nki_flash_attention:
                 raise ValueError(
                     f"{name}.attn uses attention_backend='nki_flash', which is not "
                     f"supported with sequence parallel sp={sz}: K/V are gathered to "
