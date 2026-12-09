@@ -231,6 +231,9 @@ def sample(assets, work, ids, resident_control=None, command_source=None):
             if placement['cp']>1:
                 from omni_reason.neuron.sequence_parallel import SequenceCompute, parallel_attention
                 sampling_model=SequenceCompute(model,batch,cp_mesh,compact_time=True)
+            elif os.environ.get('OMNI_NEURON_OPTIMIZATION','reuse')=='fast' and placement['cfg']==1:
+                from omni_reason.neuron.prefix import PrefixRequestCompute
+                sampling_model=PrefixRequestCompute(model,batch,compact_time=True)
             else:
                 sampling_model=RequestCompute(model,batch,compact_time=True)
             if rank==0 and os.environ.get('OMNI_NEURON_PROGRESS','1')=='1':
