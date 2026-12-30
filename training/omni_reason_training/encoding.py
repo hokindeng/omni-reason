@@ -34,7 +34,7 @@ def raw_rows(manifest):
     return rows
 
 
-def encode(manifest, assets, output, frames=25, bucket=(256,448), device='cuda'):
+def encode(manifest, assets, output, frames=25, bucket=(256,448), device='auto'):
     import torch
     from transformers import Gemma3TextModel, GemmaTokenizerFast
     from omni_reason import OmniReasonConnectors, OmniReasonVAE
@@ -43,8 +43,11 @@ def encode(manifest, assets, output, frames=25, bucket=(256,448), device='cuda')
 
     if frames < 1 or (frames-1)%8 or len(bucket)!=2 or min(bucket)<32 or any(v%32 for v in bucket):
         raise ValueError('Frames must be 8n+1; height/width must be multiples of 32')
+    if device=='auto':
+        device = 'cuda' if torch.cuda.is_available() else 'cpu'
     if device not in ('cpu','cuda') or device=='cuda' and not torch.cuda.is_available():
         raise ValueError('Choose an available encoding device: cpu or cuda')
+    print('Encoding device:',device,flush=True)
     rows = raw_rows(manifest)
     assets, output = Path(assets).resolve(), Path(output).resolve()
     if output.exists():

@@ -210,4 +210,4 @@ an output.
 
 For offline assets, use the [shared S3 mirror instructions](README.md#use-the-s3-mirror).
 For repeated work and optional faster computation, see [performance](performance.md).
-CUDA is the default backend of `python model/run.py`; `--backend cuda` is explicit.
+`python model/run.py` selects CUDA on hosts without Neuron devices; `--backend cuda` is explicit.

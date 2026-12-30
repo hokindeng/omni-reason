@@ -18,9 +18,14 @@ if [[ ${#devices[@]} -eq 0 ]]; then
   echo "No Trainium devices found. Run this command on the Trainium host." >&2
   exit 2
 fi
+# Training runs one process per logical core; encoding is a single CPU process.
+threads=1
+if [[ $1 == encode ]]; then
+  threads=$(( ($(nproc) + 1) / 2 ))
+fi
 exec docker run --rm --init --ipc=host --network=host --ulimit memlock=-1 \
   "${devices[@]}" --user "$(id -u):$(id -g)" \
-  -e HOME=/work -e OMP_NUM_THREADS=1 -e MKL_NUM_THREADS=1 \
+  -e HOME=/work -e OMP_NUM_THREADS="$threads" -e MKL_NUM_THREADS="$threads" \
   -e NEURON_LOGICAL_NC_CONFIG=2 -e TORCH_NEURONX_NEFF_CACHE_DIR=/work/neuron-cache \
   -v "$repo_dir:/workspace:ro" -v "$work_dir:/work" \
   omni-reason-training python training/run.py "$@"

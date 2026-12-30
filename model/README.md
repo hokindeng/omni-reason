@@ -18,8 +18,9 @@ its `tv2v` and `rv2v` commands need no local hardware.
 | NVIDIA GPU, at least 48 GB VRAM and 64 GiB host RAM for the examples | [CUDA tutorial](cuda.md) | A generated MP4 and its input/settings record |
 | Browser, without your own accelerator | [Platform preview](#platform-preview) | Generate and download videos after registration |
 
-The Trainium wrapper selects `--backend trainium` explicitly;
-the local `python model/run.py` command defaults to CUDA.
+The Trainium wrapper selects `--backend trainium` explicitly. Run directly,
+`python model/run.py` selects Trainium on a host with Neuron devices and CUDA
+elsewhere; pass `--backend` to choose yourself.
 Trainium names the hardware; Neuron is its runtime, not a separate model.
 
 ## Platform preview
@@ -107,10 +108,10 @@ the fixed evaluation; [Benchmark](../benchmark/README.md) evaluates your own out
   or the [CUDA Python pipeline](cuda.md#run-multiple-videos).
 - **Faster execution:** consult [performance choices](performance.md) after the first run.
 - **Your trained model:** [train and export](../training/README.md), then
-  run the export on [CUDA](cuda.md#use-a-model-you-trained) or
-  [Trainium](trainium.md#use-a-model-you-trained).
+  run the export on [Trainium](trainium.md#use-a-model-you-trained) or
+  [CUDA](cuda.md#use-a-model-you-trained).
 
-Training and inference do not need to use the same hardware. The supported
+You can train, export and generate on one Trainium host. The supported
 fine-tuning workflow trains on Trainium and exports model components that both
 inference backends load. This release does not supply GPU training. Both loaders
 verify a training export against its `export.json` receipt and require its

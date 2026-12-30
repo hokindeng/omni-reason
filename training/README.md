@@ -1,16 +1,18 @@
 # Train Omni-Reason on Trainium
 
 **“Fine-tune Omni-Reason on your own video tasks with Trainium, save and resume
-training, then export the model for GPU inference.”**
+training, then export the model and generate answers on the same host.”**
 
 The export uses the same component format as [model/](../model/README.md).
-Training uses the source and hardware environments below; the model scripts in
-[model/](../model/README.md) read the same export.
+Every step below runs on one Trainium host; no GPU is needed. The model scripts
+in [model/](../model/README.md) read the same export on Trainium or CUDA.
 
 **First run: encode → train → save and resume → export → generate.**
-The complete path has been tested on 16 Trainium2 chips, through checkpoint
-recovery and GPU inference from the export. See [tested scope](../docs/acceptance.md)
-for the checks and their limits.
+Training, checkpoint recovery and export have been tested on 16 Trainium2 chips,
+with data encoded and the exported model run on a GPU. The Trainium runner has
+separately been tested with an export-format copy of the released model.
+The one-host sequence below has not yet been run end to end.
+See [tested scope](../docs/acceptance.md) for the checks and their limits.
 
 The implementation comes from the training used for Omni-Reason. It retains the
 flow-matching objective, optimizer, tensor/data parallelism and complete recovery
@@ -30,12 +32,13 @@ Training updates the generation transformer. The video VAE, text encoder and
 connectors remain frozen. Each example supplies an instruction, source video,
 target video and optional independent reference media.
 
-### Prepare the machines and environment
+### Prepare the host and environment
 
 | Stage | Environment |
 | --- | --- |
-| Encode data and generate an answer | The existing [GPU model environment](../model/cuda.md#prepare-the-environment-and-assets) |
-| Train and resume | One `trn2.48xlarge`: 16 Trainium2 chips, 64 logical cores with LNC=2 |
+| Encode data | The training container, on the Trainium host's CPU |
+| Train, resume and export | One `trn2.48xlarge`: 16 Trainium2 chips, 64 logical cores with LNC=2 |
+| Generate an answer | The [Trainium model container](../model/trainium.md), on one chip of the same host |
 | Storage | 56.04 GB of model assets, encoded data, compilation cache and complete checkpoints |
 
 The recipe uses TP=4, SP=1, FSDP=16, one sample per microbatch and two accumulated
@@ -49,46 +52,45 @@ Trainium host, with its Neuron driver installed and Docker available. The
 describes host setup. The container pins native TorchNeuron 2.14, its compiler,
 runtime and the model dependencies; it does not require a private training image.
 
-From the repository root on Trainium:
+From the repository root on Trainium, build the training and model containers:
 
 ```bash
 docker build -t omni-reason-training -f training/Dockerfile .
+docker build -t omni-reason-neuron:1.0.0 -f model/Dockerfile.neuron .
 ```
 
-The build excludes downloaded weights, data and run outputs from its context.
+The training build excludes downloaded weights, data and run outputs from its context.
 
 `training/neuron.sh` gives the container access to this host's Neuron devices and
 mounts the repository read-only. Its first argument is your persistent working
 directory, visible as `/work` inside the container. It does not create cloud
 instances or change access permissions.
 
-Use the same Git revision on both hosts. Create the persistent working directory
-on Trainium before starting, and make it writable by the user running Docker.
-The hosts do not need a live connection while training: transfer the complete
-directories through your own SSH connection or private object storage.
+`model/neuron.sh` does the same for the model container, followed by the chip to
+use. Give both scripts the same working directory, so that assets, encoded data
+and exports are shared without copying. Create that directory on durable storage
+before starting, and make it writable by the user running Docker.
 
-| Transfer | Source → destination |
-| --- | --- |
-| Before training | GPU `work/model-assets/` → Trainium `/mnt/omni-training/model-assets/` |
-| Before training | GPU `work/training-encoded/` → Trainium `/mnt/omni-training/encoded/` |
-| After export | Trainium `/mnt/omni-training/exports/first/` → GPU `work/exports/first/` |
-
-Keep each directory's contents and relative paths intact. Preparation verifies
-model and encoding hashes; the model runner verifies the export before loading it.
-Complete training checkpoints stay on durable Trainium storage; inference needs
-the exported model, not the roughly 192 GB optimizer and recovery checkpoint.
+Preparation verifies model and encoding hashes; the model runner verifies the
+export before loading it. Inference needs the exported model, not the roughly
+192 GB optimizer and recovery checkpoint.
 
 ### Encode a small dataset
 
-On the GPU host, use the model environment and prepare the published assets:
+Download the published assets, create the example and encode it:
 
 ```bash
-work/model-env/bin/python model/run.py --download-only
-work/model-env/bin/python training/run.py example --output work/training-example
-work/model-env/bin/python training/run.py encode \
-  --manifest work/training-example/train.jsonl --assets work/model-assets \
-  --output work/training-encoded
+bash model/neuron.sh /mnt/omni-training 0 --download-only
+bash training/neuron.sh /mnt/omni-training example --output /work/training-example
+bash training/neuron.sh /mnt/omni-training encode \
+  --manifest /work/training-example/train.jsonl --assets /work/model-assets \
+  --output /work/encoded
 ```
+
+Encoding uses a CUDA GPU when one is present and the host CPU otherwise. There is
+no Neuron encoding path yet, so on Trainium it runs on the CPU, which is slower
+than a GPU. For a large dataset you can
+[encode on a separate GPU host](#optional-use-a-gpu-host).
 
 The encoder writes source/target/reference latents, text conditions, a sample
 manifest and `encoding.json` with content hashes and encoding settings. These are
@@ -108,10 +110,8 @@ encoding uses 25 frames at 24 fps, 448 × 256 pixels, preserving aspect ratio
 before center cropping. Ensure source and target describe the same interval.
 Use `--frames` and `--bucket H W` to choose another supported shape before training.
 
-Copy the complete model assets and encoded directory to persistent storage on
-Trainium, for example `/mnt/omni-training/model-assets` and
-`/mnt/omni-training/encoded`. Keep the encoded directory's relative paths intact.
-You can also obtain the identical model through the [S3 mirror](../model/README.md#use-the-s3-mirror).
+If you move the encoded directory, keep its relative paths intact. You can also
+obtain the identical model through the [S3 mirror](../model/README.md#use-the-s3-mirror).
 
 ### Train and inspect the first run
 
@@ -180,24 +180,48 @@ bash training/neuron.sh /mnt/omni-training export --run /work/runs/first \
 
 The export contains the trained transformer, unchanged frozen components and
 an `export.json` integrity record. `/work/exports/first` in the container is
-`/mnt/omni-training/exports/first` on the Trainium host. Copy the complete directory
-to `work/exports/first` on the GPU host, then use
-the same runner as the published model:
+`/mnt/omni-training/exports/first` on the Trainium host. After training has
+finished and released the chips, use the same runner as the published model:
 
 ```bash
-work/model-env/bin/python model/run.py --checkpoint work/exports/first \
-  --source work/training-example/00-source.mp4 \
+bash model/neuron.sh /mnt/omni-training 0 --checkpoint /work/exports/first \
+  --source /work/training-example/00-source.mp4 \
   --prompt "Output a binary segmentation video of the moving red circle. Render the circle white and everything else black." \
-  --output work/trained-answer
+  --output /work/trained-answer
 ```
 
-Open `work/trained-answer/sample_000.mp4`. Its companion
+Open `/mnt/omni-training/trained-answer/sample_000.mp4`. Its companion
 `inference-config.json` records the export identity and generation settings.
 For shared local storage only, `export --link-frozen` saves space by linking
 frozen components; such an export is not a self-contained transferable directory.
 Exports include `NOTICE`, component agreements in `licenses/`, and the training
 modification record in `export.json`. Keep them with the model. Fine-tuning does
 not remove the upstream [component conditions](../docs/licenses.md).
+
+## Optional: use a GPU host
+
+The encoded data and the export are portable. You can encode on a GPU host, or
+run the exported model there, using the same Git revision and the
+[CUDA model environment](../model/cuda.md#prepare-the-environment-and-assets):
+
+```bash
+work/model-env/bin/python model/run.py --download-only
+work/model-env/bin/python training/run.py example --output work/training-example
+work/model-env/bin/python training/run.py encode \
+  --manifest work/training-example/train.jsonl --assets work/model-assets \
+  --output work/training-encoded
+```
+
+Copy complete directories over your own SSH connection or private object storage,
+keeping their contents and relative paths intact:
+
+| Transfer | Source → destination |
+| --- | --- |
+| Before training | GPU `work/training-encoded/` → Trainium `/mnt/omni-training/encoded/` |
+| After export | Trainium `/mnt/omni-training/exports/first/` → GPU `work/exports/first/` |
+
+To generate from the export on the GPU host, see
+[use a model you trained](../model/cuda.md#use-a-model-you-trained).
 
 ## Extend the run
 
