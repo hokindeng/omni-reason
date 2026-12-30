@@ -8,9 +8,9 @@ Every step below runs on one Trainium host; no GPU is needed. The model scripts
 in [model/](../model/README.md) read the same export on Trainium or CUDA.
 
 **First run: encode → train → save and resume → export → generate.**
-Each stage has been run on Trainium hosts: training, checkpoint recovery and
-export on 16 Trainium2 chips, text and video encoding on the host CPU as part of
-Trainium inference, and generation from an exported model with `--checkpoint`.
+The whole sequence has been run on one `trn2.48xlarge` with no GPU: encoding on
+the host CPU, six updates on 16 Trainium2 chips, export, and a video answer from
+the exported model on one chip. Cold recovery was tested in a separate run.
 See [tested scope](../docs/acceptance.md) for the checks and their limits.
 
 The implementation comes from the training used for Omni-Reason. It retains the
@@ -87,9 +87,9 @@ bash training/neuron.sh /mnt/omni-training encode \
 ```
 
 Encoding uses a CUDA GPU when one is present and the host CPU otherwise. There is
-no Neuron encoding path yet, so on Trainium it runs on the CPU, which is slower
-than a GPU. For a large dataset you can
-[encode on a separate GPU host](#optional-use-a-gpu-host).
+no Neuron encoding path yet, so on Trainium it runs on the CPU. The 16 example
+videos took 28 seconds on a `trn2.48xlarge`, including model loading. For a large
+dataset you can also [encode on a separate GPU host](#optional-use-a-gpu-host).
 
 The encoder writes source/target/reference latents, text conditions, a sample
 manifest and `encoding.json` with content hashes and encoding settings. These are
