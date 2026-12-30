@@ -36,7 +36,7 @@ def raw_rows(manifest):
 
 def encode(manifest, assets, output, frames=25, bucket=(256,448), device='auto'):
     import torch
-    from transformers import Gemma3TextModel, GemmaTokenizerFast
+    from transformers import Gemma3TextConfig, Gemma3TextModel, GemmaTokenizerFast
     from omni_reason import OmniReasonConnectors, OmniReasonVAE
     from omni_reason._vendor.reason.data.encode import GemmaTextEncoder, encode_media, patch_gemma_mask_value
     from omni_reason import assets as asset_tools
@@ -59,7 +59,10 @@ def encode(manifest, assets, output, frames=25, bucket=(256,448), device='auto')
     dtype = torch.bfloat16
     patch_gemma_mask_value()
     connectors = OmniReasonConnectors.from_pretrained(assets/'connectors', torch_dtype=dtype).eval().requires_grad_(False)
-    text_model = Gemma3TextModel.from_pretrained(assets/'text_encoder', torch_dtype=dtype, local_files_only=True).to(device).eval().requires_grad_(False)
+    # Supply the text-only config explicitly, as inference does: otherwise the
+    # cache layout can differ from the released 48-layer encoder.
+    text_config = Gemma3TextConfig.from_pretrained(assets/'text_encoder', local_files_only=True)
+    text_model = Gemma3TextModel.from_pretrained(assets/'text_encoder', config=text_config, torch_dtype=dtype, local_files_only=True).to(device).eval().requires_grad_(False)
     text = GemmaTextEncoder.__new__(GemmaTextEncoder)
     text.model, text.connector, text.device = text_model, connectors, torch.device(device)
     text.tokenizer = GemmaTokenizerFast.from_pretrained(assets/'tokenizer', local_files_only=True)
