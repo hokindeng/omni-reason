@@ -145,27 +145,28 @@ covers direct integration.
 To run the model on your own hardware, use the guides below; the `omni-reason`
 command is for Platform.
 
-### Run fast on Amazon Trainium, or use your NVIDIA GPU
+### Run fast on Amazon Trainium
 
-Choose the guide for your hardware. Both use these same model components and
-download the included example; there is no need to download Data or Benchmark.
-
-| Hardware | Complete setup and first run |
-| --- | --- |
-| Trainium2 with Neuron driver and Docker | [Trainium tutorial](https://github.com/hokindeng/omni-reason/blob/main/model/trainium.md) |
-| NVIDIA GPU, at least 48 GB VRAM and 64 GiB host RAM for the examples | [CUDA tutorial](https://github.com/hokindeng/omni-reason/blob/main/model/cuda.md) |
-
-After the Trainium setup, run the robot-highlighting example with an explicit chip assignment:
+Start with the [Trainium tutorial](https://github.com/hokindeng/omni-reason/blob/main/model/trainium.md).
+It needs a Trainium2 host with the Neuron driver and Docker, uses one chip for the
+first run, and downloads the included example; there is no need to download Data
+or Benchmark. After the setup, run the robot-highlighting example on chip 0:
 
 ```bash
 bash model/neuron.sh "$PWD/work/trainium" 0 --example robot --output /work/robot-output
 ```
 
-After the CUDA setup, run the same example:
+#### Alternative: NVIDIA GPU
+
+The same model components also run on an NVIDIA GPU with at least 48 GB VRAM and
+64 GiB host RAM for the examples. Follow the
+[CUDA tutorial](https://github.com/hokindeng/omni-reason/blob/main/model/cuda.md), then run the same example:
 
 ```bash
 work/model-env/bin/python model/run.py --example robot --output work/robot-output
 ```
+
+#### Output and your own media
 
 Both write `sample_000.mp4` and `inference-config.json` in the chosen output
 directory; Trainium also writes an execution receipt. The first run generates
@@ -205,11 +206,11 @@ reports sampling latency, throughput and fidelity separately from task-success s
 The [Trainium training guide](https://github.com/hokindeng/omni-reason/tree/main/training)
 takes your input/target videos through encoding, training, complete checkpoint
 recovery and export. Use this repository's weights to initialize a new fine-tuning
-run, then generate video answers on the same Trainium host or on a GPU.
+run, then generate video answers on the same Trainium host. No GPU is needed.
 
-The full path has been tested on 16 Trainium2 chips, including identical states
-after continuous training and a cold restart, followed by GPU inference from the
-export. The guide includes a small end-to-end example and hardware/storage
+Encoding on the host CPU, training on 16 Trainium2 chips, export and generation on
+one chip have been run in sequence on one `trn2.48xlarge`. A separate 16-chip test
+reached identical states after continuous training and a cold restart. The guide includes a small end-to-end example and hardware/storage
 requirements. Historical encoded training data and the paper's optimizer state
 are not supplied; this is a workflow for your own tasks, not exact paper retraining.
 
