@@ -205,7 +205,7 @@ reports sampling latency, throughput and fidelity separately from task-success s
 The [Trainium training guide](https://github.com/hokindeng/omni-reason/tree/main/training)
 takes your input/target videos through encoding, training, complete checkpoint
 recovery and export. Use this repository's weights to initialize a new fine-tuning
-run, then generate video answers with the same GPU model runner.
+run, then generate video answers on the same Trainium host or on a GPU.
 
 The full path has been tested on 16 Trainium2 chips, including identical states
 after continuous training and a cold restart, followed by GPU inference from the

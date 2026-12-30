@@ -24,7 +24,7 @@ Run guide commands from this root. Downloads, outputs and reports go under
 Each module has its own script: `python model/run.py --help` for inference,
 `python training/run.py --help` for training, `python benchmark/evaluate.py --help`
 for scoring and `python toolkit/run.py --help` for data tools. These help commands
-work before installing CUDA or download dependencies.
+work before installing any accelerator or download dependencies.
 
 For the exact S3 source snapshot, use `code/manifest.json` under
 `s3://omni-reason-1/releases/v1.0.0/`. It records the archive, Git revision,
@@ -38,8 +38,8 @@ code or guides. Use the instructions included with the selected source revision.
 - **Model:** choose [Trainium](../model/trainium.md) or
   [CUDA](../model/cuda.md) for an independent
   inference environment, fixed HF assets and a first answer.
-- **Training:** follow [training setup](../training/README.md) for GPU data
-  encoding, the Trainium container and a complete fine-tuning run.
+- **Training:** follow [training setup](../training/README.md) for data
+  encoding, a complete fine-tuning run and generation on one Trainium host.
 - **Data and Benchmark:** request access on Platform, then follow
   [access setup](access.md) to sign in with `omni-reason login` and install
   Python and media tools. No AWS account is needed.

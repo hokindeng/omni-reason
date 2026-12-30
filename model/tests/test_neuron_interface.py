@@ -4,6 +4,7 @@ import io
 import json
 from pathlib import Path
 import tempfile
+from types import SimpleNamespace
 import unittest
 from unittest.mock import patch
 
@@ -50,8 +51,28 @@ class NeuronContractTests(unittest.TestCase):
             with contextlib.redirect_stdout(io.StringIO()),contextlib.redirect_stderr(io.StringIO()):
                 self.assertEqual(cli.main(['--backend','trainium','--example','robot']),2)
 
-    def test_cuda_does_not_select_trainium(self):
-        self.assertEqual(cli.parser().parse_args([]).backend,'cuda')
+    def test_backend_follows_the_host_unless_chosen(self):
+        self.assertEqual(cli.parser().parse_args([]).backend,'auto')
+        for devices,expected in [([Path('/dev/neuron0')],'trainium'),([],'cuda')]:
+            with patch.object(cli.Path,'glob',return_value=iter(devices)):
+                self.assertEqual(cli.detect_backend(),expected)
+        for host,extra,expected in [('trainium',[],'trainium'),('cuda',[],'cuda'),
+                                    ('trainium',['--backend','cuda'],'cuda'),
+                                    ('cuda',['--backend','trainium'],'trainium')]:
+            with patch.object(cli,'detect_backend',return_value=host), \
+                 contextlib.redirect_stdout(io.StringIO()) as output:
+                self.assertEqual(cli.main(['--dry-run',*extra]),0)
+            self.assertIn(f'"backend": "{expected}"',output.getvalue())
+
+    def test_missing_accelerator_names_both_guides_before_downloading(self):
+        fake_torch=SimpleNamespace(cuda=SimpleNamespace(is_available=lambda:False))
+        with patch.object(cli,'detect_backend',return_value='cuda'),patch.dict('sys.modules',{'torch':fake_torch}), \
+             patch.object(cli.assets,'prepare_assets',side_effect=AssertionError('download')), \
+             contextlib.redirect_stdout(io.StringIO()),contextlib.redirect_stderr(io.StringIO()) as error:
+            self.assertEqual(cli.main(['--output','/nonexistent/omni-test-answer']),2)
+        self.assertIn('model/trainium.md',error.getvalue());self.assertIn('model/cuda.md',error.getvalue())
+
+    def test_trainium_rejects_cuda_only_options(self):
         args=cli.parser().parse_args(['--backend','trainium','--optimization','compiled'])
         from omni_reason.neuron.interface import validate
         with self.assertRaises(ValueError):validate(args)

@@ -30,7 +30,7 @@ class ModelCLITests(unittest.TestCase):
         with patch('omni_reason.diagnostics.doctor', return_value={'status':'FAIL', 'errors':['No CUDA']}), \
                 patch.object(assets, 'prepare_assets') as fetch, patch.object(cli, 'generate') as generate, \
                 contextlib.redirect_stdout(io.StringIO()) as output:
-            self.assertEqual(cli.main(['--doctor']), 2)
+            self.assertEqual(cli.main(['--backend', 'cuda', '--doctor']), 2)
         self.assertEqual(json.loads(output.getvalue())['status'], 'FAIL')
         fetch.assert_not_called()
         generate.assert_not_called()
@@ -38,7 +38,7 @@ class ModelCLITests(unittest.TestCase):
     def test_missing_runtime_returns_installation_help(self):
         with patch.dict(sys.modules, {'torch': None}), patch.object(assets, 'prepare_assets') as fetch, \
                 contextlib.redirect_stdout(io.StringIO()), contextlib.redirect_stderr(io.StringIO()) as error:
-            self.assertEqual(cli.main(['--output', '/nonexistent/omni-test-answer']), 2)
+            self.assertEqual(cli.main(['--backend', 'cuda', '--output', '/nonexistent/omni-test-answer']), 2)
         self.assertIn('model/README.md', error.getvalue())
         self.assertIn('--doctor', error.getvalue())
         fetch.assert_not_called()
@@ -67,7 +67,7 @@ class ModelCLITests(unittest.TestCase):
             output=root/'answer'
             args=['--source',str(root/'input.mp4'),'--ref',str(root/'ref.png'),
                   '--prompt-file',str(root/'prompt.txt'),'--output',str(output),
-                  '--resident','--frames','49','--seed','7']
+                  '--backend','cuda','--resident','--frames','49','--seed','7']
             fake_torch=SimpleNamespace(cuda=SimpleNamespace(is_available=lambda:True))
             with patch.dict(sys.modules,{'torch':fake_torch}), \
                     patch.object(assets,'prepare_assets',return_value={'model_index.json':root/'model_index.json'}), \

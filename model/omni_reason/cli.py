@@ -7,9 +7,15 @@ import sys
 from . import assets, settings
 
 
+def detect_backend():
+    """Trainium when this host exposes Neuron devices, otherwise CUDA."""
+    return 'trainium' if any(Path('/dev').glob('neuron[0-9]*')) else 'cuda'
+
+
 def parser(prog=None):
     p = argparse.ArgumentParser(prog=prog, description=__doc__)
-    p.add_argument('--backend', choices=['cuda', 'trainium'], default='cuda', help='Execution backend; default: cuda. See model/README.md for environment setup.')
+    p.add_argument('--backend', choices=['auto', 'trainium', 'cuda'], default='auto',
+                   help='Execution backend; auto (default) selects Trainium on a Neuron host and CUDA elsewhere. See model/README.md for environment setup.')
     neuron = p.add_argument_group('Trainium options (separate Neuron environment)')
     cuda = p.add_argument_group('CUDA options')
     neuron.add_argument('--chip-ids', default='0', help='Explicit Trainium2 chip IDs, e.g. 0 or 0,1')
@@ -105,6 +111,9 @@ def window_options(args):
 
 def main(argv=None, prog=None):
     args = parser(prog).parse_args(argv)
+    automatic = args.backend == 'auto'
+    if automatic:
+        args.backend = detect_backend()
     try:
         if args.doctor:
             if args.backend == 'trainium':
@@ -146,11 +155,14 @@ def main(argv=None, prog=None):
         if not args.download_only and args.backend == 'cuda':
             import torch
             if not torch.cuda.is_available():
-                raise ValueError('A CUDA GPU is required; use --download-only to prepare on a CPU host.')
+                required = ('No accelerator found: use a Trainium2 host (model/trainium.md) or a CUDA GPU (model/cuda.md)'
+                            if automatic else 'A CUDA GPU is required')
+                raise ValueError(required + '; use --download-only to prepare on a CPU host.')
         elif not args.download_only:
             from .neuron.interface import doctor
             if doctor(args)['status'] != 'PASS':
-                raise ValueError('Trainium runtime is unavailable; run --backend trainium --doctor before downloading.')
+                raise ValueError('Trainium runtime is unavailable; run through model/neuron.sh as shown in model/trainium.md, '
+                                 'or use --backend trainium --doctor for details.')
         paths = assets.trained_model_files(args.checkpoint) if args.checkpoint else {}
         cache_options = {'missing_hint':'Run without --offline to download.'}
         if args.backend == 'trainium':

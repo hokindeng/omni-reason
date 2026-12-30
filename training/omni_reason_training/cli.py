@@ -102,7 +102,8 @@ def main(argv=None):
     p.add_argument('--manifest',type=Path,required=True);p.add_argument('--assets',type=Path,required=True)
     p.add_argument('--output',type=Path,required=True);p.add_argument('--frames',type=int,default=25)
     p.add_argument('--bucket',nargs=2,type=int,default=[256,448],metavar=('H','W'))
-    p.add_argument('--device',choices=['cpu','cuda'],default='cuda')
+    p.add_argument('--device',choices=['auto','cpu','cuda'],default='auto',
+                   help='auto (default) uses a CUDA GPU when present and the host CPU otherwise, including on Trainium')
     p=commands.add_parser('prepare',help='Verify inputs and bind a training configuration')
     p.add_argument('--assets',type=Path,required=True);p.add_argument('--encoded',type=Path,required=True)
     p.add_argument('--config',type=Path,required=True);p.add_argument('--run',type=Path,required=True)
