@@ -13,6 +13,16 @@ from omni_reason._vendor.reason.data.packing import AlignmentType, Condition, Ro
 from omni_reason._vendor.reason.inference.pipeline import generate
 
 
+def _empty_accelerator_cache():
+    """Clear the CUDA or Ascend NPU allocator cache when that backend is present."""
+    cuda = getattr(torch, "cuda", None)
+    if cuda is not None and cuda.is_available():
+        cuda.empty_cache()
+    npu = getattr(torch, "npu", None)
+    if npu is not None and npu.is_available():
+        npu.empty_cache()
+
+
 @dataclass
 class OmniReasonOutput(BaseOutput):
     """Float32 RGB pixels in (B, 3, F, H, W), approximately [-1, 1]."""
@@ -109,7 +119,7 @@ class OmniReasonPipeline(DiffusionPipeline):
             active = self.text_encoder if text else self.transformer
             if active.device != self._run_device:
                 inactive.to("cpu")
-                torch.cuda.empty_cache()
+                _empty_accelerator_cache()
                 active.to(self._run_device)
             self.vae.to(self._run_device)
 
@@ -130,8 +140,8 @@ class OmniReasonPipeline(DiffusionPipeline):
             raise ValueError("At least one source video is required")
         if num_frames < 1 or (num_frames - 1) % 8 or min(height, width) < 32 or height % 32 or width % 32:
             raise ValueError("Frames must be 8n+1; height and width must be positive multiples of 32")
-        if self._run_device.type != "cuda":
-            raise ValueError("Call .to('cuda') or .enable_model_cpu_offload() before generation")
+        if self._run_device.type not in ("cuda", "npu"):
+            raise ValueError("Call .to('cuda'/'npu') or .enable_model_cpu_offload() before generation")
         for name in list(sources) + list(references):
             if not Path(name).is_file():
                 raise FileNotFoundError(name)
@@ -150,7 +160,9 @@ class OmniReasonPipeline(DiffusionPipeline):
             encoder.model = self.text_encoder
             encoder.tokenizer = self.tokenizer
             encoder.connector = self.connectors
-            encoder.device = self._run_device
+            # Keep the text encoder inputs on the text encoder's own device so the
+            # encoder can stay resident on one card while the DiT/VAE run on another.
+            encoder.device = self.text_encoder.device
             encoder.pad_id = self.tokenizer.pad_token_id or 0
             encoded = encoder.encode(prompt)
         conditions = []
