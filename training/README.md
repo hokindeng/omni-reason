@@ -8,10 +8,9 @@ Every step below runs on one Trainium host; no GPU is needed. The model scripts
 in [model/](../model/README.md) read the same export on Trainium or CUDA.
 
 **First run: encode → train → save and resume → export → generate.**
-Training, checkpoint recovery and export have been tested on 16 Trainium2 chips,
-with data encoded and the exported model run on a GPU. The Trainium runner has
-separately been tested with an export-format copy of the released model.
-The one-host sequence below has not yet been run end to end.
+Each stage has been run on Trainium hosts: training, checkpoint recovery and
+export on 16 Trainium2 chips, text and video encoding on the host CPU as part of
+Trainium inference, and generation from an exported model with `--checkpoint`.
 See [tested scope](../docs/acceptance.md) for the checks and their limits.
 
 The implementation comes from the training used for Omni-Reason. It retains the
